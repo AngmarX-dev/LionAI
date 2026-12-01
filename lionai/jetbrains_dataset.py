@@ -1,6 +1,7 @@
 """Import JetBrains Research templates using metadata and Git tree paths only."""
 from __future__ import annotations
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import re
@@ -169,7 +170,7 @@ def load_huggingface_split(config: str, split: str):
 
 
 def import_dataset(output_dir: Path = DEFAULT_OUTPUT, *, max_files: int = 250,
-                   client: Any | None = None,
+                   workers: int = 8, client: Any | None = None,
                    configs: tuple[str, ...] = CONFIGS) -> dict[str, Any]:
     import httpx
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -183,30 +184,43 @@ def import_dataset(output_dir: Path = DEFAULT_OUTPUT, *, max_files: int = 250,
     owns_client = client is None
     if owns_client:
         client = httpx.Client(headers=headers, timeout=30.0, follow_redirects=True)
+    if workers < 1:
+        raise ValueError("workers must be positive")
     training: list[dict[str, Any]] = []
     evaluation: list[dict[str, Any]] = []
     skipped: list[dict[str, str]] = []
+    jobs: list[tuple[dict[str, Any], str, str]] = []
     try:
         for config in configs:
-            for split, destination in (("train", training), ("test", evaluation)):
-                for row in load_huggingface_split(config, split):
-                    full_name = str(row.get("full_name") or "")
-                    if str(row.get("license") or "").strip() not in ALLOWED_LICENSES:
-                        skipped.append({"repository": full_name, "reason": "license_not_allowlisted"})
-                        continue
-                    try:
-                        tree = fetch_repository_tree(client, full_name)
-                        directories, paths = extract_structure(tree, max_files=max_files)
-                        if not paths:
-                            raise ValueError("no eligible paths in repository tree")
-                        destination.append(make_instruction(dict(row), config, split,
-                                                             directories, paths))
-                    except RuntimeError as exc:
-                        if "rate limit exhausted" in str(exc).casefold():
-                            raise
-                        skipped.append({"repository": full_name, "reason": str(exc)[:300]})
-                    except Exception as exc:
-                        skipped.append({"repository": full_name, "reason": str(exc)[:300]})
+            for split in ("train", "test"):
+                jobs.extend((dict(row), config, split)
+                            for row in load_huggingface_split(config, split))
+
+        def process(job: tuple[dict[str, Any], str, str]):
+            row, config, split = job
+            full_name = str(row.get("full_name") or "")
+            if str(row.get("license") or "").strip() not in ALLOWED_LICENSES:
+                return split, None, {"repository": full_name, "reason": "license_not_allowlisted"}
+            try:
+                tree = fetch_repository_tree(client, full_name)
+                directories, paths = extract_structure(tree, max_files=max_files)
+                if not paths:
+                    raise ValueError("no eligible paths in repository tree")
+                record = make_instruction(row, config, split, directories, paths)
+                return split, record, None
+            except RuntimeError as exc:
+                if "rate limit exhausted" in str(exc).casefold():
+                    raise
+                return split, None, {"repository": full_name, "reason": str(exc)[:300]}
+            except Exception as exc:
+                return split, None, {"repository": full_name, "reason": str(exc)[:300]}
+
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for split, record, problem in pool.map(process, jobs):
+                if record is not None:
+                    (training if split == "train" else evaluation).append(record)
+                if problem is not None:
+                    skipped.append(problem)
     finally:
         if owns_client:
             client.close()
@@ -243,8 +257,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--max-files", type=int, default=250)
+    parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
-    report = import_dataset(args.output_dir, max_files=args.max_files)
+    report = import_dataset(args.output_dir, max_files=args.max_files, workers=args.workers)
     print(json.dumps({key: report[key] for key in (
         "training_records", "evaluation_records", "skipped_records",
         "source_code_downloaded")}, indent=2))
