@@ -18,12 +18,21 @@ def load_examples() -> list[dict[str, Any]]:
     return [json.loads(line) for line in resource.read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
-def retrieve_examples(prompt: str, limit: int = 2) -> list[dict[str, Any]]:
+def retrieve_examples(
+    prompt: str, limit: int = 2, profile_key: str | None = None
+) -> list[dict[str, Any]]:
+    """Rank examples lexically, optionally restricting results to one detected technology profile."""
     if limit < 1:
         return []
     query = _tokens(prompt)
     ranked = []
     for example in load_examples():
+        if profile_key is not None:
+            # Local import avoids making profile detection a module-load dependency.
+            from .profiles import detect_profile
+
+            if detect_profile(example["prompt"]).key != profile_key:
+                continue
         corpus = " ".join([example["prompt"], *example["tags"]])
         score = len(query & _tokens(corpus))
         if score:
