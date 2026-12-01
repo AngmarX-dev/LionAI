@@ -1,6 +1,6 @@
 import json
 
-from scripts.audit_dataset import audit_dataset, jaccard, normalize_text
+from lionai.dataset_audit import audit_dataset, jaccard, normalize_text
 
 
 def test_normalization_handles_persian_joiners_and_case():
