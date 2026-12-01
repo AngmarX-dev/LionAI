@@ -42,7 +42,11 @@ lionai --check
 
 The strict-size baseline is `HuggingFaceTB/SmolLM2-135M-Instruct` in GGUF `Q4_K_M` (about 105 MB). See [the dataset and model budget](docs/DATASET_AND_MODEL_BUDGET.md) for the selection rationale and download references. This is a very small model, so quality is limited; LionAI supplements it with a curated few-shot structure catalog, technology profiles, schema validation and a deterministic fallback. Runtime memory is higher than the GGUF file size.
 
-The bundled `lionai/data/catalog.jsonl` contains small, reviewed project-structure examples. LionAI retrieves up to two examples by deterministic token overlap and uses them as prompt context. JSONL is deliberately used instead of SQLite at this scale: it is portable, diff-friendly and dependency-free.
+The bundled `lionai/data/catalog.jsonl` contains curated project-structure examples spanning backend, frontend, mobile, game, embedded, infrastructure and ML projects. LionAI retrieves up to two examples by deterministic token overlap and uses them as prompt context. JSONL is deliberately used instead of SQLite at this scale: it is portable, diff-friendly and dependency-free.
+
+## Held-out evaluation
+
+A separate prompt set lives in `lionai/data/evaluation.jsonl`; it is not included in few-shot retrieval. After loading a GGUF in LM Studio or llama.cpp, run `python scripts/evaluate_model.py`. The JSON report measures profile accuracy, required-path recall, schema validity and fallback usage. See [the evaluation protocol](docs/EVALUATION.md). This is a compact regression suite, not a claim of broad benchmark performance.
 
 ## Quick start (Windows)
 

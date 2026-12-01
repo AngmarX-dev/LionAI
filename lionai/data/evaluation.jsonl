@@ -1,0 +1,14 @@
+{"prompt":"Create a FastAPI API for managing warehouse products.","expected_profile":"python-api","required_paths":["app/main.py","app/api/routes","pyproject.toml"]}
+{"prompt":"Build a Flask web app with authentication and admin dashboard.","expected_profile":"flask-web","required_paths":["app/__init__.py","app/routes","requirements.txt"]}
+{"prompt":"Build a React TypeScript analytics dashboard.","expected_profile":"react-web","required_paths":["src/App.tsx","src/components","package.json"]}
+{"prompt":"Create a Rust CLI tool for tracking personal tasks.","expected_profile":"rust-cli","required_paths":["src/main.rs","Cargo.toml"]}
+{"prompt":"Create a Go HTTP backend service.","expected_profile":"go-service","required_paths":["cmd/server/main.go","internal/service","go.mod"]}
+{"prompt":"Create an Android Kotlin app using MVVM.","expected_profile":"android-kotlin","required_paths":["app/src/main","build.gradle.kts"]}
+{"prompt":"Create a C++ application built with CMake.","expected_profile":"cpp-engine","required_paths":["src/main.cpp","CMakeLists.txt"]}
+{"prompt":"Create a Python machine learning pipeline for image classification.","expected_profile":"data-ml","required_paths":["src/models","data/raw","pyproject.toml"]}
+{"prompt":"Create a Vue TypeScript frontend application.","expected_profile":"typescript-web","required_paths":["src/main.ts","package.json"]}
+{"prompt":"Create a Spring Boot Java REST service.","expected_profile":"java","required_paths":["pom.xml","src/main/java"]}
+{"prompt":"Create a Laravel PHP web application.","expected_profile":"php","required_paths":["composer.json","routes/web.php"]}
+{"prompt":"Create an ASP.NET Core C# API.","expected_profile":"dotnet","required_paths":["Program.cs","tests"]}
+{"prompt":"Create a Swift iOS mobile application.","expected_profile":"mobile","required_paths":["Package.swift","Daymark"]}
+{"prompt":"Create a Terraform and Kubernetes deployment repository.","expected_profile":"generic","required_paths":["terraform","kubernetes"]}
