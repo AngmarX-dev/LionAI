@@ -6,19 +6,13 @@ Original synthetic material authored specifically for the LionAI from-scratch ex
 - Batch 001: 16 instruction records and 16 pretraining passages.
 - Batch 002: 24 instruction records and 24 pretraining passages.
 - Batch 003: 22 instruction records and 36 pretraining passages.
+- Batch 004: expanded technical pretraining passages.
+- Batch 005: 98 additional pretraining passages across architecture, requirements, Python, JavaScript, TypeScript, security, databases, APIs, testing, observability, DevOps, cloud, operating systems, systems languages, mobile, frontend, games, machine learning, data engineering, documentation, and quality engineering.
 
 ## Formats
-Instruction JSONL records contain task, language, domain, natural-language input, structured expected output, and provenance/safety metadata. Outputs describe paths only; generated files must never be executed.
+Instruction records contain natural-language requests and structured project path plans. Pretraining records contain domain-tagged explanatory prose. Generated scaffolds are path plans only and must never be executed during validation.
 
-Pretraining JSONL records contain a domain-tagged explanatory passage and provenance metadata. These short passages are seed material, not a broad general-language corpus.
+## Limitations
+All material is synthetic and authored for LionAI; it is not extracted from ChatGPT internals, private datasets, or model weights. Synthetic technical claims require review. Keep evaluation fixtures out of training data, deduplicate normalized text, split by topic and near-duplicate clusters, and validate JSONL before training. This remains a seed corpus, not enough to train a capable general-purpose model from random initialization. Adding data does not train weights or create a GGUF artifact.
 
-## Limitations and validation
-- All records are synthetic and authored for LionAI; none are extracted from ChatGPT internals, private datasets, or model weights.
-- Synthetic examples are not automatically verified facts. Review path conventions and technical claims before training.
-- Keep evaluation fixtures out of training data. Split by project family and domain to reduce near-duplicate leakage.
-- Deduplicate normalized inputs and targets, validate every JSONL line, and inspect train/validation/test distributions.
-- This corpus is still far too small to train a capable general-purpose language model from random initialization. It is an initial domain-specific seed corpus.
-- Adding data does not train weights. No model training or GGUF export is implied.
-
-## Safety
-Generated scaffolds are plans only. Never execute generated files during validation. Do not include real credentials, personal data, or operational secrets.
+Do not include credentials, personal data, or operational secrets.
