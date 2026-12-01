@@ -1,61 +1,70 @@
 # LionAI
 
-LionAI is an offline, task-specific file-organization classifier. The selected model is trained **from random initialization** with a custom UTF-8 byte tokenizer and a compact Transformer. No pretrained Qwen, DeepSeek, or other model weights are used.
+**LionAI Forge** is a CPU-first project-structure generator. Describe an application in natural language and LionAI asks a local GGUF model to design a project name and a complete, technology-agnostic directory/file tree. It can scaffold Python, Flask, FastAPI, Node.js, React, Rust, C/C++, static sites, and mixed repositories.
 
-## Current model contract
+## Runtime design
 
-- **Architecture:** compact Transformer encoder classifier.
-- **Initialization:** random weights; deterministic seed.
-- **Tokenizer:** LionAI UTF-8 byte tokenizer.
-- **Inputs:** user topic, plain filename, and extension only. File contents are never opened or sent to the model.
-- **Outputs:** one of 13 classes: Images, Documents, Data, Audio, Video, Archives, Source, Config, Installers, Fonts, Databases, Reports, and Other/Review.
-- **Authority boundary:** the model predicts a class only. Trusted native code validates paths; preview and explicit confirmation are required before any future apply operation.
-- **Training status:** the starter data is small and synthetic. A trained checkpoint is generated locally; no trained checkpoint is currently committed to this repository.
+- Runs locally through **llama.cpp server** or **LM Studio** OpenAI-compatible endpoints.
+- GGUF weights are downloaded separately; no model binaries are committed.
+- CPU-first defaults: configurable thread count, low-temperature structured planning, bounded context/output.
+- Safe scaffold mode creates directories and empty files only. It never executes generated code.
+- A deterministic fallback planner is available when the model server is offline.
 
-## Install and train
+> A GGUF file is a model container, not a universal architecture. For llama.cpp/LM Studio compatibility, use a GGUF exported for an architecture supported by the installed runtime. LionAI consumes compatible GGUF models through the runtime API rather than pretending an arbitrary custom neural architecture can be loaded.
 
-    python -m venv .venv
-    # Windows: .venv\Scripts\activate
-    # Linux: source .venv/bin/activate
-    python -m pip install -r training/requirements-scratch.txt
+## Recommended starter model
 
-    python training/audit_scratch_data.py
-    python training/train_scratch.py --epochs 30 --patience 6 --history-output artifacts/training-history.json
-    python training/predict_scratch.py --topic "مدارک مدرسه" --filename "biology_notes.pdf"
-    python training/evaluate_scratch.py --test training/lionai_scratch_eval.jsonl --output artifacts/evaluation.json
+Use a compact instruct GGUF (for example, a 0.5B–1.5B class model in Q4_K_M) for low memory use. Download the GGUF from its publisher and load it in LM Studio, or start llama.cpp server. Model quality and speed depend on quantization, context size, CPU, and prompt complexity.
 
-Training uses CUDA when available and otherwise CPU. A completed training run does not establish production accuracy. Evaluate on a sufficiently large, representative, topic-disjoint test set with per-class precision/recall before enabling model predictions in a real organizer.
+## Quick start (Windows)
 
-## Hugging Face Datasets integration
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -U pip
+pip install -e ".[dev]"
+Copy-Item .env.example .env
+```
 
-The project uses the official Hugging Face Datasets library (https://github.com/huggingface/datasets) to load and normalize external metadata datasets. The library is a data-loading/processing toolkit, **not itself a training dataset**. LionAI installs the released Python package from PyPI; it does not clone or vendor the full library source tree.
+Load a GGUF in LM Studio and start its local server (default: `http://127.0.0.1:1234/v1`), then:
 
-A real-world source is also collected from curated public GitHub repositories. The importer checks each repository's SPDX license against an allowlist, records repository revision/license provenance, and reads Git tree metadata only; it does not download file blobs or inspect file contents. Filenames are deduplicated within each repository, and repository identity is the topic boundary for leakage-resistant splits. Labels are inferred from extensions and report-like names, so this is weak supervision rather than human-verified ground truth.\n\nA first supplemental synthetic source is Smart Downloads Organiser Metadata (https://huggingface.co/datasets/AnodemTheGr8t/file_organiser_metadata). Its card describes synthetic English metadata such as filename, extension, folder hint, size, and a seven-class label, and declares CC0-1.0. Its card and viewer have reported different row counts, so the importer reports the actual loaded count.
+```powershell
+lionai "Create a Flask e-commerce platform with authentication, admin dashboard, REST API, tests and Docker"
+```
 
-    python training/import_hf_dataset.py
-    # Optional bounded streaming import:
-    python training/import_hf_dataset.py --max-rows 5000
+Or use llama.cpp:
 
-The Hugging Face importer loads metadata with remote code execution disabled, validates plain filenames, maps source labels to LionAI classes, deduplicates rows, and writes to ignored local directory training/external/. The GitHub importer uses only repository metadata/tree APIs and writes filename/extension labels to the same ignored directory. Imported data remains supplemental until audited.
+```bash
+llama-server -m ./models/model.gguf --host 127.0.0.1 --port 8080 -t 8 -c 4096
+```
 
-## Build a metadata corpus
+Set `LIONAI_BASE_URL=http://127.0.0.1:8080/v1` and `LIONAI_MODEL=local-model`.
 
-After importing a source and preparing any additional compatible LionAI JSONL metadata files, merge and audit them:
+## CLI
 
-    python training/build_metadata_corpus.py \
-      --input training/external/lionai_file_organiser_metadata.jsonl \
-      --input training/my_curated_metadata.jsonl
+```bash
+lionai "Build a Rust desktop note-taking app" --output ./generated
+lionai "Build a React dashboard with a FastAPI backend" --output ./workspace --overwrite
+lionai --check
+```
 
-The builder writes training/external/lionai_metadata_corpus.jsonl and a class/source report. It skips identical topic/filename duplicates and rejects conflicting labels. It does **not** split or train on the result automatically.
+The generated project root name is selected by the model (or deterministic fallback), normalized for filesystem safety, and created under the output directory. Existing targets are never overwritten unless `--overwrite` is supplied.
 
-Keep all records for a normalized topic together when creating train, validation, calibration, and test sets. Never split randomly by row: that can leak near-identical topic context across splits. The report highlights missing and underrepresented classes; resolve those gaps with curated examples before training. The external source is synthetic and English-only, so it is not a production benchmark by itself.
+## Configuration
 
-For reproducible Hugging Face imports, pin --revision to a dataset commit hash rather than the moving main branch.
+See `.env.example`. Important settings: `LIONAI_BASE_URL`, `LIONAI_MODEL`, `LIONAI_API_KEY`, `LIONAI_THREADS`, `LIONAI_CONTEXT_SIZE`, and `LIONAI_MAX_FILES`.
 
-## Safety requirements
+## Development
 
-- Only metadata supplied by the user or an explicitly configured metadata dataset may reach the model. Never inspect file contents.
-- The model cannot choose arbitrary destination paths or perform filesystem operations.
-- Validate classes, filenames, paths, traversal, absolute paths, and destination collisions in trusted native code.
-- Default to preview-only and require explicit user confirmation before applying changes.
-- Never delete or overwrite existing files. Ambiguous predictions go to Other/Review.
+```bash
+pip install -e ".[dev]"
+pytest
+```
+
+## Scope and limitations
+
+LionAI currently plans and scaffolds repository structure. It does not claim that empty files form a working application, does not execute generated scripts, and does not train a capable language model from random weights. A genuinely useful language model requires substantial training data and compute; the practical CPU-first route is a small supported pretrained GGUF plus LionAI's constrained planner and validators.
+
+## License
+
+See [LICENSE](LICENSE).
