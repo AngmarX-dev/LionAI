@@ -46,6 +46,6 @@ def test_cli_writes_parseable_json_with_trailing_newline(tmp_path):
         text=True,
     )
     raw = output.read_bytes()
-    assert raw.endswith(b"\\n")
+    assert raw.endswith(b"\n")
     report = json.loads(raw)
     assert report["scope_note"].startswith("Scores the deterministic")
