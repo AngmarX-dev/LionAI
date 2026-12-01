@@ -69,8 +69,10 @@ jobs:
             -DGGML_NATIVE=OFF \
             -DLLAMA_CURL=OFF \
             -DLLAMA_BUILD_TESTS=OFF \
-            -DLLAMA_BUILD_EXAMPLES=ON \
-            -DLLAMA_BUILD_SERVER=OFF
+            -DLLAMA_BUILD_EXAMPLES=OFF \
+            -DLLAMA_BUILD_COMMON=ON \
+            -DLLAMA_BUILD_TOOLS=ON \
+            -DLLAMA_BUILD_SERVER=ON
           cmake --build llama.cpp/build --config Release --parallel 2 --target llama-cli llama-quantize
       - name: Quantize GGUF to Q4_K_M
         run: |
