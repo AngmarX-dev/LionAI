@@ -31,14 +31,14 @@ def main() -> int:
     count = len(results)
     report = {
         "cases": count,
-        "profile_accuracy": sum(row["profile_match"] for row in results) / count if count else 0.0,
+        "technology_profile_detection_accuracy": sum(row["profile_match"] for row in results) / count if count else 0.0,
         "mean_required_path_recall": sum(row["required_path_recall"] for row in results) / count if count else 0.0,
         "fallback_count": sum(row["used_fallback"] for row in results),
         "results": results,
     }
     rendered = json.dumps(report, ensure_ascii=False, indent=2)
     if args.output:
-        Path(args.output).write_text(rendered + "\\n", encoding="utf-8")
+        Path(args.output).write_text(rendered + "\n", encoding="utf-8")
     print(rendered)
     return 2 if args.fail_on_fallback and report["fallback_count"] else 0
 

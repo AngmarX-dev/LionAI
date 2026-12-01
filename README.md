@@ -46,7 +46,7 @@ The bundled `lionai/data/catalog.jsonl` contains curated project-structure examp
 
 ## Held-out evaluation
 
-A separate prompt set lives in `lionai/data/evaluation.jsonl`; it is not included in few-shot retrieval. After loading a GGUF in LM Studio or llama.cpp, run `python scripts/evaluate_model.py`. The JSON report measures profile accuracy, required-path recall, schema validity and fallback usage. See [the evaluation protocol](docs/EVALUATION.md). This is a compact regression suite, not a claim of broad benchmark performance.
+A separate prompt set lives in `lionai/data/evaluation.jsonl`; it is not included in few-shot retrieval. After loading a GGUF in LM Studio or llama.cpp, run `python scripts/evaluate_model.py`. The JSON report measures technology-profile detection accuracy, required-path recall, schema validity and fallback usage. See [the evaluation protocol](docs/EVALUATION.md). This is a compact regression suite, not a claim of broad benchmark performance.
 
 ## Quick start (Windows)
 
