@@ -156,8 +156,6 @@ def train_scratch_model(
         train_loss = total_loss / max(1, batches)
         validation_loss = evaluate_loss(model, validation_loader, device)
         history.append({"epoch": epoch, "train_loss": train_loss, "validation_loss": validation_loss, "steps": global_step})
-        if max_steps is not None and global_step >= max_steps:
-            break
         checkpoint = {
             "format_version": 1,
             "model_type": "lionai_decoder_scratch",
@@ -173,6 +171,8 @@ def train_scratch_model(
             "validation_tokens": len(validation_tokens),
         }
         torch.save(checkpoint, output_dir / "checkpoint-last.pt")
+        if max_steps is not None and global_step >= max_steps:
+            break
 
     report = {
         "format_version": 1,
