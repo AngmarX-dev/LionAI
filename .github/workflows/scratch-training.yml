@@ -47,10 +47,7 @@ jobs:
         run: python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
       - name: Train LionAI Medium (about 50.9M parameters) from random initialization
         run: |
-          python scripts/train_scratch.py \
-            --tokenizer artifacts/tokenizer/lionai-unigram-1024.model \
-            --epochs 1 --batch-size 2 --context-size 128 \\
-            --d-model 512 --heads 8 --layers 12 --threads 2 --max-steps 32
+          python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --batch-size 2 --context-size 128 --d-model 512 --heads 8 --layers 12 --threads 2 --max-steps 32
       - name: Export F32 GGUF
         run: |
           python scripts/export_gguf.py \
