@@ -6,6 +6,8 @@ import json
 import os
 import re
 import sys
+import subprocess
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -116,7 +118,7 @@ def make_instruction(row: dict[str, Any], config: str, split: str,
             "dataset_split": split,
             "tree_source": "GitHub REST Git Trees API",
             "tree_paths_only": True,
-            "source_code_downloaded": False,
+            "source_code_downloaded": False,\n        "tree_retrieval_fallback": "git clone --filter=blob:none --no-checkout",
         },
     }
 
@@ -154,6 +156,42 @@ def fetch_repository_tree(client: Any, full_name: str) -> list[dict[str, Any]]:
     if not isinstance(tree, list):
         raise ValueError(f"{full_name} GitHub tree response is malformed")
     return tree
+
+
+
+def fetch_repository_tree_git(full_name: str, timeout: int = 90) -> list[dict[str, Any]]:
+    """Read Git tree metadata through a blob-filtered shallow clone; never checkout blobs."""
+    parts = full_name.split("/")
+    if len(parts) != 2 or any(not re.fullmatch(r"[A-Za-z0-9_.-]+", part) for part in parts):
+        raise ValueError(f"invalid GitHub repository name: {full_name!r}")
+    with tempfile.TemporaryDirectory(prefix="lionai-tree-") as temp_dir:
+        repo_dir = Path(temp_dir) / "repo"
+        env = os.environ.copy()
+        env["GIT_TERMINAL_PROMPT"] = "0"
+        clone = subprocess.run(
+            [
+                "git", "clone", "--quiet", "--depth=1", "--filter=blob:none",
+                "--no-checkout", "--", f"https://github.com/{full_name}.git", str(repo_dir),
+            ],
+            capture_output=True, text=True, timeout=timeout, env=env, check=False,
+        )
+        if clone.returncode:
+            raise RuntimeError(
+                f"filtered Git clone failed for {full_name}: {(clone.stderr or clone.stdout)[-500:]}"
+            )
+        listing = subprocess.run(
+            ["git", "-C", str(repo_dir), "ls-tree", "-r", "-z", "--name-only", "HEAD"],
+            capture_output=True, timeout=timeout, env=env, check=False,
+        )
+        if listing.returncode:
+            raise RuntimeError(
+                f"git ls-tree failed for {full_name}: {listing.stderr.decode('utf-8', 'replace')[-500:]}"
+            )
+        paths = [
+            raw.decode("utf-8", "replace")
+            for raw in listing.stdout.split(b"\\0") if raw
+        ]
+        return [{"path": path, "type": "blob"} for path in paths]
 
 
 def load_huggingface_split(config: str, split: str):
@@ -197,16 +235,20 @@ def import_dataset(output_dir: Path = DEFAULT_OUTPUT, *, max_files: int = 250,
             if str(row.get("license") or "").strip() not in ALLOWED_LICENSES:
                 return split, None, {"repository": full_name, "reason": "license_not_allowlisted"}
             try:
-                tree = fetch_repository_tree(client, full_name)
+                try:
+                    tree = fetch_repository_tree(client, full_name)
+                    tree_source = "GitHub REST Git Trees API"
+                except RuntimeError as exc:
+                    if "rate limit exhausted" not in str(exc).casefold():
+                        raise
+                    tree = fetch_repository_tree_git(full_name)
+                    tree_source = "Git blob-filtered shallow clone"
                 directories, paths = extract_structure(tree, max_files=max_files)
                 if not paths:
                     raise ValueError("no eligible paths in repository tree")
                 record = make_instruction(row, config, split, directories, paths)
+                record["metadata"]["tree_source"] = tree_source
                 return split, record, None
-            except RuntimeError as exc:
-                if "rate limit exhausted" in str(exc).casefold():
-                    raise
-                return split, None, {"repository": full_name, "reason": str(exc)[:300]}
             except Exception as exc:
                 return split, None, {"repository": full_name, "reason": str(exc)[:300]}
 
