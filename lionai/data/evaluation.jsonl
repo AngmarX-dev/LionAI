@@ -5,7 +5,7 @@
 {"prompt":"Create a Go HTTP backend service.","expected_profile":"go","required_paths":["cmd/server/main.go","internal/service","go.mod"]}
 {"prompt":"Create an Android Kotlin app using MVVM.","expected_profile":"mobile","required_paths":["app/src/main","build.gradle.kts"]}
 {"prompt":"Create a C++ application built with CMake.","expected_profile":"cpp","required_paths":["src/main.cpp","CMakeLists.txt"]}
-{"prompt":"Create a Python machine learning pipeline for image classification.","expected_profile":"data","required_paths":["src/models","data/raw","pyproject.toml"]}
+{"prompt":"Create a machine learning pipeline with PyTorch for image classification.","expected_profile":"data","required_paths":["src/models","data/raw","pyproject.toml"]}
 {"prompt":"Create a Vue TypeScript frontend application.","expected_profile":"typescript-web","required_paths":["src/main.ts","package.json"]}
 {"prompt":"Create a Spring Boot Java REST service.","expected_profile":"java","required_paths":["pom.xml","src/main/java"]}
 {"prompt":"Create a Laravel PHP web application.","expected_profile":"php","required_paths":["composer.json","routes/web.php"]}
