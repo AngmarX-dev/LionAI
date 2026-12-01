@@ -81,16 +81,20 @@ jobs:
             artifacts/gguf/lionai-scratch-f32.gguf \
             artifacts/gguf/lionai-scratch-q4_k_m.gguf Q4_K_M
           test -s artifacts/gguf/lionai-scratch-q4_k_m.gguf
-      - name: Load quantized model and run CPU inference with llama.cpp
+      - name: Load quantized model and verify generated CPU tokens with llama.cpp
         run: |
           set -o pipefail
           timeout 120s llama.cpp/build/bin/llama-cli \
             --model artifacts/gguf/lionai-scratch-q4_k_m.gguf \
-            --prompt "Create a small Python project structure." \
-            --n-predict 8 --threads 2 --no-display-prompt \
+            --prompt "Hi" --n-predict 8 --threads 2 \
+            --no-display-prompt --single-turn \
             2>&1 | tee artifacts/gguf/llama-cpp-runtime.log
           test -s artifacts/gguf/llama-cpp-runtime.log
-          grep -Eiq "model|prompt|token|load" artifacts/gguf/llama-cpp-runtime.log
+          if grep -Eiq "Error:|failed to|unable to" artifacts/gguf/llama-cpp-runtime.log; then
+            echo "llama.cpp reported an inference error" >&2
+            exit 1
+          fi
+          grep -Eiq "eval time =.* / [1-9][0-9]* runs" artifacts/gguf/llama-cpp-runtime.log
       - name: Record quantized model sizes
         run: |
           python - <<'PY'
@@ -101,7 +105,7 @@ jobs:
               "f32_bytes": f32.stat().st_size,
               "q4_k_m_bytes": q4.stat().st_size,
               "size_ratio": round(q4.stat().st_size / f32.stat().st_size, 4),
-              "runtime_test": "passed"
+              "runtime_test": "passed (generated tokens verified)"
           })
           PY
       - uses: actions/upload-artifact@v4
