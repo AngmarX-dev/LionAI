@@ -38,9 +38,11 @@ Check server connectivity and available model IDs:
 lionai --check
 ```
 
-## Recommended starter model
+## Recommended model under 200 MB
 
-Begin by evaluating a compact instruct GGUF (roughly 0.5B–1.5B parameters, Q4_K_M) for low memory use. Download it from its publisher and load it in LM Studio or llama.cpp. Quality and speed depend on quantization, context size, CPU, and prompt complexity; small models may need concise briefs for large monorepos.
+The strict-size baseline is `HuggingFaceTB/SmolLM2-135M-Instruct` in GGUF `Q4_K_M` (about 105 MB). See [the dataset and model budget](docs/DATASET_AND_MODEL_BUDGET.md) for the selection rationale and download references. This is a very small model, so quality is limited; LionAI supplements it with a curated few-shot structure catalog, technology profiles, schema validation and a deterministic fallback. Runtime memory is higher than the GGUF file size.
+
+The bundled `lionai/data/catalog.jsonl` contains small, reviewed project-structure examples. LionAI retrieves up to two examples by deterministic token overlap and uses them as prompt context. JSONL is deliberately used instead of SQLite at this scale: it is portable, diff-friendly and dependency-free.
 
 ## Quick start (Windows)
 

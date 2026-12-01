@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 
 from .config import settings
+from .catalog import format_examples, retrieve_examples
 from .llm import LocalModel
 from .profiles import detect_profile
 from .schema import ProjectPlan
@@ -63,6 +64,9 @@ class ProjectPlanner:
             raise ValueError("Describe the project first.")
         profile = detect_profile(prompt)
         system = SYSTEM.format(max_files=settings.max_files, profile=profile.label)
+        examples = retrieve_examples(prompt, limit=2)
+        if examples:
+            system += "\n\nRelevant repository examples (patterns only; adapt to the user's request):\n" + format_examples(examples)
         try:
             raw = self.model.complete_json(system, prompt)
             return ProjectPlan.model_validate(raw).normalized(settings.max_files)
