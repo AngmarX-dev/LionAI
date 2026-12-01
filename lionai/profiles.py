@@ -13,6 +13,20 @@ class ProjectProfile:
 
 
 PROFILES = (
+    ProjectProfile("game", "Game development project", ("unity", "unreal", "godot", "game engine", "game project", "بازی سازی", "بازی‌سازی"),
+                   ("Assets/Scripts/Core/GameManager.cs", "Assets/Scripts/Player/PlayerController.cs",
+                    "Assets/Scenes/.gitkeep", "Assets/Prefabs/.gitkeep", "Assets/Tests/EditMode/.gitkeep",
+                    "Packages/manifest.json", "ProjectSettings/ProjectVersion.txt", "README.md", ".gitignore")),
+    ProjectProfile("embedded", "Embedded firmware project", ("embedded", "firmware", "esp32", "arduino", "stm32", "microcontroller"),
+                   ("src/main.c", "src/hal/gpio.c", "src/drivers/.gitkeep", "include/hal/gpio.h",
+                    "tests/test_firmware.c", "CMakeLists.txt", "platformio.ini", "README.md", ".gitignore")),
+    ProjectProfile("infrastructure", "Infrastructure and DevOps project", ("terraform", "kubernetes", "docker compose", "devops", "infrastructure as code", "helm chart"),
+                   ("terraform/main.tf", "terraform/variables.tf", "terraform/outputs.tf",
+                    "kubernetes/deployment.yaml", "kubernetes/service.yaml", "helm/Chart.yaml",
+                    "environments/dev.tfvars.example", "README.md", ".gitignore")),
+    ProjectProfile("desktop", "Desktop application", ("desktop app", "desktop application", "electron", "tauri", "qt widgets", "wpf", "winui"),
+                   ("src/main", "src/core/.gitkeep", "src/ui/.gitkeep", "src/services/.gitkeep",
+                    "tests/.gitkeep", "README.md", ".gitignore")),
     ProjectProfile("python", "Python application", ("python", "flask", "fastapi", "django", "پایتون", "جنگو"),
                    ("src/__init__.py", "src/main.py", "tests/conftest.py", "tests/test_main.py",
                     "pyproject.toml", "requirements.txt", "README.md", ".env.example", ".gitignore")),
@@ -54,7 +68,7 @@ PROFILES = (
 
 def detect_profile(prompt: str) -> ProjectProfile:
     text = f" {prompt.casefold()} "
-    # More specific profiles must win over broad language matches.
+    # Specific product domains precede broad language/runtime matches.
     for profile in PROFILES:
         if profile.key == "generic":
             continue
