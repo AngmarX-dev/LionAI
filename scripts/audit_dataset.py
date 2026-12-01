@@ -11,7 +11,7 @@ from typing import Any, Iterable
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "lionai" / "data" / "scratch"
-TOKEN_RE = re.compile(r"[^\\W_]+", re.UNICODE)
+TOKEN_RE = re.compile(r"[^\W_]+", re.UNICODE)
 
 
 def normalize_text(value: str) -> str:
