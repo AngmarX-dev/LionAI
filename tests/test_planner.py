@@ -16,13 +16,34 @@ def test_detects_go_profile():
 
 
 def test_detects_cpp_profile():
-    assert detect_profile("Build a C++ desktop application with CMake").key == "cpp"
+    assert detect_profile("Build a C++ desktop application with CMake").key == "desktop"
+
+
+def test_detects_specific_domains_before_language_profiles():
+    assert detect_profile("Create a Unity game in C#").key == "game"
+    assert detect_profile("Build an ESP32 firmware project in C").key == "embedded"
+    assert detect_profile("Create Terraform and Kubernetes infrastructure").key == "infrastructure"
+    assert detect_profile("Build a Qt desktop application in C++").key == "desktop"
 
 
 def test_fallback_is_domain_aware():
     plan = fallback_plan("Create a Rust CLI tool")
     assert plan.project_name.endswith("-rust")
     assert "Cargo.toml" in [entry.path for entry in plan.files]
+
+
+def test_fallback_supports_game_projects():
+    plan = fallback_plan("Create a Godot game project")
+    paths = [entry.path for entry in plan.files]
+    assert plan.project_name.endswith("-game")
+    assert "Assets/Scripts/Core/GameManager.cs" in paths
+
+
+def test_fallback_supports_embedded_projects():
+    plan = fallback_plan("Create ESP32 firmware")
+    paths = [entry.path for entry in plan.files]
+    assert plan.project_name.endswith("-embedded")
+    assert "platformio.ini" in paths
 
 
 def test_planner_uses_fallback_when_model_is_unavailable():
