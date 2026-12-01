@@ -118,7 +118,8 @@ def make_instruction(row: dict[str, Any], config: str, split: str,
             "dataset_split": split,
             "tree_source": "GitHub REST Git Trees API",
             "tree_paths_only": True,
-            "source_code_downloaded": False,\n        "tree_retrieval_fallback": "git clone --filter=blob:none --no-checkout",
+            "source_code_downloaded": False,
+            "tree_retrieval_fallback": "git clone --filter=blob:none --no-checkout",
         },
     }
 
