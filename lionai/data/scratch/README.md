@@ -3,6 +3,7 @@
 Original synthetic material authored specifically for the LionAI from-scratch experiment.
 
 ## Batches
+
 - Batch 001: 16 instruction records and 16 pretraining passages.
 - Batch 002: 24 instruction records and 24 pretraining passages.
 - Batch 003: 22 instruction records and 36 pretraining passages.
@@ -17,10 +18,22 @@ Original synthetic material authored specifically for the LionAI from-scratch ex
 - Batch 012: 24 bilingual project-structure instruction examples (12 Persian and 12 English), covering ambiguous and conflicting requirements, technology selection, architecture constraints, and folder-only/file-only requests.
 
 ## Record formats
-Pretraining records contain stable ids, domain, language, text, provenance, batch, and review status. Instruction records use task=project_structure_generation with natural-language input and an expected output containing a project name, summary, directories, and files. Generated paths are examples only and must never be executed during validation.
+
+Pretraining records contain stable ids, domain, text, provenance, and (in newer batches) language,
+batch, and review status. Instruction records use task=project_structure_generation with natural-language
+input and an expected output containing a project name, summary, directories, and files. Generated
+paths are examples only and must never be executed during validation.
 
 ## Provenance and quality
-All material is synthetic and authored for LionAI. It is not extracted from ChatGPT internals, private datasets, or model weights. Synthetic technical claims and structures require independent review. Deduplicate normalized and near-duplicate text across batches, preserve held-out evaluation data, and split by topic/source before training. Do not include credentials, personal data, or operational secrets.
+
+All material is synthetic and authored for LionAI. It is not extracted from ChatGPT internals, private
+datasets, or model weights. Synthetic technical claims and structures require independent review.
+Run `python scripts/audit_dataset.py` from the repository root for structural validation, ID checks,
+and conservative lexical duplicate screening. The audit is read-only and does not modify the corpus.
 
 ## Limitations
-This is a seed corpus, not enough to train a capable general-purpose model from random initialization. Small runs validate ingestion and training code, not broad language competence. Adding data does not train weights or create a GGUF artifact. GGUF release requires a trained checkpoint, compatible architecture conversion, tokenizer metadata, and a successful runtime smoke test with llama.cpp or LM Studio.
+
+This is a seed corpus, not enough to train a capable general-purpose model from random initialization.
+Small runs validate ingestion and training code, not broad language competence. Adding data does not
+train weights or create a GGUF artifact. GGUF release requires a trained checkpoint, compatible
+architecture conversion, tokenizer metadata, and a successful runtime smoke test with llama.cpp or LM Studio.
