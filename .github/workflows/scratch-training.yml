@@ -45,7 +45,7 @@ jobs:
         run: python -m lionai.data_split
       - name: Train tokenizer on train split
         run: python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
-      - name: Train tiny Llama-compatible decoder from random initialization
+      - name: Train LionAI Medium (about 50.9M parameters) from random initialization
         run: |
           python scripts/train_scratch.py \
             --tokenizer artifacts/tokenizer/lionai-unigram-1024.model \
@@ -66,10 +66,11 @@ jobs:
           model = Path("artifacts/gguf/lionai-scratch-f32.gguf")
           reader = gguf.GGUFReader(str(model))
           assert report["initialized_from"] == "random"
+          assert 50_000_000 <= report["parameters"] <= 52_000_000, report["parameters"]
           assert report["holdout_used"] is False
           assert len(reader.tensors) == 3 + 9 * report["config"]["n_layers"]
           assert model.stat().st_size > 1024
-          print({"gguf_bytes": model.stat().st_size, "tensor_count": len(reader.tensors)})
+          print({"parameters": report["parameters"], "gguf_bytes": model.stat().st_size, "tensor_count": len(reader.tensors)})
           PY
       - name: Build llama.cpp CPU tools
         run: |

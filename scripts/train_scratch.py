@@ -24,13 +24,14 @@ def main() -> int:
     parser.add_argument("--heads", type=int, default=4)
     parser.add_argument("--layers", type=int, default=4)
     parser.add_argument("--threads", type=int, default=4)
+    parser.add_argument("--max-steps", type=int, default=None, help="Optional optimizer-step cap for bounded CPU runs")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     report = train_scratch_model(
         args.tokenizer, args.manifest, args.data_dir, args.output_dir,
         epochs=args.epochs, batch_size=args.batch_size, learning_rate=args.learning_rate,
         context_size=args.context_size, d_model=args.d_model, n_heads=args.heads,
-        n_layers=args.layers, num_threads=args.threads, seed=args.seed,
+        n_layers=args.layers, num_threads=args.threads, seed=args.seed, max_steps=args.max_steps,
     )
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0

@@ -90,6 +90,7 @@ def train_scratch_model(
     n_layers: int = 4,
     seed: int = 42,
     num_threads: int = 4,
+    max_steps: int | None = None,
 ) -> dict[str, Any]:
     require_torch()
     try:
@@ -101,6 +102,8 @@ def train_scratch_model(
 
     if epochs < 1 or batch_size < 1 or learning_rate <= 0 or num_threads < 1:
         raise ValueError("epochs, batch_size, threads and learning_rate must be positive")
+    if max_steps is not None and max_steps < 1:
+        raise ValueError("max_steps must be positive when provided")
     if not tokenizer_model.is_file():
         raise FileNotFoundError(f"tokenizer model not found: {tokenizer_model}")
 
@@ -132,6 +135,7 @@ def train_scratch_model(
     optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate, weight_decay=0.01)
     output_dir.mkdir(parents=True, exist_ok=True)
     history: list[dict[str, float | int]] = []
+    global_step = 0
     for epoch in range(1, epochs + 1):
         model.train()
         total_loss = 0.0
@@ -144,11 +148,16 @@ def train_scratch_model(
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             optimizer.step()
+            global_step += 1
             total_loss += float(loss.item())
             batches += 1
+            if max_steps is not None and global_step >= max_steps:
+                break
         train_loss = total_loss / max(1, batches)
         validation_loss = evaluate_loss(model, validation_loader, device)
-        history.append({"epoch": epoch, "train_loss": train_loss, "validation_loss": validation_loss})
+        history.append({"epoch": epoch, "train_loss": train_loss, "validation_loss": validation_loss, "steps": global_step})
+        if max_steps is not None and global_step >= max_steps:
+            break
         checkpoint = {
             "format_version": 1,
             "model_type": "lionai_decoder_scratch",
@@ -172,7 +181,9 @@ def train_scratch_model(
         "device": "cpu",
         "config": config.to_dict(),
         "parameters": count_parameters(model),
-        "epochs": epochs,
+        "epochs": len(history),
+        "max_steps": max_steps,
+        "optimizer_steps": global_step,
         "batch_size": batch_size,
         "learning_rate": learning_rate,
         "seed": seed,

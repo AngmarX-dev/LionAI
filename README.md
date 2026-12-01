@@ -28,9 +28,13 @@ not a vector database or semantic embedding model.
 
 ## Experimental from-scratch model
 
-LionAI includes a small Llama-compatible decoder initialized from random weights and trained
+LionAI includes a Llama-compatible decoder initialized from random weights and trained
 on original synthetic examples plus real project-template metadata/tree paths from JetBrains
-Research. This remains an engineering experiment, not a capable general-purpose assistant.
+Research. The Medium preset uses 512 hidden dimensions, 8 attention heads and 12 decoder
+layers (about 50.9 million parameters at a 1,024-token vocabulary), exported as unquantized
+F32 GGUF (~203 MB of raw weights). CI bounds the CPU training smoke run to 32 optimizer steps;
+this validates the larger architecture/export/runtime path, not convergence or general language
+quality. This remains an engineering experiment, not a capable general-purpose assistant.
 
 - JETBRAINS_DATASET.md: dataset ingestion, provenance and license policy
 - DATASET_QUALITY.md: dataset quality and evaluation boundaries
@@ -55,7 +59,7 @@ requests. The importer downloads metadata and paths only, never source-code cont
     python scripts/import_jetbrains_dataset.py
     python -m lionai.data_split
     python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
-    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --threads 4
+    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --d-model 512 --heads 8 --layers 12 --context-size 128 --batch-size 2 --threads 4
     python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
 
 CI builds llama.cpp and performs a short CPU inference smoke test directly against the
