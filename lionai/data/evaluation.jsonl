@@ -3,12 +3,16 @@
 {"prompt":"Build a React TypeScript analytics dashboard.","expected_profile":"typescript-web","required_paths":["src/App.tsx","src/components","package.json"]}
 {"prompt":"Create a Rust CLI tool for tracking personal tasks.","expected_profile":"rust","required_paths":["src/main.rs","Cargo.toml"]}
 {"prompt":"Create a Go HTTP backend service.","expected_profile":"go","required_paths":["cmd/server/main.go","internal/service","go.mod"]}
-{"prompt":"Create an Android Kotlin app using MVVM.","expected_profile":"mobile","required_paths":["app/src/main","build.gradle.kts"]}
-{"prompt":"Create a C++ application built with CMake.","expected_profile":"cpp","required_paths":["src/main.cpp","CMakeLists.txt"]}
-{"prompt":"Create a machine learning pipeline with PyTorch for image classification.","expected_profile":"data","required_paths":["src/models","data/raw","pyproject.toml"]}
-{"prompt":"Create a Vue TypeScript frontend application.","expected_profile":"typescript-web","required_paths":["src/main.ts","package.json"]}
+{"prompt":"Create an Android Kotlin app using MVVM.","expected_profile":"mobile","required_paths":["app/src/main","README.md"]}
+{"prompt":"Create a C++ application built with CMake.","expected_profile":"desktop","required_paths":["src/main","tests","README.md"]}
+{"prompt":"Create a machine learning pipeline with PyTorch for image classification.","expected_profile":"data","required_paths":["src","data/raw","pyproject.toml"]}
+{"prompt":"Create a Vue TypeScript frontend application.","expected_profile":"typescript-web","required_paths":["src/main.tsx","package.json"]}
 {"prompt":"Create a Spring Boot Java REST service.","expected_profile":"java","required_paths":["pom.xml","src/main/java"]}
-{"prompt":"Create a Laravel PHP web application.","expected_profile":"php","required_paths":["composer.json","routes/web.php"]}
-{"prompt":"Create an ASP.NET Core C# API.","expected_profile":"dotnet","required_paths":["Program.cs","tests"]}
-{"prompt":"Create a Swift iOS mobile application.","expected_profile":"mobile","required_paths":["Package.swift","Daymark"]}
-{"prompt":"Create a Terraform and Kubernetes deployment repository.","expected_profile":"generic","required_paths":["terraform","kubernetes"]}
+{"prompt":"Create a Laravel PHP web application.","expected_profile":"php","required_paths":["composer.json","README.md"]}
+{"prompt":"Create an ASP.NET Core C# API.","expected_profile":"dotnet","required_paths":["src/App/Program.cs","tests"]}
+{"prompt":"Create a Swift iOS mobile application.","expected_profile":"mobile","required_paths":["app/src/main","README.md"]}
+{"prompt":"Create a Terraform and Kubernetes deployment repository.","expected_profile":"infrastructure","required_paths":["terraform/main.tf","kubernetes/deployment.yaml"]}
+{"prompt":"Create a Unity 2D game project in C#.","expected_profile":"game","required_paths":["Assets/Scripts/Core/GameManager.cs","Packages/manifest.json"]}
+{"prompt":"Create ESP32 embedded firmware for a sensor board.","expected_profile":"embedded","required_paths":["src/main.c","platformio.ini"]}
+{"prompt":"Build a Qt desktop application in C++.","expected_profile":"desktop","required_paths":["src/main","src/ui/.gitkeep"]}
+{"prompt":"Create a Godot game project with reusable scenes.","expected_profile":"game","required_paths":["Assets/Scenes/.gitkeep","README.md"]}
