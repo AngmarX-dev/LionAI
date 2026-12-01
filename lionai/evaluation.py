@@ -82,6 +82,7 @@ def evaluate_fallback(cases: list[dict[str, Any]]) -> dict[str, Any]:
     metrics = [item["metrics"] for item in results]
     return {
         "evaluation": "held-out deterministic fallback",
+        "scope_note": "Scores the deterministic profile-and-retrieval fallback only; it does not measure neural GGUF generation quality.",
         "case_count": len(results),
         "profile_accuracy": mean(item["profile_match"] for item in metrics) if metrics else 0.0,
         "mean_required_path_recall": mean(item["required_path_recall"] for item in metrics) if metrics else 0.0,
