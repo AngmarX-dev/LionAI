@@ -71,8 +71,11 @@ def test_sentencepiece_vocab_retries_when_alphabet_is_too_large():
             cls.calls.append(kwargs["vocab_size"])
             if kwargs["vocab_size"] < 731:
                 raise RuntimeError("Vocabulary size is smaller than required_chars. 512 vs 731")
+    class FakeSentencePiece:
+        SentencePieceTrainer = FakeTrainer
+
     requested, effective = _train_sentencepiece_with_vocab_fallback(
-        FakeTrainer, {"vocab_size": 512}
+        FakeSentencePiece, {"vocab_size": 512}
     )
     assert requested == 512
     assert effective >= 795
