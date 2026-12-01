@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import json
-import math
 import random
 from pathlib import Path
 from typing import Any
@@ -25,39 +24,103 @@ def seed_everything(seed: int) -> None:
         torch.cuda.manual_seed_all(seed)
 
 
-def encode_rows(rows: list[dict[str, str]], processor: Any) -> list[int]:
-    tokens: list[int] = []
+def encode_rows(rows: list[dict[str, str]], processor: Any) -> list[tuple[list[int], int]]:
+    """Encode each record independently and return (tokens, first_supervised_token).
+
+    Instruction examples supervise only the assistant response. Pretraining text
+    supervises every next-token position. Keeping records separate prevents a
+    training window from silently joining the end of one example to the next.
+    """
+    sequences: list[tuple[list[int], int]] = []
+    assistant_id = processor.piece_to_id("<|assistant|>")
     for row in rows:
-        encoded = processor.encode(row["text"], out_type=int)
-        if len(encoded) >= 2:
-            tokens.extend(encoded)
-            tokens.append(processor.eos_id())
-    return tokens
+        text = row["text"]
+        encoded = processor.encode(text, out_type=int)
+        if len(encoded) < 2:
+            continue
+        encoded.append(processor.eos_id())
+        loss_start = 1
+        if row.get("kind") == "instruction":
+            try:
+                marker_index = encoded.index(assistant_id)
+            except ValueError as exc:
+                raise ValueError(
+                    f"instruction record {row.get('id', '<unknown>')} is missing <|assistant|>"
+                ) from exc
+            loss_start = marker_index + 1
+            if loss_start >= len(encoded):
+                raise ValueError(
+                    f"instruction record {row.get('id', '<unknown>')} has an empty assistant target"
+                )
+        sequences.append((encoded, loss_start))
+    return sequences
 
 
 if Dataset is not None:
     class TokenWindowDataset(Dataset):
-        """Non-overlapping next-token windows; no cross-split mixing."""
+        """Fixed-size next-token windows that never cross record boundaries."""
 
-        def __init__(self, token_ids: list[int], context_size: int):
+        def __init__(
+            self,
+            sequences: list[tuple[list[int], int]],
+            context_size: int,
+            pad_id: int = 0,
+        ):
             if context_size < 2:
                 raise ValueError("context_size must be at least 2")
             self.context_size = context_size
-            self.token_ids = torch.tensor(token_ids, dtype=torch.long)
-            self.window = context_size + 1
-            self.count = max(0, (len(self.token_ids) - 1) // self.window)
+            self.pad_id = pad_id
+            self.examples: list[tuple[list[int], list[int], list[bool]]] = []
+            for token_ids, loss_start in sequences:
+                if len(token_ids) < 2:
+                    continue
+                if not 1 <= loss_start < len(token_ids):
+                    raise ValueError("loss_start must identify a target token")
+                # A stride equal to context_size covers each next-token target once.
+                for start in range(0, len(token_ids) - 1, context_size):
+                    source = token_ids[start:start + context_size + 1]
+                    if len(source) < 2:
+                        continue
+                    inputs = source[:-1]
+                    targets = source[1:]
+                    mask = [
+                        (start + offset + 1) >= loss_start
+                        for offset in range(len(targets))
+                    ]
+                    if not any(mask):
+                        continue
+                    valid = len(inputs)
+                    inputs = inputs + [pad_id] * (context_size - valid)
+                    targets = targets + [pad_id] * (context_size - len(targets))
+                    mask = mask + [False] * (context_size - len(mask))
+                    self.examples.append((inputs, targets, mask))
 
         def __len__(self) -> int:
-            return self.count
+            return len(self.examples)
 
         def __getitem__(self, index: int):
-            start = index * self.window
-            chunk = self.token_ids[start:start + self.window]
-            return chunk[:-1], chunk[1:]
+            inputs, targets, mask = self.examples[index]
+            return (
+                torch.tensor(inputs, dtype=torch.long),
+                torch.tensor(targets, dtype=torch.long),
+                torch.tensor(mask, dtype=torch.bool),
+            )
 else:
     class TokenWindowDataset:  # pragma: no cover
         def __init__(self, *args, **kwargs):
             require_torch()
+
+
+def masked_cross_entropy(logits: Any, targets: Any, loss_mask: Any) -> Any:
+    """Mean next-token loss over supervised positions only."""
+    require_torch()
+    losses = torch.nn.functional.cross_entropy(
+        logits.reshape(-1, logits.size(-1)),
+        targets.reshape(-1),
+        reduction="none",
+    )
+    weights = loss_mask.reshape(-1).to(dtype=losses.dtype)
+    return (losses * weights).sum() / weights.sum().clamp_min(1.0)
 
 
 def evaluate_loss(model: Any, loader: Any, device: Any) -> float:
@@ -66,10 +129,14 @@ def evaluate_loss(model: Any, loader: Any, device: Any) -> float:
     total_loss = 0.0
     batches = 0
     with torch.no_grad():
-        for inputs, targets in loader:
-            inputs, targets = inputs.to(device), targets.to(device)
+        for inputs, targets, loss_mask in loader:
+            inputs = inputs.to(device)
+            targets = targets.to(device)
+            loss_mask = loss_mask.to(device)
+            if not bool(loss_mask.any()):
+                continue
             logits = model(inputs)
-            loss = torch.nn.functional.cross_entropy(logits.reshape(-1, logits.size(-1)), targets.reshape(-1))
+            loss = masked_cross_entropy(logits, targets, loss_mask)
             total_loss += float(loss.item())
             batches += 1
     return total_loss / max(1, batches)
@@ -113,14 +180,14 @@ def train_scratch_model(
     processor = spm.SentencePieceProcessor(model_file=str(tokenizer_model))
     train_rows = load_split_texts(manifest_path, data_dir, "train")
     validation_rows = load_split_texts(manifest_path, data_dir, "validation")
-    train_tokens = encode_rows(train_rows, processor)
-    validation_tokens = encode_rows(validation_rows, processor)
-    train_data = TokenWindowDataset(train_tokens, context_size)
-    validation_data = TokenWindowDataset(validation_tokens, context_size)
+    train_sequences = encode_rows(train_rows, processor)
+    validation_sequences = encode_rows(validation_rows, processor)
+    train_data = TokenWindowDataset(train_sequences, context_size, processor.pad_id())
+    validation_data = TokenWindowDataset(validation_sequences, context_size, processor.pad_id())
     if len(train_data) == 0:
-        raise ValueError("not enough training tokens for one context window")
+        raise ValueError("not enough supervised training tokens for one context window")
     if len(validation_data) == 0:
-        raise ValueError("not enough validation tokens for one context window")
+        raise ValueError("not enough supervised validation tokens for one context window")
 
     train_loader = DataLoader(train_data, batch_size=batch_size, shuffle=True, num_workers=0)
     validation_loader = DataLoader(validation_data, batch_size=batch_size, shuffle=False, num_workers=0)
@@ -136,15 +203,19 @@ def train_scratch_model(
     output_dir.mkdir(parents=True, exist_ok=True)
     history: list[dict[str, float | int]] = []
     global_step = 0
+    supervised_train_tokens = sum(sum(mask) for _, _, mask in train_data.examples)
+    supervised_validation_tokens = sum(sum(mask) for _, _, mask in validation_data.examples)
     for epoch in range(1, epochs + 1):
         model.train()
         total_loss = 0.0
         batches = 0
-        for inputs, targets in train_loader:
-            inputs, targets = inputs.to(device), targets.to(device)
+        for inputs, targets, loss_mask in train_loader:
+            inputs = inputs.to(device)
+            targets = targets.to(device)
+            loss_mask = loss_mask.to(device)
             optimizer.zero_grad(set_to_none=True)
             logits = model(inputs)
-            loss = torch.nn.functional.cross_entropy(logits.reshape(-1, logits.size(-1)), targets.reshape(-1))
+            loss = masked_cross_entropy(logits, targets, loss_mask)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             optimizer.step()
@@ -157,7 +228,7 @@ def train_scratch_model(
         validation_loss = evaluate_loss(model, validation_loader, device)
         history.append({"epoch": epoch, "train_loss": train_loss, "validation_loss": validation_loss, "steps": global_step})
         checkpoint = {
-            "format_version": 1,
+            "format_version": 2,
             "model_type": "lionai_decoder_scratch",
             "config": config.to_dict(),
             "model_state_dict": model.state_dict(),
@@ -167,15 +238,17 @@ def train_scratch_model(
             "tokenizer_model": tokenizer_model.name,
             "training_records": len(train_rows),
             "validation_records": len(validation_rows),
-            "training_tokens": len(train_tokens),
-            "validation_tokens": len(validation_tokens),
+            "training_tokens": sum(len(ids) for ids, _ in train_sequences),
+            "validation_tokens": sum(len(ids) for ids, _ in validation_sequences),
+            "supervised_training_tokens": supervised_train_tokens,
+            "supervised_validation_tokens": supervised_validation_tokens,
         }
         torch.save(checkpoint, output_dir / "checkpoint-last.pt")
         if max_steps is not None and global_step >= max_steps:
             break
 
     report = {
-        "format_version": 1,
+        "format_version": 2,
         "model_type": "lionai_decoder_scratch",
         "initialized_from": "random",
         "device": "cpu",
@@ -189,14 +262,18 @@ def train_scratch_model(
         "seed": seed,
         "train_records": len(train_rows),
         "validation_records": len(validation_rows),
-        "train_tokens": len(train_tokens),
-        "validation_tokens": len(validation_tokens),
+        "train_tokens": sum(len(ids) for ids, _ in train_sequences),
+        "validation_tokens": sum(len(ids) for ids, _ in validation_sequences),
+        "supervised_train_tokens": supervised_train_tokens,
+        "supervised_validation_tokens": supervised_validation_tokens,
         "windows": {"train": len(train_data), "validation": len(validation_data)},
         "history": history,
         "checkpoint": "checkpoint-last.pt",
         "holdout_used": False,
         "independent_evaluation_used": False,
-        "warning": "Experimental smoke-scale training on a small synthetic corpus; not a capable general-purpose assistant.",
+        "training_objective": "assistant-response-only for instruction records; all next tokens for pretraining records",
+        "record_boundaries_preserved": True,
+        "warning": "Experimental scratch training; capability must be established by independent held-out evaluation.",
     }
     (output_dir / "training_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return report
