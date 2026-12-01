@@ -69,3 +69,17 @@ def test_git_tree_fallback_path_parser_uses_nul_delimiters(monkeypatch, tmp_path
     assert [entry["path"] for entry in tree] == ["src/main.py", "README.md"]
     assert "--filter=blob:none" in calls[0]
     assert "--no-checkout" in calls[0]
+
+
+def test_same_repository_splits_get_distinct_ids_but_same_group():
+    row = {
+        "full_name": "sample/shared-template",
+        "name": "Shared Template",
+        "description": "A reusable project template.",
+        "license": "MIT License",
+        "topics": ["template"],
+    }
+    train = make_instruction(row, "py", "train", ["src"], ["src/main.py"])
+    dev = make_instruction(row, "py", "dev", ["src"], ["src/main.py"])
+    assert train["id"] != dev["id"]
+    assert train["source_group"] == dev["source_group"]

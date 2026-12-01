@@ -97,7 +97,7 @@ def make_instruction(row: dict[str, Any], config: str, split: str,
         prompt += " Project topics: " + ", ".join(topics[:12]) + "."
     prompt += " Propose a clear project name and organize a realistic directory and file tree."
     return {
-        "id": f"jetbrains-{config}-{safe_repo_name(full_name)}",
+        "id": f"jetbrains-{config}-{split}-{safe_repo_name(full_name)}",
         "task": "project_structure_generation",
         "language": "en",
         "domain": f"jetbrains-{config}",
