@@ -49,8 +49,8 @@ jobs:
         run: |
           python scripts/train_scratch.py \
             --tokenizer artifacts/tokenizer/lionai-unigram-1024.model \
-            --epochs 1 --batch-size 4 --context-size 256 \
-            --d-model 64 --heads 4 --layers 2 --threads 2
+            --epochs 1 --batch-size 2 --context-size 128 \\
+            --d-model 512 --heads 8 --layers 12 --threads 2 --max-steps 32
       - name: Export F32 GGUF
         run: |
           python scripts/export_gguf.py \
