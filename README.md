@@ -43,7 +43,7 @@ requests. The importer downloads metadata and paths only, never source-code cont
     python -m lionai.data_split
     python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
     python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --threads 4
-    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-512.model
+    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
 
 CI builds llama.cpp and performs a short CPU inference smoke test directly against the
 original F32 GGUF; no quantization step is used. This validates runtime loading for that

@@ -55,7 +55,7 @@ jobs:
         run: |
           python scripts/export_gguf.py \
             --checkpoint artifacts/scratch-model/checkpoint-last.pt \
-            --tokenizer artifacts/tokenizer/lionai-unigram-512.model
+            --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
       - name: Validate GGUF structure
         run: |
           python - <<'PY'
@@ -130,7 +130,7 @@ jobs:
             artifacts/gguf/llama-cpp-runtime.log
             artifacts/gguf/runtime_report.json
             artifacts/scratch-model/training_report.json
-            artifacts/tokenizer/lionai-unigram-512.model
+            artifacts/tokenizer/lionai-unigram-1024.model
             lionai/data/scratch/jetbrains_import_report.json
           if-no-files-found: error
           retention-days: 14
