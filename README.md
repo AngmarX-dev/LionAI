@@ -13,6 +13,19 @@ Rust, C/C++, Go, Java, PHP, .NET, mobile, game, data/ML, static sites and mixed 
 - Safe scaffold mode creates directories and empty files only; generated code is never executed.
 - A deterministic technology-aware fallback is available when the model server is offline.
 
+## Retrieval-assisted planning
+
+Before asking the model, LionAI retrieves a small number of curated examples from its local
+JSONL catalog. Retrieval is restricted to the detected technology profile so, for example,
+a Flask request is not prompted with a Unity or Rust repository. Examples are guidance, not
+templates copied blindly: the model is instructed to adapt them to the request.
+
+If the model endpoint is unavailable or returns invalid output, the offline fallback combines
+the detected profile's baseline files with the closest same-profile catalog example. This
+provides a more useful starter tree than a generic folder list while keeping execution fully
+local and deterministic. Retrieval currently uses lightweight lexical token overlap; it is
+not a vector database or semantic embedding model.
+
 ## Experimental from-scratch model
 
 LionAI includes a small Llama-compatible decoder initialized from random weights and trained
