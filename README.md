@@ -10,13 +10,13 @@
 - Safe scaffold mode creates directories and empty files only; generated code is never executed.
 - A deterministic technology-aware fallback is available when the model server is offline.
 
-## Experimental from-scratch training
+## Experimental from-scratch model
 
-LionAI now includes an optional, small decoder-only Transformer initialized from random weights.
-It is an engineering experiment, not a pretrained assistant. See
-[Scratch Transformer Training](docs/SCRATCH_TRAINING.md). The corpus is synthetic and currently
-too small to support claims of useful general language competence. This training path does not
-yet export GGUF.
+LionAI includes a small Llama-compatible decoder initialized from random weights and trained
+on its own synthetic seed corpus. It uses RoPE, RMSNorm, SwiGLU and causal attention. This is
+an engineering experiment, not a capable general-purpose assistant. Training and export guides:
+- [Scratch training](docs/SCRATCH_TRAINING.md)
+- [GGUF export](docs/GGUF_EXPORT.md)
 
 ## Quick start (Windows)
 
@@ -28,17 +28,19 @@ pip install -e ".[dev]"
 Copy-Item .env.example .env
 ```
 
-## Training experiment
+## Train and export
 
 ```powershell
-pip install -e ".[training]"
+pip install -e ".[training,export]"
 python -m lionai.data_split
-python scripts/train_tokenizer.py --vocab-sizes 8000 --model-types unigram
-python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-8000.model --epochs 3 --threads 4
+python scripts/train_tokenizer.py --vocab-sizes 512 --model-types unigram
+python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-512.model --epochs 1 --threads 4
+python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-512.model
 ```
 
-This creates a checkpoint and training report locally under `artifacts/scratch-model/`.
-The independent evaluation set and holdout split are excluded from training.
+The exported F32 GGUF is a compatibility prototype; quantization and actual llama.cpp/LM Studio
+inference validation are subsequent steps. Never interpret a successful conversion as proof
+that this tiny model has useful language competence.
 
 ## Development
 

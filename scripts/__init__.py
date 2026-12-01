@@ -1,1 +1,1 @@
-"""LionAI maintenance and audit scripts."""
+"""Command-line helper scripts."""

@@ -14,7 +14,12 @@ def test_scratch_config_rejects_non_divisible_heads():
         ScratchConfig(vocab_size=512, d_model=63, n_heads=4).validate()
 
 
-def test_decoder_forward_and_parameter_count():
+def test_rope_requires_even_head_dimension():
+    with pytest.raises(ValueError, match="even"):
+        ScratchConfig(vocab_size=512, d_model=30, n_heads=3).validate()
+
+
+def test_llama_decoder_forward_and_parameter_count():
     torch = pytest.importorskip("torch")
     from lionai.scratch_model import LionDecoder, count_parameters
 
