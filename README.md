@@ -1,6 +1,6 @@
 # LionAI
 
-**LionAI Forge** is a CPU-first project-structure generator. Describe an application in natural language and LionAI asks a local GGUF model to design a project name and a complete, technology-agnostic directory/file tree. It can scaffold Python, Flask, FastAPI, Node.js, React, Rust, C/C++, static sites, and mixed repositories.
+**LionAI Forge** is a CPU-first project-structure generator. Describe an application in natural language and LionAI asks a local GGUF model to design a project name and a complete, technology-agnostic directory/file tree. It can scaffold Python, Flask, FastAPI, Node.js, React, Rust, C/C++, Go, Java, PHP, .NET, mobile, data/ML, static sites, and mixed repositories.
 
 ## Runtime design
 
@@ -8,7 +8,8 @@
 - GGUF weights are downloaded separately; no model binaries are committed.
 - CPU-first defaults: configurable thread count, low-temperature structured planning, bounded context/output.
 - Safe scaffold mode creates directories and empty files only. It never executes generated code.
-- A deterministic fallback planner is available when the model server is offline.
+- A deterministic, technology-aware fallback planner is available when the model server is offline.
+- `--dry-run` previews a proposed tree without touching the filesystem.
 
 > A GGUF file is a model container, not a universal architecture. For llama.cpp/LM Studio compatibility, use a GGUF exported for an architecture supported by the installed runtime. LionAI consumes compatible GGUF models through the runtime API rather than pretending an arbitrary custom neural architecture can be loaded.
 
@@ -32,6 +33,12 @@ Load a GGUF in LM Studio and start its local server (default: `http://127.0.0.1:
 lionai "Create a Flask e-commerce platform with authentication, admin dashboard, REST API, tests and Docker"
 ```
 
+Preview without creating files:
+
+```powershell
+lionai "Create a Rust desktop application" --dry-run
+```
+
 Or use llama.cpp:
 
 ```bash
@@ -44,11 +51,11 @@ Set `LIONAI_BASE_URL=http://127.0.0.1:8080/v1` and `LIONAI_MODEL=local-model`.
 
 ```bash
 lionai "Build a Rust desktop note-taking app" --output ./generated
-lionai "Build a React dashboard with a FastAPI backend" --output ./workspace --overwrite
+lionai "Build a React dashboard with a FastAPI backend" --output ./workspace --dry-run
 lionai --check
 ```
 
-The generated project root name is selected by the model (or deterministic fallback), normalized for filesystem safety, and created under the output directory. Existing targets are never overwritten unless `--overwrite` is supplied.
+The generated project root name is selected by the model (or deterministic fallback), normalized for filesystem safety, and created under the output directory. Existing targets are never overwritten unless `--overwrite` is supplied; merge mode preserves existing file contents.
 
 ## Configuration
 
