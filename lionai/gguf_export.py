@@ -6,6 +6,8 @@ from typing import Any
 
 
 def export_checkpoint(checkpoint_path: Path, tokenizer_path: Path, output_path: Path) -> dict[str, Any]:
+    if not checkpoint_path.is_file() or not tokenizer_path.is_file():
+        raise FileNotFoundError("checkpoint and SentencePiece tokenizer files must exist")
     try:
         import numpy as np
         import sentencepiece as spm
@@ -14,8 +16,6 @@ def export_checkpoint(checkpoint_path: Path, tokenizer_path: Path, output_path: 
     except ImportError as exc:
         raise RuntimeError("Install export dependencies with: pip install -e '.[export]'") from exc
 
-    if not checkpoint_path.is_file() or not tokenizer_path.is_file():
-        raise FileNotFoundError("checkpoint and SentencePiece tokenizer files must exist")
     checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
     if checkpoint.get("model_type") != "lionai_decoder_scratch":
         raise ValueError("unsupported checkpoint model_type")
@@ -50,9 +50,8 @@ def export_checkpoint(checkpoint_path: Path, tokenizer_path: Path, output_path: 
         tokens = [processor.id_to_piece(i) for i in range(processor.get_piece_size())]
         scores = [float(processor.get_score(i)) for i in range(processor.get_piece_size())]
         token_types = [int(gguf.TokenType.NORMAL)] * len(tokens)
-        for token_id in (processor.unk_id(),):
-            if token_id >= 0:
-                token_types[token_id] = int(gguf.TokenType.UNKNOWN)
+        if processor.unk_id() >= 0:
+            token_types[processor.unk_id()] = int(gguf.TokenType.UNKNOWN)
         for token_id in (processor.pad_id(), processor.bos_id(), processor.eos_id()):
             if token_id >= 0:
                 token_types[token_id] = int(gguf.TokenType.CONTROL)
