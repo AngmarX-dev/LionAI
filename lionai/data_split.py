@@ -1,0 +1,128 @@
+"""Deterministic, group-aware split manifest for LionAI scratch data."""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "data" / "scratch"
+DEFAULT_OUTPUT = ROOT / "data" / "scratch" / "split_manifest.json"
+
+
+def discover_files(data_dir: Path = DATA_DIR) -> list[Path]:
+    return sorted(
+        p for p in data_dir.glob("*.jsonl")
+        if p.name.startswith(("instruction_batch_", "pretraining_batch_"))
+    )
+
+
+def assign_split(group_key: str, train: float, validation: float) -> str:
+    value = int.from_bytes(hashlib.sha256(group_key.encode("utf-8")).digest()[:8], "big")
+    bucket = value / 2**64
+    if bucket < train:
+        return "train"
+    if bucket < train + validation:
+        return "validation"
+    return "holdout"
+
+
+def build_manifest(
+    files: list[Path] | None = None,
+    train: float = 0.8,
+    validation: float = 0.1,
+) -> dict[str, Any]:
+    if not 0 < train < 1 or not 0 < validation < 1 or train + validation >= 1:
+        raise ValueError("train and validation must be positive and sum to less than 1")
+    rows: list[dict[str, str]] = []
+    seen: set[str] = set()
+    errors: list[str] = []
+    for path in files if files is not None else discover_files():
+        kind = "instruction" if path.name.startswith("instruction_") else "pretraining"
+        for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip():
+                continue
+            try:
+                item = json.loads(line)
+            except json.JSONDecodeError as exc:
+                errors.append(f"{path}:{line_no}: invalid JSON ({exc.msg})")
+                continue
+            if not isinstance(item, dict):
+                errors.append(f"{path}:{line_no}: record must be an object")
+                continue
+            record_id = item.get("id")
+            domain = item.get("domain")
+            text_field = "input" if kind == "instruction" else "text"
+            if not isinstance(record_id, str) or not record_id:
+                errors.append(f"{path}:{line_no}: missing id")
+                continue
+            if record_id in seen:
+                errors.append(f"{path}:{line_no}: duplicate id {record_id}")
+                continue
+            if not isinstance(domain, str) or not domain:
+                errors.append(f"{path}:{line_no}: missing domain")
+                continue
+            if not isinstance(item.get(text_field), str) or not item[text_field].strip():
+                errors.append(f"{path}:{line_no}: missing {text_field}")
+                continue
+            seen.add(record_id)
+            language = item.get("language") or "unspecified"
+            # Keep task type and language isolated; all records sharing a domain
+            # within that group are assigned together to prevent topic leakage.
+            group = f"{kind}\0{language}\0{domain.casefold()}"
+            rows.append({
+                "id": record_id,
+                "kind": kind,
+                "language": language,
+                "domain": domain,
+                "group": hashlib.sha256(group.encode("utf-8")).hexdigest()[:16],
+                "source_file": path.name,
+                "split": assign_split(group, train, validation),
+            })
+    if errors:
+        raise ValueError("\n".join(errors))
+    counts = Counter(row["split"] for row in rows)
+    group_splits: dict[str, set[str]] = {}
+    for row in rows:
+        group_splits.setdefault(row["group"], set()).add(row["split"])
+    leakage = [group for group, splits in group_splits.items() if len(splits) > 1]
+    if leakage:
+        raise AssertionError(f"group leakage detected: {leakage[:5]}")
+    return {
+        "format_version": 1,
+        "algorithm": "sha256_group_assignment",
+        "ratios": {"train": train, "validation": validation, "holdout": 1 - train - validation},
+        "records": len(rows),
+        "split_counts": dict(sorted(counts.items())),
+        "group_count": len(group_splits),
+        "evaluation_file_included": False,
+        "records_manifest": rows,
+        "notes": [
+            "Only instruction_batch_*.jsonl and pretraining_batch_*.jsonl are read.",
+            "lionai/data/evaluation.jsonl is intentionally excluded.",
+            "Groups are keyed by record type, explicit language (or unspecified), and domain.",
+            "Hash assignment is deterministic; actual ratios vary with the number and size of groups.",
+            "This is a manifest, not tokenization or model training.",
+        ],
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Build a deterministic LionAI data split manifest.")
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--train", type=float, default=0.8)
+    parser.add_argument("--validation", type=float, default=0.1)
+    args = parser.parse_args()
+    manifest = build_manifest(train=args.train, validation=args.validation)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({k: manifest[k] for k in ("records", "split_counts", "group_count", "evaluation_file_included")}, indent=2))
+    print(f"Manifest written to {args.output}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
