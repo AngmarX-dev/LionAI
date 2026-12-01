@@ -92,7 +92,7 @@ def _train_sentencepiece_with_vocab_fallback(spm: Any, trainer_args: dict[str, A
             spm.SentencePieceTrainer.train(**trainer_args)
             return requested, current
         except RuntimeError as exc:
-            match = re.search(r"(?:Vocabulary size is smaller than required_chars\\. )?(\\d+) vs (\\d+)", str(exc))
+            match = re.search(r"(?:Vocabulary size is smaller than required_chars[.] )?([0-9]+) vs ([0-9]+)", str(exc))
             if not match or attempt == 2:
                 raise
             required = int(match.group(2))

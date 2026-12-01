@@ -4,6 +4,7 @@ on:
     branches: ["rebuild/lionai-gguf-cpu"]
     paths:
       - "lionai/**"
+      - "tests/**"
       - "scripts/train_tokenizer.py"
       - "scripts/train_scratch.py"
       - "scripts/export_gguf.py"
