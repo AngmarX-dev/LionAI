@@ -73,7 +73,7 @@ jobs:
             -DLLAMA_BUILD_COMMON=ON \
             -DLLAMA_BUILD_TOOLS=ON \
             -DLLAMA_BUILD_SERVER=ON
-          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-cli llama-quantize
+          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-cli
       - name: Run CPU inference directly on the F32 GGUF
         run: |
           set -o pipefail
@@ -99,7 +99,7 @@ jobs:
               "f32_bytes": model.stat().st_size,
               "runtime_test": "passed (llama.cpp generated tokens on CPU)"
           }
-          Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\\n")
+          Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\n")
           print(report)
           PY
       - uses: actions/upload-artifact@v4
@@ -107,8 +107,8 @@ jobs:
           name: lionai-scratch-gguf-f32-runtime-tested
           path: |
             artifacts/gguf/lionai-scratch-f32.gguf
-            artifacts/gguf/lionai-scratch-q4_k_m.gguf
-            artifacts/gguf/llama-cpp-runtime.log\n            artifacts/gguf/runtime_report.json
+            artifacts/gguf/llama-cpp-runtime.log
+            artifacts/gguf/runtime_report.json
             artifacts/scratch-model/training_report.json
             artifacts/tokenizer/lionai-unigram-512.model
           if-no-files-found: error
