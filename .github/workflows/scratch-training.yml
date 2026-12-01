@@ -87,7 +87,7 @@ jobs:
             echo "llama.cpp reported an inference error" >&2
             exit 1
           fi
-          grep -Eiq "\\[ Prompt:.*Generation: [0-9.]+ t/s \\]" artifacts/gguf/llama-cpp-runtime.log
+          grep -Eiq "Generation: [0-9.]+ t/s" artifacts/gguf/llama-cpp-runtime.log
       - name: Record F32 model size and runtime result
         run: |
           python - <<'PY'
