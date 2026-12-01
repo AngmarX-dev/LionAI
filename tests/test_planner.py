@@ -32,7 +32,32 @@ def test_fallback_is_domain_aware():
     assert "Cargo.toml" in [entry.path for entry in plan.files]
 
 
-def test_fallback_supports_game_projects():
+def test_fallback_retrieves_flask_authentication_template():
+    plan = fallback_plan("Create a Flask website with login and dashboard")
+    paths = {entry.path for entry in plan.files}
+    assert "app/routes/auth.py" in paths
+    assert "app/templates/base.html" in paths
+    assert "requirements.txt" in paths
+    assert plan.project_name.startswith("flask-website-")
+
+
+def test_fallback_retrieves_react_dashboard_template():
+    plan = fallback_plan("Build a React TypeScript admin dashboard")
+    paths = {entry.path for entry in plan.files}
+    assert "src/components/Sidebar.tsx" in paths
+    assert "src/features/analytics/AnalyticsPage.tsx" in paths
+    assert "package.json" in paths
+
+
+def test_fallback_retrieves_unity_game_template():
+    plan = fallback_plan("Create a Unity 2D platformer game project")
+    paths = {entry.path for entry in plan.files}
+    assert "Assets/Scenes/MainMenu.unity" in paths
+    assert "Assets/Scripts/Player/PlayerController.cs" in paths
+    assert "Packages/manifest.json" in paths
+
+
+def test_fallback_supports_game_projects_without_matching_template():
     plan = fallback_plan("Create a Godot game project")
     paths = [entry.path for entry in plan.files]
     assert plan.project_name.endswith("-game")
