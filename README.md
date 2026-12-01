@@ -1,6 +1,6 @@
 # LionAI
 
-**LionAI Forge** is a CPU-first project-structure generator. Describe an application in natural language and LionAI asks a local GGUF model to design a project name and a complete, technology-agnostic directory/file tree. It can scaffold Python, Flask, FastAPI, Node.js, React, Rust, C/C++, Go, Java, PHP, .NET, mobile, data/ML, static sites, and mixed repositories.
+**LionAI Forge** is a CPU-first project-structure generator. Describe an application in natural language and LionAI asks a local GGUF model to design a project name and a complete, technology-agnostic directory/file tree. It supports Python, Flask, FastAPI, Node.js, React, Rust, C/C++, Go, Java, PHP, .NET, mobile, data/ML, static sites, and mixed repositories.
 
 ## Runtime design
 
@@ -10,12 +10,37 @@
 - Safe scaffold mode creates directories and empty files only. It never executes generated code.
 - A deterministic, technology-aware fallback planner is available when the model server is offline.
 - `--dry-run` previews a proposed tree without touching the filesystem.
+- `--check` queries `/v1/models`, lists model IDs reported by the server, and prints configured CPU/context settings.
+- If a compatible server rejects the JSON response-format option, LionAI retries once without it and still validates the result against its project schema.
 
-> A GGUF file is a model container, not a universal architecture. For llama.cpp/LM Studio compatibility, use a GGUF exported for an architecture supported by the installed runtime. LionAI consumes compatible GGUF models through the runtime API rather than pretending an arbitrary custom neural architecture can be loaded.
+> GGUF is a model container, not a universal architecture. Use a model architecture supported by the installed llama.cpp/LM Studio runtime.
+
+## CPU-only llama.cpp server (Windows)
+
+```powershell
+.\scripts\llama-server-windows.ps1 -ModelPath .\models\your-model.gguf -Threads 8 -Context 4096
+```
+
+The helper binds only to `127.0.0.1`, validates arguments, and explicitly sets `--n-gpu-layers 0`. Configure the client:
+
+```dotenv
+LIONAI_BASE_URL=http://127.0.0.1:8080/v1
+LIONAI_MODEL=local-model
+LIONAI_THREADS=8
+LIONAI_CONTEXT_SIZE=4096
+```
+
+For LM Studio, start its local server and keep the default `http://127.0.0.1:1234/v1` endpoint. `LIONAI_CONTEXT_SIZE` documents the desired server context; set the actual context length in the model/server settings, not as a per-request chat parameter.
+
+Check server connectivity and available model IDs:
+
+```powershell
+lionai --check
+```
 
 ## Recommended starter model
 
-Use a compact instruct GGUF (for example, a 0.5B–1.5B class model in Q4_K_M) for low memory use. Download the GGUF from its publisher and load it in LM Studio, or start llama.cpp server. Model quality and speed depend on quantization, context size, CPU, and prompt complexity.
+Begin by evaluating a compact instruct GGUF (roughly 0.5B–1.5B parameters, Q4_K_M) for low memory use. Download it from its publisher and load it in LM Studio or llama.cpp. Quality and speed depend on quantization, context size, CPU, and prompt complexity; small models may need concise briefs for large monorepos.
 
 ## Quick start (Windows)
 
@@ -27,25 +52,12 @@ pip install -e ".[dev]"
 Copy-Item .env.example .env
 ```
 
-Load a GGUF in LM Studio and start its local server (default: `http://127.0.0.1:1234/v1`), then:
+Then load a GGUF in LM Studio and run:
 
 ```powershell
 lionai "Create a Flask e-commerce platform with authentication, admin dashboard, REST API, tests and Docker"
-```
-
-Preview without creating files:
-
-```powershell
 lionai "Create a Rust desktop application" --dry-run
 ```
-
-Or use llama.cpp:
-
-```bash
-llama-server -m ./models/model.gguf --host 127.0.0.1 --port 8080 -t 8 -c 4096
-```
-
-Set `LIONAI_BASE_URL=http://127.0.0.1:8080/v1` and `LIONAI_MODEL=local-model`.
 
 ## CLI
 
@@ -55,7 +67,7 @@ lionai "Build a React dashboard with a FastAPI backend" --output ./workspace --d
 lionai --check
 ```
 
-The generated project root name is selected by the model (or deterministic fallback), normalized for filesystem safety, and created under the output directory. Existing targets are never overwritten unless `--overwrite` is supplied; merge mode preserves existing file contents.
+The generated project root name is selected by the model (or deterministic fallback), normalized for filesystem safety. Existing targets are never overwritten unless `--overwrite` is supplied; merge mode preserves existing file contents.
 
 ## Configuration
 
@@ -70,7 +82,7 @@ pytest
 
 ## Scope and limitations
 
-LionAI currently plans and scaffolds repository structure. It does not claim that empty files form a working application, does not execute generated scripts, and does not train a capable language model from random weights. A genuinely useful language model requires substantial training data and compute; the practical CPU-first route is a small supported pretrained GGUF plus LionAI's constrained planner and validators.
+LionAI currently plans and scaffolds repository structure. It does not claim that empty files form a working application, does not execute generated scripts, and does not train a capable language model from random weights. The practical CPU-first route is a small supported pretrained GGUF plus LionAI's constrained planner and validators.
 
 ## License
 
