@@ -67,3 +67,15 @@ is extremely small and experimental.
 
     pip install -e ".[dev]"
     pytest
+
+## Held-out scaffold evaluation
+
+Run a deterministic offline evaluation without starting llama.cpp or LM Studio:
+
+    python scripts/evaluate_scaffolds.py --output artifacts/evaluation/scaffold-evaluation.json
+
+The blind JSONL set uses prompts separate from the retrieval catalog and reports technology-profile
+accuracy, required-path recall, and structural-integrity checks (duplicate paths, case-only
+collisions, and file-as-parent conflicts). This currently evaluates the rule-based offline
+fallback, not neural-model generation. Profile accuracy is based on the lightweight keyword
+classifier; required-path recall is the more useful measure of how complete its baseline tree is.
