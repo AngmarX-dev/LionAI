@@ -31,3 +31,21 @@ def test_fallback_evaluation_reports_aggregate_metrics_without_model_server():
     assert 0.0 <= report["mean_required_path_recall"] <= 1.0
     assert report["structural_valid_rate"] == 1.0
     assert all(case["metrics"]["used_fallback"] for case in report["cases"])
+
+
+def test_cli_writes_parseable_json_with_trailing_newline(tmp_path):
+    import json
+    import subprocess
+    import sys
+
+    output = tmp_path / "nested" / "report.json"
+    subprocess.run(
+        [sys.executable, "scripts/evaluate_scaffolds.py", "--output", str(output)],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    raw = output.read_bytes()
+    assert raw.endswith(b"\\n")
+    report = json.loads(raw)
+    assert report["scope_note"].startswith("Scores the deterministic")
