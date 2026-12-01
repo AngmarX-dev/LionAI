@@ -6,15 +6,16 @@ Original synthetic material authored specifically for the LionAI from-scratch ex
 - Batch 001: 16 instruction records and 16 pretraining passages.
 - Batch 002: 24 instruction records and 24 pretraining passages.
 - Batch 003: 22 instruction records and 36 pretraining passages.
-- Batch 004: expanded technical pretraining passages.
+- Batch 004: expanded technical pretraining passages (see BATCH_004.md; no standalone JSONL file is currently present in this directory).
 - Batch 005: 98 English technical pretraining passages across 28 domains.
 - Batch 006: 130 bilingual reasoning and engineering passages (64 Persian and 66 English) covering 62 domain labels.
 - Batch 007: 116 bilingual systems and model-engineering passages (66 Persian and 50 English) covering 53 domain labels.
 - Batch 008: 88 bilingual architecture and systems passages (44 Persian and 44 English) covering 24 domain labels.
 - Batch 009: 20 bilingual project-structure instruction examples (10 Persian and 10 English) across 20 technology/domain labels.
+- Batch 010: 20 bilingual complex project-structure instruction examples (10 Persian and 10 English), emphasizing constraints, multi-stack boundaries, ambiguous requirements, and edge cases.
 
 ## Record formats
-Pretraining records contain stable ids, domain, language, text, provenance, batch, and review status. Instruction records use `task=project_structure_generation` with natural-language input and an expected output containing a project name, summary, directories, and files. Generated paths are examples only and must never be executed during validation.
+Pretraining records contain stable ids, domain, language, text, provenance, batch, and review status. Instruction records use task=project_structure_generation with natural-language input and an expected output containing a project name, summary, directories, and files. Generated paths are examples only and must never be executed during validation.
 
 ## Provenance and quality
 All material is synthetic and authored for LionAI. It is not extracted from ChatGPT internals, private datasets, or model weights. Synthetic technical claims and structures require independent review. Deduplicate normalized and near-duplicate text across batches, preserve held-out evaluation data, and split by topic/source before training. Do not include credentials, personal data, or operational secrets.
