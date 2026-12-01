@@ -59,7 +59,7 @@ def test_git_tree_fallback_path_parser_uses_nul_delimiters(monkeypatch, tmp_path
         if args[1] == "clone":
             return subprocess.CompletedProcess(args, 0, stdout="", stderr="")
         return subprocess.CompletedProcess(
-            args, 0, stdout=b"src/main.py\\0README.md\\0", stderr=b""
+            args, 0, stdout=b"src/main.py\0README.md\0", stderr=b""
         )
 
     monkeypatch.setattr(module.subprocess, "run", fake_run)
