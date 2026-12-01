@@ -1,22 +1,24 @@
-# LionAI Scratch Dataset — Batch 001
+# LionAI Scratch Dataset
 
-This batch is original synthetic training material authored for the LionAI from-scratch experiment.
+Original synthetic material authored specifically for the LionAI from-scratch experiment.
 
-## Files
-- `instruction_batch_001.jsonl`: 16 supervised instruction/target records for project-structure planning.
-- `pretraining_batch_001.jsonl`: 16 short domain texts for tokenizer and language-model corpus experiments.
+## Batches
+- Batch 001: 16 instruction records and 16 pretraining passages.
+- Batch 002: 24 instruction records and 24 pretraining passages.
+- Batch 003: 22 instruction records and 36 pretraining passages.
 
-## Record formats
-Instruction records contain an identifier, task, language, domain, natural-language input, structured expected output, and provenance/safety metadata. Expected outputs describe directories and files only; generated files must not be executed.
+## Formats
+Instruction JSONL records contain task, language, domain, natural-language input, structured expected output, and provenance/safety metadata. Outputs describe paths only; generated files must never be executed.
 
-Pretraining records contain an identifier, domain, a coherent text segment, and provenance metadata.
+Pretraining JSONL records contain a domain-tagged explanatory passage and provenance metadata. These short passages are seed material, not a broad general-language corpus.
 
-## Important limitations
-- These are synthetic examples, not human-reviewed facts or a large-scale natural-language corpus.
-- This is dataset construction only. No model weights have been trained by adding these files.
-- Do not use evaluation fixtures as training data.
-- Before training, validate JSONL, deduplicate, split by project/domain (not random near-duplicates), and review path conventions.
-- The corpus is too small to train a useful language model from random initialization. It is an initial seed batch and must be expanded substantially.
+## Limitations and validation
+- All records are synthetic and authored for LionAI; none are extracted from ChatGPT internals, private datasets, or model weights.
+- Synthetic examples are not automatically verified facts. Review path conventions and technical claims before training.
+- Keep evaluation fixtures out of training data. Split by project family and domain to reduce near-duplicate leakage.
+- Deduplicate normalized inputs and targets, validate every JSONL line, and inspect train/validation/test distributions.
+- This corpus is still far too small to train a capable general-purpose language model from random initialization. It is an initial domain-specific seed corpus.
+- Adding data does not train weights. No model training or GGUF export is implied.
 
-## Provenance
-All records in this batch were newly authored for LionAI. No ChatGPT internal training data, model weights, private datasets, or extracted proprietary content are included.
+## Safety
+Generated scaffolds are plans only. Never execute generated files during validation. Do not include real credentials, personal data, or operational secrets.
