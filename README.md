@@ -14,9 +14,10 @@
 
 LionAI includes a small Llama-compatible decoder initialized from random weights and trained
 on its own synthetic seed corpus. It uses RoPE, RMSNorm, SwiGLU and causal attention. This is
-an engineering experiment, not a capable general-purpose assistant. Training and export guides:
+an engineering experiment, not a capable general-purpose assistant. Training, export and
+runtime validation details:
 - [Scratch training](docs/SCRATCH_TRAINING.md)
-- [GGUF export](docs/GGUF_EXPORT.md)
+- [GGUF export, quantization and runtime validation](docs/GGUF_EXPORT.md)
 
 ## Quick start (Windows)
 
@@ -38,9 +39,10 @@ python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-5
 python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-512.model
 ```
 
-The exported F32 GGUF is a compatibility prototype; quantization and actual llama.cpp/LM Studio
-inference validation are subsequent steps. Never interpret a successful conversion as proof
-that this tiny model has useful language competence.
+The CI workflow additionally builds llama.cpp, quantizes to Q4_K_M and performs a short
+CPU inference smoke test before publishing its artifact. This validates runtime loading for
+that tested llama.cpp revision only. It does not establish language quality; the scratch model
+is extremely small and experimental.
 
 ## Development
 

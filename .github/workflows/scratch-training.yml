@@ -1,4 +1,4 @@
-name: LionAI Scratch CPU Training
+name: LionAI Scratch CPU Training and GGUF Runtime Validation
 on:
   push:
     branches: ["rebuild/lionai-gguf-cpu"]
@@ -8,15 +8,17 @@ on:
       - "scripts/train_scratch.py"
       - "scripts/export_gguf.py"
       - "pyproject.toml"
+      - "docs/GGUF_EXPORT.md"
+      - "README.md"
       - ".github/workflows/scratch-training.yml"
   workflow_dispatch:
 permissions:
   contents: read
   actions: write
 jobs:
-  train-smoke-model:
+  train-and-runtime-test:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -59,11 +61,54 @@ jobs:
           assert model.stat().st_size > 1024
           print({"gguf_bytes": model.stat().st_size, "tensor_count": len(reader.tensors)})
           PY
+      - name: Build llama.cpp CPU tools
+        run: |
+          git clone --depth 1 https://github.com/ggml-org/llama.cpp.git
+          cmake -S llama.cpp -B llama.cpp/build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DGGML_NATIVE=OFF \
+            -DLLAMA_CURL=OFF \
+            -DLLAMA_BUILD_TESTS=OFF \
+            -DLLAMA_BUILD_EXAMPLES=ON \
+            -DLLAMA_BUILD_SERVER=OFF
+          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-cli llama-quantize
+      - name: Quantize GGUF to Q4_K_M
+        run: |
+          mkdir -p artifacts/gguf
+          llama.cpp/build/bin/llama-quantize \
+            artifacts/gguf/lionai-scratch-f32.gguf \
+            artifacts/gguf/lionai-scratch-q4_k_m.gguf Q4_K_M
+          test -s artifacts/gguf/lionai-scratch-q4_k_m.gguf
+      - name: Load quantized model and run CPU inference with llama.cpp
+        run: |
+          set -o pipefail
+          timeout 120s llama.cpp/build/bin/llama-cli \
+            --model artifacts/gguf/lionai-scratch-q4_k_m.gguf \
+            --prompt "Create a small Python project structure." \
+            --n-predict 8 --threads 2 --no-display-prompt \
+            2>&1 | tee artifacts/gguf/llama-cpp-runtime.log
+          test -s artifacts/gguf/llama-cpp-runtime.log
+          grep -Eiq "model|prompt|token|load" artifacts/gguf/llama-cpp-runtime.log
+      - name: Record quantized model sizes
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          f32 = Path("artifacts/gguf/lionai-scratch-f32.gguf")
+          q4 = Path("artifacts/gguf/lionai-scratch-q4_k_m.gguf")
+          print({
+              "f32_bytes": f32.stat().st_size,
+              "q4_k_m_bytes": q4.stat().st_size,
+              "size_ratio": round(q4.stat().st_size / f32.stat().st_size, 4),
+              "runtime_test": "passed"
+          })
+          PY
       - uses: actions/upload-artifact@v4
         with:
-          name: lionai-scratch-gguf-f32
+          name: lionai-scratch-gguf-q4k-runtime-tested
           path: |
             artifacts/gguf/lionai-scratch-f32.gguf
+            artifacts/gguf/lionai-scratch-q4_k_m.gguf
+            artifacts/gguf/llama-cpp-runtime.log
             artifacts/scratch-model/training_report.json
             artifacts/tokenizer/lionai-unigram-512.model
           if-no-files-found: error

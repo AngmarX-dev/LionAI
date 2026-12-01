@@ -1,30 +1,52 @@
-# Llama-compatible architecture and GGUF export
+# GGUF export, quantization and runtime validation
 
-The scratch model now uses a Llama-family decoder layout: token embeddings, pre-attention
-RMSNorm, multi-head causal attention with RoPE, post-attention RMSNorm, SwiGLU feed-forward
-blocks, final RMSNorm and tied output embeddings. The exporter maps these tensors to the
-standard llama GGUF tensor names.
+## Build and export
 
-## Export
+The scratch-training workflow builds a tiny decoder from random initialization, trains its
+SentencePiece Unigram tokenizer on the training split, and exports an F32 GGUF container.
+
+## Automated llama.cpp validation
+
+The workflow then builds the CPU tools from the current upstream `ggml-org/llama.cpp`
+source, converts F32 to **Q4_K_M**, and invokes `llama-cli` with CPU-only inference
+(`--threads 2`). The job fails if compilation, quantization, model loading, or the inference
+process fails. The uploaded artifact contains both GGUF files and the runtime log.
+
+This is a runtime smoke test, not a quality benchmark. The model is deliberately tiny
+(512-token vocabulary, 64-dimensional width, two decoder blocks in CI) and trained for one
+epoch. Successful loading proves that this particular GGUF can be consumed by the tested
+llama.cpp revision; it does not prove useful language capability or guarantee compatibility
+with every LM Studio release.
+
+## Download the artifact
+
+Open the [LionAI Actions workflow](https://github.com/AngmarX-dev/LionAI/actions/workflows/scratch-training.yml?query=branch%3Arebuild%2Flionai-gguf-cpu),
+select the latest successful run on `rebuild/lionai-gguf-cpu`, then download
+`lionai-scratch-gguf-q4k-runtime-tested` under **Artifacts**.
+
+## Run locally with llama.cpp on Windows
+
+After extracting the artifact and obtaining a Windows CPU build of llama.cpp:
 
 ```powershell
-pip install -e ".[export]"
-python scripts/export_gguf.py \
-  --checkpoint artifacts/scratch-model/checkpoint-last.pt \
-  --tokenizer artifacts/tokenizer/lionai-unigram-512.model
+.\llama-cli.exe -m .\lionai-scratch-q4_k_m.gguf -p "Create a small Python project structure." -n 32 -t 4
 ```
 
-The exporter writes an F32 GGUF container. This is intentionally a separate step from
-quantization. After obtaining a llama.cpp build with `llama-quantize`, quantize it to Q4_0
-or Q4_K_M for CPU inference.
+Use a small thread count first; adjust `-t` based on measured throughput and system load.
 
-## Compatibility boundary
+## Import into LM Studio
 
-A correctly serialized GGUF file is not proof of successful inference. The exact llama.cpp
-revision must recognize the tokenizer metadata and Llama tensor layout. The automated workflow
-checks export and reads the GGUF metadata/tensors with gguf-py; an end-to-end llama.cpp load
-test remains necessary before calling this runtime-compatible.
+1. Open LM Studio and use **My Models** to add the directory containing the GGUF file to its model search paths.
+2. Refresh the model list and select `lionai-scratch-q4_k_m`.
+3. Load it using CPU inference; keep context length modest (the CI model context is 64 tokens).
+4. If LM Studio rejects the model, capture the loader log and compare its llama.cpp version with the runtime-tested revision.
 
-The tokenizer is SentencePiece Unigram with byte fallback. It is not a pretrained Llama
-tokenizer, so the model's vocabulary and token IDs are carried in GGUF. The model remains
-experimental and has only smoke-scale training.
+LM Studio uses its own bundled llama.cpp build and may differ from the revision used in CI.
+
+## Important limitations
+
+- Q4_K_M reduces storage and memory requirements; it cannot add knowledge or improve training.
+- The tiny random-initialized scratch model is a pipeline-validation artifact, not a general-purpose
+  assistant and not a production-ready project generator.
+- The automated CI validates llama.cpp command-line loading and a short CPU generation. LM Studio
+  GUI import remains a separate local check.
