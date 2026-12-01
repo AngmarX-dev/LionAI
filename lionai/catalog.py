@@ -6,7 +6,7 @@ import re
 from importlib.resources import files
 from typing import Any
 
-_TOKEN_RE = re.compile(r"[a-z0-9+#.]+|[\u0600-\u06ff]+", re.IGNORECASE)
+_TOKEN_RE = re.compile(r"[a-z0-9+#]+|[\u0600-\u06ff]+", re.IGNORECASE)
 
 
 def _tokens(text: str) -> set[str]:
