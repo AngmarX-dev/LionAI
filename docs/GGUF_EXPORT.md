@@ -30,7 +30,7 @@ select the latest successful run on `rebuild/lionai-gguf-cpu`, then download
 After extracting the artifact and obtaining a Windows CPU build of llama.cpp:
 
 ```powershell
-.\llama-cli.exe -m .\lionai-scratch-q4_k_m.gguf -p "Create a small Python project structure." -n 32 -t 4
+.\llama-cli.exe -m .\lionai-scratch-f32.gguf -p "Create a small Python project structure." -n 32 -t 4
 ```
 
 Use a small thread count first; adjust `-t` based on measured throughput and system load.
@@ -46,7 +46,6 @@ LM Studio uses its own bundled llama.cpp build and may differ from the revision 
 
 ## Important limitations
 
-- Q4_K_M reduces storage and memory requirements; it cannot add knowledge or improve training.
 - The tiny random-initialized scratch model is a pipeline-validation artifact, not a general-purpose
   assistant and not a production-ready project generator.
 - The automated CI validates F32 GGUF loading and a short CPU generation. LM Studio
