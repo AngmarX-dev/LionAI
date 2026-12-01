@@ -1,0 +1,72 @@
+name: LionAI Scratch CPU Training
+on:
+  push:
+    branches: ["rebuild/lionai-gguf-cpu"]
+    paths:
+      - "lionai/**"
+      - "scripts/train_tokenizer.py"
+      - "scripts/train_scratch.py"
+      - "pyproject.toml"
+      - ".github/workflows/scratch-training.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  train-smoke-model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install CPU-only training dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install sentencepiece
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e . --no-deps
+      - name: Build deterministic dataset split
+        run: python -m lionai.data_split
+      - name: Train tokenizer on train split
+        run: python scripts/train_tokenizer.py --vocab-sizes 512 --model-types unigram
+      - name: Train tiny decoder from random initialization
+        run: |
+          python scripts/train_scratch.py \
+            --tokenizer artifacts/tokenizer/lionai-unigram-512.model \
+            --epochs 1 \
+            --batch-size 4 \
+            --context-size 64 \
+            --d-model 64 \
+            --heads 4 \
+            --layers 2 \
+            --threads 2 \
+            --output-dir artifacts/scratch-model
+      - name: Verify checkpoint and training report
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import torch
+          report = json.loads(Path("artifacts/scratch-model/training_report.json").read_text())
+          checkpoint = torch.load("artifacts/scratch-model/checkpoint-last.pt", map_location="cpu", weights_only=False)
+          assert report["initialized_from"] == "random"
+          assert report["device"] == "cpu"
+          assert report["epochs"] == 1
+          assert report["holdout_used"] is False
+          assert checkpoint["model_type"] == "lionai_decoder_scratch"
+          print(json.dumps({k: report[k] for k in ("parameters", "train_tokens", "validation_tokens", "history")}, indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lionai-scratch-cpu-checkpoint
+          path: |
+            artifacts/scratch-model/checkpoint-last.pt
+            artifacts/scratch-model/training_report.json
+            artifacts/tokenizer/lionai-unigram-512.model
+            artifacts/tokenizer/lionai-unigram-512.vocab
+            artifacts/tokenizer/benchmark.json
+          if-no-files-found: error
+          retention-days: 14
