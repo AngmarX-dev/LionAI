@@ -8,7 +8,6 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
 
 DATASET_ID = "JetBrains-Research/template-generation"
 CONFIGS = ("py", "java", "kt", "android")
@@ -145,13 +144,9 @@ def _get_json(client: Any, url: str) -> dict[str, Any]:
 
 
 def fetch_repository_tree(client: Any, full_name: str) -> list[dict[str, Any]]:
-    metadata = _get_json(client, f"https://api.github.com/repos/{full_name}")
-    default_branch = metadata.get("default_branch")
-    if not isinstance(default_branch, str) or not default_branch:
-        raise ValueError(f"{full_name} has no default branch")
-    ref = quote(default_branch, safe="")
+    """Fetch the default branch's recursive tree in one API call; never fetch blobs."""
     payload = _get_json(
-        client, f"https://api.github.com/repos/{full_name}/git/trees/{ref}?recursive=1"
+        client, f"https://api.github.com/repos/{full_name}/git/trees/HEAD?recursive=1"
     )
     if payload.get("truncated"):
         raise ValueError(f"{full_name} Git tree is truncated")
