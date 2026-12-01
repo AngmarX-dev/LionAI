@@ -24,3 +24,18 @@ def test_format_examples_uses_project_plan_shape():
     rendered = format_examples(retrieve_examples("FastAPI backend"))
     assert '"project_name"' in rendered
     assert '"kind":"file"' in rendered
+
+
+def test_catalog_marks_known_empty_roots_as_directories():
+    by_id = {item["id"]: item for item in load_examples()}
+    for example_id, path in [
+        ("nextjs", "public"),
+        ("laravel", "database/migrations"),
+        ("swift-ios", "Daymark/Resources/Assets.xcassets"),
+        ("unity-game", "Assets/Prefabs"),
+        ("terraform-devops", "terraform"),
+        ("terraform-devops", "kubernetes"),
+        ("docs-site", "docs/guides"),
+    ]:
+        entries = dict((item_path, kind) for item_path, kind in by_id[example_id]["files"])
+        assert entries[path] == "directory"
