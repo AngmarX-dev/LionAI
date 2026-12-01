@@ -9,15 +9,14 @@ Original synthetic material authored specifically for the LionAI from-scratch ex
 - Batch 004: expanded technical pretraining passages.
 - Batch 005: 98 English technical pretraining passages across 28 domains.
 - Batch 006: 130 bilingual reasoning and engineering passages (64 Persian and 66 English) covering 62 domain labels.
-- Batch 007: 116 additional bilingual systems and model-engineering passages (66 Persian and 50 English) covering 53 domain labels.
+- Batch 007: 116 bilingual systems and model-engineering passages (66 Persian and 50 English) covering 53 domain labels.
+- Batch 008: 88 additional bilingual architecture and systems passages (44 Persian and 44 English) covering 24 domain labels.
 
-## Formats
-Instruction records contain natural-language requests and structured project path plans. Pretraining records contain domain-tagged explanatory prose. Batches 006 and 007 include a `language` field (`fa` or `en`) to support language-aware filtering. Generated scaffolds are path plans only and must never be executed during validation.
+## Record format
+Pretraining records include a stable id, domain, language, text, provenance marker, batch number, and review status. Batches 006–008 use `language` values `fa` and `en`. Instruction records contain natural-language requests and structured project path plans.
 
-## Data quality and provenance
-All material is synthetic and authored for LionAI; it is not extracted from ChatGPT internals, private datasets, or model weights. Synthetic technical claims require independent review. Keep evaluation fixtures out of training data, deduplicate normalized text and near-duplicate clusters, split by topic and source, and validate every JSONL line before training. Prefer substantive, varied explanations over template-substituted text.
-
-Do not include credentials, personal data, or operational secrets.
+## Provenance and quality
+All material is synthetic and authored for LionAI. It is not extracted from ChatGPT internals, private datasets, or model weights. Synthetic technical claims require independent review. Deduplicate normalized and near-duplicate text across batches, preserve held-out evaluation data, and split by topic/source before training. Do not include credentials, personal data, or operational secrets.
 
 ## Limitations
-This is a seed corpus, not enough to train a capable general-purpose model from random initialization. A small corpus can validate ingestion and training code, but cannot provide broad language competence. Adding data does not train weights or create a GGUF artifact. A GGUF release still requires a trained checkpoint, compatible architecture conversion, tokenizer metadata, and a successful runtime smoke test with llama.cpp or LM Studio.
+This is a seed corpus, not enough to train a capable general-purpose model from random initialization. Small runs validate ingestion and training code, not broad language competence. Adding data does not train weights or create a GGUF artifact. GGUF release requires a trained checkpoint, compatible architecture conversion, tokenizer metadata, and a successful runtime smoke test with llama.cpp or LM Studio.
