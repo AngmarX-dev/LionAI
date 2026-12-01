@@ -17,7 +17,7 @@ on its own synthetic seed corpus. It uses RoPE, RMSNorm, SwiGLU and causal atten
 an engineering experiment, not a capable general-purpose assistant. Training, export and
 runtime validation details:
 - [Scratch training](docs/SCRATCH_TRAINING.md)
-- [GGUF export, quantization and runtime validation](docs/GGUF_EXPORT.md)
+- [GGUF F32 export and runtime validation](docs/GGUF_EXPORT.md)
 
 ## Quick start (Windows)
 
@@ -39,9 +39,9 @@ python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-5
 python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-512.model
 ```
 
-The CI workflow additionally builds llama.cpp, quantizes to Q4_K_M and performs a short
-CPU inference smoke test before publishing its artifact. This validates runtime loading for
-that tested llama.cpp revision only. It does not establish language quality; the scratch model
+The CI workflow builds llama.cpp and performs a short CPU inference smoke test directly
+against the original F32 GGUF; no quantization step is used. This validates runtime loading
+for that tested llama.cpp revision only. It does not establish language quality; the scratch model
 is extremely small and experimental.
 
 ## Development
