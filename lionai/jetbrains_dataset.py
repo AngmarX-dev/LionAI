@@ -226,7 +226,7 @@ def import_dataset(output_dir: Path = DEFAULT_OUTPUT, *, max_files: int = 250,
     jobs: list[tuple[dict[str, Any], str, str]] = []
     try:
         for config in configs:
-            for split in ("train", "test"):
+            for split in ("train", "dev", "test"):
                 jobs.extend((dict(row), config, split)
                             for row in load_huggingface_split(config, split))
 
@@ -256,7 +256,7 @@ def import_dataset(output_dir: Path = DEFAULT_OUTPUT, *, max_files: int = 250,
         with ThreadPoolExecutor(max_workers=workers) as pool:
             for split, record, problem in pool.map(process, jobs):
                 if record is not None:
-                    (training if split == "train" else evaluation).append(record)
+                    (evaluation if split == "test" else training).append(record)
                 if problem is not None:
                     skipped.append(problem)
     finally:
@@ -273,12 +273,27 @@ def import_dataset(output_dir: Path = DEFAULT_OUTPUT, *, max_files: int = 250,
         "".join(json.dumps(item, ensure_ascii=False) + "\n" for item in evaluation),
         encoding="utf-8",
     )
+    source_split_counts: dict[str, int] = {}
+    config_counts: dict[str, int] = {}
+    tree_source_counts: dict[str, int] = {}
+    for item in training + evaluation:
+        metadata = item["metadata"]
+        split_name = str(metadata["dataset_split"])
+        config_name = str(metadata["dataset_config"])
+        tree_name = str(metadata["tree_source"])
+        source_split_counts[split_name] = source_split_counts.get(split_name, 0) + 1
+        config_counts[config_name] = config_counts.get(config_name, 0) + 1
+        tree_source_counts[tree_name] = tree_source_counts.get(tree_name, 0) + 1
     report = {
         "dataset": DATASET_ID,
         "configs": list(configs),
         "license_allowlist": sorted(ALLOWED_LICENSES),
         "training_records": len(training),
         "evaluation_records": len(evaluation),
+        "source_split_counts": dict(sorted(source_split_counts.items())),
+        "records_by_config": dict(sorted(config_counts.items())),
+        "tree_source_counts": dict(sorted(tree_source_counts.items())),
+        "dev_split_policy": "merged with train candidates, then grouped by source repository for train/validation",
         "skipped_records": len(skipped),
         "source_code_downloaded": False,
         "training_file": train_path.name,
