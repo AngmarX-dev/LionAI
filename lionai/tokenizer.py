@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
@@ -81,6 +82,26 @@ def fertility(processor: Any, rows: list[dict[str, str]]) -> dict[str, Any]:
     }
 
 
+def _train_sentencepiece_with_vocab_fallback(spm: Any, trainer_args: dict[str, Any]) -> tuple[int, int]:
+    """Retry with a larger vocabulary when the corpus alphabet cannot fit."""
+    requested = int(trainer_args["vocab_size"])
+    current = requested
+    for attempt in range(3):
+        trainer_args["vocab_size"] = current
+        try:
+            spm.SentencePieceTrainer.train(**trainer_args)
+            return requested, current
+        except RuntimeError as exc:
+            match = re.search(r"(?:Vocabulary size is smaller than required_chars\\. )?(\\d+) vs (\\d+)", str(exc))
+            if not match or attempt == 2:
+                raise
+            required = int(match.group(2))
+            if required <= current:
+                raise
+            current = max(required + 64, current * 2)
+    raise RuntimeError("SentencePiece vocabulary retry limit exceeded")
+
+
 def train_and_benchmark(
     manifest_path: Path,
     data_dir: Path,
@@ -109,31 +130,35 @@ def train_and_benchmark(
             if vocab_size < 300:
                 raise ValueError("vocab size must be at least 300 when byte fallback is enabled")
             prefix = output_dir / f"lionai-{model_type}-{vocab_size}"
-            spm.SentencePieceTrainer.train(
-                input=str(corpus),
-                model_prefix=str(prefix),
-                model_type=model_type,
-                vocab_size=vocab_size,
-                character_coverage=1.0,
-                byte_fallback=True,
-                normalization_rule_name="identity",
-                hard_vocab_limit=False,
-                pad_id=0,
-                bos_id=1,
-                eos_id=2,
-                unk_id=3,
-                pad_piece="<pad>",
-                bos_piece="<s>",
-                eos_piece="</s>",
-                unk_piece="<unk>",
-                user_defined_symbols=["<|user|>", "<|assistant|>", "<|project|>"],
-                shuffle_input_sentence=False,
-                num_threads=1,
+            trainer_args = {
+                "input": str(corpus),
+                "model_prefix": str(prefix),
+                "model_type": model_type,
+                "vocab_size": vocab_size,
+                "character_coverage": 1.0,
+                "byte_fallback": True,
+                "normalization_rule_name": "identity",
+                "hard_vocab_limit": False,
+                "pad_id": 0,
+                "bos_id": 1,
+                "eos_id": 2,
+                "unk_id": 3,
+                "pad_piece": "<pad>",
+                "bos_piece": "<s>",
+                "eos_piece": "</s>",
+                "unk_piece": "<unk>",
+                "user_defined_symbols": ["<|user|>", "<|assistant|>", "<|project|>"],
+                "shuffle_input_sentence": False,
+                "num_threads": 1,
+            }
+            requested_vocab, effective_vocab = _train_sentencepiece_with_vocab_fallback(
+                spm, trainer_args
             )
             processor = spm.SentencePieceProcessor(model_file=str(prefix) + ".model")
             results.append({
                 "model_type": model_type,
-                "requested_vocab_size": vocab_size,
+                "requested_vocab_size": requested_vocab,
+                "effective_vocab_size": effective_vocab,
                 "actual_vocab_size": processor.get_piece_size(),
                 "model_file": prefix.name + ".model",
                 "vocab_file": prefix.name + ".vocab",
@@ -153,6 +178,7 @@ def train_and_benchmark(
         "instruction_targets_included": True,
         "results": results,
         "warning": "Experimental tokenizer measurements; these are not model-quality results.",
+        "vocabulary_auto_expansion": "Retry up to twice when the corpus character alphabet exceeds the requested vocabulary.",
     }
     (output_dir / "benchmark.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return report

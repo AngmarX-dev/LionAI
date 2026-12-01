@@ -23,7 +23,7 @@ by exporting to GGUF. The immediate goal is to improve the project-tree task and
 it honestly.
 
 The final runtime target remains llama.cpp and LM Studio with CPU inference. GGUF F32
-is retained as requested; no Q4_K_M conversion is part of this pipeline. F32 increases
+is retained as requested; no Q4_K_M conversion is part of this pipeline. The tokenizer uses a 1,024-piece starting vocabulary with automatic expansion if the\ncorpus character alphabet requires more pieces. F32 increases
 storage and memory requirements, so CPU speed and memory must be measured on the target
 Windows laptop rather than inferred from GitHub Actions.
 

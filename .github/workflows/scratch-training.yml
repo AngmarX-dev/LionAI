@@ -43,11 +43,11 @@ jobs:
       - name: Build deterministic dataset split
         run: python -m lionai.data_split
       - name: Train tokenizer on train split
-        run: python scripts/train_tokenizer.py --vocab-sizes 512 --model-types unigram
+        run: python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
       - name: Train tiny Llama-compatible decoder from random initialization
         run: |
           python scripts/train_scratch.py \
-            --tokenizer artifacts/tokenizer/lionai-unigram-512.model \
+            --tokenizer artifacts/tokenizer/lionai-unigram-1024.model \
             --epochs 1 --batch-size 4 --context-size 256 \
             --d-model 64 --heads 4 --layers 2 --threads 2
       - name: Export F32 GGUF
@@ -111,6 +111,16 @@ jobs:
           Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\n")
           print(report)
           PY
+      - name: Preserve dataset import and split reports even if training fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-dataset-import-report
+          path: |
+            lionai/data/scratch/jetbrains_import_report.json
+            lionai/data/scratch/split_manifest.json
+          if-no-files-found: ignore
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
           name: lionai-scratch-gguf-f32-runtime-tested

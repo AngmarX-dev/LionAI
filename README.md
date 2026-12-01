@@ -41,8 +41,8 @@ requests. The importer downloads metadata and paths only, never source-code cont
     $env:GITHUB_TOKEN = "YOUR_GITHUB_TOKEN"
     python scripts/import_jetbrains_dataset.py
     python -m lionai.data_split
-    python scripts/train_tokenizer.py --vocab-sizes 512 --model-types unigram
-    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-512.model --epochs 1 --threads 4
+    python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
+    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --threads 4
     python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-512.model
 
 CI builds llama.cpp and performs a short CPU inference smoke test directly against the

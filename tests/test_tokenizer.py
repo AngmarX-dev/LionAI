@@ -58,3 +58,22 @@ def test_load_split_texts_rejects_manifest_with_evaluation(tmp_path):
     }), encoding="utf-8")
     with pytest.raises(ValueError, match="exclude evaluation"):
         load_split_texts(manifest, tmp_path, "train")
+
+
+def test_sentencepiece_vocab_retries_when_alphabet_is_too_large():
+    from lionai.tokenizer import _train_sentencepiece_with_vocab_fallback
+
+    class FakeTrainer:
+        calls = []
+
+        @classmethod
+        def train(cls, **kwargs):
+            cls.calls.append(kwargs["vocab_size"])
+            if kwargs["vocab_size"] < 731:
+                raise RuntimeError("Vocabulary size is smaller than required_chars. 512 vs 731")
+    requested, effective = _train_sentencepiece_with_vocab_fallback(
+        FakeTrainer, {"vocab_size": 512}
+    )
+    assert requested == 512
+    assert effective >= 795
+    assert FakeTrainer.calls == [512, effective]
