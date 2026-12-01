@@ -31,7 +31,14 @@ datasets, or model weights. Synthetic technical claims and structures require in
 Run `python scripts/audit_dataset.py` from the repository root for structural validation, ID checks,
 and conservative lexical duplicate screening. The audit is read-only and does not modify the corpus.
 
-## Split manifest\n\nGenerate a reproducible, topic-grouped train/validation/holdout manifest with `python -m lionai.data_split`. The manifest excludes the independent evaluation file and records IDs/source filenames only. See `docs/DATASET_SPLITTING_AND_TOKENIZER.md` for the split policy and tokenizer design.\n\n## Limitations
+## Split and tokenizer
+
+Generate the reproducible train/validation/holdout manifest with `python -m lionai.data_split`.
+Train tokenizer candidates with `pip install -e ".[tokenizer]" && python scripts/train_tokenizer.py`.
+The independent evaluation set is excluded from both processes. See
+`docs/DATASET_SPLITTING_AND_TOKENIZER.md` for details.
+
+## Limitations
 
 This is a seed corpus, not enough to train a capable general-purpose model from random initialization.
 Small runs validate ingestion and training code, not broad language competence. Adding data does not

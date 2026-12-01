@@ -1,44 +1,48 @@
-# Dataset Splitting and Tokenizer Design
+# Dataset Splitting and Tokenizer
 
 ## Deterministic split manifest
 
-Run from the repository root:
+From the repository root:
 
 ```bash
 python -m lionai.data_split
 pytest
 ```
 
-The command reads only the scratch instruction and pretraining JSONL batches and writes
-`lionai/data/scratch/split_manifest.json`. It never reads or modifies
-`lionai/data/evaluation.jsonl`. Records are grouped by (record type, language, domain), and a
-stable SHA-256 assignment keeps every group in exactly one of train, validation, or holdout.
-The nominal default is 80/10/10; actual record percentages can differ because assignment is
-performed by group, not individual row. This is intentional to reduce topic leakage.
+The split command reads only `lionai/data/scratch/instruction_batch_*.jsonl` and
+`pretraining_batch_*.jsonl`, then writes `lionai/data/scratch/split_manifest.json`.
+It never reads or modifies `lionai/data/evaluation.jsonl`. Records are grouped by
+(record type, language, domain), and a stable SHA-256 assignment keeps each group in one
+of train, validation, or holdout. Nominal ratios are 80/10/10; actual record percentages
+vary because assignment is by group.
 
-The manifest contains record IDs and source file names, not copies of training text. Rebuild it
-after adding batches. Review split counts before training; if a split is empty or severely
-imbalanced, adjust group definitions or ratios rather than breaking groups randomly.
+## Tokenizer implementation
 
-## Tokenizer design decision (specification only)
+Install the optional dependency:
 
-The intended tokenizer is a compact, bilingual subword tokenizer suitable for Persian and English:
+```bash
+pip install -e ".[tokenizer]"
+python scripts/train_tokenizer.py
+```
 
-- Candidate algorithm: SentencePiece Unigram, with BPE as a benchmark.
-- Initial vocabulary experiment: 8,000 and 12,000 entries; select by held-out fertility and byte coverage.
-- Normalize Unicode with NFKC; preserve Persian ZWNJ as a meaningful boundary signal rather than deleting it.
-- Reserve explicit IDs for PAD, BOS, EOS, UNK, and task boundary markers.
-- Require byte fallback so names, paths, punctuation, code identifiers, and unseen Unicode remain representable.
-- Keep case in code/path segments; evaluate case-folded prose only as a separate experiment.
-- Measure token fertility separately for Persian prose, English prose, paths, identifiers, JSON, and mixed-language prompts.
-- Do not train the tokenizer on `evaluation.jsonl`; use training text only, and keep validation text for model selection.
+The script trains SentencePiece Unigram and BPE candidates at vocabulary sizes 8,000 and
+12,000. It reads text only through the split manifest: training records build the tokenizer,
+validation records measure fertility, and holdout remains untouched for later model selection.
+The independent `lionai/data/evaluation.jsonl` is never read.
 
-No tokenizer model is generated in this stage. The current corpus is small and synthetic; tokenizer
-scores on it are preliminary and cannot establish broad language coverage. Before model training,
-obtain reviewed and appropriately licensed text, record provenance, and benchmark vocabulary size
-against actual context length and CPU memory budgets.
+Text is pre-normalized with Unicode NFKC and SentencePiece uses identity normalization so
+Persian ZWNJ (U+200C) remains available as a boundary signal. Byte fallback covers unseen
+Unicode, punctuation, file paths, and code identifiers. Special token IDs are fixed for PAD,
+BOS, EOS, and UNK, with user/assistant/project boundary markers.
 
-## Safety and reproducibility
+Artifacts are written under `artifacts/tokenizer/`: model and vocabulary files for each
+candidate, a normalized training text file, and `benchmark.json`. The report measures
+validation pieces per whitespace-delimited word by language and record kind. This fertility
+metric is useful for comparison but is not a standalone quality score.
 
-This split is for data engineering only. It does not train model weights, generate a GGUF file,
-run project scaffolding, or execute generated code.
+## Important limitations
+
+The current corpus is small and synthetic. SentencePiece may produce a vocabulary smaller
+than the requested size because `hard_vocab_limit=False`; compare the actual vocabulary size
+in the report. These results are preliminary and cannot establish broad Persian/English coverage.
+No model weights are trained and no GGUF is generated in this phase.

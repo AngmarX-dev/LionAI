@@ -9,8 +9,8 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / "data" / "scratch"
-DEFAULT_OUTPUT = ROOT / "data" / "scratch" / "split_manifest.json"
+DATA_DIR = ROOT / "lionai" / "data" / "scratch"
+DEFAULT_OUTPUT = DATA_DIR / "split_manifest.json"
 
 
 def discover_files(data_dir: Path = DATA_DIR) -> list[Path]:
@@ -70,8 +70,6 @@ def build_manifest(
                 continue
             seen.add(record_id)
             language = item.get("language") or "unspecified"
-            # Keep task type and language isolated; all records sharing a domain
-            # within that group are assigned together to prevent topic leakage.
             group = f"{kind}\0{language}\0{domain.casefold()}"
             rows.append({
                 "id": record_id,
