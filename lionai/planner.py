@@ -1,4 +1,4 @@
-"""Natural-language project planning with technology-aware offline fallback."""
+"""Natural-language project planning with retrieval-backed offline fallback."""
 from __future__ import annotations
 
 import re
@@ -8,7 +8,6 @@ from .catalog import format_examples, retrieve_examples
 from .llm import LocalModel
 from .profiles import detect_profile
 from .schema import ProjectPlan
-
 
 SYSTEM = """You are LionAI Forge, a senior software architect and repository designer.
 Design a coherent, professional repository scaffold for the user's requested software.
@@ -38,17 +37,45 @@ Return JSON only, with no Markdown fences or commentary."""
 
 
 def _fallback_name(prompt: str, profile_key: str) -> str:
-    words = re.findall(r"[a-zA-Z0-9]+", prompt)[:2]
-    suffix = "-".join(words).lower()
+    stop = {
+        "a", "an", "the", "create", "build", "make", "develop", "design",
+        "project", "application", "app", "using", "with", "for", "and", "in",
+        "on", "of", "to", "from", "small", "simple", "starter",
+    }
+    words = [word.lower() for word in re.findall(r"[a-zA-Z0-9]+", prompt) if word.lower() not in stop]
+    suffix = "-".join(words[:2])
     return f"{suffix}-{profile_key}" if suffix else f"lionai-{profile_key}-starter"
+
+
+def _fallback_files(prompt: str, profile_key: str) -> list[dict[str, str]]:
+    """Combine the profile baseline with the closest same-profile curated example."""
+    profile = detect_profile(prompt)
+    files: list[dict[str, str]] = []
+    seen: set[str] = set()
+
+    def add(path: str, kind: str) -> None:
+        key = path.casefold()
+        if key not in seen:
+            seen.add(key)
+            files.append({"path": path, "kind": kind})
+
+    for path in profile.files:
+        add(path, "file")
+
+    examples = retrieve_examples(prompt, limit=1, profile_key=profile_key)
+    if examples:
+        for path, kind in examples[0]["files"]:
+            add(path, kind)
+
+    return files
 
 
 def fallback_plan(prompt: str) -> ProjectPlan:
     profile = detect_profile(prompt)
     return ProjectPlan(
         project_name=_fallback_name(prompt, profile.key),
-        summary=f"Offline starter structure for a {profile.label}; connect a local GGUF model for detailed planning.",
-        files=[{"path": path, "kind": "file"} for path in profile.files],
+        summary=f"Starter repository structure for {profile.label}, tailored to the requested project.",
+        files=_fallback_files(prompt, profile.key),
     )
 
 
@@ -64,14 +91,13 @@ class ProjectPlanner:
             raise ValueError("Describe the project first.")
         profile = detect_profile(prompt)
         system = SYSTEM.format(max_files=settings.max_files, profile=profile.label)
-        examples = retrieve_examples(prompt, limit=2)
+        examples = retrieve_examples(prompt, limit=2, profile_key=profile.key)
         if examples:
-            system += "\n\nRelevant repository examples (patterns only; adapt to the user's request):\n" + format_examples(examples)
+            system += "\n\nRelevant same-profile repository examples (patterns only; adapt to the user's request):\n" + format_examples(examples)
         try:
             raw = self.model.complete_json(system, prompt)
             return ProjectPlan.model_validate(raw).normalized(settings.max_files)
         except Exception as exc:
-            # Offline fallback keeps the CLI usable when no local model is running.
             self.used_fallback = True
             self.fallback_reason = str(exc).splitlines()[0][:180] or exc.__class__.__name__
             return fallback_plan(prompt).normalized(settings.max_files)
