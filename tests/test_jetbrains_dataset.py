@@ -1,5 +1,5 @@
 from lionai.jetbrains_dataset import (
-    extract_structure, make_instruction, safe_repo_name, safe_tree_path,
+    extract_structure, make_instruction, safe_repo_name, safe_tree_path, fetch_repository_tree_git,
 )
 
 
@@ -46,3 +46,26 @@ def test_make_instruction_keeps_provenance_and_only_paths():
 def test_safe_repo_name_has_fallback():
     assert safe_repo_name("My Cool Project") == "my-cool-project"
     assert safe_repo_name("***") == "generated-project"
+
+
+def test_git_tree_fallback_path_parser_uses_nul_delimiters(monkeypatch, tmp_path):
+    import subprocess
+    import lionai.jetbrains_dataset as module
+
+    calls = []
+
+    def fake_run(args, **kwargs):
+        calls.append(args)
+        if args[1] == "clone":
+            return subprocess.CompletedProcess(args, 0, stdout="", stderr="")
+        return subprocess.CompletedProcess(
+            args, 0, stdout=b"src/main.py\\0README.md\\0", stderr=b""
+        )
+
+    monkeypatch.setattr(module.subprocess, "run", fake_run)
+    monkeypatch.setattr(module.tempfile, "TemporaryDirectory",
+                        lambda **kwargs: __import__("contextlib").nullcontext(str(tmp_path)))
+    tree = fetch_repository_tree_git("owner/repo")
+    assert [entry["path"] for entry in tree] == ["src/main.py", "README.md"]
+    assert "--filter=blob:none" in calls[0]
+    assert "--no-checkout" in calls[0]

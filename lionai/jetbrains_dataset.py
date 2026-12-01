@@ -189,7 +189,7 @@ def fetch_repository_tree_git(full_name: str, timeout: int = 90) -> list[dict[st
             )
         paths = [
             raw.decode("utf-8", "replace")
-            for raw in listing.stdout.split(b"\\0") if raw
+            for raw in listing.stdout.split(b"\0") if raw
         ]
         return [{"path": path, "type": "blob"} for path in paths]
 
