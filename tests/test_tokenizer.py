@@ -1,7 +1,5 @@
 import json
-
 import pytest
-
 from lionai.tokenizer import load_split_texts, normalize_text
 
 
@@ -12,9 +10,16 @@ def test_nfkc_keeps_persian_zwnj():
     assert "ك" in normalized
 
 
-def test_load_split_texts_uses_only_manifest_records(tmp_path):
+def test_load_split_texts_includes_instruction_target(tmp_path):
     source = tmp_path / "instruction_batch_001.jsonl"
-    record = {"id": "sample-1", "input": "یک برنامه بساز", "domain": "python"}
+    record = {
+        "id": "sample-1", "input": "یک برنامه بساز", "domain": "python",
+        "expected_output": {
+            "project_name": "sample-app",
+            "directories": ["src"],
+            "files": ["src/main.py"],
+        },
+    }
     source.write_text(json.dumps(record, ensure_ascii=False) + "\n", encoding="utf-8")
     manifest = tmp_path / "manifest.json"
     manifest.write_text(json.dumps({
@@ -25,8 +30,25 @@ def test_load_split_texts_uses_only_manifest_records(tmp_path):
         }],
     }), encoding="utf-8")
     rows = load_split_texts(manifest, tmp_path, "train")
-    assert rows[0]["text"] == "یک برنامه بساز"
+    assert "<|user|>" in rows[0]["text"]
+    assert "<|assistant|>" in rows[0]["text"]
+    assert '"project_name": "sample-app"' in rows[0]["text"]
     assert rows[0]["language"] == "fa"
+
+
+def test_load_split_texts_rejects_missing_instruction_target(tmp_path):
+    source = tmp_path / "instruction_batch_001.jsonl"
+    source.write_text(json.dumps({"id": "sample-1", "input": "build it"}) + "\n", encoding="utf-8")
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text(json.dumps({
+        "evaluation_file_included": False,
+        "records_manifest": [{
+            "id": "sample-1", "source_file": source.name, "split": "train",
+            "kind": "instruction", "language": "en",
+        }],
+    }), encoding="utf-8")
+    with pytest.raises(ValueError, match="expected_output"):
+        load_split_texts(manifest, tmp_path, "train")
 
 
 def test_load_split_texts_rejects_manifest_with_evaluation(tmp_path):

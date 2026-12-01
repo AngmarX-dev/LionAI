@@ -1,4 +1,4 @@
-"""SentencePiece tokenizer training and held-out benchmarking for LionAI."""
+"""SentencePiece tokenizer training and held-out benchmarking for LionAI scratch data."""
 from __future__ import annotations
 
 import json
@@ -20,7 +20,7 @@ def load_split_texts(
 ) -> list[dict[str, str]]:
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     if manifest.get("evaluation_file_included") is not False:
-        raise ValueError("manifest must explicitly exclude evaluation.jsonl")
+        raise ValueError("manifest must explicitly exclude evaluation files")
     rows = [row for row in manifest.get("records_manifest", []) if row.get("split") == split]
     if not rows:
         raise ValueError(f"split '{split}' is empty")
@@ -45,10 +45,19 @@ def load_split_texts(
         record = cache[filename].get(row["id"])
         if record is None:
             raise ValueError(f"manifest ID {row['id']!r} missing from {filename}")
-        field = "input" if row["kind"] == "instruction" else "text"
-        text = record.get(field)
-        if not isinstance(text, str) or not text.strip():
-            raise ValueError(f"record {row['id']} has no usable {field}")
+        if row["kind"] == "instruction":
+            prompt = record.get("input")
+            target = record.get("expected_output")
+            if not isinstance(prompt, str) or not prompt.strip():
+                raise ValueError(f"instruction {row['id']} has no usable input")
+            if not isinstance(target, dict):
+                raise ValueError(f"instruction {row['id']} has no structured expected_output")
+            serialized_target = json.dumps(target, ensure_ascii=False, sort_keys=True)
+            text = f"<|user|>\n{prompt.strip()}\n<|assistant|>\n{serialized_target}"
+        else:
+            text = record.get("text")
+            if not isinstance(text, str) or not text.strip():
+                raise ValueError(f"record {row['id']} has no usable text")
         texts.append({
             "id": row["id"],
             "text": normalize_text(text),
@@ -136,13 +145,14 @@ def train_and_benchmark(
                 "byte_fallback": True,
             })
     report = {
-        "format_version": 1,
+        "format_version": 2,
         "dataset_manifest": str(manifest_path),
         "train_records": len(train_rows),
         "validation_records": len(validation_rows),
         "evaluation_file_used": False,
+        "instruction_targets_included": True,
         "results": results,
-        "warning": "Preliminary tokenizer measurements on a small synthetic seed corpus; not a model-quality result.",
+        "warning": "Experimental tokenizer measurements; these are not model-quality results.",
     }
     (output_dir / "benchmark.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return report

@@ -70,7 +70,11 @@ def build_manifest(
                 continue
             seen.add(record_id)
             language = item.get("language") or "unspecified"
-            group = f"{kind}\0{language}\0{domain.casefold()}"
+            source_group = item.get("source_group")
+            if isinstance(source_group, str) and source_group.strip():
+                group = f"{kind}\0source\0{source_group.casefold()}"
+            else:
+                group = f"{kind}\0{language}\0{domain.casefold()}"
             rows.append({
                 "id": record_id,
                 "kind": kind,
@@ -90,8 +94,8 @@ def build_manifest(
     if leakage:
         raise AssertionError(f"group leakage detected: {leakage[:5]}")
     return {
-        "format_version": 1,
-        "algorithm": "sha256_group_assignment",
+        "format_version": 2,
+        "algorithm": "sha256_source_or_domain_group_assignment",
         "ratios": {"train": train, "validation": validation, "holdout": 1 - train - validation},
         "records": len(rows),
         "split_counts": dict(sorted(counts.items())),
@@ -100,8 +104,8 @@ def build_manifest(
         "records_manifest": rows,
         "notes": [
             "Only instruction_batch_*.jsonl and pretraining_batch_*.jsonl are read.",
-            "lionai/data/evaluation.jsonl is intentionally excluded.",
-            "Groups are keyed by record type, explicit language (or unspecified), and domain.",
+            "evaluation_*.jsonl files are intentionally excluded.",
+            "External records are grouped by source_group; synthetic records use type/language/domain.",
             "Hash assignment is deterministic; actual ratios vary with the number and size of groups.",
             "This is a manifest, not tokenization or model training.",
         ],

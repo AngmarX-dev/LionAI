@@ -1,6 +1,9 @@
 # LionAI
 
-**LionAI Forge** is a CPU-first project-structure generator. Describe an application in natural language and LionAI asks a local GGUF model to design a project name and a complete, technology-agnostic directory/file tree. It supports Python, Flask, FastAPI, Node.js, React, Rust, C/C++, Go, Java, PHP, .NET, mobile, game, data/ML, static sites, and mixed repositories.
+LionAI Forge is a CPU-first project-structure generator. Describe an application in natural
+language and LionAI asks a local GGUF model to design a project name and a complete,
+technology-agnostic directory/file tree. It supports Python, Flask, FastAPI, Node.js, React,
+Rust, C/C++, Go, Java, PHP, .NET, mobile, game, data/ML, static sites and mixed repositories.
 
 ## Runtime design
 
@@ -13,40 +16,41 @@
 ## Experimental from-scratch model
 
 LionAI includes a small Llama-compatible decoder initialized from random weights and trained
-on its own synthetic seed corpus. It uses RoPE, RMSNorm, SwiGLU and causal attention. This is
-an engineering experiment, not a capable general-purpose assistant. Training, export and
-runtime validation details:
-- [Scratch training](docs/SCRATCH_TRAINING.md)
-- [GGUF F32 export and runtime validation](docs/GGUF_EXPORT.md)
+on original synthetic examples plus real project-template metadata/tree paths from JetBrains
+Research. This remains an engineering experiment, not a capable general-purpose assistant.
+
+- JETBRAINS_DATASET.md: dataset ingestion, provenance and license policy
+- DATASET_QUALITY.md: dataset quality and evaluation boundaries
+- SCRATCH_TRAINING.md: scratch training
+- GGUF_EXPORT.md: GGUF F32 export and runtime validation
 
 ## Quick start (Windows)
 
-```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -U pip
-pip install -e ".[dev]"
-Copy-Item .env.example .env
-```
+    py -3.11 -m venv .venv
+    .\.venv\Scripts\Activate.ps1
+    python -m pip install -U pip
+    pip install -e ".[dev]"
+    Copy-Item .env.example .env
 
-## Train and export
+## Import data, train and export
 
-```powershell
-pip install -e ".[training,export]"
-python -m lionai.data_split
-python scripts/train_tokenizer.py --vocab-sizes 512 --model-types unigram
-python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-512.model --epochs 1 --threads 4
-python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-512.model
-```
+Install optional training dependencies and provide a GitHub token for repository-tree
+requests. The importer downloads metadata and paths only, never source-code contents.
 
-The CI workflow builds llama.cpp and performs a short CPU inference smoke test directly
-against the original F32 GGUF; no quantization step is used. This validates runtime loading
-for that tested llama.cpp revision only. It does not establish language quality; the scratch model
+    pip install -e ".[training,export]"
+    $env:GITHUB_TOKEN = "YOUR_GITHUB_TOKEN"
+    python scripts/import_jetbrains_dataset.py
+    python -m lionai.data_split
+    python scripts/train_tokenizer.py --vocab-sizes 512 --model-types unigram
+    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-512.model --epochs 1 --threads 4
+    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-512.model
+
+CI builds llama.cpp and performs a short CPU inference smoke test directly against the
+original F32 GGUF; no quantization step is used. This validates runtime loading for that
+tested llama.cpp revision only. It does not establish language quality; the scratch model
 is extremely small and experimental.
 
 ## Development
 
-```bash
-pip install -e ".[dev]"
-pytest
-```
+    pip install -e ".[dev]"
+    pytest
