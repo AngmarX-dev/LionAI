@@ -1,0 +1,15 @@
+{"prompt":"Design a Python-based event booking backend with automated tests.","expected_profile":"python","required_paths":["src/main.py","pyproject.toml","tests/test_main.py"]}
+{"prompt":"Create a React and TypeScript customer support portal.","expected_profile":"typescript-web","required_paths":["src/App.tsx","src/components/.gitkeep","package.json"]}
+{"prompt":"Implement a Rust command line log analyzer.","expected_profile":"rust","required_paths":["src/main.rs","Cargo.toml","tests/integration.rs"]}
+{"prompt":"Set up a Go microservice for processing payment events.","expected_profile":"go","required_paths":["cmd/server/main.go","internal/service/service.go","go.mod"]}
+{"prompt":"Build a Java service with Spring and Maven.","expected_profile":"java","required_paths":["src/main/java/.gitkeep","pom.xml","src/test/java/.gitkeep"]}
+{"prompt":"Create a PHP website using Laravel conventions.","expected_profile":"php","required_paths":["public/index.php","routes/web.php","composer.json"]}
+{"prompt":"Write a portable C++ command-line utility compiled by CMake.","expected_profile":"cpp","required_paths":["src/main.cpp","CMakeLists.txt","tests/test_main.cpp"]}
+{"prompt":"Develop an ASP.NET API with a separate test project.","expected_profile":"dotnet","required_paths":["src/App/Program.cs","tests/App.Tests/Tests.cs"]}
+{"prompt":"Make a Flutter mobile client with shared assets.","expected_profile":"mobile","required_paths":["app/src/main/.gitkeep","assets/.gitkeep","README.md"]}
+{"prompt":"Prepare a PyTorch image dataset training pipeline.","expected_profile":"data","required_paths":["data/raw/.gitkeep","models/.gitkeep","pyproject.toml"]}
+{"prompt":"Provision a Kubernetes cluster with Terraform modules.","expected_profile":"infrastructure","required_paths":["terraform/main.tf","kubernetes/deployment.yaml","helm/Chart.yaml"]}
+{"prompt":"Create a Godot game with reusable scenes and scripts.","expected_profile":"game","required_paths":["Assets/Scripts/Core/GameManager.cs","Assets/Scenes/.gitkeep","README.md"]}
+{"prompt":"Build STM32 firmware for a temperature sensor.","expected_profile":"embedded","required_paths":["src/main.c","include/hal/gpio.h","platformio.ini"]}
+{"prompt":"Create a Qt Widgets desktop utility.","expected_profile":"desktop","required_paths":["src/main","src/ui/.gitkeep","tests/.gitkeep"]}
+{"prompt":"Build a static documentation generator for Markdown files.","expected_profile":"generic","required_paths":["src/.gitkeep","docs/architecture.md","README.md"]}
