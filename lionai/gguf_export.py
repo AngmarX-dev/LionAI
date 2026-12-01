@@ -97,12 +97,15 @@ def export_checkpoint(checkpoint_path: Path, tokenizer_path: Path, output_path: 
         writer.close()
     if not output_path.is_file() or output_path.stat().st_size < 1024:
         raise RuntimeError("GGUF export did not produce a valid-sized file")
+    unique_parameters = sum(
+        value.numel() for key, value in state.items() if key != "lm_head.weight"
+    )
     return {
         "format": "GGUF",
         "architecture": "llama",
         "quantization": "F32",
         "model_type": checkpoint["model_type"],
-        "parameters": sum(value.numel() for value in state.values()),
+        "parameters": unique_parameters,
         "vocab_size": processor.get_piece_size(),
         "file_size_bytes": output_path.stat().st_size,
         "output": str(output_path),
