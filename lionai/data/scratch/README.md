@@ -13,6 +13,7 @@ Original synthetic material authored specifically for the LionAI from-scratch ex
 - Batch 008: 88 bilingual architecture and systems passages (44 Persian and 44 English) covering 24 domain labels.
 - Batch 009: 20 bilingual project-structure instruction examples (10 Persian and 10 English) across 20 technology/domain labels.
 - Batch 010: 20 bilingual complex project-structure instruction examples (10 Persian and 10 English), emphasizing constraints, multi-stack boundaries, ambiguous requirements, and edge cases.
+- Batch 011: 24 bilingual deep computer-science pretraining passages (12 Persian and 12 English) covering operating systems, networking, compilers, concurrency, ML, and CPU optimization.
 
 ## Record formats
 Pretraining records contain stable ids, domain, language, text, provenance, batch, and review status. Instruction records use task=project_structure_generation with natural-language input and an expected output containing a project name, summary, directories, and files. Generated paths are examples only and must never be executed during validation.
