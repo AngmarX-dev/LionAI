@@ -41,6 +41,11 @@ def safe_tree_path(value: str) -> bool:
         return False
     if any(part.casefold() in SKIP_COMPONENTS for part in parts):
         return False
+    filename = parts[-1].casefold()
+    if filename.startswith(".env") and filename not in {".env.example", ".env.sample"}:
+        return False
+    if filename.endswith((".pem", ".key", ".p12", ".pfx", ".keystore", ".jks")):
+        return False
     return not SECRET_FILE.search(path)
 
 
@@ -196,6 +201,10 @@ def import_dataset(output_dir: Path = DEFAULT_OUTPUT, *, max_files: int = 250,
                             raise ValueError("no eligible paths in repository tree")
                         destination.append(make_instruction(dict(row), config, split,
                                                              directories, paths))
+                    except RuntimeError as exc:
+                        if "rate limit exhausted" in str(exc).casefold():
+                            raise
+                        skipped.append({"repository": full_name, "reason": str(exc)[:300]})
                     except Exception as exc:
                         skipped.append({"repository": full_name, "reason": str(exc)[:300]})
     finally:
