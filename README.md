@@ -29,17 +29,19 @@ not a vector database or semantic embedding model.
 ## Experimental from-scratch model
 
 LionAI includes a Llama-compatible decoder initialized from random weights and trained
-on original synthetic examples plus real project-template metadata/tree paths from JetBrains
-Research. The Medium preset uses 512 hidden dimensions, 8 attention heads and 12 decoder
-layers (about 50.9 million parameters at a 1,024-token vocabulary), exported as unquantized
-F32 GGUF (~203 MB of raw weights). CI bounds the CPU training smoke run to 32 optimizer steps;
-this validates the larger architecture/export/runtime path, not convergence or general language
-quality. This remains an engineering experiment, not a capable general-purpose assistant.
+on structured project-tree examples, including repository metadata and paths from licensed,
+public GitHub repositories. The current compact profile uses a 256-wide decoder, 8 attention
+heads, 4 layers and a 512-token context (about 4.7 million parameters). CI exports F32 GGUF,
+quantizes it to Q4_K_M, and checks CPU inference with llama.cpp. It also runs a blind set of
+cross-domain prompts and separately measures JSON validity and directory-tree integrity.
+This remains an experimental, narrowly scoped scaffold generator; successful GGUF loading
+does not establish broad language competence.
 
 - JETBRAINS_DATASET.md: dataset ingestion, provenance and license policy
 - DATASET_QUALITY.md: dataset quality and evaluation boundaries
 - SCRATCH_TRAINING.md: scratch training
-- GGUF_EXPORT.md: GGUF F32 export and runtime validation
+- GGUF_EXPORT.md: GGUF export and runtime validation
+- LM_STUDIO.md: Q4_K_M import and local validation
 
 ## Quick start (Windows)
 
@@ -63,10 +65,10 @@ requests. The importer downloads metadata and paths only, never source-code cont
     python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --d-model 512 --heads 8 --layers 12 --context-size 128 --batch-size 2 --threads 4
     python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
 
-CI builds llama.cpp and performs a short CPU inference smoke test directly against the
-original F32 GGUF; no quantization step is used. This validates runtime loading for that
-tested llama.cpp revision only. It does not establish language quality; the scratch model
-is extremely small and experimental.
+CI builds llama.cpp, tests the F32 GGUF, exports and tests Q4_K_M, and stores a blind
+generation report. See [LM Studio instructions](docs/LM_STUDIO.md) for importing the compact
+artifact. llama.cpp runtime success validates the GGUF execution path, not full LM Studio
+release compatibility or project-planning quality.
 
 ## Development
 
@@ -131,7 +133,7 @@ requests. Set `GITHUB_TOKEN` (or `GH_TOKEN`) in the environment; never put the t
 code or commit it:
 
     $env:GITHUB_TOKEN = "YOUR_GITHUB_TOKEN"
-    python scripts/collect_github_repositories.py --limit 1000
+    python scripts/collect_github_repositories.py --limit 1000 --max-candidates 8000
 
 The default maximum is 1,000 accepted repositories, with up to 4,000 candidates inspected.
 Increase the candidate budget if many repositories lack descriptions or approved licenses:
