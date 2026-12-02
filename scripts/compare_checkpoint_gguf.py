@@ -115,8 +115,8 @@ def main() -> int:
         # llama-cli does not expose a stable machine-readable stop reason in this invocation.
         # Keep that uncertainty explicit instead of labeling every incomplete response truncated.
         gguf_stop_reason = "unknown"
-        torch_paths = {(item["path"], item["kind"]) for item in torch_payload["files"]} if torch_payload else set()
-        gguf_paths = {(item["path"], item["kind"]) for item in gguf_payload["files"]} if gguf_payload else set()
+        torch_paths = {(item["path"], item["kind"]) for item in torch_payload["files"]} if torch_status == "valid" else set()
+        gguf_paths = {(item["path"], item["kind"]) for item in gguf_payload["files"]} if gguf_status == "valid" else set()
         union = torch_paths | gguf_paths
         results.append({
             "case_id": case_id,
