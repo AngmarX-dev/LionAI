@@ -37,7 +37,7 @@ jobs:
             -DLLAMA_BUILD_COMMON=ON \
             -DLLAMA_BUILD_TOOLS=ON \
             -DLLAMA_BUILD_SERVER=OFF
-          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-tokenize
+          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-tokenize llama-cli
       - name: Require exact SentencePiece and llama.cpp token-ID parity
         run: |
           python scripts/run_bpe_smoke_test.py \
@@ -46,7 +46,7 @@ jobs:
       - name: Load smoke GGUF and validate grammar-constrained CPU generation
         run: |
           set -o pipefail
-          printf '<|user|>Create a tiny project tree. JSON only.<|assistant|>\\n' > artifacts/bpe-smoke/runtime-prompt.txt
+          printf '<|user|>Create a tiny project tree. JSON only.<|assistant|>\n' > artifacts/bpe-smoke/runtime-prompt.txt
           timeout 90s llama.cpp/build/bin/llama-cli \\
             --model artifacts/bpe-smoke/lionai-bpe-tokenizer-smoke.gguf \\
             --grammar-file docs/project-tree.gbnf --ctx-size 128 \\
