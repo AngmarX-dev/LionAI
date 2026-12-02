@@ -84,6 +84,22 @@ def main() -> int:
     expected_tokens = [processor.id_to_piece(i) for i in range(processor.get_piece_size())]
     actual_tokens = field_value(reader, "tokenizer.ggml.tokens")
     tokens_match = actual_tokens == expected_tokens
+    expected_scores = [float(processor.get_score(i)) for i in range(processor.get_piece_size())]
+    actual_scores = field_value(reader, "tokenizer.ggml.scores")
+    scores_match = actual_scores is not None and np.allclose(actual_scores, expected_scores, rtol=0.0, atol=1e-6)
+    expected_types = [int(gguf.TokenType.NORMAL)] * len(expected_tokens)
+    if processor.unk_id() >= 0:
+        expected_types[processor.unk_id()] = int(gguf.TokenType.UNKNOWN)
+    for token_id in (processor.pad_id(), processor.bos_id(), processor.eos_id()):
+        if token_id >= 0:
+            expected_types[token_id] = int(gguf.TokenType.CONTROL)
+    for token_id, piece in enumerate(expected_tokens):
+        if piece.startswith("<0x") and piece.endswith(">"):
+            expected_types[token_id] = int(gguf.TokenType.BYTE)
+        elif piece in {"<|user|>", "<|assistant|>", "<|project|>"}:
+            expected_types[token_id] = int(gguf.TokenType.USER_DEFINED)
+    actual_types = field_value(reader, "tokenizer.ggml.token_type")
+    types_match = actual_types == expected_types
     metadata_checks = {
         "architecture": field_value(reader, "general.architecture") == "llama",
         "vocab_size": int(field_value(reader, "llama.vocab_size") or -1) == processor.get_piece_size(),
@@ -124,12 +140,14 @@ def main() -> int:
         "missing_tensors": missing,
         "mismatched_tensors": mismatched,
         "tokenizer_piece_ids_match": tokens_match,
+        "tokenizer_scores_match": bool(scores_match),
+        "tokenizer_token_types_match": bool(types_match),
         "metadata_checks": metadata_checks,
         "special_token_ids_match": special_match,
         "runtime_smoke_test": runtime,
     }
     report["passed"] = (
-        not missing and not mismatched and tokens_match
+        not missing and not mismatched and tokens_match and scores_match and types_match
         and all(metadata_checks.values()) and all(special_match.values())
         and (runtime is None or runtime["passed"])
     )
