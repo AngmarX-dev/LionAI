@@ -81,12 +81,13 @@ def _request_with_retry(client: Any, url: str, *, params: dict | None,
 
 def _search_repositories(client: Any, headers: dict[str, str],
                          max_candidates: int) -> list[dict]:
-    found: dict[str, dict] = {}
-    per_query_pages = 10  # GitHub Search API exposes at most 1,000 results per query.
+    """Collect candidates per language, then interleave buckets to avoid Python-first bias."""
+    buckets: list[list[dict]] = []
+    pages_per_language = min(10, max(1, (max_candidates + len(LANGUAGES) * 100 - 1)
+                                      // (len(LANGUAGES) * 100)))
     for language in LANGUAGES:
-        for page in range(1, per_query_pages + 1):
-            if len(found) >= max_candidates:
-                return list(found.values())[:max_candidates]
+        language_items: list[dict] = []
+        for page in range(1, pages_per_language + 1):
             payload = _request_with_retry(
                 client, f"{GITHUB_API}/search/repositories",
                 params={
@@ -96,15 +97,27 @@ def _search_repositories(client: Any, headers: dict[str, str],
                 headers=headers,
             )
             items = payload.get("items", [])
-            for item in items:
-                full_name = item.get("full_name")
-                if isinstance(full_name, str) and full_name not in found:
-                    found[full_name] = item
-                    if len(found) >= max_candidates:
-                        return list(found.values())[:max_candidates]
+            language_items.extend(
+                item for item in items if isinstance(item.get("full_name"), str)
+            )
             if len(items) < 100:
                 break
-    return list(found.values())[:max_candidates]
+        buckets.append(language_items)
+
+    found: list[dict] = []
+    seen: set[str] = set()
+    for index in range(max((len(bucket) for bucket in buckets), default=0)):
+        for bucket in buckets:
+            if index >= len(bucket):
+                continue
+            item = bucket[index]
+            full_name = item["full_name"]
+            if full_name not in seen:
+                seen.add(full_name)
+                found.append(item)
+                if len(found) >= max_candidates:
+                    return found
+    return found
 
 
 def _repository_tree(client: Any, headers: dict[str, str],
