@@ -169,7 +169,7 @@ def _deduplicate_existing_records(output: Path) -> set[str]:
     original_count = sum(1 for line in output.read_text(encoding="utf-8").splitlines() if line.strip())
     if len(unique_lines) != original_count:
         temporary = output.with_name(output.name + ".deduplicating")
-        temporary.write_text("\\n".join(unique_lines) + ("\\n" if unique_lines else ""), encoding="utf-8")
+        temporary.write_text("\n".join(unique_lines) + ("\n" if unique_lines else ""), encoding="utf-8")
         temporary.replace(output)
     return seen
 
