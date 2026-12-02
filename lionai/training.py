@@ -165,6 +165,8 @@ def train_scratch_model(
     device: str = "auto",
     patience: int = 3,
     min_delta: float = 0.001,
+    resume_from: Path | None = None,
+    checkpoint_every_steps: int = 100,
 ) -> dict[str, Any]:
     require_torch()
     try:
@@ -180,6 +182,8 @@ def train_scratch_model(
         raise ValueError("max_steps must be positive when provided")
     if patience < 1 or min_delta < 0:
         raise ValueError("patience must be positive and min_delta must be non-negative")
+    if checkpoint_every_steps < 1:
+        raise ValueError("checkpoint_every_steps must be positive")
     if device not in {"auto", "cpu", "cuda"}:
         raise ValueError("device must be one of: auto, cpu, cuda")
     if device == "cuda" and not torch.cuda.is_available():
@@ -205,7 +209,6 @@ def train_scratch_model(
     if len(validation_data) == 0:
         raise ValueError("not enough supervised validation tokens for one context window")
 
-    train_loader = DataLoader(train_data, batch_size=batch_size, shuffle=True, num_workers=0)
     validation_loader = DataLoader(validation_data, batch_size=batch_size, shuffle=False, num_workers=0)
     config = ScratchConfig(
         vocab_size=processor.get_piece_size(),
@@ -223,13 +226,75 @@ def train_scratch_model(
     best_epoch = 0
     epochs_without_improvement = 0
     stopped_early = False
+    start_epoch = 1
+    resume_batch_index = 0
+
+    def save_checkpoint(path: Path, epoch_number: int, next_batch_index: int) -> None:
+        payload = {
+            "format_version": 3,
+            "model_type": "lionai_decoder_scratch",
+            "config": config.to_dict(),
+            "model_state_dict": model.state_dict(),
+            "optimizer_state_dict": optimizer.state_dict(),
+            "epoch": epoch_number,
+            "batch_index_next": next_batch_index,
+            "global_step": global_step,
+            "history": history,
+            "best_validation_loss": best_validation_loss,
+            "best_epoch": best_epoch,
+            "epochs_without_improvement": epochs_without_improvement,
+            "seed": seed,
+            "tokenizer_model": tokenizer_model.name,
+            "tokenizer_special_ids": {
+                "pad": processor.pad_id(), "bos": processor.bos_id(),
+                "eos": processor.eos_id(), "unk": processor.unk_id(),
+                "user": processor.piece_to_id("<|user|>"),
+                "assistant": processor.piece_to_id("<|assistant|>"),
+            },
+            "python_rng_state": random.getstate(),
+            "torch_rng_state": torch.get_rng_state(),
+            "cuda_rng_state_all": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None,
+        }
+        temporary = path.with_suffix(path.suffix + ".tmp")
+        torch.save(payload, temporary)
+        temporary.replace(path)
+
+    if resume_from is not None:
+        if not resume_from.is_file():
+            raise FileNotFoundError(f"resume checkpoint not found: {resume_from}")
+        saved = torch.load(resume_from, map_location=device_obj, weights_only=False)
+        if saved.get("config") != config.to_dict():
+            raise ValueError("resume checkpoint model config does not match this training run")
+        if saved.get("tokenizer_model") != tokenizer_model.name:
+            raise ValueError("resume checkpoint tokenizer does not match this training run")
+        model.load_state_dict(saved["model_state_dict"])
+        optimizer.load_state_dict(saved["optimizer_state_dict"])
+        start_epoch = int(saved["epoch"])
+        resume_batch_index = int(saved.get("batch_index_next", 0))
+        global_step = int(saved.get("global_step", 0))
+        history = list(saved.get("history", []))
+        best_validation_loss = float(saved.get("best_validation_loss", float("inf")))
+        best_epoch = int(saved.get("best_epoch", 0))
+        epochs_without_improvement = int(saved.get("epochs_without_improvement", 0))
+        random.setstate(saved["python_rng_state"])
+        torch.set_rng_state(saved["torch_rng_state"].cpu())
+        if torch.cuda.is_available() and saved.get("cuda_rng_state_all") is not None:
+            torch.cuda.set_rng_state_all(saved["cuda_rng_state_all"])
+        print(f"Resuming at epoch {start_epoch}, batch {resume_batch_index}, optimizer step {global_step}")
     supervised_train_tokens = sum(sum(mask) for _, _, mask in train_data.examples)
     supervised_validation_tokens = sum(sum(mask) for _, _, mask in validation_data.examples)
-    for epoch in range(1, epochs + 1):
+    for epoch in range(start_epoch, epochs + 1):
         model.train()
         total_loss = 0.0
         supervised_tokens_seen = 0
-        for inputs, targets, loss_mask in train_loader:
+        epoch_generator = torch.Generator()
+        epoch_generator.manual_seed(seed + epoch)
+        train_loader = DataLoader(
+            train_data, batch_size=batch_size, shuffle=True, generator=epoch_generator, num_workers=0
+        )
+        for batch_index, (inputs, targets, loss_mask) in enumerate(train_loader):
+            if epoch == start_epoch and batch_index < resume_batch_index:
+                continue
             inputs = inputs.to(device_obj)
             targets = targets.to(device_obj)
             loss_mask = loss_mask.to(device_obj)
@@ -245,13 +310,15 @@ def train_scratch_model(
             global_step += 1
             total_loss += float(loss.item()) * token_count
             supervised_tokens_seen += token_count
+            if global_step % checkpoint_every_steps == 0:
+                save_checkpoint(output_dir / "checkpoint-last.pt", epoch, batch_index + 1)
             if max_steps is not None and global_step >= max_steps:
                 break
         train_loss = total_loss / max(1, supervised_tokens_seen)
         validation_loss = evaluate_loss(model, validation_loader, device_obj)
         history.append({"epoch": epoch, "train_loss": train_loss, "validation_loss": validation_loss, "steps": global_step})
         checkpoint = {
-            "format_version": 2,
+            "format_version": 3,
             "model_type": "lionai_decoder_scratch",
             "config": config.to_dict(),
             "model_state_dict": model.state_dict(),
@@ -272,7 +339,6 @@ def train_scratch_model(
             "supervised_training_tokens": supervised_train_tokens,
             "supervised_validation_tokens": supervised_validation_tokens,
         }
-        torch.save(checkpoint, output_dir / "checkpoint-last.pt")
         if validation_loss < best_validation_loss - min_delta:
             best_validation_loss = validation_loss
             best_epoch = epoch
@@ -280,6 +346,11 @@ def train_scratch_model(
             torch.save(checkpoint, output_dir / "checkpoint-best.pt")
         else:
             epochs_without_improvement += 1
+        resume_batch_index = 0
+        if epoch < epochs and not (max_steps is not None and global_step >= max_steps):
+            save_checkpoint(output_dir / "checkpoint-last.pt", epoch + 1, 0)
+        else:
+            save_checkpoint(output_dir / "checkpoint-last.pt", epoch, len(train_loader))
         if max_steps is not None and global_step >= max_steps:
             break
         if epochs_without_improvement >= patience:
@@ -295,6 +366,8 @@ def train_scratch_model(
         "parameters": count_parameters(model),
         "epochs": len(history),
         "max_steps": max_steps,
+        "checkpoint_every_steps": checkpoint_every_steps,
+        "resumed_from": str(resume_from) if resume_from else None,
         "optimizer_steps": global_step,
         "batch_size": batch_size,
         "learning_rate": learning_rate,
