@@ -38,7 +38,7 @@ def test_audit_accepts_current_repository_instruction_schema(tmp_path):
     assert report["passed"] is True
     assert report["records_scanned"] == 1
     assert report["record_types"] == {"instruction": 1, "pretraining": 0}
-    assert report["tree_entries"] == 3
+    assert report["tree_entries"] == 2
 
 
 def test_audit_reports_duplicate_ids_and_invalid_json(tmp_path):
@@ -106,10 +106,10 @@ def test_audit_accepts_legacy_synthetic_tree_and_metadata_provenance(tmp_path):
         },
         "metadata": {"source": "synthetic_authored_for_lionai"},
     }
-    source.write_text(json.dumps(row) + "\\n", encoding="utf-8")
+    source.write_text(json.dumps(row) + "\n", encoding="utf-8")
     report = audit_dataset([source])
     assert report["passed"] is True
-    assert report["tree_entries"] == 2
+    assert report["tree_entries"] == 3
 
 
 def test_audit_rejects_missing_parent_directories(tmp_path):
