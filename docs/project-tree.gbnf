@@ -1,13 +1,8 @@
-ws ::= [ ]*
-
-char ::= [a-zA-Z0-9_./ :,;()'&+@#-]
-
-string ::= "\"" char* "\""
-
+ws ::= [ \t\n]*
+json-escape ::= "\\" (["\\/bfnrt] | "u" [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F])
+json-char ::= [^"\\] | json-escape
+string ::= "\"" json-char* "\""
 kind ::= "\"file\"" | "\"directory\""
-
 entry ::= "{" ws "\"path\"" ws ":" ws string ws "," ws "\"kind\"" ws ":" ws kind ws "}"
-
 entries ::= entry | entry "," ws entries
-
 root ::= "{" ws "\"project_name\"" ws ":" ws string ws "," ws "\"summary\"" ws ":" ws string ws "," ws "\"files\"" ws ":" ws "[" ws entries ws "]" ws "}"
