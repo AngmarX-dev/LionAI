@@ -95,7 +95,17 @@ def make_instruction(row: dict[str, Any], config: str, split: str,
     prompt = f"Create a {language} software project based on this description: {description}"
     if topics:
         prompt += " Project topics: " + ", ".join(topics[:12]) + "."
-    prompt += " Propose a clear project name and organize a realistic directory and file tree."
+    prompt += (
+        " Choose a clear project name. Return only JSON with project_name, summary, "
+        "and files as objects containing path and kind (kind must be file or directory). "
+        "Include realistic folders and empty file placeholders only; do not generate code "
+        "or file contents."
+    )
+    structured_paths = sorted(
+        [{"path": path, "kind": "directory"} for path in directories]
+        + [{"path": path, "kind": "file"} for path in files],
+        key=lambda item: item["path"].casefold(),
+    )
     return {
         "id": f"jetbrains-{config}-{split}-{safe_repo_name(full_name)}",
         "task": "project_structure_generation",
@@ -106,8 +116,7 @@ def make_instruction(row: dict[str, Any], config: str, split: str,
         "expected_output": {
             "project_name": safe_repo_name(name),
             "summary": description[:500],
-            "directories": directories,
-            "files": files,
+            "files": structured_paths,
         },
         "metadata": {
             "source": DATASET_ID,
