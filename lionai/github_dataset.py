@@ -142,6 +142,38 @@ def _repository_tree(client: Any, headers: dict[str, str],
     return entries
 
 
+def _deduplicate_existing_records(output: Path) -> set[str]:
+    """Remove repeated record IDs before appending newly collected repositories."""
+    if not output.exists():
+        return set()
+
+    seen: set[str] = set()
+    unique_lines: list[str] = []
+    for line_number, line in enumerate(output.read_text(encoding="utf-8").splitlines(), start=1):
+        if not line.strip():
+            continue
+        try:
+            record = json.loads(line)
+        except json.JSONDecodeError as exc:
+            raise ValueError(f"Invalid JSON in {output} at line {line_number}: {exc.msg}") from exc
+        if not isinstance(record, dict):
+            raise ValueError(f"Expected a JSON object in {output} at line {line_number}")
+        record_id = record.get("id")
+        if not isinstance(record_id, str) or not record_id.strip():
+            raise ValueError(f"Missing record id in {output} at line {line_number}")
+        if record_id in seen:
+            continue
+        seen.add(record_id)
+        unique_lines.append(line)
+
+    original_count = sum(1 for line in output.read_text(encoding="utf-8").splitlines() if line.strip())
+    if len(unique_lines) != original_count:
+        temporary = output.with_name(output.name + ".deduplicating")
+        temporary.write_text("\\n".join(unique_lines) + ("\\n" if unique_lines else ""), encoding="utf-8")
+        temporary.replace(output)
+    return seen
+
+
 def collect_github_dataset(
     limit: int = 1000,
     output: Path = DEFAULT_OUTPUT,
@@ -166,11 +198,7 @@ def collect_github_dataset(
     }
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
-    existing_ids: set[str] = set()
-    if output.exists():
-        for line in output.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                existing_ids.add(json.loads(line)["id"])
+    existing_ids = _deduplicate_existing_records(output)
 
     candidates = _search_repositories(client, headers, max_candidates or max(limit * 4, limit))
     accepted = skipped_no_about = skipped_license = skipped_tree = skipped_duplicate = 0
@@ -192,7 +220,7 @@ def collect_github_dataset(
                 full_name = repo.get("full_name", "")
                 branch_name = repo.get("default_branch") or "main"
                 source = f"{full_name}@{branch_name}"
-                source_id = hashlib.sha256(source.casefold().encode("utf-8")).hexdigest()[:16]
+                source_id = hashlib.sha256(source.encode("utf-8")).hexdigest()[:16]
                 record_id = f"repo-{source_id}"
                 if record_id in existing_ids:
                     skipped_duplicate += 1
