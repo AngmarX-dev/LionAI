@@ -166,8 +166,12 @@ def audit_dataset(
 
             language = item.get("language")
             if not isinstance(language, str) or not language.strip():
-                errors.append({"file": str(path), "line": line_number, "error": "missing/invalid language"})
-                language = "unspecified"
+                if kind == "pretraining":
+                    # General prose/code-theory records are not tied to one programming language.
+                    language = "general"
+                else:
+                    errors.append({"file": str(path), "line": line_number, "error": "missing/invalid language"})
+                    language = "unspecified"
             language_counts[language] += 1
             domain_counts[item.get("domain") or "unspecified"] += 1
             text_characters += len(text)
