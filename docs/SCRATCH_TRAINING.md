@@ -35,6 +35,8 @@ python -m lionai.data_split
 python scripts/train_tokenizer.py --vocab-sizes 2048 --model-types unigram
 python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --epochs 10 --batch-size 2 --learning-rate 0.00015 --d-model 512 --heads 8 --layers 8 --context-size 512 --threads 4 --device cuda
 python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --output artifacts/gguf/lionai-scratch-f32.gguf
+python scripts/validate_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --gguf artifacts/gguf/lionai-scratch-f32.gguf --llama-cli C:\\path\\to\\llama-cli.exe
+python scripts/evaluate_holdout.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --device cuda
 ```
 
 If CUDA is unavailable, change `--device cuda` to `--device cpu`. CUDA training is recommended
@@ -42,8 +44,11 @@ on the RTX 4050; CPU inference remains the deployment target. Keep the tokenizer
 between training and export.
 
 Training writes `checkpoint-last.pt`, `checkpoint-best.pt`, and `training_report.json`.
-The best checkpoint is selected by validation cross-entropy, not by generation quality. Review
-the report and run held-out generation tests before treating the model as usable.
+The best checkpoint is selected by validation cross-entropy, not by generation quality. Training
+uses early stopping by default (`--patience 3 --min-delta 0.001`); the run stops after three
+validation checks without a meaningful improvement. Review `best_epoch` and `stopped_early` in
+the report. Run the holdout generation benchmark and GGUF fidelity validator before treating
+the model as usable.
 
 ## Data boundaries and limitations
 
