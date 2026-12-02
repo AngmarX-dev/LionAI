@@ -4,9 +4,14 @@ on:
     branches: ["rebuild/lionai-gguf-cpu"]
     paths: [".github/workflows/scratch-training.yml"]
   workflow_dispatch:
+    inputs:
+      resume_run_id:
+        description: "Previous run ID containing lionai-training-checkpoint (leave empty for a fresh run)"
+        required: false
+        type: string
 concurrency:
   group: lionai-scratch-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 permissions:
   contents: read
   actions: write
@@ -14,9 +19,17 @@ jobs:
   train-and-runtime-test:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[run-scratch]')
     runs-on: ubuntu-latest
-    timeout-minutes: 99999
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
+      - name: Restore resumable training state and exact dataset from a previous run
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.resume_run_id != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: lionai-training-checkpoint
+          run-id: ${{ inputs.resume_run_id }}
+          github-token: ${{ github.token }}
+          path: .
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -30,16 +43,19 @@ jobs:
           # Keep the CPU-only torch wheel installed above; torch is not a base dependency.
           python -m pip install -e .
       - name: Import JetBrains project templates and GitHub path trees
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/import_jetbrains_dataset.py --max-files 250
       - name: Expand licensed repository diversity across languages
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/collect_github_repositories.py --limit 250 --max-candidates 2400 --max-entries 250
       - name: Audit dataset quality and diversity
         run: python scripts/audit_dataset.py --json-out artifacts/dataset-audit/report.json
       - name: Build deterministic dataset split
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '' }}
         run: python -m lionai.data_split
       - name: Build llama.cpp tokenizer tool for the compatibility gate
         run: |
@@ -55,13 +71,50 @@ jobs:
             -DLLAMA_BUILD_SERVER=ON
           cmake --build llama.cpp/build --config Release --parallel 2 --target llama-tokenize
       - name: Require exact BPE tokenizer parity before any model training
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '' }}
         run: |
           python scripts/run_bpe_smoke_test.py \
             --vocab-size 2048 \
             --llama-tokenize llama.cpp/build/bin/llama-tokenize
-      - name: Train LionAI from random initialization with the verified tokenizer
+      - name: Verify restored tokenizer compatibility before resuming
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.resume_run_id != '' }}
         run: |
-          python scripts/train_scratch.py --tokenizer artifacts/bpe-smoke/lionai-bpe-smoke-2048.model --epochs 10 --batch-size 2 --context-size 512 --d-model 512 --heads 8 --layers 8 --threads 2 --device auto
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path("artifacts/bpe-smoke/bpe-smoke-report.json").read_text())
+          assert report.get("passed") is True, report
+          assert Path("artifacts/bpe-smoke/lionai-bpe-smoke-2048.model").is_file()
+          assert Path("artifacts/scratch-model/checkpoint-last.pt").is_file()
+          print("Restored tokenizer and checkpoint are present; training will verify their fingerprint.")
+          PY
+      - name: Train or resume LionAI from random initialization
+        run: |
+          RESUME_ARGS=()
+          if [[ -f artifacts/scratch-model/checkpoint-last.pt ]]; then
+            RESUME_ARGS+=(--resume-from artifacts/scratch-model/checkpoint-last.pt)
+          fi
+          python scripts/train_scratch.py \
+            --tokenizer artifacts/bpe-smoke/lionai-bpe-smoke-2048.model \
+            --epochs 10 --batch-size 2 --context-size 512 \
+            --d-model 512 --heads 8 --layers 8 --threads 2 --device auto \
+            --checkpoint-every-steps 100 \
+            "${RESUME_ARGS[@]}"
+      - name: Save resumable checkpoint and exact training inputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-training-checkpoint
+          path: |
+            lionai/data/scratch/*.jsonl
+            lionai/data/scratch/split_manifest.json
+            lionai/data/scratch/jetbrains_import_report.json
+            artifacts/bpe-smoke/
+            artifacts/scratch-model/checkpoint-last.pt
+            artifacts/scratch-model/checkpoint-best.pt
+            artifacts/scratch-model/training_report.json
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Export F32 GGUF
         run: |
           python scripts/export_gguf.py \
