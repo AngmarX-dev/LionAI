@@ -47,12 +47,12 @@ jobs:
         run: |
           set -o pipefail
           printf '<|user|>Create a tiny project tree. JSON only.<|assistant|>\n' > artifacts/bpe-smoke/runtime-prompt.txt
-          timeout 90s llama.cpp/build/bin/llama-cli \\
-            --model artifacts/bpe-smoke/lionai-bpe-tokenizer-smoke.gguf \\
-            --grammar-file docs/project-tree.gbnf --ctx-size 128 \\
-            --file artifacts/bpe-smoke/runtime-prompt.txt \\
-            --n-predict 96 --temp 0.1 --threads 2 \\
-            --no-display-prompt --single-turn \\
+          timeout 90s llama.cpp/build/bin/llama-cli \
+            --model artifacts/bpe-smoke/lionai-bpe-tokenizer-smoke.gguf \
+            --grammar-file docs/project-tree.gbnf --ctx-size 128 \
+            --file artifacts/bpe-smoke/runtime-prompt.txt \
+            --n-predict 96 --temp 0.1 --threads 2 \
+            --no-display-prompt --single-turn \
             > artifacts/bpe-smoke/llama-runtime-smoke.txt 2>&1
           python - <<'PY'
           from pathlib import Path
