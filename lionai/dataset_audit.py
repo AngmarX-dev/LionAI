@@ -38,6 +38,8 @@ def instruction_subject(value: str) -> str:
         r"\.\s*choose a descriptive project name.*$",
         r"\.\s*return json with project_name.*$",
         r"\.\s*infer a suitable project name.*$",
+        r"\.\s*infer a suitable root name.*$",
+        r"\.\s*output only the project structure as json.*$",
         r"\.\s*select a meaningful project name.*$",
         r"\.\s*use sensible conventions.*$",
     )
