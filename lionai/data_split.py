@@ -93,7 +93,7 @@ def build_manifest(
                 subject = instruction_subject(text_value)
             else:
                 subject = normalize_text(text_value)
-            prompt_key = f"{kind}\0prompt\0{language.casefold()}\0{subject}" if subject else source_key
+            prompt_key = f"{kind}\0prompt\0{subject}" if subject else source_key
 
             rows.append({
                 "id": record_id,
