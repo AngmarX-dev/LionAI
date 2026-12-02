@@ -45,6 +45,7 @@ def export_checkpoint(checkpoint_path: Path, tokenizer_path: Path, output_path: 
         writer.add_head_count(int(config["n_heads"]))
         writer.add_head_count_kv(int(config["n_heads"]))
         writer.add_layer_norm_rms_eps(float(config.get("rms_norm_eps", 1e-5)))
+        writer.add_vocab_size(int(processor.get_piece_size()))
         writer.add_tokenizer_model("llama")
         writer.add_tokenizer_pre("default")
         tokens = [processor.id_to_piece(i) for i in range(processor.get_piece_size())]
