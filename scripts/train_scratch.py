@@ -27,6 +27,8 @@ def main() -> int:
     parser.add_argument("--layers", type=int, default=8)
     parser.add_argument("--threads", type=int, default=4)
     parser.add_argument("--max-steps", type=int, default=None, help="Optional optimizer-step cap for bounded CPU runs")
+    parser.add_argument("--patience", type=int, default=3, help="Stop after this many validation checks without improvement")
+    parser.add_argument("--min-delta", type=float, default=0.001, help="Minimum validation-loss improvement to reset patience")
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto",
                         help="Use CUDA when available, otherwise CPU")
     parser.add_argument("--seed", type=int, default=42)
@@ -36,7 +38,7 @@ def main() -> int:
         epochs=args.epochs, batch_size=args.batch_size, learning_rate=args.learning_rate,
         context_size=args.context_size, d_model=args.d_model, n_heads=args.heads,
         n_layers=args.layers, num_threads=args.threads, seed=args.seed, max_steps=args.max_steps,
-        device=args.device,
+        device=args.device, patience=args.patience, min_delta=args.min_delta,
     )
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0
