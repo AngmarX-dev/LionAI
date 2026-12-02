@@ -35,7 +35,7 @@ python -m lionai.data_split
 python scripts/train_tokenizer.py --vocab-sizes 2048 --model-types unigram
 python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --epochs 10 --batch-size 2 --learning-rate 0.00015 --d-model 512 --heads 8 --layers 8 --context-size 512 --threads 4 --device cuda
 python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --output artifacts/gguf/lionai-scratch-f32.gguf
-python scripts/validate_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --gguf artifacts/gguf/lionai-scratch-f32.gguf --llama-cli C:\\path\\to\\llama-cli.exe
+python scripts/validate_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --gguf artifacts/gguf/lionai-scratch-f32.gguf --llama-cli C:\path\to\llama-cli.exe
 python scripts/evaluate_holdout.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --device cuda
 ```
 
