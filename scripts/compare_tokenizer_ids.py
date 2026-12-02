@@ -13,6 +13,13 @@ from lionai.tokenizer import normalize_text
 
 
 DEFAULT_PROMPTS = [
+    {"name": "user_marker_only", "text": "<|user|>"},
+    {"name": "user_marker_newline", "text": "<|user|>\\n"},
+    {"name": "user_marker_plain_text", "text": "<|user|>X"},
+    {"name": "assistant_marker_only", "text": "<|assistant|>"},
+    {"name": "assistant_marker_newline", "text": "<|assistant|>\\n"},
+    {"name": "plain_newline", "text": "\\n"},
+    {"name": "plain_text", "text": "X"},
     {
         "name": "english_project_request",
         "text": "<|user|>\nCreate a Python Flask project with authentication, database, API and tests.\n<|assistant|>\n",
@@ -109,6 +116,13 @@ def run_comparison(
         sentencepiece_ids = processor.encode(normalized, out_type=int)
         llama_ids = tokenize_with_llama(llama_tokenize, gguf_path, normalized)
         mismatch = first_difference(sentencepiece_ids, llama_ids)
+        if mismatch is not None:
+            for field, token_id_key in (
+                ("sentencepiece_piece", "sentencepiece_id"),
+                ("llama_cpp_piece", "llama_cpp_id"),
+            ):
+                token_id = mismatch.get(token_id_key)
+                mismatch[field] = processor.id_to_piece(token_id) if token_id is not None else None
         results.append({
             "name": name,
             "exact_match": mismatch is None,
@@ -129,10 +143,10 @@ def run_comparison(
         "tokenizer_model": str(tokenizer_path),
         "normalization": "NFKC via lionai.tokenizer.normalize_text before both runtimes",
         "special_token_parsing": "enabled in llama-tokenize; SentencePiece user-defined symbols",
-        "bos_policy": "default GGUF behavior (exporter currently writes add_bos=false)",
+        "bos_policy": "disabled on both sides: GGUF add_bos_token=false and llama-tokenize --no-bos",
         "results": results,
         "note": (
-            "A pass means exact token-ID parity for these prompts only. It does not prove "
+            "The diagnostic cases isolate control markers from surrounding text. A pass means exact token-ID parity for these prompts only. It does not prove "
             "model-layer or logits parity. If IDs differ, inspect the first differing index, "
             "normalization, special-token handling, and GGUF tokenizer metadata before proceeding."
         ),
