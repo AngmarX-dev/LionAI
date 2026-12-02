@@ -16,13 +16,15 @@ def main() -> int:
     parser.add_argument("--manifest", type=Path, default=ROOT / "lionai/data/scratch/split_manifest.json")
     parser.add_argument("--data-dir", type=Path, default=ROOT / "lionai/data/scratch")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "artifacts/scratch-model")
-    parser.add_argument("--epochs", type=int, default=3)
-    parser.add_argument("--batch-size", type=int, default=4)
-    parser.add_argument("--learning-rate", type=float, default=3e-4)
+    # The former 4.7M-parameter profile was useful for pipeline tests but too small
+    # to learn reliable conditional project-tree generation from this corpus.
+    parser.add_argument("--epochs", type=int, default=10)
+    parser.add_argument("--batch-size", type=int, default=2)
+    parser.add_argument("--learning-rate", type=float, default=1.5e-4)
     parser.add_argument("--context-size", type=int, default=512)
-    parser.add_argument("--d-model", type=int, default=256)
+    parser.add_argument("--d-model", type=int, default=512)
     parser.add_argument("--heads", type=int, default=8)
-    parser.add_argument("--layers", type=int, default=4)
+    parser.add_argument("--layers", type=int, default=8)
     parser.add_argument("--threads", type=int, default=4)
     parser.add_argument("--max-steps", type=int, default=None, help="Optional optimizer-step cap for bounded CPU runs")
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto",
