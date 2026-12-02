@@ -22,19 +22,21 @@ PROMPTS = [
 
 
 def generate_torch(model: Any, processor: Any, prompt: str, context_size: int,
-                   max_tokens: int, device: Any) -> str:
+                   max_tokens: int, device: Any) -> tuple[str, int, str]:
     ids = processor.encode("<|user|>\n" + prompt + "\n<|assistant|>\n", out_type=int)
     generated: list[int] = []
+    stop_reason = "max_tokens"
     model.eval()
     with torch.no_grad():
         for _ in range(max_tokens):
             inputs = torch.tensor([ids[-context_size:]], dtype=torch.long, device=device)
             token_id = int(model(inputs)[0, -1].argmax().item())
             if token_id == processor.eos_id():
+                stop_reason = "eos"
                 break
             generated.append(token_id)
             ids.append(token_id)
-    return processor.decode(generated)
+    return processor.decode(generated), len(generated), stop_reason
 
 
 def generate_gguf(cli: Path, model: Path, prompt: str, context_size: int,
@@ -50,13 +52,23 @@ def generate_gguf(cli: Path, model: Path, prompt: str, context_size: int,
     return completed.stdout, completed.returncode, completed.stderr[-2000:]
 
 
-def parse_and_validate(text: str) -> tuple[dict[str, Any] | None, str | None]:
+def parse_and_validate(text: str) -> tuple[dict[str, Any] | None, str, str | None]:
+    """Classify generation failures without conflating truncation and bad schemas."""
     try:
         payload = extract_json_object(text)
+    except json.JSONDecodeError as exc:
+        return None, "malformed_json", str(exc)
+    except ValueError as exc:
+        message = str(exc)
+        if "incomplete JSON object" in message:
+            return None, "incomplete_json", message
+        return None, "no_json", message
+
+    try:
         validate_project_tree(payload)
-        return payload, None
-    except (ValueError, json.JSONDecodeError) as exc:
-        return None, str(exc)
+    except ValueError as exc:
+        return payload, "schema_invalid", str(exc)
+    return payload, "valid", None
 
 
 def main() -> int:
@@ -67,7 +79,8 @@ def main() -> int:
     parser.add_argument("--llama-cli", type=Path, required=True)
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     parser.add_argument("--threads", type=int, default=2)
-    parser.add_argument("--max-tokens", type=int, default=256)
+    parser.add_argument("--max-tokens", type=int, default=448,
+                        help="Generation budget; default leaves room inside the 512-token context.")
     parser.add_argument("--output", type=Path, default=ROOT / "artifacts/evaluation/checkpoint-gguf-comparison.json")
     args = parser.parse_args()
 
@@ -87,22 +100,35 @@ def main() -> int:
 
     results = []
     for case_id, prompt in PROMPTS:
-        torch_text = generate_torch(model, processor, prompt, config.context_size,
-                                    args.max_tokens, device)
+        torch_text, torch_generated_tokens, torch_stop_reason = generate_torch(
+            model, processor, prompt, config.context_size, args.max_tokens, device
+        )
         gguf_text, returncode, stderr = generate_gguf(
             args.llama_cli, args.gguf, prompt, config.context_size,
             args.max_tokens, args.threads,
         )
-        torch_payload, torch_error = parse_and_validate(torch_text)
-        gguf_payload, gguf_error = parse_and_validate(gguf_text) if returncode == 0 else (None, "llama.cpp process failed")
+        torch_payload, torch_status, torch_error = parse_and_validate(torch_text)
+        if returncode == 0:
+            gguf_payload, gguf_status, gguf_error = parse_and_validate(gguf_text)
+        else:
+            gguf_payload, gguf_status, gguf_error = None, "runtime_error", "llama.cpp process failed"
+        # llama-cli does not expose a stable machine-readable stop reason in this invocation.
+        # Keep that uncertainty explicit instead of labeling every incomplete response truncated.
+        gguf_stop_reason = "unknown"
         torch_paths = {(item["path"], item["kind"]) for item in torch_payload["files"]} if torch_payload else set()
         gguf_paths = {(item["path"], item["kind"]) for item in gguf_payload["files"]} if gguf_payload else set()
         union = torch_paths | gguf_paths
         results.append({
             "case_id": case_id,
             "llama_cli_returncode": returncode,
-            "torch_json_valid": torch_payload is not None,
-            "gguf_json_valid": gguf_payload is not None,
+            "torch_json_valid": torch_status == "valid",
+            "gguf_json_valid": gguf_status == "valid",
+            "torch_status": torch_status,
+            "gguf_status": gguf_status,
+            "torch_generated_tokens": torch_generated_tokens,
+            "torch_stop_reason": torch_stop_reason,
+            "torch_token_limit_reached": torch_stop_reason == "max_tokens",
+            "gguf_stop_reason": gguf_stop_reason,
             "same_project_name": bool(torch_payload and gguf_payload and
                                       torch_payload["project_name"] == gguf_payload["project_name"]),
             "same_json_structure": bool(torch_payload and gguf_payload and torch_payload == gguf_payload),
@@ -125,7 +151,11 @@ def main() -> int:
             "identical_json": sum(item["same_json_structure"] for item in results),
             "mean_path_jaccard": round(sum(item["path_set_jaccard"] for item in results) / max(1, len(results)), 4),
         },
-        "note": "This compares outputs on identical prompts; small numeric differences may still change greedy token choices near ties.",
+        "note": ("Outputs are classified as valid, incomplete_json, malformed_json, no_json, "
+                 "schema_invalid, or runtime_error. incomplete_json is not automatically proof "
+                 "of a token-limit hit. PyTorch reports its exact stop reason; llama-cli stop "
+                 "reason remains unknown in this invocation. Small numeric differences may "
+                 "change greedy token choices near ties."),
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
