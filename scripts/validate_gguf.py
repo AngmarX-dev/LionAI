@@ -124,7 +124,7 @@ def main() -> int:
     if args.llama_cli is not None:
         command = [
             str(args.llama_cli), "--model", str(args.gguf),
-            "--prompt", "<|user|>\\nCreate a small project tree.\\n<|assistant|>\\n",
+            "--prompt", "<|user|>\nCreate a small project tree.\n<|assistant|>\n",
             "--n-predict", "8", "--ctx-size", str(config["context_size"]),
             "--threads", str(args.threads), "--no-display-prompt", "--single-turn",
         ]
