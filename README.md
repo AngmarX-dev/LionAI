@@ -63,9 +63,12 @@ requests. The importer downloads metadata and paths only, never source-code cont
     python scripts/import_jetbrains_dataset.py
     python scripts/audit_dataset.py --json-out artifacts/dataset-audit/report.json
     python -m lionai.data_split
-    python scripts/train_tokenizer.py --vocab-sizes 2048 --model-types unigram
-    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --epochs 10 --d-model 512 --heads 8 --layers 8 --context-size 512 --batch-size 2 --learning-rate 0.00015 --threads 4 --device cuda
-    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model
+    python scripts/run_bpe_smoke_test.py --llama-tokenize "C:\\path\\to\\llama-tokenize.exe"
+
+Only continue if `artifacts/bpe-smoke/bpe-smoke-report.json` reports `"passed": true`:
+
+    python scripts/train_scratch.py --tokenizer artifacts/bpe-smoke/lionai-bpe-smoke-2048.model --epochs 10 --d-model 512 --heads 8 --layers 8 --context-size 512 --batch-size 2 --learning-rate 0.00015 --threads 4 --device cuda
+    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/bpe-smoke/lionai-bpe-smoke-2048.model
 
 CI builds llama.cpp, tests the F32 GGUF, exports and tests Q4_K_M, and stores a blind
 generation report. See [LM Studio instructions](docs/LM_STUDIO.md) for importing the compact
