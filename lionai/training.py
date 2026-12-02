@@ -33,6 +33,8 @@ def encode_rows(rows: list[dict[str, str]], processor: Any) -> list[tuple[list[i
     """
     sequences: list[tuple[list[int], int]] = []
     assistant_id = processor.piece_to_id("<|assistant|>")
+    if assistant_id == processor.unk_id() or processor.id_to_piece(assistant_id) != "<|assistant|>":
+        raise ValueError("tokenizer must contain <|assistant|> as a dedicated user-defined token")
     for row in rows:
         text = row["text"]
         encoded = processor.encode(text, out_type=int)
@@ -257,6 +259,12 @@ def train_scratch_model(
             "epoch": epoch,
             "seed": seed,
             "tokenizer_model": tokenizer_model.name,
+            "tokenizer_special_ids": {
+                "pad": processor.pad_id(), "bos": processor.bos_id(),
+                "eos": processor.eos_id(), "unk": processor.unk_id(),
+                "user": processor.piece_to_id("<|user|>"),
+                "assistant": assistant_id,
+            },
             "training_records": len(train_rows),
             "validation_records": len(validation_rows),
             "training_tokens": sum(len(ids) for ids, _ in train_sequences),
@@ -291,6 +299,12 @@ def train_scratch_model(
         "batch_size": batch_size,
         "learning_rate": learning_rate,
         "seed": seed,
+        "tokenizer_special_ids": {
+            "pad": processor.pad_id(), "bos": processor.bos_id(),
+            "eos": processor.eos_id(), "unk": processor.unk_id(),
+            "user": processor.piece_to_id("<|user|>"),
+            "assistant": assistant_id,
+        },
         "train_records": len(train_rows),
         "validation_records": len(validation_rows),
         "train_tokens": sum(len(ids) for ids, _ in train_sequences),
