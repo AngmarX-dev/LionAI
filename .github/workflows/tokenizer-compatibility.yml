@@ -1,0 +1,56 @@
+name: LionAI Tokenizer Compatibility Gate
+on:
+  push:
+    branches: ["rebuild/lionai-gguf-cpu"]
+  pull_request:
+    branches: ["rebuild/lionai-gguf-cpu"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tokenizer-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install CPU-only tokenizer and GGUF dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install sentencepiece numpy gguf
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e .
+      - name: Build deterministic training-only split
+        run: python -m lionai.data_split
+      - name: Build llama.cpp tokenizer executable
+        run: |
+          git clone --depth 1 https://github.com/ggml-org/llama.cpp.git
+          cmake -S llama.cpp -B llama.cpp/build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DGGML_NATIVE=OFF \
+            -DLLAMA_CURL=OFF \
+            -DLLAMA_BUILD_TESTS=OFF \
+            -DLLAMA_BUILD_EXAMPLES=OFF \
+            -DLLAMA_BUILD_COMMON=ON \
+            -DLLAMA_BUILD_TOOLS=ON \
+            -DLLAMA_BUILD_SERVER=OFF
+          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-tokenize
+      - name: Require exact SentencePiece and llama.cpp token-ID parity
+        run: |
+          python scripts/run_bpe_smoke_test.py \
+            --vocab-size 2048 \
+            --llama-tokenize llama.cpp/build/bin/llama-tokenize
+      - name: Upload tokenizer diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-tokenizer-parity-report
+          path: |
+            artifacts/bpe-smoke/bpe-smoke-report.json
+            artifacts/bpe-smoke/tokenizer-parity.json
+            artifacts/bpe-smoke/lionai-bpe-smoke-2048.vocab
+          if-no-files-found: ignore
+          retention-days: 14
