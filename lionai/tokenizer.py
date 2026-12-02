@@ -14,6 +14,45 @@ def normalize_text(value: str) -> str:
     return unicodedata.normalize("NFKC", value)
 
 
+def normalize_instruction_output(value: dict[str, Any]) -> dict[str, Any]:
+    """Convert legacy split path lists into the canonical {path, kind} schema."""
+    files = value.get("files", [])
+    directories = value.get("directories", [])
+    if files and all(isinstance(entry, dict) for entry in files):
+        entries = list(files)
+        if isinstance(directories, list):
+            entries.extend({"path": path, "kind": "directory"} for path in directories)
+    elif (
+        isinstance(files, list)
+        and all(isinstance(entry, str) for entry in files)
+        and isinstance(directories, list)
+        and all(isinstance(entry, str) for entry in directories)
+    ):
+        entries = (
+            [{"path": path, "kind": "directory"} for path in directories]
+            + [{"path": path, "kind": "file"} for path in files]
+        )
+    else:
+        raise ValueError("instruction expected_output must contain path objects or separate path lists")
+
+    normalized = []
+    for entry in entries:
+        if not isinstance(entry, dict):
+            raise ValueError("instruction output path entries must be objects")
+        path, kind = entry.get("path"), entry.get("kind")
+        if not isinstance(path, str) or not path.strip() or kind not in {"file", "directory"}:
+            raise ValueError(f"invalid project path entry: {entry!r}")
+        normalized.append({"path": path, "kind": kind})
+    if not normalized:
+        raise ValueError("instruction expected_output has no file or directory paths")
+    normalized.sort(key=lambda item: item["path"].casefold())
+    return {
+        "project_name": value.get("project_name", ""),
+        "summary": value.get("summary", ""),
+        "files": normalized,
+    }
+
+
 def load_split_texts(
     manifest_path: Path,
     data_dir: Path,
@@ -53,7 +92,8 @@ def load_split_texts(
                 raise ValueError(f"instruction {row['id']} has no usable input")
             if not isinstance(target, dict):
                 raise ValueError(f"instruction {row['id']} has no structured expected_output")
-            serialized_target = json.dumps(target, ensure_ascii=False, sort_keys=True)
+            normalized_target = normalize_instruction_output(target)
+            serialized_target = json.dumps(normalized_target, ensure_ascii=False, sort_keys=True)
             text = f"<|user|>\n{prompt.strip()}\n<|assistant|>\n{serialized_target}"
         else:
             text = record.get("text")
