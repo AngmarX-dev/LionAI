@@ -202,8 +202,13 @@ def train_scratch_model(
     train_rows = load_split_texts(manifest_path, data_dir, "train")
     validation_rows = load_split_texts(manifest_path, data_dir, "validation")
     fingerprint = hashlib.sha256()
-    fingerprint.update(manifest_path.read_bytes())
-    source_names = sorted({row["source_file"] for row in train_rows + validation_rows})
+    manifest_bytes = manifest_path.read_bytes()
+    fingerprint.update(manifest_bytes)
+    manifest_data = json.loads(manifest_bytes)
+    source_names = sorted({
+        row["source_file"] for row in manifest_data.get("records_manifest", [])
+        if row.get("split") in {"train", "validation"}
+    })
     for source_name in source_names:
         source_path = data_dir / source_name
         fingerprint.update(source_name.encode("utf-8"))
