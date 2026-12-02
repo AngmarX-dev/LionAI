@@ -71,6 +71,7 @@ def tokenize_with_llama(
             "-f", str(prompt_path),
             "--ids",
             "--no-escape",
+            "--no-bos",
             "--log-disable",
         ]
         completed = subprocess.run(
