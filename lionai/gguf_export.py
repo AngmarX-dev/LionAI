@@ -69,6 +69,10 @@ def export_checkpoint(checkpoint_path: Path, tokenizer_path: Path, output_path: 
         writer.add_unk_token_id(int(processor.unk_id()))
         if processor.pad_id() >= 0:
             writer.add_pad_token_id(int(processor.pad_id()))
+        # The tokenizer is trained with add_dummy_prefix=False. Persist the
+        # matching GGUF flag or llama.cpp will inject an extra ▁ token after
+        # control markers and silently shift every subsequent token ID.
+        writer.add_add_space_prefix(False)
         writer.add_add_bos_token(False)
         writer.add_add_eos_token(False)
 
