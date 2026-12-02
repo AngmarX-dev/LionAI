@@ -15,7 +15,7 @@ from urllib.parse import quote
 
 import httpx
 
-from .repository_importer import DEFAULT_OUTPUT, make_record
+from .repository_importer import DEFAULT_OUTPUT, infer_languages, make_record
 
 GITHUB_API = "https://api.github.com"
 ALLOWED_LICENSES = {"MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause"}
