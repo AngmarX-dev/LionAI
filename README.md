@@ -57,6 +57,7 @@ requests. The importer downloads metadata and paths only, never source-code cont
     pip install -e ".[training,export]"
     $env:GITHUB_TOKEN = "YOUR_GITHUB_TOKEN"
     python scripts/import_jetbrains_dataset.py
+    python scripts/audit_dataset.py --json-out artifacts/dataset-audit/report.json
     python -m lionai.data_split
     python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
     python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --d-model 512 --heads 8 --layers 12 --context-size 128 --batch-size 2 --threads 4
