@@ -10,6 +10,7 @@ on:
       - "scripts/export_gguf.py"
       - "scripts/evaluate_generation.py"
       - "docs/project-tree.gbnf"
+      - "docs/LM_STUDIO.md"
       - "scripts/import_jetbrains_dataset.py"
       - "pyproject.toml"
       - "docs/GGUF_EXPORT.md"
@@ -165,7 +166,7 @@ jobs:
           retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
-          name: lionai-scratch-gguf-f32-runtime-tested
+          name: lionai-scratch-gguf-q4-k-m-runtime-tested
           path: |
             artifacts/gguf/lionai-scratch-f32.gguf
             artifacts/gguf/lionai-scratch-Q4_K_M.gguf
