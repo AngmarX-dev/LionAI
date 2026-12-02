@@ -83,7 +83,7 @@ def test_audit_rejects_unsafe_paths_and_file_parent_conflicts(tmp_path):
 def test_audit_checks_pretraining_provenance(tmp_path):
     source = tmp_path / "pretraining_batch_001.jsonl"
     source.write_text(json.dumps({
-        "id": "p-1", "domain": "architecture", "language": "en",
+        "id": "p-1", "domain": "architecture",
         "text": "A modular system has boundaries.", "source": "synthetic_authored_for_lionai",
     }) + "\n", encoding="utf-8")
     report = audit_dataset([source])
