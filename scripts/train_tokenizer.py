@@ -15,8 +15,8 @@ def main() -> int:
     parser.add_argument("--manifest", type=Path, default=ROOT / "lionai/data/scratch/split_manifest.json")
     parser.add_argument("--data-dir", type=Path, default=ROOT / "lionai/data/scratch")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "artifacts/tokenizer")
-    parser.add_argument("--vocab-sizes", default="8000,12000")
-    parser.add_argument("--model-types", default="unigram,bpe")
+    parser.add_argument("--vocab-sizes", default="2048")
+    parser.add_argument("--model-types", default="unigram")
     args = parser.parse_args()
     report = train_and_benchmark(
         args.manifest,
