@@ -8,6 +8,8 @@ on:
       - "scripts/train_tokenizer.py"
       - "scripts/train_scratch.py"
       - "scripts/export_gguf.py"
+      - "scripts/evaluate_generation.py"
+      - "docs/project-tree.gbnf"
       - "scripts/import_jetbrains_dataset.py"
       - "pyproject.toml"
       - "docs/GGUF_EXPORT.md"
@@ -149,20 +151,6 @@ jobs:
               "lm_studio_compatibility": "GGUF Llama architecture; verify import in target LM Studio release",
           }
           Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\\n")
-          print(report)
-          PY
-      - name: Record F32 model size and runtime result
-        run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          model = Path("artifacts/gguf/lionai-scratch-f32.gguf")
-          report = {
-              "format": "GGUF F32",
-              "f32_bytes": model.stat().st_size,
-              "runtime_test": "passed (llama.cpp generated tokens on CPU)"
-          }
-          Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\n")
           print(report)
           PY
       - name: Preserve dataset import and split reports even if training fails
