@@ -95,8 +95,9 @@ def test_normalize_instruction_output_converts_legacy_path_lists():
         "project_name": "research",
         "summary": "Research folders",
         "files": [
-            {"path": "README.md", "kind": "file"},
+            {"path": "data", "kind": "directory"},
             {"path": "data/raw", "kind": "directory"},
             {"path": "docs", "kind": "directory"},
+            {"path": "README.md", "kind": "file"},
         ],
     }
