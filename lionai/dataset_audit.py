@@ -98,6 +98,8 @@ def _validate_tree(files: Sequence[Any]) -> list[str]:
             parent = "/".join(parts[:depth])
             if kinds.get(parent) == "file":
                 errors.append(f"file used as parent: {parent!r} -> {path!r}")
+            elif parent not in kinds:
+                errors.append(f"missing parent directory: {parent!r} -> {path!r}")
         if kind == "file" and any(
             other.startswith(path + "/") for other in kinds
         ):
