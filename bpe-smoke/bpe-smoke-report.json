@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "experiment": "sentencepiece-bpe-vs-llama.cpp",
+  "tokenizer": "C:\\Users\\ehsan\\Documents\\LionAI\\artifacts\\bpe-smoke\\lionai-bpe-smoke-2048.model",
+  "gguf": "C:\\Users\\ehsan\\Documents\\LionAI\\artifacts\\bpe-smoke\\lionai-bpe-tokenizer-smoke.gguf",
+  "export": {
+    "format": "GGUF",
+    "architecture": "llama",
+    "quantization": "F32",
+    "model_type": "lionai_decoder_scratch",
+    "parameters": 82016,
+    "vocab_size": 2048,
+    "file_size_bytes": 632960,
+    "output": "C:\\Users\\ehsan\\Documents\\LionAI\\artifacts\\bpe-smoke\\lionai-bpe-tokenizer-smoke.gguf",
+    "warning": "GGUF container export completed; runtime compatibility still requires llama.cpp load testing.",
+    "smoke_only": true,
+    "production_architecture_changed": false
+  },
+  "parity_report": "C:\\Users\\ehsan\\Documents\\LionAI\\artifacts\\bpe-smoke\\tokenizer-parity.json",
+  "parity_exit_code": 2,
+  "passed": false,
+  "production_transformer_changed": false,
+  "production_dataset_changed": false,
+  "production_checkpoint_reused": false
+}
