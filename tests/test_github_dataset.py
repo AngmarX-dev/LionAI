@@ -1,6 +1,6 @@
 import json
 
-from lionai.github_dataset import collect_github_dataset
+from lionai.github_dataset import _deduplicate_existing_records, collect_github_dataset
 
 
 class FakeResponse:
@@ -77,3 +77,42 @@ def test_collector_rejects_missing_token(tmp_path):
 
     with pytest.raises(ValueError, match="GITHUB_TOKEN"):
         collect_github_dataset(limit=1, output=tmp_path / "data.jsonl", token="")
+
+
+
+def test_collector_deduplicates_existing_jsonl_before_appending(tmp_path):
+    output = tmp_path / "repositories.jsonl"
+    first = {"id": "repo-existing", "input": "first copy"}
+    duplicate = {"id": "repo-existing", "input": "duplicate copy"}
+    another = {"id": "repo-other", "input": "keep"}
+    output.write_text(
+        "\\n".join(json.dumps(row) for row in (first, duplicate, another)) + "\\n",
+        encoding="utf-8",
+    )
+
+    existing_ids = _deduplicate_existing_records(output)
+    rows = [json.loads(line) for line in output.read_text(encoding="utf-8").splitlines()]
+
+    assert existing_ids == {"repo-existing", "repo-other"}
+    assert rows == [first, another]
+
+
+def test_collector_repository_id_uses_same_canonical_source_as_record(tmp_path):
+    import hashlib
+
+    repo = {
+        "full_name": "Owner/UpperCaseRepo", "name": "UpperCaseRepo",
+        "description": "A compact demo project",
+        "license": {"spdx_id": "MIT"}, "default_branch": "Main",
+        "stargazers_count": 1, "html_url": "https://github.com/Owner/UpperCaseRepo",
+    }
+    output = tmp_path / "repositories.jsonl"
+    report = collect_github_dataset(
+        limit=1, output=output, token="test-token", client=FakeClient([repo])
+    )
+    row = json.loads(output.read_text(encoding="utf-8").splitlines()[0])
+    source = "Owner/UpperCaseRepo@Main"
+    expected_id = "repo-" + hashlib.sha256(source.encode("utf-8")).hexdigest()[:16]
+
+    assert report["accepted"] == 1
+    assert row["id"] == expected_id
