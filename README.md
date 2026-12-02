@@ -83,3 +83,29 @@ accuracy, required-path recall, and structural-integrity checks (duplicate paths
 collisions, and file-as-parent conflicts). This currently evaluates the rule-based offline
 fallback, not neural-model generation. Profile accuracy is based on the lightweight keyword
 classifier; required-path recall is the more useful measure of how complete its baseline tree is.
+
+
+## Learn from an existing repository
+
+LionAI can convert a repository tree into a supervised instruction record. It accepts a local checkout or a public GitHub repository URL. The importer records relative paths, file/directory kinds and filename-extension language hints; it does **not** open source files or collect file contents. It skips common generated/vendor directories, symlinks and obvious secret/credential files, and caps each imported tree at 500 entries.
+
+Import a local checkout:
+
+    python scripts/import_repository.py ./path/to/repository
+
+Import a public GitHub repository (optionally pin a branch):
+
+    python scripts/import_repository.py https://github.com/owner/repository/tree/main
+
+Optionally supply the task represented by the repository:
+
+    python scripts/import_repository.py ./path/to/repository --prompt "Create a modular Python API with authentication and tests."
+
+The default output is appended to `lionai/data/scratch/instruction_batch_repositories.jsonl`, which is discovered by the existing data-split pipeline. Re-importing the same source is rejected to avoid accidental duplicates. Rebuild the manifest and train a fresh model to apply new data:
+
+    python -m lionai.data_split
+    python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
+    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 3 --d-model 512 --heads 8 --layers 12 --context-size 128 --batch-size 2 --threads 4
+    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
+
+The importer assigns a source group so examples from one repository stay together in a single data split and cannot leak across train/validation/holdout. One repository is only one training example; import many diverse, appropriately licensed repositories and evaluate on unseen repositories. The current training command starts from random initialization; it does not fine-tune or resume the previous GGUF.
