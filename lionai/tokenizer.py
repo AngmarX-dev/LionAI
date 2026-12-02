@@ -45,6 +45,15 @@ def normalize_instruction_output(value: dict[str, Any]) -> dict[str, Any]:
         normalized.append({"path": path, "kind": kind})
     if not normalized:
         raise ValueError("instruction expected_output has no file or directory paths")
+    by_path = {item["path"]: item for item in normalized}
+    for item in list(normalized):
+        parent = item["path"].rpartition("/")[0]
+        while parent:
+            if parent not in by_path:
+                parent_entry = {"path": parent, "kind": "directory"}
+                normalized.append(parent_entry)
+                by_path[parent] = parent_entry
+            parent = parent.rpartition("/")[0]
     normalized.sort(key=lambda item: item["path"].casefold())
     return {
         "project_name": value.get("project_name", ""),
