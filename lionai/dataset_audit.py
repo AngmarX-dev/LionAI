@@ -263,7 +263,9 @@ def audit_dataset(
             if not left_tokens:
                 continue
             for right_record, right_tokens in tokenized[index + 1:]:
-                if not right_tokens:
+                # Repeated IDs are reported as data-integrity errors above; do not
+                # compare a record with another copy of itself as a near-duplicate.
+                if left_record["id"] == right_record["id"] or not right_tokens:
                     continue
                 score = jaccard(left_tokens, right_tokens)
                 if score >= near_duplicate_threshold:
