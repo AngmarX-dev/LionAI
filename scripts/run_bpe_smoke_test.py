@@ -138,6 +138,8 @@ def main() -> None:
         "production_transformer_changed": False,
         "production_dataset_changed": False,
         "production_checkpoint_reused": False,
+        "sentencepiece_add_dummy_prefix": False,
+        "gguf_add_space_prefix": False,
     }
     result_path = args.output_dir / "bpe-smoke-report.json"
     result_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
