@@ -39,7 +39,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install sentencepiece numpy gguf datasets "httpx>=0.27,<1"
           python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install -e . --no-deps
+          # Install the package's declared runtime dependencies (pydantic, python-dotenv, httpx).
+          # Keep the CPU-only torch wheel installed above; torch is not a base dependency.
+          python -m pip install -e .
       - name: Import JetBrains project templates and GitHub path trees
         env:
           GITHUB_TOKEN: ${{ github.token }}
