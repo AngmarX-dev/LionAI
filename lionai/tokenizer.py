@@ -187,6 +187,8 @@ def train_and_benchmark(
                 "character_coverage": 1.0,
                 "byte_fallback": True,
                 "normalization_rule_name": "identity",
+                "add_dummy_prefix": False,
+                "remove_extra_whitespaces": False,
                 "hard_vocab_limit": False,
                 "pad_id": 0,
                 "bos_id": 1,
