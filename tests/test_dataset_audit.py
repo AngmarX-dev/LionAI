@@ -89,3 +89,14 @@ def test_audit_checks_pretraining_provenance(tmp_path):
     report = audit_dataset([source])
     assert report["passed"] is True
     assert report["record_types"] == {"instruction": 0, "pretraining": 1}
+
+
+def test_audit_rejects_missing_parent_directories(tmp_path):
+    source = tmp_path / "instruction_batch_repositories.jsonl"
+    row = _instruction(files=[
+        {"path": "missing/src/main.py", "kind": "file"},
+    ])
+    source.write_text(json.dumps(row) + "\n", encoding="utf-8")
+    report = audit_dataset([source])
+    assert report["passed"] is False
+    assert any("missing parent directory" in error["error"] for error in report["errors"])
