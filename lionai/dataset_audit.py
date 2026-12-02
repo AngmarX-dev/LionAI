@@ -187,7 +187,7 @@ def audit_dataset(
                         errors.append({"file": str(path), "line": line_number, "error": "missing expected_output.summary"})
                     tree = expected.get("files")
                     directories = expected.get("directories", [])
-                    if isinstance(tree, list) and all(isinstance(entry, dict) for entry in tree):
+                    if isinstance(tree, list) and tree and all(isinstance(entry, dict) for entry in tree):
                         normalized_tree = list(tree)
                     elif (
                         isinstance(tree, list)
@@ -200,6 +200,14 @@ def audit_dataset(
                             [{"path": entry, "kind": "directory"} for entry in directories]
                             + [{"path": entry, "kind": "file"} for entry in tree]
                         )
+                        known_paths = {entry["path"] for entry in normalized_tree}
+                        for entry in list(normalized_tree):
+                            parent = entry["path"].rpartition("/")[0]
+                            while parent:
+                                if parent not in known_paths:
+                                    normalized_tree.append({"path": parent, "kind": "directory"})
+                                    known_paths.add(parent)
+                                parent = parent.rpartition("/")[0]
                     else:
                         normalized_tree = []
                     if not normalized_tree:
