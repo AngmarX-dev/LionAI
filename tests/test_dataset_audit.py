@@ -91,6 +91,27 @@ def test_audit_checks_pretraining_provenance(tmp_path):
     assert report["record_types"] == {"instruction": 0, "pretraining": 1}
 
 
+def test_audit_accepts_legacy_synthetic_tree_and_metadata_provenance(tmp_path):
+    source = tmp_path / "instruction_batch_012.jsonl"
+    row = {
+        "id": "forge-1",
+        "domain": "folder-only",
+        "language": "en",
+        "input": "Create a folder-only research project.",
+        "expected_output": {
+            "project_name": "research",
+            "summary": "A research folder layout.",
+            "directories": ["data/raw", "docs"],
+            "files": [],
+        },
+        "metadata": {"source": "synthetic_authored_for_lionai"},
+    }
+    source.write_text(json.dumps(row) + "\\n", encoding="utf-8")
+    report = audit_dataset([source])
+    assert report["passed"] is True
+    assert report["tree_entries"] == 2
+
+
 def test_audit_rejects_missing_parent_directories(tmp_path):
     source = tmp_path / "instruction_batch_repositories.jsonl"
     row = _instruction(files=[
