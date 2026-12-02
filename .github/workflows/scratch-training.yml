@@ -87,7 +87,8 @@ jobs:
       - name: Run CPU inference directly on the F32 GGUF
         run: |
           set -o pipefail
-          PROMPT=$(printf '<|user|>\nCreate a small Python project structure for a photo organizer. Return only JSON with project_name, summary, and files as objects containing path and kind.\n<|assistant|>\n')
+          # Keep the smoke-test prompt comfortably below the model's 128-token context.
+          PROMPT=$(printf '<|user|>\nCreate a photo organizer project tree. JSON only: project_name, summary, files with path and kind.\n<|assistant|>\n')
           timeout 120s llama.cpp/build/bin/llama-cli \
             --model artifacts/gguf/lionai-scratch-f32.gguf \
             --prompt "$PROMPT" --n-predict 96 --temp 0.1 --threads 2 \
