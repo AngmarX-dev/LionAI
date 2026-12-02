@@ -186,22 +186,43 @@ def audit_dataset(
                     if not isinstance(expected.get("summary"), str) or not expected["summary"].strip():
                         errors.append({"file": str(path), "line": line_number, "error": "missing expected_output.summary"})
                     tree = expected.get("files")
-                    if not isinstance(tree, list) or not tree:
-                        errors.append({"file": str(path), "line": line_number, "error": "expected_output.files must be a non-empty list"})
+                    directories = expected.get("directories", [])
+                    if isinstance(tree, list) and all(isinstance(entry, dict) for entry in tree):
+                        normalized_tree = list(tree)
+                    elif (
+                        isinstance(tree, list)
+                        and all(isinstance(entry, str) for entry in tree)
+                        and isinstance(directories, list)
+                        and all(isinstance(entry, str) for entry in directories)
+                    ):
+                        # Older synthetic batches store directory and file paths separately.
+                        normalized_tree = (
+                            [{"path": entry, "kind": "directory"} for entry in directories]
+                            + [{"path": entry, "kind": "file"} for entry in tree]
+                        )
                     else:
-                        tree_entries += len(tree)
-                        for problem in _validate_tree(tree):
+                        normalized_tree = []
+                    if not normalized_tree:
+                        errors.append({"file": str(path), "line": line_number, "error": "expected_output must contain at least one valid file or directory path"})
+                    else:
+                        tree_entries += len(normalized_tree)
+                        for problem in _validate_tree(normalized_tree):
                             errors.append({"file": str(path), "line": line_number, "error": problem})
                 source_group = item.get("source_group")
                 source_repository = item.get("source_repository")
+                metadata = item.get("metadata") if isinstance(item.get("metadata"), dict) else {}
+                provenance = metadata.get("source")
                 if not isinstance(source_group, str) or not source_group.strip():
-                    errors.append({"file": str(path), "line": line_number, "error": "missing source_group"})
-                    missing_source_metadata += 1
-                else:
-                    source_groups.add(source_group.casefold())
+                    if isinstance(provenance, str) and provenance.strip():
+                        source_group = f"{provenance}:{record_id}"
+                    else:
+                        errors.append({"file": str(path), "line": line_number, "error": "missing source_group"})
+                        missing_source_metadata += 1
+                source_groups.add(source_group.casefold())
                 if not isinstance(source_repository, str) or not source_repository.strip():
-                    errors.append({"file": str(path), "line": line_number, "error": "missing source_repository"})
-                    missing_source_metadata += 1
+                    if not isinstance(provenance, str) or not provenance.strip():
+                        errors.append({"file": str(path), "line": line_number, "error": "missing source_repository"})
+                        missing_source_metadata += 1
                 subject = instruction_subject(text)
                 normalized = subject or normalize_text(text)
             else:
