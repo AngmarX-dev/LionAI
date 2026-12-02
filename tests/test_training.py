@@ -40,3 +40,20 @@ def test_masked_cross_entropy_ignores_unselected_positions():
     mask = torch.tensor([[True, False]])
     loss = masked_cross_entropy(logits, targets, mask)
     assert float(loss.item()) < 0.001
+
+
+def test_instruction_encoding_rejects_missing_dedicated_assistant_token():
+    from lionai.training import encode_rows
+
+    class MissingMarkerTokenizer:
+        def piece_to_id(self, piece):
+            return 0
+
+        def unk_id(self):
+            return 0
+
+        def id_to_piece(self, token_id):
+            return "<unk>"
+
+    with pytest.raises(ValueError, match="dedicated user-defined token"):
+        encode_rows([{"id": "sample-1", "kind": "instruction", "text": "<|user|> prompt <|assistant|> target"}], MissingMarkerTokenizer())
