@@ -30,9 +30,11 @@ not a vector database or semantic embedding model.
 
 LionAI includes a Llama-compatible decoder initialized from random weights and trained
 on structured project-tree examples, including repository metadata and paths from licensed,
-public GitHub repositories. The current compact profile uses a 256-wide decoder, 8 attention
-heads, 4 layers and a 512-token context (about 4.7 million parameters). CI exports F32 GGUF,
-quantizes it to Q4_K_M, and checks CPU inference with llama.cpp. It also runs a blind set of
+public GitHub repositories. The earlier 256-wide, 4-layer profile (about 4.7 million parameters) was only a pipeline
+smoke test and did not produce reliable project-tree output. The recommended retraining
+profile is width 512, 8 attention heads, 8 layers and a 512-token context (about 34 million
+parameters with a 2,048-token vocabulary). CI exports F32 GGUF, quantizes it to Q4_K_M,
+and checks CPU inference with llama.cpp. It also runs a blind set of
 cross-domain prompts and separately measures JSON validity and directory-tree integrity.
 This remains an experimental, narrowly scoped scaffold generator; successful GGUF loading
 does not establish broad language competence.
@@ -61,9 +63,9 @@ requests. The importer downloads metadata and paths only, never source-code cont
     python scripts/import_jetbrains_dataset.py
     python scripts/audit_dataset.py --json-out artifacts/dataset-audit/report.json
     python -m lionai.data_split
-    python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
-    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --d-model 512 --heads 8 --layers 12 --context-size 128 --batch-size 2 --threads 4
-    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
+    python scripts/train_tokenizer.py --vocab-sizes 2048 --model-types unigram
+    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --epochs 10 --d-model 512 --heads 8 --layers 8 --context-size 512 --batch-size 2 --learning-rate 0.00015 --threads 4 --device cuda
+    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model
 
 CI builds llama.cpp, tests the F32 GGUF, exports and tests Q4_K_M, and stores a blind
 generation report. See [LM Studio instructions](docs/LM_STUDIO.md) for importing the compact
@@ -107,9 +109,9 @@ Optionally supply the task represented by the repository:
 The default output is appended to `lionai/data/scratch/instruction_batch_repositories.jsonl`, which is discovered by the existing data-split pipeline. Re-importing the same source is rejected to avoid accidental duplicates. Rebuild the manifest and train a fresh model to apply new data:
 
     python -m lionai.data_split
-    python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
-    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 3 --d-model 512 --heads 8 --layers 12 --context-size 128 --batch-size 2 --threads 4
-    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
+    python scripts/train_tokenizer.py --vocab-sizes 2048 --model-types unigram
+    python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --epochs 10 --d-model 512 --heads 8 --layers 8 --context-size 512 --batch-size 2 --learning-rate 0.00015 --threads 4 --device cuda
+    python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model
 
 The importer assigns a source group so examples from one repository stay together in a single data split and cannot leak across train/validation/holdout. One repository is only one training example; import many diverse, appropriately licensed repositories and evaluate on unseen repositories. The current training command starts from random initialization; it does not fine-tune or resume the previous GGUF.
 
