@@ -14,11 +14,11 @@ from lionai.tokenizer import normalize_text
 
 DEFAULT_PROMPTS = [
     {"name": "user_marker_only", "text": "<|user|>"},
-    {"name": "user_marker_newline", "text": "<|user|>\\n"},
+    {"name": "user_marker_newline", "text": "<|user|>\n"},
     {"name": "user_marker_plain_text", "text": "<|user|>X"},
     {"name": "assistant_marker_only", "text": "<|assistant|>"},
-    {"name": "assistant_marker_newline", "text": "<|assistant|>\\n"},
-    {"name": "plain_newline", "text": "\\n"},
+    {"name": "assistant_marker_newline", "text": "<|assistant|>\n"},
+    {"name": "plain_newline", "text": "\n"},
     {"name": "plain_text", "text": "X"},
     {
         "name": "english_project_request",
