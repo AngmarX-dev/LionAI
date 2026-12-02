@@ -46,7 +46,7 @@ jobs:
       - name: Load smoke GGUF and validate grammar-constrained CPU decoding
         run: |
           set -o pipefail
-          printf '<|user|>Create a tiny project tree. JSON only.<|assistant|>\\n' > artifacts/bpe-smoke/runtime-prompt.txt
+          printf '<|user|>Create a tiny project tree. JSON only.<|assistant|>\n' > artifacts/bpe-smoke/runtime-prompt.txt
           timeout 90s llama.cpp/build/bin/llama-cli \
             --model artifacts/bpe-smoke/lionai-bpe-tokenizer-smoke.gguf \
             --grammar-file docs/project-tree.gbnf --ctx-size 512 \
