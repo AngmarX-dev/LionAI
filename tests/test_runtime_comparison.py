@@ -1,14 +1,4 @@
-import importlib.util
-from pathlib import Path
-
-
-_SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "compare_checkpoint_gguf.py"
-_SPEC = importlib.util.spec_from_file_location("compare_checkpoint_gguf", _SCRIPT)
-_MODULE = importlib.util.module_from_spec(_SPEC)
-assert _SPEC is not None and _SPEC.loader is not None
-_SPEC.loader.exec_module(_MODULE)
-parse_and_validate = _MODULE.parse_and_validate
-
+from lionai.runtime_evaluation import parse_and_validate
 
 def test_comparison_classifies_valid_json():
     payload, status, error = parse_and_validate(
