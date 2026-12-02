@@ -39,7 +39,13 @@ def run_case(cli: Path, model: Path, grammar: Path, case: dict, threads: int) ->
         "--temp", "0.1", "--threads", str(threads),
         "--no-display-prompt", "--single-turn",
     ]
-    completed = subprocess.run(command, capture_output=True, text=True, timeout=180, check=False)
+    try:
+        completed = subprocess.run(command, capture_output=True, text=True, timeout=180, check=False)
+    except subprocess.TimeoutExpired as exc:
+        return {
+            "id": case["id"], "returncode": None, "valid_json": False,
+            "valid_tree": False, "error": f"inference timed out: {exc}",
+        }
     raw = completed.stdout
     result = {"id": case["id"], "returncode": completed.returncode}
     if completed.returncode != 0:
