@@ -12,7 +12,7 @@ import torch
 
 from lionai.scratch_model import LionDecoder, ScratchConfig
 from lionai.tokenizer import normalize_text
-from lionai.structure_validation import extract_json_object, validate_project_tree
+from lionai.runtime_evaluation import parse_and_validate
 
 ROOT = Path(__file__).resolve().parents[1]
 PROMPTS = [
@@ -52,25 +52,6 @@ def generate_gguf(cli: Path, model: Path, prompt: str, context_size: int,
     ]
     completed = subprocess.run(command, capture_output=True, text=True, timeout=180, check=False)
     return completed.stdout, completed.returncode, completed.stderr[-2000:]
-
-
-def parse_and_validate(text: str) -> tuple[dict[str, Any] | None, str, str | None]:
-    """Classify generation failures without conflating truncation and bad schemas."""
-    try:
-        payload = extract_json_object(text)
-    except json.JSONDecodeError as exc:
-        return None, "malformed_json", str(exc)
-    except ValueError as exc:
-        message = str(exc)
-        if "incomplete JSON object" in message:
-            return None, "incomplete_json", message
-        return None, "no_json", message
-
-    try:
-        validate_project_tree(payload)
-    except ValueError as exc:
-        return payload, "schema_invalid", str(exc)
-    return payload, "valid", None
 
 
 def main() -> int:
