@@ -65,7 +65,7 @@ def validate_project_tree(value: dict[str, Any]) -> dict[str, Any]:
             raise ValueError(f"duplicate or case-colliding path: {path!r}")
         paths[key] = kind
 
-    for key, kind in paths.items():
+    for key in paths:
         parts = key.split("/")
         for depth in range(1, len(parts)):
             parent = "/".join(parts[:depth])
@@ -73,6 +73,7 @@ def validate_project_tree(value: dict[str, Any]) -> dict[str, Any]:
                 raise ValueError(f"missing parent directory: {parent!r}")
             if paths[parent] != "directory":
                 raise ValueError(f"file used as parent: {parent!r}")
+    for key, kind in paths.items():
         if kind == "file" and any(other.startswith(key + "/") for other in paths):
             raise ValueError(f"file has descendants: {key!r}")
     return value
