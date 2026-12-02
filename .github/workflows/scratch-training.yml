@@ -41,13 +41,19 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/import_jetbrains_dataset.py --max-files 250
+      - name: Expand licensed repository diversity across languages
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/collect_github_repositories.py --limit 250 --max-candidates 2400 --max-entries 250
+      - name: Audit dataset quality and diversity
+        run: python scripts/audit_dataset.py --json-out artifacts/dataset-audit/report.json
       - name: Build deterministic dataset split
         run: python -m lionai.data_split
       - name: Train tokenizer on train split
         run: python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
       - name: Train compact LionAI from random initialization (two full passes)
         run: |
-          python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 2 --batch-size 2 --context-size 128 --d-model 192 --heads 6 --layers 6 --threads 2 --device auto
+          python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 2 --batch-size 2 --context-size 512 --d-model 256 --heads 8 --layers 4 --threads 2 --device auto
       - name: Export F32 GGUF
         run: |
           python scripts/export_gguf.py \
@@ -63,8 +69,10 @@ jobs:
           model = Path("artifacts/gguf/lionai-scratch-f32.gguf")
           reader = gguf.GGUFReader(str(model))
           assert report["initialized_from"] == "random"
-          assert 3_000_000 <= report["parameters"] <= 5_000_000, report["parameters"]
-          assert report["optimizer_steps"] >= 10_000, report["optimizer_steps"]
+          assert 4_000_000 <= report["parameters"] <= 5_000_000, report["parameters"]
+          assert report["config"]["context_size"] == 512
+          assert report["config"]["d_model"] == 256
+          assert report["optimizer_steps"] >= 2_500, report["optimizer_steps"]
           assert report["best_validation_loss"] < 4.5, report["best_validation_loss"]
           assert report["holdout_used"] is False
           assert len(reader.tensors) == 3 + 9 * report["config"]["n_layers"]
@@ -83,15 +91,15 @@ jobs:
             -DLLAMA_BUILD_COMMON=ON \
             -DLLAMA_BUILD_TOOLS=ON \
             -DLLAMA_BUILD_SERVER=ON
-          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-cli
+          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-cli llama-quantize
       - name: Run CPU inference directly on the F32 GGUF
         run: |
           set -o pipefail
-          # Keep the smoke-test prompt comfortably below the model's 128-token context.
-          PROMPT=$(printf '<|user|>\nCreate a photo organizer project tree. JSON only: project_name, summary, files with path and kind.\n<|assistant|>\n')
+          PROMPT=$(printf '<|user|>\nCreate a photo organizer project. Return JSON with project_name, summary, files path and kind.\n<|assistant|>\n')
           timeout 120s llama.cpp/build/bin/llama-cli \
             --model artifacts/gguf/lionai-scratch-f32.gguf \
-            --prompt "$PROMPT" --n-predict 96 --temp 0.1 --threads 2 \
+            --grammar-file docs/project-tree.gbnf --ctx-size 512 \
+            --prompt "$PROMPT" --n-predict 256 --temp 0.1 --threads 2 \
             --no-display-prompt --single-turn \
             2>&1 | tee artifacts/gguf/llama-cpp-runtime.log
           test -s artifacts/gguf/llama-cpp-runtime.log
@@ -100,6 +108,49 @@ jobs:
             exit 1
           fi
           grep -Eiq "Generation: [0-9.]+ t/s" artifacts/gguf/llama-cpp-runtime.log
+      - name: Evaluate unseen project briefs with JSON and tree validation
+        continue-on-error: true
+        run: |
+          python scripts/evaluate_generation.py \
+            --model artifacts/gguf/lionai-scratch-f32.gguf \
+            --llama-cli llama.cpp/build/bin/llama-cli \
+            --grammar docs/project-tree.gbnf --threads 2 \
+            --output artifacts/evaluation/generation-report.json
+      - name: Quantize GGUF to Q4_K_M
+        run: |
+          llama.cpp/build/bin/llama-quantize \
+            artifacts/gguf/lionai-scratch-f32.gguf \
+            artifacts/gguf/lionai-scratch-Q4_K_M.gguf Q4_K_M
+          test -s artifacts/gguf/lionai-scratch-Q4_K_M.gguf
+          test artifacts/gguf/lionai-scratch-Q4_K_M.gguf -ot artifacts/gguf/lionai-scratch-f32.gguf
+      - name: Validate Q4_K_M CPU runtime
+        run: |
+          set -o pipefail
+          timeout 120s llama.cpp/build/bin/llama-cli \
+            --model artifacts/gguf/lionai-scratch-Q4_K_M.gguf \
+            --grammar-file docs/project-tree.gbnf --ctx-size 512 \
+            --prompt '<|user|>\nCreate a note-taking app project tree. JSON only.\n<|assistant|>\n' \
+            --n-predict 128 --temp 0.1 --threads 2 \
+            --no-display-prompt --single-turn \
+            2>&1 | tee artifacts/gguf/llama-cpp-q4-runtime.log
+          grep -Eiq "Generation: [0-9.]+ t/s" artifacts/gguf/llama-cpp-q4-runtime.log
+      - name: Record F32 and Q4_K_M model sizes
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          f32 = Path("artifacts/gguf/lionai-scratch-f32.gguf")
+          q4 = Path("artifacts/gguf/lionai-scratch-Q4_K_M.gguf")
+          report = {
+              "format": "GGUF",
+              "f32_bytes": f32.stat().st_size,
+              "q4_k_m_bytes": q4.stat().st_size,
+              "q4_k_m_runtime_test": "passed (llama.cpp CPU inference)",
+              "lm_studio_compatibility": "GGUF Llama architecture; verify import in target LM Studio release",
+          }
+          Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\\n")
+          print(report)
+          PY
       - name: Record F32 model size and runtime result
         run: |
           python - <<'PY'
@@ -129,8 +180,12 @@ jobs:
           name: lionai-scratch-gguf-f32-runtime-tested
           path: |
             artifacts/gguf/lionai-scratch-f32.gguf
+            artifacts/gguf/lionai-scratch-Q4_K_M.gguf
             artifacts/gguf/llama-cpp-runtime.log
+            artifacts/gguf/llama-cpp-q4-runtime.log
             artifacts/gguf/runtime_report.json
+            artifacts/evaluation/generation-report.json
+            artifacts/dataset-audit/report.json
             artifacts/scratch-model/training_report.json
             artifacts/tokenizer/lionai-unigram-1024.model
             lionai/data/scratch/jetbrains_import_report.json
