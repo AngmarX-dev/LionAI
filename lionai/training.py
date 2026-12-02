@@ -1,6 +1,7 @@
 """CPU-first causal language-model training utilities for LionAI."""
 from __future__ import annotations
 
+import hashlib
 import json
 import random
 from pathlib import Path
@@ -200,6 +201,15 @@ def train_scratch_model(
     processor = spm.SentencePieceProcessor(model_file=str(tokenizer_model))
     train_rows = load_split_texts(manifest_path, data_dir, "train")
     validation_rows = load_split_texts(manifest_path, data_dir, "validation")
+    fingerprint = hashlib.sha256()
+    fingerprint.update(manifest_path.read_bytes())
+    source_names = sorted({row["source_file"] for row in train_rows + validation_rows})
+    for source_name in source_names:
+        source_path = data_dir / source_name
+        fingerprint.update(source_name.encode("utf-8"))
+        fingerprint.update(source_path.read_bytes())
+    fingerprint.update(tokenizer_model.read_bytes())
+    dataset_fingerprint = fingerprint.hexdigest()
     train_sequences = encode_rows(train_rows, processor)
     validation_sequences = encode_rows(validation_rows, processor)
     train_data = TokenWindowDataset(train_sequences, context_size, processor.pad_id())
@@ -245,6 +255,7 @@ def train_scratch_model(
             "epochs_without_improvement": epochs_without_improvement,
             "seed": seed,
             "tokenizer_model": tokenizer_model.name,
+            "dataset_fingerprint": dataset_fingerprint,
             "tokenizer_special_ids": {
                 "pad": processor.pad_id(), "bos": processor.bos_id(),
                 "eos": processor.eos_id(), "unk": processor.unk_id(),
@@ -267,6 +278,8 @@ def train_scratch_model(
             raise ValueError("resume checkpoint model config does not match this training run")
         if saved.get("tokenizer_model") != tokenizer_model.name:
             raise ValueError("resume checkpoint tokenizer does not match this training run")
+        if saved.get("dataset_fingerprint") != dataset_fingerprint:
+            raise ValueError("resume checkpoint dataset/tokenizer fingerprint does not match; reuse the original dataset artifact")
         model.load_state_dict(saved["model_state_dict"])
         optimizer.load_state_dict(saved["optimizer_state_dict"])
         start_epoch = int(saved["epoch"])
@@ -326,6 +339,7 @@ def train_scratch_model(
             "epoch": epoch,
             "seed": seed,
             "tokenizer_model": tokenizer_model.name,
+            "dataset_fingerprint": dataset_fingerprint,
             "tokenizer_special_ids": {
                 "pad": processor.pad_id(), "bos": processor.bos_id(),
                 "eos": processor.eos_id(), "unk": processor.unk_id(),
