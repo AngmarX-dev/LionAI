@@ -37,7 +37,11 @@ def test_make_instruction_keeps_provenance_and_only_paths():
     }
     item = make_instruction(row, "py", "train", ["src"], ["src/main.py"])
     assert item["expected_output"]["project_name"] == "demo-api"
-    assert item["expected_output"]["files"] == ["src/main.py"]
+    assert item["expected_output"]["files"] == [
+        {"path": "src", "kind": "directory"},
+        {"path": "src/main.py", "kind": "file"},
+    ]
+    assert set(item["expected_output"]) == {"project_name", "summary", "files"}
     assert item["source_group"] == "sample/demo-api"
     assert item["metadata"]["source_code_downloaded"] is False
     assert "REST API" in item["input"]
