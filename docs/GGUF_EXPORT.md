@@ -2,8 +2,14 @@
 
 ## Build and export
 
-The scratch-training workflow builds a tiny decoder from random initialization, trains its
-SentencePiece Unigram tokenizer on the training split, and exports an F32 GGUF container.
+The tokenizer parity workflow trains an experimental SentencePiece BPE tokenizer from the training split,
+exports a tiny random-weight GGUF, and compares exact token IDs with llama.cpp. The exporter
+must write `tokenizer.ggml.add_space_prefix=false` to match SentencePiece
+`add_dummy_prefix=false`; omitting this metadata causes llama.cpp to insert an extra
+`▁` token after control markers and shifts all following token IDs.
+
+Only after the parity workflow passes should the manual scratch-training workflow train the
+Transformer from random initialization using that exact tokenizer and export the F32 GGUF.
 
 ## Automated llama.cpp validation
 
@@ -13,11 +19,11 @@ source and invokes `llama-cli` directly on the original **F32 GGUF** with CPU-on
 model loading, or token generation fails. The uploaded artifact contains the unchanged F32
 GGUF, runtime log and a machine-readable runtime report.
 
-This is a runtime smoke test, not a quality benchmark. The model is deliberately tiny
-(512-token vocabulary, 64-dimensional width, two decoder blocks in CI) and trained for one
-epoch. Successful loading proves that this particular GGUF can be consumed by the tested
-llama.cpp revision; it does not prove useful language capability or guarantee compatibility
-with every LM Studio release.
+The tokenizer smoke test is separate from model training and does not establish model quality.
+The manual training workflow uses the 512-wide, 8-layer configuration and blocks before
+training if tokenizer parity fails. Successful loading proves that the tested GGUF can be
+consumed by the tested llama.cpp revision; it does not prove useful language capability or
+guarantee compatibility with every LM Studio release.
 
 ## Download the artifact
 
@@ -76,7 +82,7 @@ summary report under `artifacts/bpe-smoke/`. It exits non-zero if any comparison
 has a token-ID mismatch. The current comparison set includes English, Persian, mixed
 paths/code and JSON punctuation.
 
-**Proceed to full training only when every prompt reports `exact_match: true`.**
+**Proceed to full training only when every diagnostic and language prompt reports `exact_match: true`.**
 A pass establishes tokenizer parity for this test set and GGUF loadability with the
 tested llama.cpp binary; it does not establish Transformer/logits parity or model quality.
 The tiny smoke GGUF is not the final LionAI model.
