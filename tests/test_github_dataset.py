@@ -86,7 +86,7 @@ def test_collector_deduplicates_existing_jsonl_before_appending(tmp_path):
     duplicate = {"id": "repo-existing", "input": "duplicate copy"}
     another = {"id": "repo-other", "input": "keep"}
     output.write_text(
-        "\\n".join(json.dumps(row) for row in (first, duplicate, another)) + "\\n",
+        "\n".join(json.dumps(row) for row in (first, duplicate, another)) + "\n",
         encoding="utf-8",
     )
 
