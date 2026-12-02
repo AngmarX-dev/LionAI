@@ -188,7 +188,7 @@ def collect_github_dataset(
                     entries = _repository_tree(client, headers, repo, max_entries)
                     if not entries:
                         raise ValueError("empty eligible tree")
-                    prompt = f"Create a {description.strip()}"
+                    prompt = (f"Create a project scaffold for: {description.strip()}. " "Choose a descriptive project name and return JSON with project_name, summary, and files containing relative paths and kinds (file or directory). Include relevant directories and empty file placeholders only; do not generate source code or file contents.")
                     record = make_record(source, repo.get("name") or full_name.split("/")[-1],
                                          entries, prompt=prompt)
                 except (httpx.HTTPError, ValueError, KeyError) as exc:
