@@ -161,6 +161,8 @@ def train_scratch_model(
     num_threads: int = 4,
     max_steps: int | None = None,
     device: str = "auto",
+    patience: int = 3,
+    min_delta: float = 0.001,
 ) -> dict[str, Any]:
     require_torch()
     try:
@@ -174,6 +176,8 @@ def train_scratch_model(
         raise ValueError("epochs, batch_size, threads and learning_rate must be positive")
     if max_steps is not None and max_steps < 1:
         raise ValueError("max_steps must be positive when provided")
+    if patience < 1 or min_delta < 0:
+        raise ValueError("patience must be positive and min_delta must be non-negative")
     if device not in {"auto", "cpu", "cuda"}:
         raise ValueError("device must be one of: auto, cpu, cuda")
     if device == "cuda" and not torch.cuda.is_available():
@@ -214,6 +218,9 @@ def train_scratch_model(
     history: list[dict[str, float | int]] = []
     global_step = 0
     best_validation_loss = float("inf")
+    best_epoch = 0
+    epochs_without_improvement = 0
+    stopped_early = False
     supervised_train_tokens = sum(sum(mask) for _, _, mask in train_data.examples)
     supervised_validation_tokens = sum(sum(mask) for _, _, mask in validation_data.examples)
     for epoch in range(1, epochs + 1):
@@ -258,10 +265,17 @@ def train_scratch_model(
             "supervised_validation_tokens": supervised_validation_tokens,
         }
         torch.save(checkpoint, output_dir / "checkpoint-last.pt")
-        if validation_loss < best_validation_loss:
+        if validation_loss < best_validation_loss - min_delta:
             best_validation_loss = validation_loss
+            best_epoch = epoch
+            epochs_without_improvement = 0
             torch.save(checkpoint, output_dir / "checkpoint-best.pt")
+        else:
+            epochs_without_improvement += 1
         if max_steps is not None and global_step >= max_steps:
+            break
+        if epochs_without_improvement >= patience:
+            stopped_early = epoch < epochs
             break
 
     report = {
@@ -287,6 +301,10 @@ def train_scratch_model(
         "history": history,
         "checkpoint": "checkpoint-best.pt",
         "best_validation_loss": best_validation_loss,
+        "best_epoch": best_epoch,
+        "patience": patience,
+        "min_delta": min_delta,
+        "stopped_early": stopped_early,
         "training_coverage": min(1.0, global_step / max(1, len(train_loader) * len(history))),
         "holdout_used": False,
         "independent_evaluation_used": False,
