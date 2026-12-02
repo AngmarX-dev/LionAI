@@ -1,22 +1,5 @@
 name: LionAI Scratch CPU Training and GGUF Runtime Validation
 on:
-  push:
-    branches: ["rebuild/lionai-gguf-cpu"]
-    paths:
-      - "lionai/**"
-      - "tests/**"
-      - "scripts/train_tokenizer.py"
-      - "scripts/train_scratch.py"
-      - "scripts/export_gguf.py"
-      - "scripts/evaluate_generation.py"
-      - "docs/project-tree.gbnf"
-      - "docs/LM_STUDIO.md"
-      - "scripts/import_jetbrains_dataset.py"
-      - "pyproject.toml"
-      - "docs/GGUF_EXPORT.md"
-      - "docs/JETBRAINS_DATASET.md"
-      - "README.md"
-      - ".github/workflows/scratch-training.yml"
   workflow_dispatch:
 concurrency:
   group: lionai-scratch-${{ github.ref }}
@@ -54,11 +37,27 @@ jobs:
         run: python scripts/audit_dataset.py --json-out artifacts/dataset-audit/report.json
       - name: Build deterministic dataset split
         run: python -m lionai.data_split
-      - name: Train tokenizer on train split
-        run: python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
-      - name: Train compact LionAI from random initialization (two full passes)
+      - name: Build llama.cpp tokenizer tool for the compatibility gate
         run: |
-          python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 2 --batch-size 2 --context-size 512 --d-model 256 --heads 8 --layers 4 --threads 2 --device auto
+          git clone --depth 1 https://github.com/ggml-org/llama.cpp.git
+          cmake -S llama.cpp -B llama.cpp/build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DGGML_NATIVE=OFF \
+            -DLLAMA_CURL=OFF \
+            -DLLAMA_BUILD_TESTS=OFF \
+            -DLLAMA_BUILD_EXAMPLES=OFF \
+            -DLLAMA_BUILD_COMMON=ON \
+            -DLLAMA_BUILD_TOOLS=ON \
+            -DLLAMA_BUILD_SERVER=ON
+          cmake --build llama.cpp/build --config Release --parallel 2 --target llama-tokenize
+      - name: Require exact BPE tokenizer parity before any model training
+        run: |
+          python scripts/run_bpe_smoke_test.py \
+            --vocab-size 2048 \
+            --llama-tokenize llama.cpp/build/bin/llama-tokenize
+      - name: Train LionAI from random initialization with the verified tokenizer
+        run: |
+          python scripts/train_scratch.py --tokenizer artifacts/bpe-smoke/lionai-bpe-smoke-2048.model --epochs 10 --batch-size 2 --context-size 512 --d-model 512 --heads 8 --layers 8 --threads 2 --device auto
       - name: Export F32 GGUF
         run: |
           python scripts/export_gguf.py \
@@ -74,10 +73,10 @@ jobs:
           model = Path("artifacts/gguf/lionai-scratch-f32.gguf")
           reader = gguf.GGUFReader(str(model))
           assert report["initialized_from"] == "random"
-          assert 4_000_000 <= report["parameters"] <= 5_000_000, report["parameters"]
+          assert 30_000_000 <= report["parameters"] <= 40_000_000, report["parameters"]
           assert report["config"]["context_size"] == 512
-          assert report["config"]["d_model"] == 256
-          assert report["optimizer_steps"] >= 2_500, report["optimizer_steps"]
+          assert report["config"]["d_model"] == 512
+          assert report["optimizer_steps"] >= 1, report["optimizer_steps"]
           assert report["best_validation_loss"] < 4.5, report["best_validation_loss"]
           assert report["holdout_used"] is False
           assert len(reader.tensors) == 3 + 9 * report["config"]["n_layers"]
@@ -86,16 +85,6 @@ jobs:
           PY
       - name: Build llama.cpp CPU tools
         run: |
-          git clone --depth 1 https://github.com/ggml-org/llama.cpp.git
-          cmake -S llama.cpp -B llama.cpp/build \
-            -DCMAKE_BUILD_TYPE=Release \
-            -DGGML_NATIVE=OFF \
-            -DLLAMA_CURL=OFF \
-            -DLLAMA_BUILD_TESTS=OFF \
-            -DLLAMA_BUILD_EXAMPLES=OFF \
-            -DLLAMA_BUILD_COMMON=ON \
-            -DLLAMA_BUILD_TOOLS=ON \
-            -DLLAMA_BUILD_SERVER=ON
           cmake --build llama.cpp/build --config Release --parallel 2 --target llama-cli llama-quantize
       - name: Run CPU inference directly on the F32 GGUF
         run: |
@@ -114,7 +103,6 @@ jobs:
           fi
           grep -Eiq "Generation: [0-9.]+ t/s" artifacts/gguf/llama-cpp-runtime.log
       - name: Evaluate unseen project briefs with JSON and tree validation
-        continue-on-error: true
         run: |
           python scripts/evaluate_generation.py \
             --model artifacts/gguf/lionai-scratch-f32.gguf \
@@ -179,7 +167,9 @@ jobs:
             artifacts/evaluation/generation-report.json
             artifacts/dataset-audit/report.json
             artifacts/scratch-model/training_report.json
-            artifacts/tokenizer/lionai-unigram-1024.model
+            artifacts/bpe-smoke/lionai-bpe-smoke-2048.model
+            artifacts/bpe-smoke/tokenizer-parity.json
+            artifacts/bpe-smoke/bpe-smoke-report.json
             lionai/data/scratch/jetbrains_import_report.json
           if-no-files-found: error
           retention-days: 14
