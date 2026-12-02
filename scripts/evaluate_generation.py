@@ -35,7 +35,7 @@ def run_case(cli: Path, model: Path, grammar: Path, case: dict, threads: int) ->
     )
     command = [
         str(cli), "--model", str(model), "--grammar-file", str(grammar),
-        "--prompt", prompt, "--n-predict", "256", "--ctx-size", "512",
+        "--prompt", prompt, "--n-predict", "400", "--ctx-size", "512",
         "--temp", "0.1", "--threads", str(threads),
         "--no-display-prompt", "--single-turn",
     ]
