@@ -33,7 +33,7 @@ jobs:
             -DGGML_NATIVE=OFF \
             -DLLAMA_CURL=OFF \
             -DLLAMA_BUILD_TESTS=OFF \
-            -DLLAMA_BUILD_EXAMPLES=OFF \
+            -DLLAMA_BUILD_EXAMPLES=ON \
             -DLLAMA_BUILD_COMMON=ON \
             -DLLAMA_BUILD_TOOLS=ON \
             -DLLAMA_BUILD_SERVER=OFF
@@ -71,5 +71,7 @@ jobs:
             artifacts/bpe-smoke/bpe-smoke-report.json
             artifacts/bpe-smoke/tokenizer-parity.json
             artifacts/bpe-smoke/lionai-bpe-smoke-2048.vocab
+            artifacts/bpe-smoke/runtime-prompt.txt
+            artifacts/bpe-smoke/llama-runtime-smoke.txt
           if-no-files-found: ignore
           retention-days: 14
