@@ -24,7 +24,7 @@ permissions:
 jobs:
   train-and-runtime-test:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,13 +45,13 @@ jobs:
         run: python -m lionai.data_split
       - name: Train tokenizer on train split
         run: python scripts/train_tokenizer.py --vocab-sizes 1024 --model-types unigram
-      - name: Train LionAI Medium (about 50.9M parameters) from random initialization
+      - name: Train compact LionAI from random initialization (two full passes)
         run: |
-          python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 1 --batch-size 2 --context-size 128 --d-model 512 --heads 8 --layers 12 --threads 2 --max-steps 32
+          python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-1024.model --epochs 2 --batch-size 2 --context-size 128 --d-model 192 --heads 6 --layers 6 --threads 2 --device auto
       - name: Export F32 GGUF
         run: |
           python scripts/export_gguf.py \
-            --checkpoint artifacts/scratch-model/checkpoint-last.pt \
+            --checkpoint artifacts/scratch-model/checkpoint-best.pt \
             --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
       - name: Validate GGUF structure
         run: |
@@ -63,7 +63,9 @@ jobs:
           model = Path("artifacts/gguf/lionai-scratch-f32.gguf")
           reader = gguf.GGUFReader(str(model))
           assert report["initialized_from"] == "random"
-          assert 50_000_000 <= report["parameters"] <= 52_000_000, report["parameters"]
+          assert 3_000_000 <= report["parameters"] <= 5_000_000, report["parameters"]
+          assert report["optimizer_steps"] >= 10_000, report["optimizer_steps"]
+          assert report["best_validation_loss"] < 4.5, report["best_validation_loss"]
           assert report["holdout_used"] is False
           assert len(reader.tensors) == 3 + 9 * report["config"]["n_layers"]
           assert model.stat().st_size > 1024
@@ -85,9 +87,10 @@ jobs:
       - name: Run CPU inference directly on the F32 GGUF
         run: |
           set -o pipefail
+          PROMPT=$(printf '<|user|>\nCreate a small Python project structure for a photo organizer. Return only JSON with project_name, summary, and files as objects containing path and kind.\n<|assistant|>\n')
           timeout 120s llama.cpp/build/bin/llama-cli \
             --model artifacts/gguf/lionai-scratch-f32.gguf \
-            --prompt "Create a small Python project structure." --n-predict 24 --threads 2 \
+            --prompt "$PROMPT" --n-predict 96 --temp 0.1 --threads 2 \
             --no-display-prompt --single-turn \
             2>&1 | tee artifacts/gguf/llama-cpp-runtime.log
           test -s artifacts/gguf/llama-cpp-runtime.log
