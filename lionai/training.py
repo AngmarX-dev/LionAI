@@ -299,6 +299,10 @@ def train_scratch_model(
         if torch.cuda.is_available() and saved.get("cuda_rng_state_all") is not None:
             torch.cuda.set_rng_state_all(saved["cuda_rng_state_all"])
         print(f"Resuming at epoch {start_epoch}, batch {resume_batch_index}, optimizer step {global_step}")
+    else:
+        # Persist the random initialization immediately so even an early interruption
+        # can resume without silently starting a different model.
+        save_checkpoint(output_dir / "checkpoint-last.pt", 1, 0)
     supervised_train_tokens = sum(sum(mask) for _, _, mask in train_data.examples)
     supervised_validation_tokens = sum(sum(mask) for _, _, mask in validation_data.examples)
     for epoch in range(start_epoch, epochs + 1):
