@@ -63,7 +63,8 @@ def test_collector_requires_about_and_adds_create_a_prompt(tmp_path):
     assert report["accepted"] == 1
     assert report["skipped_no_about"] == 1
     assert report["skipped_unapproved_or_missing_license"] == 1
-    assert rows[0]["input"] == "Create a A modular Python API with tests"
+    assert rows[0]["input"].startswith("Create a project scaffold for: A modular Python API with tests.")
+    assert "return JSON with project_name" in rows[0]["input"]
     assert rows[0]["source_license"] == "MIT"
     assert rows[0]["expected_output"]["files"][1]["path"] == "src/main.py"
     assert not any(item["path"].startswith("node_modules") for item in rows[0]["expected_output"]["files"])
