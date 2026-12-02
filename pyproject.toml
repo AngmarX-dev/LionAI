@@ -18,6 +18,7 @@ export = ["sentencepiece>=0.2,<1", "torch>=2.2,<3", "numpy>=1.26,<3", "gguf>=0.1
 
 [project.scripts]
 lionai = "lionai.cli:main"
+lionai-collect-github = "lionai.github_dataset:main"
 
 [tool.setuptools.package-data]
 lionai = ["data/*.jsonl"]

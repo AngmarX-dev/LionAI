@@ -109,3 +109,34 @@ The default output is appended to `lionai/data/scratch/instruction_batch_reposit
     python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-last.pt --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
 
 The importer assigns a source group so examples from one repository stay together in a single data split and cannot leak across train/validation/holdout. One repository is only one training example; import many diverse, appropriately licensed repositories and evaluate on unseen repositories. The current training command starts from random initialization; it does not fine-tune or resume the previous GGUF.
+
+
+## Discover up to 1,000 GitHub repositories automatically
+
+The batch collector searches across multiple programming-language categories and accepts a repository
+only when its GitHub About/description is present and its SPDX license is one of MIT, Apache-2.0,
+BSD-2-Clause or BSD-3-Clause. The instruction prompt is created exactly as
+`Create a {repository description}`. Repositories without an About description, without an
+approved license, with an empty/invalid tree, or already present in the JSONL dataset are skipped.
+
+The collector stores the GitHub description as the instruction and the repository's Git tree
+(paths plus file/directory types) as the expected output. It does not fetch README text, source
+code blobs or other file contents. Generated folders, dependency directories and obvious
+credential/secret paths are filtered. Each repository is retained as a separate source group to
+prevent its examples leaking between training, validation and holdout splits.
+
+A GitHub token is required for a large collection run because GitHub limits unauthenticated API
+requests. Set `GITHUB_TOKEN` (or `GH_TOKEN`) in the environment; never put the token in source
+code or commit it:
+
+    $env:GITHUB_TOKEN = "YOUR_GITHUB_TOKEN"
+    python scripts/collect_github_repositories.py --limit 1000
+
+The default maximum is 1,000 accepted repositories, with up to 4,000 candidates inspected.
+Increase the candidate budget if many repositories lack descriptions or approved licenses:
+
+    python scripts/collect_github_repositories.py --limit 1000 --max-candidates 8000
+
+The output is appended to `lionai/data/scratch/instruction_batch_repositories.jsonl`.
+After collection, rebuild the split manifest, train a new tokenizer and scratch model, and export
+a fresh F32 GGUF using the training commands above. Collection does not itself train the model.
