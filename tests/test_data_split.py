@@ -1,10 +1,13 @@
 import json
 import pytest
+
 from lionai.data_split import assign_split, build_manifest
 
 
 def test_group_assignment_is_deterministic():
-    assert assign_split("instruction\\0fa\\0web", 0.8, 0.1) == assign_split("instruction\\0fa\\0web", 0.8, 0.1)
+    assert assign_split("instruction\0fa\0web", 0.8, 0.1) == assign_split(
+        "instruction\0fa\0web", 0.8, 0.1
+    )
 
 
 def test_manifest_keeps_same_domain_group_together(tmp_path):
@@ -26,14 +29,44 @@ def test_external_rows_split_by_source_repository(tmp_path):
     source = tmp_path / "instruction_batch_jetbrains.jsonl"
     rows = [
         {"id": "repo-a", "language": "en", "domain": "jetbrains-py",
-         "source_group": "owner/repo-a", "input": "make project"},
+         "source_group": "owner/repo-a", "input": "make project alpha"},
         {"id": "repo-b", "language": "en", "domain": "jetbrains-py",
-         "source_group": "owner/repo-b", "input": "make another project"},
+         "source_group": "owner/repo-b", "input": "make project beta"},
     ]
     source.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
     manifest = build_manifest([source])
     groups = {row["id"]: row["group"] for row in manifest["records_manifest"]}
     assert groups["repo-a"] != groups["repo-b"]
+
+
+def test_same_source_group_stays_together_even_with_different_prompts(tmp_path):
+    source = tmp_path / "instruction_batch_001.jsonl"
+    rows = [
+        {"id": "a", "language": "en", "domain": "repo", "source_group": "owner/repo",
+         "input": "Create a notes application"},
+        {"id": "b", "language": "en", "domain": "repo", "source_group": "owner/repo",
+         "input": "Create a calendar application"},
+    ]
+    source.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+    manifest = build_manifest([source])
+    assert len({row["group"] for row in manifest["records_manifest"]}) == 1
+
+
+def test_identical_prompt_from_different_repositories_stays_together(tmp_path):
+    source = tmp_path / "instruction_batch_001.jsonl"
+    rows = [
+        {"id": "wan21", "language": "python", "domain": "repository-structure",
+         "source_group": "wan-video/wan2.1@main",
+         "input": "Create a project scaffold for: Wan: Open and Advanced Large-Scale Video Generative Models. Choose a descriptive project name."},
+        {"id": "wan22", "language": "python", "domain": "repository-structure",
+         "source_group": "wan-video/wan2.2@main",
+         "input": "Create a project scaffold for: Wan: Open and Advanced Large-Scale Video Generative Models. Choose a descriptive project name."},
+    ]
+    source.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+    manifest = build_manifest([source])
+    records = manifest["records_manifest"]
+    assert records[0]["group"] == records[1]["group"]
+    assert records[0]["split"] == records[1]["split"]
 
 
 def test_manifest_rejects_duplicate_ids(tmp_path):
