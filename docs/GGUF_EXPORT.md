@@ -50,3 +50,33 @@ LM Studio uses its own bundled llama.cpp build and may differ from the revision 
   assistant and not a production-ready project generator.
 - The automated CI validates F32 GGUF loading and a short CPU generation. LM Studio
   GUI import remains a separate local check.
+
+
+## Experimental BPE tokenizer compatibility gate
+
+Do not start a full retraining run merely to test tokenizer compatibility. The isolated
+smoke test below trains a SentencePiece BPE tokenizer from the existing training split,
+exports a tiny one-layer random-weight GGUF using that exact tokenizer, and compares
+SentencePiece token IDs with the IDs emitted by `llama-tokenize`.
+
+The test uses NFKC pre-normalization, SentencePiece identity normalization,
+`add_dummy_prefix=false`, byte fallback, and the existing user-defined control markers.
+It does not modify the production Transformer configuration, dataset, or checkpoint.
+
+Install the training/export dependencies, then run from the repository root:
+
+```powershell
+pip install -e ".[training,export]"
+python scripts/run_bpe_smoke_test.py `
+  --llama-tokenize "C:\path\to\llama-tokenize.exe"
+```
+
+The script writes its experimental tokenizer, tiny GGUF, exact token-ID comparison and
+summary report under `artifacts/bpe-smoke/`. It exits non-zero if any comparison prompt
+has a token-ID mismatch. The current comparison set includes English, Persian, mixed
+paths/code and JSON punctuation.
+
+**Proceed to full training only when every prompt reports `exact_match: true`.**
+A pass establishes tokenizer parity for this test set and GGUF loadability with the
+tested llama.cpp binary; it does not establish Transformer/logits parity or model quality.
+The tiny smoke GGUF is not the final LionAI model.
