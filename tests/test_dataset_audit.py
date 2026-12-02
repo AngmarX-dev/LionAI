@@ -38,7 +38,7 @@ def test_audit_accepts_current_repository_instruction_schema(tmp_path):
     assert report["passed"] is True
     assert report["records_scanned"] == 1
     assert report["record_types"] == {"instruction": 1, "pretraining": 0}
-    assert report["tree_entries"] == 2
+    assert report["tree_entries"] == 3
 
 
 def test_audit_reports_duplicate_ids_and_invalid_json(tmp_path):
