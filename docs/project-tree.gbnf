@@ -1,0 +1,6 @@
+root ::= ws "{" ws "\"project_name\"" ws ":" ws string ws "," ws "\"summary\"" ws ":" ws string ws "," ws "\"files\"" ws ":" ws "[" ws file_entry (ws "," ws file_entry)* ws "]" ws "}" ws
+file_entry ::= "{" ws "\"path\"" ws ":" ws string ws "," ws "\"kind\"" ws ":" ws kind ws "}"
+kind ::= "\"file\"" | "\"directory\""
+string ::= "\"" char* "\""
+char ::= [^"\\\x00-\x1f] | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F]{4})
+ws ::= [ \t\n\r]*
