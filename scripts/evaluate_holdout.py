@@ -27,7 +27,7 @@ def extract_json(text: str) -> dict[str, Any] | None:
 
 
 def valid_relative_path(path: Any) -> bool:
-    if not isinstance(path, str) or not path or path.startswith(("/", "\\")):
+    if not isinstance(path, str) or not path or "\\" in path or path.startswith(("/", "\\")):
         return False
     return all(part not in {"", ".", ".."} for part in path.replace("\\", "/").split("/"))
 
