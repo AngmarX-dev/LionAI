@@ -43,6 +43,25 @@ jobs:
           python scripts/run_bpe_smoke_test.py \
             --vocab-size 2048 \
             --llama-tokenize llama.cpp/build/bin/llama-tokenize
+      - name: Load smoke GGUF and validate grammar-constrained CPU generation
+        run: |
+          set -o pipefail
+          printf '<|user|>Create a tiny project tree. JSON only.<|assistant|>\\n' > artifacts/bpe-smoke/runtime-prompt.txt
+          timeout 90s llama.cpp/build/bin/llama-cli \\
+            --model artifacts/bpe-smoke/lionai-bpe-tokenizer-smoke.gguf \\
+            --grammar-file docs/project-tree.gbnf --ctx-size 128 \\
+            --file artifacts/bpe-smoke/runtime-prompt.txt \\
+            --n-predict 96 --temp 0.1 --threads 2 \\
+            --no-display-prompt --single-turn \\
+            > artifacts/bpe-smoke/llama-runtime-smoke.txt 2>&1
+          python - <<'PY'
+          from pathlib import Path
+          from lionai.structure_validation import extract_json_object, validate_project_tree
+          output = Path("artifacts/bpe-smoke/llama-runtime-smoke.txt").read_text(encoding="utf-8", errors="replace")
+          payload = extract_json_object(output)
+          validate_project_tree(payload)
+          print({"runtime_load": "passed", "grammar_json": "passed", "files": len(payload["files"])})
+          PY
       - name: Upload tokenizer diagnostic report
         if: always()
         uses: actions/upload-artifact@v4
