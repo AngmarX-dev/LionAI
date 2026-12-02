@@ -1,6 +1,16 @@
 import pytest
 
-from scripts.compare_tokenizer_ids import first_difference, parse_token_ids
+import importlib.util
+from pathlib import Path
+
+
+_SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "compare_tokenizer_ids.py"
+_SPEC = importlib.util.spec_from_file_location("compare_tokenizer_ids", _SCRIPT)
+_MODULE = importlib.util.module_from_spec(_SPEC)
+assert _SPEC is not None and _SPEC.loader is not None
+_SPEC.loader.exec_module(_MODULE)
+first_difference = _MODULE.first_difference
+parse_token_ids = _MODULE.parse_token_ids
 
 
 def test_parse_llama_cpp_token_ids():
