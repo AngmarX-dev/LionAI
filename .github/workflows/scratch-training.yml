@@ -1,5 +1,8 @@
 name: LionAI Scratch CPU Training and GGUF Runtime Validation
 on:
+  push:
+    branches: ["rebuild/lionai-gguf-cpu"]
+    paths: [".github/workflows/scratch-training.yml"]
   workflow_dispatch:
 concurrency:
   group: lionai-scratch-${{ github.ref }}
@@ -9,6 +12,7 @@ permissions:
   actions: write
 jobs:
   train-and-runtime-test:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[run-scratch]')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
