@@ -11,6 +11,7 @@ import sentencepiece as spm
 import torch
 
 from lionai.scratch_model import LionDecoder, ScratchConfig
+from lionai.tokenizer import normalize_text
 from lionai.structure_validation import extract_json_object, validate_project_tree
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,7 +24,8 @@ PROMPTS = [
 
 def generate_torch(model: Any, processor: Any, prompt: str, context_size: int,
                    max_tokens: int, device: Any) -> tuple[str, int, str]:
-    ids = processor.encode("<|user|>\n" + prompt + "\n<|assistant|>\n", out_type=int)
+    full_prompt = normalize_text("<|user|>\n" + prompt + "\n<|assistant|>\n")
+    ids = processor.encode(full_prompt, out_type=int)
     generated: list[int] = []
     stop_reason = "max_tokens"
     model.eval()
@@ -41,7 +43,7 @@ def generate_torch(model: Any, processor: Any, prompt: str, context_size: int,
 
 def generate_gguf(cli: Path, model: Path, prompt: str, context_size: int,
                   max_tokens: int, threads: int) -> tuple[str, int, str]:
-    full_prompt = "<|user|>\n" + prompt + "\n<|assistant|>\n"
+    full_prompt = normalize_text("<|user|>\n" + prompt + "\n<|assistant|>\n")
     command = [
         str(cli), "--model", str(model), "--prompt", full_prompt,
         "--n-predict", str(max_tokens), "--ctx-size", str(context_size),
