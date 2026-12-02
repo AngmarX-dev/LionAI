@@ -1,32 +1,27 @@
-# LM Studio: LionAI Q4_K_M
+# LM Studio and llama.cpp: LionAI GGUF
 
-The CI pipeline exports two artifacts:
+LionAI is intended to produce project-tree JSON, not conversational prose.
 
-- `lionai-scratch-f32.gguf`: reference, unquantized model.
-- `lionai-scratch-Q4_K_M.gguf`: compact CPU-oriented quantized model.
+## Load the model
 
-## Load in LM Studio
+1. Load the GGUF in LM Studio or start a llama.cpp server with the model.
+2. Keep the context length within the model's trained context limit.
+3. CPU inference is supported. GPU offload is optional.
+4. Configure the model's chat template to recognize `<|user|>` and `<|assistant|>` if required by the exported tokenizer.
 
-1. Download `lionai-scratch-Q4_K_M.gguf` from the successful GitHub Actions run artifact.
-2. In LM Studio, open **My Models** and import the GGUF file (or place it in the configured local model directory).
-3. Load the model with a context length of **512**. Do not configure a larger context than the model metadata reports.
-4. Select CPU inference. On systems with limited RAM, keep the GPU offload at zero or low.
-5. Use the prompt template below. If the selected LM Studio release does not automatically recognize the special tokens, configure the Llama-compatible chat template manually.
+## Structured generation
 
-## Prompt template
+The LionAI client sends a strict `response_format` JSON Schema request to the OpenAI-compatible `/v1/chat/completions` endpoint. Current compatible servers can convert the schema into a grammar and constrain decoding to the required object shape:
 
-```text
-<|user|>
-Create a project scaffold for: [describe the application, platform, technologies and required features].
-Return JSON only with exactly these top-level keys:
-project_name, summary, files.
-Each files item must contain exactly path and kind, where kind is file or directory.
-Use relative POSIX paths, list every parent directory explicitly, and create empty file placeholders only.
-<|assistant|>
-```
+- exactly `project_name`, `summary`, and `files` at the root;
+- each file entry contains exactly `path` and `kind`;
+- `kind` is either `file` or `directory`;
+- the file count is bounded by `LIONAI_MAX_FILES`.
+
+If the server does not support JSON Schema mode, LionAI retries with JSON-object mode. Very old servers may use plain completion as a last compatibility fallback. Every response is still parsed and validated locally; invalid model output is rejected and the planner uses its offline fallback.
+
+Structured decoding does not mean the Transformer stops generating tokens. It means the runtime restricts which next tokens are legal, so the model cannot freely drift into explanations or malformed JSON when grammar mode is active.
 
 ## Validation boundary
 
-The GitHub workflow verifies that the Q4_K_M GGUF loads and generates tokens through the same llama.cpp runtime family used by LM Studio. This is a strong format/runtime compatibility check, but it is **not** a direct test of every LM Studio release. Import the artifact in the installed LM Studio version to complete that final application-level check.
-
-The blind evaluation report is also attached to the workflow artifacts. JSON syntax and directory-tree integrity are measured separately; a syntactically valid response is not automatically considered a correct or useful project layout.
+JSON Schema constrains the output shape, while LionAI's Pydantic and tree validators check additional rules such as Windows-safe paths, duplicate names, explicit parent directories, and file/directory conflicts. GGUF loading alone does not establish that the model has learned to design good project architectures.
