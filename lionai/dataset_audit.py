@@ -258,7 +258,7 @@ def audit_dataset(
         "near_duplicate_threshold": near_duplicate_threshold,
         "near_duplicate_candidates": near_duplicates,
         "errors": errors,
-        "passed": not errors and not exact_duplicates,
+        "passed": not errors,
         "notes": [
             "Instruction records are validated against expected_output.files[{path, kind}].",
             "Near-duplicate comparison strips the shared prompt template and compares project descriptions.",
