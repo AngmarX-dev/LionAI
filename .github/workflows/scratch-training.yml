@@ -129,10 +129,11 @@ jobs:
       - name: Validate Q4_K_M CPU runtime
         run: |
           set -o pipefail
+          PROMPT=$(printf '<|user|>\nCreate a note-taking app project tree. JSON only.\n<|assistant|>\n')
           timeout 120s llama.cpp/build/bin/llama-cli \
             --model artifacts/gguf/lionai-scratch-Q4_K_M.gguf \
             --grammar-file docs/project-tree.gbnf --ctx-size 512 \
-            --prompt '<|user|>\nCreate a note-taking app project tree. JSON only.\n<|assistant|>\n' \
+            --prompt "$PROMPT" \
             --n-predict 128 --temp 0.1 --threads 2 \
             --no-display-prompt --single-turn \
             2>&1 | tee artifacts/gguf/llama-cpp-q4-runtime.log
@@ -151,7 +152,7 @@ jobs:
               "q4_k_m_runtime_test": "passed (llama.cpp CPU inference)",
               "lm_studio_compatibility": "GGUF Llama architecture; verify import in target LM Studio release",
           }
-          Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\\n")
+          Path("artifacts/gguf/runtime_report.json").write_text(json.dumps(report, indent=2) + "\n")
           print(report)
           PY
       - name: Preserve dataset import and split reports even if training fails
