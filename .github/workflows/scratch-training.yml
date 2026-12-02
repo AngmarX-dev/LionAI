@@ -62,7 +62,29 @@ jobs:
         run: |
           python scripts/export_gguf.py \
             --checkpoint artifacts/scratch-model/checkpoint-best.pt \
-            --tokenizer artifacts/tokenizer/lionai-unigram-1024.model
+            --tokenizer artifacts/bpe-smoke/lionai-bpe-smoke-2048.model
+      - name: Verify checkpoint and GGUF use the exact trained BPE tokenizer
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import sentencepiece as spm
+          import torch
+          checkpoint = torch.load("artifacts/scratch-model/checkpoint-best.pt", map_location="cpu", weights_only=False)
+          tokenizer_path = Path("artifacts/bpe-smoke/lionai-bpe-smoke-2048.model")
+          processor = spm.SentencePieceProcessor(model_file=str(tokenizer_path))
+          assert checkpoint["tokenizer_model"] == tokenizer_path.name, checkpoint["tokenizer_model"]
+          assert checkpoint["config"]["vocab_size"] == processor.get_piece_size()
+          expected = checkpoint["tokenizer_special_ids"]
+          actual = {
+              "pad": processor.pad_id(), "bos": processor.bos_id(),
+              "eos": processor.eos_id(), "unk": processor.unk_id(),
+              "user": processor.piece_to_id("<|user|>"),
+              "assistant": processor.piece_to_id("<|assistant|>"),
+          }
+          assert expected == actual, {"checkpoint": expected, "tokenizer": actual}
+          print({"tokenizer": tokenizer_path.name, "vocab_size": processor.get_piece_size(), "special_ids": actual})
+          PY
       - name: Validate GGUF structure
         run: |
           python - <<'PY'
