@@ -124,22 +124,24 @@ def masked_cross_entropy(logits: Any, targets: Any, loss_mask: Any) -> Any:
 
 
 def evaluate_loss(model: Any, loader: Any, device: Any) -> float:
+    """Return token-weighted validation cross entropy."""
     require_torch()
     model.eval()
     total_loss = 0.0
-    batches = 0
+    total_tokens = 0
     with torch.no_grad():
         for inputs, targets, loss_mask in loader:
             inputs = inputs.to(device)
             targets = targets.to(device)
             loss_mask = loss_mask.to(device)
-            if not bool(loss_mask.any()):
+            token_count = int(loss_mask.sum().item())
+            if token_count == 0:
                 continue
             logits = model(inputs)
             loss = masked_cross_entropy(logits, targets, loss_mask)
-            total_loss += float(loss.item())
-            batches += 1
-    return total_loss / max(1, batches)
+            total_loss += float(loss.item()) * token_count
+            total_tokens += token_count
+    return total_loss / max(1, total_tokens)
 
 
 def train_scratch_model(
@@ -158,6 +160,7 @@ def train_scratch_model(
     seed: int = 42,
     num_threads: int = 4,
     max_steps: int | None = None,
+    device: str = "auto",
 ) -> dict[str, Any]:
     require_torch()
     try:
@@ -171,12 +174,19 @@ def train_scratch_model(
         raise ValueError("epochs, batch_size, threads and learning_rate must be positive")
     if max_steps is not None and max_steps < 1:
         raise ValueError("max_steps must be positive when provided")
+    if device not in {"auto", "cpu", "cuda"}:
+        raise ValueError("device must be one of: auto, cpu, cuda")
+    if device == "cuda" and not torch.cuda.is_available():
+        raise RuntimeError("CUDA was requested but is not available in this PyTorch installation")
     if not tokenizer_model.is_file():
         raise FileNotFoundError(f"tokenizer model not found: {tokenizer_model}")
 
     seed_everything(seed)
     torch.set_num_threads(num_threads)
-    device = torch.device("cpu")
+    selected_device = "cuda" if device == "auto" and torch.cuda.is_available() else device
+    if selected_device == "auto":
+        selected_device = "cpu"
+    device_obj = torch.device(selected_device)
     processor = spm.SentencePieceProcessor(model_file=str(tokenizer_model))
     train_rows = load_split_texts(manifest_path, data_dir, "train")
     validation_rows = load_split_texts(manifest_path, data_dir, "validation")
@@ -198,21 +208,25 @@ def train_scratch_model(
         n_heads=n_heads,
         n_layers=n_layers,
     )
-    model = LionDecoder(config).to(device)
+    model = LionDecoder(config).to(device_obj)
     optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate, weight_decay=0.01)
     output_dir.mkdir(parents=True, exist_ok=True)
     history: list[dict[str, float | int]] = []
     global_step = 0
+    best_validation_loss = float("inf")
     supervised_train_tokens = sum(sum(mask) for _, _, mask in train_data.examples)
     supervised_validation_tokens = sum(sum(mask) for _, _, mask in validation_data.examples)
     for epoch in range(1, epochs + 1):
         model.train()
         total_loss = 0.0
-        batches = 0
+        supervised_tokens_seen = 0
         for inputs, targets, loss_mask in train_loader:
-            inputs = inputs.to(device)
-            targets = targets.to(device)
-            loss_mask = loss_mask.to(device)
+            inputs = inputs.to(device_obj)
+            targets = targets.to(device_obj)
+            loss_mask = loss_mask.to(device_obj)
+            token_count = int(loss_mask.sum().item())
+            if token_count == 0:
+                continue
             optimizer.zero_grad(set_to_none=True)
             logits = model(inputs)
             loss = masked_cross_entropy(logits, targets, loss_mask)
@@ -220,12 +234,12 @@ def train_scratch_model(
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             optimizer.step()
             global_step += 1
-            total_loss += float(loss.item())
-            batches += 1
+            total_loss += float(loss.item()) * token_count
+            supervised_tokens_seen += token_count
             if max_steps is not None and global_step >= max_steps:
                 break
-        train_loss = total_loss / max(1, batches)
-        validation_loss = evaluate_loss(model, validation_loader, device)
+        train_loss = total_loss / max(1, supervised_tokens_seen)
+        validation_loss = evaluate_loss(model, validation_loader, device_obj)
         history.append({"epoch": epoch, "train_loss": train_loss, "validation_loss": validation_loss, "steps": global_step})
         checkpoint = {
             "format_version": 2,
@@ -244,6 +258,9 @@ def train_scratch_model(
             "supervised_validation_tokens": supervised_validation_tokens,
         }
         torch.save(checkpoint, output_dir / "checkpoint-last.pt")
+        if validation_loss < best_validation_loss:
+            best_validation_loss = validation_loss
+            torch.save(checkpoint, output_dir / "checkpoint-best.pt")
         if max_steps is not None and global_step >= max_steps:
             break
 
@@ -251,7 +268,7 @@ def train_scratch_model(
         "format_version": 2,
         "model_type": "lionai_decoder_scratch",
         "initialized_from": "random",
-        "device": "cpu",
+        "device": selected_device,
         "config": config.to_dict(),
         "parameters": count_parameters(model),
         "epochs": len(history),
@@ -268,7 +285,9 @@ def train_scratch_model(
         "supervised_validation_tokens": supervised_validation_tokens,
         "windows": {"train": len(train_data), "validation": len(validation_data)},
         "history": history,
-        "checkpoint": "checkpoint-last.pt",
+        "checkpoint": "checkpoint-best.pt",
+        "best_validation_loss": best_validation_loss,
+        "training_coverage": min(1.0, global_step / max(1, len(train_loader) * len(history))),
         "holdout_used": False,
         "independent_evaluation_used": False,
         "training_objective": "assistant-response-only for instruction records; all next tokens for pretraining records",
