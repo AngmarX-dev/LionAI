@@ -19,7 +19,7 @@ def extract_json_object(text: str) -> dict[str, Any]:
         if in_string:
             if escaped:
                 escaped = False
-            elif char == "\\\\":
+            elif char == "\\":
                 escaped = True
             elif char == '"':
                 in_string = False
@@ -40,7 +40,7 @@ def extract_json_object(text: str) -> dict[str, Any]:
 
 def validate_project_tree(value: dict[str, Any]) -> dict[str, Any]:
     """Validate the canonical project-name/summary/files schema and path graph."""
-    if set(value) != {"project_name", "summary", "files"}:
+    if not isinstance(value, dict) or set(value) != {"project_name", "summary", "files"}:
         raise ValueError("top-level keys must be exactly project_name, summary, files")
     for field in ("project_name", "summary"):
         if not isinstance(value[field], str) or not value[field].strip():
@@ -53,12 +53,12 @@ def validate_project_tree(value: dict[str, Any]) -> dict[str, Any]:
         if not isinstance(entry, dict) or set(entry) != {"path", "kind"}:
             raise ValueError(f"files[{index}] must contain exactly path and kind")
         path, kind = entry["path"], entry["kind"]
-        if not isinstance(path, str) or not path or kind not in {"file", "directory"}:
+        if not isinstance(path, str) or not path or not isinstance(kind, str) or kind not in {"file", "directory"}:
             raise ValueError(f"files[{index}] has invalid path or kind")
         if path.startswith("/") or re.match(r"^[A-Za-z]:", path):
             raise ValueError(f"absolute path is forbidden: {path!r}")
         parts = path.split("/")
-        if any(part in {"", ".", ".."} for part in parts) or "\\\\" in path:
+        if any(part in {"", ".", ".."} for part in parts) or "\\" in path:
             raise ValueError(f"unsafe or non-POSIX path: {path!r}")
         key = path.casefold()
         if key in paths:
