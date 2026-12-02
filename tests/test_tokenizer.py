@@ -80,3 +80,23 @@ def test_sentencepiece_vocab_retries_when_alphabet_is_too_large():
     assert requested == 512
     assert effective >= 795
     assert FakeTrainer.calls == [512, effective]
+
+
+def test_normalize_instruction_output_converts_legacy_path_lists():
+    from lionai.tokenizer import normalize_instruction_output
+
+    normalized = normalize_instruction_output({
+        "project_name": "research",
+        "summary": "Research folders",
+        "directories": ["docs", "data/raw"],
+        "files": ["README.md"],
+    })
+    assert normalized == {
+        "project_name": "research",
+        "summary": "Research folders",
+        "files": [
+            {"path": "README.md", "kind": "file"},
+            {"path": "data/raw", "kind": "directory"},
+            {"path": "docs", "kind": "directory"},
+        ],
+    }
