@@ -36,13 +36,18 @@ python scripts/train_tokenizer.py --vocab-sizes 2048 --model-types unigram
 python scripts/train_scratch.py --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --epochs 10 --batch-size 2 --learning-rate 0.00015 --d-model 512 --heads 8 --layers 8 --context-size 512 --threads 4 --device cuda
 python scripts/export_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --output artifacts/gguf/lionai-scratch-f32.gguf
 python scripts/validate_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --gguf artifacts/gguf/lionai-scratch-f32.gguf --llama-cli C:\path\to\llama-cli.exe
+python scripts/compare_tokenizer_ids.py --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --gguf artifacts/gguf/lionai-scratch-f32.gguf --llama-tokenize C:\path\to\llama-tokenize.exe
 python scripts/compare_checkpoint_gguf.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --gguf artifacts/gguf/lionai-scratch-f32.gguf --llama-cli C:\path\to\llama-cli.exe --device cuda
 python scripts/evaluate_holdout.py --checkpoint artifacts/scratch-model/checkpoint-best.pt --tokenizer artifacts/tokenizer/lionai-unigram-2048.model --device cuda
 ```
 
 If CUDA is unavailable, change `--device cuda` to `--device cpu`. CUDA training is recommended
 on the RTX 4050; CPU inference remains the deployment target. Keep the tokenizer path identical
-between training and export.
+between training and export. Before comparing model logits, require exact token-ID parity using
+`compare_tokenizer_ids.py`. It checks English, Persian, mixed path/code, and special-token prompts
+against the tokenizer embedded in GGUF. It exits with code 2 on any mismatch and writes a per-prompt
+report to `artifacts/tokenizer-parity.json`. Use `llama-tokenize.exe` from the same llama.cpp build
+as the `llama-cli.exe` used for inference.
 
 Training writes `checkpoint-last.pt`, `checkpoint-best.pt`, and `training_report.json`.
 The best checkpoint is selected by validation cross-entropy, not by generation quality. Training
