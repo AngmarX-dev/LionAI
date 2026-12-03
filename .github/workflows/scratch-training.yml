@@ -257,3 +257,4 @@ jobs:
             lionai/data/scratch/jetbrains_import_report.json
           if-no-files-found: error
           retention-days: 14
+# Manual dispatch fallback: this commit message triggers the scratch training job.
