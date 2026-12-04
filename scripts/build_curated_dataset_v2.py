@@ -292,32 +292,41 @@ def _slug(value: str) -> str:
 
 def build_records() -> list[dict]:
     records = []
+    phrasings = (
+        lambda label, prompt: f"Create a {label}: {prompt}",
+        lambda label, prompt: f"Build a {label} with this scope: {prompt}",
+        lambda label, prompt: f"Design the repository structure for a {label}. Requirements: {prompt}",
+        lambda label, prompt: f"Generate a maintainable starter tree for a {label}. The project must: {prompt}",
+    )
     for profile, label, variants in CASES:
         for variant, prompt, paths in variants:
             source = f"lionai-curated-v2/{profile}/{variant}"
-            record_id = "curated-v2-" + hashlib.sha256(source.encode("utf-8")).hexdigest()[:16]
             name = f"{_slug(profile)}-{variant}"
             files = _tree(paths)
-            record = {
-                "id": record_id,
-                "domain": "repository-structure",
-                "language": profile,
-                "source_group": source,
-                "source_repository": source,
-                "input": f"Create a {label}: {prompt}",
-                "expected_output": {
-                    "project_name": name,
-                    "summary": f"A {variant} {label.lower()} with the requested modules, configuration, and tests.",
-                    "files": files,
-                },
-                "metadata": {
-                    "source": "lionai-curated-v2",
-                    "profile": profile,
-                    "variant": variant,
-                    "task_aligned": True,
-                },
-            }
-            records.append(record)
+            for phrasing_index, make_prompt in enumerate(phrasings):
+                record_id = "curated-v2-" + hashlib.sha256(
+                    f"{source}/phrasing-{phrasing_index}".encode("utf-8")
+                ).hexdigest()[:16]
+                records.append({
+                    "id": record_id,
+                    "domain": "repository-structure",
+                    "language": profile,
+                    "source_group": source,
+                    "source_repository": source,
+                    "input": make_prompt(label, prompt),
+                    "expected_output": {
+                        "project_name": name,
+                        "summary": f"A {variant} {label.lower()} with the requested modules, configuration, and tests.",
+                        "files": files,
+                    },
+                    "metadata": {
+                        "source": "lionai-curated-v2",
+                        "profile": profile,
+                        "variant": variant,
+                        "phrasing": phrasing_index,
+                        "task_aligned": True,
+                    },
+                })
     return records
 
 
@@ -331,7 +340,7 @@ def write_dataset(output: Path = DEFAULT_OUTPUT) -> dict:
         "output": str(output),
         "records": len(records),
         "profiles": len(CASES),
-        "variants_per_profile": 3,
+        "variants_per_profile": 3,\n        "prompt_paraphrases_per_tree": 4,
         "total_tree_entries": sum(len(row["expected_output"]["files"]) for row in records),
         "task_aligned": all(row["metadata"]["task_aligned"] for row in records),
     }
