@@ -340,7 +340,8 @@ def write_dataset(output: Path = DEFAULT_OUTPUT) -> dict:
         "output": str(output),
         "records": len(records),
         "profiles": len(CASES),
-        "variants_per_profile": 3,\n        "prompt_paraphrases_per_tree": 4,
+        "variants_per_profile": 3,
+        "prompt_paraphrases_per_tree": 4,
         "total_tree_entries": sum(len(row["expected_output"]["files"]) for row in records),
         "task_aligned": all(row["metadata"]["task_aligned"] for row in records),
     }
