@@ -130,8 +130,32 @@ def main() -> int:
         expected = extract_json(expected_text)
         generated = generate(model, processor, prompt + "<|assistant|>\n", config.context_size,
                              args.max_new_tokens, device)
-        metrics = score_prediction(extract_json(generated), expected or {})
-        results.append({"id": row["id"], "metrics": metrics})
+        prediction = extract_json(generated)
+        metrics = score_prediction(prediction, expected or {})
+        json_diagnostic = {
+            "has_opening_brace": "{" in generated,
+            "starts_with_json": generated.lstrip().startswith("{"),
+            "json_parseable": prediction is not None,
+            "generated_characters": len(generated),
+            "likely_truncated": len(generated) > 0 and prediction is None,
+        }
+        if prediction is not None:
+            start = generated.find("{")
+            try:
+                _, end = json.JSONDecoder().raw_decode(generated[start:])
+                json_diagnostic["trailing_non_whitespace"] = bool(generated[start + end:].strip())
+            except json.JSONDecodeError:
+                json_diagnostic["trailing_non_whitespace"] = None
+        else:
+            json_diagnostic["trailing_non_whitespace"] = None
+        results.append({
+            "id": row["id"],
+            "metrics": metrics,
+            "diagnostics": json_diagnostic,
+            "prompt": prompt,
+            "expected_output": expected,
+            "generated_output": generated[:16000],
+        })
 
     keys = ("json_valid", "schema_valid", "name_match", "path_precision",
             "path_recall", "path_f1", "parent_consistency")
