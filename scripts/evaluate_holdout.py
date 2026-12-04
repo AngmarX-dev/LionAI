@@ -16,11 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def extract_json(text: str) -> dict[str, Any] | None:
-    start = text.find("{")
-    if start < 0:
-        return None
+    """Parse exactly one JSON object; reject prefixes, suffixes and truncation."""
     try:
-        value, _ = json.JSONDecoder().raw_decode(text[start:])
+        value = json.loads(text.strip())
     except json.JSONDecodeError:
         return None
     return value if isinstance(value, dict) else None
@@ -33,19 +31,21 @@ def valid_relative_path(path: Any) -> bool:
 
 
 def generate(model: Any, processor: Any, prompt: str, context_size: int,
-             max_new_tokens: int, device: Any) -> str:
+             max_new_tokens: int, device: Any) -> tuple[str, str, int]:
     ids = processor.encode(prompt, out_type=int) or [processor.bos_id()]
     generated: list[int] = []
+    stop_reason = "max_new_tokens"
     model.eval()
     with torch.no_grad():
         for _ in range(max_new_tokens):
             input_ids = torch.tensor([ids[-context_size:]], dtype=torch.long, device=device)
             next_id = int(model(input_ids)[0, -1].argmax().item())
             if next_id == processor.eos_id():
+                stop_reason = "eos"
                 break
             generated.append(next_id)
             ids.append(next_id)
-    return processor.decode(generated)
+    return processor.decode(generated), stop_reason, len(generated)
 
 
 def score_prediction(prediction: dict[str, Any] | None, expected: dict[str, Any]) -> dict[str, Any]:
@@ -54,10 +54,12 @@ def score_prediction(prediction: dict[str, Any] | None, expected: dict[str, Any]
                 "path_precision": 0.0, "path_recall": 0.0, "path_f1": 0.0,
                 "parent_consistency": False}
     entries = prediction.get("files")
+    paths = [item.get("path") for item in entries if isinstance(item, dict)] if isinstance(entries, list) else []
     schema_valid = (
         isinstance(prediction.get("project_name"), str) and bool(prediction["project_name"].strip())
-        and isinstance(prediction.get("summary"), str)
-        and isinstance(entries, list)
+        and isinstance(prediction.get("summary"), str) and bool(prediction["summary"].strip())
+        and isinstance(entries, list) and bool(entries)
+        and len(paths) == len(set(paths))
         and all(isinstance(item, dict) and valid_relative_path(item.get("path"))
                 and item.get("kind") in {"file", "directory"} for item in entries)
     )
@@ -128,8 +130,10 @@ def main() -> int:
             continue
         prompt, expected_text = row["text"].split("<|assistant|>", 1)
         expected = extract_json(expected_text)
-        generated = generate(model, processor, prompt + "<|assistant|>\n", config.context_size,
-                             args.max_new_tokens, device)
+        generated, stop_reason, generated_tokens = generate(
+            model, processor, prompt + "<|assistant|>\n", config.context_size,
+            args.max_new_tokens, device
+        )
         prediction = extract_json(generated)
         metrics = score_prediction(prediction, expected or {})
         json_diagnostic = {
@@ -137,13 +141,15 @@ def main() -> int:
             "starts_with_json": generated.lstrip().startswith("{"),
             "json_parseable": prediction is not None,
             "generated_characters": len(generated),
-            "likely_truncated": len(generated) > 0 and prediction is None,
+            "generated_tokens": generated_tokens,
+            "stop_reason": stop_reason,
+            "hit_token_limit": stop_reason == "max_new_tokens",
+            "likely_truncated": stop_reason == "max_new_tokens" and prediction is None,
         }
-        if prediction is not None:
-            start = generated.find("{")
+        if generated.lstrip().startswith("{"):
             try:
-                _, end = json.JSONDecoder().raw_decode(generated[start:])
-                json_diagnostic["trailing_non_whitespace"] = bool(generated[start + end:].strip())
+                _, end = json.JSONDecoder().raw_decode(generated.lstrip())
+                json_diagnostic["trailing_non_whitespace"] = bool(generated.lstrip()[end:].strip())
             except json.JSONDecodeError:
                 json_diagnostic["trailing_non_whitespace"] = None
         else:
