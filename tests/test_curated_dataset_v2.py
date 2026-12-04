@@ -1,9 +1,17 @@
 from __future__ import annotations
 
+import importlib.util
 import json
+from pathlib import Path
 
-from scripts.build_curated_dataset_v2 import build_records
 from lionai.data_split import build_manifest
+
+SCRIPT_PATH = Path(__file__).resolve().parents[1] / "scripts" / "build_curated_dataset_v2.py"
+SPEC = importlib.util.spec_from_file_location("build_curated_dataset_v2", SCRIPT_PATH)
+assert SPEC is not None and SPEC.loader is not None
+BUILDER = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(BUILDER)
+build_records = BUILDER.build_records
 
 
 def test_curated_v2_has_grouped_task_aligned_examples(tmp_path):
