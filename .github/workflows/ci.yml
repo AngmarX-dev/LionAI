@@ -14,8 +14,12 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: python -m pip install -e ".[dev]"
+      - name: Build curated v2 training corpus
+        run: python scripts/build_curated_dataset_v2.py
       - name: Audit scratch training dataset
         run: python scripts/audit_dataset.py --json-out artifacts/dataset-audit/report.json
+      - name: Validate isolated curated v2 split
+        run: python -m lionai.data_split --files lionai/data/scratch/instruction_batch_curated_v2.jsonl --output artifacts/dataset-audit/split_manifest_v2.json
       - name: Rebuild deterministic split manifest
         run: python -m lionai.data_split --output artifacts/dataset-audit/split_manifest.json
       - run: pytest
