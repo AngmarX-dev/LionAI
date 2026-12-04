@@ -8,9 +8,9 @@ from lionai.data_split import build_manifest
 
 def test_curated_v2_has_grouped_task_aligned_examples(tmp_path):
     records = build_records()
-    assert len(records) == 144
-    assert len({row["id"] for row in records}) == 144
-    assert len({row["source_group"] for row in records}) == 36
+    assert len(records) == 156
+    assert len({row["id"] for row in records}) == 156
+    assert len({row["source_group"] for row in records}) == 39
     assert all(row["metadata"]["task_aligned"] for row in records)
 
     grouped = {}
@@ -41,8 +41,8 @@ def test_manifest_can_be_built_from_only_the_curated_file(tmp_path):
         encoding="utf-8",
     )
     manifest = build_manifest(files=[source])
-    assert manifest["records"] == 144
-    assert manifest["group_count"] == 36
+    assert manifest["records"] == 156
+    assert manifest["group_count"] == 39
     assert manifest["evaluation_file_included"] is False
     by_group = {}
     for row in manifest["records_manifest"]:
