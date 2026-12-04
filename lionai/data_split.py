@@ -171,8 +171,21 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--train", type=float, default=0.8)
     parser.add_argument("--validation", type=float, default=0.1)
+    parser.add_argument(
+        "--files", nargs="+", type=Path,
+        help="Explicit JSONL input files. Omit to discover all instruction/pretraining batches.",
+    )
     args = parser.parse_args()
-    manifest = build_manifest(train=args.train, validation=args.validation)
+    selected_files = None
+    if args.files:
+        selected_files = [
+            path if path.is_absolute() else ROOT / path
+            for path in args.files
+        ]
+        missing = [str(path) for path in selected_files if not path.is_file()]
+        if missing:
+            parser.error("input file(s) not found: " + ", ".join(missing))
+    manifest = build_manifest(files=selected_files, train=args.train, validation=args.validation)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({key: manifest[key] for key in (
