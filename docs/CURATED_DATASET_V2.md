@@ -3,9 +3,9 @@
 The v2 scratch experiment uses a task-aligned corpus rather than treating a short
 repository About description as a complete specification of an arbitrary repository.
 
-The deterministic builder creates 36 distinct scaffold targets across 12 technology
+The deterministic builder creates 39 distinct scaffold targets across 13 technology
 profiles and three project scopes (basic, production, modular/library). Each target has
-four prompt phrasings, for 144 instruction records. The four phrasings for one target
+four prompt phrasings, for 156 instruction records. The four phrasings for one target
 share a source group, so they cannot leak between training, validation and holdout.
 Every prompt explicitly states the capabilities represented by its target tree.
 
@@ -31,7 +31,7 @@ python scripts/train_scratch.py --tokenizer artifacts/bpe-smoke/lionai-bpe-smoke
 ```
 
 This is a controlled data-quality experiment, not yet a production-grade corpus.
-There are 36 distinct target trees; paraphrases improve prompt robustness but do not
+There are 39 distinct target trees; paraphrases improve prompt robustness but do not
 increase the number of unique architectures. Inspect the split counts and independent
 holdout scores before deciding whether to expand the corpus or export GGUF. Do not
 reuse the previous checkpoint: v2 changes the dataset and must start from random weights.
