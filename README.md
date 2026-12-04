@@ -41,6 +41,7 @@ does not establish broad language competence.
 
 - JETBRAINS_DATASET.md: dataset ingestion, provenance and license policy
 - DATASET_QUALITY.md: dataset quality and evaluation boundaries
+- CURATED_DATASET_V2.md: isolated task-aligned v2 corpus and retraining workflow
 - SCRATCH_TRAINING.md: scratch training
 - GGUF_EXPORT.md: GGUF export and runtime validation
 - LM_STUDIO.md: Q4_K_M import and local validation
