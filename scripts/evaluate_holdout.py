@@ -128,7 +128,7 @@ def main() -> int:
             continue
         prompt, expected_text = row["text"].split("<|assistant|>", 1)
         expected = extract_json(expected_text)
-        generated = generate(model, processor, prompt + "<|assistant|>", config.context_size,
+        generated = generate(model, processor, prompt + "<|assistant|>\n", config.context_size,
                              args.max_new_tokens, device)
         metrics = score_prediction(extract_json(generated), expected or {})
         results.append({"id": row["id"], "metrics": metrics})
