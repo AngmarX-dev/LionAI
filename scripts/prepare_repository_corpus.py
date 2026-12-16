@@ -45,17 +45,6 @@ def normalize_path(raw: str) -> str | None:
     return value
 
 
-def split_for_repository(project_name: str, train: float, validation: float) -> str:
-    # Same repository name across 2016/2021/2026 always receives the same split.
-    digest = hashlib.sha256(project_name.casefold().encode("utf-8")).digest()
-    bucket = int.from_bytes(digest[:8], "big") / 2**64
-    if bucket < train:
-        return "train"
-    if bucket < train + validation:
-        return "validation"
-    return "holdout"
-
-
 def write_project(
     writer: Any,
     project_id: str,
@@ -110,17 +99,12 @@ def main() -> int:
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--chunk-entries", type=int, default=128)
-    parser.add_argument("--train", type=float, default=0.80)
-    parser.add_argument("--validation", type=float, default=0.10)
     parser.add_argument("--max-projects", type=int, default=0,
                         help="Optional smoke-test limit; 0 means all projects.")
     args = parser.parse_args()
 
     if args.chunk_entries < 8:
         parser.error("--chunk-entries must be at least 8")
-    if not (0 < args.train < 1 and 0 < args.validation < 1
-            and args.train + args.validation < 1):
-        parser.error("train/validation ratios must be positive and sum to less than 1")
     if not args.input.is_file():
         parser.error(f"CSV not found: {args.input}")
 
@@ -128,8 +112,6 @@ def main() -> int:
     output_path = args.output_dir / "repository_trees.jsonl"
     report_path = args.output_dir / "repository_trees_report.json"
     counters: Counter[str] = Counter()
-    split_projects: Counter[str] = Counter()
-    split_entries: Counter[str] = Counter()
     seen_closed: set[str] = set()
     previous_id: str | None = None
     current: dict[str, Any] | None = None
@@ -138,19 +120,19 @@ def main() -> int:
         nonlocal current
         if current is None:
             return
-        name = current["project_name"]
-        split = split_for_repository(name, args.train, args.validation)
+        if not current["entries"]:
+            counters["empty_projects_skipped"] += 1
+            current = None
+            return
         write_project(
             writer,
             current["project_id"],
             current["year"],
-            name,
+            current["project_name"],
             current["entries"],
             args.chunk_entries,
             counters,
         )
-        split_projects[split] += 1
-        split_entries[split] += len(current["entries"])
         counters["projects_written"] += 1
         current = None
 
@@ -163,6 +145,7 @@ def main() -> int:
             raise ValueError(f"CSV missing required columns: {sorted(missing)}")
 
         for row_number, row in enumerate(reader, start=2):
+            counters["rows_read"] += 1
             project_id = (row.get("project_id") or "").strip()
             project_name = (row.get("project_name") or "").strip()
             year = (row.get("year") or "").strip()
@@ -171,11 +154,13 @@ def main() -> int:
                 continue
 
             if project_id != previous_id:
+                flush(target)
+                if args.max_projects and counters["projects_written"] >= args.max_projects:
+                    break
                 if project_id in seen_closed:
                     raise ValueError(
                         f"CSV is not grouped by project_id; project reappeared at row {row_number}: {project_id}"
                     )
-                flush(target)
                 if previous_id is not None:
                     seen_closed.add(previous_id)
                 current = {
@@ -185,9 +170,6 @@ def main() -> int:
                     "entries": {},
                 }
                 previous_id = project_id
-
-                if args.max_projects and counters["projects_written"] >= args.max_projects:
-                    break
 
             path = normalize_path(row.get("path") or "")
             kind = (row.get("kind") or "").strip().casefold()
@@ -208,7 +190,6 @@ def main() -> int:
             else:
                 counters["duplicate_entries"] += 1
 
-            counters["rows_read"] += 1
             if counters["rows_read"] % 1_000_000 == 0:
                 print(
                     f"Rows: {counters['rows_read']:,} | "
@@ -223,18 +204,11 @@ def main() -> int:
         "input": str(args.input),
         "output": str(output_path),
         "chunk_entries": args.chunk_entries,
-        "split_ratios": {
-            "train": args.train,
-            "validation": args.validation,
-            "holdout": 1 - args.train - args.validation,
-        },
-        "split_assignment": "stable SHA-256 of casefolded project_name; snapshots stay together",
-        "split_project_counts": dict(split_projects),
-        "split_entry_counts": dict(split_entries),
         "counts": dict(counters),
         "warnings": [
             "This output is a preparation corpus, not yet a tokenized training shard.",
             "Do not run the legacy train_scratch.py on this corpus; its current loader materializes all records/windows in RAM.",
+            "source_group links snapshots of the same repository; data_split.py must assign the final train/validation/holdout split.",
             "Next step is streaming tokenization and mmap-backed training batches.",
         ],
     }
