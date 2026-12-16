@@ -55,17 +55,21 @@ def _write_record(handle: TextIO, record: dict[str, Any]) -> None:
 def prepare_repository_corpus(
     csv_path: str | Path,
     output_dir: str | Path,
+    *,
+    max_snapshots: int | None = None,
 ) -> dict[str, Any]:
     """Stream snapshots into gzip JSONL files with deterministic group splits.
 
     Only one repository snapshot's entries are held in memory at a time.
     Output files are written to temporary paths and atomically published only
-    after the entire CSV has been processed successfully.
+    after the entire selected input has been processed successfully.
     """
     source = Path(csv_path)
     destination = Path(output_dir)
     if not source.is_file():
         raise FileNotFoundError(f"Dataset CSV does not exist: {source}")
+    if max_snapshots is not None and max_snapshots < 1:
+        raise ValueError("max_snapshots must be >= 1 when provided")
 
     destination.mkdir(parents=True, exist_ok=True)
     temporary_paths = {
@@ -94,6 +98,7 @@ def prepare_repository_corpus(
     current_path_set: set[str] = set()
     handles: dict[str, TextIO] = {}
     published = False
+    truncated = False
 
     def flush_current() -> None:
         nonlocal snapshots, entries_total, current_record, current_entries
@@ -128,8 +133,14 @@ def prepare_repository_corpus(
                 raise ValueError("CSV missing columns: " + ", ".join(missing))
 
             for row_number, row in enumerate(reader, start=2):
-                rows += 1
                 project_id = (row.get("project_id") or "").strip()
+                if current_id is not None and project_id != current_id:
+                    flush_current()
+                    if max_snapshots is not None and snapshots >= max_snapshots:
+                        truncated = True
+                        break
+
+                rows += 1
                 year = (row.get("year") or "").strip()
                 project_name = (row.get("project_name") or "").strip()
                 raw_path = (row.get("path") or "").strip()
@@ -139,7 +150,6 @@ def prepare_repository_corpus(
                     raise ValueError(f"Empty required field at CSV row {row_number}")
 
                 if project_id != current_id:
-                    flush_current()
                     if project_id in closed_project_ids:
                         raise ValueError(
                             f"Non-contiguous project_id {project_id!r} at row {row_number}"
@@ -197,6 +207,8 @@ def prepare_repository_corpus(
     return {
         "source": str(source.resolve()),
         "output_dir": str(destination.resolve()),
+        "complete_dataset": not truncated,
+        "max_snapshots": max_snapshots,
         "rows_read": rows,
         "snapshots_written": snapshots,
         "entries_written": entries_total,

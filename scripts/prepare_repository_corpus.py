@@ -21,8 +21,18 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", default=DEFAULT_DATASET)
     parser.add_argument("--output-dir", default="artifacts/datasets/repository-corpus")
+    parser.add_argument(
+        "--limit-projects",
+        type=int,
+        default=None,
+        help="Optional snapshot limit for a smoke test; omit for the full dataset.",
+    )
     args = parser.parse_args()
-    report = prepare_repository_corpus(args.input, args.output_dir)
+    report = prepare_repository_corpus(
+        args.input,
+        args.output_dir,
+        max_snapshots=args.limit_projects,
+    )
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     report_path = output_dir / "preparation-report.json"

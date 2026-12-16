@@ -52,6 +52,7 @@ def test_same_project_name_snapshots_always_share_split(tmp_path):
 
     report = prepare_repository_corpus(source, output)
 
+    assert report["complete_dataset"] is True
     assert report["snapshots_written"] == 3
     assert sum(report["split_snapshots"].values()) == 3
     alpha_split = split_for_group("alpha")
@@ -119,3 +120,31 @@ def test_empty_or_invalid_rows_fail_without_publishing(tmp_path):
         prepare_repository_corpus(source, output)
 
     assert not list(output.glob("*.tmp"))
+
+
+def test_snapshot_limit_creates_explicit_partial_smoke_dataset(tmp_path):
+    source = tmp_path / "input.csv"
+    output = tmp_path / "limited"
+    _write_csv(
+        source,
+        [
+            _row("p1", "2026", "One", "a"),
+            _row("p1", "2026", "One", "b"),
+            _row("p2", "2026", "Two", "c"),
+            _row("p3", "2026", "Three", "d"),
+        ],
+    )
+
+    report = prepare_repository_corpus(source, output, max_snapshots=1)
+
+    assert report["complete_dataset"] is False
+    assert report["snapshots_written"] == 1
+    assert report["rows_read"] == 2
+    assert report["max_snapshots"] == 1
+
+
+def test_snapshot_limit_must_be_positive(tmp_path):
+    source = tmp_path / "input.csv"
+    _write_csv(source, [_row("p1", "2026", "One", "a")])
+    with pytest.raises(ValueError, match="max_snapshots"):
+        prepare_repository_corpus(source, tmp_path / "out", max_snapshots=0)
