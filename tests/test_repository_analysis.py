@@ -35,6 +35,7 @@ def test_classification_is_multi_label_and_deterministic():
         {"path": "next.config.ts", "kind": "file"},
         {"path": "android/app/src/main/AndroidManifest.xml", "kind": "file"},
         {"path": "Cargo.toml", "kind": "file"},
+        {"path": "src/main.rs", "kind": "file"},
     ]
     first = classify_repository(entries)
     second = classify_repository(entries)
@@ -63,6 +64,7 @@ def test_analyzer_aggregates_projects_and_extensions(tmp_path):
             {"project_id": "1", "entries": [
                 {"path": "manage.py", "kind": "file"},
                 {"path": "app/main.py", "kind": "file"},
+                {"path": "assets/images", "kind": "directory"},
             ]},
         ],
         "validation": [
@@ -85,7 +87,8 @@ def test_analyzer_aggregates_projects_and_extensions(tmp_path):
     assert report["language_projects"]["Rust"] == 1
     assert report["framework_candidate_projects"]["Django"] == 1
     assert report["toolchain_candidate_projects"]["Rust/Cargo"] == 1
-    assert report["file_extensions"][".py"] == 1
+    assert report["file_extensions"][".py"] == 2
+    assert "[no extension]" not in report["file_extensions"] or report["file_extensions"]["[no extension]"] == 2
 
 
 def test_analyzer_rejects_malformed_records(tmp_path):

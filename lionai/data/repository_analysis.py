@@ -79,19 +79,19 @@ def classify_repository(entries: Iterable[dict[str, str]]) -> dict[str, list[str
     for entry in entries:
         path = PurePosixPath(entry["path"])
         name = path.name.casefold()
+        parts = path.parts
+
         if entry.get("kind") == "directory":
-            if len(path.parts) == 1:
+            if len(parts) == 1:
                 root_dirs.add(name)
-            if len(path.parts) > 1:
-                architecture.add(path.parts[0].casefold())
+            architecture.update(part.casefold() for part in parts)
             continue
 
         basenames.add(name)
         language = LANGUAGE_EXTENSIONS.get(path.suffix.casefold())
         if language:
             languages.add(language)
-        if len(path.parts) > 1:
-            architecture.add(path.parts[0].casefold())
+        architecture.update(part.casefold() for part in parts[:-1])
 
     for label, markers in FRAMEWORK_MARKERS.items():
         if any(_matches(name, markers) for name in basenames):
@@ -123,7 +123,7 @@ def classify_repository(entries: Iterable[dict[str, str]]) -> dict[str, list[str
     if not categories and ({"src", "tests"} & architecture):
         categories.add("software_project")
 
-    architecture.update(root_dirs & ARCHITECTURE_DIRS)
+    architecture.update(root_dirs)
     return {
         "languages": sorted(languages),
         "frameworks": sorted(frameworks),
