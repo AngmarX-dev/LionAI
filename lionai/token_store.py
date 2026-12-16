@@ -138,6 +138,7 @@ if torch is not None:
             # Store one prefix count per record, not one Python tuple per window.
             # This keeps metadata proportional to record count on very large corpora.
             self.window_prefix: list[int] = [0]
+            self.window_first_start: list[int] = [0]
             self.supervised_tokens = 0
             previous_end = 0
             for record_index, item in enumerate(self.index):
@@ -150,10 +151,14 @@ if torch is not None:
                 if offset + length > self.token_count:
                     raise ValueError(f"record index {record_index} exceeds token file")
                 windows_for_record = 0
+                first_start = 0
                 for start in range(0, length - 1, context_size):
                     target_end = min(start + context_size, length - 1) + 1
                     if target_end > loss_start:
+                        if windows_for_record == 0:
+                            first_start = start
                         windows_for_record += 1
+                self.window_first_start.append(first_start)
                 self.window_prefix.append(self.window_prefix[-1] + windows_for_record)
                 previous_end = offset + length
             if previous_end != self.token_count:
@@ -174,7 +179,7 @@ if torch is not None:
                 raise IndexError("token window index out of range")
             record_index = bisect.bisect_right(self.window_prefix, item_index) - 1
             local_window = item_index - self.window_prefix[record_index]
-            start = local_window * self.context_size
+            start = self.window_first_start[record_index] + local_window * self.context_size
             row = self.index[record_index]
             offset, length, loss_start = map(int, (row["offset"], row["length"], row["loss_start"]))
             available = min(self.context_size + 1, length - start)
