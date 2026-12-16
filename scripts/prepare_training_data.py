@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from lionai.data.raw_repository_corpus import prepare_raw_repository_corpus
 from lionai.data.repository_analysis import analyze_repository_corpus
-from lionai.data.instruction_dataset import build_instruction_dataset
+from lionai.data.instruction_dataset import build_instruction_dataset\nfrom lionai.data.instruction_validation import validate_instruction_corpus
 
 
 def _write_json(path: Path, payload: dict) -> None:
@@ -43,11 +43,14 @@ def main() -> int:
         min_entries=args.min_entries,
         max_entries=args.max_entries,
     )
+    validation = validate_instruction_corpus(instruction_dir)
+    _write_json(root / "instruction-validation.json", validation)
     summary = {
         "pipeline": "raw_repository_csv_to_bilingual_instruction_jsonl",
         "raw_corpus": raw_report,
         "repository_analysis": analysis,
         "instruction_dataset": instruction,
+        "instruction_validation": validation,
         "training_gate": {
             "ready_for_model_training": False,
             "reason": (
@@ -62,6 +65,8 @@ def main() -> int:
         "raw_entries": raw_report["entries_written"],
         "instruction_examples": instruction["total_examples"],
         "accepted_projects": instruction["total_accepted_projects"],
+        "validation_valid": validation["valid"],
+        "leakage_free": validation["leakage_free"],
         "skipped": instruction["skipped"],
         "summary": str((root / "PREPARATION_SUMMARY.json").resolve()),
         "training_gate": "NOT APPROVED — complete quality/evaluation checks first",
