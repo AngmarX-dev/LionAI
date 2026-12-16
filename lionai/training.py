@@ -158,7 +158,7 @@ def _training_fingerprint(
     manifest_path: Path,
     data_dir: Path,
     tokenizer_model: Path,
-) -> tuple[str, dict[str, Any]]:
+) -> str:
     """Hash the exact manifest, selected source files and tokenizer incrementally."""
     manifest_digest = hashlib.sha256()
     _sha256_file(manifest_path, manifest_digest)
@@ -169,7 +169,7 @@ def _training_fingerprint(
         if row.get("split") in {"train", "validation"}
     })
     digest = hashlib.sha256()
-    digest.update(b"lionai-token-cache-v1\\0")
+    digest.update(b"lionai-token-cache-v1\0")
     digest.update(manifest_digest.digest())
     for source_name in source_names:
         if Path(source_name).name != source_name:
