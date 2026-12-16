@@ -89,15 +89,15 @@ def test_repository_tree_corpus_is_discovered_and_grouped(tmp_path):
     rows = [
         {"id": "repo-a-0", "kind": "pretraining", "domain": "repository-structure",
          "language": "repository-tree", "source_group": "repository:repo-a",
-         "text": "Project: repo-a\\nFILE\\tREADME.md"},
+         "text": "Project: repo-a\nFILE\tREADME.md"},
         {"id": "repo-a-1", "kind": "pretraining", "domain": "repository-structure",
          "language": "repository-tree", "source_group": "repository:repo-a",
-         "text": "Project: repo-a\\nFILE\\tmain.py"},
+         "text": "Project: repo-a\nFILE\tmain.py"},
         {"id": "repo-b-0", "kind": "pretraining", "domain": "repository-structure",
          "language": "repository-tree", "source_group": "repository:repo-b",
-         "text": "Project: repo-b\\nFILE\\tapp.py"},
+         "text": "Project: repo-b\nFILE\tapp.py"},
     ]
-    source.write_text("".join(json.dumps(row) + "\\n" for row in rows), encoding="utf-8")
+    source.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
     assert source in discover_files(tmp_path)
     manifest = build_manifest([source])
     records = manifest["records_manifest"]
