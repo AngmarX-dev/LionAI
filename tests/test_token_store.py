@@ -90,3 +90,38 @@ def test_token_store_rejects_empty_input_and_leaves_no_temporary_files(tmp_path)
     with pytest.raises(ValueError, match="no usable records"):
         build_token_store([], FakeTokenizer(), prefix)
     assert not list(tmp_path.glob("*.tmp"))
+
+
+
+def test_token_store_keeps_window_metadata_compact_and_lazy(tmp_path):
+    prefix = tmp_path / "compact"
+    build_token_store(
+        [{"id": "long", "kind": "pretraining", "text": " ".join(str(i) for i in range(1, 1001))}],
+        FakeTokenizer(),
+        prefix,
+    )
+    dataset = MemmapTokenWindowDataset(prefix, context_size=8)
+    assert len(dataset) == 125
+    assert not hasattr(dataset, "windows")
+    assert len(dataset.window_prefix) == 2
+    assert dataset[0][0][:3].tolist() == [1, 2, 3]
+    assert dataset[-1][0][0].item() == 993
+
+
+def test_token_store_lazy_windows_start_at_first_supervised_instruction_chunk(tmp_path):
+    class LateAssistantTokenizer(FakeTokenizer):
+        def encode(self, text, out_type=int):
+            return [10, 11, 12, 13, 14, 15, 99, 20, 21]
+
+    prefix = tmp_path / "late-assistant"
+    build_token_store(
+        [{"id": "late", "kind": "instruction", "text": "instruction with long prompt"}],
+        LateAssistantTokenizer(),
+        prefix,
+    )
+    dataset = MemmapTokenWindowDataset(prefix, context_size=3)
+    assert len(dataset) == 1
+    inputs, targets, mask = dataset[0]
+    assert inputs[:3].tolist() == [99, 20, 21]
+    assert targets[:3].tolist() == [20, 21, 2]
+    assert mask[:3].tolist() == [True, True, True]
