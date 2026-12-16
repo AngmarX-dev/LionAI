@@ -82,3 +82,95 @@ def test_token_cache_is_content_addressed_and_rebuilt_for_changed_data(tmp_path)
     assert second_meta["cache_key"] == fingerprint2
     assert second_data[0][0][:3].tolist() == [20, 21, 22]
     assert first_data[0][0][:3].tolist() == [10, 11, 12]
+
+
+def test_end_to_end_training_uses_disk_backed_cache(tmp_path):
+    import pytest
+
+    spm = pytest.importorskip("sentencepiece")
+    from lionai.training import train_scratch_model
+
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    source = data_dir / "pretraining_batch_001.jsonl"
+    rows = []
+    for index in range(6):
+        rows.append({
+            "id": f"record-{index}",
+            "text": ("project folder source module package file " * 8) + f" item{index}",
+            "domain": "fixture",
+        })
+    source.write_text(
+        "".join(json.dumps(row) + "\n" for row in rows),
+        encoding="utf-8",
+    )
+    manifest = {
+        "format_version": 3,
+        "evaluation_file_included": False,
+        "records_manifest": [
+            {
+                "id": row["id"],
+                "kind": "pretraining",
+                "language": "python",
+                "domain": "fixture",
+                "source_file": source.name,
+                "group": f"group-{index}",
+                "split": "train" if index < 4 else "validation",
+            }
+            for index, row in enumerate(rows)
+        ],
+    }
+    manifest_path = tmp_path / "split_manifest.json"
+    manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+
+    tokenizer_corpus = tmp_path / "tokenizer-corpus.txt"
+    tokenizer_corpus.write_text(
+        "\n".join(row["text"] for row in rows),
+        encoding="utf-8",
+    )
+    tokenizer_prefix = tmp_path / "tiny-tokenizer"
+    spm.SentencePieceTrainer.train(
+        input=str(tokenizer_corpus),
+        model_prefix=str(tokenizer_prefix),
+        model_type="bpe",
+        vocab_size=48,
+        character_coverage=1.0,
+        hard_vocab_limit=False,
+        pad_id=0,
+        bos_id=1,
+        eos_id=2,
+        unk_id=3,
+        user_defined_symbols=["<|user|>", "<|assistant|>", "<|project|>"],
+        shuffle_input_sentence=False,
+        num_threads=1,
+    )
+
+    output_dir = tmp_path / "training-output"
+    report = train_scratch_model(
+        tokenizer_prefix.with_suffix(".model"),
+        manifest_path,
+        data_dir,
+        output_dir,
+        epochs=1,
+        batch_size=1,
+        learning_rate=1e-4,
+        context_size=8,
+        d_model=8,
+        n_heads=1,
+        n_layers=1,
+        seed=7,
+        num_threads=1,
+        max_steps=1,
+        device="cpu",
+        patience=1,
+        checkpoint_every_steps=1,
+    )
+
+    assert report["optimizer_steps"] == 1
+    assert report["tokenization_streamed"] is True
+    assert report["token_windows_materialized_in_ram"] is False
+    assert report["holdout_used"] is False
+    assert (output_dir / "checkpoint-last.pt").is_file()
+    assert (output_dir / "checkpoint-best.pt").is_file()
+    cache_files = list((output_dir / "token_cache").glob("*.tokens"))
+    assert len(cache_files) == 2
