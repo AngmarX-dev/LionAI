@@ -1,6 +1,6 @@
 import json
 import pytest
-from lionai.tokenizer import load_split_texts, normalize_text
+from lionai.tokenizer import iter_split_texts, load_split_texts, normalize_text
 
 
 def test_nfkc_keeps_persian_zwnj():
@@ -34,6 +34,50 @@ def test_load_split_texts_includes_instruction_target(tmp_path):
     assert "<|assistant|>" in rows[0]["text"]
     assert '"project_name": "sample-app"' in rows[0]["text"]
     assert rows[0]["language"] == "fa"
+
+
+
+def test_iter_split_texts_streams_selected_records_and_ignores_other_split(tmp_path):
+    source = tmp_path / "pretraining_batch_001.jsonl"
+    records = [
+        {"id": "train-1", "text": "first", "domain": "repo"},
+        {"id": "validation-1", "text": "second", "domain": "repo"},
+        {"id": "train-2", "text": "third", "domain": "repo"},
+    ]
+    source.write_text(
+        "".join(json.dumps(row) + "\\n" for row in records), encoding="utf-8"
+    )
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text(json.dumps({
+        "evaluation_file_included": False,
+        "records_manifest": [
+            {"id": "train-1", "source_file": source.name, "split": "train",
+             "kind": "pretraining", "language": "en"},
+            {"id": "validation-1", "source_file": source.name, "split": "validation",
+             "kind": "pretraining", "language": "en"},
+            {"id": "train-2", "source_file": source.name, "split": "train",
+             "kind": "pretraining", "language": "en"},
+        ],
+    }), encoding="utf-8")
+
+    rows = iter_split_texts(manifest, tmp_path, "train")
+    assert iter(rows) is rows
+    assert [row["id"] for row in rows] == ["train-1", "train-2"]
+
+
+def test_iter_split_texts_rejects_manifest_ids_missing_from_source(tmp_path):
+    source = tmp_path / "pretraining_batch_001.jsonl"
+    source.write_text(json.dumps({"id": "present", "text": "ok"}) + "\\n", encoding="utf-8")
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text(json.dumps({
+        "evaluation_file_included": False,
+        "records_manifest": [{
+            "id": "missing", "source_file": source.name, "split": "train",
+            "kind": "pretraining", "language": "en",
+        }],
+    }), encoding="utf-8")
+    with pytest.raises(ValueError, match="IDs missing"):
+        list(iter_split_texts(manifest, tmp_path, "train"))
 
 
 def test_load_split_texts_rejects_missing_instruction_target(tmp_path):
