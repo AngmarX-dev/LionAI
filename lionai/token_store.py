@@ -138,7 +138,7 @@ if torch is not None:
             # Store one prefix count per record, not one Python tuple per window.
             # This keeps metadata proportional to record count on very large corpora.
             self.window_prefix: list[int] = [0]
-            self.window_first_start: list[int] = [0]
+            self.window_first_start: list[int] = []
             self.supervised_tokens = 0
             previous_end = 0
             for record_index, item in enumerate(self.index):
