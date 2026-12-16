@@ -184,7 +184,7 @@ def _training_fingerprint(
     tokenizer_digest = hashlib.sha256()
     _sha256_file(tokenizer_model, tokenizer_digest)
     digest.update(tokenizer_digest.digest())
-    return digest.hexdigest(), manifest_data
+    return digest.hexdigest()
 
 
 def _open_or_build_token_store(
@@ -284,7 +284,7 @@ def train_scratch_model(
     device_obj = torch.device(selected_device)
     processor = spm.SentencePieceProcessor(model_file=str(tokenizer_model))
 
-    dataset_fingerprint, manifest_data = _training_fingerprint(
+    dataset_fingerprint = _training_fingerprint(
         manifest_path, data_dir, tokenizer_model
     )
     cache_dir = output_dir / "token_cache"
@@ -366,6 +366,8 @@ def train_scratch_model(
         if not resume_from.is_file():
             raise FileNotFoundError(f"resume checkpoint not found: {resume_from}")
         saved = torch.load(resume_from, map_location=device_obj, weights_only=False)
+        if saved.get("format_version") != 4 or saved.get("token_cache_format") != 1:
+            raise ValueError("resume checkpoint uses an incompatible training format; start a new run or resume from a format-4 checkpoint")
         if saved.get("config") != config.to_dict():
             raise ValueError("resume checkpoint model config does not match this training run")
         if saved.get("tokenizer_model") != tokenizer_model.name:
