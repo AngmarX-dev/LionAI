@@ -147,6 +147,87 @@ def evaluate_loss(model: Any, loader: Any, device: Any) -> float:
     return total_loss / max(1, total_tokens)
 
 
+def _sha256_file(path: Path, digest: Any) -> None:
+    """Update a digest from a file without loading the file into memory."""
+    with path.open("rb") as source:
+        for chunk in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(chunk)
+
+
+def _training_fingerprint(
+    manifest_path: Path,
+    data_dir: Path,
+    tokenizer_model: Path,
+) -> tuple[str, dict[str, Any]]:
+    """Hash the exact manifest, selected source files and tokenizer incrementally."""
+    manifest_digest = hashlib.sha256()
+    _sha256_file(manifest_path, manifest_digest)
+    manifest_data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    source_names = sorted({
+        row["source_file"]
+        for row in manifest_data.get("records_manifest", [])
+        if row.get("split") in {"train", "validation"}
+    })
+    digest = hashlib.sha256()
+    digest.update(b"lionai-token-cache-v1\\0")
+    digest.update(manifest_digest.digest())
+    for source_name in source_names:
+        if Path(source_name).name != source_name:
+            raise ValueError(f"unsafe source filename in manifest: {source_name!r}")
+        source_path = data_dir / source_name
+        if not source_path.is_file():
+            raise FileNotFoundError(f"manifest source file not found: {source_path}")
+        digest.update(source_name.encode("utf-8"))
+        source_digest = hashlib.sha256()
+        _sha256_file(source_path, source_digest)
+        digest.update(source_digest.digest())
+    tokenizer_digest = hashlib.sha256()
+    _sha256_file(tokenizer_model, tokenizer_digest)
+    digest.update(tokenizer_digest.digest())
+    return digest.hexdigest(), manifest_data
+
+
+def _open_or_build_token_store(
+    split: str,
+    manifest_path: Path,
+    data_dir: Path,
+    cache_dir: Path,
+    processor: Any,
+    cache_key: str,
+    context_size: int,
+) -> tuple[Any, dict[str, Any]]:
+    """Reuse a matching validated cache, otherwise stream a fresh token store."""
+    from lionai.token_store import MemmapTokenWindowDataset, build_token_store
+    from lionai.tokenizer import iter_split_texts
+
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    # A content-addressed prefix prevents a changed corpus from overwriting a
+    # cache that may still be used by a previous/interrupted training run.
+    prefix = cache_dir / f"{split}-{cache_key[:20]}"
+    metadata_path = prefix.with_suffix(".json")
+    token_path = prefix.with_suffix(".tokens")
+    index_path = prefix.with_suffix(".index")
+    metadata: dict[str, Any] | None = None
+    if metadata_path.is_file() and token_path.is_file() and index_path.is_file():
+        try:
+            candidate = json.loads(metadata_path.read_text(encoding="utf-8"))
+            if candidate.get("cache_key") == cache_key:
+                dataset = MemmapTokenWindowDataset(prefix, context_size, processor.pad_id())
+                return dataset, candidate
+        except (OSError, ValueError, KeyError, TypeError, json.JSONDecodeError):
+            # A partial/corrupt cache is rebuilt from the authoritative JSONL.
+            pass
+
+    metadata = build_token_store(
+        iter_split_texts(manifest_path, data_dir, split),
+        processor,
+        prefix,
+        cache_key=cache_key,
+    )
+    dataset = MemmapTokenWindowDataset(prefix, context_size, processor.pad_id())
+    return dataset, metadata
+
+
 def train_scratch_model(
     tokenizer_model: Path,
     manifest_path: Path,
@@ -174,7 +255,6 @@ def train_scratch_model(
         import sentencepiece as spm
     except ImportError as exc:
         raise RuntimeError("SentencePiece is required. Install with: pip install -e '.[training]'") from exc
-    from lionai.tokenizer import load_split_texts
     from lionai.scratch_model import LionDecoder, count_parameters
 
     if epochs < 1 or batch_size < 1 or learning_rate <= 0 or num_threads < 1:
@@ -185,12 +265,16 @@ def train_scratch_model(
         raise ValueError("patience must be positive and min_delta must be non-negative")
     if checkpoint_every_steps < 1:
         raise ValueError("checkpoint_every_steps must be positive")
+    if context_size < 2:
+        raise ValueError("context_size must be at least 2")
     if device not in {"auto", "cpu", "cuda"}:
         raise ValueError("device must be one of: auto, cpu, cuda")
     if device == "cuda" and not torch.cuda.is_available():
         raise RuntimeError("CUDA was requested but is not available in this PyTorch installation")
     if not tokenizer_model.is_file():
         raise FileNotFoundError(f"tokenizer model not found: {tokenizer_model}")
+    if not manifest_path.is_file():
+        raise FileNotFoundError(f"dataset manifest not found: {manifest_path}")
 
     seed_everything(seed)
     torch.set_num_threads(num_threads)
@@ -199,32 +283,34 @@ def train_scratch_model(
         selected_device = "cpu"
     device_obj = torch.device(selected_device)
     processor = spm.SentencePieceProcessor(model_file=str(tokenizer_model))
-    train_rows = load_split_texts(manifest_path, data_dir, "train")
-    validation_rows = load_split_texts(manifest_path, data_dir, "validation")
-    fingerprint = hashlib.sha256()
-    manifest_bytes = manifest_path.read_bytes()
-    fingerprint.update(manifest_bytes)
-    manifest_data = json.loads(manifest_bytes)
-    source_names = sorted({
-        row["source_file"] for row in manifest_data.get("records_manifest", [])
-        if row.get("split") in {"train", "validation"}
-    })
-    for source_name in source_names:
-        source_path = data_dir / source_name
-        fingerprint.update(source_name.encode("utf-8"))
-        fingerprint.update(source_path.read_bytes())
-    fingerprint.update(tokenizer_model.read_bytes())
-    dataset_fingerprint = fingerprint.hexdigest()
-    train_sequences = encode_rows(train_rows, processor)
-    validation_sequences = encode_rows(validation_rows, processor)
-    train_data = TokenWindowDataset(train_sequences, context_size, processor.pad_id())
-    validation_data = TokenWindowDataset(validation_sequences, context_size, processor.pad_id())
+
+    dataset_fingerprint, manifest_data = _training_fingerprint(
+        manifest_path, data_dir, tokenizer_model
+    )
+    cache_dir = output_dir / "token_cache"
+    train_data, train_store = _open_or_build_token_store(
+        "train", manifest_path, data_dir, cache_dir, processor,
+        dataset_fingerprint, context_size,
+    )
+    validation_data, validation_store = _open_or_build_token_store(
+        "validation", manifest_path, data_dir, cache_dir, processor,
+        dataset_fingerprint, context_size,
+    )
     if len(train_data) == 0:
         raise ValueError("not enough supervised training tokens for one context window")
     if len(validation_data) == 0:
         raise ValueError("not enough supervised validation tokens for one context window")
 
-    validation_loader = DataLoader(validation_data, batch_size=batch_size, shuffle=False, num_workers=0)
+    train_records = int(train_store["records"])
+    validation_records = int(validation_store["records"])
+    train_tokens = int(train_store["tokens"])
+    validation_tokens = int(validation_store["tokens"])
+    supervised_train_tokens = int(train_data.supervised_tokens)
+    supervised_validation_tokens = int(validation_data.supervised_tokens)
+
+    validation_loader = DataLoader(
+        validation_data, batch_size=batch_size, shuffle=False, num_workers=0
+    )
     config = ScratchConfig(
         vocab_size=processor.get_piece_size(),
         context_size=context_size,
@@ -246,7 +332,7 @@ def train_scratch_model(
 
     def save_checkpoint(path: Path, epoch_number: int, next_batch_index: int) -> None:
         payload = {
-            "format_version": 3,
+            "format_version": 4,
             "model_type": "lionai_decoder_scratch",
             "config": config.to_dict(),
             "model_state_dict": model.state_dict(),
@@ -261,6 +347,7 @@ def train_scratch_model(
             "seed": seed,
             "tokenizer_model": tokenizer_model.name,
             "dataset_fingerprint": dataset_fingerprint,
+            "token_cache_format": 1,
             "tokenizer_special_ids": {
                 "pad": processor.pad_id(), "bos": processor.bos_id(),
                 "eos": processor.eos_id(), "unk": processor.unk_id(),
@@ -300,11 +387,8 @@ def train_scratch_model(
             torch.cuda.set_rng_state_all(saved["cuda_rng_state_all"])
         print(f"Resuming at epoch {start_epoch}, batch {resume_batch_index}, optimizer step {global_step}")
     else:
-        # Persist the random initialization immediately so even an early interruption
-        # can resume without silently starting a different model.
         save_checkpoint(output_dir / "checkpoint-last.pt", 1, 0)
-    supervised_train_tokens = sum(sum(mask) for _, _, mask in train_data.examples)
-    supervised_validation_tokens = sum(sum(mask) for _, _, mask in validation_data.examples)
+
     for epoch in range(start_epoch, epochs + 1):
         model.train()
         total_loss = 0.0
@@ -312,7 +396,8 @@ def train_scratch_model(
         epoch_generator = torch.Generator()
         epoch_generator.manual_seed(seed + epoch)
         train_loader = DataLoader(
-            train_data, batch_size=batch_size, shuffle=True, generator=epoch_generator, num_workers=0
+            train_data, batch_size=batch_size, shuffle=True,
+            generator=epoch_generator, num_workers=0,
         )
         for batch_index, (inputs, targets, loss_mask) in enumerate(train_loader):
             if epoch == start_epoch and batch_index < resume_batch_index:
@@ -338,9 +423,12 @@ def train_scratch_model(
                 break
         train_loss = total_loss / max(1, supervised_tokens_seen)
         validation_loss = evaluate_loss(model, validation_loader, device_obj)
-        history.append({"epoch": epoch, "train_loss": train_loss, "validation_loss": validation_loss, "steps": global_step})
+        history.append({
+            "epoch": epoch, "train_loss": train_loss,
+            "validation_loss": validation_loss, "steps": global_step,
+        })
         checkpoint = {
-            "format_version": 3,
+            "format_version": 4,
             "model_type": "lionai_decoder_scratch",
             "config": config.to_dict(),
             "model_state_dict": model.state_dict(),
@@ -349,16 +437,17 @@ def train_scratch_model(
             "seed": seed,
             "tokenizer_model": tokenizer_model.name,
             "dataset_fingerprint": dataset_fingerprint,
+            "token_cache_format": 1,
             "tokenizer_special_ids": {
                 "pad": processor.pad_id(), "bos": processor.bos_id(),
                 "eos": processor.eos_id(), "unk": processor.unk_id(),
                 "user": processor.piece_to_id("<|user|>"),
                 "assistant": processor.piece_to_id("<|assistant|>"),
             },
-            "training_records": len(train_rows),
-            "validation_records": len(validation_rows),
-            "training_tokens": sum(len(ids) for ids, _ in train_sequences),
-            "validation_tokens": sum(len(ids) for ids, _ in validation_sequences),
+            "training_records": train_records,
+            "validation_records": validation_records,
+            "training_tokens": train_tokens,
+            "validation_tokens": validation_tokens,
             "supervised_training_tokens": supervised_train_tokens,
             "supervised_validation_tokens": supervised_validation_tokens,
         }
@@ -381,7 +470,7 @@ def train_scratch_model(
             break
 
     report = {
-        "format_version": 2,
+        "format_version": 3,
         "model_type": "lionai_decoder_scratch",
         "initialized_from": "random",
         "device": selected_device,
@@ -401,13 +490,19 @@ def train_scratch_model(
             "user": processor.piece_to_id("<|user|>"),
             "assistant": processor.piece_to_id("<|assistant|>"),
         },
-        "train_records": len(train_rows),
-        "validation_records": len(validation_rows),
-        "train_tokens": sum(len(ids) for ids, _ in train_sequences),
-        "validation_tokens": sum(len(ids) for ids, _ in validation_sequences),
+        "train_records": train_records,
+        "validation_records": validation_records,
+        "train_tokens": train_tokens,
+        "validation_tokens": validation_tokens,
         "supervised_train_tokens": supervised_train_tokens,
         "supervised_validation_tokens": supervised_validation_tokens,
         "windows": {"train": len(train_data), "validation": len(validation_data)},
+        "token_cache": {
+            "format_version": 1,
+            "directory": "token_cache",
+            "fingerprint": dataset_fingerprint,
+            "storage": "int32 memory-mapped token arrays; lazy context windows",
+        },
         "history": history,
         "checkpoint": "checkpoint-best.pt",
         "best_validation_loss": best_validation_loss,
@@ -420,7 +515,11 @@ def train_scratch_model(
         "independent_evaluation_used": False,
         "training_objective": "assistant-response-only for instruction records; all next tokens for pretraining records",
         "record_boundaries_preserved": True,
+        "tokenization_streamed": True,
+        "token_windows_materialized_in_ram": False,
         "warning": "Experimental scratch training; capability must be established by independent held-out evaluation.",
     }
-    (output_dir / "training_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (output_dir / "training_report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
     return report
