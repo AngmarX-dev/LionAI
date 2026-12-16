@@ -54,59 +54,59 @@ def build_manifest(
         # Iterate line-by-line: repository corpora can be several gigabytes.
         with path.open("r", encoding="utf-8") as source:
             for line_no, line in enumerate(source, 1):
-            if not line.strip():
-                continue
-            try:
-                item = json.loads(line)
-            except json.JSONDecodeError as exc:
-                errors.append(f"{path}:{line_no}: invalid JSON ({exc.msg})")
-                continue
-            if not isinstance(item, dict):
-                errors.append(f"{path}:{line_no}: record must be an object")
-                continue
-
-            record_id = item.get("id")
-            domain = item.get("domain")
-            text_field = "input" if kind == "instruction" else "text"
-            text_value = item.get(text_field)
-            if not isinstance(record_id, str) or not record_id:
-                errors.append(f"{path}:{line_no}: missing id")
-                continue
-            if record_id in seen:
-                errors.append(f"{path}:{line_no}: duplicate id {record_id}")
-                continue
-            if not isinstance(domain, str) or not domain:
-                errors.append(f"{path}:{line_no}: missing domain")
-                continue
-            if not isinstance(text_value, str) or not text_value.strip():
-                errors.append(f"{path}:{line_no}: missing {text_field}")
-                continue
-            seen.add(record_id)
-
-            language = item.get("language") or "unspecified"
-            source_group = item.get("source_group")
-            if isinstance(source_group, str) and source_group.strip():
-                source_key = f"{kind}\0source\0{source_group.casefold()}"
-            else:
-                source_key = f"{kind}\0{language}\0{domain.casefold()}"
-
-            # Identical task descriptions must remain in one split even when they
-            # originate from different repositories (e.g. adjacent upstream versions).
-            if kind == "instruction":
-                subject = instruction_subject(text_value)
-            else:
-                subject = normalize_text(text_value)
-            prompt_key = f"{kind}\0prompt\0{subject}" if subject else source_key
-
-            rows.append({
-                "id": record_id,
-                "kind": kind,
-                "language": language,
-                "domain": domain,
-                "source_file": path.name,
-                "_group_keys": {source_key, prompt_key},
-            })
-
+                if not line.strip():
+                    continue
+                try:
+                    item = json.loads(line)
+                except json.JSONDecodeError as exc:
+                    errors.append(f"{path}:{line_no}: invalid JSON ({exc.msg})")
+                    continue
+                if not isinstance(item, dict):
+                    errors.append(f"{path}:{line_no}: record must be an object")
+                    continue
+    
+                record_id = item.get("id")
+                domain = item.get("domain")
+                text_field = "input" if kind == "instruction" else "text"
+                text_value = item.get(text_field)
+                if not isinstance(record_id, str) or not record_id:
+                    errors.append(f"{path}:{line_no}: missing id")
+                    continue
+                if record_id in seen:
+                    errors.append(f"{path}:{line_no}: duplicate id {record_id}")
+                    continue
+                if not isinstance(domain, str) or not domain:
+                    errors.append(f"{path}:{line_no}: missing domain")
+                    continue
+                if not isinstance(text_value, str) or not text_value.strip():
+                    errors.append(f"{path}:{line_no}: missing {text_field}")
+                    continue
+                seen.add(record_id)
+    
+                language = item.get("language") or "unspecified"
+                source_group = item.get("source_group")
+                if isinstance(source_group, str) and source_group.strip():
+                    source_key = f"{kind}\0source\0{source_group.casefold()}"
+                else:
+                    source_key = f"{kind}\0{language}\0{domain.casefold()}"
+    
+                # Identical task descriptions must remain in one split even when they
+                # originate from different repositories (e.g. adjacent upstream versions).
+                if kind == "instruction":
+                    subject = instruction_subject(text_value)
+                else:
+                    subject = normalize_text(text_value)
+                prompt_key = f"{kind}\0prompt\0{subject}" if subject else source_key
+    
+                rows.append({
+                    "id": record_id,
+                    "kind": kind,
+                    "language": language,
+                    "domain": domain,
+                    "source_file": path.name,
+                    "_group_keys": {source_key, prompt_key},
+                })
+    
     if errors:
         raise ValueError("\n".join(errors))
 
