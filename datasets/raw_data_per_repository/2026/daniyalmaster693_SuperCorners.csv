@@ -1,0 +1,115 @@
+Assets,d
+Assets/SuperCorners-1.png,f
+Assets/SuperCorners-10.png,f
+Assets/SuperCorners-11.png,f
+Assets/SuperCorners-12.png,f
+Assets/SuperCorners-2.png,f
+Assets/SuperCorners-3.png,f
+Assets/SuperCorners-4.png,f
+Assets/SuperCorners-5.png,f
+Assets/SuperCorners-6.png,f
+Assets/SuperCorners-7.png,f
+Assets/SuperCorners-8.png,f
+Assets/SuperCorners-9.png,f
+GettingStarted.md,f
+License,f
+README.md,f
+SuperCorners.xcodeproj,d
+SuperCorners.xcodeproj/project.pbxproj,f
+SuperCorners.xcodeproj/project.xcworkspace,d
+SuperCorners.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+SuperCorners.xcodeproj/project.xcworkspace/xcshareddata,d
+SuperCorners.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+SuperCorners.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+SuperCorners.xcodeproj/project.xcworkspace/xcuserdata,d
+SuperCorners.xcodeproj/project.xcworkspace/xcuserdata/daniyalmaster.xcuserdatad,d
+SuperCorners.xcodeproj/project.xcworkspace/xcuserdata/daniyalmaster.xcuserdatad/UserInterfaceState.xcuserstate,f
+SuperCorners.xcodeproj/xcshareddata,d
+SuperCorners.xcodeproj/xcshareddata/xcschemes,d
+SuperCorners.xcodeproj/xcshareddata/xcschemes/SuperCorners.xcscheme,f
+SuperCorners.xcodeproj/xcuserdata,d
+SuperCorners.xcodeproj/xcuserdata/daniyalmaster.xcuserdatad,d
+SuperCorners.xcodeproj/xcuserdata/daniyalmaster.xcuserdatad/xcdebugger,d
+SuperCorners.xcodeproj/xcuserdata/daniyalmaster.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+SuperCorners.xcodeproj/xcuserdata/daniyalmaster.xcuserdatad/xcschemes,d
+SuperCorners.xcodeproj/xcuserdata/daniyalmaster.xcuserdatad/xcschemes/xcschememanagement.plist,f
+SuperCorners,d
+SuperCorners/Actions,d
+SuperCorners/Actions/ActionsLibrary.swift,f
+SuperCorners/Actions/CornerActions.swift,f
+SuperCorners/Actions/CornerHotkey.swift,f
+SuperCorners/Actions/CornerMousePosition.swift,f
+SuperCorners/Actions/CornerPosition.swift,f
+SuperCorners/Actions/SelectedCornerState.swift,f
+SuperCorners/Assets.xcassets,d
+SuperCorners/Assets.xcassets/AccentColor.colorset,d
+SuperCorners/Assets.xcassets/AccentColor.colorset/Contents.json,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset,d
+SuperCorners/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_128x128.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_16x16.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_256x256 1.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_256x256.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_32x32 1.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_32x32.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_512x512 1.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_512x512.png,f
+SuperCorners/Assets.xcassets/AppIcon.appiconset/icon_64x64.png,f
+SuperCorners/Assets.xcassets/ClassicWallpaperDark.imageset,d
+SuperCorners/Assets.xcassets/ClassicWallpaperDark.imageset/ClassicWallpaperDark.png,f
+SuperCorners/Assets.xcassets/ClassicWallpaperDark.imageset/Contents.json,f
+SuperCorners/Assets.xcassets/ClassicWallpaperLight.imageset,d
+SuperCorners/Assets.xcassets/ClassicWallpaperLight.imageset/ClassicWallpaperLight.jpg,f
+SuperCorners/Assets.xcassets/ClassicWallpaperLight.imageset/Contents.json,f
+SuperCorners/Assets.xcassets/Contents.json,f
+SuperCorners/Assets.xcassets/TahoeIcon.imageset,d
+SuperCorners/Assets.xcassets/TahoeIcon.imageset/Contents.json,f
+SuperCorners/Assets.xcassets/TahoeIcon.imageset/SuperCorners-Tahoe.png,f
+SuperCorners/ContentView.swift,f
+SuperCorners/Info.plist,f
+SuperCorners/Preview Content,d
+SuperCorners/Preview Content/Preview Assets.xcassets,d
+SuperCorners/Preview Content/Preview Assets.xcassets/Contents.json,f
+SuperCorners/SuperCorners-Tahoe.icon,d
+SuperCorners/SuperCorners-Tahoe.icon/Assets,d
+SuperCorners/SuperCorners-Tahoe.icon/Assets/sC.svg,f
+SuperCorners/SuperCorners-Tahoe.icon/icon.json,f
+SuperCorners/SuperCorners.entitlements,f
+SuperCorners/SuperCornersApp.swift,f
+SuperCorners/Utils,d
+SuperCorners/Utils/ActionFavorites.swift,f
+SuperCorners/Utils/CornerTitle.swift,f
+SuperCorners/Utils/KeyCode.swift,f
+SuperCorners/Utils/KeyPress.swift,f
+SuperCorners/Utils/ShortcutNames.swift,f
+SuperCorners/Utils/SimulateKeyHelper.swift,f
+SuperCorners/Utils/ToastHelper.swift,f
+SuperCorners/Views,d
+SuperCorners/Views/Action Windows,d
+SuperCorners/Views/Action Windows/ColorPickerView.swift,f
+SuperCorners/Views/Action Windows/OCRView.swift,f
+SuperCorners/Views/Floating Windows,d
+SuperCorners/Views/Floating Windows/FloatingCalculator.swift,f
+SuperCorners/Views/Floating Windows/FloatingCaseConverter.swift,f
+SuperCorners/Views/Floating Windows/FloatingColorConverter.swift,f
+SuperCorners/Views/Floating Windows/FloatingCounter.swift,f
+SuperCorners/Views/Floating Windows/FloatingNote.swift,f
+SuperCorners/Views/Floating Windows/FloatingPanel.swift,f
+SuperCorners/Views/Main,d
+SuperCorners/Views/Main/ActionBrowser.swift,f
+SuperCorners/Views/Main/CornerView.swift,f
+SuperCorners/Views/Main/SettingsView.swift,f
+SuperCorners/Views/Main/ToastNotification.swift,f
+SuperCorners/Views/Main/ZoneView.swift,f
+SuperCorners/Views/Modals,d
+SuperCorners/Views/Modals/ActionPicker.swift,f
+SuperCorners/Views/Modals/ActionSetEditor.swift,f
+SuperCorners/Views/Modals/AppLinksView.swift,f
+SuperCorners/Views/Modals/IgnoredApplicationsView.swift,f
+SuperCornersTests,d
+SuperCornersTests/SuperCornersTests.swift,f
+SuperCornersUITests,d
+SuperCornersUITests/SuperCornersUITests.swift,f
+SuperCornersUITests/SuperCornersUITestsLaunchTests.swift,f
+appcast.xml,f

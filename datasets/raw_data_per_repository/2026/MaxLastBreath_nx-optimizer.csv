@@ -1,0 +1,267 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.yaml,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/workflows,d
+.github/workflows/build-multiplatform.yml,f
+.gitignore,f
+.idea,d
+.idea/.gitignore,f
+.idea/.name,f
+GitIcons,d
+GitIcons/Discord.png,f
+GitIcons/Discord2.png,f
+GitIcons/Support.png,f
+GitIcons/optimizer_logo.png,f
+LICENSE.md,f
+README.md,f
+scripts,d
+scripts/Announcements,d
+scripts/Announcements/Announcement Window.txt,f
+scripts/DFPS,d
+scripts/DFPS/main.npdm,f
+scripts/DFPS/subsdk9,f
+scripts/Mods,d
+scripts/Mods/DFPS,d
+scripts/Mods/DFPS/DFPS 1.2.0.zip,f
+scripts/Mods/DFPS/DFPS 1.3.0.zip,f
+scripts/Mods/DFPS/DFPS 1.3.1.zip,f
+scripts/Mods/DFPS/DFPS 1.5.4.zip,f
+scripts/Mods/DFPS/DFPS 1.5.5 (Beta 1).zip,f
+scripts/Mods/DFPS/DFPS 1.5.5 (Beta 3).zip,f
+scripts/Mods/Max DFPS,d
+scripts/Mods/Max DFPS/Max DFPS++.zip,f
+scripts/Mods/UltraCam,d
+scripts/Mods/UltraCam/UltraCam.zip,f
+scripts/Mods/UltraCam/UltraCamBeyond.zip,f
+scripts/git_ignore.txt,f
+scripts/settings,d
+scripts/settings/Applied Settings,d
+scripts/settings/Applied Settings/AMD,d
+scripts/settings/Applied Settings/AMD/0100F2C0115B6000.ini,f
+scripts/settings/Applied Settings/High End Nvidia,d
+scripts/settings/Applied Settings/High End Nvidia/0100F2C0115B6000.ini,f
+scripts/settings/Applied Settings/Nvidia,d
+scripts/settings/Applied Settings/Nvidia/0100F2C0115B6000.ini,f
+scripts/settings/Applied Settings/Steamdeck,d
+scripts/settings/Applied Settings/Steamdeck/0100F2C0115B6000.ini,f
+scripts/settings/Cheats.json,f
+scripts/settings/DFPS.json,f
+scripts/settings/Description.json,f
+scripts/settings/Legacy_presets.json,f
+scripts/settings/New_Upscale.json,f
+scripts/settings/UltraCam.json,f
+scripts/settings/UltraCam_Template.json,f
+scripts/settings/Version.json,f
+scripts/settings/VersionNew.json,f
+scripts/settings/api.json,f
+scripts/settings/beyond_presets.json,f
+scripts/settings/presets.json,f
+scripts/zip.py,f
+src,d
+src/GUI,d
+src/GUI/BG_ASK.jpg,f
+src/GUI/BG_Left.png,f
+src/GUI/BG_Left_2.png,f
+src/GUI/BG_Left_Cheats.png,f
+src/GUI/BG_Right_UI.png,f
+src/GUI/Hylian_Shield.png,f
+src/GUI/Hylian_Shield_Active.png,f
+src/GUI/LOGO.icns,f
+src/GUI/LOGO.ico,f
+src/GUI/LOGO.png,f
+src/GUI/Legacy_BG.png,f
+src/GUI/LogoAnimation,d
+src/GUI/LogoAnimation/Logo_Active_1.png,f
+src/GUI/LogoAnimation/Logo_Active_2.png,f
+src/GUI/LogoAnimation/Logo_Active_3.png,f
+src/GUI/LogoAnimation/Logo_Active_4.png,f
+src/GUI/LogoAnimation/Logo_Active_5.png,f
+src/GUI/LogoAnimation/Logo_Active_6.png,f
+src/GUI/Master_Sword.png,f
+src/GUI/Master_Sword2.png,f
+src/GUI/Master_Sword_active.png,f
+src/GUI/Master_Sword_active2.png,f
+src/GUI/Ryujinx_BG.png,f
+src/GUI/Switch_Button.png,f
+src/GUI/Switch_Button_2.png,f
+src/GUI/Switch_Button_2_active.png,f
+src/GUI/Switch_Button_3.png,f
+src/GUI/Switch_Button_active.png,f
+src/GUI/apply.png,f
+src/GUI/apply_active.png,f
+src/GUI/autosearch.png,f
+src/GUI/autosearch_a.png,f
+src/GUI/backup.png,f
+src/GUI/backup_a.png,f
+src/GUI/benchmark_copy.png,f
+src/GUI/benchmark_copy_active.png,f
+src/GUI/benchmark_cycle.png,f
+src/GUI/benchmark_cycle_active.png,f
+src/GUI/benchmark_loading.png,f
+src/GUI/benchmark_loading_active.png,f
+src/GUI/browse.png,f
+src/GUI/browse_a.png,f
+src/GUI/cheats.png,f
+src/GUI/cheats_a.png,f
+src/GUI/extra.png,f
+src/GUI/extra_active.png,f
+src/GUI/extract.png,f
+src/GUI/extract_active.png,f
+src/GUI/graphics.png,f
+src/GUI/graphics_active.png,f
+src/GUI/image.jpg,f
+src/GUI/launch.png,f
+src/GUI/launch_active.png,f
+src/GUI/main.png,f
+src/GUI/main_a.png,f
+src/GUI/no_thanks.png,f
+src/GUI/no_thanks_active.png,f
+src/GUI/optimizer_logo.png,f
+src/GUI/optimizer_logo_active.png,f
+src/GUI/settings.png,f
+src/GUI/shaders.png,f
+src/GUI/shaders_a.png,f
+src/GUI/support.png,f
+src/GUI/support_active.png,f
+src/How to Compile.txt,f
+src/Localization,d
+src/Localization/en.json,f
+src/Localization/zh_CN.json,f
+src/Localization/zh_TW.json,f
+src/PatchInfo,d
+src/PatchInfo/Breath Of The Wild,d
+src/PatchInfo/Breath Of The Wild/Cheats.json,f
+src/PatchInfo/Breath Of The Wild/Options.json,f
+src/PatchInfo/Breath Of The Wild/PatchInfo.json,f
+src/PatchInfo/Breath Of The Wild/Presets.json,f
+src/PatchInfo/Breath Of The Wild/UltraCam,d
+src/PatchInfo/Breath Of The Wild/UltraCam/exefs,d
+src/PatchInfo/Breath Of The Wild/UltraCam/exefs/main.npdm,f
+src/PatchInfo/Breath Of The Wild/UltraCam/exefs/subsdk3,f
+src/PatchInfo/Breath Of The Wild/UltraCam/romfs,d
+src/PatchInfo/Breath Of The Wild/UltraCam/romfs/UltraCam,d
+src/PatchInfo/Breath Of The Wild/UltraCam/romfs/UltraCam/maxlastbreath.ini,f
+src/PatchInfo/Breath Of The Wild/image.jpg,f
+src/PatchInfo/Echoes of Wisdom,d
+src/PatchInfo/Echoes of Wisdom/Cheats.json,f
+src/PatchInfo/Echoes of Wisdom/Options.json,f
+src/PatchInfo/Echoes of Wisdom/PatchInfo.json,f
+src/PatchInfo/Echoes of Wisdom/Presets.json,f
+src/PatchInfo/Echoes of Wisdom/UltraCam,d
+src/PatchInfo/Echoes of Wisdom/UltraCam/exefs,d
+src/PatchInfo/Echoes of Wisdom/UltraCam/exefs/main.npdm,f
+src/PatchInfo/Echoes of Wisdom/UltraCam/exefs/subsdk3,f
+src/PatchInfo/Echoes of Wisdom/UltraCam/romfs,d
+src/PatchInfo/Echoes of Wisdom/UltraCam/romfs/UltraCam,d
+src/PatchInfo/Echoes of Wisdom/UltraCam/romfs/UltraCam/maxlastbreath.ini,f
+src/PatchInfo/Echoes of Wisdom/image.jpg,f
+src/PatchInfo/Pokemon Scarlet,d
+src/PatchInfo/Pokemon Scarlet/DynamicFPS,d
+src/PatchInfo/Pokemon Scarlet/DynamicFPS/exefs,d
+src/PatchInfo/Pokemon Scarlet/DynamicFPS/exefs/main.npdm,f
+src/PatchInfo/Pokemon Scarlet/DynamicFPS/exefs/subsdk3,f
+src/PatchInfo/Pokemon Scarlet/DynamicFPS/romfs,d
+src/PatchInfo/Pokemon Scarlet/DynamicFPS/romfs/MaxFl4shBreath.ini,f
+src/PatchInfo/Pokemon Scarlet/Options.json,f
+src/PatchInfo/Pokemon Scarlet/PatchInfo.json,f
+src/PatchInfo/Pokemon Scarlet/Presets.json,f
+src/PatchInfo/Pokemon Scarlet/image.jpg,f
+src/PatchInfo/Pokemon Violet,d
+src/PatchInfo/Pokemon Violet/DynamicFPS,d
+src/PatchInfo/Pokemon Violet/DynamicFPS/exefs,d
+src/PatchInfo/Pokemon Violet/DynamicFPS/exefs/main.npdm,f
+src/PatchInfo/Pokemon Violet/DynamicFPS/exefs/subsdk3,f
+src/PatchInfo/Pokemon Violet/DynamicFPS/romfs,d
+src/PatchInfo/Pokemon Violet/DynamicFPS/romfs/MaxFl4shBreath.ini,f
+src/PatchInfo/Pokemon Violet/Options.json,f
+src/PatchInfo/Pokemon Violet/PatchInfo.json,f
+src/PatchInfo/Pokemon Violet/Presets.json,f
+src/PatchInfo/Pokemon Violet/image.jpg,f
+src/PatchInfo/Tears Of The Kingdom 3.0,d
+src/PatchInfo/Tears Of The Kingdom 3.0/Cheats.json,f
+src/PatchInfo/Tears Of The Kingdom 3.0/Options.json,f
+src/PatchInfo/Tears Of The Kingdom 3.0/PatchInfo.json,f
+src/PatchInfo/Tears Of The Kingdom 3.0/Presets.json,f
+src/PatchInfo/Tears Of The Kingdom 3.0/UltraCam,d
+src/PatchInfo/Tears Of The Kingdom 3.0/UltraCam/exefs,d
+src/PatchInfo/Tears Of The Kingdom 3.0/UltraCam/exefs/main.npdm,f
+src/PatchInfo/Tears Of The Kingdom 3.0/UltraCam/exefs/subsdk3,f
+src/PatchInfo/Tears Of The Kingdom 3.0/image.jpg,f
+src/PatchInfo/Tears Of The Kingdom OLD,d
+src/PatchInfo/Tears Of The Kingdom OLD/Cheats.json,f
+src/PatchInfo/Tears Of The Kingdom OLD/Options.json,f
+src/PatchInfo/Tears Of The Kingdom OLD/PatchInfo.json,f
+src/PatchInfo/Tears Of The Kingdom OLD/Presets.json,f
+src/PatchInfo/Tears Of The Kingdom OLD/UltraCam,d
+src/PatchInfo/Tears Of The Kingdom OLD/UltraCam/exefs,d
+src/PatchInfo/Tears Of The Kingdom OLD/UltraCam/exefs/main.npdm,f
+src/PatchInfo/Tears Of The Kingdom OLD/UltraCam/exefs/subsdk3,f
+src/PatchInfo/Tears Of The Kingdom OLD/UltraCam/romfs,d
+src/PatchInfo/Tears Of The Kingdom OLD/UltraCam/romfs/UltraCam,d
+src/PatchInfo/Tears Of The Kingdom OLD/UltraCam/romfs/UltraCam/maxlastbreath.ini,f
+src/PatchInfo/Tears Of The Kingdom OLD/image.jpg,f
+src/PatchInfo/Tears Of The Kingdom,d
+src/PatchInfo/Tears Of The Kingdom/Cheats.json,f
+src/PatchInfo/Tears Of The Kingdom/Options.json,f
+src/PatchInfo/Tears Of The Kingdom/PatchInfo.json,f
+src/PatchInfo/Tears Of The Kingdom/Presets.json,f
+src/PatchInfo/Tears Of The Kingdom/UltraCam,d
+src/PatchInfo/Tears Of The Kingdom/UltraCam/exefs,d
+src/PatchInfo/Tears Of The Kingdom/UltraCam/exefs/main.npdm,f
+src/PatchInfo/Tears Of The Kingdom/UltraCam/exefs/subsdk3,f
+src/PatchInfo/Tears Of The Kingdom/image.jpg,f
+src/PatchInfo/Xenoblade Chronicles X,d
+src/PatchInfo/Xenoblade Chronicles X/Options.json,f
+src/PatchInfo/Xenoblade Chronicles X/PatchInfo.json,f
+src/PatchInfo/Xenoblade Chronicles X/Presets.json,f
+src/PatchInfo/Xenoblade Chronicles X/UltraCam,d
+src/PatchInfo/Xenoblade Chronicles X/UltraCam/exefs,d
+src/PatchInfo/Xenoblade Chronicles X/UltraCam/exefs/main.npdm,f
+src/PatchInfo/Xenoblade Chronicles X/UltraCam/exefs/subsdk3,f
+src/PatchInfo/Xenoblade Chronicles X/image.jpg,f
+src/compile-nuitka.py,f
+src/compile.py,f
+src/compile_onedir.py,f
+src/configuration,d
+src/configuration/settings.py,f
+src/configuration/settings_config.py,f
+src/dependencies.py,f
+src/how_many_downloads.py,f
+src/modules,d
+src/modules/FrontEnd,d
+src/modules/FrontEnd/AnimationMgr.py,f
+src/modules/FrontEnd/CanvasMgr.py,f
+src/modules/FrontEnd/CustomDialogue.py,f
+src/modules/FrontEnd/FrontEnd.py,f
+src/modules/FrontEnd/FrontEndMode.py,f
+src/modules/FrontEnd/ImageButton.py,f
+src/modules/FrontEnd/Localization.py,f
+src/modules/FrontEnd/ProgressBar.py,f
+src/modules/FrontEnd/TextureMgr.py,f
+src/modules/FrontEnd/WidgetStates.py,f
+src/modules/GameManager,d
+src/modules/GameManager/Benchmarks.py,f
+src/modules/GameManager/CheatManager.py,f
+src/modules/GameManager/DragFile.py,f
+src/modules/GameManager/FileManager.py,f
+src/modules/GameManager/GameManager.py,f
+src/modules/GameManager/LaunchManager.py,f
+src/modules/GameManager/ModCreator.py,f
+src/modules/GameManager/PatchInfo.py,f
+src/modules/TOTK_Optimizer_Modules.py,f
+src/modules/colors.py,f
+src/modules/config.py,f
+src/modules/download.py,f
+src/modules/hwinfo.py,f
+src/modules/load_elements.py,f
+src/modules/logger.py,f
+src/modules/macos.py,f
+src/modules/patches.py,f
+src/modules/qt_config.py,f
+src/modules/scaling.py,f
+src/modules/update.py,f
+src/requirements.in,f
+src/requirements.txt,f
+src/run.py,f
+src/run_config.py,f

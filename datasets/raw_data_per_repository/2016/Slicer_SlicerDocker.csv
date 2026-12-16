@@ -1,0 +1,17 @@
+LICENSE.txt,f
+Makefile,f
+README.rst,f
+slicer-base,d
+slicer-base/Dockerfile,f
+slicer-base/update.py,f
+slicer-base/update.sh,f
+slicer-build,d
+slicer-build/Dockerfile,f
+slicer-dependencies,d
+slicer-dependencies/Dockerfile,f
+slicer-test,d
+slicer-test/Dockerfile,f
+slicer-test/opengl,d
+slicer-test/opengl/CircleCI_Slicer_Docker.cmake,f
+slicer-test/opengl/Dockerfile,f
+slicer-test/opengl/test.sh,f

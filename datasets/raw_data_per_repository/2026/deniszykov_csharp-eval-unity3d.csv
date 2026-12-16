@@ -1,0 +1,604 @@
+.github,d
+.github/workflows,d
+.github/workflows/dotnet_build.yml,f
+.gitignore,f
+HEADER,f
+License.md,f
+Readme.md,f
+src,d
+src/.editorconfig,f
+src/Directory.Build.props,f
+src/GameDevWare.Dynamic.Expressions.Tests,d
+src/GameDevWare.Dynamic.Expressions.Tests/BinderTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/ExecutionExtendedTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/ExecutorTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/ExpressionUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/FormattingTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/GameDevWare.Dynamic.Expressions.Tests.csproj,f
+src/GameDevWare.Dynamic.Expressions.Tests/PackerExtendedTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/PackerTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/ParserTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/PatternStringTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/TestStruct.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/TokenizerTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/TypeNameUtilsTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Tests/TypeResolverTests.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/.idea,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/.idea/.idea.GameDevWare.Dynamic.Expressions.Unity.2021,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/.idea/.idea.GameDevWare.Dynamic.Expressions.Unity.2021/.idea,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/.idea/.idea.GameDevWare.Dynamic.Expressions.Unity.2021/.idea/.gitignore,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/.idea/.idea.GameDevWare.Dynamic.Expressions.Unity.2021/.idea/encodings.xml,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/.idea/.idea.GameDevWare.Dynamic.Expressions.Unity.2021/.idea/indexLayout.xml,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/.idea/.idea.GameDevWare.Dynamic.Expressions.Unity.2021/.idea/vcs.xml,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Assets,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Assets/Scripts,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Assets/Scripts/Benchmark,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Assets/Scripts/Benchmark/Benchmark.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Assets/Scripts/Benchmark/Benchmark.unity,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Assets/Scripts/Example,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Assets/Scripts/Example/PatternString.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/GameDevWare.Dynamic.Expressions.Unity.2021.sln,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/CHANGELOG.md,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Documentation,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Documentation/link.xml,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Documentation/readme.pdf,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/LICENSE.md,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Aot.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Aot.tt,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/AotCompilation.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ArgumentsTree.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ArrayUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/AssemblyTypeResolver.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/AnyBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/BinaryBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/BindingContext.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/CallBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/ConditionBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/ConstantBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/DefaultBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/GroupBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/IndexBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/InvokeBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/LambdaBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/ListInitBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/MemberBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/MemberDescription.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/MemberInitBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/NewArrayBoundsBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/NewArrayInitBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/NewBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/NumberUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/ParameterBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/QuoteBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/TypeBinaryBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/TypeCache.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/TypeConversion.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/TypeDescription.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/TypeOfBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/TypeTuple.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/TypeTuple2.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Binding/UnaryBinder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/CSharpExpression.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/CSharpExpressionFormatter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/CSharpSyntaxTreeFormatter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/CSharpTypeNameAlias.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/ParseTreeNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/Parser.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/StringUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/SyntaxTreeBuilder.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/Token.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/TokenAttribute.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/TokenType.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/CSharp/Tokenizer.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Constants.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/DelegateUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/AotCompiler.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ArrayIndexNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ArrayLengthNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/BinaryNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/CallNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/Closure.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/CoalesceNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ConditionalNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ConstantNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ConstantsCollector.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ConvertNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ExecutionNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/FastCall.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/Intrinsic.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/InvocationNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/LambdaNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ListInitNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/LocalNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/MemberAccessNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/MemberAssignmentsNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/MemberInitNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/MemberListBindingsNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/MemberMemberBindingsNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/NewArrayBoundsNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/NewArrayInitNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/NewNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/NullNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/ParameterNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/QuoteNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/TypeAsNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/TypeIsNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Execution/UnaryNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionExtentions.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionKnownTypeAttribute.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionLookupVisitor.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionParserException.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionPosition.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionSubstitutor.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ExpressionVisitor.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/GameDevWare.Dynamic.Expressions.asmdef,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ILineInfo.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ITypeResolver.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/JitSupportDetector.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/KnownTypeResolver.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/MethodCallSignature.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/AnyPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/ArrayIndexPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/ArrayLengthPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/BinaryPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/CallPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/ConditionPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/ConstantPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/ConvertPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/InvokePacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/LambdaPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/ListInitPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/MemberAccessPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/MemberInitPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/NewArrayPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/NewPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/ParameterPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/QuotePacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/TypeAsPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/TypeIsPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/Packing/UnaryPacker.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/ReflectionUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/SyntaxTreeNode.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/TypeDiscoveryOptions.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/TypeNameFormatOptions.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/TypeNameUtils.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/TypeReference.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/UnboundExpression.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/Runtime/UnityResources.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.gamedevware.csharpeval/package.json,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/CHANGELOG.md,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Abstractions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Abstractions/AuthenticationBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Abstractions/IAssetStoreApi.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Abstractions/IAssetStoreClient.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Abstractions/IAuthenticationType.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Abstractions/IPackageUploader.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Abstractions/PackageUploaderBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/ApiUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/AssetStoreApi.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/AssetStoreClient.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/CloudTokenAuthentication.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/CredentialsAuthentication.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Models,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Models/Category.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Models/Package.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Models/PackageAdditionalData.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Models/User.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/AssetStoreResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/AssetStoreToolsVersionResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/AuthenticationResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/CategoryDataResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/PackageThumbnailResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/PackageUploadedUnityVersionDataResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/PackagesAdditionalDataResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/PackagesDataResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/RefreshedPackageDataResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/Responses/UploadResponse.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/SessionAuthentication.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/UnityPackageUploader.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Api/UploadStatus.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/AssemblyInfo.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/AssetStoreTools.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/AssetStoreToolsWindow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Constants.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/Abstractions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/Abstractions/IPackageExporter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/Abstractions/IPreviewInjector.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/Abstractions/PackageExporterBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/Abstractions/PackageExporterSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/DefaultExporterSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/DefaultPackageExporter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/LegacyExporterSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/LegacyPackageExporter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/PackageExporterResult.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Exporter/PreviewInjector.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/CustomPreviewGenerationSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/FileNameFormat.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/GenerationType.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/NativePreviewGenerationSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/PreviewDatabase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/PreviewFormat.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/PreviewGenerationResult.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/PreviewGenerationSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Data/PreviewMetadata.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/AudioChannel.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/AudioChannelCoordinate.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/Screenshotters,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/Screenshotters/ISceneScreenshotter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/Screenshotters/MaterialScreenshotter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/Screenshotters/MeshScreenshotter.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/Screenshotters/SceneScreenshotterBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/Screenshotters/SceneScreenshotterSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/AudioTypeGeneratorSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/AudioTypePreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/ITypePreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/MaterialTypePreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/ModelTypePreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/PrefabTypePreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/TextureTypeGeneratorSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/TextureTypePreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/TypeGeneratorSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/TypePreviewGeneratorBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/TypePreviewGeneratorFromScene.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/Custom/TypeGenerators/TypePreviewGeneratorFromSceneSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/CustomPreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/IPreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/NativePreviewGenerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Generators/PreviewGeneratorBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Services,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Services/Caching,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Services/Caching/CachingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Services/Caching/ICachingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Services/IPreviewService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Services/PreviewServiceProvider.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Data,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Data/AssetPreview.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Data/AssetPreviewCollection.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Data/IAssetPreview.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Data/IAssetPreviewCollection.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Data/IPreviewGeneratorSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Data/PreviewGeneratorSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements/AssetPreviewElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements/GridListElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements/PreviewCollectionElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements/PreviewGenerateButtonElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements/PreviewGeneratorPathsElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements/PreviewGeneratorSettingsElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Elements/PreviewWindowDescriptionElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/PreviewGeneratorWindow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Views,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/UI/Views/PreviewListView.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Utility,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Utility/GraphicsUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Utility/PreviewConvertUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Utility/PreviewSceneUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Utility/RenderPipeline.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Scripts/Utility/RenderPipelineUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Styles,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Styles/Style.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Styles/ThemeDark.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Previews/Styles/ThemeLight.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Unity.AssetStoreTools.Editor.asmdef,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Icons,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Icons/account-dark.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Icons/account-light.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Icons/open-in-browser.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Icons/publisher-portal-dark.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Icons/publisher-portal-light.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Abstractions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Abstractions/IPackage.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Abstractions/IPackageContent.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Abstractions/IPackageGroup.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Abstractions/IWorkflow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Abstractions/IWorkflowServices.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Abstractions/WorkflowBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/AssetsWorkflow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/HybridPackageWorkflow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Package.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/PackageContent.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/PackageGroup.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/PackageSorting.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Serialization,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Serialization/AssetPath.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Serialization/AssetsWorkflowStateData.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Serialization/HybridPackageWorkflowState.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Serialization/UnityPackageWorkflowStateData.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/Serialization/WorkflowStateData.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/UnityPackageWorkflow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Data/WorkflowServices.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/AnalyticsService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/Data,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/Data/AuthenticationAnalytic.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/Data/BaseAnalytic.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/Data/IAssetStoreAnalytic.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/Data/IAssetStoreAnalyticData.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/Data/PackageUploadAnalytic.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/Data/ValidationResultsSerializer.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Analytics/IAnalyticsService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Api,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Api/AuthenticationService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Api/IAuthenticationService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Api/IPackageDownloadingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Api/IPackageUploadingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Api/PackageDownloadingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Api/PackageUploadingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Caching,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Caching/CachingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/Caching/ICachingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/IUploaderService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/PackageFactory,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/PackageFactory/IPackageFactoryService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/PackageFactory/PackageFactoryService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/Services/UploaderServiceProvider.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/Abstractions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/Abstractions/ValidationElementBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/Abstractions/WorkflowElementBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/AccountToolbar.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/AssetsWorkflowElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/CurrentProjectValidationElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/ExternalProjectValidationElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/HybridPackageWorkflowElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/LoadingSpinner.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/MultiToggleSelectionElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/PackageContentElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/PackageElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/PackageGroupElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/PackageListToolbar.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/PackageUploadElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/PathSelectionElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/PreviewGenerationElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Elements/UnityPackageWorkflowElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Views,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Views/LoginView.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Scripts/UI/Views/PackageListView.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/LoginView,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/LoginView/Style.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/LoginView/ThemeDark.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/LoginView/ThemeLight.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/PackageListView,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/PackageListView/Style.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/PackageListView/ThemeDark.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/PackageListView/ThemeLight.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/Style.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/ThemeDark.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/Styles/ThemeLight.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Uploader/UploaderWindow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/ASDebug.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/ASToolsPreferences.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/ASToolsUpdater.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/CacheUtil.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/FileUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/LegacyToolsRemover.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/PackageUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/ServiceProvider.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/StyleSelector.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/Styles,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/Styles/Updater,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/Styles/Updater/Style.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/Styles/Updater/ThemeDark.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/Styles/Updater/ThemeLight.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Utility/SymlinkUtil.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/error.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/error_d.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/success.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/success_d.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/undefined.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/undefined_d.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/warning.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Icons/warning_d.png,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Categories,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Categories/CategoryEvaluator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Categories/ValidatorCategory.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/CurrentProjectValidator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/CurrentProjectValidationSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/ExternalProjectValidationSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/MessageActions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/MessageActions/HighlightObjectAction.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/MessageActions/IMessageAction.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/MessageActions/OpenAssetAction.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/TestResult.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/TestResultMessage.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/TestResultObject.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/TestResultStatus.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/ValidationResult.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/ValidationSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/ValidationStatus.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Data/ValidationType.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/ExternalProjectValidator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/IValidator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/CachingService,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/CachingService/CachingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/CachingService/ICachingService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/CachingService/PreviewDatabaseContractResolver.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/IValidatorService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Abstractions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Abstractions/IAssetUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Abstractions/IFileSignatureUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Abstractions/IMeshUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Abstractions/IModelUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Abstractions/ISceneUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Abstractions/IScriptUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/AssetUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Data,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Data/ArchiveType.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Data/AssetEnumerator.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Data/AssetType.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/Data/LogEntry.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/FileSignatureUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/MeshUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/ModelUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/SceneUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/Validation/ScriptUtilityService.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Services/ValidatorServiceProvider.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/AutomatedTest.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/GenericTestConfig.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/ITestConfig.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/ITestScript.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/Scriptable Objects,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/Scriptable Objects/AutomatedTestScriptableObject.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/Scriptable Objects/Editor,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/Scriptable Objects/Editor/ValidationTestScriptableObjectInspector.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/Scriptable Objects/ValidationTestScriptableObject.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Definitions/ValidationTest.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckAnimationClips.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckAudioClipping.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckColliders.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckCompressedFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckEmptyPrefabs.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckFileMenuNames.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckLODs.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckLineEndings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckMeshPrefabs.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckMissingComponentsinAssets.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckMissingComponentsinScenes.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckModelImportLogs.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckModelOrientation.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckModelTypes.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckNormalMapTextures.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckPackageNaming.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckParticleSystems.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckPathLengths.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckPrefabTransforms.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckScriptCompilation.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckShaderCompilation.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckTextureDimensions.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/CheckTypeNamespaces.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/RemoveExecutableFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/RemoveJPGFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/RemoveJavaScriptFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/RemoveLossyAudioFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/RemoveMixamoFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/RemoveSpeedTreeFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/Generic/RemoveVideoFiles.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/UnityPackage,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/UnityPackage/CheckDemoScenes.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/UnityPackage/CheckDocumentation.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/UnityPackage/CheckPackageSize.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Test Methods/UnityPackage/CheckProjectTemplateAssets.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Abstractions,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Abstractions/IValidatorResults.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Abstractions/IValidatorSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Abstractions/IValidatorTest.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Abstractions/IValidatorTestGroup.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Serialization,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Serialization/ValidatorStateData.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Serialization/ValidatorStateDataContractResolver.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Serialization/ValidatorStateResults.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/Serialization/ValidatorStateSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/ValidatorResults.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/ValidatorSettings.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/ValidatorTest.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Data/ValidatorTestGroup.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements/ValidatorButtonElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements/ValidatorDescriptionElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements/ValidatorPathsElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements/ValidatorResultsElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements/ValidatorSettingsElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements/ValidatorTestElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Elements/ValidatorTestGroupElement.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/ValidatorWindow.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Views,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/UI/Views/ValidatorTestsView.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Utility,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/Utility/ValidatorUtility.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Scripts/ValidatorBase.cs,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Styles,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Styles/Style.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Styles/ThemeDark.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Styles/ThemeLight.uss,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Animation Clips.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Audio Clipping.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Colliders.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Compressed Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Empty Prefabs.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check File Menu Names.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check LODs.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Line Endings.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Mesh Prefabs.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Missing Components in Assets.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Missing Components in Scenes.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Model Import Logs.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Model Orientation.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Model Types.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Normal Map Textures.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Package Naming.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Particle Systems.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Path Lengths.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Prefab Transforms.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Script Compilation.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Shader Compilation.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Texture Dimensions.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Check Type Namespaces.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Remove Executable Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Remove JPG Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Remove JavaScript Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Remove Lossy Audio Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Remove Mixamo Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Remove SpeedTree Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/Generic/Remove Video Files.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/UnityPackage,d
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/UnityPackage/Check Demo Scenes.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/UnityPackage/Check Documentation.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/UnityPackage/Check Package Size.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/Editor/Validator/Tests/UnityPackage/Check Project Template Assets.asset,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/LICENSE.md,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/com.unity.asset-store-tools/package.json,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/manifest.json,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/Packages/packages-lock.json,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/asset-store-tools-editor.csproj,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/gamedevware-csharp-eval.Player.csproj,f
+src/GameDevWare.Dynamic.Expressions.Unity.2021/gamedevware-csharp-eval.csproj,f
+src/GameDevWare.Dynamic.Expressions.sln,f
+src/GameDevWare.Dynamic.Expressions,d
+src/GameDevWare.Dynamic.Expressions/GameDevWare.Dynamic.Expressions.csproj,f
+src/GameDevWare.Dynamic.Expressions/GameDevWare.Dynamic.Expressions.csproj.DotSettings,f
+src/GameDevWare.Dynamic.Expressions/Properties,d
+src/GameDevWare.Dynamic.Expressions/Properties/AssemblyInfo.cs,f
+src/sign.snk,f

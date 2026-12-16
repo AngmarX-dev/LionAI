@@ -1,0 +1,580 @@
+.clang-format,f
+.clang-tidy,f
+.devcontainer,d
+.devcontainer/Dockerfile,f
+.devcontainer/devcontainer.json,f
+.editorconfig,f
+.github,d
+.github/CODEOWNERS,f
+.github/CONTRIBUTING.md,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/dependabot.yml,f
+.github/workflows,d
+.github/workflows/doc.yml,f
+.github/workflows/main.yml,f
+.github/workflows/wasm.yml,f
+.gitignore,f
+.gitmodules,f
+.vscode,d
+.vscode/extensions.json,f
+.vscode/launch.json,f
+.vscode/settings.json,f
+.vscode/tasks.json,f
+Authors.md,f
+CODE_OF_CONDUCT.md,f
+Doxyfile,f
+LICENSE,f
+Makefile,f
+Network icons,d
+Network icons/README.md,f
+Network icons/SVG,d
+Network icons/SVG/icons_ABSA.svg,f
+Network icons/SVG/icons_BSA.svg,f
+Network icons/SVG/icons_COMP.svg,f
+Network icons/SVG/icons_EPPS.svg,f
+Network icons/SVG/icons_MEAS.svg,f
+Network icons/SVG/icons_MEM.svg,f
+Network icons/SVG/icons_OSW.svg,f
+Network icons/SVG/icons_REP1G.svg,f
+Network icons/SVG/icons_REP2G.svg,f
+Network icons/SVG/icons_RGSS.svg,f
+Network icons/SVG/icons_RTR.svg,f
+Network icons/SVG/icons_SNSR.svg,f
+Network icons/diagrams.net-library,d
+Network icons/diagrams.net-library/README.md,f
+Network icons/diagrams.net-library/quisp.xml,f
+Network icons/diagrams.net-library/screenshot.png,f
+Network icons/icons_ABSA.png,f
+Network icons/icons_ABSA_white.png,f
+Network icons/icons_BSA.png,f
+Network icons/icons_BSA_white.png,f
+Network icons/icons_COMP.png,f
+Network icons/icons_COMP_white.png,f
+Network icons/icons_EPPS.png,f
+Network icons/icons_EPPS_white.png,f
+Network icons/icons_MEAS.png,f
+Network icons/icons_MEAS_white.png,f
+Network icons/icons_MEM.png,f
+Network icons/icons_MEM_white.png,f
+Network icons/icons_OSW.png,f
+Network icons/icons_OSW_white.png,f
+Network icons/icons_REP1G.png,f
+Network icons/icons_REP1G_white.png,f
+Network icons/icons_REP2G.png,f
+Network icons/icons_REP2G_white.png,f
+Network icons/icons_RGSS.png,f
+Network icons/icons_RGSS_white.png,f
+Network icons/icons_RTR.png,f
+Network icons/icons_RTR_white.png,f
+Network icons/icons_SNSR.png,f
+Network icons/icons_SNSR_white.png,f
+README.md,f
+bin,d
+bin/blank_class,f
+bin/doc_class,f
+bin/doc_file,f
+bin/doc_today,f
+bin/find_files,f
+bin/get_oppbuildspec,f
+bin/make_lvimrc,f
+bin/todo,f
+build.toml,f
+dict.txt,f
+doc,d
+doc/BSA Node.md,f
+doc/Backbone.md,f
+doc/Background on topology creation.md,f
+doc/Beam_splitter.md,f
+doc/Classical Chassis Control Card (C4).md,f
+doc/Congestion Collapse.md,f
+doc/Connection Creation.md,f
+doc/Connection Manager.md,f
+doc/Distributed Tomography and State Monitoring.md,f
+doc/Dur-Briegel Path Setup.md,f
+doc/Dur-Briegel_Example_RuleSets.md,f
+doc/EndNode Architecture.md,f
+doc/ErrorModels.md,f
+doc/FlatPathSetup Processing.md,f
+doc/FlatPathSetupReturn Message Contents.md,f
+doc/Fowler Example RuleSets.md,f
+doc/Fowler Path Setup.md,f
+doc/God Channel.md,f
+doc/HE_EPPS.md,f
+doc/HE_Memory.md,f
+doc/HE_OBSA.md,f
+doc/HE_OptChannel.md,f
+doc/HE_OptSwitch.md,f
+doc/HOMProtocol.pptx,f
+doc/Hardware Element Simulation.md,f
+doc/Hardware Elements.md,f
+doc/HardwareConfigManager_Methods.md,f
+doc/InitialRequirements.md,f
+doc/Jiang Example RuleSets.md,f
+doc/MIM_Link.md,f
+doc/Major Design Decisions.md,f
+doc/Major Functionality Descriptions.md,f
+doc/Making_Entanglement.md,f
+doc/Network Types.md,f
+doc/OperatorSum.md,f
+doc/Path Setup.md,f
+doc/QNIC.md,f
+doc/QNIC_Methods.md,f
+doc/Quantum State Representations.md,f
+doc/README.md,f
+doc/Real-Time Hardware Controller.md,f
+doc/Recursive Path Setup.md,f
+doc/Recursive-Path-Setup.png,f
+doc/References.md,f
+doc/Repeater Architecture.md,f
+doc/Repeater Operation.md,f
+doc/Repeater.md,f
+doc/Research Questions.md,f
+doc/Resource_Allocation.md,f
+doc/Role_Assignment.md,f
+doc/Router Architecture.md,f
+doc/Router Software Architecture.md,f
+doc/Routing Daemon.md,f
+doc/Routing.md,f
+doc/Rule Engine.md,f
+doc/RuleSet.md,f
+doc/SimLink.md,f
+doc/Standalone Path Performance.md,f
+doc/Unconnectable.md,f
+doc/Workloads.md,f
+doc/img,d
+doc/img/100-qubit-qnic.png,f
+doc/img/716978964-Router software arch.PNG,f
+doc/img/Dist_BSA_trial.png,f
+doc/img/Dist_creation_time.png,f
+doc/img/FlatPath-Setup-Processing.jpg,f
+doc/img/FlatPath-Setup-Processing.pdf,f
+doc/img/FlatPath-Setup-Processing.png,f
+doc/img/FlatPath-Setup-Processing.pptx,f
+doc/img/Hardware-classical-quantum-modules-20200320.jpg,f
+doc/img/Linear_One_MIM.png,f
+doc/img/Linear_One_MM.png,f
+doc/img/Link_architecture.png,f
+doc/img/MM_link.png,f
+doc/img/Num_trials.png,f
+doc/img/Paths on phys topology.png,f
+doc/img/PhysRevA.100.052320-Fig11.png,f
+doc/img/PhysRevA.100.052320-Fig12.png,f
+doc/img/Router software arch.pdf,f
+doc/img/Router software arch.png,f
+doc/img/Router software arch.pptx,f
+doc/img/Rule Engine.png,f
+doc/img/Tutorial_ISP_1239-center.png,f
+doc/img/arxiv.1904.08605-Fig13.png,f
+doc/img/arxiv.1904.08605-Fig14.png,f
+doc/img/big-net-hub-screenshot.png,f
+doc/img/bsm.png,f
+doc/img/bu.jpg,f
+doc/img/core-and-arms-in-action.png,f
+doc/img/core-and-arms.png,f
+doc/img/demo_1.png,f
+doc/img/dist_plot_no_fit.png,f
+doc/img/dist_trial_plot.png,f
+doc/img/doxygen-example-class.png,f
+doc/img/doxygen-example-rules.png,f
+doc/img/linear-spiral.png,f
+doc/img/num_trials_value.png,f
+doc/img/router-hw-architecture.jpg,f
+doc/img/router_blocks.jpg,f
+doc/img/three-link-star.png,f
+doc/qDijkstra.md,f
+doc/software-design.md,f
+docker_run.sh,f
+docker_tools.sh,f
+eigen,commit
+googletest,commit
+json,commit
+module_tests,d
+module_tests/.gitignore,f
+module_tests/application,d
+module_tests/application/Application.test,f
+module_tests/lib,d
+module_tests/lib/MockNode.cc,f
+module_tests/lib/MockNode.ned,f
+module_tests/lib/_defaults.ini,f
+module_tests/lib/package.ned,f
+module_tests/routingdaemon,d
+module_tests/routingdaemon/RoutingDaemon.test,f
+module_tests/runtest,f
+quisp,d
+quisp/.cmdenv-log,f
+quisp/.cproject,f
+quisp/.gitignore,f
+quisp/.nedexclusions,f
+quisp/.nedfolders,f
+quisp/.oppbuildspec.template,f
+quisp/.project,f
+quisp/Perfect_FixedChannelOnly10_nTimes_separate_XXZPuri_Low_memErr.ini,f
+quisp/PhotonicQubit.msg,f
+quisp/backends,d
+quisp/backends/Backends.h,f
+quisp/backends/GraphState,d
+quisp/backends/GraphState/Backend.cc,f
+quisp/backends/GraphState/Backend.h,f
+quisp/backends/GraphState/Gs_backend_test.cc,f
+quisp/backends/GraphState/Gs_multi_qubit_test.cc,f
+quisp/backends/GraphState/Gs_qubit_internal_graph_test.cc,f
+quisp/backends/GraphState/Gs_single_qubit_test.cc,f
+quisp/backends/GraphState/Qubit.cc,f
+quisp/backends/GraphState/Qubit.h,f
+quisp/backends/GraphState/Qubit_test.cc,f
+quisp/backends/GraphState/clifford_application_lookup.tbl,f
+quisp/backends/GraphState/clifford_decomposition_lookup.tbl,f
+quisp/backends/GraphState/cz_lookup_edge.tbl,f
+quisp/backends/GraphState/cz_lookup_node_1.tbl,f
+quisp/backends/GraphState/cz_lookup_node_2.tbl,f
+quisp/backends/GraphState/test.h,f
+quisp/backends/GraphState/types.h,f
+quisp/backends/QubitConfiguration.h,f
+quisp/backends/interfaces,d
+quisp/backends/interfaces/IConfiguration.h,f
+quisp/backends/interfaces/IQuantumBackend.h,f
+quisp/backends/interfaces/IQubit.h,f
+quisp/backends/interfaces/IQubitId.h,f
+quisp/backends/interfaces/IRandomNumberGenerator.h,f
+quisp/channels,d
+quisp/channels/QuantumChannel.cc,f
+quisp/channels/channels.ned,f
+quisp/channels/package.ned,f
+quisp/images,d
+quisp/images/ABSA.png,f
+quisp/images/ABSA_l.png,f
+quisp/images/ABSA_vl.png,f
+quisp/images/BSA.png,f
+quisp/images/BSA_l.png,f
+quisp/images/BSA_vl.png,f
+quisp/images/COMP.png,f
+quisp/images/COMP_l.png,f
+quisp/images/COMP_vl.png,f
+quisp/images/EPPS.png,f
+quisp/images/EPPS_l.png,f
+quisp/images/EPPS_vl.png,f
+quisp/images/MEAS.png,f
+quisp/images/MEAS_l.png,f
+quisp/images/MEAS_vl.png,f
+quisp/images/OSW.png,f
+quisp/images/OSW_l.png,f
+quisp/images/OSW_vl.png,f
+quisp/images/REP1G.png,f
+quisp/images/REP1G_l.png,f
+quisp/images/REP1G_vl.png,f
+quisp/images/REP2G.png,f
+quisp/images/REP2G_l.png,f
+quisp/images/REP2G_vl.png,f
+quisp/images/RGSS.png,f
+quisp/images/RGSS_l.png,f
+quisp/images/RGSS_vl.png,f
+quisp/images/RTR.png,f
+quisp/images/RTR_l.png,f
+quisp/images/RTR_vl.png,f
+quisp/images/SNSR.png,f
+quisp/images/SNSR_l.png,f
+quisp/images/SNSR_vl.png,f
+quisp/makefrag,f
+quisp/makemakefiles,f
+quisp/messages,d
+quisp/messages/BSA_ipc_messages.msg,f
+quisp/messages/EPPS_ipc_messages.msg,f
+quisp/messages/QNode_ipc_messages.msg,f
+quisp/messages/base_messages.msg,f
+quisp/messages/classical_messages.h,f
+quisp/messages/connection_setup_messages.msg,f
+quisp/messages/entanglement_swapping_messages.msg,f
+quisp/messages/link_generation_messages.msg,f
+quisp/messages/ospf_messages.msg,f
+quisp/messages/purification_messages.msg,f
+quisp/messages/tomography_messages.msg,f
+quisp/modules,d
+quisp/modules/Application,d
+quisp/modules/Application/Application.cc,f
+quisp/modules/Application/Application.h,f
+quisp/modules/Application/Application.ned,f
+quisp/modules/Application/Application_test.cc,f
+quisp/modules/Application/IApplication.h,f
+quisp/modules/BSANode.ned,f
+quisp/modules/Backend,d
+quisp/modules/Backend/Backend.cc,f
+quisp/modules/Backend/Backend.h,f
+quisp/modules/Backend/Backend.ned,f
+quisp/modules/Backend/Backend_test.cc,f
+quisp/modules/Backend/RNG.h,f
+quisp/modules/Common,d
+quisp/modules/Common/Queue.cc,f
+quisp/modules/Common/Queue.h,f
+quisp/modules/Common/Queue.ned,f
+quisp/modules/Common/Router.cc,f
+quisp/modules/Common/Router.h,f
+quisp/modules/Common/Router.ned,f
+quisp/modules/Common/Router_test.cc,f
+quisp/modules/DummyModule.ned,f
+quisp/modules/EPPSNode.ned,f
+quisp/modules/Logger,d
+quisp/modules/Logger/DisabledLogger.h,f
+quisp/modules/Logger/ILogger.h,f
+quisp/modules/Logger/JsonLogger.cc,f
+quisp/modules/Logger/JsonLogger.h,f
+quisp/modules/Logger/JsonLogger_test.cc,f
+quisp/modules/Logger/LoggerBase.cc,f
+quisp/modules/Logger/LoggerBase.h,f
+quisp/modules/Logger/LoggerModule.cc,f
+quisp/modules/Logger/LoggerModule.h,f
+quisp/modules/Logger/LoggerModule.ned,f
+quisp/modules/Logger/LoggerModule_test.cc,f
+quisp/modules/Logger/README.md,f
+quisp/modules/PhysicalConnection,d
+quisp/modules/PhysicalConnection/BSA,d
+quisp/modules/PhysicalConnection/BSA/BSAController.cc,f
+quisp/modules/PhysicalConnection/BSA/BSAController.h,f
+quisp/modules/PhysicalConnection/BSA/BSAController.ned,f
+quisp/modules/PhysicalConnection/BSA/BellStateAnalyzer.cc,f
+quisp/modules/PhysicalConnection/BSA/BellStateAnalyzer.h,f
+quisp/modules/PhysicalConnection/BSA/BellStateAnalyzer.ned,f
+quisp/modules/PhysicalConnection/BSA/README.md,f
+quisp/modules/PhysicalConnection/BSA/types.h,f
+quisp/modules/PhysicalConnection/EPPS,d
+quisp/modules/PhysicalConnection/EPPS/EPPSController.cc,f
+quisp/modules/PhysicalConnection/EPPS/EPPSController.h,f
+quisp/modules/PhysicalConnection/EPPS/EPPSController.ned,f
+quisp/modules/PhysicalConnection/EPPS/EntangledPhotonPairSource.cc,f
+quisp/modules/PhysicalConnection/EPPS/EntangledPhotonPairSource.h,f
+quisp/modules/PhysicalConnection/EPPS/EntangledPhotonPairSource.ned,f
+quisp/modules/PhysicalConnection/EPPS/README.md,f
+quisp/modules/QNIC.h,f
+quisp/modules/QNIC.ned,f
+quisp/modules/QNIC,d
+quisp/modules/QNIC/PhotonicSwitch,d
+quisp/modules/QNIC/PhotonicSwitch/PhotonicSwitch.cc,f
+quisp/modules/QNIC/PhotonicSwitch/PhotonicSwitch.h,f
+quisp/modules/QNIC/PhotonicSwitch/PhotonicSwitch.ned,f
+quisp/modules/QNIC/StationaryQubit,d
+quisp/modules/QNIC/StationaryQubit/IStationaryQubit.h,f
+quisp/modules/QNIC/StationaryQubit/QubitId.h,f
+quisp/modules/QNIC/StationaryQubit/StationaryQubit.cc,f
+quisp/modules/QNIC/StationaryQubit/StationaryQubit.h,f
+quisp/modules/QNIC/StationaryQubit/StationaryQubit.ned,f
+quisp/modules/QNIC/StationaryQubit/StationaryQubit_test.cc,f
+quisp/modules/QNode.ned,f
+quisp/modules/QRSA,d
+quisp/modules/QRSA/ConnectionManager,d
+quisp/modules/QRSA/ConnectionManager/ConnectionManager.cc,f
+quisp/modules/QRSA/ConnectionManager/ConnectionManager.h,f
+quisp/modules/QRSA/ConnectionManager/ConnectionManager.ned,f
+quisp/modules/QRSA/ConnectionManager/ConnectionManager_test.cc,f
+quisp/modules/QRSA/ConnectionManager/IConnectionManager.h,f
+quisp/modules/QRSA/ConnectionManager/RuleSetGenerator.cc,f
+quisp/modules/QRSA/ConnectionManager/RuleSetGenerator.h,f
+quisp/modules/QRSA/ConnectionManager/RuleSetGenerator_test.cc,f
+quisp/modules/QRSA/HardwareMonitor,d
+quisp/modules/QRSA/HardwareMonitor/HardwareMonitor.cc,f
+quisp/modules/QRSA/HardwareMonitor/HardwareMonitor.h,f
+quisp/modules/QRSA/HardwareMonitor/HardwareMonitor.ned,f
+quisp/modules/QRSA/HardwareMonitor/HardwareMonitor_test.cc,f
+quisp/modules/QRSA/HardwareMonitor/IHardwareMonitor.h,f
+quisp/modules/QRSA/QRSA.h,f
+quisp/modules/QRSA/QRSA.ned,f
+quisp/modules/QRSA/RealTimeController,d
+quisp/modules/QRSA/RealTimeController/IRealTimeController.h,f
+quisp/modules/QRSA/RealTimeController/RealTimeController.cc,f
+quisp/modules/QRSA/RealTimeController/RealTimeController.h,f
+quisp/modules/QRSA/RealTimeController/RealTimeController.ned,f
+quisp/modules/QRSA/RealTimeController/RealTimeController_test.cc,f
+quisp/modules/QRSA/RoutingDaemon,d
+quisp/modules/QRSA/RoutingDaemon/IRoutingDaemon.h,f
+quisp/modules/QRSA/RoutingDaemon/RoutingDaemon.cc,f
+quisp/modules/QRSA/RoutingDaemon/RoutingDaemon.h,f
+quisp/modules/QRSA/RoutingDaemon/RoutingDaemon.ned,f
+quisp/modules/QRSA/RoutingDaemon/RoutingDaemon_test.cc,f
+quisp/modules/QRSA/RoutingDaemon/RoutingProtocol,d
+quisp/modules/QRSA/RoutingDaemon/RoutingProtocol/Ospf,d
+quisp/modules/QRSA/RoutingDaemon/RoutingProtocol/Ospf/Ospf.cc,f
+quisp/modules/QRSA/RoutingDaemon/RoutingProtocol/Ospf/Ospf.h,f
+quisp/modules/QRSA/RoutingDaemon/RoutingProtocol/Ospf/Ospf_test.cc,f
+quisp/modules/QRSA/RuleEngine,d
+quisp/modules/QRSA/RuleEngine/BellPairStore,d
+quisp/modules/QRSA/RuleEngine/BellPairStore/BellPairStore.cc,f
+quisp/modules/QRSA/RuleEngine/BellPairStore/BellPairStore.h,f
+quisp/modules/QRSA/RuleEngine/BellPairStore/BellPairStore_test.cc,f
+quisp/modules/QRSA/RuleEngine/IRuleEngine.h,f
+quisp/modules/QRSA/RuleEngine/QNicRecord,d
+quisp/modules/QRSA/RuleEngine/QNicRecord/IQNicRecord.h,f
+quisp/modules/QRSA/RuleEngine/QNicRecord/QNicRecord.cc,f
+quisp/modules/QRSA/RuleEngine/QNicRecord/QNicRecord.h,f
+quisp/modules/QRSA/RuleEngine/QNicRecord/QNicRecord_test.cc,f
+quisp/modules/QRSA/RuleEngine/QNicStore,d
+quisp/modules/QRSA/RuleEngine/QNicStore/IQNicStore.h,f
+quisp/modules/QRSA/RuleEngine/QNicStore/QNicStore.cc,f
+quisp/modules/QRSA/RuleEngine/QNicStore/QNicStore.h,f
+quisp/modules/QRSA/RuleEngine/QNicStore/QNicStore_test.cc,f
+quisp/modules/QRSA/RuleEngine/QubitRecord,d
+quisp/modules/QRSA/RuleEngine/QubitRecord/IQubitRecord.h,f
+quisp/modules/QRSA/RuleEngine/QubitRecord/QubitRecord.cc,f
+quisp/modules/QRSA/RuleEngine/QubitRecord/QubitRecord.h,f
+quisp/modules/QRSA/RuleEngine/QubitRecord/QubitRecord_test.cc,f
+quisp/modules/QRSA/RuleEngine/README.md,f
+quisp/modules/QRSA/RuleEngine/RuleEngine.cc,f
+quisp/modules/QRSA/RuleEngine/RuleEngine.h,f
+quisp/modules/QRSA/RuleEngine/RuleEngine.ned,f
+quisp/modules/QRSA/RuleEngine/RuleEngine_photon_shooting_test.cc,f
+quisp/modules/QRSA/RuleEngine/RuleEngine_test.cc,f
+quisp/modules/QRSA/RuleEngine/RuntimeCallback.h,f
+quisp/modules/QUBIT.h,f
+quisp/modules/SharedResource,d
+quisp/modules/SharedResource/SharedResource.cc,f
+quisp/modules/SharedResource/SharedResource.h,f
+quisp/modules/SharedResource/SharedResource.ned,f
+quisp/modules/common_types.h,f
+quisp/modules/dummyModule.cc,f
+quisp/modules/package.ned,f
+quisp/networks,d
+quisp/networks/aparicio_network.ned,f
+quisp/networks/omnetpp.ini,f
+quisp/networks/package.ned,f
+quisp/networks/simple_constant_quantum_cost.ned,f
+quisp/networks/topology_complex_network.ned,f
+quisp/networks/topology_dumbell_network.ned,f
+quisp/networks/topology_layer2_experiments.ned,f
+quisp/networks/topology_linear_MM_only.ned,f
+quisp/networks/topology_linear_network.ned,f
+quisp/networks/topology_purification_testnetwork.ned,f
+quisp/networks/topology_realistic_layer2_experiments.ned,f
+quisp/networks/topology_simple_network.ned,f
+quisp/networks/topology_star_network.ned,f
+quisp/networks/twonodes.ned,f
+quisp/rules,d
+quisp/rules/Action.cc,f
+quisp/rules/Action.h,f
+quisp/rules/Action_execution_test.cc,f
+quisp/rules/Action_serialize_test.cc,f
+quisp/rules/Clause.cc,f
+quisp/rules/Clause.h,f
+quisp/rules/Clause_serialize_test.cc,f
+quisp/rules/Condition.cc,f
+quisp/rules/Condition.h,f
+quisp/rules/Condition_execution_test.cc,f
+quisp/rules/Condition_test.cc,f
+quisp/rules/Rule.cc,f
+quisp/rules/Rule.h,f
+quisp/rules/RuleSet.cc,f
+quisp/rules/RuleSet.h,f
+quisp/rules/RuleSetConverter,d
+quisp/rules/RuleSetConverter/RuleSetConverter.cc,f
+quisp/rules/RuleSetConverter/RuleSetConverter.h,f
+quisp/rules/RuleSet_test.cc,f
+quisp/rules/Rule_test.cc,f
+quisp/runtime,d
+quisp/runtime/InstructionVisitor.cc,f
+quisp/runtime/InstructionVisitor.h,f
+quisp/runtime/README.md,f
+quisp/runtime/RuleSet.cc,f
+quisp/runtime/RuleSet.h,f
+quisp/runtime/RuleSet_test.cc,f
+quisp/runtime/Runtime.cc,f
+quisp/runtime/Runtime.h,f
+quisp/runtime/RuntimeManager.cc,f
+quisp/runtime/RuntimeManager.h,f
+quisp/runtime/RuntimeManager_test.cc,f
+quisp/runtime/Runtime_instructions_test.cc,f
+quisp/runtime/Runtime_test.cc,f
+quisp/runtime/Value.cc,f
+quisp/runtime/Value.h,f
+quisp/runtime/def_instructions.h,f
+quisp/runtime/def_opcodes.h,f
+quisp/runtime/macro_utils.h,f
+quisp/runtime/opcode.h,f
+quisp/runtime/test.h,f
+quisp/runtime/types.cc,f
+quisp/runtime/types.h,f
+quisp/simulations,d
+quisp/simulations/Fixed5_No_X_XZ_XXZ_DSPuri_Low_memErr.ini,f
+quisp/simulations/Fixed7_5_No_X_XZ_XXZ_DSPuri_Low_memErr.ini,f
+quisp/simulations/FixedMeasureConv.ini,f
+quisp/simulations/Fixed_distances_DSXZPuri_Low_memErr.ini,f
+quisp/simulations/NoGateErr_Fixed_distances_DSXZPuri_Low_memErr.ini,f
+quisp/simulations/PerfectFixedChannelOnly20_nTimes_DS_DSinvPuri_Low_memEerr.ini,f
+quisp/simulations/PerfectGate10_No_X_XZ_DSPuri_Low_memErr_.ini,f
+quisp/simulations/Perfect_FixedChannel3X10_nTimes_DSXZinvPuri_Low_memErr.ini,f
+quisp/simulations/Perfect_FixedChannelOnly10_nTimes_DSXZinvPuri_Low_memErr_CNOT02.ini,f
+quisp/simulations/Perfect_FixedChannelOnly10_nTimes_XXZPuri_Low_memErr_50.ini,f
+quisp/simulations/Perfect_FixedChannelOnly10_nTimes_XZinvPuri_Low_memErr_CNOT02.ini,f
+quisp/simulations/Perfect_FixedChannelOnly20_nTimes_DSXZinvPuri_Low_memErr.ini,f
+quisp/simulations/Perfect_FixedChannelOnly20_nTimes_DSXZinvWITHXZZXPuri_Low_memErr.ini,f
+quisp/simulations/Perfect_FixedChannelOnly20_nTimes_XZinvPuri_Low_memErr.ini,f
+quisp/simulations/Perfect_FixedChannelOnly20_nTimes_separate_XXZPuri_Low_memErr.ini,f
+quisp/simulations/bsa_perf.ini,f
+quisp/simulations/config.ini,f
+quisp/simulations/mim_generation_test.ini,f
+quisp/simulations/quisp_tutorial.ini,f
+quisp/simulations/simulation_test.ini,f
+quisp/simulations/test.ini,f
+quisp/simulations/three_HOM_star.ini,f
+quisp/simulations/topology_dumbell_network.ini,f
+quisp/simulations/two_nodes.ini,f
+quisp/simulations/vector_test.ini,f
+quisp/test_utils,d
+quisp/test_utils/AccessPrivate.h,f
+quisp/test_utils/Configuration.cc,f
+quisp/test_utils/Configuration.h,f
+quisp/test_utils/Gate.cc,f
+quisp/test_utils/Gate.h,f
+quisp/test_utils/KeyValue.h,f
+quisp/test_utils/Logger.h,f
+quisp/test_utils/ModuleType.h,f
+quisp/test_utils/QNode.cc,f
+quisp/test_utils/QNode.h,f
+quisp/test_utils/README.md,f
+quisp/test_utils/RNG.h,f
+quisp/test_utils/Simulation.cc,f
+quisp/test_utils/Simulation.h,f
+quisp/test_utils/StaticEnv.cc,f
+quisp/test_utils/StaticEnv.h,f
+quisp/test_utils/TestComponentProviderStrategy.h,f
+quisp/test_utils/TestUtilFunctions.cc,f
+quisp/test_utils/TestUtilFunctions.h,f
+quisp/test_utils/TestUtils.h,f
+quisp/test_utils/mock_backends,d
+quisp/test_utils/mock_backends/MockBackendQubit.h,f
+quisp/test_utils/mock_backends/MockQuantumBackend.h,f
+quisp/test_utils/mock_modules,d
+quisp/test_utils/mock_modules/MockHardwareMonitor.h,f
+quisp/test_utils/mock_modules/MockQNicStore.h,f
+quisp/test_utils/mock_modules/MockQubit.h,f
+quisp/test_utils/mock_modules/MockRealTimeController.h,f
+quisp/test_utils/mock_modules/MockRoutingDaemon.h,f
+quisp/unit_test_main.cc,f
+quisp/utils,d
+quisp/utils/ComponentProvider.cc,f
+quisp/utils/ComponentProvider.h,f
+quisp/utils/DefaultComponentProviderStrategy.cc,f
+quisp/utils/DefaultComponentProviderStrategy.h,f
+quisp/utils/IComponentProviderStrategy.h,f
+quisp/utils/OrbitalDataParser.cc,f
+quisp/utils/OrbitalDataParser.h,f
+quisp/utils/OrbitalDataParser_test.cc,f
+quisp/utils/README.md,f
+quisp/utils/UtilFunctions.h,f
+quisp/utils/UtilFunctions_test.cc,f
+quisp/utils/utils.h,f
+requirements.txt,f
+scripts,d
+scripts/Pipfile,f
+scripts/Pipfile.lock,f
+scripts/perf.py,f
+scripts/perf_ridge.py,f
+scripts/tomography.py,f
+setenv,f
+simulation_tests,d
+simulation_tests/README.md,f
+simulation_tests/__init__.py,f
+simulation_tests/test_link_generation_channel_error.py,f
+simulation_tests/test_link_generation_no_error.py,f
+simulation_tests/test_purification_single_x.py,f
+simulation_tests/test_swapping_no_error.py,f
+simulation_tests/utils.py,f
+spdlog,commit
+tbump.toml,f

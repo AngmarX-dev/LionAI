@@ -1,0 +1,885 @@
+.appveyor.yml,f
+.gitattributes,f
+.github,d
+.github/actions,d
+.github/actions/install-pnl,d
+.github/actions/install-pnl/action.yml,f
+.github/actions/on-branch,d
+.github/actions/on-branch/action.yml,f
+.github/dependabot.yml,f
+.github/workflows,d
+.github/workflows/codeql.yml,f
+.github/workflows/compare-comment.yml,f
+.github/workflows/pnl-ci-docs.yml,f
+.github/workflows/pnl-ci.yml,f
+.github/workflows/test-release.yml,f
+.gitignore,f
+.python-version,f
+.travis.yml,f
+CONTRIBUTING.md,f
+CONVENTIONS.md,f
+LICENSE.txt,f
+MANIFEST.in,f
+Matlab,d
+Matlab/DDMFunctions,d
+Matlab/DDMFunctions/AS_ddmSimFRG.m,f
+Matlab/DDMFunctions/ddmSim.m,f
+Matlab/DDMFunctions/ddmSimFRG.m,f
+Matlab/DDMFunctions/ddm_metrics_cond_Mat.m,f
+Matlab/DDMFunctions/ddmpdf.m,f
+Matlab/DDMFunctions/ddmpdf.prj,f
+Matlab/DDMFunctions/wfpt.m,f
+README.rst,f
+Scripts,d
+Scripts/Debug,d
+Scripts/Debug/Gilbert_Shallice_debugging_Interactive_activation,f
+Scripts/Debug/Hebbian_Simon.py,f
+Scripts/Debug/Jason_Reward_rate_with_penalty_with_inputs.py,f
+Scripts/Debug/Jason_Stroop_Stimuli.py,f
+Scripts/Debug/LVOC_XOR_stimuli.csv,f
+Scripts/Debug/Markus Stroop.py,f
+Scripts/Debug/Predator-Prey Sebastian REDUCED.py,f
+Scripts/Debug/Predator-Prey Sebastian.py,f
+Scripts/Debug/StabilityFlexibility.py,f
+Scripts/Debug/Umemoto_Feb.py,f
+Scripts/Debug/Umemoto_Feb2.py,f
+Scripts/Debug/Yotam LCA Model LLVM.py,f
+Scripts/Debug/Yotam LCA Model.py,f
+Scripts/Debug/__init__.py,f
+Scripts/Debug/bryant_lca_with_termination.py,f
+Scripts/Debug/build_input.py,f
+Scripts/Debug/ddm,d
+Scripts/Debug/ddm/__init__.py,f
+Scripts/Debug/ddm/ddm_cond_pec_fit.py,f
+Scripts/Debug/ddm/ddm_exp_data.csv,f
+Scripts/Debug/ddm/ddm_pec_fit.py,f
+Scripts/Debug/ddm/ddm_plot_check.py,f
+Scripts/Debug/ddm/pytorch_ddm.py,f
+Scripts/Debug/ddm/wfpt.py,f
+Scripts/Debug/dndtesting.py,f
+Scripts/Debug/generator_function_as_input.py,f
+Scripts/Debug/laura_test_no_noise_stroop_09_11_2018.py,f
+Scripts/Debug/lca,d
+Scripts/Debug/lca/onnx_lca.py,f
+Scripts/Debug/lca/pytorch_lca.py,f
+Scripts/Debug/markus_test_umemoto.py,f
+Scripts/Debug/new_umemoto.py,f
+Scripts/Debug/predator_prey_opt,d
+Scripts/Debug/predator_prey_opt/predator_prey_dmt.py,f
+Scripts/Debug/predator_prey_opt/run_cost_rate_search.py,f
+Scripts/Debug/predator_prey_opt/run_dask_cluster.sh,f
+Scripts/Debug/stability_flexibility,d
+Scripts/Debug/stability_flexibility/pytorch_lca.py,f
+Scripts/Debug/stability_flexibility/pytorch_stability_flexibility.py,f
+Scripts/Debug/stability_flexibility/stability_flexibility.py,f
+Scripts/Debug/stability_flexibility/stability_flexibility_cond.py,f
+Scripts/Debug/stability_flexibility/stability_flexibility_nn.py,f
+Scripts/Debug/stability_flexibility/stability_flexibility_nn_pec_optimize_validate.py,f
+Scripts/Debug/stability_flexibility/stability_flexibility_pec_fit.py,f
+Scripts/Debug/stability_flexibility/stability_flexibility_pec_optimize.py,f
+Scripts/Debug/stability_flexibility_simple.py,f
+Scripts/Debug/testing_dnd.py,f
+Scripts/Debug/testing_dnd_Q.py,f
+Scripts/Environment.py,f
+Scripts/Examples,d
+Scripts/Examples/BIDS-MDF Example.py,f
+Scripts/Examples/Basics And Primer,d
+Scripts/Examples/Basics And Primer/Stroop Model - Basic.py,f
+Scripts/Examples/Basics And Primer/Stroop Model - Conflict Monitoring.py,f
+Scripts/Examples/Basics And Primer/XOR Model,f
+Scripts/Examples/Basics And Primer/__init__.py,f
+Scripts/Examples/Botvinick Model Composition.py,f
+Scripts/Examples/EVC OCM.py,f
+Scripts/Examples/EVC-Gratton Composition.py,f
+Scripts/Examples/EVC-Gratton-GaussianProcess.py,f
+Scripts/Examples/Gating-Mechanism. with UDF.py,f
+Scripts/Examples/Gilbert_Shallice_Composition_Model.py,f
+Scripts/Examples/LC Control Mechanism Composition.py,f
+Scripts/Examples/LVOC Composition.py,f
+Scripts/Examples/Lena Rumelhart script.py,f
+Scripts/Examples/Mixed-NN-and-DDM.py,f
+Scripts/Examples/Multilayer-Learning.py,f
+Scripts/Examples/RL-DDM.py,f
+Scripts/Examples/Rumelhart Semantic Network.py,f
+Scripts/Examples/StabilityFlexibility.py,f
+Scripts/Examples/Stroop Model.py,f
+Scripts/Examples/Tutorial,d
+Scripts/Examples/Tutorial/Rumelhart Semantic Network (autodiff).py,f
+Scripts/Examples/Tutorial/Stroop Model - EVC.py,f
+Scripts/Examples/Tutorial/__init__.py,f
+Scripts/Examples/_Gating-Mechanism.py,f
+Scripts/Examples/_Leabra-Demo.py,f
+Scripts/Examples/_Leabra-Learning-Demo.py,f
+Scripts/Examples/_Reinforcement-Learning REV.py,f
+Scripts/Examples/_Stroop-Simple.py,f
+Scripts/Examples/__init__.py,f
+Scripts/Examples/_nested_learning.py,f
+Scripts/Models (Under Development),d
+Scripts/Models (Under Development)/Adaptive Replay Model.py,f
+Scripts/Models (Under Development)/Bustamante_Stroop_XOR_LVOC_Model.py,f
+Scripts/Models (Under Development)/Bustamante_Stroop_XOR_LVOC_Model_VZ.py,f
+Scripts/Models (Under Development)/ColorMotionTask_FULL.py,f
+Scripts/Models (Under Development)/ColorMotionTask_SIMPLE.py,f
+Scripts/Models (Under Development)/EGO,d
+Scripts/Models (Under Development)/EGO/Declan Pytorch Integrator Module,f
+Scripts/Models (Under Development)/EGO/EMComposition (generic example).pdf,f
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model,d
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/PyTorch EGO Model.py,f
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/__init__.py,f
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/declan,d
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/declan/__init__.py,f
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/declan/dataset.py,f
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/declan/models.py,f
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/declan/run.py,f
+Scripts/Models (Under Development)/EGO/PyTorch EGO Model/declan/utils.py,f
+Scripts/Models (Under Development)/EGO/Tutorial,d
+Scripts/Models (Under Development)/EGO/Tutorial/Declan's EGO Tutorial.ipynb,f
+Scripts/Models (Under Development)/EGO/Using EMComposition,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/DeclanParams.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/EGO CSW Model (using RNN).py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/EGO CSW Model.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Environment.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EGO CSW Model (PyTorch).pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EGO CSW Model (basic).pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EGO CSW Model (learning and store).pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EGO CSW Model (learning).pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EGO CSW Model - EM (with PNL learning).pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EGO CSW Model - EM.pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EGO Paper Figure.jpg,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/Figures/EMComposition (example BIG).pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/ScriptControl.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/TestParams.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/__init__.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/__init__.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/data,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/data/dataset.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/main.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/params.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/psyneulink_ego,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/psyneulink_ego/ego_model.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/pytorch_ego,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/pytorch_ego/__init__.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/pytorch_ego/models.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/pytorch_ego/run.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Coffee Shop World/younes/pytorch_ego/utils.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/EGO Model - Revaluation.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/Figures,d
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/Figures/EGO Model - MDP (simple).pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/Figures/EGO Revaluation Model - PNL version.pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/Figures/EGO-Model using EMComposition.pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/Figures/EGO-Model with EMComposition and Learning.pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/Figures/FIGURES.pdf,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/Revaluation/__init__.py,f
+Scripts/Models (Under Development)/EGO/Using EMComposition/__init__.py,f
+Scripts/Models (Under Development)/EGO/Using EpisodicMemoryMechanism,d
+Scripts/Models (Under Development)/EGO/Using EpisodicMemoryMechanism/EGO Model - MDP.py,f
+Scripts/Models (Under Development)/EGO/Using EpisodicMemoryMechanism/__init__.py,f
+Scripts/Models (Under Development)/EGO/__init__.py,f
+Scripts/Models (Under Development)/GreedyAgentInteractiveInputs.py,f
+Scripts/Models (Under Development)/GreedyAgentModel.py,f
+Scripts/Models (Under Development)/GreedyAgentModel_LLVM_TEST.py,f
+Scripts/Models (Under Development)/GymForagerRandomAgent.py,f
+Scripts/Models (Under Development)/LVOC_XOR_stimuli.csv,f
+Scripts/Models (Under Development)/Minigrid,d
+Scripts/Models (Under Development)/Minigrid/ForJonMatrix.py,f
+Scripts/Models (Under Development)/Minigrid/KADMLP.py,f
+Scripts/Models (Under Development)/Minigrid/KADMLP_JDC.py,f
+Scripts/Models (Under Development)/Minigrid/KADModelLearn.py,f
+Scripts/Models (Under Development)/Minigrid/KeyAndDoorsModel.py,f
+Scripts/Models (Under Development)/Minigrid/KeysAndDoors.py,f
+Scripts/Models (Under Development)/Minigrid/KeysAndDoorsWrapper.py,f
+Scripts/Models (Under Development)/NeuroML Example.py,f
+Scripts/Models (Under Development)/PanickyAgentModel.py,f
+Scripts/Models (Under Development)/Predator-Prey Model DEMO.py,f
+Scripts/Models (Under Development)/Predator-Prey Model DQN LVOC.py,f
+Scripts/Models (Under Development)/Predator-Prey Model DQN [ORIG].py,f
+Scripts/Models (Under Development)/Predator-Prey Model DQN.py,f
+Scripts/Models (Under Development)/Predator-Prey Model INPUT LAYER.py,f
+Scripts/Models (Under Development)/Predator-Prey Model I_0 Nested Comp.py,f
+Scripts/Models (Under Development)/Predator-Prey Model.py,f
+Scripts/Models (Under Development)/WORKING MEMORY (fnn)_matrix_wts.pnl,f
+Scripts/Models (Under Development)/__init__.py,f
+Scripts/Models (Under Development)/bi-percepts.py,f
+Scripts/Models (Under Development)/build_input.py,f
+Scripts/Models (Under Development)/build_stimuli_VZ.py,f
+Scripts/Models (Under Development)/build_stimuli_set.py,f
+Scripts/Models (Under Development)/nback,d
+Scripts/Models (Under Development)/nback/DATA.numbers,f
+Scripts/Models (Under Development)/nback/SphericalDrift Tests.py,f
+Scripts/Models (Under Development)/nback/__init__.py,f
+Scripts/Models (Under Development)/nback/full_results.csv,f
+Scripts/Models (Under Development)/nback/high_loss.csv,f
+Scripts/Models (Under Development)/nback/losses.csv,f
+Scripts/Models (Under Development)/nback/losses.numbers,f
+Scripts/Models (Under Development)/nback/low_loss.csv,f
+Scripts/Models (Under Development)/nback/nback.py,f
+Scripts/Models (Under Development)/nback/nback_og_pnl.py,f
+Scripts/Models (Under Development)/nback/nback_og_pytorch.py,f
+Scripts/Models (Under Development)/nback/outliers.csv,f
+Scripts/Models (Under Development)/nback/results,d
+Scripts/Models (Under Development)/nback/results/WORKING MEMORY (fnn)_matrix_wts.pnl,f
+Scripts/Models (Under Development)/nback/results/WORKING MEMORY (fnn)_matrix_wts_20stim_2500ep.pnl,f
+Scripts/Models (Under Development)/nback/results/__init__.py,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_1000_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_10_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_12500_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_1_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_20000_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_2_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_500_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_6250_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/ffn.wts_nep_625_lr_001.pnl,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_1000_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_10_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_12500_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_1_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_1_lr_01.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_20000_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_2_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_500_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_6250_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_6250_lr_01.pnl.npy,f
+Scripts/Models (Under Development)/nback/results/nback.results_nep_625_lr_001.pnl.npy,f
+Scripts/Models (Under Development)/nback/stim,d
+Scripts/Models (Under Development)/nback/stim/Kane_et_al,d
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/Archive.zip,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/Kane_stimuli.py,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/__init__.py,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_a.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_b.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_c.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_d.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_e.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_f.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_g.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_2_back_h.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_a.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_b.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_c.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_d.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_e.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_f.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_g.doc,f
+Scripts/Models (Under Development)/nback/stim/Kane_et_al/ckm_3_back_h.doc,f
+Scripts/Models (Under Development)/nback/stim/SweetPea,d
+Scripts/Models (Under Development)/nback/stim/SweetPea/__init__.py,f
+Scripts/Models (Under Development)/nback/stim/SweetPea/sweetpea_script.py,f
+Scripts/Models (Under Development)/nback/stim/__init__.py,f
+Scripts/__init__.py,f
+Scripts/test.ipynb,f
+autodiff_composition_matrix_wts.pnl,f
+bin,d
+bin/jenkins_build.sh,f
+bin/make_html_and_ghpages.py,f
+broken_trans_deps.txt,f
+conftest.py,f
+cuda_requirements.txt,f
+dev_requirements.txt,f
+doc_requirements.txt,f
+docs,d
+docs/Makefile,f
+docs/source,d
+docs/source/AGT.rst,f
+docs/source/AGTControlMechanism.rst,f
+docs/source/AutoAssociativeLearningMechanism.rst,f
+docs/source/AutoAssociativeProjection.rst,f
+docs/source/AutodiffComposition.rst,f
+docs/source/BasicsAndPrimer.rst,f
+docs/source/BeukersNBackModel.rst,f
+docs/source/BeukersNBackModel_NB.rst,f
+docs/source/BotvinickConflictMonitoringModel.rst,f
+docs/source/BustamanteStroopXORLVOCModel.rst,f
+docs/source/Cohen_HustonModel.rst,f
+docs/source/ComparatorMechanism.rst,f
+docs/source/Compilation.rst,f
+docs/source/Component.rst,f
+docs/source/Components.rst,f
+docs/source/Composition.rst,f
+docs/source/CompositionFunctionApproximator.rst,f
+docs/source/CompositionInterfaceMechanism.rst,f
+docs/source/Compositions.rst,f
+docs/source/Condition.rst,f
+docs/source/Context.rst,f
+docs/source/ContrastiveHebbianMechanism.rst,f
+docs/source/ContributorsGuide.rst,f
+docs/source/ControlMechanism.rst,f
+docs/source/ControlMechanisms.rst,f
+docs/source/ControlProjection.rst,f
+docs/source/ControlProjections.rst,f
+docs/source/ControlSignal.rst,f
+docs/source/ConventionsAndDefinitions.rst,f
+docs/source/Core.rst,f
+docs/source/DDM.rst,f
+docs/source/DefaultControlMechanism.rst,f
+docs/source/Defaults.rst,f
+docs/source/DistributionFunctions.rst,f
+docs/source/EMComposition.rst,f
+docs/source/EVC.rst,f
+docs/source/EVCAuxiliary.rst,f
+docs/source/EVCControlMechanism.rst,f
+docs/source/EpisodicMemoryMechanism.rst,f
+docs/source/Function.rst,f
+docs/source/Functions.rst,f
+docs/source/GRUComposition.rst,f
+docs/source/GatingMechanism.rst,f
+docs/source/GatingMechanisms.rst,f
+docs/source/GatingProjection.rst,f
+docs/source/GatingProjections.rst,f
+docs/source/GatingSignal.rst,f
+docs/source/GilzenratModel.rst,f
+docs/source/Graph.rst,f
+docs/source/InputPort.rst,f
+docs/source/IntegratorFunctions.rst,f
+docs/source/IntegratorMechanism.rst,f
+docs/source/IntegratorMechanisms.rst,f
+docs/source/KWTAMechanism.rst,f
+docs/source/Keywords.rst,f
+docs/source/KohonenMechanism.rst,f
+docs/source/LCAMechanism.rst,f
+docs/source/LCControlMechanism.rst,f
+docs/source/LCMechanism.rst,f
+docs/source/LLVM.rst,f
+docs/source/LeabraMechanism.rst,f
+docs/source/LearningFunctions.rst,f
+docs/source/LearningMechanism.rst,f
+docs/source/LearningMechanisms.rst,f
+docs/source/LearningProjection.rst,f
+docs/source/LearningProjections.rst,f
+docs/source/LearningSignal.rst,f
+docs/source/Library.rst,f
+docs/source/Log.rst,f
+docs/source/MappingProjection.rst,f
+docs/source/MaskedMappingProjection.rst,f
+docs/source/Mechanism.rst,f
+docs/source/Mechanisms.rst,f
+docs/source/MemoryFunctions.rst,f
+docs/source/Models.rst,f
+docs/source/ModulatoryMechanism.rst,f
+docs/source/ModulatoryMechanisms.rst,f
+docs/source/ModulatoryProjection.rst,f
+docs/source/ModulatoryProjections.rst,f
+docs/source/ModulatorySignal.rst,f
+docs/source/MontagueModel.rst,f
+docs/source/NieuwenhuisModel.rst,f
+docs/source/NonStatefulFunctions.rst,f
+docs/source/ObjectiveFunctions.rst,f
+docs/source/ObjectiveMechanism.rst,f
+docs/source/ObjectiveMechanisms.rst,f
+docs/source/OptimizationControlMechanism.rst,f
+docs/source/OptimizationFunctions.rst,f
+docs/source/OutputPort.rst,f
+docs/source/PCTC_model.rst,f
+docs/source/ParameterEstimationComposition.rst,f
+docs/source/ParameterPort.rst,f
+docs/source/Parameters.rst,f
+docs/source/Pathway.rst,f
+docs/source/PathwayProjection.rst,f
+docs/source/PathwayProjections.rst,f
+docs/source/Port.rst,f
+docs/source/PredictionErrorMechanism.rst,f
+docs/source/Preferences.rst,f
+docs/source/ProcessingMechanism.rst,f
+docs/source/ProcessingMechanisms.rst,f
+docs/source/Projection.rst,f
+docs/source/Projections.rst,f
+docs/source/QuickReference.rst,f
+docs/source/RecurrentTransferMechanism.rst,f
+docs/source/RefactoredLearningGuide.rst,f
+docs/source/Registry.rst,f
+docs/source/RegressionCFA.rst,f
+docs/source/Report.rst,f
+docs/source/Scheduler.rst,f
+docs/source/Scheduling.rst,f
+docs/source/SelectionFunctions.rst,f
+docs/source/Services.rst,f
+docs/source/StatefulFunction.rst,f
+docs/source/StatefulFunctions.rst,f
+docs/source/Subystems.rst,f
+docs/source/Time.rst,f
+docs/source/TimerFunctions.rst,f
+docs/source/TimerMechanism.rst,f
+docs/source/TransferFunctions.rst,f
+docs/source/TransferMechanism.rst,f
+docs/source/TransferMechanisms.rst,f
+docs/source/TransformFunctions.rst,f
+docs/source/UserDefinedFunction.rst,f
+docs/source/UserGuide.rst,f
+docs/source/UserGuide_TBD.rst,f
+docs/source/Utilities.rst,f
+docs/source/Visualization.rst,f
+docs/source/_ext,d
+docs/source/_ext/technical_note.py,f
+docs/source/_static,d
+docs/source/_static/BasicsAndPrimer_GrandView_fig.svg,f
+docs/source/_static/BasicsAndPrimer_Rumelhart_Network.svg,f
+docs/source/_static/BasicsAndPrimer_SimplePathway_fig.svg,f
+docs/source/_static/BasicsAndPrimer_Simple_Pathway.svg,f
+docs/source/_static/BasicsAndPrimer_Stroop_Model.svg,f
+docs/source/_static/BasicsAndPrimer_Stroop_Model_Control.svg,f
+docs/source/_static/BasicsAndPrimer_Stroop_Model_movie.gif,f
+docs/source/_static/BasicsAndPrimer_XOR_Model_fig.svg,f
+docs/source/_static/CIM_figure.svg,f
+docs/source/_static/Composition-0 movie.gif,f
+docs/source/_static/Composition_Learning_OUTPUT_vs_TERMINAL_fig.svg,f
+docs/source/_static/Composition_Multilayer_Learning_fig.svg,f
+docs/source/_static/Composition_input_dict_spec.svg,f
+docs/source/_static/Composition_show_graph_basic_fig.svg,f
+docs/source/_static/Composition_show_graph_options_fig.svg,f
+docs/source/_static/Composition_show_graph_show_nested_fig.svg,f
+docs/source/_static/ControlMechanism_with_ObjectiveMechanism_fig.svg,f
+docs/source/_static/ControlMechanism_without_ObjectiveMechanism_fig.svg,f
+docs/source/_static/EMComposition_Example_fig.svg,f
+docs/source/_static/EMComposition_field_weights_different.pdf,f
+docs/source/_static/EMComposition_field_weights_different.svg,f
+docs/source/_static/EMComposition_field_weights_equal_fig.svg,f
+docs/source/_static/EVC_Gratton_movie.gif,f
+docs/source/_static/GRAIN_STROOP_EFFECT.svg,f
+docs/source/_static/GRAIN_STROOP_GRAPH.svg,f
+docs/source/_static/GRUComposition_fig.svg,f
+docs/source/_static/Grandview_With_System_fig.svg,f
+docs/source/_static/Horserace.svg,f
+docs/source/_static/LearningMechanism_Multilayer_Learning_fig.svg,f
+docs/source/_static/LearningMechanism_Single_Layer_Learning_fig.svg,f
+docs/source/_static/LearningProjection_Simple_Learning_fig.jpg,f
+docs/source/_static/LearningProjection_Simple_Learning_fig.png,f
+docs/source/_static/LearningProjection_TERMINAL_vs_TARGET_fig.jpg,f
+docs/source/_static/LearningProjection_TERMINAL_vs_TARGET_fig.png,f
+docs/source/_static/Learning_simple_fig.pdf,f
+docs/source/_static/Learning_simple_fig.png,f
+docs/source/_static/Mechanism_Ports_fig.svg,f
+docs/source/_static/Mechanism_States_fig.svg,f
+docs/source/_static/Mechanism_format_input_specs_fig.pdf,f
+docs/source/_static/Mechanism_format_input_specs_fig.png,f
+docs/source/_static/Modulation_Anatomy_fig.svg,f
+docs/source/_static/Modulation_Detail_fig.pdf,f
+docs/source/_static/Modulation_Detail_fig.svg,f
+docs/source/_static/Modulation_fig.pdf,f
+docs/source/_static/Modulation_fig.svg,f
+docs/source/_static/MontagueModel.png,f
+docs/source/_static/Montague_5A.png,f
+docs/source/_static/Montague_Figure5B.png,f
+docs/source/_static/Montague_Figure5C.png,f
+docs/source/_static/Multilayer_Learning_movie.gif,f
+docs/source/_static/N-Back-Model_fig.svg,f
+docs/source/_static/N-Back_Model_movie.gif,f
+docs/source/_static/Nieuwenhuis2005_MATLAB.svg,f
+docs/source/_static/Nieuwenhuis2005_System_Graph.svg,f
+docs/source/_static/Nieuwenhuis2005_psyneulink.svg,f
+docs/source/_static/Optimization_fig.svg,f
+docs/source/_static/Overview_fig.svg,f
+docs/source/_static/PCTC_0_025_MATLAB_FIGURE.svg,f
+docs/source/_static/PCTC_0_025_PNL.svg,f
+docs/source/_static/PCTC_Graph.svg,f
+docs/source/_static/PNL_learning_fig.pdf,f
+docs/source/_static/PNL_learning_fig.png,f
+docs/source/_static/ParameterState_fig_with_runtime_params.pdf,f
+docs/source/_static/ParameterState_fig_without_runtime_params.pdf,f
+docs/source/_static/Pathways_fig.svg,f
+docs/source/_static/Process_Learning_fig.pdf,f
+docs/source/_static/Process_Learning_fig.svg,f
+docs/source/_static/PsyNeuLink_logo.svg,f
+docs/source/_static/PsyNeuLink_logo_no_text.svg,f
+docs/source/_static/QuickReference_Composition_fig.svg,f
+docs/source/_static/Sequence_format_input_specs_fig.pdf,f
+docs/source/_static/Sequence_format_input_specs_fig.png,f
+docs/source/_static/Sequence_format_input_specs_gray_fig.pdf,f
+docs/source/_static/Sequence_format_input_specs_gray_fig.png,f
+docs/source/_static/Simple_Stroop_Example_fig.svg,f
+docs/source/_static/System_full_fig.pdf,f
+docs/source/_static/System_full_fig.svg,f
+docs/source/_static/System_simple_fig.jpg,f
+docs/source/_static/System_simple_fig.pdf,f
+docs/source/_static/System_simple_fig.png,f
+docs/source/_static/System_with_Control_and_Learning_fig.pdf,f
+docs/source/_static/System_with_Control_and_Learning_fig.png,f
+docs/source/_static/conflict_PNL.svg,f
+docs/source/_static/conflict_monitoring.svg,f
+docs/source/_static/conflict_monitoring_MATLAB.svg,f
+docs/source/_static/conflict_monitoring_pnl.svg,f
+docs/source/_static/css,d
+docs/source/_static/css/custom.css,f
+docs/source/_static/gilzenrat_matlab.svg,f
+docs/source/_static/gilzenrat_psyneulink.svg,f
+docs/source/_static/headers_false.svg,f
+docs/source/_static/input_port_shadowing_1.svg,f
+docs/source/_static/input_port_shadowing_2.svg,f
+docs/source/_static/input_spec_states.svg,f
+docs/source/_static/input_spec_variables.svg,f
+docs/source/_static/nested.svg,f
+docs/source/_static/projection_labels.svg,f
+docs/source/_static/show_graph_headers_false.svg,f
+docs/source/_static/sinusoid_005.png,f
+docs/source/_static/stroop_conflict_monitoring.json,f
+docs/source/_static/target_spec_dictionary.svg,f
+docs/source/conf.py,f
+docs/source/generator_scripts,d
+docs/source/generator_scripts/generate_animations.py,f
+docs/source/globals.rst,f
+docs/source/index.rst,f
+docs/source/index_logo_with_text.rst,f
+docs/source/mdf.rst,f
+docs/source/nback_nb.ipynb,f
+docs/source/threads.rst,f
+postBuild,f
+psyneulink,d
+psyneulink/__init__.py,f
+psyneulink/_typing.py,f
+psyneulink/_version.py,f
+psyneulink/core,d
+psyneulink/core/__init__.py,f
+psyneulink/core/components,d
+psyneulink/core/components/__init__.py,f
+psyneulink/core/components/component.py,f
+psyneulink/core/components/functions,d
+psyneulink/core/components/functions/__init__.py,f
+psyneulink/core/components/functions/function.py,f
+psyneulink/core/components/functions/nonstateful,d
+psyneulink/core/components/functions/nonstateful/__init__.py,f
+psyneulink/core/components/functions/nonstateful/distributionfunctions.py,f
+psyneulink/core/components/functions/nonstateful/fitfunctions.py,f
+psyneulink/core/components/functions/nonstateful/learningfunctions.py,f
+psyneulink/core/components/functions/nonstateful/objectivefunctions.py,f
+psyneulink/core/components/functions/nonstateful/optimizationfunctions.py,f
+psyneulink/core/components/functions/nonstateful/selectionfunctions.py,f
+psyneulink/core/components/functions/nonstateful/timerfunctions.py,f
+psyneulink/core/components/functions/nonstateful/transferfunctions.py,f
+psyneulink/core/components/functions/nonstateful/transformfunctions.py,f
+psyneulink/core/components/functions/stateful,d
+psyneulink/core/components/functions/stateful/__init__.py,f
+psyneulink/core/components/functions/stateful/integratorfunctions.py,f
+psyneulink/core/components/functions/stateful/memoryfunctions.py,f
+psyneulink/core/components/functions/stateful/statefulfunction.py,f
+psyneulink/core/components/functions/userdefinedfunction.py,f
+psyneulink/core/components/mechanisms,d
+psyneulink/core/components/mechanisms/__init__.py,f
+psyneulink/core/components/mechanisms/mechanism.py,f
+psyneulink/core/components/mechanisms/modulatory,d
+psyneulink/core/components/mechanisms/modulatory/__init__.py,f
+psyneulink/core/components/mechanisms/modulatory/control,d
+psyneulink/core/components/mechanisms/modulatory/control/__init__.py,f
+psyneulink/core/components/mechanisms/modulatory/control/controlmechanism.py,f
+psyneulink/core/components/mechanisms/modulatory/control/defaultcontrolmechanism.py,f
+psyneulink/core/components/mechanisms/modulatory/control/gating,d
+psyneulink/core/components/mechanisms/modulatory/control/gating/__init__.py,f
+psyneulink/core/components/mechanisms/modulatory/control/gating/gatingmechanism.py,f
+psyneulink/core/components/mechanisms/modulatory/control/optimizationcontrolmechanism.py,f
+psyneulink/core/components/mechanisms/modulatory/learning,d
+psyneulink/core/components/mechanisms/modulatory/learning/__init__.py,f
+psyneulink/core/components/mechanisms/modulatory/learning/learningmechanism.py,f
+psyneulink/core/components/mechanisms/modulatory/modulatorymechanism.py,f
+psyneulink/core/components/mechanisms/processing,d
+psyneulink/core/components/mechanisms/processing/__init__.py,f
+psyneulink/core/components/mechanisms/processing/compositioninterfacemechanism.py,f
+psyneulink/core/components/mechanisms/processing/defaultprocessingmechanism.py,f
+psyneulink/core/components/mechanisms/processing/integratormechanism.py,f
+psyneulink/core/components/mechanisms/processing/objectivemechanism.py,f
+psyneulink/core/components/mechanisms/processing/processingmechanism.py,f
+psyneulink/core/components/mechanisms/processing/transfermechanism.py,f
+psyneulink/core/components/ports,d
+psyneulink/core/components/ports/__init__.py,f
+psyneulink/core/components/ports/inputport.py,f
+psyneulink/core/components/ports/modulatorysignals,d
+psyneulink/core/components/ports/modulatorysignals/__init__.py,f
+psyneulink/core/components/ports/modulatorysignals/controlsignal.py,f
+psyneulink/core/components/ports/modulatorysignals/gatingsignal.py,f
+psyneulink/core/components/ports/modulatorysignals/learningsignal.py,f
+psyneulink/core/components/ports/modulatorysignals/modulatorysignal.py,f
+psyneulink/core/components/ports/outputport.py,f
+psyneulink/core/components/ports/parameterport.py,f
+psyneulink/core/components/ports/port.py,f
+psyneulink/core/components/projections,d
+psyneulink/core/components/projections/__init__.py,f
+psyneulink/core/components/projections/modulatory,d
+psyneulink/core/components/projections/modulatory/__init__.py,f
+psyneulink/core/components/projections/modulatory/controlprojection.py,f
+psyneulink/core/components/projections/modulatory/gatingprojection.py,f
+psyneulink/core/components/projections/modulatory/learningprojection.py,f
+psyneulink/core/components/projections/modulatory/modulatoryprojection.py,f
+psyneulink/core/components/projections/pathway,d
+psyneulink/core/components/projections/pathway/__init__.py,f
+psyneulink/core/components/projections/pathway/mappingprojection.py,f
+psyneulink/core/components/projections/pathway/pathwayprojection.py,f
+psyneulink/core/components/projections/projection.py,f
+psyneulink/core/components/shellclasses.py,f
+psyneulink/core/compositions,d
+psyneulink/core/compositions/__init__.py,f
+psyneulink/core/compositions/composition.py,f
+psyneulink/core/compositions/compositionfunctionapproximator.py,f
+psyneulink/core/compositions/parameterestimationcomposition.py,f
+psyneulink/core/compositions/pathway.py,f
+psyneulink/core/compositions/report.py,f
+psyneulink/core/compositions/showgraph.py,f
+psyneulink/core/globals,d
+psyneulink/core/globals/__init__.py,f
+psyneulink/core/globals/context.py,f
+psyneulink/core/globals/defaults.py,f
+psyneulink/core/globals/graph.py,f
+psyneulink/core/globals/keywords.py,f
+psyneulink/core/globals/kvo.py,f
+psyneulink/core/globals/log.py,f
+psyneulink/core/globals/mdf.py,f
+psyneulink/core/globals/parameters.py,f
+psyneulink/core/globals/preferences,d
+psyneulink/core/globals/preferences/__init__.py,f
+psyneulink/core/globals/preferences/basepreferenceset.py,f
+psyneulink/core/globals/preferences/compositionpreferenceset.py,f
+psyneulink/core/globals/preferences/mechanismpreferenceset.py,f
+psyneulink/core/globals/preferences/preferenceset.py,f
+psyneulink/core/globals/registry.py,f
+psyneulink/core/globals/sampleiterator.py,f
+psyneulink/core/globals/socket.py,f
+psyneulink/core/globals/threads.py,f
+psyneulink/core/globals/utilities.py,f
+psyneulink/core/globals/warnings.py,f
+psyneulink/core/llvm,d
+psyneulink/core/llvm/__init__.py,f
+psyneulink/core/llvm/builder_context.py,f
+psyneulink/core/llvm/builtins.py,f
+psyneulink/core/llvm/codegen.py,f
+psyneulink/core/llvm/debug.py,f
+psyneulink/core/llvm/execution.py,f
+psyneulink/core/llvm/helpers.py,f
+psyneulink/core/llvm/jit_engine.py,f
+psyneulink/core/llvm/scheduler.py,f
+psyneulink/core/llvm/warnings.py,f
+psyneulink/core/rpc,d
+psyneulink/core/rpc/__init__.py,f
+psyneulink/core/rpc/graph.proto,f
+psyneulink/core/rpc/graph_pb2.py,f
+psyneulink/core/rpc/graph_pb2_grpc.py,f
+psyneulink/core/scheduling,d
+psyneulink/core/scheduling/__init__.py,f
+psyneulink/core/scheduling/condition.py,f
+psyneulink/core/scheduling/condition.pyi,f
+psyneulink/core/scheduling/scheduler.py,f
+psyneulink/core/scheduling/time.py,f
+psyneulink/library,d
+psyneulink/library/__init__.py,f
+psyneulink/library/components,d
+psyneulink/library/components/__init__.py,f
+psyneulink/library/components/mechanisms,d
+psyneulink/library/components/mechanisms/__init__.py,f
+psyneulink/library/components/mechanisms/modulatory,d
+psyneulink/library/components/mechanisms/modulatory/__init__.py,f
+psyneulink/library/components/mechanisms/modulatory/control,d
+psyneulink/library/components/mechanisms/modulatory/control/__init__.py,f
+psyneulink/library/components/mechanisms/modulatory/control/agt,d
+psyneulink/library/components/mechanisms/modulatory/control/agt/__init__.py,f
+psyneulink/library/components/mechanisms/modulatory/control/agt/agtcontrolmechanism.py,f
+psyneulink/library/components/mechanisms/modulatory/control/agt/lccontrolmechanism.py,f
+psyneulink/library/components/mechanisms/modulatory/learning,d
+psyneulink/library/components/mechanisms/modulatory/learning/EMstoragemechanism.py,f
+psyneulink/library/components/mechanisms/modulatory/learning/__init__.py,f
+psyneulink/library/components/mechanisms/modulatory/learning/autoassociativelearningmechanism.py,f
+psyneulink/library/components/mechanisms/modulatory/learning/kohonenlearningmechanism.py,f
+psyneulink/library/components/mechanisms/processing,d
+psyneulink/library/components/mechanisms/processing/__init__.py,f
+psyneulink/library/components/mechanisms/processing/integrator,d
+psyneulink/library/components/mechanisms/processing/integrator/__init__.py,f
+psyneulink/library/components/mechanisms/processing/integrator/ddm.py,f
+psyneulink/library/components/mechanisms/processing/integrator/episodicmemorymechanism.py,f
+psyneulink/library/components/mechanisms/processing/integrator/timermechanism.py,f
+psyneulink/library/components/mechanisms/processing/leabramechanism.py,f
+psyneulink/library/components/mechanisms/processing/objective,d
+psyneulink/library/components/mechanisms/processing/objective/__init__.py,f
+psyneulink/library/components/mechanisms/processing/objective/comparatormechanism.py,f
+psyneulink/library/components/mechanisms/processing/objective/predictionerrormechanism.py,f
+psyneulink/library/components/mechanisms/processing/transfer,d
+psyneulink/library/components/mechanisms/processing/transfer/__init__.py,f
+psyneulink/library/components/mechanisms/processing/transfer/contrastivehebbianmechanism.py,f
+psyneulink/library/components/mechanisms/processing/transfer/kohonenmechanism.py,f
+psyneulink/library/components/mechanisms/processing/transfer/kwtamechanism.py,f
+psyneulink/library/components/mechanisms/processing/transfer/lcamechanism.py,f
+psyneulink/library/components/mechanisms/processing/transfer/recurrenttransfermechanism.py,f
+psyneulink/library/components/projections,d
+psyneulink/library/components/projections/__init__.py,f
+psyneulink/library/components/projections/pathway,d
+psyneulink/library/components/projections/pathway/__init__.py,f
+psyneulink/library/components/projections/pathway/autoassociativeprojection.py,f
+psyneulink/library/components/projections/pathway/maskedmappingprojection.py,f
+psyneulink/library/compositions,d
+psyneulink/library/compositions/__init__.py,f
+psyneulink/library/compositions/autodiffcomposition.py,f
+psyneulink/library/compositions/compiledloss.py,f
+psyneulink/library/compositions/compiledoptimizer.py,f
+psyneulink/library/compositions/compositionrunner.py,f
+psyneulink/library/compositions/emcomposition,d
+psyneulink/library/compositions/emcomposition/__init__.py,f
+psyneulink/library/compositions/emcomposition/emcomposition.py,f
+psyneulink/library/compositions/emcomposition/pytorchEMwrappers.py,f
+psyneulink/library/compositions/grucomposition,d
+psyneulink/library/compositions/grucomposition/__init__.py,f
+psyneulink/library/compositions/grucomposition/grucomposition.py,f
+psyneulink/library/compositions/grucomposition/pytorchGRUwrappers.py,f
+psyneulink/library/compositions/gymforagercfa.py,f
+psyneulink/library/compositions/pytorchllvmhelper.py,f
+psyneulink/library/compositions/pytorchshowgraph.py,f
+psyneulink/library/compositions/pytorchwrappers.py,f
+psyneulink/library/compositions/regressioncfa.py,f
+psyneulink/library/models,d
+psyneulink/library/models/Botvinick_conflict_monitoring_model.py,f
+psyneulink/library/models/Cohen_Huston1994.py,f
+psyneulink/library/models/Cohen_Huston1994_horse_race.py,f
+psyneulink/library/models/GilzenratModel.py,f
+psyneulink/library/models/Kalanthroff_PCTC_2018.py,f
+psyneulink/library/models/MontagueDayanSejnowski96.py,f
+psyneulink/library/models/Nieuwenhuis2005Model.py,f
+psyneulink/library/models/__init__.py,f
+psyneulink/library/models/results,d
+psyneulink/library/models/results/Cohen_Huston1994-Bidirectional_Stroop-reduced.json,f
+psyneulink/library/models/results/Cohen_Huston1994-Bidirectional_Stroop.json,f
+psyneulink/library/models/results/Cohen_Huston1994_horse_race-Bidirectional_Stroop-reduced.json,f
+psyneulink/library/models/results/Cohen_Huston1994_horse_race-Bidirectional_Stroop.json,f
+psyneulink/library/models/results/GilzenratModel-task.json,f
+psyneulink/library/models/results/Kalanthroff_PCTC_2018-PCTC-reduced.json,f
+psyneulink/library/models/results/Kalanthroff_PCTC_2018-PCTC.json,f
+psyneulink/library/models/results/MontagueDayanSejnowski96-comp_5a.json,f
+psyneulink/library/models/results/MontagueDayanSejnowski96-comp_5b.json,f
+psyneulink/library/models/results/MontagueDayanSejnowski96-comp_5c.json,f
+psyneulink/library/models/results/Nieuwenhuis2005Model-task.json,f
+requirements.txt,f
+setup.cfg,f
+setup.py,f
+test_results,d
+test_results/sender=proj_sender- pytests.html,f
+tests,d
+tests/api,d
+tests/api/test_api.py,f
+tests/components,d
+tests/components/test_component.py,f
+tests/components/test_general.py,f
+tests/composition,d
+tests/composition/autodiff_composition_matrix_wts.pnl,f
+tests/composition/pec,d
+tests/composition/pec/test_parameterestimationcomposition.py,f
+tests/composition/pec/test_stab_flex_pec_fit.py,f
+tests/composition/test_autodiffcomposition.py,f
+tests/composition/test_composition.py,f
+tests/composition/test_control.py,f
+tests/composition/test_emcomposition.py,f
+tests/composition/test_gating.py,f
+tests/composition/test_graph.py,f
+tests/composition/test_grucomposition.py,f
+tests/composition/test_interfaces.py,f
+tests/composition/test_learning.py,f
+tests/composition/test_models.py,f
+tests/composition/test_report.py,f
+tests/composition/test_runtime_params.py,f
+tests/composition/test_show_graph.py,f
+tests/control,d
+tests/control/test_gilzenrat.py,f
+tests/documentation,d
+tests/documentation/test_module_docs.py,f
+tests/functions,d
+tests/functions/test_accumulator_integrator.py,f
+tests/functions/test_buffer.py,f
+tests/functions/test_combination.py,f
+tests/functions/test_distance.py,f
+tests/functions/test_distribution.py,f
+tests/functions/test_fhn_integrator.py,f
+tests/functions/test_functions.py,f
+tests/functions/test_identity.py,f
+tests/functions/test_integrator.py,f
+tests/functions/test_memory.py,f
+tests/functions/test_optimization.py,f
+tests/functions/test_selection.py,f
+tests/functions/test_stability.py,f
+tests/functions/test_transfer.py,f
+tests/functions/test_user_defined_func.py,f
+tests/json,d
+tests/json/model_backprop.json,f
+tests/json/model_basic.json,f
+tests/json/model_basic_non_identity.json,f
+tests/json/model_integrators.json,f
+tests/json/model_nested_comp_with_scheduler.json,f
+tests/json/model_udfs.json,f
+tests/json/model_varied_matrix_sizes.json,f
+tests/json/model_with_control.json,f
+tests/json/model_with_two_conjoint_comps.json,f
+tests/json/model_with_two_disjoint_comps.json,f
+tests/json/stroop_conflict_monitoring.json,f
+tests/llvm,d
+tests/llvm/test_builtins_intrinsics.py,f
+tests/llvm/test_builtins_matrix.py,f
+tests/llvm/test_builtins_mt_random.py,f
+tests/llvm/test_builtins_philox_random.py,f
+tests/llvm/test_builtins_vector.py,f
+tests/llvm/test_compile.py,f
+tests/llvm/test_custom_func.py,f
+tests/llvm/test_debug_composition.py,f
+tests/llvm/test_helpers.py,f
+tests/llvm/test_llvm_lite.py,f
+tests/log,d
+tests/log/test_log.py,f
+tests/log/test_rpc.py,f
+tests/mdf,d
+tests/mdf/model_backprop.py,f
+tests/mdf/model_basic.py,f
+tests/mdf/model_basic_non_identity.py,f
+tests/mdf/model_integrators.py,f
+tests/mdf/model_nested_comp_with_scheduler.py,f
+tests/mdf/model_udfs.py,f
+tests/mdf/model_varied_matrix_sizes.py,f
+tests/mdf/model_with_control.py,f
+tests/mdf/model_with_two_conjoint_comps.py,f
+tests/mdf/model_with_two_disjoint_comps.py,f
+tests/mdf/stroop_conflict_monitoring.py,f
+tests/mdf/test_mdf.py,f
+tests/mechanisms,d
+tests/mechanisms/matlab_ddm_code_ground_truth.csv,f
+tests/mechanisms/matlab_ddm_code_ground_truth_non_degenerate.csv,f
+tests/mechanisms/test_contrastive_hebbian_mechanism.py,f
+tests/mechanisms/test_control_mechanism.py,f
+tests/mechanisms/test_ddm_mechanism.py,f
+tests/mechanisms/test_drift_diffusion_analytical.py,f
+tests/mechanisms/test_episodic_memory.py,f
+tests/mechanisms/test_gating_mechanism.py,f
+tests/mechanisms/test_input_output_labels.py,f
+tests/mechanisms/test_input_port_spec.py,f
+tests/mechanisms/test_integrator_mechanism.py,f
+tests/mechanisms/test_kwta.py,f
+tests/mechanisms/test_lca.py,f
+tests/mechanisms/test_leabra_mechanism.py,f
+tests/mechanisms/test_mechanisms.py,f
+tests/mechanisms/test_modulatory_mechanism.py,f
+tests/mechanisms/test_objective_mechanism.py,f
+tests/mechanisms/test_processing_mechanism.py,f
+tests/mechanisms/test_recurrent_transfer_mechanism.py,f
+tests/mechanisms/test_timer_mechanism.py,f
+tests/mechanisms/test_transfer_mechanism.py,f
+tests/misc,d
+tests/misc/test_leak.py,f
+tests/misc/test_notebooks.py,f
+tests/misc/test_parameters.py,f
+tests/misc/test_threads.py,f
+tests/misc/test_user_seed.py,f
+tests/misc/test_utilities.py,f
+tests/models,d
+tests/models/test_bi_percepts.py,f
+tests/models/test_botvinick.py,f
+tests/models/test_documentation_models.py,f
+tests/models/test_greedy_agent.py,f
+tests/naming,d
+tests/naming/test_naming.py,f
+tests/ports,d
+tests/ports/test_input_ports.py,f
+tests/ports/test_modulatory_signals.py,f
+tests/ports/test_output_ports.py,f
+tests/ports/test_parameter_ports.py,f
+tests/projections,d
+tests/projections/test_projection.py,f
+tests/projections/test_projection_specifications.py,f
+tests/scheduling,d
+tests/scheduling/conftest.py,f
+tests/scheduling/test_condition.py,f
+tests/scheduling/test_scheduler.py,f
+tests/scheduling/test_system_newsched.py,f
+tests/scheduling/test_time.py,f
+tutorial,d
+tutorial/PsyNeuLink Tutorial.ipynb,f
+tutorial_requirements.txt,f
+versioneer.py,f

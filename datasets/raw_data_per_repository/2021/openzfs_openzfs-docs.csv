@@ -1,0 +1,166 @@
+.github,d
+.github/workflows,d
+.github/workflows/publish.yml,f
+.github/workflows/pull_request.yml,f
+Makefile,f
+README.rst,f
+docs,d
+docs/.gitignore,f
+docs/.nojekyll,f
+docs/404.rst,f
+docs/Basic Concepts,d
+docs/Basic Concepts/Checksums.rst,f
+docs/Basic Concepts/Feature Flags.rst,f
+docs/Basic Concepts/Troubleshooting.rst,f
+docs/Basic Concepts/dRAID Howto.rst,f
+docs/Basic Concepts/index.rst,f
+docs/Developer Resources,d
+docs/Developer Resources/Buildbot Options.rst,f
+docs/Developer Resources/Building ZFS.rst,f
+docs/Developer Resources/Custom Packages.rst,f
+docs/Developer Resources/Git and GitHub for beginners.rst,f
+docs/Developer Resources/OpenZFS Exceptions.rst,f
+docs/Developer Resources/OpenZFS Patches.rst,f
+docs/Developer Resources/index.rst,f
+docs/Getting Started,d
+docs/Getting Started/Arch Linux,d
+docs/Getting Started/Arch Linux/0-archzfs-repo.rst,f
+docs/Getting Started/Arch Linux/1-zfs-linux.rst,f
+docs/Getting Started/Arch Linux/2-zfs-dkms.rst,f
+docs/Getting Started/Arch Linux/3-live.rst,f
+docs/Getting Started/Arch Linux/Arch Linux Root on ZFS.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS,d
+docs/Getting Started/Arch Linux/Root on ZFS/0-overview.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS/1-preparation.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS/2-system-installation.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS/3-system-configuration.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS/4-optional-configuration.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS/5-bootloader.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS/6-recovery.rst,f
+docs/Getting Started/Arch Linux/Root on ZFS/snippets,d
+docs/Getting Started/Arch Linux/Root on ZFS/snippets/43_archiso.txt,f
+docs/Getting Started/Arch Linux/Root on ZFS/snippets/zfs-import-bpool-mapper.service.txt,f
+docs/Getting Started/Arch Linux/archzfs-repo,d
+docs/Getting Started/Arch Linux/archzfs-repo/key-id,f
+docs/Getting Started/Arch Linux/archzfs-repo/mirrorlist-archzfs,f
+docs/Getting Started/Arch Linux/index.rst,f
+docs/Getting Started/Debian,d
+docs/Getting Started/Debian/Debian Bullseye Root on ZFS.rst,f
+docs/Getting Started/Debian/Debian Buster Root on ZFS.rst,f
+docs/Getting Started/Debian/Debian GNU Linux initrd documentation.rst,f
+docs/Getting Started/Debian/Debian Stretch Root on ZFS.rst,f
+docs/Getting Started/Debian/index.rst,f
+docs/Getting Started/Fedora.rst,f
+docs/Getting Started/Fedora,d
+docs/Getting Started/Fedora/Fedora Root on ZFS.rst,f
+docs/Getting Started/Fedora/Root on ZFS,d
+docs/Getting Started/Fedora/Root on ZFS/0-overview.rst,f
+docs/Getting Started/Fedora/Root on ZFS/1-preparation.rst,f
+docs/Getting Started/Fedora/Root on ZFS/2-system-installation.rst,f
+docs/Getting Started/Fedora/Root on ZFS/3-system-configuration.rst,f
+docs/Getting Started/Fedora/Root on ZFS/5-bootloader.rst,f
+docs/Getting Started/Fedora/Root on ZFS/6-recovery.rst,f
+docs/Getting Started/Fedora/index.rst,f
+docs/Getting Started/FreeBSD.rst,f
+docs/Getting Started/NixOS,d
+docs/Getting Started/NixOS/Root on ZFS.rst,f
+docs/Getting Started/NixOS/Root on ZFS,d
+docs/Getting Started/NixOS/Root on ZFS/0-overview.rst,f
+docs/Getting Started/NixOS/Root on ZFS/1-preparation.rst,f
+docs/Getting Started/NixOS/Root on ZFS/2-system-configuration.rst,f
+docs/Getting Started/NixOS/Root on ZFS/3-optional-configuration.rst,f
+docs/Getting Started/NixOS/Root on ZFS/4-system-installation.rst,f
+docs/Getting Started/NixOS/Root on ZFS/6-recovery.rst,f
+docs/Getting Started/NixOS/index.rst,f
+docs/Getting Started/RHEL and CentOS.rst,f
+docs/Getting Started/RHEL-based distro,d
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS.rst,f
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS,d
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS/0-overview.rst,f
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS/1-preparation.rst,f
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS/2-system-installation.rst,f
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS/3-system-configuration.rst,f
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS/5-bootloader.rst,f
+docs/Getting Started/RHEL-based distro/RHEL 8-based distro Root on ZFS/6-recovery.rst,f
+docs/Getting Started/RHEL-based distro/index.rst,f
+docs/Getting Started/Ubuntu,d
+docs/Getting Started/Ubuntu/Ubuntu 16.04 Root on ZFS.rst,f
+docs/Getting Started/Ubuntu/Ubuntu 18.04 Root on ZFS.rst,f
+docs/Getting Started/Ubuntu/Ubuntu 20.04 Root on ZFS for Raspberry Pi.rst,f
+docs/Getting Started/Ubuntu/Ubuntu 20.04 Root on ZFS.rst,f
+docs/Getting Started/Ubuntu/index.rst,f
+docs/Getting Started/index.rst,f
+docs/Getting Started/openSUSE,d
+docs/Getting Started/openSUSE/index.rst,f
+docs/Getting Started/openSUSE/openSUSE Leap Root on ZFS.rst,f
+docs/Getting Started/openSUSE/openSUSE Tumbleweed Root on ZFS.rst,f
+docs/License.rst,f
+docs/Makefile,f
+docs/Performance and Tuning,d
+docs/Performance and Tuning/Async Write.rst,f
+docs/Performance and Tuning/Hardware.rst,f
+docs/Performance and Tuning/Module Parameters.rst,f
+docs/Performance and Tuning/Workload Tuning.rst,f
+docs/Performance and Tuning/ZFS Transaction Delay.rst,f
+docs/Performance and Tuning/ZIO Scheduler.rst,f
+docs/Performance and Tuning/index.rst,f
+docs/Project and Community,d
+docs/Project and Community/Admin Documentation.rst,f
+docs/Project and Community/FAQ hole birth.rst,f
+docs/Project and Community/FAQ.rst,f
+docs/Project and Community/Mailing Lists.rst,f
+docs/Project and Community/Signing Keys.rst,f
+docs/Project and Community/index.rst,f
+docs/_TableOfContents.rst,f
+docs/_static,d
+docs/_static/css,d
+docs/_static/css/mandoc.css,f
+docs/_static/css/theme_overrides.css,f
+docs/_static/img,d
+docs/_static/img/draid-resilver-hours.png,f
+docs/_static/img/favicon.ico,f
+docs/_static/img/logo,d
+docs/_static/img/logo/320px-Open-ZFS-Secondary-Logo-Colour-halfsize.png,f
+docs/_static/img/logo/480px-Open-ZFS-Secondary-Logo-Colour-halfsize.png,f
+docs/_static/img/logo/800px-Open-ZFS-Secondary-Logo-Colour-halfsize.png,f
+docs/_static/img/logo/logo_main.png,f
+docs/_static/img/logo/zof-logo.png,f
+docs/_static/img/raidz_draid.png,f
+docs/conf.py,f
+docs/index.rst,f
+docs/msg,d
+docs/msg/ZFS-8000-14,d
+docs/msg/ZFS-8000-14/index.rst,f
+docs/msg/ZFS-8000-2Q,d
+docs/msg/ZFS-8000-2Q/index.rst,f
+docs/msg/ZFS-8000-3C,d
+docs/msg/ZFS-8000-3C/index.rst,f
+docs/msg/ZFS-8000-4J,d
+docs/msg/ZFS-8000-4J/index.rst,f
+docs/msg/ZFS-8000-5E,d
+docs/msg/ZFS-8000-5E/index.rst,f
+docs/msg/ZFS-8000-6X,d
+docs/msg/ZFS-8000-6X/index.rst,f
+docs/msg/ZFS-8000-72,d
+docs/msg/ZFS-8000-72/index.rst,f
+docs/msg/ZFS-8000-8A,d
+docs/msg/ZFS-8000-8A/index.rst,f
+docs/msg/ZFS-8000-9P,d
+docs/msg/ZFS-8000-9P/index.rst,f
+docs/msg/ZFS-8000-A5,d
+docs/msg/ZFS-8000-A5/index.rst,f
+docs/msg/ZFS-8000-ER,d
+docs/msg/ZFS-8000-ER/index.rst,f
+docs/msg/ZFS-8000-EY,d
+docs/msg/ZFS-8000-EY/index.rst,f
+docs/msg/ZFS-8000-HC,d
+docs/msg/ZFS-8000-HC/index.rst,f
+docs/msg/ZFS-8000-JQ,d
+docs/msg/ZFS-8000-JQ/index.rst,f
+docs/msg/ZFS-8000-K4,d
+docs/msg/ZFS-8000-K4/index.rst,f
+docs/msg/index.rst,f
+docs/requirements.txt,f
+scripts,d
+scripts/compatibility_matrix.py,f
+scripts/man_pages.py,f

@@ -1,0 +1,168 @@
+.editorconfig,f
+.github,d
+.github/release.yml,f
+.github/workflows,d
+.github/workflows/main.yml,f
+.github/workflows/pull_request.yml,f
+.github/workflows/pull_request_label.yml,f
+.gitignore,f
+.licenseignore,f
+.spi.yml,f
+.swift-format,f
+Benchmarks,d
+Benchmarks/Benchmarks,d
+Benchmarks/Benchmarks/NIOSSHBenchmarks,d
+Benchmarks/Benchmarks/NIOSSHBenchmarks/Benchmarks.swift,f
+Benchmarks/Benchmarks/NIOSSHBenchmarks/ManySmallCommandsPerConnection.swift,f
+Benchmarks/Benchmarks/NIOSSHBenchmarks/OneCommandPerConnection.swift,f
+Benchmarks/Benchmarks/NIOSSHBenchmarks/Shared.swift,f
+Benchmarks/Benchmarks/NIOSSHBenchmarks/StreamingLargeMessageInSmallChunks.swift,f
+Benchmarks/Package.swift,f
+Benchmarks/Thresholds,d
+Benchmarks/Thresholds/6.1,d
+Benchmarks/Thresholds/6.1/NIOSSHBenchmarks.ManySmallCommandsPerConnection.p90.json,f
+Benchmarks/Thresholds/6.1/NIOSSHBenchmarks.OneCommandPerConnection.p90.json,f
+Benchmarks/Thresholds/6.1/NIOSSHBenchmarks.StreamingLargeMessageInSmallChunks.p90.json,f
+Benchmarks/Thresholds/6.2,d
+Benchmarks/Thresholds/6.2/NIOSSHBenchmarks.ManySmallCommandsPerConnection.p90.json,f
+Benchmarks/Thresholds/6.2/NIOSSHBenchmarks.OneCommandPerConnection.p90.json,f
+Benchmarks/Thresholds/6.2/NIOSSHBenchmarks.StreamingLargeMessageInSmallChunks.p90.json,f
+Benchmarks/Thresholds/6.3,d
+Benchmarks/Thresholds/6.3/NIOSSHBenchmarks.ManySmallCommandsPerConnection.p90.json,f
+Benchmarks/Thresholds/6.3/NIOSSHBenchmarks.OneCommandPerConnection.p90.json,f
+Benchmarks/Thresholds/6.3/NIOSSHBenchmarks.StreamingLargeMessageInSmallChunks.p90.json,f
+Benchmarks/Thresholds/nightly-main,d
+Benchmarks/Thresholds/nightly-main/NIOSSHBenchmarks.ManySmallCommandsPerConnection.p90.json,f
+Benchmarks/Thresholds/nightly-main/NIOSSHBenchmarks.OneCommandPerConnection.p90.json,f
+Benchmarks/Thresholds/nightly-main/NIOSSHBenchmarks.StreamingLargeMessageInSmallChunks.p90.json,f
+Benchmarks/Thresholds/nightly-next,d
+Benchmarks/Thresholds/nightly-next/NIOSSHBenchmarks.ManySmallCommandsPerConnection.p90.json,f
+Benchmarks/Thresholds/nightly-next/NIOSSHBenchmarks.OneCommandPerConnection.p90.json,f
+Benchmarks/Thresholds/nightly-next/NIOSSHBenchmarks.StreamingLargeMessageInSmallChunks.p90.json,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+LICENSE.txt,f
+Package.swift,f
+README.md,f
+SECURITY.md,f
+Sources,d
+Sources/NIOSSH,d
+Sources/NIOSSH/ByteBuffer+SSH.swift,f
+Sources/NIOSSH/CSPRNG,d
+Sources/NIOSSH/CSPRNG/CSPRNG.swift,f
+Sources/NIOSSH/Child Channels,d
+Sources/NIOSSH/Child Channels/ChildChannelOptions.swift,f
+Sources/NIOSSH/Child Channels/ChildChannelStateMachine.swift,f
+Sources/NIOSSH/Child Channels/ChildChannelUserEvents.swift,f
+Sources/NIOSSH/Child Channels/ChildChannelWindowManager.swift,f
+Sources/NIOSSH/Child Channels/ChildChannelWritabilityManager.swift,f
+Sources/NIOSSH/Child Channels/OutboundFlowController.swift,f
+Sources/NIOSSH/Child Channels/SSHChannelData.swift,f
+Sources/NIOSSH/Child Channels/SSHChannelIdentifier.swift,f
+Sources/NIOSSH/Child Channels/SSHChannelMultiplexer.swift,f
+Sources/NIOSSH/Child Channels/SSHChannelType.swift,f
+Sources/NIOSSH/Child Channels/SSHChildChannel.swift,f
+Sources/NIOSSH/Connection State Machine,d
+Sources/NIOSSH/Connection State Machine/Operations,d
+Sources/NIOSSH/Connection State Machine/Operations/AcceptsChannelMessages.swift,f
+Sources/NIOSSH/Connection State Machine/Operations/AcceptsKeyExchangeMessages.swift,f
+Sources/NIOSSH/Connection State Machine/Operations/AcceptsUserAuthMessages.swift,f
+Sources/NIOSSH/Connection State Machine/Operations/AcceptsVersionMessages.swift,f
+Sources/NIOSSH/Connection State Machine/Operations/SendsChannelMessages.swift,f
+Sources/NIOSSH/Connection State Machine/Operations/SendsKeyExchangeMessages.swift,f
+Sources/NIOSSH/Connection State Machine/Operations/SendsUserAuthMessages.swift,f
+Sources/NIOSSH/Connection State Machine/SSHConnectionStateMachine.swift,f
+Sources/NIOSSH/Connection State Machine/States,d
+Sources/NIOSSH/Connection State Machine/States/ActiveState.swift,f
+Sources/NIOSSH/Connection State Machine/States/IdleState.swift,f
+Sources/NIOSSH/Connection State Machine/States/KeyExchangeState.swift,f
+Sources/NIOSSH/Connection State Machine/States/ReceivedKexInitWhenActiveState.swift,f
+Sources/NIOSSH/Connection State Machine/States/ReceivedNewKeysState.swift,f
+Sources/NIOSSH/Connection State Machine/States/RekeyingReceivedNewKeysState.swift,f
+Sources/NIOSSH/Connection State Machine/States/RekeyingSentNewKeysState.swift,f
+Sources/NIOSSH/Connection State Machine/States/RekeyingState.swift,f
+Sources/NIOSSH/Connection State Machine/States/SentKexInitWhenActiveState.swift,f
+Sources/NIOSSH/Connection State Machine/States/SentNewKeysState.swift,f
+Sources/NIOSSH/Connection State Machine/States/SentVersionState.swift,f
+Sources/NIOSSH/Connection State Machine/States/UserAuthenticationState.swift,f
+Sources/NIOSSH/Constants.swift,f
+Sources/NIOSSH/Docs.docc,d
+Sources/NIOSSH/Docs.docc/index.md,f
+Sources/NIOSSH/GlobalRequestDelegate.swift,f
+Sources/NIOSSH/Key Exchange,d
+Sources/NIOSSH/Key Exchange/ECDHCompatibleKey.swift,f
+Sources/NIOSSH/Key Exchange/EllipticCurveKeyExchange.swift,f
+Sources/NIOSSH/Key Exchange/SSHKeyExchangeResult.swift,f
+Sources/NIOSSH/Key Exchange/SSHKeyExchangeStateMachine.swift,f
+Sources/NIOSSH/Keys And Signatures,d
+Sources/NIOSSH/Keys And Signatures/ClientServerAuthenticationDelegate.swift,f
+Sources/NIOSSH/Keys And Signatures/NIOSSHCertifiedPublicKey.swift,f
+Sources/NIOSSH/Keys And Signatures/NIOSSHPrivateKey.swift,f
+Sources/NIOSSH/Keys And Signatures/NIOSSHPublicKey.swift,f
+Sources/NIOSSH/Keys And Signatures/NIOSSHSignature.swift,f
+Sources/NIOSSH/NIOSSHError.swift,f
+Sources/NIOSSH/NIOSSHHandler.swift,f
+Sources/NIOSSH/Role.swift,f
+Sources/NIOSSH/SSHClientConfiguration.swift,f
+Sources/NIOSSH/SSHEncryptablePacketPayload.swift,f
+Sources/NIOSSH/SSHMessages.swift,f
+Sources/NIOSSH/SSHPacketParser.swift,f
+Sources/NIOSSH/SSHPacketSerializer.swift,f
+Sources/NIOSSH/SSHServerConfiguration.swift,f
+Sources/NIOSSH/SSHTerminalModes.swift,f
+Sources/NIOSSH/TransportProtection,d
+Sources/NIOSSH/TransportProtection/AESGCM.swift,f
+Sources/NIOSSH/TransportProtection/SSHTransportProtection.swift,f
+Sources/NIOSSH/User Authentication,d
+Sources/NIOSSH/User Authentication/ClientUserAuthenticationDelegate.swift,f
+Sources/NIOSSH/User Authentication/DenyAllServerAuthDelegate.swift,f
+Sources/NIOSSH/User Authentication/ServerUserAuthenticationDelegate.swift,f
+Sources/NIOSSH/User Authentication/SimplePasswordDelegate.swift,f
+Sources/NIOSSH/User Authentication/UserAuthDelegate.swift,f
+Sources/NIOSSH/User Authentication/UserAuthSignablePayload.swift,f
+Sources/NIOSSH/User Authentication/UserAuthenticationMethod.swift,f
+Sources/NIOSSH/User Authentication/UserAuthenticationStateMachine.swift,f
+Sources/NIOSSH/_NIOSSHSendableMetatype.swift,f
+Sources/NIOSSHClient,d
+Sources/NIOSSHClient/ExecHandler.swift,f
+Sources/NIOSSHClient/GlueHandler.swift,f
+Sources/NIOSSHClient/InteractivePasswordPromptDelegate.swift,f
+Sources/NIOSSHClient/PortForwardingServer.swift,f
+Sources/NIOSSHClient/SimpleCLIParser.swift,f
+Sources/NIOSSHClient/main.swift,f
+Sources/NIOSSHPerformanceTester,d
+Sources/NIOSSHPerformanceTester/Benchmark.swift,f
+Sources/NIOSSHPerformanceTester/BenchmarkHandshake.swift,f
+Sources/NIOSSHPerformanceTester/BenchmarkLinearThroughput.swift,f
+Sources/NIOSSHPerformanceTester/main.swift,f
+Sources/NIOSSHPerformanceTester/shared.swift,f
+Sources/NIOSSHServer,d
+Sources/NIOSSHServer/DataToBufferCodec.swift,f
+Sources/NIOSSHServer/ExecHandler.swift,f
+Sources/NIOSSHServer/GlueHandler.swift,f
+Sources/NIOSSHServer/RemotePortForwarding.swift,f
+Sources/NIOSSHServer/main.swift,f
+Tests,d
+Tests/NIOSSHTests,d
+Tests/NIOSSHTests/AESGCMTests.swift,f
+Tests/NIOSSHTests/ByteBuffer+SSHTests.swift,f
+Tests/NIOSSHTests/CertifiedKeyTests.swift,f
+Tests/NIOSSHTests/ChildChannelMultiplexerTests.swift,f
+Tests/NIOSSHTests/ECKeyExchangeTests.swift,f
+Tests/NIOSSHTests/EndToEndTests.swift,f
+Tests/NIOSSHTests/FuzzResultTests.swift,f
+Tests/NIOSSHTests/HostKeyTests.swift,f
+Tests/NIOSSHTests/SSHConnectionStateMachineTests.swift,f
+Tests/NIOSSHTests/SSHEncryptedTrafficTests.swift,f
+Tests/NIOSSHTests/SSHHandlerTests.swift,f
+Tests/NIOSSHTests/SSHKeyExchangeStateMachineTests.swift,f
+Tests/NIOSSHTests/SSHMessagesTests.swift,f
+Tests/NIOSSHTests/SSHPackerSerializerTests.swift,f
+Tests/NIOSSHTests/SSHPacketParserTests.swift,f
+Tests/NIOSSHTests/UserAuthenticationStateMachineTests.swift,f
+Tests/NIOSSHTests/Utilities.swift,f
+Tests/NIOSSHTests/UtilitiesTests.swift,f
+dev,d
+dev/alloc-limits-from-test-output,f
+dev/git.commit.template,f
+dev/update-alloc-limits-to-last-completed-ci-build,f

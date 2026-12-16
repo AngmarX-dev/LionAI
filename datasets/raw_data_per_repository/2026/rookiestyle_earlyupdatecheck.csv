@@ -1,0 +1,53 @@
+.github,d
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/ISSUE_TEMPLATE/translation.md,f
+.gitignore,f
+EarlyUpdateCheck.sln,f
+ExternalPluginUpdates,d
+ExternalPluginUpdates/ExternalPluginUpdates.xml,f
+ExternalPluginUpdates/ExternalPluginUpdatesUser.xml,f
+LICENSE,f
+Translations,d
+Translations/EarlyUpdateCheck.de.language.xml,f
+Translations/EarlyUpdateCheck.fr.language.xml,f
+Translations/EarlyUpdateCheck.it.language.xml,f
+Translations/EarlyUpdateCheck.ja.language.xml,f
+Translations/EarlyUpdateCheck.pt.language.xml,f
+Translations/EarlyUpdateCheck.ru.language.xml,f
+Translations/EarlyUpdateCheck.template.language.xml,f
+Translations/EarlyUpdateCheck.zh.language.xml,f
+externalplugininfocopy.cmd,f
+images,d
+images/EarlyUpdateCheck KeePass Update.png,f
+images/EarlyUpdateCheck One Click Update 1.png,f
+images/EarlyUpdateCheck One Click Update 2.png,f
+images/EarlyUpdateCheck One Click Update UAC.png,f
+images/EarlyUpdateCheck checking.png,f
+images/EarlyUpdateCheck options.png,f
+plgxcreate.cmd,f
+plgxexclude.txt,f
+readme.md,f
+src,d
+src/CheckedGroupBox.cs,f
+src/EarlyUpdateCheck.cs,f
+src/EarlyUpdateCheck.csproj,f
+src/Options.Designer.cs,f
+src/Options.cs,f
+src/PluginUpdateInfo.cs,f
+src/Properties,d
+src/Properties/AssemblyInfo.cs,f
+src/TranslationUpdateForm.Designer.cs,f
+src/TranslationUpdateForm.cs,f
+src/Utilities,d
+src/Utilities/Debug.cs,f
+src/Utilities/EUC_EventHelper.cs,f
+src/Utilities/PluginTranslation.cs,f
+src/Utilities/Tools_Controls.cs,f
+src/Utilities/Tools_Main.cs,f
+src/Utilities/Tools_Options.cs,f
+src/Utilities/Util.cs,f
+translationcopy.cmd,f
+version.info,f

@@ -1,0 +1,17 @@
+.gitignore,f
+AUTHORS.rst,f
+LICENSE,f
+MANIFEST.in,f
+README,f
+README.rst,f
+VERSION,f
+currency_converter,d
+currency_converter/__init__.py,f
+currency_converter/currency_converter.py,f
+currency_converter/eurofxref-hist.zip,f
+currency_converter/test_single_day.csv,f
+pytest.ini,f
+setup.py,f
+test_main.py,f
+tox.ini,f
+update_data.sh,f

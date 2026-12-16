@@ -1,0 +1,67 @@
+.example.env,f
+.github,d
+.github/workflows,d
+.github/workflows/build.yaml,f
+.gitignore,f
+LICENSE,f
+Paper,d
+Paper/README.md,f
+Paper/TaskGen Paper.pdf,f
+Paper/math_dataset,d
+Paper/math_dataset/math.ipynb,f
+Paper/math_dataset/math_agent.png,f
+Paper/math_dataset/readme.md,f
+Paper/math_dataset/selected_problems_level_5.json,f
+Paper/maze_navigator,d
+Paper/maze_navigator/Maze Navigator.ipynb,f
+Paper/naturalquestions_rag,d
+Paper/naturalquestions_rag/predictions_interactive.json,f
+Paper/naturalquestions_rag/predictions_non_interactive.json,f
+Paper/naturalquestions_rag/rag.ipynb,f
+Paper/naturalquestions_rag/readme.md,f
+Paper/naturalquestions_rag/taskgen_interactive-benchmark.png,f
+Paper/textworld,d
+Paper/textworld/textworld_conversation.ipynb,f
+Paper/web_browsing_agent,d
+Paper/web_browsing_agent/README.md,f
+Paper/web_browsing_agent/conversational_web_browsing_agent.py,f
+Paper/web_browsing_agent/conversational_web_browsing_agent_results.py,f
+Paper/web_browsing_agent/requirements.txt,f
+README.md,f
+Tutorial 0 - StrictJSON.ipynb,f
+Tutorial 1 - Agent.ipynb,f
+Tutorial 2 - Shared Variables and Global Context.ipynb,f
+Tutorial 3 - Memory.ipynb,f
+Tutorial 4 - Hierarchical Agents.ipynb,f
+Tutorial 5 - CodeGen and External Function Interfacing.ipynb,f
+Tutorial 6 - Conversation Class.ipynb,f
+build.sh,f
+changelog.txt,f
+contrib,d
+contrib/README.md,f
+contrib/community,d
+contrib/community/HelpfulAssistant,d
+contrib/community/HelpfulAssistant/main.py,f
+contrib/community/MathExpert,d
+contrib/community/MathExpert/main.py,f
+myagent.pkl,f
+pyproject.toml,f
+react.pdf,f
+requirements.txt,f
+resources,d
+resources/README.md,f
+resources/TaskGen.pdf,f
+resources/TaskGen_Overview.png,f
+resources/TaskGen_Paper_Overview.pdf,f
+resources/TaskGen_Part_2.pdf,f
+setup.py,f
+taskgen,d
+taskgen/__init__.py,f
+taskgen/agent.py,f
+taskgen/base.py,f
+taskgen/base_async.py,f
+taskgen/function.py,f
+taskgen/memory.py,f
+taskgen/ranker.py,f
+taskgen/utils.py,f
+taskgen/wrapper.py,f

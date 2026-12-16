@@ -1,0 +1,3607 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/CPP Emscripten.yml,f
+.github/workflows/CPP SFML.yml,f
+.github/workflows/CPP STUB.yml,f
+.gitignore,f
+.vscode,d
+.vscode/settings.json,f
+LICENSE.txt,f
+README.md,f
+absmapalgorithms,d
+absmapalgorithms/AbsMapPatrolUnit.cpp,f
+absmapalgorithms/AbsMapPatrolUnit.h,f
+absmapalgorithms/AbsMapUnit.cpp,f
+absmapalgorithms/AbsMapUnit.h,f
+absmapalgorithms/AbsMapUnitGroup.cpp,f
+absmapalgorithms/AbsMapUnitGroup.h,f
+abstraction,d
+abstraction/AbstractionSearchEnvironment.cpp,f
+abstraction/AbstractionSearchEnvironment.h,f
+abstraction/ClusterAbstraction.cpp,f
+abstraction/ClusterAbstraction.h,f
+abstraction/GraphAbstraction.cpp,f
+abstraction/GraphAbstraction.h,f
+abstraction/LoadedBBAbstraction.cpp,f
+abstraction/LoadedBBAbstraction.h,f
+abstraction/LoadedCliqueAbstraction.cpp,f
+abstraction/LoadedCliqueAbstraction.h,f
+abstraction/MapAbstraction.cpp,f
+abstraction/MapAbstraction.h,f
+abstraction/MapCliqueAbstraction.cpp,f
+abstraction/MapCliqueAbstraction.h,f
+abstraction/MapFlatAbstraction.cpp,f
+abstraction/MapFlatAbstraction.h,f
+abstraction/MapLineAbstraction.cpp,f
+abstraction/MapLineAbstraction.h,f
+abstraction/MapProvider.cpp,f
+abstraction/MapProvider.h,f
+abstraction/MapSectorAbstraction.cpp,f
+abstraction/MapSectorAbstraction.h,f
+abstraction/NodeLimitAbstraction.cpp,f
+abstraction/NodeLimitAbstraction.h,f
+abstraction/RadiusAbstraction.cpp,f
+abstraction/RadiusAbstraction.h,f
+abstraction/Width.cpp,f
+abstraction/Width.h,f
+abstractionalgorithms,d
+abstractionalgorithms/AStar.cpp,f
+abstractionalgorithms/AStar.h,f
+abstractionalgorithms/AStar2.cpp,f
+abstractionalgorithms/AStar2.h,f
+abstractionalgorithms/AStar3.cpp,f
+abstractionalgorithms/AStar3.h,f
+abstractionalgorithms/CFOptimalRefinement.cpp,f
+abstractionalgorithms/CFOptimalRefinement.h,f
+abstractionalgorithms/CRAStar.cpp,f
+abstractionalgorithms/CRAStar.h,f
+abstractionalgorithms/CorridorAStar.cpp,f
+abstractionalgorithms/CorridorAStar.h,f
+abstractionalgorithms/FringeSearch.cpp,f
+abstractionalgorithms/FringeSearch.h,f
+abstractionalgorithms/HPAStar.cpp,f
+abstractionalgorithms/HPAStar.h,f
+abstractionalgorithms/IRAStar.cpp,f
+abstractionalgorithms/IRAStar.h,f
+abstractionalgorithms/IRDijkstra.cpp,f
+abstractionalgorithms/IRDijkstra.h,f
+abstractionalgorithms/PRAStar.cpp,f
+abstractionalgorithms/PRAStar.h,f
+abstractionalgorithms/PRAStar2.cpp,f
+abstractionalgorithms/PRAStar2.h,f
+abstractionalgorithms/SearchAlgorithm.cpp,f
+abstractionalgorithms/SearchAlgorithm.h,f
+abstractionalgorithms/SimpleHierarchicalAStar.cpp,f
+abstractionalgorithms/SimpleHierarchicalAStar.h,f
+abstractionalgorithms/SpreadExecSearchAlgorithm.cpp,f
+abstractionalgorithms/SpreadExecSearchAlgorithm.h,f
+abstractionalgorithms/SpreadPRAStar.cpp,f
+abstractionalgorithms/SpreadPRAStar.h,f
+algorithms,d
+algorithms/AStarOpenClosed.cpp,f
+algorithms/AStarOpenClosed.h,f
+algorithms/BDIndexOpenClosed.h,f
+algorithms/BDOpenClosed.h,f
+algorithms/BucketOpenClosed.h,f
+algorithms/DVCBSOpenClosed.h,f
+algorithms/DVCBSQueue.h,f
+algorithms/FocalOpenClosed.h,f
+algorithms/GenericAStar.cpp,f
+algorithms/GenericAStar.h,f
+algorithms/GenericIDAStar.cpp,f
+algorithms/GenericIDAStar.h,f
+algorithms/IndexOpenClosed.h,f
+algorithms/NBSQueue.h,f
+algorithms/OldSearchEnvironment.cpp,f
+algorithms/OldSearchEnvironment.h,f
+algorithms/OpenClosedList.cpp,f
+algorithms/OpenClosedList.h,f
+algorithms/OpenListB.cpp,f
+algorithms/OpenListB.h,f
+algorithms/PriorityQueue.h,f
+algorithms/Treap.h,f
+algorithms/UnsortedAStarOpenClosed.h,f
+apps,d
+apps/3dmaps,d
+apps/3dmaps/Sample.cpp,f
+apps/3dmaps/Sample.h,f
+apps/3dmaps/ga,d
+apps/3dmaps/ga/Sample.cpp,f
+apps/3dmaps/ga/Sample.h,f
+apps/BiGM,d
+apps/BiGM/BiGM.cpp,f
+apps/MAPF,d
+apps/MAPF/CBSUnits.cpp,f
+apps/MAPF/CBSUnits.h,f
+apps/MAPF/Sample.cpp,f
+apps/MAPF/Sample.h,f
+apps/PDB,d
+apps/PDB/Driver.cpp,f
+apps/PDB/Driver.h,f
+apps/TOH,d
+apps/TOH/Driver.cpp,f
+apps/TOH/Driver.h,f
+apps/aaai,d
+apps/aaai/FastMapTOH.cpp,f
+apps/aaai/STP4.cpp,f
+apps/aaai/STP5.cpp,f
+apps/aaai/TOH.cpp,f
+apps/aaai/TOHLarge.cpp,f
+apps/aaai/TOHLargeRegular.cpp,f
+apps/aaai/TS.cpp,f
+apps/airplane,d
+apps/airplane/Driver.cpp,f
+apps/airplane/Driver.h,f
+apps/arm,d
+apps/arm/RAJPS.cpp,f
+apps/arm/RAJPS.h,f
+apps/arm/RoboticArmTest.cpp,f
+apps/arm/RoboticArmTest.h,f
+apps/bidirectional,d
+apps/bidirectional/BDcompareUni,d
+apps/bidirectional/BDcompareUni/Driver.cpp,f
+apps/bidirectional/BDcompareUni/WeightedHeuristic.h,f
+apps/bidirectional/BSStar.h,f
+apps/bidirectional/BidirPancake.cpp,f
+apps/bidirectional/BidirPancake.h,f
+apps/bidirectional/BidirRubik.cpp,f
+apps/bidirectional/BidirRubik.h,f
+apps/bidirectional/BidirSTP.cpp,f
+apps/bidirectional/BidirSTP.h,f
+apps/bidirectional/BidirTOH.cpp,f
+apps/bidirectional/BidirTOH.h,f
+apps/bidirectional/BidirTS.cpp,f
+apps/bidirectional/BidirTS.h,f
+apps/bidirectional/Driver.cpp,f
+apps/bidirectional/Driver.h,f
+apps/bidirectional/FFBDS.h,f
+apps/bidirectional/GUICode.cpp,f
+apps/bidirectional/GUICode.h,f
+apps/bidirectional/MM0Rubik.cpp,f
+apps/bidirectional/MM0Rubik.h,f
+apps/bidirectional/MMRubik.cpp,f
+apps/bidirectional/MMRubik.h,f
+apps/bidirectional/NBSQueueGF.h,f
+apps/bidirectional/korf10.txt,f
+apps/bidirectional/old,d
+apps/bidirectional/old/BDOpenClosed.h,f
+apps/bidirectional/old/BOBA.h,f
+apps/bidirectional/old/BOBAQueue.h,f
+apps/bidirectional/old/BOBAQueueGF.h,f
+apps/canonicalGraphs,d
+apps/canonicalGraphs/Driver.cpp,f
+apps/canonicalGraphs/Driver.h,f
+apps/canonicalGrids,d
+apps/canonicalGrids/Sample.cpp,f
+apps/canonicalGrids/Sample.h,f
+apps/canonicalGrids/gJPS.cpp,f
+apps/canonicalGrids/gJPS.h,f
+apps/delta,d
+apps/delta/Driver.cpp,f
+apps/delta/Driver.h,f
+apps/directional,d
+apps/directional/DirectionalPlanner.cpp,f
+apps/directional/DirectionalPlanner.h,f
+apps/directional/directional.cpp,f
+apps/directional/directional.h,f
+apps/dragonage,d
+apps/dragonage/Sample.cpp,f
+apps/dragonage/Sample.h,f
+apps/emotion,d
+apps/emotion/Sample.cpp,f
+apps/emotion/Sample.h,f
+apps/fling,d
+apps/fling/Driver.cpp,f
+apps/fling/Driver.h,f
+apps/fling/levels,d
+apps/fling/levels/level1.txt,f
+apps/fling/levels/level10.txt,f
+apps/fling/levels/level11.txt,f
+apps/fling/levels/level12.txt,f
+apps/fling/levels/level13.txt,f
+apps/fling/levels/level14.txt,f
+apps/fling/levels/level15.txt,f
+apps/fling/levels/level16.txt,f
+apps/fling/levels/level17.txt,f
+apps/fling/levels/level18.txt,f
+apps/fling/levels/level19.txt,f
+apps/fling/levels/level2.txt,f
+apps/fling/levels/level20.txt,f
+apps/fling/levels/level21.txt,f
+apps/fling/levels/level22.txt,f
+apps/fling/levels/level23.txt,f
+apps/fling/levels/level24.txt,f
+apps/fling/levels/level25.txt,f
+apps/fling/levels/level26.txt,f
+apps/fling/levels/level27.txt,f
+apps/fling/levels/level28.txt,f
+apps/fling/levels/level29.txt,f
+apps/fling/levels/level3.txt,f
+apps/fling/levels/level30.txt,f
+apps/fling/levels/level31.txt,f
+apps/fling/levels/level32.txt,f
+apps/fling/levels/level33.txt,f
+apps/fling/levels/level34.txt,f
+apps/fling/levels/level35.txt,f
+apps/fling/levels/level4.txt,f
+apps/fling/levels/level5.txt,f
+apps/fling/levels/level6.txt,f
+apps/fling/levels/level7.txt,f
+apps/fling/levels/level8.txt,f
+apps/fling/levels/level9.txt,f
+apps/ga,d
+apps/ga/Sample.cpp,f
+apps/ga/Sample.h,f
+apps/hexagon,d
+apps/hexagon/Driver.cpp,f
+apps/hexagon/Driver.h,f
+apps/inconsistency,d
+apps/inconsistency/Inconsistency.cpp,f
+apps/inconsistency/Inconsistency.h,f
+apps/inconsistency/Inconsistency2.cpp,f
+apps/inconsistency/Inconsistency2.h,f
+apps/localsearch,d
+apps/localsearch/Sample.cpp,f
+apps/localsearch/Sample.h,f
+apps/localsensingsearch,d
+apps/localsensingsearch/CanonicalRTAStar.cpp,f
+apps/localsensingsearch/CanonicalRTAStar.h,f
+apps/localsensingsearch/FLRTAStar2.h,f
+apps/localsensingsearch/GridLSSLRTAStar.h,f
+apps/localsensingsearch/LocalSensingUnit.cpp,f
+apps/localsensingsearch/LocalSensingUnit.h,f
+apps/localsensingsearch/RIBS.cpp,f
+apps/localsensingsearch/RIBS.h,f
+apps/localsensingsearch/Sample.cpp,f
+apps/localsensingsearch/Sample.h,f
+apps/localsensingsearch/Sample2.cpp,f
+apps/mapUtils,d
+apps/mapUtils/Sample.cpp,f
+apps/mapUtils/Sample.h,f
+apps/multiagent,d
+apps/multiagent/MultiAgent.cpp,f
+apps/multiagent/MultiAgent.h,f
+apps/pathsample,d
+apps/pathsample/Sample.cpp,f
+apps/pathsample/Sample.h,f
+apps/prediction,d
+apps/prediction/Sample.cpp,f
+apps/prediction/Sample.h,f
+apps/puzzlesample,d
+apps/puzzlesample/PuzzleSample.cpp,f
+apps/puzzlesample/PuzzleSample.h,f
+apps/puzzlesample/StephenPuzzle.cpp,f
+apps/puzzlesample/StephenPuzzle.h,f
+apps/roads,d
+apps/roads/Sample.cpp,f
+apps/roads/Sample.h,f
+apps/rr,d
+apps/rr/Node.cpp,f
+apps/rr/Node.h,f
+apps/rr/PriorityQueue.h,f
+apps/rr/RBTree.h,f
+apps/rr/RoundRobin.h,f
+apps/rr/Sample.cpp,f
+apps/rr/Sample.h,f
+apps/rubik,d
+apps/rubik/Driver.cpp,f
+apps/rubik/Driver.h,f
+apps/rubik/korf10.txt,f
+apps/simpleMovement,d
+apps/simpleMovement/AlignUnit.cpp,f
+apps/simpleMovement/AlignUnit.h,f
+apps/simpleMovement/FleeUnit.cpp,f
+apps/simpleMovement/FleeUnit.h,f
+apps/simpleMovement/Sample.cpp,f
+apps/simpleMovement/Sample.h,f
+apps/simpleMovement/SeekUnit.cpp,f
+apps/simpleMovement/SeekUnit.h,f
+apps/simpleMovement/SteeringUnit.cpp,f
+apps/simpleMovement/SteeringUnit.h,f
+apps/snakebird,d
+apps/snakebird/Driver.cpp,f
+apps/snakebird/Driver.h,f
+apps/stp,d
+apps/stp/Driver.cpp,f
+apps/stp/Driver.h,f
+apps/supervisedLearning,d
+apps/supervisedLearning/Sample.cpp,f
+apps/supervisedLearning/Sample.h,f
+apps/test,d
+apps/test/Driver.cpp,f
+apps/test/NBitVectorTest.cpp,f
+apps/test/NBitVectorTest.h,f
+apps/test/PDBRankingTest.cpp,f
+apps/test/PDBRankingTest.h,f
+apps/voxel,d
+apps/voxel/Sample.cpp,f
+apps/voxel/Sample.h,f
+apps/witness,d
+apps/witness/Driver.cpp,f
+apps/witness/Driver.h,f
+benchmarks,d
+benchmarks/.gitignore,f
+benchmarks/Readme.md,f
+benchmarks/install.sh,f
+build,d
+build/SFML,d
+build/SFML/Makefile,f
+build/SFML/Makefile.com.inc,f
+build/SFML/Makefile.exe.inc,f
+build/SFML/Makefile.lib.inc,f
+build/SFML/absmapalgorithms,d
+build/SFML/absmapalgorithms/Makefile,f
+build/SFML/absmapalgorithms/Makefile.prj.inc,f
+build/SFML/abstraction,d
+build/SFML/abstraction/Makefile,f
+build/SFML/abstraction/Makefile.prj.inc,f
+build/SFML/abstractionalgorithms,d
+build/SFML/abstractionalgorithms/Makefile,f
+build/SFML/abstractionalgorithms/Makefile.prj.inc,f
+build/SFML/algorithms,d
+build/SFML/algorithms/Makefile,f
+build/SFML/algorithms/Makefile.prj.inc,f
+build/SFML/apps,d
+build/SFML/apps/3dmaps,d
+build/SFML/apps/3dmaps/Makefile,f
+build/SFML/apps/3dmaps/Makefile.prj.inc,f
+build/SFML/apps/BiGM,d
+build/SFML/apps/BiGM/Makefile,f
+build/SFML/apps/BiGM/Makefile.prj.inc,f
+build/SFML/apps/PDB,d
+build/SFML/apps/PDB/Makefile,f
+build/SFML/apps/PDB/Makefile.prj.inc,f
+build/SFML/apps/aaai,d
+build/SFML/apps/aaai/Makefile,f
+build/SFML/apps/aaai/Makefile.prj.inc,f
+build/SFML/apps/aaaiSTP,d
+build/SFML/apps/aaaiSTP/Makefile,f
+build/SFML/apps/aaaiSTP/Makefile.prj.inc,f
+build/SFML/apps/aaaiTOH,d
+build/SFML/apps/aaaiTOH/Makefile,f
+build/SFML/apps/aaaiTOH/Makefile.prj.inc,f
+build/SFML/apps/aaaiTOHFM,d
+build/SFML/apps/aaaiTOHFM/Makefile,f
+build/SFML/apps/aaaiTOHFM/Makefile.prj.inc,f
+build/SFML/apps/aaaiTOHLarge,d
+build/SFML/apps/aaaiTOHLarge/Makefile,f
+build/SFML/apps/aaaiTOHLarge/Makefile.prj.inc,f
+build/SFML/apps/aaaiTOHLargeRegular,d
+build/SFML/apps/aaaiTOHLargeRegular/Makefile,f
+build/SFML/apps/aaaiTOHLargeRegular/Makefile.prj.inc,f
+build/SFML/apps/aaaiTS,d
+build/SFML/apps/aaaiTS/Makefile,f
+build/SFML/apps/aaaiTS/Makefile.prj.inc,f
+build/SFML/apps/airplane,d
+build/SFML/apps/airplane/Makefile,f
+build/SFML/apps/airplane/Makefile.prj.inc,f
+build/SFML/apps/arm,d
+build/SFML/apps/arm/Makefile,f
+build/SFML/apps/arm/Makefile.prj.inc,f
+build/SFML/apps/bidirectional,d
+build/SFML/apps/bidirectional/Makefile,f
+build/SFML/apps/bidirectional/Makefile.prj.inc,f
+build/SFML/apps/canonicalGrids,d
+build/SFML/apps/canonicalGrids/Makefile,f
+build/SFML/apps/canonicalGrids/Makefile.prj.inc,f
+build/SFML/apps/coprobber,d
+build/SFML/apps/coprobber/Makefile,f
+build/SFML/apps/coprobber/Makefile.prj.inc,f
+build/SFML/apps/cpdb,d
+build/SFML/apps/cpdb/Makefile,f
+build/SFML/apps/cpdb/Makefile.prj.inc,f
+build/SFML/apps/delta,d
+build/SFML/apps/delta/Makefile,f
+build/SFML/apps/delta/Makefile.prj.inc,f
+build/SFML/apps/directional,d
+build/SFML/apps/directional/Makefile,f
+build/SFML/apps/directional/Makefile.prj.inc,f
+build/SFML/apps/dragonage,d
+build/SFML/apps/dragonage/Makefile,f
+build/SFML/apps/dragonage/Makefile.prj.inc,f
+build/SFML/apps/dynamicsearch,d
+build/SFML/apps/dynamicsearch/Makefile,f
+build/SFML/apps/dynamicsearch/Makefile.prj.inc,f
+build/SFML/apps/fling,d
+build/SFML/apps/fling/Makefile,f
+build/SFML/apps/fling/Makefile.prj.inc,f
+build/SFML/apps/hexagon,d
+build/SFML/apps/hexagon/Makefile,f
+build/SFML/apps/hexagon/Makefile.prj.inc,f
+build/SFML/apps/inconsistency,d
+build/SFML/apps/inconsistency/Makefile,f
+build/SFML/apps/inconsistency/Makefile.prj.inc,f
+build/SFML/apps/inconsistent.lv,d
+build/SFML/apps/inconsistent.lv/Makefile,f
+build/SFML/apps/inconsistent.lv/Makefile.prj.inc,f
+build/SFML/apps/localsensingsearch,d
+build/SFML/apps/localsensingsearch/Makefile,f
+build/SFML/apps/localsensingsearch/Makefile.prj.inc,f
+build/SFML/apps/lv.pathfinding,d
+build/SFML/apps/lv.pathfinding/Makefile,f
+build/SFML/apps/lv.pathfinding/Makefile.prj.inc,f
+build/SFML/apps/lv.topspin,d
+build/SFML/apps/lv.topspin/Makefile,f
+build/SFML/apps/lv.topspin/Makefile.prj.inc,f
+build/SFML/apps/mapUtils,d
+build/SFML/apps/mapUtils/Makefile,f
+build/SFML/apps/mapUtils/Makefile.prj.inc,f
+build/SFML/apps/measure_inconsistency,d
+build/SFML/apps/measure_inconsistency/Makefile,f
+build/SFML/apps/measure_inconsistency/Makefile.prj.inc,f
+build/SFML/apps/multiagent,d
+build/SFML/apps/multiagent/Makefile,f
+build/SFML/apps/multiagent/Makefile.prj.inc,f
+build/SFML/apps/nathan,d
+build/SFML/apps/nathan/Makefile,f
+build/SFML/apps/nathan/Makefile.prj.inc,f
+build/SFML/apps/pancake,d
+build/SFML/apps/pancake/Makefile,f
+build/SFML/apps/pancake/Makefile.prj.inc,f
+build/SFML/apps/pathsample,d
+build/SFML/apps/pathsample/Makefile,f
+build/SFML/apps/pathsample/Makefile.prj.inc,f
+build/SFML/apps/puzzlesample,d
+build/SFML/apps/puzzlesample/Makefile,f
+build/SFML/apps/puzzlesample/Makefile.prj.inc,f
+build/SFML/apps/roads,d
+build/SFML/apps/roads/Makefile,f
+build/SFML/apps/roads/Makefile.prj.inc,f
+build/SFML/apps/rubik,d
+build/SFML/apps/rubik/Makefile,f
+build/SFML/apps/rubik/Makefile.prj.inc,f
+build/SFML/apps/sfbds,d
+build/SFML/apps/sfbds/Makefile,f
+build/SFML/apps/sfbds/Makefile.prj.inc,f
+build/SFML/apps/snakebird,d
+build/SFML/apps/snakebird/Makefile,f
+build/SFML/apps/snakebird/Makefile.prj.inc,f
+build/SFML/apps/stp,d
+build/SFML/apps/stp/Makefile,f
+build/SFML/apps/stp/Makefile.prj.inc,f
+build/SFML/apps/topspin,d
+build/SFML/apps/topspin/Makefile,f
+build/SFML/apps/topspin/Makefile.prj.inc,f
+build/SFML/apps/voxel,d
+build/SFML/apps/voxel/Makefile,f
+build/SFML/apps/voxel/Makefile.prj.inc,f
+build/SFML/apps/witness,d
+build/SFML/apps/witness/Makefile,f
+build/SFML/apps/witness/Makefile.prj.inc,f
+build/SFML/demos,d
+build/SFML/demos/ACA,d
+build/SFML/demos/ACA/Makefile,f
+build/SFML/demos/ACA/Makefile.prj.inc,f
+build/SFML/demos/BOA,d
+build/SFML/demos/BOA/Makefile,f
+build/SFML/demos/BOA/Makefile.prj.inc,f
+build/SFML/demos/DFID,d
+build/SFML/demos/DFID/Makefile,f
+build/SFML/demos/DFID/Makefile.prj.inc,f
+build/SFML/demos/astar,d
+build/SFML/demos/astar/Makefile,f
+build/SFML/demos/astar/Makefile.prj.inc,f
+build/SFML/demos/bidir,d
+build/SFML/demos/bidir/Makefile,f
+build/SFML/demos/bidir/Makefile.prj.inc,f
+build/SFML/demos/dijkstra,d
+build/SFML/demos/dijkstra/Makefile,f
+build/SFML/demos/dijkstra/Makefile.prj.inc,f
+build/SFML/demos/fastmap,d
+build/SFML/demos/fastmap/Makefile,f
+build/SFML/demos/fastmap/Makefile.prj.inc,f
+build/SFML/demos/idastar,d
+build/SFML/demos/idastar/Makefile,f
+build/SFML/demos/idastar/Makefile.prj.inc,f
+build/SFML/demos/multiTarget,d
+build/SFML/demos/multiTarget/Makefile,f
+build/SFML/demos/multiTarget/Makefile.prj.inc,f
+build/SFML/demos/pancake,d
+build/SFML/demos/pancake/Makefile,f
+build/SFML/demos/pancake/Makefile.prj.inc,f
+build/SFML/demos/racetrack,d
+build/SFML/demos/racetrack/Makefile,f
+build/SFML/demos/racetrack/Makefile.prj.inc,f
+build/SFML/demos/rc,d
+build/SFML/demos/rc/Makefile,f
+build/SFML/demos/rc/Makefile.prj.inc,f
+build/SFML/environments,d
+build/SFML/environments/Makefile,f
+build/SFML/environments/Makefile.prj.inc,f
+build/SFML/envutil,d
+build/SFML/envutil/Makefile,f
+build/SFML/envutil/Makefile.prj.inc,f
+build/SFML/generic,d
+build/SFML/generic/Makefile,f
+build/SFML/generic/Makefile.prj.inc,f
+build/SFML/graph,d
+build/SFML/graph/Makefile,f
+build/SFML/graph/Makefile.prj.inc,f
+build/SFML/graphalgorithms,d
+build/SFML/graphalgorithms/Makefile,f
+build/SFML/graphalgorithms/Makefile.prj.inc,f
+build/SFML/grids,d
+build/SFML/grids/Makefile,f
+build/SFML/grids/Makefile.prj.inc,f
+build/SFML/gui,d
+build/SFML/gui/Makefile,f
+build/SFML/gui/Makefile.prj.inc,f
+build/SFML/gui/STUB,d
+build/SFML/gui/STUB/Makefile,f
+build/SFML/gui/STUB/Makefile.prj.inc,f
+build/SFML/learning,d
+build/SFML/learning/Makefile,f
+build/SFML/learning/Makefile.prj.inc,f
+build/SFML/mapalgorithms,d
+build/SFML/mapalgorithms/Makefile,f
+build/SFML/mapalgorithms/Makefile.prj.inc,f
+build/SFML/papers,d
+build/SFML/papers/AnchorSearch,d
+build/SFML/papers/AnchorSearch/Makefile,f
+build/SFML/papers/AnchorSearch/Makefile.prj.inc,f
+build/SFML/papers/BGS,d
+build/SFML/papers/BGS/Makefile,f
+build/SFML/papers/BGS/Makefile.prj.inc,f
+build/SFML/papers/DSDWA,d
+build/SFML/papers/DSDWA/Makefile,f
+build/SFML/papers/DSDWA/Makefile.prj.inc,f
+build/SFML/papers/DSDWA/Makefile.prj.inc~,f
+build/SFML/papers/DWA,d
+build/SFML/papers/DWA/Makefile,f
+build/SFML/papers/DWA/Makefile.prj.inc,f
+build/SFML/papers/FMDH,d
+build/SFML/papers/FMDH/Makefile,f
+build/SFML/papers/FMDH/Makefile.prj.inc,f
+build/SFML/papers/IBEX,d
+build/SFML/papers/IBEX/Makefile,f
+build/SFML/papers/IBEX/Makefile.prj.inc,f
+build/SFML/search,d
+build/SFML/search/Makefile,f
+build/SFML/search/Makefile.prj.inc,f
+build/SFML/shared,d
+build/SFML/shared/Makefile,f
+build/SFML/shared/Makefile.prj.inc,f
+build/SFML/simulation,d
+build/SFML/simulation/Makefile,f
+build/SFML/simulation/Makefile.prj.inc,f
+build/SFML/tests,d
+build/SFML/tests/graphics,d
+build/SFML/tests/graphics/Makefile,f
+build/SFML/tests/graphics/Makefile.prj.inc,f
+build/SFML/tests/mnpuzzle,d
+build/SFML/tests/mnpuzzle/Makefile,f
+build/SFML/tests/mnpuzzle/Makefile.prj.inc,f
+build/SFML/utils,d
+build/SFML/utils/Makefile,f
+build/SFML/utils/Makefile.prj.inc,f
+build/XCode,d
+build/XCode/HOG2 Demos,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.pbxproj,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.xcworkspace,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.xcworkspace/xcshareddata,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.xcworkspace/xcuserdata,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes,d
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Bouding Boxes.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Canonical Dijkstra.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/DFID.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/DH.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/MM Graph.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/MNIST.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Reach.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Simple Agent.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Suboptimal Search.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Transit Routing.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/astar.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/dijkstra.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/idastar.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/inconsistency graph.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/kmeans.xcscheme,f
+build/XCode/HOG2 Demos/HOG2 Demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/HOG2 ObjC,d
+build/XCode/HOG2 ObjC/DSDWA copy-Info.plist,f
+build/XCode/HOG2 ObjC/Example copy-Info.plist,f
+build/XCode/HOG2 ObjC/FM+DH copy-Info.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.pbxproj,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcshareddata,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/IDEFindNavigatorScopes.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/samarium.xcuserdatad,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/samarium.xcuserdatad/IDEFindNavigatorScopes.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/samarium.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/samarium.xcuserdatad/WorkspaceSettings.xcsettings,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/samarium.xcuserdatad/xcschemes,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/samarium.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/yazeedsabil.xcuserdatad,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/project.xcworkspace/xcuserdata/yazeedsabil.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/DSDWA.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/Example.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/FM+DH.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/Hexagon.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/RC.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/Robotic Arm.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/Snakebird.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/TOH.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/Tests.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/The Witness Editor.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcshareddata/xcschemes/The Witness.xcscheme,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/samarium.xcuserdatad,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/samarium.xcuserdatad/xcdebugger,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/samarium.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/samarium.xcuserdatad/xcschemes,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/samarium.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/yazeedsabil.xcuserdatad,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/yazeedsabil.xcuserdatad/xcdebugger,d
+build/XCode/HOG2 ObjC/HOG2 ObjC.xcodeproj/xcuserdata/yazeedsabil.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC,d
+build/XCode/HOG2 ObjC/HOG2 ObjC/AppDelegate.h,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/AppDelegate.mm,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/Assets.xcassets,d
+build/XCode/HOG2 ObjC/HOG2 ObjC/Assets.xcassets/AppIcon.appiconset,d
+build/XCode/HOG2 ObjC/HOG2 ObjC/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/Base.lproj,d
+build/XCode/HOG2 ObjC/HOG2 ObjC/Base.lproj/Main.storyboard,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/CocoaHOG.cpp,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/CocoaHOG.h,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/DrawView.h,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/DrawView.mm,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/DrawView.xib,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/HOG2_ObjC.entitlements,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/Info.plist,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/ViewController.h,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/ViewController.mm,f
+build/XCode/HOG2 ObjC/HOG2 ObjC/main.m,f
+build/XCode/HOG2 ObjC/Hexagon copy-Info.plist,f
+build/XCode/HOG2 ObjC/Hexagon copy2-Info.plist,f
+build/XCode/HOG2 ObjC/Robotic Arm copy-Info.plist,f
+build/XCode/HOG2 ObjC/Snakebird copy-Info.plist,f
+build/XCode/HOG2 ObjC/Snakebird copy2-Info.plist,f
+build/XCode/HOG2 ObjC/Testing copy-Info.plist,f
+build/XCode/HOG2 ObjC/The Witness Editor copy-Info.plist,f
+build/XCode/HOG2 ObjC/The Witness copy-Info.plist,f
+build/XCode/hog2 glut,d
+build/XCode/hog2 glut/3d maps copy-Info.plist,f
+build/XCode/hog2 glut/3d maps,d
+build/XCode/hog2 glut/3d maps/3d maps-Info.plist,f
+build/XCode/hog2 glut/3d maps/3d maps-Prefix.pch,f
+build/XCode/hog2 glut/3d maps/en.lproj,d
+build/XCode/hog2 glut/3d maps/en.lproj/Credits.rtf,f
+build/XCode/hog2 glut/3d maps/en.lproj/InfoPlist.strings,f
+build/XCode/hog2 glut/3d maps/en.lproj/MainMenu.xib,f
+build/XCode/hog2 glut/Canonical Graphs copy-Info.plist,f
+build/XCode/hog2 glut/Delta-Info.plist,f
+build/XCode/hog2 glut/EBIS copy-Info.plist,f
+build/XCode/hog2 glut/MAPF copy-Info.plist,f
+build/XCode/hog2 glut/Roads copy-Info.plist,f
+build/XCode/hog2 glut/Roads-Info.plist,f
+build/XCode/hog2 glut/STP-Info.plist,f
+build/XCode/hog2 glut/Sliding Tile Puzzle copy-Info.plist,f
+build/XCode/hog2 glut/TOH Info.plist,f
+build/XCode/hog2 glut/TopSpin copy-Info.plist,f
+build/XCode/hog2 glut/Unit Test-Info.plist,f
+build/XCode/hog2 glut/Witness Editor copy-Info.plist,f
+build/XCode/hog2 glut/Witness copy-Info.plist,f
+build/XCode/hog2 glut/Witness copy2-Info.plist,f
+build/XCode/hog2 glut/Witness copy3-Info.plist,f
+build/XCode/hog2 glut/directional-Info.plist,f
+build/XCode/hog2 glut/emotion-Info.plist,f
+build/XCode/hog2 glut/fling-Info.plist,f
+build/XCode/hog2 glut/ga-Info.plist,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.pbxproj,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcshareddata,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcshareddata/hog2 glut.xccheckout,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcuserdata,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/WorkspaceSettings.xcsettings,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/xcdebugger,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/xcdebugger/Expressions.xcexplist,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcshareddata,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcshareddata/xcschemes,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcshareddata/xcschemes/Snake Bird.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger/Breakpoints.xcbkptlist,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes,d
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/3d maps.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Airplane.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Canonical Graphs.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Canonical Grids.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Delta.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Dynamic Weighted Abstraction.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/IBEX.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/MAPF.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/PDB.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Roads.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Robotic Arm.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Sliding Tile Puzzle.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Supervised Learning.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/TOH.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Unit Test.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Witness Editor.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Witness.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/bidirectional.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/directional.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/emotion.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/fLRTA.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/fling.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/flocking.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/ga.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/localsearch.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/mapUtils.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/prediction.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/puzzleSample.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/rubik.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/voxel.xcscheme,f
+build/XCode/hog2 glut/hog2 glut.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/hog2 glut/localsearch copy-Info.plist,f
+build/XCode/hog2 glut/mapUtils copy-Info.plist,f
+build/XCode/hog2 glut/mapUtils copy2-Info.plist,f
+build/XCode/hog2 glut/mapUtils copy3-Info.plist,f
+build/XCode/hog2 glut/mapUtils copy4-Info.plist,f
+build/XCode/hog2 glut/mc-movement-Info.plist,f
+build/XCode/hog2 glut/puzzleSample copy-Info.plist,f
+build/XCode/hog2 glut/puzzleSample copy2-Info.plist,f
+build/XCode/hog2 glut/rubik copy-Info.plist,f
+build/XCode/hog2 iPad,d
+build/XCode/hog2 iPad/IDAStar - IBEX copy-Info.plist,f
+build/XCode/hog2 iPad/Subopt Search copy-Info.plist,f
+build/XCode/hog2 iPad/Worst Case copy-Info.plist,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.pbxproj,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/xcshareddata,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/xcuserdata,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/xcuserdata/yazeedsabil.xcuserdatad,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/project.xcworkspace/xcuserdata/yazeedsabil.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcshareddata,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcshareddata/xcschemes,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcshareddata/xcschemes/DWA.xcscheme,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcshareddata/xcschemes/IDAStar - IBEX.xcscheme,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcshareddata/xcschemes/Subopt Search.xcscheme,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcshareddata/xcschemes/Worst-Case Examples.xcscheme,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcuserdata,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes,d
+build/XCode/hog2 iPad/hog2 iPad.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/hog2 iPad/hog2 iPad,d
+build/XCode/hog2 iPad/hog2 iPad/AppDelegate.h,f
+build/XCode/hog2 iPad/hog2 iPad/AppDelegate.m,f
+build/XCode/hog2 iPad/hog2 iPad/Assets.xcassets,d
+build/XCode/hog2 iPad/hog2 iPad/Assets.xcassets/AppIcon.appiconset,d
+build/XCode/hog2 iPad/hog2 iPad/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+build/XCode/hog2 iPad/hog2 iPad/Assets.xcassets/Contents.json,f
+build/XCode/hog2 iPad/hog2 iPad/Base.lproj,d
+build/XCode/hog2 iPad/hog2 iPad/Base.lproj/LaunchScreen.storyboard,f
+build/XCode/hog2 iPad/hog2 iPad/Base.lproj/Main.storyboard,f
+build/XCode/hog2 iPad/hog2 iPad/Info.plist,f
+build/XCode/hog2 iPad/hog2 iPad/OverlayView.h,f
+build/XCode/hog2 iPad/hog2 iPad/OverlayView.mm,f
+build/XCode/hog2 iPad/hog2 iPad/ViewController.h,f
+build/XCode/hog2 iPad/hog2 iPad/ViewController.mm,f
+build/XCode/hog2 iPad/hog2 iPad/main.m,f
+build/XCode/hog2 mac native demos,d
+build/XCode/hog2 mac native demos/ACA copy-Info.plist,f
+build/XCode/hog2 mac native demos/AStar (Graph) copy-Info.plist,f
+build/XCode/hog2 mac native demos/AStar (Graph) copy2-Info.plist,f
+build/XCode/hog2 mac native demos/AStar (Graph) copy3-Info.plist,f
+build/XCode/hog2 mac native demos/AStar (Map) copy-Info.plist,f
+build/XCode/hog2 mac native demos/AStar (Map) copy2-Info.plist,f
+build/XCode/hog2 mac native demos/AStar (Map) copy3-Info.plist,f
+build/XCode/hog2 mac native demos/AStarIDA copy-Info.plist,f
+build/XCode/hog2 mac native demos/AStarIDA copy2-Info.plist,f
+build/XCode/hog2 mac native demos/BOA copy-Info.plist,f
+build/XCode/hog2 mac native demos/BOAStar copy-Info.plist,f
+build/XCode/hog2 mac native demos/BOBAStar copy-Info.plist,f
+build/XCode/hog2 mac native demos/Bidir copy-Info.plist,f
+build/XCode/hog2 mac native demos/Bounding Boxes copy-Info.plist,f
+build/XCode/hog2 mac native demos/DFID copy-Info.plist,f
+build/XCode/hog2 mac native demos/DH-place copy-Info.plist,f
+build/XCode/hog2 mac native demos/Dijkstra copy-Info.plist,f
+build/XCode/hog2 mac native demos/Grid Abstraction copy-Info.plist,f
+build/XCode/hog2 mac native demos/IDAStar copy-Info.plist,f
+build/XCode/hog2 mac native demos/IDAStar copy2-Info.plist,f
+build/XCode/hog2 mac native demos/JPS copy-Info.plist,f
+build/XCode/hog2 mac native demos/NBS copy-Info.plist,f
+build/XCode/hog2 mac native demos/Necessary Expansions copy-Info.plist,f
+build/XCode/hog2 mac native demos/Pancake copy-Info.plist,f
+build/XCode/hog2 mac native demos/Racetrack copy-Info.plist,f
+build/XCode/hog2 mac native demos/Racetrack copy2-Info.plist,f
+build/XCode/hog2 mac native demos/Reach copy-Info.plist,f
+build/XCode/hog2 mac native demos/STP copy-Info.plist,f
+build/XCode/hog2 mac native demos/STP copy2-Info.plist,f
+build/XCode/hog2 mac native demos/TOH copy-Info.plist,f
+build/XCode/hog2 mac native demos/Triangulation copy-Info.plist,f
+build/XCode/hog2 mac native demos/Witness copy-Info.plist,f
+build/XCode/hog2 mac native demos/Witness3 copy-Info.plist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.pbxproj,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcshareddata,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcuserdata,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/IDEFindNavigatorScopes.plist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcuserdata/nathanst.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcuserdata/yazeedsabil.xcuserdatad,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/project.xcworkspace/xcuserdata/yazeedsabil.xcuserdatad/UserInterfaceState.xcuserstate,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/ACA.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/AStarIDA.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/BOAStar.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/BOBAStar.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/Dynamic Phi.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/IBEX.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/Pancake.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/Racetrack.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/Triangulation.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcshareddata/xcschemes/Witness Editor.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/AStar (Graph).xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/AStar (Map).xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Bidir.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Bounding Boxes.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/DFID.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/DH-place.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Dijkstra.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/FastMap.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/GMX.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Grid Abstraction.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/IDAStar.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Inconsistency.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/JPS.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/NBS.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Necessary Expansions.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Reach.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/STP.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Suboptimal Map.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Transit.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Witness.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Witness3.xcscheme,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/yazeedsabil.xcuserdatad,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/yazeedsabil.xcuserdatad/xcschemes,d
+build/XCode/hog2 mac native demos/hog2 mac native demos.xcodeproj/xcuserdata/yazeedsabil.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos,d
+build/XCode/hog2 mac native demos/hog2 mac native demos/AppDelegate.h,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/AppDelegate.mm,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/Assets.xcassets,d
+build/XCode/hog2 mac native demos/hog2 mac native demos/Assets.xcassets/AppIcon.appiconset,d
+build/XCode/hog2 mac native demos/hog2 mac native demos/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/Base.lproj,d
+build/XCode/hog2 mac native demos/hog2 mac native demos/Base.lproj/Main.storyboard,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/CocoaHOG.cpp,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/CocoaHOG.h,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/DrawView.h,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/DrawView.mm,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/DrawView.xib,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/Info.plist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/NBS.plist,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/ViewController.h,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/ViewController.mm,f
+build/XCode/hog2 mac native demos/hog2 mac native demos/main.m,f
+build/XCode/hog2,d
+build/XCode/hog2/Resources,d
+build/XCode/hog2/Resources/299,d
+build/XCode/hog2/Resources/299/299.icns,f
+build/XCode/hog2/Resources/299/English.lproj,d
+build/XCode/hog2/Resources/299/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/299/English.lproj/main.nib,d
+build/XCode/hog2/Resources/299/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/299/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/299/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/299/Info.plist,f
+build/XCode/hog2/Resources/FLS,d
+build/XCode/hog2/Resources/FLS/English.lproj,d
+build/XCode/hog2/Resources/FLS/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/FLS/English.lproj/main.nib,d
+build/XCode/hog2/Resources/FLS/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/FLS/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/FLS/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/FLS/FLS.icns,f
+build/XCode/hog2/Resources/FLS/Info.plist,f
+build/XCode/hog2/Resources/Inconsistency,d
+build/XCode/hog2/Resources/Inconsistency/English.lproj,d
+build/XCode/hog2/Resources/Inconsistency/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/Inconsistency/English.lproj/main.nib,d
+build/XCode/hog2/Resources/Inconsistency/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/Inconsistency/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/Inconsistency/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/Inconsistency/Inconsistency.icns,f
+build/XCode/hog2/Resources/Inconsistency/Info.plist,f
+build/XCode/hog2/Resources/MTS,d
+build/XCode/hog2/Resources/MTS/English.lproj,d
+build/XCode/hog2/Resources/MTS/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/MTS/English.lproj/main.nib,d
+build/XCode/hog2/Resources/MTS/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/MTS/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/MTS/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/MTS/Info.plist,f
+build/XCode/hog2/Resources/MTS/MTS.icns,f
+build/XCode/hog2/Resources/MultiAgent,d
+build/XCode/hog2/Resources/MultiAgent/English.lproj,d
+build/XCode/hog2/Resources/MultiAgent/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/MultiAgent/English.lproj/main.nib,d
+build/XCode/hog2/Resources/MultiAgent/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/MultiAgent/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/MultiAgent/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/MultiAgent/Info.plist,f
+build/XCode/hog2/Resources/MultiAgent/MultiAgent.icns,f
+build/XCode/hog2/Resources/Pathfinding,d
+build/XCode/hog2/Resources/Pathfinding/English.lproj,d
+build/XCode/hog2/Resources/Pathfinding/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/Pathfinding/English.lproj/main.nib,d
+build/XCode/hog2/Resources/Pathfinding/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/Pathfinding/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/Pathfinding/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/Pathfinding/Info.plist,f
+build/XCode/hog2/Resources/Pathfinding/Pathfinding.icns,f
+build/XCode/hog2/Resources/PuzzleSample,d
+build/XCode/hog2/Resources/PuzzleSample/English.lproj,d
+build/XCode/hog2/Resources/PuzzleSample/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/PuzzleSample/English.lproj/main.nib,d
+build/XCode/hog2/Resources/PuzzleSample/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/PuzzleSample/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/PuzzleSample/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/PuzzleSample/Info.plist,f
+build/XCode/hog2/Resources/PuzzleSample/PuzzleSample.icns,f
+build/XCode/hog2/Resources/RTAS,d
+build/XCode/hog2/Resources/RTAS/English.lproj,d
+build/XCode/hog2/Resources/RTAS/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/RTAS/English.lproj/main.nib,d
+build/XCode/hog2/Resources/RTAS/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/RTAS/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/RTAS/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/RTAS/Info.plist,f
+build/XCode/hog2/Resources/RTAS/RTAS.icns,f
+build/XCode/hog2/Resources/Sample,d
+build/XCode/hog2/Resources/Sample/English.lproj,d
+build/XCode/hog2/Resources/Sample/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/Sample/English.lproj/main.nib,d
+build/XCode/hog2/Resources/Sample/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/Sample/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/Sample/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/Sample/Info.plist,f
+build/XCode/hog2/Resources/Sample/Sample.icns,f
+build/XCode/hog2/Resources/Sokoban,d
+build/XCode/hog2/Resources/Sokoban/English.lproj,d
+build/XCode/hog2/Resources/Sokoban/English.lproj/InfoPlist.strings,f
+build/XCode/hog2/Resources/Sokoban/English.lproj/main.nib,d
+build/XCode/hog2/Resources/Sokoban/English.lproj/main.nib/classes.nib,f
+build/XCode/hog2/Resources/Sokoban/English.lproj/main.nib/info.nib,f
+build/XCode/hog2/Resources/Sokoban/English.lproj/main.nib/objects.xib,f
+build/XCode/hog2/Resources/Sokoban/Info.plist,f
+build/XCode/hog2/Resources/Sokoban/Sokoban.icns,f
+build/XCode/hog2/hog2.xcodeproj,d
+build/XCode/hog2/hog2.xcodeproj/project.pbxproj,f
+build/XCode/hog2/hog2.xcodeproj/xcuserdata,d
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad,d
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes,d
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Directional.xcscheme,f
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Inconsistency.xcscheme,f
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/MultiAgent.xcscheme,f
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Puzzle Sample.xcscheme,f
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/Sample.xcscheme,f
+build/XCode/hog2/hog2.xcodeproj/xcuserdata/nathanst.xcuserdatad/xcschemes/xcschememanagement.plist,f
+build/XCode/hog2/hog2Proj.xcconfig,f
+build/XCode/hog2/hog2Target.xcconfig,f
+build/XCode/hog2/hog2_Prefix.pch,f
+build/web,d
+build/web/Makefile,f
+build/web/Makefile.com.inc,f
+build/web/Makefile.exe.inc,f
+build/web/Makefile.lib.inc,f
+build/web/absmapalgorithms,d
+build/web/absmapalgorithms/Makefile,f
+build/web/absmapalgorithms/Makefile.prj.inc,f
+build/web/abstraction,d
+build/web/abstraction/Makefile,f
+build/web/abstraction/Makefile.prj.inc,f
+build/web/abstractionalgorithms,d
+build/web/abstractionalgorithms/Makefile,f
+build/web/abstractionalgorithms/Makefile.prj.inc,f
+build/web/algorithms,d
+build/web/algorithms/Makefile,f
+build/web/algorithms/Makefile.prj.inc,f
+build/web/apps,d
+build/web/apps/3dmaps,d
+build/web/apps/3dmaps/Makefile,f
+build/web/apps/3dmaps/Makefile.prj.inc,f
+build/web/apps/airplane,d
+build/web/apps/airplane/Makefile,f
+build/web/apps/airplane/Makefile.prj.inc,f
+build/web/apps/arm,d
+build/web/apps/arm/Makefile,f
+build/web/apps/arm/Makefile.prj.inc,f
+build/web/apps/bidirectional,d
+build/web/apps/bidirectional/Makefile,f
+build/web/apps/bidirectional/Makefile.prj.inc,f
+build/web/apps/canonicalGrids,d
+build/web/apps/canonicalGrids/Makefile,f
+build/web/apps/canonicalGrids/Makefile.prj.inc,f
+build/web/apps/coprobber,d
+build/web/apps/coprobber/Makefile,f
+build/web/apps/coprobber/Makefile.prj.inc,f
+build/web/apps/cpdb,d
+build/web/apps/cpdb/Makefile,f
+build/web/apps/cpdb/Makefile.prj.inc,f
+build/web/apps/delta,d
+build/web/apps/delta/Makefile,f
+build/web/apps/delta/Makefile.prj.inc,f
+build/web/apps/directional,d
+build/web/apps/directional/Makefile,f
+build/web/apps/directional/Makefile.prj.inc,f
+build/web/apps/dragonage,d
+build/web/apps/dragonage/Makefile,f
+build/web/apps/dragonage/Makefile.prj.inc,f
+build/web/apps/dynamicsearch,d
+build/web/apps/dynamicsearch/Makefile,f
+build/web/apps/dynamicsearch/Makefile.prj.inc,f
+build/web/apps/fling,d
+build/web/apps/fling/Makefile,f
+build/web/apps/fling/Makefile.prj.inc,f
+build/web/apps/inconsistency,d
+build/web/apps/inconsistency/Makefile,f
+build/web/apps/inconsistency/Makefile.prj.inc,f
+build/web/apps/inconsistent.lv,d
+build/web/apps/inconsistent.lv/Makefile,f
+build/web/apps/inconsistent.lv/Makefile.prj.inc,f
+build/web/apps/localsensingsearch,d
+build/web/apps/localsensingsearch/Makefile,f
+build/web/apps/localsensingsearch/Makefile.prj.inc,f
+build/web/apps/lv.pathfinding,d
+build/web/apps/lv.pathfinding/Makefile,f
+build/web/apps/lv.pathfinding/Makefile.prj.inc,f
+build/web/apps/lv.topspin,d
+build/web/apps/lv.topspin/Makefile,f
+build/web/apps/lv.topspin/Makefile.prj.inc,f
+build/web/apps/mapUtils,d
+build/web/apps/mapUtils/Makefile,f
+build/web/apps/mapUtils/Makefile.prj.inc,f
+build/web/apps/measure_inconsistency,d
+build/web/apps/measure_inconsistency/Makefile,f
+build/web/apps/measure_inconsistency/Makefile.prj.inc,f
+build/web/apps/multiagent,d
+build/web/apps/multiagent/Makefile,f
+build/web/apps/multiagent/Makefile.prj.inc,f
+build/web/apps/nathan,d
+build/web/apps/nathan/Makefile,f
+build/web/apps/nathan/Makefile.prj.inc,f
+build/web/apps/pancake,d
+build/web/apps/pancake/Makefile,f
+build/web/apps/pancake/Makefile.prj.inc,f
+build/web/apps/pathsample,d
+build/web/apps/pathsample/Makefile,f
+build/web/apps/pathsample/Makefile.prj.inc,f
+build/web/apps/puzzlesample,d
+build/web/apps/puzzlesample/Makefile,f
+build/web/apps/puzzlesample/Makefile.prj.inc,f
+build/web/apps/roads,d
+build/web/apps/roads/Makefile,f
+build/web/apps/roads/Makefile.prj.inc,f
+build/web/apps/rubik,d
+build/web/apps/rubik/Makefile,f
+build/web/apps/rubik/Makefile.prj.inc,f
+build/web/apps/sfbds,d
+build/web/apps/sfbds/Makefile,f
+build/web/apps/sfbds/Makefile.prj.inc,f
+build/web/apps/snakebird,d
+build/web/apps/snakebird/Makefile,f
+build/web/apps/snakebird/Makefile.prj.inc,f
+build/web/apps/stp,d
+build/web/apps/stp/Makefile,f
+build/web/apps/stp/Makefile.prj.inc,f
+build/web/apps/topspin,d
+build/web/apps/topspin/Makefile,f
+build/web/apps/topspin/Makefile.prj.inc,f
+build/web/apps/voxel,d
+build/web/apps/voxel/Makefile,f
+build/web/apps/voxel/Makefile.prj.inc,f
+build/web/demos,d
+build/web/demos/ACA,d
+build/web/demos/ACA/Makefile,f
+build/web/demos/ACA/Makefile.prj.inc,f
+build/web/demos/ACA/Makefile.prj.inc~,f
+build/web/demos/DFID,d
+build/web/demos/DFID/Makefile,f
+build/web/demos/DFID/Makefile.prj.inc,f
+build/web/demos/GMX,d
+build/web/demos/GMX/Makefile,f
+build/web/demos/GMX/Makefile.prj.inc,f
+build/web/demos/JPS,d
+build/web/demos/JPS/Makefile,f
+build/web/demos/JPS/Makefile.prj.inc,f
+build/web/demos/STP,d
+build/web/demos/STP/Makefile,f
+build/web/demos/STP/Makefile.prj.inc,f
+build/web/demos/astar-map,d
+build/web/demos/astar-map/Makefile,f
+build/web/demos/astar-map/Makefile.prj.inc,f
+build/web/demos/astar,d
+build/web/demos/astar/Makefile,f
+build/web/demos/astar/Makefile.prj.inc,f
+build/web/demos/bb,d
+build/web/demos/bb/Makefile,f
+build/web/demos/bb/Makefile.prj.inc,f
+build/web/demos/bidir,d
+build/web/demos/bidir/Makefile,f
+build/web/demos/bidir/Makefile.prj.inc,f
+build/web/demos/bidirnecessary,d
+build/web/demos/bidirnecessary/Makefile,f
+build/web/demos/bidirnecessary/Makefile.prj.inc,f
+build/web/demos/dh-place,d
+build/web/demos/dh-place/Makefile,f
+build/web/demos/dh-place/Makefile.prj.inc,f
+build/web/demos/dijkstra,d
+build/web/demos/dijkstra/Makefile,f
+build/web/demos/dijkstra/Makefile.prj.inc,f
+build/web/demos/dynamic-phi,d
+build/web/demos/dynamic-phi/Makefile,f
+build/web/demos/dynamic-phi/Makefile.prj.inc,f
+build/web/demos/fastmap,d
+build/web/demos/fastmap/Makefile,f
+build/web/demos/fastmap/Makefile.prj.inc,f
+build/web/demos/gridabstraction,d
+build/web/demos/gridabstraction/Makefile,f
+build/web/demos/gridabstraction/Makefile.prj.inc,f
+build/web/demos/ida,d
+build/web/demos/ida/Makefile,f
+build/web/demos/ida/Makefile.prj.inc,f
+build/web/demos/idastar,d
+build/web/demos/idastar/Makefile,f
+build/web/demos/idastar/Makefile.prj.inc,f
+build/web/demos/inconsistency-graph,d
+build/web/demos/inconsistency-graph/Makefile,f
+build/web/demos/inconsistency-graph/Makefile.prj.inc,f
+build/web/demos/multi-target,d
+build/web/demos/multi-target/Makefile,f
+build/web/demos/multi-target/Makefile.prj.inc,f
+build/web/demos/pancake,d
+build/web/demos/pancake/Makefile,f
+build/web/demos/pancake/Makefile.prj.inc,f
+build/web/demos/racetrack,d
+build/web/demos/racetrack/Makefile,f
+build/web/demos/racetrack/Makefile.prj.inc,f
+build/web/demos/reach,d
+build/web/demos/reach/Makefile,f
+build/web/demos/reach/Makefile.prj.inc,f
+build/web/demos/suboptimal-map,d
+build/web/demos/suboptimal-map/Makefile,f
+build/web/demos/suboptimal-map/Makefile.prj.inc,f
+build/web/demos/transit-routing-maps,d
+build/web/demos/transit-routing-maps/Makefile,f
+build/web/demos/transit-routing-maps/Makefile.prj.inc,f
+build/web/demos/witness,d
+build/web/demos/witness/Makefile,f
+build/web/demos/witness/Makefile.prj.inc,f
+build/web/demos/witness3,d
+build/web/demos/witness3/Makefile,f
+build/web/demos/witness3/Makefile.prj.inc,f
+build/web/environments,d
+build/web/environments/Makefile,f
+build/web/environments/Makefile.prj.inc,f
+build/web/envutil,d
+build/web/envutil/Makefile,f
+build/web/envutil/Makefile.prj.inc,f
+build/web/generic,d
+build/web/generic/Makefile,f
+build/web/generic/Makefile.prj.inc,f
+build/web/graph,d
+build/web/graph/Makefile,f
+build/web/graph/Makefile.prj.inc,f
+build/web/graphalgorithms,d
+build/web/graphalgorithms/Makefile,f
+build/web/graphalgorithms/Makefile.prj.inc,f
+build/web/grids,d
+build/web/grids/Makefile,f
+build/web/grids/Makefile.prj.inc,f
+build/web/gui,d
+build/web/gui/GL,d
+build/web/gui/GL/Makefile,f
+build/web/gui/GL/Makefile.prj.inc,f
+build/web/gui/Makefile,f
+build/web/gui/Makefile.prj.inc,f
+build/web/gui/STUB,d
+build/web/gui/STUB/Makefile,f
+build/web/gui/STUB/Makefile.prj.inc,f
+build/web/gui/web,d
+build/web/gui/web/Makefile,f
+build/web/gui/web/Makefile.prj.inc,f
+build/web/learning,d
+build/web/learning/Makefile,f
+build/web/learning/Makefile.prj.inc,f
+build/web/mapalgorithms,d
+build/web/mapalgorithms/Makefile,f
+build/web/mapalgorithms/Makefile.prj.inc,f
+build/web/papers,d
+build/web/papers/DSDWA,d
+build/web/papers/DSDWA/Makefile,f
+build/web/papers/DSDWA/Makefile.prj.inc,f
+build/web/papers/DWA,d
+build/web/papers/DWA/Makefile,f
+build/web/papers/DWA/Makefile.prj.inc,f
+build/web/papers/FMDH,d
+build/web/papers/FMDH/Makefile,f
+build/web/papers/FMDH/Makefile.prj.inc,f
+build/web/papers/TheWitnessEditor,d
+build/web/papers/TheWitnessEditor/Makefile,f
+build/web/papers/TheWitnessEditor/Makefile.prj.inc,f
+build/web/search,d
+build/web/search/Makefile,f
+build/web/search/Makefile.prj.inc,f
+build/web/shared,d
+build/web/shared/Makefile,f
+build/web/shared/Makefile.prj.inc,f
+build/web/simulation,d
+build/web/simulation/Makefile,f
+build/web/simulation/Makefile.prj.inc,f
+build/web/utils,d
+build/web/utils/Makefile,f
+build/web/utils/Makefile.prj.inc,f
+demos,d
+demos/ACA,d
+demos/ACA/Driver.cpp,f
+demos/ACA/Driver.h,f
+demos/BOA,d
+demos/BOA/Driver.cpp,f
+demos/BOA/Driver.h,f
+demos/BOBA,d
+demos/BOBA/BOBAStar.h,f
+demos/BOBA/Driver.cpp,f
+demos/BOBA/Driver.h,f
+demos/DFID,d
+demos/DFID/Driver.cpp,f
+demos/DFID/Driver.h,f
+demos/GMX,d
+demos/GMX/Driver.cpp,f
+demos/GMX/Driver.h,f
+demos/JPS,d
+demos/JPS/Driver.cpp,f
+demos/JPS/Driver.h,f
+demos/STP,d
+demos/STP/Driver.cpp,f
+demos/STP/Driver.h,f
+demos/TOH,d
+demos/TOH/Driver.cpp,f
+demos/TOH/Driver.h,f
+demos/astar-map,d
+demos/astar-map/Driver.cpp,f
+demos/astar-map/Driver.h,f
+demos/astar,d
+demos/astar/Driver.cpp,f
+demos/astar/Driver.h,f
+demos/astarida,d
+demos/astarida/AStarIDAStar.h,f
+demos/astarida/Driver.cpp,f
+demos/astarida/Driver.h,f
+demos/bb,d
+demos/bb/Driver.cpp,f
+demos/bb/Driver.h,f
+demos/bidir,d
+demos/bidir/Driver.cpp,f
+demos/bidir/Driver.h,f
+demos/bidirnecessary,d
+demos/bidirnecessary/Driver.cpp,f
+demos/bidirnecessary/Driver.h,f
+demos/canonical-dijkstra,d
+demos/canonical-dijkstra/Driver.cpp,f
+demos/canonical-dijkstra/Driver.h,f
+demos/canonical-maps,d
+demos/canonical-maps/Sample.cpp,f
+demos/canonical-maps/Sample.h,f
+demos/dh-place,d
+demos/dh-place/Driver.cpp,f
+demos/dh-place/Driver.h,f
+demos/dh,d
+demos/dh/Driver.cpp,f
+demos/dh/Driver.h,f
+demos/dijkstra,d
+demos/dijkstra/Driver.cpp,f
+demos/dijkstra/Driver.h,f
+demos/dynamic-phi,d
+demos/dynamic-phi/Driver.cpp,f
+demos/dynamic-phi/Driver.h,f
+demos/fastmap,d
+demos/fastmap/Driver.cpp,f
+demos/fastmap/Driver.h,f
+demos/gridabstraction,d
+demos/gridabstraction/Driver.cpp,f
+demos/gridabstraction/Driver.h,f
+demos/ibex,d
+demos/ibex/Driver.cpp,f
+demos/ibex/Driver.h,f
+demos/idastar,d
+demos/idastar/Driver.cpp,f
+demos/idastar/Driver.h,f
+demos/inconsistency-graph,d
+demos/inconsistency-graph/Driver.cpp,f
+demos/inconsistency-graph/Driver.h,f
+demos/kmeans,d
+demos/kmeans/Driver.cpp,f
+demos/kmeans/Driver.h,f
+demos/mm-graph,d
+demos/mm-graph/Driver.cpp,f
+demos/mm-graph/Driver.h,f
+demos/mnist,d
+demos/mnist/Driver.cpp,f
+demos/mnist/Driver.h,f
+demos/multi-target,d
+demos/multi-target/Driver.cpp,f
+demos/multi-target/Driver.h,f
+demos/nbs,d
+demos/nbs/Driver.cpp,f
+demos/nbs/Driver.h,f
+demos/pancake,d
+demos/pancake/Driver.cpp,f
+demos/pancake/Driver.h,f
+demos/racetrack,d
+demos/racetrack/Driver.cpp,f
+demos/racetrack/Driver.h,f
+demos/rc,d
+demos/rc/Driver.cpp,f
+demos/rc/Driver.h,f
+demos/reach,d
+demos/reach/Driver.cpp,f
+demos/reach/Driver.h,f
+demos/simple-agent,d
+demos/simple-agent/Driver.cpp,f
+demos/simple-agent/Driver.h,f
+demos/suboptimal-map,d
+demos/suboptimal-map/Driver.cpp,f
+demos/suboptimal-map/Driver.h,f
+demos/transit-routing-maps,d
+demos/transit-routing-maps/Driver.cpp,f
+demos/transit-routing-maps/Driver.h,f
+demos/triangulation,d
+demos/triangulation/Driver.cpp,f
+demos/triangulation/Driver.h,f
+demos/triangulation/TriangulationEnvironment.cpp,f
+demos/triangulation/TriangulationEnvironment.h,f
+demos/witness,d
+demos/witness/Driver.cpp,f
+demos/witness/Driver.h,f
+demos/witness3,d
+demos/witness3/Driver.cpp,f
+demos/witness3/Driver.h,f
+deprecated,d
+deprecated/coprobber,d
+deprecated/coprobber/AbstractGraphMapHeuristic.h,f
+deprecated/coprobber/CRSimulation.h,f
+deprecated/coprobber/CopRobber.cpp,f
+deprecated/coprobber/CopRobber.h,f
+deprecated/coprobber/CopRobberEnvironment.h,f
+deprecated/coprobber/CopRobberGame.cpp,f
+deprecated/coprobber/CopRobberGame.h,f
+deprecated/coprobber/DSBestResponse.cpp,f
+deprecated/coprobber/DSBestResponse.h,f
+deprecated/coprobber/DSCREnvironment.cpp,f
+deprecated/coprobber/DSCREnvironment.h,f
+deprecated/coprobber/DSCover.h,f
+deprecated/coprobber/DSCover2.h,f
+deprecated/coprobber/DSDAM.cpp,f
+deprecated/coprobber/DSDAM.h,f
+deprecated/coprobber/DSDATPDijkstra.cpp,f
+deprecated/coprobber/DSDATPDijkstra.h,f
+deprecated/coprobber/DSDijkstra.cpp,f
+deprecated/coprobber/DSDijkstra.h,f
+deprecated/coprobber/DSDijkstra_MemOptim.cpp,f
+deprecated/coprobber/DSDijkstra_MemOptim.h,f
+deprecated/coprobber/DSHeuristicGreedy.h,f
+deprecated/coprobber/DSIDAM.cpp,f
+deprecated/coprobber/DSIDAM.h,f
+deprecated/coprobber/DSIDAM2.cpp,f
+deprecated/coprobber/DSIDAM2.h,f
+deprecated/coprobber/DSIDFPN.cpp,f
+deprecated/coprobber/DSIDFPN.h,f
+deprecated/coprobber/DSMinimax.h,f
+deprecated/coprobber/DSPRAStarCop.cpp,f
+deprecated/coprobber/DSPRAStarCop.h,f
+deprecated/coprobber/DSRMAStar.cpp,f
+deprecated/coprobber/DSRMAStar.h,f
+deprecated/coprobber/DSRandomBeacons.cpp,f
+deprecated/coprobber/DSRandomBeacons.h,f
+deprecated/coprobber/DSRobberAlgorithm.h,f
+deprecated/coprobber/DSTPDijkstra.h,f
+deprecated/coprobber/Dijkstra.cpp,f
+deprecated/coprobber/Dijkstra.h,f
+deprecated/coprobber/IPNSearch.h,f
+deprecated/coprobber/IPNTTables.h,f
+deprecated/coprobber/IPNTTables_optimized.h,f
+deprecated/coprobber/JRobinson.cpp,f
+deprecated/coprobber/JRobinson.h,f
+deprecated/coprobber/MarkovGame.h,f
+deprecated/coprobber/MaximumNormAbstractGraphMapHeuristic.h,f
+deprecated/coprobber/MaximumNormGraphMapHeuristic.h,f
+deprecated/coprobber/Minimax.cpp,f
+deprecated/coprobber/Minimax.h,f
+deprecated/coprobber/MinimaxAStar.cpp,f
+deprecated/coprobber/MinimaxAStar.h,f
+deprecated/coprobber/MinimaxAStar_optimized.cpp,f
+deprecated/coprobber/MinimaxAStar_optimized.h,f
+deprecated/coprobber/Minimax_optimized.cpp,f
+deprecated/coprobber/Minimax_optimized.h,f
+deprecated/coprobber/MultiAgentEnvironment.h,f
+deprecated/coprobber/MultilevelCopRobberGame.cpp,f
+deprecated/coprobber/MultilevelCopRobberGame.h,f
+deprecated/coprobber/MultilevelMarkovGame.h,f
+deprecated/coprobber/MyHash.cpp,f
+deprecated/coprobber/MyHash.h,f
+deprecated/coprobber/MySearchUnit.cpp,f
+deprecated/coprobber/MySearchUnit.h,f
+deprecated/coprobber/PerfectGraphHeuristic.h,f
+deprecated/coprobber/RobberUnit.cpp,f
+deprecated/coprobber/RobberUnit.h,f
+deprecated/coprobber/TIDAStar.h,f
+deprecated/coprobber/TIDAStar_optimized.cpp,f
+deprecated/coprobber/TIDAStar_optimized.h,f
+deprecated/coprobber/TwoCopsDijkstra.cpp,f
+deprecated/coprobber/TwoCopsDijkstra.h,f
+deprecated/coprobber/TwoCopsDijkstra2.cpp,f
+deprecated/coprobber/TwoCopsDijkstra2.h,f
+deprecated/coprobber/TwoCopsRMAStar.cpp,f
+deprecated/coprobber/TwoCopsRMAStar.h,f
+deprecated/coprobber/TwoCopsTIDAStar.cpp,f
+deprecated/coprobber/TwoCopsTIDAStar.h,f
+deprecated/coprobber/TwoPlayerDijkstra.cpp,f
+deprecated/coprobber/TwoPlayerDijkstra.h,f
+deprecated/coprobber/dscrsimulation,d
+deprecated/coprobber/dscrsimulation/DSCRSimulation.h,f
+deprecated/coprobber/dscrsimulation/OptimalUnit.cpp,f
+deprecated/coprobber/dscrsimulation/OptimalUnit.h,f
+deprecated/coprobber/dscrsimulation/PRAStarGraphUnit.cpp,f
+deprecated/coprobber/dscrsimulation/PRAStarGraphUnit.h,f
+deprecated/coprobber/dscrsimulation/PRAStarMapUnit.cpp,f
+deprecated/coprobber/dscrsimulation/PRAStarMapUnit.h,f
+deprecated/coprobber/dscrsimulation/TrailMaxUnit.cpp,f
+deprecated/coprobber/dscrsimulation/TrailMaxUnit.h,f
+deprecated/coprobber/scripts,d
+deprecated/coprobber/scripts/column_differ.php,f
+deprecated/coprobber/scripts/countvertices.php,f
+deprecated/coprobber/scripts/evaluate_runtime.php,f
+deprecated/coprobber/scripts/generate_perrun_analysis.php,f
+deprecated/coprobber/scripts/generate_point_cloud.php,f
+deprecated/coprobber/scripts/measure_exploitability.php,f
+deprecated/coprobber/scripts/split_mapfiles.php,f
+deprecated/cpdb,d
+deprecated/cpdb/BidirectionalGraphEnvironment.cpp,f
+deprecated/cpdb/BidirectionalGraphEnvironment.h,f
+deprecated/cpdb/GraphCanonicalHeuristic.cpp,f
+deprecated/cpdb/GraphCanonicalHeuristic.h,f
+deprecated/cpdb/LLPDB.cpp,f
+deprecated/cpdb/LLPDB.h,f
+deprecated/dynamicsearch,d
+deprecated/dynamicsearch/BeamNode.h,f
+deprecated/dynamicsearch/GeneralBeamSearch.cpp,f
+deprecated/dynamicsearch/GeneralBeamSearch.h,f
+deprecated/dynamicsearch/GeneralBulb.cpp,f
+deprecated/dynamicsearch/GeneralBulb.h,f
+deprecated/dynamicsearch/GeneralIDA.cpp,f
+deprecated/dynamicsearch/GeneralIDA.h,f
+deprecated/dynamicsearch/GeneralRBFS.cpp,f
+deprecated/dynamicsearch/GeneralRBFS.h,f
+deprecated/dynamicsearch/GenericStepAlgorithm.h,f
+deprecated/dynamicsearch/RandomSortingIDA.cpp,f
+deprecated/dynamicsearch/RandomSortingIDA.h,f
+deprecated/dynamicsearch/SortingIDA.cpp,f
+deprecated/dynamicsearch/SortingIDA.h,f
+deprecated/dynamicsearch/TurnTakingSimulation.cpp,f
+deprecated/dynamicsearch/TurnTakingSimulation.h,f
+deprecated/dynamicsearch/dynsearch.cpp,f
+deprecated/dynamicsearch/dynsearch.h,f
+deprecated/dynamicsearch/experiment_basics.cpp,f
+deprecated/dynamicsearch/experiment_basics.h,f
+deprecated/dynamicsearch/input,d
+deprecated/dynamicsearch/input/12pancake_1000,f
+deprecated/dynamicsearch/input/13pancake_1000,f
+deprecated/dynamicsearch/input/14pancake_1000,f
+deprecated/dynamicsearch/input/16pancake_1000,f
+deprecated/dynamicsearch/input/18pancake_1000,f
+deprecated/dynamicsearch/input/20pancake_1000,f
+deprecated/dynamicsearch/input/3x6_1000,f
+deprecated/dynamicsearch/input/4x4_100,f
+deprecated/dynamicsearch/input/4x4_1000,f
+deprecated/dynamicsearch/input/4x4_1000_info,f
+deprecated/dynamicsearch/input/4x4_100_info,f
+deprecated/dynamicsearch/input/4x5_1000,f
+deprecated/dynamicsearch/input/5x4_1000,f
+deprecated/dynamicsearch/input/6x6_1000,f
+deprecated/dynamicsearch/input/7x7_1000,f
+deprecated/inconsistent.lv,d
+deprecated/inconsistent.lv/mymain.cpp,f
+deprecated/inconsistent.lv/readme.txt,f
+deprecated/lv.pathfinding,d
+deprecated/lv.pathfinding/benchmarkfull.cpp,f
+deprecated/lv.pathfinding/list.txt,f
+deprecated/lv.pathfinding/readme.txt,f
+deprecated/lv.topspin,d
+deprecated/lv.topspin/main.cpp,f
+deprecated/lv.topspin/readme.txt,f
+deprecated/mc-movement,d
+deprecated/mc-movement/Driver.cpp,f
+deprecated/mc-movement/Driver.h,f
+deprecated/measure_inconsistency,d
+deprecated/measure_inconsistency/measures.cpp,f
+deprecated/nathan,d
+deprecated/nathan/Sample.cpp,f
+deprecated/nathan/Sample.h,f
+deprecated/sfbds,d
+deprecated/sfbds/MyDiffHeuristic.h,f
+deprecated/sfbds/astar.cpp,f
+deprecated/sfbds/astar.h,f
+deprecated/sfbds/idastar.cpp,f
+deprecated/sfbds/idastar.h,f
+deprecated/sfbds/optimalIDAStar.cpp,f
+deprecated/sfbds/optimalIDAStar.h,f
+deprecated/sfbds/sfbds.cpp,f
+deprecated/sfbds/statehash.cpp,f
+deprecated/sfbds/statehash.h,f
+docs,d
+docs/Doxyfile,f
+docs/apps.dox,f
+docs/demos.dox,f
+docs/doxygen.css,f
+docs/footer.html,f
+docs/header.html,f
+docs/hog.dox,f
+environments,d
+environments/Airplane.cpp,f
+environments/Airplane.h,f
+environments/BurnedPancakePuzzle.cpp,f
+environments/BurnedPancakePuzzle.h,f
+environments/CanonicalGraphEnvironment.cpp,f
+environments/CanonicalGraphEnvironment.h,f
+environments/CanonicalGrid.cpp,f
+environments/CanonicalGrid.h,f
+environments/ConfigEnvironment.cpp,f
+environments/ConfigEnvironment.h,f
+environments/Directional2DEnvironment.cpp,f
+environments/Directional2DEnvironment.h,f
+environments/DynamicWeightedGrid.cpp,f
+environments/DynamicWeightedGrid.h,f
+environments/Fling.cpp,f
+environments/Fling.h,f
+environments/FlipSide.cpp,f
+environments/FlipSide.h,f
+environments/GraphEnvironment.cpp,f
+environments/GraphEnvironment.h,f
+environments/GraphRefinementEnvironment.cpp,f
+environments/GraphRefinementEnvironment.h,f
+environments/Hexagon.cpp,f
+environments/Hexagon.h,f
+environments/MNAgentPuzzle.cpp,f
+environments/MNAgentPuzzle.h,f
+environments/MNPuzzle.cpp,f
+environments/MNPuzzle.h,f
+environments/Map2DConstrainedEnvironment.cpp,f
+environments/Map2DConstrainedEnvironment.h,f
+environments/Map2DEnvironment.cpp,f
+environments/Map2DEnvironment.h,f
+environments/Map2DHeading.cpp,f
+environments/Map2DHeading.h,f
+environments/Map2DSectorAbstractionEnvironment.cpp,f
+environments/Map2DSectorAbstractionEnvironment.h,f
+environments/Map3DGrid.cpp,f
+environments/Map3DGrid.h,f
+environments/MinimalSectorAbstraction.cpp,f
+environments/MinimalSectorAbstraction.h,f
+environments/MotionCaptureMovement.cpp,f
+environments/MotionCaptureMovement.h,f
+environments/MountainCar.cpp,f
+environments/MountainCar.h,f
+environments/NQueens.cpp,f
+environments/NQueens.h,f
+environments/NaryTree.cpp,f
+environments/NaryTree.h,f
+environments/PancakePuzzle.h,f
+environments/PermutationPuzzleEnvironment.cpp,f
+environments/PermutationPuzzleEnvironment.h,f
+environments/RC.cpp,f
+environments/RC.h,f
+environments/Racetrack.cpp,f
+environments/Racetrack.h,f
+environments/RoadMap.cpp,f
+environments/RoadMap.h,f
+environments/RoboticArm.cpp,f
+environments/RoboticArm.h,f
+environments/RubiksCube.cpp,f
+environments/RubiksCube.h,f
+environments/RubiksCube7Edges.cpp,f
+environments/RubiksCube7Edges.h,f
+environments/RubiksCubeCorners.cpp,f
+environments/RubiksCubeCorners.h,f
+environments/RubiksCubeEdges.cpp,f
+environments/RubiksCubeEdges.h,f
+environments/SFBDPancakePuzzle.cpp,f
+environments/SFBDPancakePuzzle.h,f
+environments/SequenceAlignment.cpp,f
+environments/SequenceAlignment.h,f
+environments/SnakeBird.cpp,f
+environments/SnakeBird.h,f
+environments/SteeringEnvironment.cpp,f
+environments/SteeringEnvironment.h,f
+environments/TOH.h,f
+environments/TopSpin.cpp,f
+environments/TopSpin.h,f
+environments/TopSpinGraph.cpp,f
+environments/TopSpinGraph.h,f
+environments/VoxelGrid.cpp,f
+environments/VoxelGrid.h,f
+environments/Voxels.cpp,f
+environments/Voxels.h,f
+environments/WeightedMap2DEnvironment.cpp,f
+environments/WeightedMap2DEnvironment.h,f
+environments/Witness.h,f
+envutil,d
+envutil/GraphInconsistencyInstances.cpp,f
+envutil/GraphInconsistencyInstances.h,f
+envutil/PancakeInstances.cpp,f
+envutil/PancakeInstances.h,f
+envutil/PuzzleInferenceRule.h,f
+envutil/RubiksInstances.cpp,f
+envutil/RubiksInstances.h,f
+envutil/STPInstances.cpp,f
+envutil/STPInstances.h,f
+envutil/TOHWrapper.h,f
+envutil/TSInstances.h,f
+envutil/VoxelTriangleExtraction.cpp,f
+envutil/VoxelTriangleExtraction.h,f
+generic,d
+generic/AStarEpsilon.h,f
+generic/AbstractWeightedSearchAlgorithm.h,f
+generic/AnchorSearchUtils.h,f
+generic/BAE.h,f
+generic/BFS.h,f
+generic/BOAStar.h,f
+generic/BiFS.h,f
+generic/BidirGreedyBestFirstFrontier.cpp,f
+generic/BidirGreedyBestFirstFrontier.h,f
+generic/BidirectionalDijkstra.h,f
+generic/BidirectionalGreedyBestFirst.cpp,f
+generic/BidirectionalGreedyBestFirst.h,f
+generic/DFID.h,f
+generic/DFS.h,f
+generic/DNode.h,f
+generic/DVCBS.h,f
+generic/DelayedHeuristicAStar.h,f
+generic/DynamicPotentialSearch.h,f
+generic/EBSearch.h,f
+generic/EDAStar.h,f
+generic/EPEAStar.h,f
+generic/EpisodicTAS.h,f
+generic/FastDict.h,f
+generic/FastMap.h,f
+generic/FastTAS.h,f
+generic/Focal.h,f
+generic/FocalAdd.h,f
+generic/FrontierBFS.h,f
+generic/GenericAStar.h,f
+generic/GenericPatrolUnit.h,f
+generic/GenericSearchAlgorithm.h,f
+generic/GenericSearchUnit.h,f
+generic/GraphCheck.h,f
+generic/GreedyAnchorSearch.cpp,f
+generic/GreedyAnchorSearch.h,f
+generic/GreedyDMUnit.h,f
+generic/HeuristicError.h,f
+generic/IBEX.h,f
+generic/IDAStar.h,f
+generic/IDAStarCR.h,f
+generic/IOS.h,f
+generic/IncrementalBFS.h,f
+generic/IncrementalBGS.h,f
+generic/IncrementalBTS.h,f
+generic/IncrementalDFID.h,f
+generic/IncrementalIDA.h,f
+generic/MM.h,f
+generic/MultiTAS.h,f
+generic/MultipleAdditiveHeuristic.h,f
+generic/NBS.h,f
+generic/OldTemplateAStar.h,f
+generic/OptimisticSearch.h,f
+generic/PEAStar.h,f
+generic/ParallelAStarIDAStar.h,f
+generic/ParallelIDAStar.h,f
+generic/PureHybridSearch.h,f
+generic/PuzzleEntropy.h,f
+generic/QuadTree.cpp,f
+generic/QuadTree.h,f
+generic/RAS.h,f
+generic/RAS2.h,f
+generic/RASFast.h,f
+generic/RASS.h,f
+generic/RandomBFS.cpp,f
+generic/RandomBFS.h,f
+generic/RandomUnit.h,f
+generic/SFIDAStar.h,f
+generic/TAS.h,f
+generic/TAS2.h,f
+generic/TASA.h,f
+generic/TASA2.h,f
+generic/TASH.h,f
+generic/TASOpt.h,f
+generic/TASS.h,f
+generic/TASS2.h,f
+generic/TASS3.h,f
+generic/TASS4.h,f
+generic/TASS5.h,f
+generic/TASTest.h,f
+generic/TASTest2.h,f
+generic/TTBS.h,f
+generic/TemplateAStar.h,f
+generic/TemporalSearch.h,f
+generic/UnitCostBidirectionalBFS.h,f
+generic/VisualizableGenericSearchAlgorithm.h,f
+generic/WeightedVertexGraph.h,f
+generic/fMM.h,f
+graph,d
+graph/Graph.cpp,f
+graph/Graph.h,f
+graphalgorithms,d
+graphalgorithms/AStarDelay.cpp,f
+graphalgorithms/AStarDelay.h,f
+graphalgorithms/FloydWarshall.cpp,f
+graphalgorithms/FloydWarshall.h,f
+graphalgorithms/GraphAlgorithm.cpp,f
+graphalgorithms/GraphAlgorithm.h,f
+graphalgorithms/Heap.cpp,f
+graphalgorithms/Heap.h,f
+graphalgorithms/MeroB.cpp,f
+graphalgorithms/MeroB.h,f
+graphalgorithms/Path.cpp,f
+graphalgorithms/Path.h,f
+graphalgorithms/Prim.cpp,f
+graphalgorithms/Prim.h,f
+graphalgorithms/Propagation.cpp,f
+graphalgorithms/Propagation.h,f
+grids,d
+grids/BoundingBox.cpp,f
+grids/BoundingBox.h,f
+grids/CanonicalDijkstra.cpp,f
+grids/CanonicalDijkstra.h,f
+grids/CanonicalReach.cpp,f
+grids/CanonicalReach.h,f
+grids/GridHeuristics.cpp,f
+grids/GridHeuristics.h,f
+grids/JPS.cpp,f
+grids/JPS.h,f
+grids/Reach.cpp,f
+grids/Reach.h,f
+grids/Transit.cpp,f
+grids/Transit.h,f
+gui,d
+gui/Common.cpp,f
+gui/Common.h,f
+gui/GLUThog.cpp,f
+gui/GLUThog.h,f
+gui/MAC,d
+gui/MAC/HID Support,d
+gui/MAC/HID Support/HIDSupport.cpp,f
+gui/MAC/HID Support/HIDSupport.h,f
+gui/MAC/HID Support/HID_Config_Utilities.cpp,f
+gui/MAC/HID Support/HID_Config_Utilities.h,f
+gui/MAC/HID Support/HID_Error_Handler.cpp,f
+gui/MAC/HID Support/HID_Error_Handler.h,f
+gui/MAC/HID Support/HID_Name_Lookup.cpp,f
+gui/MAC/HID Support/HID_Name_Lookup.h,f
+gui/MAC/HID Support/HID_Queue_Utilities.cpp,f
+gui/MAC/HID Support/HID_Queue_Utilities.h,f
+gui/MAC/HID Support/HID_Utilities.cpp,f
+gui/MAC/HID Support/HID_Utilities.h,f
+gui/MAC/HID Support/HID_Utilities_External.h,f
+gui/MAC/HID Support/HID_Utilities_Internal.h,f
+gui/MAC/drawInfo.h,f
+gui/MAC/macGlCheck.cpp,f
+gui/MAC/macGlCheck.h,f
+gui/MAC/mac_hog.cpp,f
+gui/SFML_HOG.cpp,f
+gui/SFML_HOG.h,f
+gui/STUB,d
+gui/STUB/GL,d
+gui/STUB/GL/gl.cpp,f
+gui/STUB/GL/gl.h,f
+gui/STUB/GL/glut.cpp,f
+gui/STUB/GL/glut.h,f
+gui/STUB/SFML,d
+gui/STUB/SFML/OpenGL.cpp,f
+gui/STUB/SFML/OpenGL.hpp,f
+gui/STUB/SFML/Window.cpp,f
+gui/STUB/SFML/Window.hpp,f
+gui/TextBox.cpp,f
+gui/TextBox.h,f
+gui/Trackball.cpp,f
+gui/Trackball.h,f
+gui/web,d
+gui/web/html_hog.cpp,f
+learning,d
+learning/FLRTAStar.h,f
+learning/HLRTAStar.h,f
+learning/HeuristicLearningMeasure.h,f
+learning/LRTAStar.h,f
+learning/LSSLRTAStar.h,f
+learning/LearningAlgorithm.h,f
+learning/LearningUnit.h,f
+learning/MPLRTAStar.h,f
+learning/daLRTAStar.h,f
+learning/gLSSLRTAStar.h,f
+mapalgorithms,d
+mapalgorithms/MapUnit.cpp,f
+mapalgorithms/MapUnit.h,f
+mapalgorithms/RHRUnit.cpp,f
+mapalgorithms/RHRUnit.h,f
+mapalgorithms/RandomUnits.cpp,f
+mapalgorithms/RandomUnits.h,f
+maps,d
+maps/Readme.md,f
+maps/bigMaps,d
+maps/bigMaps/307.map,f
+maps/bigMaps/516.map,f
+maps/bigMaps/600.map,f
+maps/bigMaps/603.map,f
+maps/bigMaps/701.map,f
+maps/coprobber,d
+maps/coprobber/optimality_sets,d
+maps/coprobber/optimality_sets/maps_set1,f
+maps/coprobber/optimality_sets/maps_set2,f
+maps/coprobber/optimality_sets/maps_set3,f
+maps/coprobber/optimality_sets/maps_set4,f
+maps/coprobber/optimality_sets/maps_set5,f
+maps/coprobber/optimality_sets/problem_set1.dat,f
+maps/coprobber/optimality_sets/problem_set1_map1.map,f
+maps/coprobber/optimality_sets/problem_set1_map10.map,f
+maps/coprobber/optimality_sets/problem_set1_map11.map,f
+maps/coprobber/optimality_sets/problem_set1_map12.map,f
+maps/coprobber/optimality_sets/problem_set1_map13.map,f
+maps/coprobber/optimality_sets/problem_set1_map14.map,f
+maps/coprobber/optimality_sets/problem_set1_map15.map,f
+maps/coprobber/optimality_sets/problem_set1_map2.map,f
+maps/coprobber/optimality_sets/problem_set1_map3.map,f
+maps/coprobber/optimality_sets/problem_set1_map4.map,f
+maps/coprobber/optimality_sets/problem_set1_map5.map,f
+maps/coprobber/optimality_sets/problem_set1_map6.map,f
+maps/coprobber/optimality_sets/problem_set1_map7.map,f
+maps/coprobber/optimality_sets/problem_set1_map8.map,f
+maps/coprobber/optimality_sets/problem_set1_map9.map,f
+maps/coprobber/optimality_sets/problem_set2.dat,f
+maps/coprobber/optimality_sets/problem_set2_map10.map,f
+maps/coprobber/optimality_sets/problem_set2_map11.map,f
+maps/coprobber/optimality_sets/problem_set2_map12.map,f
+maps/coprobber/optimality_sets/problem_set2_map13.map,f
+maps/coprobber/optimality_sets/problem_set2_map14.map,f
+maps/coprobber/optimality_sets/problem_set2_map15.map,f
+maps/coprobber/optimality_sets/problem_set2_map16.map,f
+maps/coprobber/optimality_sets/problem_set2_map17.map,f
+maps/coprobber/optimality_sets/problem_set2_map18.map,f
+maps/coprobber/optimality_sets/problem_set2_map19.map,f
+maps/coprobber/optimality_sets/problem_set2_map20.map,f
+maps/coprobber/optimality_sets/problem_set2_map6.map,f
+maps/coprobber/optimality_sets/problem_set2_map7.map,f
+maps/coprobber/optimality_sets/problem_set2_map8.map,f
+maps/coprobber/optimality_sets/problem_set2_map9.map,f
+maps/coprobber/optimality_sets/problem_set3.dat,f
+maps/coprobber/optimality_sets/problem_set3_map16.map,f
+maps/coprobber/optimality_sets/problem_set3_map17.map,f
+maps/coprobber/optimality_sets/problem_set3_map18.map,f
+maps/coprobber/optimality_sets/problem_set3_map19.map,f
+maps/coprobber/optimality_sets/problem_set3_map20.map,f
+maps/coprobber/optimality_sets/problem_set3_map21.map,f
+maps/coprobber/optimality_sets/problem_set3_map22.map,f
+maps/coprobber/optimality_sets/problem_set3_map23.map,f
+maps/coprobber/optimality_sets/problem_set3_map24.map,f
+maps/coprobber/optimality_sets/problem_set3_map25.map,f
+maps/coprobber/optimality_sets/problem_set3_map26.map,f
+maps/coprobber/optimality_sets/problem_set3_map27.map,f
+maps/coprobber/optimality_sets/problem_set3_map28.map,f
+maps/coprobber/optimality_sets/problem_set3_map29.map,f
+maps/coprobber/optimality_sets/problem_set3_map30.map,f
+maps/coprobber/optimality_sets/problem_set3_map31.map,f
+maps/coprobber/optimality_sets/problem_set3_map32.map,f
+maps/coprobber/optimality_sets/problem_set3_map33.map,f
+maps/coprobber/optimality_sets/problem_set3_map34.map,f
+maps/coprobber/optimality_sets/problem_set3_map35.map,f
+maps/coprobber/optimality_sets/problem_set4.dat,f
+maps/coprobber/optimality_sets/problem_set4_map20.map,f
+maps/coprobber/optimality_sets/problem_set4_map21.map,f
+maps/coprobber/optimality_sets/problem_set4_map22.map,f
+maps/coprobber/optimality_sets/problem_set4_map23.map,f
+maps/coprobber/optimality_sets/problem_set4_map24.map,f
+maps/coprobber/optimality_sets/problem_set4_map25.map,f
+maps/coprobber/optimality_sets/problem_set4_map26.map,f
+maps/coprobber/optimality_sets/problem_set4_map27.map,f
+maps/coprobber/optimality_sets/problem_set4_map28.map,f
+maps/coprobber/optimality_sets/problem_set4_map29.map,f
+maps/coprobber/optimality_sets/problem_set4_map30.map,f
+maps/coprobber/optimality_sets/problem_set4_map31.map,f
+maps/coprobber/optimality_sets/problem_set4_map32.map,f
+maps/coprobber/optimality_sets/problem_set4_map33.map,f
+maps/coprobber/optimality_sets/problem_set4_map34.map,f
+maps/coprobber/optimality_sets/problem_set4_map35.map,f
+maps/coprobber/optimality_sets/problem_set4_map36.map,f
+maps/coprobber/optimality_sets/problem_set4_map37.map,f
+maps/coprobber/optimality_sets/problem_set4_map38.map,f
+maps/coprobber/optimality_sets/problem_set4_map39.map,f
+maps/coprobber/optimality_sets/problem_set5.dat,f
+maps/coprobber/optimality_sets/problem_set5_map30.map,f
+maps/coprobber/optimality_sets/problem_set5_map31.map,f
+maps/coprobber/optimality_sets/problem_set5_map32.map,f
+maps/coprobber/optimality_sets/problem_set5_map33.map,f
+maps/coprobber/optimality_sets/problem_set5_map34.map,f
+maps/coprobber/optimality_sets/problem_set5_map35.map,f
+maps/coprobber/optimality_sets/problem_set5_map36.map,f
+maps/coprobber/optimality_sets/problem_set5_map37.map,f
+maps/coprobber/optimality_sets/problem_set5_map38.map,f
+maps/coprobber/optimality_sets/problem_set5_map39.map,f
+maps/coprobber/optimality_sets/problem_set5_map40.map,f
+maps/coprobber/optimality_sets/problem_set5_map41.map,f
+maps/coprobber/optimality_sets/problem_set5_map42.map,f
+maps/coprobber/optimality_sets/problem_set5_map43.map,f
+maps/coprobber/optimality_sets/problem_set5_map44.map,f
+maps/coprobber/optimality_sets/problem_set5_map45.map,f
+maps/coprobber/optimality_sets/problem_set5_map46.map,f
+maps/coprobber/optimality_sets/problem_set5_map47.map,f
+maps/coprobber/optimality_sets/problem_set5_map48.map,f
+maps/coprobber/optimality_sets/problem_set5_map49.map,f
+maps/coprobber/optimality_sets_two_cops,d
+maps/coprobber/optimality_sets_two_cops/map_set_1,f
+maps/coprobber/optimality_sets_two_cops/map_set_2,f
+maps/coprobber/optimality_sets_two_cops/map_set_3,f
+maps/coprobber/optimality_sets_two_cops/map_set_4,f
+maps/coprobber/optimality_sets_two_cops/map_set_5,f
+maps/coprobber/optimality_sets_two_cops/map_set_6,f
+maps/coprobber/optimality_sets_two_cops/problem_map_set_1.dat,f
+maps/coprobber/optimality_sets_two_cops/problem_map_set_2.dat,f
+maps/coprobber/optimality_sets_two_cops/problem_map_set_3.dat,f
+maps/coprobber/optimality_sets_two_cops/problem_map_set_4.dat,f
+maps/coprobber/optimality_sets_two_cops/problem_map_set_5.dat,f
+maps/coprobber/optimality_sets_two_cops/problem_map_set_6.dat,f
+maps/coprobber/optimality_sets_two_cops/readme,f
+maps/coprobber/suboptimality_sets,d
+maps/coprobber/suboptimality_sets/group1_positions.dat,f
+maps/coprobber/suboptimality_sets/group2_positions.dat,f
+maps/coprobber/suboptimality_sets/group3_positions.dat,f
+maps/coprobber/suboptimality_sets/group4_positions.dat,f
+maps/coprobber/suboptimality_sets/map_file_set0,f
+maps/coprobber/suboptimality_sets/map_file_set2,f
+maps/coprobber/suboptimality_sets/map_file_set3,f
+maps/coprobber/suboptimality_sets/map_file_set4,f
+maps/coprobber/suboptimality_sets/map_file_set5,f
+maps/coprobber/suboptimality_sets/map_file_set6,f
+maps/coprobber/suboptimality_sets/map_file_set7,f
+maps/coprobber/suboptimality_sets/set0_positions.dat,f
+maps/coprobber/suboptimality_sets/set2_positions.dat,f
+maps/coprobber/suboptimality_sets/set3_positions.dat,f
+maps/coprobber/suboptimality_sets/set4_positions.dat,f
+maps/coprobber/suboptimality_sets/set5_positions.dat,f
+maps/coprobber/suboptimality_sets/set6_positions.dat,f
+maps/coprobber/suboptimality_sets/set7_positions.dat,f
+maps/local,d
+maps/local/CSC2F.map,f
+maps/local/GRID.map,f
+maps/local/LINE.map,f
+maps/local/adaptive-depth-1.map,f
+maps/local/adaptive-depth-10.map,f
+maps/local/adaptive-depth-11.map,f
+maps/local/adaptive-depth-12.map,f
+maps/local/adaptive-depth-2.map,f
+maps/local/adaptive-depth-3.map,f
+maps/local/adaptive-depth-4.map,f
+maps/local/adaptive-depth-5.map,f
+maps/local/adaptive-depth-6.map,f
+maps/local/adaptive-depth-7.map,f
+maps/local/adaptive-depth-8.map,f
+maps/local/adaptive-depth-9.map,f
+maps/local/bad.map,f
+maps/local/bidir.map,f
+maps/local/bidir2.map,f
+maps/local/bidir3.map,f
+maps/local/bidir4.map,f
+maps/local/bidir5.map,f
+maps/local/bidir6.map,f
+maps/local/bottleneck.map,f
+maps/local/bottleneck2.map,f
+maps/local/bottleneck3.map,f
+maps/local/bottleneck4.map,f
+maps/local/bottleneck5.map,f
+maps/local/cooperate.map,f
+maps/local/corner.map,f
+maps/local/den201d-small.map,f
+maps/local/den407-crop.map,f
+maps/local/dia10x10.map,f
+maps/local/dia30x30.map,f
+maps/local/empty.map,f
+maps/local/empty_64.map,f
+maps/local/ijcai.map,f
+maps/local/intercept.map,f
+maps/local/intercept2.map,f
+maps/local/level0.map,f
+maps/local/level1.map,f
+maps/local/level10.map,f
+maps/local/level2.map,f
+maps/local/level3.map,f
+maps/local/level4.map,f
+maps/local/level5.map,f
+maps/local/level6.map,f
+maps/local/level7.map,f
+maps/local/level8.map,f
+maps/local/level9.map,f
+maps/local/mts.map,f
+maps/local/mts0.map,f
+maps/local/mts1.map,f
+maps/local/mts2.map,f
+maps/local/mts3.map,f
+maps/local/mts4.map,f
+maps/local/mts5.map,f
+maps/local/mts6.map,f
+maps/local/mts7.map,f
+maps/local/mts8.map,f
+maps/local/mts9.map,f
+maps/local/omts.map,f
+maps/local/pacman.map,f
+maps/local/small.map,f
+maps/local/smalltrap.map,f
+maps/local/smalltrap_2.map,f
+maps/local/smalltrap_3.map,f
+maps/local/smalltrap_4.map,f
+maps/local/test_blank_64.map,f
+maps/local/test_coprobber_1.map,f
+maps/local/test_s1.map,f
+maps/local/test_s1_64.map,f
+maps/local/test_s1_ground.map,f
+maps/local/test_s2.map,f
+maps/local/test_s2_64.map,f
+maps/local/test_s3.map,f
+maps/local/test_s3_64.map,f
+maps/local/test_s4_64.map,f
+maps/local/trap.map,f
+maps/snakebird,d
+maps/snakebird/snakebirdPrimer_1.map,f
+maps/snakebird/snakebirdPrimer_1.map.svg,f
+maps/snakebird/snakebirdPrimer_1.pdf,f
+maps/snakebird/snakebirdPrimer_1.png,f
+maps/snakebird/snakebirdPrimer_1.svg,f
+maps/snakebird/snakebirdPrimer_10.map,f
+maps/snakebird/snakebirdPrimer_10.map.svg,f
+maps/snakebird/snakebirdPrimer_10.pdf,f
+maps/snakebird/snakebirdPrimer_10.png,f
+maps/snakebird/snakebirdPrimer_10.svg,f
+maps/snakebird/snakebirdPrimer_11.map,f
+maps/snakebird/snakebirdPrimer_11.map.svg,f
+maps/snakebird/snakebirdPrimer_11.pdf,f
+maps/snakebird/snakebirdPrimer_11.png,f
+maps/snakebird/snakebirdPrimer_11.svg,f
+maps/snakebird/snakebirdPrimer_12.map,f
+maps/snakebird/snakebirdPrimer_12.map.svg,f
+maps/snakebird/snakebirdPrimer_12.pdf,f
+maps/snakebird/snakebirdPrimer_12.png,f
+maps/snakebird/snakebirdPrimer_12.svg,f
+maps/snakebird/snakebirdPrimer_13.map,f
+maps/snakebird/snakebirdPrimer_13.map.svg,f
+maps/snakebird/snakebirdPrimer_13.pdf,f
+maps/snakebird/snakebirdPrimer_13.png,f
+maps/snakebird/snakebirdPrimer_13.svg,f
+maps/snakebird/snakebirdPrimer_14.map,f
+maps/snakebird/snakebirdPrimer_14.map.svg,f
+maps/snakebird/snakebirdPrimer_14.pdf,f
+maps/snakebird/snakebirdPrimer_14.png,f
+maps/snakebird/snakebirdPrimer_14.svg,f
+maps/snakebird/snakebirdPrimer_15.map,f
+maps/snakebird/snakebirdPrimer_15.map.svg,f
+maps/snakebird/snakebirdPrimer_15.pdf,f
+maps/snakebird/snakebirdPrimer_15.png,f
+maps/snakebird/snakebirdPrimer_15.svg,f
+maps/snakebird/snakebirdPrimer_16.map,f
+maps/snakebird/snakebirdPrimer_16.map.svg,f
+maps/snakebird/snakebirdPrimer_16.pdf,f
+maps/snakebird/snakebirdPrimer_16.png,f
+maps/snakebird/snakebirdPrimer_16.svg,f
+maps/snakebird/snakebirdPrimer_17.map,f
+maps/snakebird/snakebirdPrimer_17.map.svg,f
+maps/snakebird/snakebirdPrimer_17.pdf,f
+maps/snakebird/snakebirdPrimer_17.png,f
+maps/snakebird/snakebirdPrimer_17.svg,f
+maps/snakebird/snakebirdPrimer_18.map,f
+maps/snakebird/snakebirdPrimer_18.map.svg,f
+maps/snakebird/snakebirdPrimer_18.pdf,f
+maps/snakebird/snakebirdPrimer_18.png,f
+maps/snakebird/snakebirdPrimer_18.svg,f
+maps/snakebird/snakebirdPrimer_19.map,f
+maps/snakebird/snakebirdPrimer_19.map.svg,f
+maps/snakebird/snakebirdPrimer_19.pdf,f
+maps/snakebird/snakebirdPrimer_19.png,f
+maps/snakebird/snakebirdPrimer_19.svg,f
+maps/snakebird/snakebirdPrimer_2.map,f
+maps/snakebird/snakebirdPrimer_2.map.svg,f
+maps/snakebird/snakebirdPrimer_2.pdf,f
+maps/snakebird/snakebirdPrimer_2.png,f
+maps/snakebird/snakebirdPrimer_2.svg,f
+maps/snakebird/snakebirdPrimer_20.map,f
+maps/snakebird/snakebirdPrimer_20.map.svg,f
+maps/snakebird/snakebirdPrimer_20.pdf,f
+maps/snakebird/snakebirdPrimer_20.png,f
+maps/snakebird/snakebirdPrimer_20.svg,f
+maps/snakebird/snakebirdPrimer_21.map,f
+maps/snakebird/snakebirdPrimer_21.map.svg,f
+maps/snakebird/snakebirdPrimer_21.pdf,f
+maps/snakebird/snakebirdPrimer_21.png,f
+maps/snakebird/snakebirdPrimer_21.svg,f
+maps/snakebird/snakebirdPrimer_22.map,f
+maps/snakebird/snakebirdPrimer_22.map.svg,f
+maps/snakebird/snakebirdPrimer_22.pdf,f
+maps/snakebird/snakebirdPrimer_22.png,f
+maps/snakebird/snakebirdPrimer_22.svg,f
+maps/snakebird/snakebirdPrimer_23.map,f
+maps/snakebird/snakebirdPrimer_23.map.svg,f
+maps/snakebird/snakebirdPrimer_23.pdf,f
+maps/snakebird/snakebirdPrimer_23.png,f
+maps/snakebird/snakebirdPrimer_23.svg,f
+maps/snakebird/snakebirdPrimer_24.map,f
+maps/snakebird/snakebirdPrimer_24.map.svg,f
+maps/snakebird/snakebirdPrimer_24.pdf,f
+maps/snakebird/snakebirdPrimer_24.png,f
+maps/snakebird/snakebirdPrimer_24.svg,f
+maps/snakebird/snakebirdPrimer_25.map,f
+maps/snakebird/snakebirdPrimer_25.map.svg,f
+maps/snakebird/snakebirdPrimer_25.pdf,f
+maps/snakebird/snakebirdPrimer_25.png,f
+maps/snakebird/snakebirdPrimer_25.svg,f
+maps/snakebird/snakebirdPrimer_26.map,f
+maps/snakebird/snakebirdPrimer_26.map.svg,f
+maps/snakebird/snakebirdPrimer_26.pdf,f
+maps/snakebird/snakebirdPrimer_26.png,f
+maps/snakebird/snakebirdPrimer_26.svg,f
+maps/snakebird/snakebirdPrimer_27.map,f
+maps/snakebird/snakebirdPrimer_27.map.svg,f
+maps/snakebird/snakebirdPrimer_27.pdf,f
+maps/snakebird/snakebirdPrimer_27.png,f
+maps/snakebird/snakebirdPrimer_27.svg,f
+maps/snakebird/snakebirdPrimer_28.map,f
+maps/snakebird/snakebirdPrimer_28.map.svg,f
+maps/snakebird/snakebirdPrimer_28.pdf,f
+maps/snakebird/snakebirdPrimer_28.png,f
+maps/snakebird/snakebirdPrimer_28.svg,f
+maps/snakebird/snakebirdPrimer_29.map,f
+maps/snakebird/snakebirdPrimer_29.map.svg,f
+maps/snakebird/snakebirdPrimer_29.pdf,f
+maps/snakebird/snakebirdPrimer_29.png,f
+maps/snakebird/snakebirdPrimer_29.svg,f
+maps/snakebird/snakebirdPrimer_3.map,f
+maps/snakebird/snakebirdPrimer_3.map.svg,f
+maps/snakebird/snakebirdPrimer_3.pdf,f
+maps/snakebird/snakebirdPrimer_3.png,f
+maps/snakebird/snakebirdPrimer_3.svg,f
+maps/snakebird/snakebirdPrimer_30.map,f
+maps/snakebird/snakebirdPrimer_30.map.svg,f
+maps/snakebird/snakebirdPrimer_30.pdf,f
+maps/snakebird/snakebirdPrimer_30.png,f
+maps/snakebird/snakebirdPrimer_30.svg,f
+maps/snakebird/snakebirdPrimer_31.map,f
+maps/snakebird/snakebirdPrimer_31.map.svg,f
+maps/snakebird/snakebirdPrimer_31.pdf,f
+maps/snakebird/snakebirdPrimer_31.png,f
+maps/snakebird/snakebirdPrimer_31.svg,f
+maps/snakebird/snakebirdPrimer_32.map,f
+maps/snakebird/snakebirdPrimer_32.map.svg,f
+maps/snakebird/snakebirdPrimer_32.pdf,f
+maps/snakebird/snakebirdPrimer_32.png,f
+maps/snakebird/snakebirdPrimer_32.svg,f
+maps/snakebird/snakebirdPrimer_33.map,f
+maps/snakebird/snakebirdPrimer_33.map.svg,f
+maps/snakebird/snakebirdPrimer_33.pdf,f
+maps/snakebird/snakebirdPrimer_33.png,f
+maps/snakebird/snakebirdPrimer_33.svg,f
+maps/snakebird/snakebirdPrimer_34.map,f
+maps/snakebird/snakebirdPrimer_34.map.svg,f
+maps/snakebird/snakebirdPrimer_34.pdf,f
+maps/snakebird/snakebirdPrimer_34.png,f
+maps/snakebird/snakebirdPrimer_34.svg,f
+maps/snakebird/snakebirdPrimer_35.map,f
+maps/snakebird/snakebirdPrimer_35.map.svg,f
+maps/snakebird/snakebirdPrimer_35.pdf,f
+maps/snakebird/snakebirdPrimer_35.png,f
+maps/snakebird/snakebirdPrimer_35.svg,f
+maps/snakebird/snakebirdPrimer_36.map,f
+maps/snakebird/snakebirdPrimer_36.map.svg,f
+maps/snakebird/snakebirdPrimer_36.pdf,f
+maps/snakebird/snakebirdPrimer_36.png,f
+maps/snakebird/snakebirdPrimer_36.svg,f
+maps/snakebird/snakebirdPrimer_37.map,f
+maps/snakebird/snakebirdPrimer_37.map.svg,f
+maps/snakebird/snakebirdPrimer_37.pdf,f
+maps/snakebird/snakebirdPrimer_37.png,f
+maps/snakebird/snakebirdPrimer_37.svg,f
+maps/snakebird/snakebirdPrimer_38.map,f
+maps/snakebird/snakebirdPrimer_38.map.svg,f
+maps/snakebird/snakebirdPrimer_38.pdf,f
+maps/snakebird/snakebirdPrimer_38.png,f
+maps/snakebird/snakebirdPrimer_38.svg,f
+maps/snakebird/snakebirdPrimer_39.map,f
+maps/snakebird/snakebirdPrimer_39.map.svg,f
+maps/snakebird/snakebirdPrimer_39.pdf,f
+maps/snakebird/snakebirdPrimer_39.png,f
+maps/snakebird/snakebirdPrimer_39.svg,f
+maps/snakebird/snakebirdPrimer_4.map,f
+maps/snakebird/snakebirdPrimer_4.map.svg,f
+maps/snakebird/snakebirdPrimer_4.pdf,f
+maps/snakebird/snakebirdPrimer_4.png,f
+maps/snakebird/snakebirdPrimer_4.svg,f
+maps/snakebird/snakebirdPrimer_40.map,f
+maps/snakebird/snakebirdPrimer_40.map.svg,f
+maps/snakebird/snakebirdPrimer_40.pdf,f
+maps/snakebird/snakebirdPrimer_40.png,f
+maps/snakebird/snakebirdPrimer_40.svg,f
+maps/snakebird/snakebirdPrimer_41.map,f
+maps/snakebird/snakebirdPrimer_41.map.svg,f
+maps/snakebird/snakebirdPrimer_41.pdf,f
+maps/snakebird/snakebirdPrimer_41.png,f
+maps/snakebird/snakebirdPrimer_41.svg,f
+maps/snakebird/snakebirdPrimer_42.map,f
+maps/snakebird/snakebirdPrimer_42.map.svg,f
+maps/snakebird/snakebirdPrimer_42.pdf,f
+maps/snakebird/snakebirdPrimer_42.png,f
+maps/snakebird/snakebirdPrimer_42.svg,f
+maps/snakebird/snakebirdPrimer_43.map,f
+maps/snakebird/snakebirdPrimer_43.map.svg,f
+maps/snakebird/snakebirdPrimer_43.pdf,f
+maps/snakebird/snakebirdPrimer_43.png,f
+maps/snakebird/snakebirdPrimer_43.svg,f
+maps/snakebird/snakebirdPrimer_44.map,f
+maps/snakebird/snakebirdPrimer_44.map.svg,f
+maps/snakebird/snakebirdPrimer_44.pdf,f
+maps/snakebird/snakebirdPrimer_44.png,f
+maps/snakebird/snakebirdPrimer_44.svg,f
+maps/snakebird/snakebirdPrimer_45.map,f
+maps/snakebird/snakebirdPrimer_45.map.svg,f
+maps/snakebird/snakebirdPrimer_45.pdf,f
+maps/snakebird/snakebirdPrimer_45.png,f
+maps/snakebird/snakebirdPrimer_45.svg,f
+maps/snakebird/snakebirdPrimer_46.map,f
+maps/snakebird/snakebirdPrimer_46.map.svg,f
+maps/snakebird/snakebirdPrimer_46.pdf,f
+maps/snakebird/snakebirdPrimer_46.png,f
+maps/snakebird/snakebirdPrimer_46.svg,f
+maps/snakebird/snakebirdPrimer_47.map,f
+maps/snakebird/snakebirdPrimer_47.map.svg,f
+maps/snakebird/snakebirdPrimer_47.pdf,f
+maps/snakebird/snakebirdPrimer_47.png,f
+maps/snakebird/snakebirdPrimer_47.svg,f
+maps/snakebird/snakebirdPrimer_48.map,f
+maps/snakebird/snakebirdPrimer_48.map.svg,f
+maps/snakebird/snakebirdPrimer_48.pdf,f
+maps/snakebird/snakebirdPrimer_48.png,f
+maps/snakebird/snakebirdPrimer_48.svg,f
+maps/snakebird/snakebirdPrimer_49.map,f
+maps/snakebird/snakebirdPrimer_49.map.svg,f
+maps/snakebird/snakebirdPrimer_49.pdf,f
+maps/snakebird/snakebirdPrimer_49.png,f
+maps/snakebird/snakebirdPrimer_49.svg,f
+maps/snakebird/snakebirdPrimer_5.map,f
+maps/snakebird/snakebirdPrimer_5.map.svg,f
+maps/snakebird/snakebirdPrimer_5.pdf,f
+maps/snakebird/snakebirdPrimer_5.png,f
+maps/snakebird/snakebirdPrimer_5.svg,f
+maps/snakebird/snakebirdPrimer_50.map,f
+maps/snakebird/snakebirdPrimer_50.map.svg,f
+maps/snakebird/snakebirdPrimer_50.pdf,f
+maps/snakebird/snakebirdPrimer_50.png,f
+maps/snakebird/snakebirdPrimer_50.svg,f
+maps/snakebird/snakebirdPrimer_51.map,f
+maps/snakebird/snakebirdPrimer_51.map.svg,f
+maps/snakebird/snakebirdPrimer_51.pdf,f
+maps/snakebird/snakebirdPrimer_51.png,f
+maps/snakebird/snakebirdPrimer_51.svg,f
+maps/snakebird/snakebirdPrimer_52.map,f
+maps/snakebird/snakebirdPrimer_52.map.svg,f
+maps/snakebird/snakebirdPrimer_52.pdf,f
+maps/snakebird/snakebirdPrimer_52.png,f
+maps/snakebird/snakebirdPrimer_52.svg,f
+maps/snakebird/snakebirdPrimer_53.map,f
+maps/snakebird/snakebirdPrimer_53.map.svg,f
+maps/snakebird/snakebirdPrimer_53.pdf,f
+maps/snakebird/snakebirdPrimer_53.png,f
+maps/snakebird/snakebirdPrimer_53.svg,f
+maps/snakebird/snakebirdPrimer_54.map,f
+maps/snakebird/snakebirdPrimer_54.map.svg,f
+maps/snakebird/snakebirdPrimer_54.pdf,f
+maps/snakebird/snakebirdPrimer_54.png,f
+maps/snakebird/snakebirdPrimer_54.svg,f
+maps/snakebird/snakebirdPrimer_55.map,f
+maps/snakebird/snakebirdPrimer_55.map.svg,f
+maps/snakebird/snakebirdPrimer_55.pdf,f
+maps/snakebird/snakebirdPrimer_55.png,f
+maps/snakebird/snakebirdPrimer_55.svg,f
+maps/snakebird/snakebirdPrimer_56.map,f
+maps/snakebird/snakebirdPrimer_56.map.svg,f
+maps/snakebird/snakebirdPrimer_56.pdf,f
+maps/snakebird/snakebirdPrimer_56.png,f
+maps/snakebird/snakebirdPrimer_56.svg,f
+maps/snakebird/snakebirdPrimer_57.map,f
+maps/snakebird/snakebirdPrimer_57.map.svg,f
+maps/snakebird/snakebirdPrimer_57.pdf,f
+maps/snakebird/snakebirdPrimer_57.png,f
+maps/snakebird/snakebirdPrimer_57.svg,f
+maps/snakebird/snakebirdPrimer_58.map,f
+maps/snakebird/snakebirdPrimer_58.map.svg,f
+maps/snakebird/snakebirdPrimer_58.pdf,f
+maps/snakebird/snakebirdPrimer_58.png,f
+maps/snakebird/snakebirdPrimer_58.svg,f
+maps/snakebird/snakebirdPrimer_59.map,f
+maps/snakebird/snakebirdPrimer_59.map.svg,f
+maps/snakebird/snakebirdPrimer_59.pdf,f
+maps/snakebird/snakebirdPrimer_59.png,f
+maps/snakebird/snakebirdPrimer_59.svg,f
+maps/snakebird/snakebirdPrimer_6.map,f
+maps/snakebird/snakebirdPrimer_6.map.svg,f
+maps/snakebird/snakebirdPrimer_6.pdf,f
+maps/snakebird/snakebirdPrimer_6.png,f
+maps/snakebird/snakebirdPrimer_6.svg,f
+maps/snakebird/snakebirdPrimer_60.map,f
+maps/snakebird/snakebirdPrimer_60.map.svg,f
+maps/snakebird/snakebirdPrimer_60.pdf,f
+maps/snakebird/snakebirdPrimer_60.png,f
+maps/snakebird/snakebirdPrimer_60.svg,f
+maps/snakebird/snakebirdPrimer_61.map,f
+maps/snakebird/snakebirdPrimer_61.map.svg,f
+maps/snakebird/snakebirdPrimer_61.pdf,f
+maps/snakebird/snakebirdPrimer_61.png,f
+maps/snakebird/snakebirdPrimer_61.svg,f
+maps/snakebird/snakebirdPrimer_62.map,f
+maps/snakebird/snakebirdPrimer_62.map.svg,f
+maps/snakebird/snakebirdPrimer_62.pdf,f
+maps/snakebird/snakebirdPrimer_62.png,f
+maps/snakebird/snakebirdPrimer_62.svg,f
+maps/snakebird/snakebirdPrimer_63.map,f
+maps/snakebird/snakebirdPrimer_63.map.svg,f
+maps/snakebird/snakebirdPrimer_63.pdf,f
+maps/snakebird/snakebirdPrimer_63.png,f
+maps/snakebird/snakebirdPrimer_63.svg,f
+maps/snakebird/snakebirdPrimer_64.map,f
+maps/snakebird/snakebirdPrimer_64.map.svg,f
+maps/snakebird/snakebirdPrimer_64.pdf,f
+maps/snakebird/snakebirdPrimer_64.png,f
+maps/snakebird/snakebirdPrimer_64.svg,f
+maps/snakebird/snakebirdPrimer_65.map,f
+maps/snakebird/snakebirdPrimer_65.map.svg,f
+maps/snakebird/snakebirdPrimer_65.pdf,f
+maps/snakebird/snakebirdPrimer_65.png,f
+maps/snakebird/snakebirdPrimer_65.svg,f
+maps/snakebird/snakebirdPrimer_66.map,f
+maps/snakebird/snakebirdPrimer_66.map.svg,f
+maps/snakebird/snakebirdPrimer_66.pdf,f
+maps/snakebird/snakebirdPrimer_66.png,f
+maps/snakebird/snakebirdPrimer_66.svg,f
+maps/snakebird/snakebirdPrimer_67.map,f
+maps/snakebird/snakebirdPrimer_67.map.svg,f
+maps/snakebird/snakebirdPrimer_67.pdf,f
+maps/snakebird/snakebirdPrimer_67.png,f
+maps/snakebird/snakebirdPrimer_67.svg,f
+maps/snakebird/snakebirdPrimer_68.map,f
+maps/snakebird/snakebirdPrimer_68.map.svg,f
+maps/snakebird/snakebirdPrimer_68.pdf,f
+maps/snakebird/snakebirdPrimer_68.png,f
+maps/snakebird/snakebirdPrimer_68.svg,f
+maps/snakebird/snakebirdPrimer_69.map,f
+maps/snakebird/snakebirdPrimer_69.map.svg,f
+maps/snakebird/snakebirdPrimer_69.pdf,f
+maps/snakebird/snakebirdPrimer_69.png,f
+maps/snakebird/snakebirdPrimer_69.svg,f
+maps/snakebird/snakebirdPrimer_7.map,f
+maps/snakebird/snakebirdPrimer_7.map.svg,f
+maps/snakebird/snakebirdPrimer_7.pdf,f
+maps/snakebird/snakebirdPrimer_7.png,f
+maps/snakebird/snakebirdPrimer_7.svg,f
+maps/snakebird/snakebirdPrimer_8.map,f
+maps/snakebird/snakebirdPrimer_8.map.svg,f
+maps/snakebird/snakebirdPrimer_8.pdf,f
+maps/snakebird/snakebirdPrimer_8.png,f
+maps/snakebird/snakebirdPrimer_8.svg,f
+maps/snakebird/snakebirdPrimer_9.map,f
+maps/snakebird/snakebirdPrimer_9.map.svg,f
+maps/snakebird/snakebirdPrimer_9.pdf,f
+maps/snakebird/snakebirdPrimer_9.png,f
+maps/snakebird/snakebirdPrimer_9.svg,f
+maps/snakebird/snakebirdPrimer_S1.map,f
+maps/snakebird/snakebirdPrimer_S1.map.svg,f
+maps/snakebird/snakebirdPrimer_S1.pdf,f
+maps/snakebird/snakebirdPrimer_S1.png,f
+maps/snakebird/snakebirdPrimer_S1.svg,f
+maps/snakebird/snakebirdPrimer_S2.map,f
+maps/snakebird/snakebirdPrimer_S2.map.svg,f
+maps/snakebird/snakebirdPrimer_S2.pdf,f
+maps/snakebird/snakebirdPrimer_S2.png,f
+maps/snakebird/snakebirdPrimer_S2.svg,f
+maps/snakebird/snakebirdPrimer_S3.map,f
+maps/snakebird/snakebirdPrimer_S3.map.svg,f
+maps/snakebird/snakebirdPrimer_S3.pdf,f
+maps/snakebird/snakebirdPrimer_S3.png,f
+maps/snakebird/snakebirdPrimer_S3.svg,f
+maps/snakebird/snakebirdPrimer_S4.map,f
+maps/snakebird/snakebirdPrimer_S4.map.svg,f
+maps/snakebird/snakebirdPrimer_S4.pdf,f
+maps/snakebird/snakebirdPrimer_S4.png,f
+maps/snakebird/snakebirdPrimer_S4.svg,f
+maps/snakebird/snakebirdPrimer_S5.map,f
+maps/snakebird/snakebirdPrimer_S5.map.svg,f
+maps/snakebird/snakebirdPrimer_S5.pdf,f
+maps/snakebird/snakebirdPrimer_S5.png,f
+maps/snakebird/snakebirdPrimer_S5.svg,f
+maps/snakebird/snakebirdPrimer_S6.map,f
+maps/snakebird/snakebirdPrimer_S6.map.svg,f
+maps/snakebird/snakebirdPrimer_S6.pdf,f
+maps/snakebird/snakebirdPrimer_S6.png,f
+maps/snakebird/snakebirdPrimer_S6.svg,f
+maps/snakebird/snakebirdPrimer_bh.map,f
+maps/snakebird/snakebirdPrimer_bh.map.svg,f
+maps/snakebird/snakebirdPrimer_bh.pdf,f
+maps/snakebird/snakebirdPrimer_bh.png,f
+maps/snakebird/snakebirdPrimer_bh.svg,f
+maps/snakebird/snakebird_0.map,f
+maps/snakebird/snakebird_0.map.svg,f
+maps/snakebird/snakebird_0.pdf,f
+maps/snakebird/snakebird_0.png,f
+maps/snakebird/snakebird_0.svg,f
+maps/snakebird/snakebird_1.map,f
+maps/snakebird/snakebird_1.map.svg,f
+maps/snakebird/snakebird_1.pdf,f
+maps/snakebird/snakebird_1.png,f
+maps/snakebird/snakebird_1.svg,f
+maps/snakebird/snakebird_10.map,f
+maps/snakebird/snakebird_10.map.svg,f
+maps/snakebird/snakebird_10.pdf,f
+maps/snakebird/snakebird_10.png,f
+maps/snakebird/snakebird_10.svg,f
+maps/snakebird/snakebird_11.map,f
+maps/snakebird/snakebird_11.map.svg,f
+maps/snakebird/snakebird_11.pdf,f
+maps/snakebird/snakebird_11.png,f
+maps/snakebird/snakebird_11.svg,f
+maps/snakebird/snakebird_12.map,f
+maps/snakebird/snakebird_12.map.svg,f
+maps/snakebird/snakebird_12.pdf,f
+maps/snakebird/snakebird_12.png,f
+maps/snakebird/snakebird_12.svg,f
+maps/snakebird/snakebird_13.map,f
+maps/snakebird/snakebird_13.map.svg,f
+maps/snakebird/snakebird_13.pdf,f
+maps/snakebird/snakebird_13.png,f
+maps/snakebird/snakebird_13.svg,f
+maps/snakebird/snakebird_14.map,f
+maps/snakebird/snakebird_14.map.svg,f
+maps/snakebird/snakebird_14.pdf,f
+maps/snakebird/snakebird_14.png,f
+maps/snakebird/snakebird_14.svg,f
+maps/snakebird/snakebird_15.map,f
+maps/snakebird/snakebird_15.map.svg,f
+maps/snakebird/snakebird_15.pdf,f
+maps/snakebird/snakebird_15.png,f
+maps/snakebird/snakebird_15.svg,f
+maps/snakebird/snakebird_16.map,f
+maps/snakebird/snakebird_16.map.svg,f
+maps/snakebird/snakebird_16.pdf,f
+maps/snakebird/snakebird_16.png,f
+maps/snakebird/snakebird_16.svg,f
+maps/snakebird/snakebird_17.map,f
+maps/snakebird/snakebird_17.map.svg,f
+maps/snakebird/snakebird_17.pdf,f
+maps/snakebird/snakebird_17.png,f
+maps/snakebird/snakebird_17.svg,f
+maps/snakebird/snakebird_18.map,f
+maps/snakebird/snakebird_18.map.svg,f
+maps/snakebird/snakebird_18.pdf,f
+maps/snakebird/snakebird_18.png,f
+maps/snakebird/snakebird_18.svg,f
+maps/snakebird/snakebird_19.map,f
+maps/snakebird/snakebird_19.map.svg,f
+maps/snakebird/snakebird_19.pdf,f
+maps/snakebird/snakebird_19.png,f
+maps/snakebird/snakebird_19.svg,f
+maps/snakebird/snakebird_2.map,f
+maps/snakebird/snakebird_2.map.svg,f
+maps/snakebird/snakebird_2.pdf,f
+maps/snakebird/snakebird_2.png,f
+maps/snakebird/snakebird_2.svg,f
+maps/snakebird/snakebird_20.map,f
+maps/snakebird/snakebird_20.map.svg,f
+maps/snakebird/snakebird_20.pdf,f
+maps/snakebird/snakebird_20.png,f
+maps/snakebird/snakebird_20.svg,f
+maps/snakebird/snakebird_21.map,f
+maps/snakebird/snakebird_21.map.svg,f
+maps/snakebird/snakebird_21.pdf,f
+maps/snakebird/snakebird_21.png,f
+maps/snakebird/snakebird_21.svg,f
+maps/snakebird/snakebird_22.map,f
+maps/snakebird/snakebird_22.map.svg,f
+maps/snakebird/snakebird_22.pdf,f
+maps/snakebird/snakebird_22.png,f
+maps/snakebird/snakebird_22.svg,f
+maps/snakebird/snakebird_23.map,f
+maps/snakebird/snakebird_23.map.svg,f
+maps/snakebird/snakebird_23.pdf,f
+maps/snakebird/snakebird_23.png,f
+maps/snakebird/snakebird_23.svg,f
+maps/snakebird/snakebird_24.map,f
+maps/snakebird/snakebird_24.map.svg,f
+maps/snakebird/snakebird_24.pdf,f
+maps/snakebird/snakebird_24.png,f
+maps/snakebird/snakebird_24.svg,f
+maps/snakebird/snakebird_25.map,f
+maps/snakebird/snakebird_25.map.svg,f
+maps/snakebird/snakebird_25.pdf,f
+maps/snakebird/snakebird_25.png,f
+maps/snakebird/snakebird_25.svg,f
+maps/snakebird/snakebird_26.map,f
+maps/snakebird/snakebird_26.map.svg,f
+maps/snakebird/snakebird_26.pdf,f
+maps/snakebird/snakebird_26.png,f
+maps/snakebird/snakebird_26.svg,f
+maps/snakebird/snakebird_27.map,f
+maps/snakebird/snakebird_27.map.svg,f
+maps/snakebird/snakebird_27.pdf,f
+maps/snakebird/snakebird_27.png,f
+maps/snakebird/snakebird_27.svg,f
+maps/snakebird/snakebird_28.map,f
+maps/snakebird/snakebird_28.map.svg,f
+maps/snakebird/snakebird_28.pdf,f
+maps/snakebird/snakebird_28.png,f
+maps/snakebird/snakebird_28.svg,f
+maps/snakebird/snakebird_29.map,f
+maps/snakebird/snakebird_29.map.svg,f
+maps/snakebird/snakebird_29.pdf,f
+maps/snakebird/snakebird_29.png,f
+maps/snakebird/snakebird_29.svg,f
+maps/snakebird/snakebird_3.map,f
+maps/snakebird/snakebird_3.map.svg,f
+maps/snakebird/snakebird_3.pdf,f
+maps/snakebird/snakebird_3.png,f
+maps/snakebird/snakebird_3.svg,f
+maps/snakebird/snakebird_30.map,f
+maps/snakebird/snakebird_30.map.svg,f
+maps/snakebird/snakebird_30.pdf,f
+maps/snakebird/snakebird_30.png,f
+maps/snakebird/snakebird_30.svg,f
+maps/snakebird/snakebird_31.map,f
+maps/snakebird/snakebird_31.map.svg,f
+maps/snakebird/snakebird_31.pdf,f
+maps/snakebird/snakebird_31.png,f
+maps/snakebird/snakebird_31.svg,f
+maps/snakebird/snakebird_32.map,f
+maps/snakebird/snakebird_32.map.svg,f
+maps/snakebird/snakebird_32.pdf,f
+maps/snakebird/snakebird_32.png,f
+maps/snakebird/snakebird_32.svg,f
+maps/snakebird/snakebird_33.map,f
+maps/snakebird/snakebird_33.map.svg,f
+maps/snakebird/snakebird_33.pdf,f
+maps/snakebird/snakebird_33.png,f
+maps/snakebird/snakebird_33.svg,f
+maps/snakebird/snakebird_34.map,f
+maps/snakebird/snakebird_34.map.svg,f
+maps/snakebird/snakebird_34.pdf,f
+maps/snakebird/snakebird_34.png,f
+maps/snakebird/snakebird_34.svg,f
+maps/snakebird/snakebird_35.map,f
+maps/snakebird/snakebird_35.map.svg,f
+maps/snakebird/snakebird_35.pdf,f
+maps/snakebird/snakebird_35.png,f
+maps/snakebird/snakebird_35.svg,f
+maps/snakebird/snakebird_36.map,f
+maps/snakebird/snakebird_36.map.svg,f
+maps/snakebird/snakebird_36.pdf,f
+maps/snakebird/snakebird_36.png,f
+maps/snakebird/snakebird_36.svg,f
+maps/snakebird/snakebird_37.map,f
+maps/snakebird/snakebird_37.map.svg,f
+maps/snakebird/snakebird_37.pdf,f
+maps/snakebird/snakebird_37.png,f
+maps/snakebird/snakebird_37.svg,f
+maps/snakebird/snakebird_38.map,f
+maps/snakebird/snakebird_38.map.svg,f
+maps/snakebird/snakebird_38.pdf,f
+maps/snakebird/snakebird_38.png,f
+maps/snakebird/snakebird_38.svg,f
+maps/snakebird/snakebird_39.map,f
+maps/snakebird/snakebird_39.map.svg,f
+maps/snakebird/snakebird_39.pdf,f
+maps/snakebird/snakebird_39.png,f
+maps/snakebird/snakebird_39.svg,f
+maps/snakebird/snakebird_4.map,f
+maps/snakebird/snakebird_4.map.svg,f
+maps/snakebird/snakebird_4.pdf,f
+maps/snakebird/snakebird_4.png,f
+maps/snakebird/snakebird_4.svg,f
+maps/snakebird/snakebird_40.map,f
+maps/snakebird/snakebird_40.map.svg,f
+maps/snakebird/snakebird_40.pdf,f
+maps/snakebird/snakebird_40.png,f
+maps/snakebird/snakebird_40.svg,f
+maps/snakebird/snakebird_41.map,f
+maps/snakebird/snakebird_41.map.svg,f
+maps/snakebird/snakebird_41.pdf,f
+maps/snakebird/snakebird_41.png,f
+maps/snakebird/snakebird_41.svg,f
+maps/snakebird/snakebird_42.map,f
+maps/snakebird/snakebird_42.map.svg,f
+maps/snakebird/snakebird_42.pdf,f
+maps/snakebird/snakebird_42.png,f
+maps/snakebird/snakebird_42.svg,f
+maps/snakebird/snakebird_43.map,f
+maps/snakebird/snakebird_43.map.svg,f
+maps/snakebird/snakebird_43.pdf,f
+maps/snakebird/snakebird_43.png,f
+maps/snakebird/snakebird_43.svg,f
+maps/snakebird/snakebird_44.map,f
+maps/snakebird/snakebird_44.map.svg,f
+maps/snakebird/snakebird_44.pdf,f
+maps/snakebird/snakebird_44.png,f
+maps/snakebird/snakebird_44.svg,f
+maps/snakebird/snakebird_45.map,f
+maps/snakebird/snakebird_45.map.svg,f
+maps/snakebird/snakebird_45.pdf,f
+maps/snakebird/snakebird_45.png,f
+maps/snakebird/snakebird_45.svg,f
+maps/snakebird/snakebird_5.map,f
+maps/snakebird/snakebird_5.map.svg,f
+maps/snakebird/snakebird_5.pdf,f
+maps/snakebird/snakebird_5.png,f
+maps/snakebird/snakebird_5.svg,f
+maps/snakebird/snakebird_6.map,f
+maps/snakebird/snakebird_6.map.svg,f
+maps/snakebird/snakebird_6.pdf,f
+maps/snakebird/snakebird_6.png,f
+maps/snakebird/snakebird_6.svg,f
+maps/snakebird/snakebird_7.map,f
+maps/snakebird/snakebird_7.map.svg,f
+maps/snakebird/snakebird_7.pdf,f
+maps/snakebird/snakebird_7.png,f
+maps/snakebird/snakebird_7.svg,f
+maps/snakebird/snakebird_8.map,f
+maps/snakebird/snakebird_8.map.svg,f
+maps/snakebird/snakebird_8.pdf,f
+maps/snakebird/snakebird_8.png,f
+maps/snakebird/snakebird_8.svg,f
+maps/snakebird/snakebird_9.map,f
+maps/snakebird/snakebird_9.map.svg,f
+maps/snakebird/snakebird_9.pdf,f
+maps/snakebird/snakebird_9.png,f
+maps/snakebird/snakebird_9.svg,f
+maps/snakebird/snakebird_S1.map,f
+maps/snakebird/snakebird_S1.map.svg,f
+maps/snakebird/snakebird_S1.pdf,f
+maps/snakebird/snakebird_S1.png,f
+maps/snakebird/snakebird_S1.svg,f
+maps/snakebird/snakebird_S2.map,f
+maps/snakebird/snakebird_S2.map.svg,f
+maps/snakebird/snakebird_S2.pdf,f
+maps/snakebird/snakebird_S2.png,f
+maps/snakebird/snakebird_S2.svg,f
+maps/snakebird/snakebird_S3.map,f
+maps/snakebird/snakebird_S3.map.svg,f
+maps/snakebird/snakebird_S3.pdf,f
+maps/snakebird/snakebird_S3.png,f
+maps/snakebird/snakebird_S3.svg,f
+maps/snakebird/snakebird_S4.map,f
+maps/snakebird/snakebird_S4.map.svg,f
+maps/snakebird/snakebird_S4.pdf,f
+maps/snakebird/snakebird_S4.png,f
+maps/snakebird/snakebird_S4.svg,f
+maps/snakebird/snakebird_S5.map,f
+maps/snakebird/snakebird_S5.map.svg,f
+maps/snakebird/snakebird_S5.pdf,f
+maps/snakebird/snakebird_S5.png,f
+maps/snakebird/snakebird_S5.svg,f
+maps/snakebird/snakebird_S6.map,f
+maps/snakebird/snakebird_S6.map.svg,f
+maps/snakebird/snakebird_S6.pdf,f
+maps/snakebird/snakebird_S6.png,f
+maps/snakebird/snakebird_S6.svg,f
+maps/snakebird/snakebird_bh.map,f
+maps/snakebird/snakebird_bh.map.svg,f
+maps/snakebird/snakebird_bh.pdf,f
+maps/snakebird/snakebird_bh.png,f
+maps/snakebird/snakebird_bh.svg,f
+maps/sokoban,d
+maps/sokoban/screen.1,f
+maps/sokoban/screen.10,f
+maps/sokoban/screen.11,f
+maps/sokoban/screen.12,f
+maps/sokoban/screen.13,f
+maps/sokoban/screen.14,f
+maps/sokoban/screen.15,f
+maps/sokoban/screen.16,f
+maps/sokoban/screen.17,f
+maps/sokoban/screen.18,f
+maps/sokoban/screen.19,f
+maps/sokoban/screen.2,f
+maps/sokoban/screen.20,f
+maps/sokoban/screen.21,f
+maps/sokoban/screen.22,f
+maps/sokoban/screen.23,f
+maps/sokoban/screen.24,f
+maps/sokoban/screen.25,f
+maps/sokoban/screen.26,f
+maps/sokoban/screen.27,f
+maps/sokoban/screen.28,f
+maps/sokoban/screen.29,f
+maps/sokoban/screen.3,f
+maps/sokoban/screen.30,f
+maps/sokoban/screen.31,f
+maps/sokoban/screen.32,f
+maps/sokoban/screen.33,f
+maps/sokoban/screen.34,f
+maps/sokoban/screen.35,f
+maps/sokoban/screen.36,f
+maps/sokoban/screen.37,f
+maps/sokoban/screen.38,f
+maps/sokoban/screen.39,f
+maps/sokoban/screen.4,f
+maps/sokoban/screen.40,f
+maps/sokoban/screen.41,f
+maps/sokoban/screen.42,f
+maps/sokoban/screen.43,f
+maps/sokoban/screen.44,f
+maps/sokoban/screen.45,f
+maps/sokoban/screen.46,f
+maps/sokoban/screen.47,f
+maps/sokoban/screen.48,f
+maps/sokoban/screen.49,f
+maps/sokoban/screen.5,f
+maps/sokoban/screen.50,f
+maps/sokoban/screen.51,f
+maps/sokoban/screen.52,f
+maps/sokoban/screen.53,f
+maps/sokoban/screen.54,f
+maps/sokoban/screen.55,f
+maps/sokoban/screen.56,f
+maps/sokoban/screen.57,f
+maps/sokoban/screen.58,f
+maps/sokoban/screen.59,f
+maps/sokoban/screen.6,f
+maps/sokoban/screen.60,f
+maps/sokoban/screen.61,f
+maps/sokoban/screen.62,f
+maps/sokoban/screen.63,f
+maps/sokoban/screen.64,f
+maps/sokoban/screen.65,f
+maps/sokoban/screen.66,f
+maps/sokoban/screen.67,f
+maps/sokoban/screen.68,f
+maps/sokoban/screen.69,f
+maps/sokoban/screen.7,f
+maps/sokoban/screen.70,f
+maps/sokoban/screen.71,f
+maps/sokoban/screen.72,f
+maps/sokoban/screen.73,f
+maps/sokoban/screen.74,f
+maps/sokoban/screen.75,f
+maps/sokoban/screen.76,f
+maps/sokoban/screen.77,f
+maps/sokoban/screen.78,f
+maps/sokoban/screen.79,f
+maps/sokoban/screen.8,f
+maps/sokoban/screen.80,f
+maps/sokoban/screen.81,f
+maps/sokoban/screen.82,f
+maps/sokoban/screen.83,f
+maps/sokoban/screen.84,f
+maps/sokoban/screen.85,f
+maps/sokoban/screen.86,f
+maps/sokoban/screen.87,f
+maps/sokoban/screen.88,f
+maps/sokoban/screen.89,f
+maps/sokoban/screen.9,f
+maps/sokoban/screen.90,f
+maps/sokoban/screen.91,f
+maps/wc3maps_,d
+maps/wc3maps_/battleground.map,f
+maps/wc3maps_/blastedlands.map,f
+maps/wc3maps_/bloodvenomfalls.map,f
+maps/wc3maps_/bootybay.map,f
+maps/wc3maps_/darkforest.map,f
+maps/wc3maps_/deadwaterdrop.map,f
+maps/wc3maps_/divideandconquer.map,f
+maps/wc3maps_/dragonfire.map,f
+maps/wc3maps_/drywatergulch.map,f
+maps/wc3maps_/duskwood.map,f
+maps/wc3maps_/dustwallowkeys.map,f
+maps/wc3maps_/frostsabre.map,f
+maps/wc3maps_/gardenofwar.map,f
+maps/wc3maps_/gnollwood.map,f
+maps/wc3maps_/golemsinthemist.map,f
+maps/wc3maps_/harvestmoon.map,f
+maps/wc3maps_/heart2heart.map,f
+maps/wc3maps_/hillsofglory.map,f
+maps/wc3maps_/icecrown.map,f
+maps/wc3maps_/isleofdread.map,f
+maps/wc3maps_/losttemple.map,f
+maps/wc3maps_/moonglade.map,f
+maps/wc3maps_/mysticisles.map,f
+maps/wc3maps_/nighthaven.map,f
+maps/wc3maps_/petrifiedforest.map,f
+maps/wc3maps_/plaguelands.map,f
+maps/wc3maps_/plainsofsnow.map,f
+maps/wc3maps_/plunderisle.map,f
+maps/wc3maps_/riverrun.map,f
+maps/wc3maps_/scorchedbasin.map,f
+maps/wc3maps_/stromguarde.map,f
+maps/wc3maps_/swampofsorrows.map,f
+maps/wc3maps_/thecrucible.map,f
+maps/wc3maps_/theglaive.map,f
+maps/wc3maps_/timbermawhold.map,f
+maps/wc3maps_/tranquilpaths.map,f
+papers,d
+papers/AnchorSearch,d
+papers/AnchorSearch/AnchorSearch.cpp,f
+papers/AnchorSearch/AnchorSearchUtils.h,f
+papers/AnchorSearch/BidirGreedyBestFirstFrontier.h,f
+papers/AnchorSearch/BidirectionalGreedyBestFirst.h,f
+papers/AnchorSearch/DNode.h,f
+papers/AnchorSearch/RandomizedAnchorSearch.h,f
+papers/AnchorSearch/TTBS.h,f
+papers/AnchorSearch/TemporalAnchorSearch.h,f
+papers/AnchorSearch/TemporalSearch.h,f
+papers/BGS,d
+papers/BGS/Driver.cpp,f
+papers/BGS/Driver.h,f
+papers/BGS/ImprovedBGS.h,f
+papers/BGS/ImprovedBGS2.h,f
+papers/DSWA,d
+papers/DSWA/CreatePlots.py,f
+papers/DSWA/DSDWAStar.h,f
+papers/DSWA/Driver.cpp,f
+papers/DSWA/Driver.h,f
+papers/DSWA/Mine,d
+papers/DSWA/Mine/DSDWAStar.h,f
+papers/DSWA/Mine/Driver.cpp,f
+papers/DSWA/STP-process.script,f
+papers/DSWA/STP.script,f
+papers/DSWA/localJobs,d
+papers/DSWA/localJobs/DPS_DWrandom10.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job0.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job1.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job2.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job3.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job4.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job5.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job6.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job7.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job8.script,f
+papers/DSWA/localJobs/DPS_DWrandom10Job9.script,f
+papers/DSWA/localJobs/DPS_RaceTrack.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob0.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob1.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob2.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob3.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob4.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob5.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob6.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob7.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob8.script,f
+papers/DSWA/localJobs/DPS_RaceTrackJob9.script,f
+papers/DSWA/localJobs/DPS_SDstp.script,f
+papers/DSWA/localJobs/DPS_SDstpJob0.script,f
+papers/DSWA/localJobs/DPS_SDstpJob1.script,f
+papers/DSWA/localJobs/DPS_SDstpJob2.script,f
+papers/DSWA/localJobs/DPS_SDstpJob3.script,f
+papers/DSWA/localJobs/DPS_SDstpJob4.script,f
+papers/DSWA/localJobs/DPS_SRstp.script,f
+papers/DSWA/localJobs/DPS_SRstpJob0.script,f
+papers/DSWA/localJobs/DPS_SRstpJob1.script,f
+papers/DSWA/localJobs/DPS_SRstpJob2.script,f
+papers/DSWA/localJobs/DPS_SRstpJob3.script,f
+papers/DSWA/localJobs/DPS_SRstpJob4.script,f
+papers/DSWA/localJobs/DPS_stp.script,f
+papers/DSWA/localJobs/DPS_stpJob0.script,f
+papers/DSWA/localJobs/DPS_stpJob1.script,f
+papers/DSWA/localJobs/DPS_stpJob2.script,f
+papers/DSWA/localJobs/DPS_stpJob3.script,f
+papers/DSWA/localJobs/DPS_stpJob4.script,f
+papers/DSWA/localJobs/DWP_DWmazes.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob0.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob1.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob2.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob3.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob4.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob5.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob6.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob7.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob8.script,f
+papers/DSWA/localJobs/DWP_DWmazesJob9.script,f
+papers/DSWA/localJobs/DWP_DWrandom10.script,f
+papers/DSWA/localJobs/DWP_DWrandom10Job0.script,f
+papers/DSWA/localJobs/DWP_DWrandom10Job1.script,f
+papers/DSWA/localJobs/DWP_DWrandom10Job2.script,f
+papers/DSWA/localJobs/DWP_DWrandom10Job3.script,f
+papers/DSWA/localJobs/DWP_DWrandom10Job4.script,f
+papers/DSWA/localJobs/DWP_DWstp.script,f
+papers/DSWA/localJobs/DWP_DWstpJob0.script,f
+papers/DSWA/localJobs/DWP_DWstpJob1.script,f
+papers/DSWA/localJobs/DWP_DWstpJob2.script,f
+papers/DSWA/localJobs/DWP_DWstpJob3.script,f
+papers/DSWA/localJobs/DWP_DWstpJob4.script,f
+papers/DSWA/localJobs/DWP_RaceTrack.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob0.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob1.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob2.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob3.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob4.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob5.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob6.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob7.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob8.script,f
+papers/DSWA/localJobs/DWP_RaceTrackJob9.script,f
+papers/DSWA/localJobs/DWP_SDstp.script,f
+papers/DSWA/localJobs/DWP_SDstpJob0.script,f
+papers/DSWA/localJobs/DWP_SDstpJob1.script,f
+papers/DSWA/localJobs/DWP_SDstpJob2.script,f
+papers/DSWA/localJobs/DWP_SDstpJob3.script,f
+papers/DSWA/localJobs/DWP_SDstpJob4.script,f
+papers/DSWA/localJobs/DWP_SRstp.script,f
+papers/DSWA/localJobs/DWP_SRstpJob0.script,f
+papers/DSWA/localJobs/DWP_SRstpJob1.script,f
+papers/DSWA/localJobs/DWP_SRstpJob2.script,f
+papers/DSWA/localJobs/DWP_SRstpJob3.script,f
+papers/DSWA/localJobs/DWP_SRstpJob4.script,f
+papers/DSWA/localJobs/DWP_mazes.script,f
+papers/DSWA/localJobs/DWP_mazesJob0.script,f
+papers/DSWA/localJobs/DWP_mazesJob1.script,f
+papers/DSWA/localJobs/DWP_mazesJob2.script,f
+papers/DSWA/localJobs/DWP_mazesJob3.script,f
+papers/DSWA/localJobs/DWP_mazesJob4.script,f
+papers/DSWA/localJobs/DWP_mazesJob5.script,f
+papers/DSWA/localJobs/DWP_mazesJob6.script,f
+papers/DSWA/localJobs/DWP_mazesJob7.script,f
+papers/DSWA/localJobs/DWP_mazesJob8.script,f
+papers/DSWA/localJobs/DWP_mazesJob9.script,f
+papers/DSWA/localJobs/DWP_stp.script,f
+papers/DSWA/localJobs/DWP_stpJob0.script,f
+papers/DSWA/localJobs/DWP_stpJob1.script,f
+papers/DSWA/localJobs/DWP_stpJob2.script,f
+papers/DSWA/localJobs/DWP_stpJob3.script,f
+papers/DSWA/localJobs/DWP_stpJob4.script,f
+papers/DSWA/localJobs/MAP_DWmazes.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob0.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob1.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob2.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob3.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob4.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob5.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob6.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob7.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob8.script,f
+papers/DSWA/localJobs/MAP_DWmazesJob9.script,f
+papers/DSWA/localJobs/MAP_DWrandom10.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job0.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job1.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job2.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job3.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job4.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job5.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job6.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job7.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job8.script,f
+papers/DSWA/localJobs/MAP_DWrandom10Job9.script,f
+papers/DSWA/localJobs/MAP_DWstp.script,f
+papers/DSWA/localJobs/MAP_DWstpJob0.script,f
+papers/DSWA/localJobs/MAP_DWstpJob1.script,f
+papers/DSWA/localJobs/MAP_DWstpJob2.script,f
+papers/DSWA/localJobs/MAP_DWstpJob3.script,f
+papers/DSWA/localJobs/MAP_DWstpJob4.script,f
+papers/DSWA/localJobs/MAP_RaceTrack.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob0.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob1.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob2.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob3.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob4.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob5.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob6.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob7.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob8.script,f
+papers/DSWA/localJobs/MAP_RaceTrackJob9.script,f
+papers/DSWA/localJobs/MAP_SDstp.script,f
+papers/DSWA/localJobs/MAP_SDstpJob0.script,f
+papers/DSWA/localJobs/MAP_SDstpJob1.script,f
+papers/DSWA/localJobs/MAP_SDstpJob2.script,f
+papers/DSWA/localJobs/MAP_SDstpJob3.script,f
+papers/DSWA/localJobs/MAP_SDstpJob4.script,f
+papers/DSWA/localJobs/MAP_SRstp.script,f
+papers/DSWA/localJobs/MAP_SRstpJob0.script,f
+papers/DSWA/localJobs/MAP_SRstpJob1.script,f
+papers/DSWA/localJobs/MAP_SRstpJob2.script,f
+papers/DSWA/localJobs/MAP_SRstpJob3.script,f
+papers/DSWA/localJobs/MAP_SRstpJob4.script,f
+papers/DSWA/localJobs/MAP_mazes.script,f
+papers/DSWA/localJobs/MAP_mazesJob0.script,f
+papers/DSWA/localJobs/MAP_mazesJob1.script,f
+papers/DSWA/localJobs/MAP_mazesJob2.script,f
+papers/DSWA/localJobs/MAP_mazesJob3.script,f
+papers/DSWA/localJobs/MAP_mazesJob4.script,f
+papers/DSWA/localJobs/MAP_mazesJob5.script,f
+papers/DSWA/localJobs/MAP_mazesJob6.script,f
+papers/DSWA/localJobs/MAP_mazesJob7.script,f
+papers/DSWA/localJobs/MAP_mazesJob8.script,f
+papers/DSWA/localJobs/MAP_mazesJob9.script,f
+papers/DSWA/localJobs/MAP_stp.script,f
+papers/DSWA/localJobs/MAP_stpJob0.script,f
+papers/DSWA/localJobs/MAP_stpJob1.script,f
+papers/DSWA/localJobs/MAP_stpJob2.script,f
+papers/DSWA/localJobs/MAP_stpJob3.script,f
+papers/DSWA/localJobs/MAP_stpJob4.script,f
+papers/DSWA/localJobs/PWXD_DWmazes.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob0.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob1.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob2.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob3.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob4.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob5.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob6.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob7.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob8.script,f
+papers/DSWA/localJobs/PWXD_DWmazesJob9.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job0.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job1.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job2.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job3.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job4.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job5.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job6.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job7.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job8.script,f
+papers/DSWA/localJobs/PWXD_DWrandom10Job9.script,f
+papers/DSWA/localJobs/PWXD_DWstp.script,f
+papers/DSWA/localJobs/PWXD_DWstpJob0.script,f
+papers/DSWA/localJobs/PWXD_DWstpJob1.script,f
+papers/DSWA/localJobs/PWXD_DWstpJob2.script,f
+papers/DSWA/localJobs/PWXD_DWstpJob3.script,f
+papers/DSWA/localJobs/PWXD_DWstpJob4.script,f
+papers/DSWA/localJobs/PWXD_RaceTrack.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob0.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob1.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob2.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob3.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob4.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob5.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob6.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob7.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob8.script,f
+papers/DSWA/localJobs/PWXD_RaceTrackJob9.script,f
+papers/DSWA/localJobs/PWXD_SDstp.script,f
+papers/DSWA/localJobs/PWXD_SDstpJob0.script,f
+papers/DSWA/localJobs/PWXD_SDstpJob1.script,f
+papers/DSWA/localJobs/PWXD_SDstpJob2.script,f
+papers/DSWA/localJobs/PWXD_SDstpJob3.script,f
+papers/DSWA/localJobs/PWXD_SDstpJob4.script,f
+papers/DSWA/localJobs/PWXD_SRstp.script,f
+papers/DSWA/localJobs/PWXD_SRstpJob0.script,f
+papers/DSWA/localJobs/PWXD_SRstpJob1.script,f
+papers/DSWA/localJobs/PWXD_SRstpJob2.script,f
+papers/DSWA/localJobs/PWXD_SRstpJob3.script,f
+papers/DSWA/localJobs/PWXD_SRstpJob4.script,f
+papers/DSWA/localJobs/PWXD_mazes.script,f
+papers/DSWA/localJobs/PWXD_mazesJob0.script,f
+papers/DSWA/localJobs/PWXD_mazesJob1.script,f
+papers/DSWA/localJobs/PWXD_mazesJob2.script,f
+papers/DSWA/localJobs/PWXD_mazesJob3.script,f
+papers/DSWA/localJobs/PWXD_mazesJob4.script,f
+papers/DSWA/localJobs/PWXD_mazesJob5.script,f
+papers/DSWA/localJobs/PWXD_mazesJob6.script,f
+papers/DSWA/localJobs/PWXD_mazesJob7.script,f
+papers/DSWA/localJobs/PWXD_mazesJob8.script,f
+papers/DSWA/localJobs/PWXD_mazesJob9.script,f
+papers/DSWA/localJobs/PWXD_stp.script,f
+papers/DSWA/localJobs/PWXD_stpJob0.script,f
+papers/DSWA/localJobs/PWXD_stpJob1.script,f
+papers/DSWA/localJobs/PWXD_stpJob2.script,f
+papers/DSWA/localJobs/PWXD_stpJob3.script,f
+papers/DSWA/localJobs/PWXD_stpJob4.script,f
+papers/DSWA/localJobs/PWXU_DWmazes.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob0.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob1.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob2.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob3.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob4.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob5.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob6.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob7.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob8.script,f
+papers/DSWA/localJobs/PWXU_DWmazesJob9.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job0.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job1.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job2.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job3.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job4.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job5.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job6.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job7.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job8.script,f
+papers/DSWA/localJobs/PWXU_DWrandom10Job9.script,f
+papers/DSWA/localJobs/PWXU_DWstp.script,f
+papers/DSWA/localJobs/PWXU_DWstpJob0.script,f
+papers/DSWA/localJobs/PWXU_DWstpJob1.script,f
+papers/DSWA/localJobs/PWXU_DWstpJob2.script,f
+papers/DSWA/localJobs/PWXU_DWstpJob3.script,f
+papers/DSWA/localJobs/PWXU_DWstpJob4.script,f
+papers/DSWA/localJobs/PWXU_RaceTrack.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob0.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob1.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob2.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob3.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob4.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob5.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob6.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob7.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob8.script,f
+papers/DSWA/localJobs/PWXU_RaceTrackJob9.script,f
+papers/DSWA/localJobs/PWXU_SDstp.script,f
+papers/DSWA/localJobs/PWXU_SDstpJob0.script,f
+papers/DSWA/localJobs/PWXU_SDstpJob1.script,f
+papers/DSWA/localJobs/PWXU_SDstpJob2.script,f
+papers/DSWA/localJobs/PWXU_SDstpJob3.script,f
+papers/DSWA/localJobs/PWXU_SDstpJob4.script,f
+papers/DSWA/localJobs/PWXU_SRstp.script,f
+papers/DSWA/localJobs/PWXU_SRstpJob0.script,f
+papers/DSWA/localJobs/PWXU_SRstpJob1.script,f
+papers/DSWA/localJobs/PWXU_SRstpJob2.script,f
+papers/DSWA/localJobs/PWXU_SRstpJob3.script,f
+papers/DSWA/localJobs/PWXU_SRstpJob4.script,f
+papers/DSWA/localJobs/PWXU_mazes.script,f
+papers/DSWA/localJobs/PWXU_mazesJob0.script,f
+papers/DSWA/localJobs/PWXU_mazesJob1.script,f
+papers/DSWA/localJobs/PWXU_mazesJob2.script,f
+papers/DSWA/localJobs/PWXU_mazesJob3.script,f
+papers/DSWA/localJobs/PWXU_mazesJob4.script,f
+papers/DSWA/localJobs/PWXU_mazesJob5.script,f
+papers/DSWA/localJobs/PWXU_mazesJob6.script,f
+papers/DSWA/localJobs/PWXU_mazesJob7.script,f
+papers/DSWA/localJobs/PWXU_mazesJob8.script,f
+papers/DSWA/localJobs/PWXU_mazesJob9.script,f
+papers/DSWA/localJobs/PWXU_stp.script,f
+papers/DSWA/localJobs/PWXU_stpJob0.script,f
+papers/DSWA/localJobs/PWXU_stpJob1.script,f
+papers/DSWA/localJobs/PWXU_stpJob2.script,f
+papers/DSWA/localJobs/PWXU_stpJob3.script,f
+papers/DSWA/localJobs/PWXU_stpJob4.script,f
+papers/DSWA/localJobs/RunCreatePlots.script,f
+papers/DSWA/localJobs/RunExperiments_part1.script,f
+papers/DSWA/localJobs/RunExperiments_part2.script,f
+papers/DSWA/localJobs/WA_DWmazes.script,f
+papers/DSWA/localJobs/WA_DWmazesJob0.script,f
+papers/DSWA/localJobs/WA_DWmazesJob1.script,f
+papers/DSWA/localJobs/WA_DWmazesJob2.script,f
+papers/DSWA/localJobs/WA_DWmazesJob3.script,f
+papers/DSWA/localJobs/WA_DWmazesJob4.script,f
+papers/DSWA/localJobs/WA_DWmazesJob5.script,f
+papers/DSWA/localJobs/WA_DWmazesJob6.script,f
+papers/DSWA/localJobs/WA_DWmazesJob7.script,f
+papers/DSWA/localJobs/WA_DWmazesJob8.script,f
+papers/DSWA/localJobs/WA_DWmazesJob9.script,f
+papers/DSWA/localJobs/WA_DWrandom10.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job0.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job1.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job2.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job3.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job4.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job5.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job6.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job7.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job8.script,f
+papers/DSWA/localJobs/WA_DWrandom10Job9.script,f
+papers/DSWA/localJobs/WA_DWstp.script,f
+papers/DSWA/localJobs/WA_DWstpJob0.script,f
+papers/DSWA/localJobs/WA_DWstpJob1.script,f
+papers/DSWA/localJobs/WA_DWstpJob2.script,f
+papers/DSWA/localJobs/WA_DWstpJob3.script,f
+papers/DSWA/localJobs/WA_DWstpJob4.script,f
+papers/DSWA/localJobs/WA_RaceTrack.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob0.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob1.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob2.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob3.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob4.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob5.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob6.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob7.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob8.script,f
+papers/DSWA/localJobs/WA_RaceTrackJob9.script,f
+papers/DSWA/localJobs/WA_SDstp.script,f
+papers/DSWA/localJobs/WA_SDstpJob0.script,f
+papers/DSWA/localJobs/WA_SDstpJob1.script,f
+papers/DSWA/localJobs/WA_SDstpJob2.script,f
+papers/DSWA/localJobs/WA_SDstpJob3.script,f
+papers/DSWA/localJobs/WA_SDstpJob4.script,f
+papers/DSWA/localJobs/WA_SRstp.script,f
+papers/DSWA/localJobs/WA_SRstpJob0.script,f
+papers/DSWA/localJobs/WA_SRstpJob1.script,f
+papers/DSWA/localJobs/WA_SRstpJob2.script,f
+papers/DSWA/localJobs/WA_SRstpJob3.script,f
+papers/DSWA/localJobs/WA_SRstpJob4.script,f
+papers/DSWA/localJobs/WA_mazes.script,f
+papers/DSWA/localJobs/WA_mazesJob0.script,f
+papers/DSWA/localJobs/WA_mazesJob1.script,f
+papers/DSWA/localJobs/WA_mazesJob2.script,f
+papers/DSWA/localJobs/WA_mazesJob3.script,f
+papers/DSWA/localJobs/WA_mazesJob4.script,f
+papers/DSWA/localJobs/WA_mazesJob5.script,f
+papers/DSWA/localJobs/WA_mazesJob6.script,f
+papers/DSWA/localJobs/WA_mazesJob7.script,f
+papers/DSWA/localJobs/WA_mazesJob8.script,f
+papers/DSWA/localJobs/WA_mazesJob9.script,f
+papers/DSWA/localJobs/WA_stp.script,f
+papers/DSWA/localJobs/WA_stpJob0.script,f
+papers/DSWA/localJobs/WA_stpJob1.script,f
+papers/DSWA/localJobs/WA_stpJob2.script,f
+papers/DSWA/localJobs/WA_stpJob3.script,f
+papers/DSWA/localJobs/WA_stpJob4.script,f
+papers/DSWA/localJobs/XDP_DWmazes.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob0.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob1.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob2.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob3.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob4.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob5.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob6.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob7.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob8.script,f
+papers/DSWA/localJobs/XDP_DWmazesJob9.script,f
+papers/DSWA/localJobs/XDP_DWrandom10.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job0.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job1.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job2.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job3.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job4.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job5.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job6.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job7.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job8.script,f
+papers/DSWA/localJobs/XDP_DWrandom10Job9.script,f
+papers/DSWA/localJobs/XDP_DWstp.script,f
+papers/DSWA/localJobs/XDP_DWstpJob0.script,f
+papers/DSWA/localJobs/XDP_DWstpJob1.script,f
+papers/DSWA/localJobs/XDP_DWstpJob2.script,f
+papers/DSWA/localJobs/XDP_DWstpJob3.script,f
+papers/DSWA/localJobs/XDP_DWstpJob4.script,f
+papers/DSWA/localJobs/XDP_RaceTrack.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob0.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob1.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob2.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob3.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob4.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob5.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob6.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob7.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob8.script,f
+papers/DSWA/localJobs/XDP_RaceTrackJob9.script,f
+papers/DSWA/localJobs/XDP_SDstp.script,f
+papers/DSWA/localJobs/XDP_SDstpJob0.script,f
+papers/DSWA/localJobs/XDP_SDstpJob1.script,f
+papers/DSWA/localJobs/XDP_SDstpJob2.script,f
+papers/DSWA/localJobs/XDP_SDstpJob3.script,f
+papers/DSWA/localJobs/XDP_SDstpJob4.script,f
+papers/DSWA/localJobs/XDP_SRstp.script,f
+papers/DSWA/localJobs/XDP_SRstpJob0.script,f
+papers/DSWA/localJobs/XDP_SRstpJob1.script,f
+papers/DSWA/localJobs/XDP_SRstpJob2.script,f
+papers/DSWA/localJobs/XDP_SRstpJob3.script,f
+papers/DSWA/localJobs/XDP_SRstpJob4.script,f
+papers/DSWA/localJobs/XDP_mazes.script,f
+papers/DSWA/localJobs/XDP_mazesJob0.script,f
+papers/DSWA/localJobs/XDP_mazesJob1.script,f
+papers/DSWA/localJobs/XDP_mazesJob2.script,f
+papers/DSWA/localJobs/XDP_mazesJob3.script,f
+papers/DSWA/localJobs/XDP_mazesJob4.script,f
+papers/DSWA/localJobs/XDP_mazesJob5.script,f
+papers/DSWA/localJobs/XDP_mazesJob6.script,f
+papers/DSWA/localJobs/XDP_mazesJob7.script,f
+papers/DSWA/localJobs/XDP_mazesJob8.script,f
+papers/DSWA/localJobs/XDP_mazesJob9.script,f
+papers/DSWA/localJobs/XDP_stp.script,f
+papers/DSWA/localJobs/XDP_stpJob0.script,f
+papers/DSWA/localJobs/XDP_stpJob1.script,f
+papers/DSWA/localJobs/XDP_stpJob2.script,f
+papers/DSWA/localJobs/XDP_stpJob3.script,f
+papers/DSWA/localJobs/XDP_stpJob4.script,f
+papers/DSWA/localJobs/XUP_DWmazes.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob0.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob1.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob2.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob3.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob4.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob5.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob6.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob7.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob8.script,f
+papers/DSWA/localJobs/XUP_DWmazesJob9.script,f
+papers/DSWA/localJobs/XUP_DWrandom10.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job0.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job1.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job2.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job3.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job4.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job5.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job6.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job7.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job8.script,f
+papers/DSWA/localJobs/XUP_DWrandom10Job9.script,f
+papers/DSWA/localJobs/XUP_DWstp.script,f
+papers/DSWA/localJobs/XUP_DWstpJob0.script,f
+papers/DSWA/localJobs/XUP_DWstpJob1.script,f
+papers/DSWA/localJobs/XUP_DWstpJob2.script,f
+papers/DSWA/localJobs/XUP_DWstpJob3.script,f
+papers/DSWA/localJobs/XUP_DWstpJob4.script,f
+papers/DSWA/localJobs/XUP_RaceTrack.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob0.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob1.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob2.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob3.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob4.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob5.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob6.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob7.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob8.script,f
+papers/DSWA/localJobs/XUP_RaceTrackJob9.script,f
+papers/DSWA/localJobs/XUP_SDstp.script,f
+papers/DSWA/localJobs/XUP_SDstpJob0.script,f
+papers/DSWA/localJobs/XUP_SDstpJob1.script,f
+papers/DSWA/localJobs/XUP_SDstpJob2.script,f
+papers/DSWA/localJobs/XUP_SDstpJob3.script,f
+papers/DSWA/localJobs/XUP_SDstpJob4.script,f
+papers/DSWA/localJobs/XUP_SRstp.script,f
+papers/DSWA/localJobs/XUP_SRstpJob0.script,f
+papers/DSWA/localJobs/XUP_SRstpJob1.script,f
+papers/DSWA/localJobs/XUP_SRstpJob2.script,f
+papers/DSWA/localJobs/XUP_SRstpJob3.script,f
+papers/DSWA/localJobs/XUP_SRstpJob4.script,f
+papers/DSWA/localJobs/XUP_mazes.script,f
+papers/DSWA/localJobs/XUP_mazesJob0.script,f
+papers/DSWA/localJobs/XUP_mazesJob1.script,f
+papers/DSWA/localJobs/XUP_mazesJob2.script,f
+papers/DSWA/localJobs/XUP_mazesJob3.script,f
+papers/DSWA/localJobs/XUP_mazesJob4.script,f
+papers/DSWA/localJobs/XUP_mazesJob5.script,f
+papers/DSWA/localJobs/XUP_mazesJob6.script,f
+papers/DSWA/localJobs/XUP_mazesJob7.script,f
+papers/DSWA/localJobs/XUP_mazesJob8.script,f
+papers/DSWA/localJobs/XUP_mazesJob9.script,f
+papers/DSWA/localJobs/XUP_stp.script,f
+papers/DSWA/localJobs/XUP_stpJob0.script,f
+papers/DSWA/localJobs/XUP_stpJob1.script,f
+papers/DSWA/localJobs/XUP_stpJob2.script,f
+papers/DSWA/localJobs/XUP_stpJob3.script,f
+papers/DSWA/localJobs/XUP_stpJob4.script,f
+papers/DSWA/map-process.script,f
+papers/DSWA/maps.script,f
+papers/DWA,d
+papers/DWA/Driver.cpp,f
+papers/DWA/Driver.h,f
+papers/FMDH,d
+papers/FMDH/Driver.cpp,f
+papers/FMDH/Driver.h,f
+papers/FMDH/map-nodes.script,f
+papers/FMDH/map-nodes2.script,f
+papers/FMDH/map-speed.script,f
+papers/FMDH/process-nodes.script,f
+papers/FMDH/process.script,f
+papers/IBEX,d
+papers/IBEX/Driver.cpp,f
+papers/IBEX/Driver.h,f
+papers/IBEX/stp.script,f
+papers/TheWitnessEditor,d
+papers/TheWitnessEditor/Driver.cpp,f
+papers/TheWitnessEditor/Driver.h,f
+papers/TheWitnessEditor/impl,d
+papers/TheWitnessEditor/impl/ExamineUtil.cpp,f
+papers/TheWitnessEditor/impl/Puzzles.cpp,f
+papers/TheWitnessEditor/impl/SolutionUtil.cpp,f
+papers/TheWitnessEditor/impl/WitnessCLHandler.cpp,f
+papers/TheWitnessEditor/impl/WitnessClickHandler.cpp,f
+papers/TheWitnessEditor/impl/WitnessFrameHandler.cpp,f
+papers/TheWitnessEditor/impl/WitnessKeyboardHandler.cpp,f
+papers/TheWitnessEditor/impl/WitnessWindowHandler.cpp,f
+papers/TheWitnessEditor/include,d
+papers/TheWitnessEditor/include/ExamineUtil.h,f
+papers/TheWitnessEditor/include/Globals.h,f
+papers/TheWitnessEditor/include/Puzzles.h,f
+papers/TheWitnessEditor/include/SolutionUtil.h,f
+papers/TheWitnessEditor/include/WitnessInferenceRule.h,f
+papers/TheWitnessEditor/include/WitnessPuzzleEntropy.h,f
+scenarios,d
+scenarios/Readme.md,f
+scenarios/misc,d
+scenarios/misc/debug.txt,f
+scenarios/misc/mitja-empty.txt,f
+scenarios/misc/mitja00.txt,f
+scenarios/misc/mitja01.txt,f
+scenarios/misc/mitja600.512.freq.txt,f
+scenarios/misc/mitja600.512.txt,f
+scenarios/misc/mitja600.freq.txt,f
+scenarios/misc/mitja600.txt,f
+scenarios/misc/mts1.txt,f
+scenarios/misc/mts10.txt,f
+scenarios/misc/mts100.txt,f
+scenarios/misc/mts1000.txt,f
+scenarios/misc/mts1a.txt,f
+scenarios/misc/mts300.txt,f
+scenarios/misc/mts3000.txt,f
+scenarios/misc/mts5.txt,f
+scenarios/misc/mts50.txt,f
+scenarios/misc/mts500.txt,f
+scenarios/misc/mts5_aStar.txt,f
+scenarios/misc/ru10.txt,f
+scenarios/misc/ru100.txt,f
+scenarios/misc/ru5.txt,f
+scenarios/misc/scen100.txt,f
+scenarios/misc/scen1000.txt,f
+scenarios/misc/scen10000.txt,f
+scenarios/misc/scen100Rand.txt,f
+scenarios/misc/scen100Rand_aStar.txt,f
+scenarios/misc/scen50.txt,f
+scenarios/misc/scen99.txt,f
+scenarios/misc/test0.txt,f
+scenarios/misc/test00.txt,f
+scenarios/misc/test1.txt,f
+scenarios/misc/test2.txt,f
+scenarios/misc/test2s.txt,f
+search,d
+search/Constraint.h,f
+search/Heuristic.h,f
+search/LexPermutationPDB.h,f
+search/MR1PermutationPDB.h,f
+search/PDBHeuristic.h,f
+search/PermutationPDB.h,f
+search/SearchEnvironment.h,f
+search/TreePermutationPDB.h,f
+shared,d
+shared/HumanUnit.cpp,f
+shared/HumanUnit.h,f
+shared/PRAStarUnit.cpp,f
+shared/PRAStarUnit.h,f
+shared/PathGeneration.cpp,f
+shared/PathGeneration.h,f
+shared/PatrolUnit.cpp,f
+shared/PatrolUnit.h,f
+shared/RewardUnit.cpp,f
+shared/RewardUnit.h,f
+shared/SearchUnit.cpp,f
+shared/SearchUnit.h,f
+shared/SharedAMapGroup.cpp,f
+shared/SharedAMapGroup.h,f
+simulation,d
+simulation/EpisodicSimulation.h,f
+simulation/OccupancyInterface.h,f
+simulation/ReservationProvider.h,f
+simulation/SimulationInfo.h,f
+simulation/Unit.h,f
+simulation/UnitGroup.h,f
+simulation/UnitSimulation.h,f
+simulation/WeightedUnitGroup.h,f
+tests,d
+tests/MNPuzzle,d
+tests/MNPuzzle/Driver.cpp,f
+tests/MNPuzzle/MNPuzzleRunner.cpp,f
+tests/MNPuzzle/MNPuzzleRunner.h,f
+tests/Runner.h,f
+tests/graphics,d
+tests/graphics/Driver.cpp,f
+tests/graphics/Driver.h,f
+utils,d
+utils/BitMap.cpp,f
+utils/BitMap.h,f
+utils/BitVector.cpp,f
+utils/BitVector.h,f
+utils/Bloom.cpp,f
+utils/Bloom.h,f
+utils/BloomFilter.h,f
+utils/Colors.cpp,f
+utils/Colors.h,f
+utils/Combinations.h,f
+utils/DiskBitFile.cpp,f
+utils/DiskBitFile.h,f
+utils/EnvUtil.cpp,f
+utils/EnvUtil.h,f
+utils/FPUtil.cpp,f
+utils/FPUtil.h,f
+utils/FileUtil.cpp,f
+utils/FileUtil.h,f
+utils/FixedSizeSet.h,f
+utils/FourBitArray.cpp,f
+utils/FourBitArray.h,f
+utils/FunctionApproximator.cpp,f
+utils/FunctionApproximator.h,f
+utils/GLUtil.cpp,f
+utils/GLUtil.h,f
+utils/Graphics.cpp,f
+utils/Graphics.h,f
+utils/Json.cpp,f
+utils/Json.h,f
+utils/LinearRegression.cpp,f
+utils/LinearRegression.h,f
+utils/LogisticRegression.cpp,f
+utils/LogisticRegression.h,f
+utils/MMapUtil.cpp,f
+utils/MMapUtil.h,f
+utils/MR1Permutation.cpp,f
+utils/MR1Permutation.h,f
+utils/Map.cpp,f
+utils/Map.h,f
+utils/MapGenerators.cpp,f
+utils/MapGenerators.h,f
+utils/MapOverlay.cpp,f
+utils/MapOverlay.h,f
+utils/MinBloom.cpp,f
+utils/MinBloom.h,f
+utils/MonoFont.cpp,f
+utils/MonoFont.h,f
+utils/NBitArray.cpp,f
+utils/NBitArray.h,f
+utils/NN.cpp,f
+utils/NN.h,f
+utils/Perceptron.cpp,f
+utils/Perceptron.h,f
+utils/Permutations.h,f
+utils/Plot2D.cpp,f
+utils/Plot2D.h,f
+utils/RangeCompression.cpp,f
+utils/RangeCompression.h,f
+utils/SVGUtil.cpp,f
+utils/SVGUtil.h,f
+utils/ScenarioLoader.cpp,f
+utils/ScenarioLoader.h,f
+utils/ScreenTransition.cpp,f
+utils/ScreenTransition.h,f
+utils/SharedQueue.h,f
+utils/StatCollection.cpp,f
+utils/StatCollection.h,f
+utils/StatUtil.cpp,f
+utils/StatUtil.h,f
+utils/StringUtils.cpp,f
+utils/StringUtils.h,f
+utils/SwapEndian.cpp,f
+utils/SwapEndian.h,f
+utils/Table.h,f
+utils/TextOverlay.cpp,f
+utils/TextOverlay.h,f
+utils/Timer.cpp,f
+utils/Timer.h,f
+utils/vectorCache.h,f

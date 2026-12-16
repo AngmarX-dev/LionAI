@@ -1,0 +1,17 @@
+.github,d
+.github/workflows,d
+.github/workflows/tests.yml,f
+.gitignore,f
+.prettierrc,f
+LICENSE,f
+README.md,f
+build.sh,f
+package.json,f
+src,d
+src/ExpoClient.ts,f
+src/__mocks__,d
+src/__mocks__/node-fetch.ts,f
+src/__tests__,d
+src/__tests__/ExpoClient-test.ts,f
+tsconfig.json,f
+yarn.lock,f

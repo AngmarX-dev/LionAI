@@ -1,0 +1,423 @@
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/config.yml,f
+.github/ISSUE_TEMPLATE/regression.md,f
+.github/workflows,d
+.github/workflows/publish.yml,f
+.github/workflows/pull_requests.yml,f
+.gitignore,f
+.swiftformat,f
+.swiftlint.yml,f
+CHANGELOG.md,f
+CONTRIBUTING.md,f
+Changes.md,f
+Gemfile,f
+Gemfile.lock,f
+LICENSE,f
+MainLaunchScreen.xib,f
+NOTICE,f
+OpenHABCoreWatch,d
+OpenHABCoreWatch/Info.plist,f
+OpenHABCoreWatch/OpenHABCoreWatch.h,f
+Podfile,f
+Podfile.lock,f
+README.md,f
+crowdin.yml,f
+fastlane,d
+fastlane/Appfile,f
+fastlane/Deliverfile,f
+fastlane/Fastfile,f
+fastlane/Install,f
+fastlane/Matchfile,f
+fastlane/Pluginfile,f
+fastlane/Preview.html,f
+fastlane/Snapfile,f
+fastlane/SnapshotHelper.swift,f
+fastlane/metadata,d
+fastlane/metadata/app_icon.jpg,f
+fastlane/metadata/copyright.txt,f
+fastlane/metadata/de-DE,d
+fastlane/metadata/de-DE/apple_tv_privacy_policy.txt,f
+fastlane/metadata/de-DE/description.txt,f
+fastlane/metadata/de-DE/keywords.txt,f
+fastlane/metadata/de-DE/marketing_url.txt,f
+fastlane/metadata/de-DE/name.txt,f
+fastlane/metadata/de-DE/privacy_url.txt,f
+fastlane/metadata/de-DE/promotional_text.txt,f
+fastlane/metadata/de-DE/release_notes.txt,f
+fastlane/metadata/de-DE/subtitle.txt,f
+fastlane/metadata/de-DE/support_url.txt,f
+fastlane/metadata/en-US,d
+fastlane/metadata/en-US/apple_tv_privacy_policy.txt,f
+fastlane/metadata/en-US/description.txt,f
+fastlane/metadata/en-US/keywords.txt,f
+fastlane/metadata/en-US/marketing_url.txt,f
+fastlane/metadata/en-US/name.txt,f
+fastlane/metadata/en-US/privacy_url.txt,f
+fastlane/metadata/en-US/promotional_text.txt,f
+fastlane/metadata/en-US/release_notes.txt,f
+fastlane/metadata/en-US/subtitle.txt,f
+fastlane/metadata/en-US/support_url.txt,f
+fastlane/metadata/primary_category.txt,f
+fastlane/metadata/primary_first_sub_category.txt,f
+fastlane/metadata/primary_second_sub_category.txt,f
+fastlane/metadata/secondary_category.txt,f
+fastlane/metadata/secondary_first_sub_category.txt,f
+fastlane/metadata/secondary_second_sub_category.txt,f
+openHAB.xcodeproj,d
+openHAB.xcodeproj/project.pbxproj,f
+openHAB.xcodeproj/project.xcworkspace,d
+openHAB.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+openHAB.xcodeproj/project.xcworkspace/xcshareddata,d
+openHAB.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+openHAB.xcodeproj/xcshareddata,d
+openHAB.xcodeproj/xcshareddata/xcschemes,d
+openHAB.xcodeproj/xcshareddata/xcschemes/openHAB.xcscheme,f
+openHAB.xcodeproj/xcshareddata/xcschemes/openHABTestsSwift.xcscheme,f
+openHAB.xcodeproj/xcshareddata/xcschemes/openHABUITests.xcscheme,f
+openHAB.xcodeproj/xcshareddata/xcschemes/openHABWatch (Notification).xcscheme,f
+openHAB.xcodeproj/xcshareddata/xcschemes/openHABWatch.xcscheme,f
+openHAB.xcodeproj/xcshareddata/xcschemes/openHABWatchSwift (Complication).xcscheme,f
+openHAB.xcworkspace,d
+openHAB.xcworkspace/contents.xcworkspacedata,f
+openHAB.xcworkspace/xcshareddata,d
+openHAB.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+openHAB.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings,f
+openHAB,d
+openHAB/AppDelegate.swift,f
+openHAB/ColorPickerUITableViewCell.swift,f
+openHAB/ColorPickerViewController.swift,f
+openHAB/DrawerUITableViewCell.swift,f
+openHAB/DynamicButtonStyleBell.swift,f
+openHAB/DynamicButtonStyleGear.swift,f
+openHAB/FrameUITableViewCell.swift,f
+openHAB/GenericUITableViewCell.swift,f
+openHAB/GoogleService-Info.plist,f
+openHAB/Images.xcassets,d
+openHAB/Images.xcassets/AppIcon.appiconset,d
+openHAB/Images.xcassets/AppIcon.appiconset/Contents.json,f
+openHAB/Images.xcassets/AppIcon.appiconset/Icon.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_20pt.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_20pt@2x-1.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_20pt@2x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_20pt@3x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_29pt.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_29pt@2x-1.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_29pt@2x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_29pt@3x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_40pt.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_40pt@2x-1.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_40pt@2x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_40pt@3x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_60pt@2x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_60pt@3x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_76pt.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_76pt@2x.png,f
+openHAB/Images.xcassets/AppIcon.appiconset/icon_83.5@2x.png,f
+openHAB/Images.xcassets/Contents.json,f
+openHAB/Images.xcassets/launchImage.imageset,d
+openHAB/Images.xcassets/launchImage.imageset/Contents.json,f
+openHAB/Images.xcassets/launchImage.imageset/launchImage-1.png,f
+openHAB/Images.xcassets/launchImage.imageset/launchImage.png,f
+openHAB/Images.xcassets/launchImage.imageset/launchImageDark-1.png,f
+openHAB/Images.xcassets/openHABIcon.imageset,d
+openHAB/Images.xcassets/openHABIcon.imageset/Contents.json,f
+openHAB/Images.xcassets/openHABIcon.imageset/oh_logo_only.pdf,f
+openHAB/Images.xcassets/openHABIcon.imageset/oh_logo_only_dark.pdf,f
+openHAB/Main.storyboard,f
+openHAB/MainLaunchScreen.xib,f
+openHAB/MapViewTableViewCell.swift,f
+openHAB/NewImageTableViewCell.swift,f
+openHAB/NewImageTableViewCell.xib,f
+openHAB/NewImageUITableViewCell.swift,f
+openHAB/NotificationTableViewCell.swift,f
+openHAB/OpenHABClientCertificatesViewController.swift,f
+openHAB/OpenHABDataObject.swift,f
+openHAB/OpenHABDrawerItem.swift,f
+openHAB/OpenHABDrawerTableViewController.swift,f
+openHAB/OpenHABInfoViewController.swift,f
+openHAB/OpenHABLegalViewController.swift,f
+openHAB/OpenHABNotification.swift,f
+openHAB/OpenHABNotificationsViewController.swift,f
+openHAB/OpenHABSelectionTableViewController.swift,f
+openHAB/OpenHABSettingsViewController.swift,f
+openHAB/OpenHABTracker.swift,f
+openHAB/OpenHABViewController.swift,f
+openHAB/OpenHABWebViewController.swift,f
+openHAB/PlayerView.swift,f
+openHAB/ReleaseNotes.md,f
+openHAB/Resources,d
+openHAB/Resources/Base.lproj,d
+openHAB/Resources/Base.lproj/Intents.intentdefinition,f
+openHAB/Resources/crowdinfiles.yml,f
+openHAB/Resources/de.lproj,d
+openHAB/Resources/de.lproj/InfoPlist.strings,f
+openHAB/Resources/de.lproj/Intents.strings,f
+openHAB/Resources/de.lproj/Localizable.strings,f
+openHAB/Resources/en.lproj,d
+openHAB/Resources/en.lproj/InfoPlist.strings,f
+openHAB/Resources/en.lproj/Intents.strings,f
+openHAB/Resources/en.lproj/Localizable.strings,f
+openHAB/Resources/es.lproj,d
+openHAB/Resources/es.lproj/InfoPlist.strings,f
+openHAB/Resources/es.lproj/Intents.strings,f
+openHAB/Resources/es.lproj/Localizable.strings,f
+openHAB/Resources/fi.lproj,d
+openHAB/Resources/fi.lproj/InfoPlist.strings,f
+openHAB/Resources/fi.lproj/Intents.strings,f
+openHAB/Resources/fi.lproj/Localizable.strings,f
+openHAB/Resources/fr.lproj,d
+openHAB/Resources/fr.lproj/InfoPlist.strings,f
+openHAB/Resources/fr.lproj/Intents.strings,f
+openHAB/Resources/fr.lproj/Localizable.strings,f
+openHAB/Resources/it.lproj,d
+openHAB/Resources/it.lproj/InfoPlist.strings,f
+openHAB/Resources/it.lproj/Intents.strings,f
+openHAB/Resources/it.lproj/Localizable.strings,f
+openHAB/Resources/nl.lproj,d
+openHAB/Resources/nl.lproj/InfoPlist.strings,f
+openHAB/Resources/nl.lproj/Intents.strings,f
+openHAB/Resources/nl.lproj/Localizable.strings,f
+openHAB/Resources/ru.lproj,d
+openHAB/Resources/ru.lproj/InfoPlist.strings,f
+openHAB/Resources/ru.lproj/Intents.strings,f
+openHAB/Resources/ru.lproj/Localizable.strings,f
+openHAB/ReusableView.swift,f
+openHAB/RollershutterUITableViewCell.swift,f
+openHAB/ScaleAspectFitImageView.swift,f
+openHAB/ScaledHeightUIImageView.swift,f
+openHAB/SegmentedUITableViewCell.swift,f
+openHAB/SelectionUITableViewCell.swift,f
+openHAB/SetpointUITableViewCell.swift,f
+openHAB/SliderUITableViewCell.swift,f
+openHAB/SpinnerViewController.swift,f
+openHAB/SwitchUITableViewCell.swift,f
+openHAB/Throttler.swift,f
+openHAB/UIAlertView+Block.swift,f
+openHAB/UICircleButton.swift,f
+openHAB/UILabel+Localization.swift,f
+openHAB/UITableView.swift,f
+openHAB/UIViewController+Localization.swift,f
+openHAB/URL+Static.swift,f
+openHAB/VideoUITableViewCell.swift,f
+openHAB/WatchMessageService.swift,f
+openHAB/WebUITableViewCell.swift,f
+openHAB/blankicon.png,f
+openHAB/features.png,f
+openHAB/legal.rtf,f
+openHAB/openHAB-Info.plist,f
+openHAB/openHAB.entitlements,f
+openHAB/ping.wav,f
+openHABCore,d
+openHABCore/Info.plist,f
+openHABCore/OpenHABCore.h,f
+openHABCore/Sources,d
+openHABCore/Sources/Model,d
+openHABCore/Sources/Model/DataExtension.swift,f
+openHABCore/Sources/Model/DataObject.swift,f
+openHABCore/Sources/Model/NumberState.swift,f
+openHABCore/Sources/Model/OpenHABItem.swift,f
+openHABCore/Sources/Model/OpenHABLinkedPage.swift,f
+openHABCore/Sources/Model/OpenHABOptions.swift,f
+openHABCore/Sources/Model/OpenHABServerProperties.swift,f
+openHABCore/Sources/Model/OpenHABSitemap.swift,f
+openHABCore/Sources/Model/OpenHABSitemapPage.swift,f
+openHABCore/Sources/Model/OpenHABStateDescription.swift,f
+openHABCore/Sources/Model/OpenHABUiTile.swift,f
+openHABCore/Sources/Model/OpenHABWidget.swift,f
+openHABCore/Sources/Model/OpenHABWidgetMapping.swift,f
+openHABCore/Sources/Model/Sequence+KeyPath.swift,f
+openHABCore/Sources/Util,d
+openHABCore/Sources/Util/ClientCertificateManager.swift,f
+openHABCore/Sources/Util/Collection+SafeAccess.swift,f
+openHABCore/Sources/Util/DateFormatterExtension.swift,f
+openHABCore/Sources/Util/DoubleExtension.swift,f
+openHABCore/Sources/Util/Endpoint.swift,f
+openHABCore/Sources/Util/Equatable.swift,f
+openHABCore/Sources/Util/Future.swift,f
+openHABCore/Sources/Util/KeyedDecodingContainerProtocolExtension.swift,f
+openHABCore/Sources/Util/NetworkConnection.swift,f
+openHABCore/Sources/Util/OSLogExtension.swift,f
+openHABCore/Sources/Util/OpenHABAccessTokenAdapter.swift,f
+openHABCore/Sources/Util/OpenHABItemCache.swift,f
+openHABCore/Sources/Util/Preferences.swift,f
+openHABCore/Sources/Util/ServerCertificateManager.swift,f
+openHABCore/Sources/Util/StringExtension.swift,f
+openHABCore/Sources/Util/UIColorExtension.swift,f
+openHABCore/Sources/Util/UnknownCaseRepresentable.swift,f
+openHABIntents,d
+openHABIntents/GetItemStateIntentHandler.swift,f
+openHABIntents/Info.plist,f
+openHABIntents/IntentHandler.swift,f
+openHABIntents/SetColorValueIntentHandler.swift,f
+openHABIntents/SetContactStateValueIntentHandler.swift,f
+openHABIntents/SetDimmerRollerValueIntentHandler.swift,f
+openHABIntents/SetNumberValueIntentHandler.swift,f
+openHABIntents/SetStringValueIntentHandler.swift,f
+openHABIntents/SetSwitchStateIntentHandler.swift,f
+openHABIntents/openHABIntents.entitlements,f
+openHABTests,d
+openHABTests/en.lproj,d
+openHABTests/en.lproj/InfoPlist.strings,f
+openHABTests/openHABTests-Info.plist,f
+openHABTests/openHABTests.m,f
+openHABTestsSwift,d
+openHABTestsSwift/Info.plist,f
+openHABTestsSwift/JSONData.swift,f
+openHABTestsSwift/LargeSitemap.json,f
+openHABTestsSwift/LocalizationTests.swift,f
+openHABTestsSwift/MockURLProtocol.swift,f
+openHABTestsSwift/NumberStateTest.swift,f
+openHABTestsSwift/OpenHABGeneralTests.swift,f
+openHABTestsSwift/OpenHABItemCacheTests.swift,f
+openHABTestsSwift/OpenHABJSONParserTests.swift,f
+openHABTestsSwift/OpenHABUserDefaultsTests.swift,f
+openHABTestsSwift/OpenHABWatchTests.swift,f
+openHABTestsSwift/OpenHABXMLParserTests.swift,f
+openHABTestsSwift/ParseAsTest.swift,f
+openHABTestsSwift/RESTAPITest.swift,f
+openHABTestsSwift/XCTestCaseExtension.swift,f
+openHABTestsSwift/XMLData.swift,f
+openHABTestsSwift/restAPI.json,f
+openHABUITests,d
+openHABUITests/Info.plist,f
+openHABUITests/OpenHABUITests.swift,f
+openHABWatch Extension,d
+openHABWatch Extension/Assets.xcassets,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset,d
+openHABWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/Contents.json,f
+openHABWatch Extension/Assets.xcassets/OHIcon.imageset,d
+openHABWatch Extension/Assets.xcassets/OHIcon.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/OHIcon.imageset/Icon.png,f
+openHABWatch Extension/Assets.xcassets/OHTemplateIcon.imageset,d
+openHABWatch Extension/Assets.xcassets/OHTemplateIcon.imageset/Contents.json,f
+openHABWatch Extension/Assets.xcassets/OHTemplateIcon.imageset/oh_logo_template.pdf,f
+openHABWatch Extension/ComplicationController.swift,f
+openHABWatch Extension/ExtensionDelegate.swift,f
+openHABWatch Extension/HostingController.swift,f
+openHABWatch Extension/Info.plist,f
+openHABWatch Extension/NotificationController.swift,f
+openHABWatch Extension/NotificationView.swift,f
+openHABWatch Extension/OpenHABWatchTracker.swift,f
+openHABWatch Extension/PreferencesHostingController.swift,f
+openHABWatch Extension/PushNotificationPayload.apns,f
+openHABWatch Extension/UserDefaultsExtension.swift,f
+openHABWatch Extension/Views,d
+openHABWatch Extension/Views/ContentView.swift,f
+openHABWatch Extension/Views/PreferencesSwiftUIView.swift,f
+openHABWatch Extension/Views/Rows,d
+openHABWatch Extension/Views/Rows/ColorPickerRow.swift,f
+openHABWatch Extension/Views/Rows/FrameRow.swift,f
+openHABWatch Extension/Views/Rows/GenericRow.swift,f
+openHABWatch Extension/Views/Rows/ImageRawRow.swift,f
+openHABWatch Extension/Views/Rows/ImageRow.swift,f
+openHABWatch Extension/Views/Rows/MapViewRow.swift,f
+openHABWatch Extension/Views/Rows/PreferencesRowUIView.swift,f
+openHABWatch Extension/Views/Rows/RollershutterRow.swift,f
+openHABWatch Extension/Views/Rows/SegmentRow.swift,f
+openHABWatch Extension/Views/Rows/SetpointRow.swift,f
+openHABWatch Extension/Views/Rows/SliderRow.swift,f
+openHABWatch Extension/Views/Rows/SwitchRow.swift,f
+openHABWatch Extension/Views/Utils,d
+openHABWatch Extension/Views/Utils/Color+Extension.swift,f
+openHABWatch Extension/Views/Utils/ColorSelection.swift,f
+openHABWatch Extension/Views/Utils/DetailTextLabelView.swift,f
+openHABWatch Extension/Views/Utils/EncircledIconWithAction.swift,f
+openHABWatch Extension/Views/Utils/IconView.swift,f
+openHABWatch Extension/Views/Utils/MapView.swift,f
+openHABWatch Extension/Views/Utils/PreviewConstants.swift,f
+openHABWatch Extension/Views/Utils/TextLabelView.swift,f
+openHABWatch Extension/Views/Utils/Unwrap.swift,f
+openHABWatch Extension/openHABWatch Extension.entitlements,f
+openHABWatch Extension/openHABWatch Extension,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Icon-32@2x.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Icon-36@2x.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/openhab84.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/openhab94.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Icon-52@2x.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Icon-58@2x.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset,d
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Icon-40@2x.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Icon-44@2x.png,f
+openHABWatch Extension/openHABWatch Extension/Assets.xcassets/Contents.json,f
+openHABWatch Extension/openHABWatch Extension/ButtonTableRowController.swift,f
+openHABWatch Extension/openHABWatch Extension/ComplicationController.swift,f
+openHABWatch Extension/openHABWatch Extension/ExtensionDelegate.swift,f
+openHABWatch Extension/openHABWatch Extension/Info.plist,f
+openHABWatch Extension/openHABWatch Extension/InterfaceController.swift,f
+openHABWatch Extension/openHABWatch Extension/Model,d
+openHABWatch Extension/openHABWatch Extension/Model/LazyView.swift,f
+openHABWatch Extension/openHABWatch Extension/Model/ObservableOpenHABDataObject.swift,f
+openHABWatch Extension/openHABWatch Extension/Model/ObservableOpenHABSitemapPage.swift,f
+openHABWatch Extension/openHABWatch Extension/Model/ObservableOpenHABWidget.swift,f
+openHABWatch Extension/openHABWatch Extension/Model/ObservableOpenHABWidgetExtension.swift,f
+openHABWatch Extension/openHABWatch Extension/Model/UserDefaultsBacked.swift,f
+openHABWatch Extension/openHABWatch Extension/NotificationController.swift,f
+openHABWatch Extension/openHABWatch Extension/PrefsInterfaceController.swift,f
+openHABWatch Extension/openHABWatch Extension/PushNotificationPayload.apns,f
+openHABWatch Extension/openHABWatch Extension/UserData.swift,f
+openHABWatch Extension/openHABWatch Extension/UserDefaultsExtension.swift,f
+openHABWatch Extension/openHABWatch Extension/app,d
+openHABWatch Extension/openHABWatch Extension/app/AppState.swift,f
+openHABWatch Extension/openHABWatch Extension/external,d
+openHABWatch Extension/openHABWatch Extension/external/AppMessageService.swift,f
+openHABWatch Extension/openHABWatch Extension/external/OpenHabService.swift,f
+openHABWatch,d
+openHABWatch/Assets.xcassets,d
+openHABWatch/Assets.xcassets/AppIcon.appiconset,d
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Icon-24@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Icon-27.5@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Icon-29@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Icon-29@3x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Icon-40@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Icon-86@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/Icon-98@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/icon-100.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/icon-216@2x.png,f
+openHABWatch/Assets.xcassets/AppIcon.appiconset/icon-88.png,f
+openHABWatch/Assets.xcassets/Contents.json,f
+openHABWatch/Base.lproj,d
+openHABWatch/Base.lproj/Interface.storyboard,f
+openHABWatch/Info.plist,f
+openHABWatch/it.lproj,d
+openHABWatch/it.lproj/Interface.strings,f
+openHABWatch/openHABWatch.entitlements,f

@@ -1,0 +1,201 @@
+ARC runner,d
+ARC runner/abq_arc.sh,f
+Documentation,d
+Documentation/ElementTypes.xlsx,f
+Documentation/PROPS.xlsx,f
+Documentation/UMAT_Crystal_Plasticity.pdf,f
+Dream3D2Abaqus,d
+Dream3D2Abaqus/Step-1 Dream3D,d
+Dream3D2Abaqus/Step-1 Dream3D/testcase.csv,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase.dream3d,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase.inp,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase.vox,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase_.dream3d,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase_.xdmf,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase__.dream3d,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase__.xdmf,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase_elems.inp,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase_elset.inp,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase_gbels.txt,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase_nodes.inp,f
+Dream3D2Abaqus/Step-1 Dream3D/testcase_sects.inp,f
+Dream3D2Abaqus/Step-1 Dream3D/xdmf.png,f
+Dream3D2Abaqus/Step-2a Matlab,d
+Dream3D2Abaqus/Step-2a Matlab/Dream3D2Abaqus.m,f
+Dream3D2Abaqus/Step-2a Matlab/PROPS.xlsx,f
+Dream3D2Abaqus/Step-2a Matlab/testcase.inp,f
+Dream3D2Abaqus/Step-2a Matlab/testcase.vox,f
+Dream3D2Abaqus/Step-2a Matlab/testcase_elems.inp,f
+Dream3D2Abaqus/Step-2a Matlab/testcase_elset.inp,f
+Dream3D2Abaqus/Step-2a Matlab/testcase_nodes.inp,f
+Dream3D2Abaqus/Step-2a Matlab/testcase_sects.inp,f
+Dream3D2Abaqus/Step-2b Python,d
+Dream3D2Abaqus/Step-2b Python/Dream3D2Abaqus.py,f
+Dream3D2Abaqus/Step-2b Python/PROPS.xlsx,f
+Dream3D2Abaqus/Step-2b Python/testcase.inp,f
+Dream3D2Abaqus/Step-2b Python/testcase.vox,f
+Dream3D2Abaqus/Step-2b Python/testcase_elems.inp,f
+Dream3D2Abaqus/Step-2b Python/testcase_elset.inp,f
+Dream3D2Abaqus/Step-2b Python/testcase_nodes.inp,f
+Dream3D2Abaqus/Step-2b Python/testcase_sects.inp,f
+Example - Polycrytal with PROPS,d
+Example - Polycrytal with PROPS/Job-1.inp,f
+Example - Polycrytal with PROPS/OXFORD-UMAT.f,f
+Example - Polycrytal with PROPS/backstress.f,f
+Example - Polycrytal with PROPS/cpsolver.f,f
+Example - Polycrytal with PROPS/creep.f,f
+Example - Polycrytal with PROPS/crss.f,f
+Example - Polycrytal with PROPS/errors.f,f
+Example - Polycrytal with PROPS/globalvariables.f,f
+Example - Polycrytal with PROPS/hardening.f,f
+Example - Polycrytal with PROPS/initializations.f,f
+Example - Polycrytal with PROPS/innerloop.f,f
+Example - Polycrytal with PROPS/irradiation.f,f
+Example - Polycrytal with PROPS/meshprop.f,f
+Example - Polycrytal with PROPS/slip.f,f
+Example - Polycrytal with PROPS/slipreverse.f,f
+Example - Polycrytal with PROPS/straingradients.f,f
+Example - Polycrytal with PROPS/userinputs.f,f
+Example - Polycrytal with PROPS/usermaterials.f,f
+Example - Polycrytal with PROPS/useroutputs.f,f
+Example - Polycrytal with PROPS/utilities.f,f
+Example - Residual deformation,d
+Example - Residual deformation/Job-1.inp,f
+Example - Residual deformation/OXFORD-UMAT.f,f
+Example - Residual deformation/UEXTERNALDB.f,f
+Example - Residual deformation/backstress.f,f
+Example - Residual deformation/cpsolver.f,f
+Example - Residual deformation/creep.f,f
+Example - Residual deformation/crss.f,f
+Example - Residual deformation/errors.f,f
+Example - Residual deformation/globalvariables.f,f
+Example - Residual deformation/hardening.f,f
+Example - Residual deformation/initializations.f,f
+Example - Residual deformation/innerloop.f,f
+Example - Residual deformation/irradiation.f,f
+Example - Residual deformation/meshprop.f,f
+Example - Residual deformation/resdef.dat,f
+Example - Residual deformation/slip.f,f
+Example - Residual deformation/slipreverse.f,f
+Example - Residual deformation/straingradients.f,f
+Example - Residual deformation/userinputs.f,f
+Example - Residual deformation/usermaterials.f,f
+Example - Residual deformation/useroutputs.f,f
+Example - Residual deformation/utilities.f,f
+Example - Single crystal with material vox file,d
+Example - Single crystal with material vox file/Job-1.inp,f
+Example - Single crystal with material vox file/OXFORD-UMAT.f,f
+Example - Single crystal with material vox file/backstress.f,f
+Example - Single crystal with material vox file/cpsolver.f,f
+Example - Single crystal with material vox file/creep.f,f
+Example - Single crystal with material vox file/crss.f,f
+Example - Single crystal with material vox file/errors.f,f
+Example - Single crystal with material vox file/globalvariables.f,f
+Example - Single crystal with material vox file/hardening.f,f
+Example - Single crystal with material vox file/initializations.f,f
+Example - Single crystal with material vox file/innerloop.f,f
+Example - Single crystal with material vox file/irradiation.f,f
+Example - Single crystal with material vox file/meshprop.f,f
+Example - Single crystal with material vox file/slip.f,f
+Example - Single crystal with material vox file/slipreverse.f,f
+Example - Single crystal with material vox file/straingradients.f,f
+Example - Single crystal with material vox file/userinputs.f,f
+Example - Single crystal with material vox file/usermaterials.f,f
+Example - Single crystal with material vox file/useroutputs.f,f
+Example - Single crystal with material vox file/utilities.f,f
+Neper2Abaqus,d
+Neper2Abaqus/Step-1 Neper,d
+Neper2Abaqus/Step-1 Neper/Image_1.png,f
+Neper2Abaqus/Step-1 Neper/Image_2.png,f
+Neper2Abaqus/Step-1 Neper/Image_3.png,f
+Neper2Abaqus/Step-1 Neper/abq_hex.inp,f
+Neper2Abaqus/Step-1 Neper/abq_hex.msh,f
+Neper2Abaqus/Step-1 Neper/abq_hex.stelset,f
+Neper2Abaqus/Step-1 Neper/abq_tet.inp,f
+Neper2Abaqus/Step-1 Neper/abq_tet.msh,f
+Neper2Abaqus/Step-1 Neper/abq_tet.stelset,f
+Neper2Abaqus/Step-1 Neper/gene_mult_3.tess,f
+Neper2Abaqus/Step-1 Neper/script,f
+Neper2Abaqus/Step-2a Matlab,d
+Neper2Abaqus/Step-2a Matlab/Neper2Abaqus.m,f
+Neper2Abaqus/Step-2a Matlab/PROPS.xlsx,f
+Neper2Abaqus/Step-2a Matlab/abq_hex.inp,f
+Neper2Abaqus/Step-2a Matlab/abq_hex.msh,f
+Neper2Abaqus/Step-2a Matlab/abq_tet.inp,f
+Neper2Abaqus/Step-2a Matlab/abq_tet.msh,f
+Neper2Abaqus/Step-2b Python,d
+Neper2Abaqus/Step-2b Python/Neper2Abaqus.py,f
+Neper2Abaqus/Step-2b Python/PROPS.xlsx,f
+Neper2Abaqus/Step-2b Python/abq_hex.inp,f
+Neper2Abaqus/Step-2b Python/abq_hex.msh,f
+Neper2Abaqus/Step-2b Python/abq_tet.inp,f
+Neper2Abaqus/Step-2b Python/abq_tet.msh,f
+OXFORD-UMAT v3.3,d
+OXFORD-UMAT v3.3/OXFORD-UMAT.f,f
+OXFORD-UMAT v3.3/UEXTERNALDB.f,f
+OXFORD-UMAT v3.3/backstress.f,f
+OXFORD-UMAT v3.3/cpsolver.f,f
+OXFORD-UMAT v3.3/creep.f,f
+OXFORD-UMAT v3.3/crss.f,f
+OXFORD-UMAT v3.3/errors.f,f
+OXFORD-UMAT v3.3/globalvariables.f,f
+OXFORD-UMAT v3.3/hardening.f,f
+OXFORD-UMAT v3.3/initializations.f,f
+OXFORD-UMAT v3.3/innerloop.f,f
+OXFORD-UMAT v3.3/irradiation.f,f
+OXFORD-UMAT v3.3/meshprop.f,f
+OXFORD-UMAT v3.3/miscellaneous.f,f
+OXFORD-UMAT v3.3/slip.f,f
+OXFORD-UMAT v3.3/slipreverse.f,f
+OXFORD-UMAT v3.3/straingradients.f,f
+OXFORD-UMAT v3.3/userinputs.f,f
+OXFORD-UMAT v3.3/usermaterials.f,f
+OXFORD-UMAT v3.3/useroutputs.f,f
+OXFORD-UMAT v3.3/utilities.f,f
+OXFORD-UMAT v3.3/v3.3-updates.txt,f
+README.md,f
+old version,d
+old version/NickelSuperalloy.f,f
+old version/README.md,f
+old version/SMAAspUserArrays.hdr,f
+old version/SMAAspUserSubroutines.hdr,f
+old version/SMAAspUserUtilities.hdr,f
+old version/UEL.for,f
+old version/abaqus_v6.env,f
+old version/kCRSS.f,f
+old version/kHardening.f,f
+old version/kMaterialParam.f,f
+old version/kRhoTwinInit.f,f
+old version/kcurlET.f,f
+old version/kdirns.f,f
+old version/kgndl2ET.f,f
+old version/kmat.f,f
+old version/kshapes.f,f
+old version/kslip0.f,f
+old version/kslip5ET.f,f
+old version/kslip6ET.f,f
+old version/kslipCreepPowerLaw.f,f
+old version/kslipDoubleExponent.f,f
+old version/kslipPowerLaw.f,f
+old version/ksvd.f,f
+old version/ktwinneighbourhood.f,f
+old version/ktwinrot.f,f
+old version/mycommon.f,f
+old version/test.txt,f
+old version/uexternaldb.f,f
+old version/umat.for,f
+old version/utils.f,f
+old version/xDir0ET.f,f
+old version/xDir1.f,f
+old version/xDir2.f,f
+old version/xDir2c.f,f
+old version/xDir4.f,f
+old version/xDirAlphaUranium.f,f
+old version/xNorm0ET.f,f
+old version/xNorm1.f,f
+old version/xNorm2.f,f
+old version/xNorm2c.f,f
+old version/xNorm4.f,f
+old version/xNormAlphaUranium.f,f
+old version/xTwinDirAlphaUranium.f,f
+old version/xTwinNormAlphaUranium.f,f

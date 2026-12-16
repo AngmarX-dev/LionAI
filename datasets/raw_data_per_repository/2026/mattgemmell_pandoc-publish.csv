@@ -1,0 +1,83 @@
+.gitignore,f
+.gitmodules,f
+LICENSE,f
+README.org,f
+demo-nonfiction,d
+demo-nonfiction/LICENSE,f
+demo-nonfiction/args.txt,f
+demo-nonfiction/book,d
+demo-nonfiction/book/01 Front matter,d
+demo-nonfiction/book/01 Front matter/01 About the author.md,f
+demo-nonfiction/book/01 Front matter/02 Title page.md,f
+demo-nonfiction/book/01 Front matter/03 Copyright statement.md,f
+demo-nonfiction/book/01 Front matter/04 Contents.md,f
+demo-nonfiction/book/02 Manuscript,d
+demo-nonfiction/book/02 Manuscript/Topic 01.md,f
+demo-nonfiction/book/02 Manuscript/Topic 02.md,f
+demo-nonfiction/book/03 Back matter,d
+demo-nonfiction/book/03 Back matter/01 Index.md,f
+demo-nonfiction/book/media,d
+demo-nonfiction/book/media/flowers.jpg,f
+demo-nonfiction/cover-image.jpg,f
+demo-nonfiction/example-nonfiction-book.epub,f
+demo-nonfiction/example-nonfiction-book.pdf,f
+demo-nonfiction/metadata.json,f
+demo-nonfiction/non-fiction.css,f
+demo,d
+demo/LICENSE,f
+demo/args.txt,f
+demo/book,d
+demo/book/01 Front matter,d
+demo/book/01 Front matter/00 Accolades.md,f
+demo/book/01 Front matter/01 About the author.md,f
+demo/book/01 Front matter/02 Title page.md,f
+demo/book/01 Front matter/03 Copyright statement.md,f
+demo/book/01 Front matter/04 Dedication.md,f
+demo/book/01 Front matter/05 Half title.md,f
+demo/book/01 Front matter/06 Epigraph.md,f
+demo/book/01 Front matter/07 blank.md,f
+demo/book/02 Manuscript,d
+demo/book/02 Manuscript/00 Prologue,d
+demo/book/02 Manuscript/00 Prologue/Prologue.md,f
+demo/book/02 Manuscript/01 Part 1,d
+demo/book/02 Manuscript/01 Part 1/00 Part 1.md,f
+demo/book/02 Manuscript/01 Part 1/Chapter 01.md,f
+demo/book/02 Manuscript/01 Part 1/Chapter 02.md,f
+demo/book/02 Manuscript/01 Part 1/Chapter 03.md,f
+demo/book/02 Manuscript/01 Part 1/Chapter 04.md,f
+demo/book/02 Manuscript/02 Part 2,d
+demo/book/02 Manuscript/02 Part 2/00 Part 2.md,f
+demo/book/02 Manuscript/02 Part 2/Chapter 05.md,f
+demo/book/02 Manuscript/02 Part 2/Chapter 06.md,f
+demo/book/02 Manuscript/02 Part 2/Chapter 07.md,f
+demo/book/02 Manuscript/02 Part 2/Chapter 08.md,f
+demo/book/02 Manuscript/03 Part 3,d
+demo/book/02 Manuscript/03 Part 3/00 Part 3.md,f
+demo/book/02 Manuscript/03 Part 3/Chapter 09.md,f
+demo/book/02 Manuscript/03 Part 3/Chapter 10.md,f
+demo/book/02 Manuscript/03 Part 3/Chapter 11.md,f
+demo/book/02 Manuscript/03 Part 3/Chapter 12.md,f
+demo/book/02 Manuscript/04 Epilogue,d
+demo/book/02 Manuscript/04 Epilogue/Epilogue.md,f
+demo/book/03 Back matter,d
+demo/book/03 Back matter/01 Afterword.md,f
+demo/book/03 Back matter/02 Acknowledgements.md,f
+demo/cover-image.jpg,f
+demo/example-book.epub,f
+demo/example-book.pdf,f
+demo/metadata.json,f
+publish,d
+publish/FigureMark,commit
+publish/TextIndex,commit
+publish/build-book.py,f
+publish/epub.css,f
+publish/html-links.lua,f
+publish/html5-template.html,f
+publish/options-epub.yaml,f
+publish/options-pdf.yaml,f
+publish/options-shared.yaml,f
+publish/pdf-6x9.css,f
+publish/pdf-footnotes.lua,f
+publish/pdf.css,f
+publish/shared.css,f
+publish/templite.py,f

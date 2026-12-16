@@ -1,0 +1,588 @@
+.gitignore,f
+README.md,f
+appveyor.yml,f
+stage,d
+stage/All.sln,f
+stage/Benchmark,d
+stage/Benchmark/BenchMarkParameters.cs,f
+stage/Benchmark/Benchmark.csproj,f
+stage/Benchmark/Firmware,d
+stage/Benchmark/Firmware/Microchip Solutions,d
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark,d
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware,d
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/BDT_transfer.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark.c,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_LowPinCountDevKit.mcp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_LowPinCountDevKit.mcw,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_P18F46J50_PIM.mcp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_P18F46J50_PIM.mcw,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_P18F87J50_PIM.mcp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_P18F87J50_PIM.mcw,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_PICDEM_FSUSB.mcp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C18_PICDEM_FSUSB.mcw,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C30.mcp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C30.mcw,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C32_P32MX460F512L_PIM.mcp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C32_P32MX460F512L_PIM.mcw,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C32_StarterKit.mcp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/Benchmark_C32_StarterKit.mcw,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/CleanUp.bat,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - Low Pin Count USB Development Kit.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC18F46J50 PIM.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC18F87J50 PIM.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC24F Starter Kit.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC24FJ256GB110 PIM.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC24FJ64GB002 BreadBoard.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC24FJ64GB004 PIM.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC32 USB Starter Kit.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PIC32MX460F512L PIM.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile - PICDEM FSUSB.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/HardwareProfile.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/PIC24 HID Bootloader Remapping.s,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/PicFWCommands.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/main.c,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/p24FJ256GB110 - HID Bootloader.gld,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/procdefs.ld.boot,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects,d
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio,d
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Benchmark.C18.FSUSB.lkr,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Benchmark.C18.FSUSB.sln,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Benchmark.C18.FSUSB.vcproj,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Benchmark.C30.sln,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Benchmark.C30.vcproj,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/CompilerSettings.txt,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Utility,d
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Utility/MplabMake.exe,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/Utility/RegexClean.exe,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/_vcDummy.cpp,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/clean.cmd,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/projects/VStudio/p24FJ64GB002.gld,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/rm18f14k50.lkr,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/rm18f4550 - HID Bootload.lkr,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/rm18f4550 - MCHPUSB Bootload.lkr,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/rm18f46j50_g.lkr,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/rm18f87j50.lkr,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/superClean.bat,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/usb_config.h,f
+stage/Benchmark/Firmware/Microchip Solutions/Device_Benchmark/Firmware/usb_descriptors.c,f
+stage/Benchmark/Firmware/Microchip Solutions/IMPORTANT README.txt,f
+stage/Benchmark/PicUsbTestDevice.cs,f
+stage/Benchmark/Program.cs,f
+stage/Benchmark/Properties,d
+stage/Benchmark/Properties/AssemblyInfo.cs,f
+stage/Benchmark/Properties/Resources.Designer.cs,f
+stage/Benchmark/Properties/Resources.resources,f
+stage/Benchmark/Properties/Resources.resx,f
+stage/Benchmark/Properties/Settings.Designer.cs,f
+stage/Benchmark/Properties/Settings.settings,f
+stage/Benchmark/ReadMe.txt,f
+stage/Benchmark/StopWatch.cs,f
+stage/Benchmark/UsbIco.ico,f
+stage/Benchmark/fBenchmark.UpdateUI.cs,f
+stage/Benchmark/fBenchmark.cs,f
+stage/Benchmark/fBenchmark.designer.cs,f
+stage/Benchmark/fBenchmark.resources,f
+stage/Benchmark/fBenchmark.resx,f
+stage/BenchmarkCon,d
+stage/BenchmarkCon/BenchmarkCon.csproj,f
+stage/BenchmarkCon/BenchmarkConsole.cs,f
+stage/BenchmarkCon/BenchmarkHelp.txt,f
+stage/BenchmarkCon/Properties,d
+stage/BenchmarkCon/Properties/AssemblyInfo.cs,f
+stage/BenchmarkCon/UsbDos.ico,f
+stage/BenchmarkCon/UsbIco.ico,f
+stage/BenchmarkCon/app.config,f
+stage/Docs,d
+stage/Docs/ConceptualContent,d
+stage/Docs/ConceptualContent/Example_Snippets,d
+stage/Docs/ConceptualContent/Example_Snippets/Benchmark_Device.inf,f
+stage/Docs/ConceptualContent/InfWizard.Creating.Usb.Install.Package.aml,f
+stage/Docs/ConceptualContent/InfWizard.Removing.Usb.Install.Package.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Async.Transfer.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Change.History.Current.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Change.History.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Device.Notification.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Examples.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.InfWizard.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Read.Isochronous.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Read.Only.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Read.Write.EventDriven.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Read.Write.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Show.Info.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Using.With.Linux.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Using.With.Windows.aml,f
+stage/Docs/ConceptualContent/LibUsbDotNet.Welcome.aml,f
+stage/Docs/ConceptualContent/MonoLibUsb.Example.AsyncControlIO.aml,f
+stage/Docs/ConceptualContent/MonoLibUsb.Example.BulkReadWriteAsync.aml,f
+stage/Docs/ConceptualContent/MonoLibUsb.Example.ShowConfig.aml,f
+stage/Docs/ConceptualContent/MonoLibUsb.Example.ShowInfo.aml,f
+stage/Docs/ConceptualContent/ScreenShots,d
+stage/Docs/ConceptualContent/ScreenShots/ScreenShots.InfWizard.aml,f
+stage/Docs/ConceptualContent/ScreenShots/ScreenShots.aml,f
+stage/Docs/ConceptualContent/Using.MonoLibUsb.LowLevel.API.aml,f
+stage/Docs/Images,d
+stage/Docs/Images/FNH_1.png,f
+stage/Docs/Images/FNH_2.png,f
+stage/Docs/Images/FNH_3.png,f
+stage/Docs/Images/FNH_4.png,f
+stage/Docs/Images/FNH_5.png,f
+stage/Docs/Images/InfWizard.Config.Device.1.png,f
+stage/Docs/Images/InfWizard.Download.Drivers.1.png,f
+stage/Docs/Images/InfWizard.Download.Drivers.2.png,f
+stage/Docs/Images/InfWizard.Download.Drivers.3.png,f
+stage/Docs/Images/InfWizard.Finished.1.png,f
+stage/Docs/Images/InfWizard.Finished.2.png,f
+stage/Docs/Images/InfWizard.Remove.Device.1.png,f
+stage/Docs/Images/InfWizard.Remove.Device.2.png,f
+stage/Docs/Images/InfWizard.Select.Device.1.png,f
+stage/Docs/Images/InfWizard.WaitFor.PendingInstall.png,f
+stage/Docs/Images/InfWizard.Welcome.NoDrivers.png,f
+stage/Docs/Images/InfWizard.Welcome.png,f
+stage/Docs/Images/LibUsbDotNet_Sourceforge.png,f
+stage/Docs/Images/UsbDos.ico,f
+stage/Docs/Images/UsbIco.ico,f
+stage/Docs/Images/UsbIco.png,f
+stage/Docs/Images/golddivider.gif,f
+stage/Docs/Images/src,d
+stage/Docs/Images/src/Forge.Part.psd,f
+stage/Docs/Images/src/LibUsbDotNet_Sourceforge.psd,f
+stage/Docs/Images/src/Source.Part.psd,f
+stage/Docs/Images/src/SourceForge.Net.psd,f
+stage/Docs/Images/src/SourceForge.psd,f
+stage/Docs/LibUsbDotNet.content,f
+stage/Docs/LibUsbDotNet.shfbproj,f
+stage/Docs/LibUsbDotNet.tokens,f
+stage/Docs/Release_Notes.2.2.0.txt,f
+stage/Docs/Release_Notes.2.2.1.txt,f
+stage/Docs/Release_Notes.2.2.2.txt,f
+stage/Docs/Release_Notes.2.2.3.txt,f
+stage/Docs/Release_Notes.2.2.4.txt,f
+stage/Docs/Release_Notes.2.2.5.txt,f
+stage/Docs/Release_Notes.2.2.6.txt,f
+stage/Docs/Release_Notes.2.2.7.txt,f
+stage/Examples,d
+stage/Examples/Device.Notification,d
+stage/Examples/Device.Notification/Device.Notification.csproj,f
+stage/Examples/Device.Notification/DeviceNotification.cs,f
+stage/Examples/Device.Notification/DeviceNotification.vb,f
+stage/Examples/Device.Notification/Properties,d
+stage/Examples/Device.Notification/Properties/AssemblyInfo.cs,f
+stage/Examples/Device.Notification/app.config,f
+stage/Examples/PicUsbTestDevice,d
+stage/Examples/PicUsbTestDevice/PicUsbTestDevice.cs,f
+stage/Examples/PicUsbTestDevice/PicUsbTestDevice.csproj,f
+stage/Examples/PicUsbTestDevice/Properties,d
+stage/Examples/PicUsbTestDevice/Properties/AssemblyInfo.cs,f
+stage/Examples/PicUsbTestDevice/app.config,f
+stage/Examples/Read.Isochronous,d
+stage/Examples/Read.Isochronous/Properties,d
+stage/Examples/Read.Isochronous/Properties/AssemblyInfo.cs,f
+stage/Examples/Read.Isochronous/Read.Isochronous.csproj,f
+stage/Examples/Read.Isochronous/ReadIsochronous.cs,f
+stage/Examples/Read.Isochronous/ReadIsochronous.vb,f
+stage/Examples/Read.Only,d
+stage/Examples/Read.Only/Properties,d
+stage/Examples/Read.Only/Properties/AssemblyInfo.cs,f
+stage/Examples/Read.Only/Read.Only.csproj,f
+stage/Examples/Read.Only/ReadOnly.cs,f
+stage/Examples/Read.Only/ReadOnly.vb,f
+stage/Examples/Read.Write.Async,d
+stage/Examples/Read.Write.Async/Properties,d
+stage/Examples/Read.Write.Async/Properties/AssemblyInfo.cs,f
+stage/Examples/Read.Write.Async/Read.Write.Async.csproj,f
+stage/Examples/Read.Write.Async/ReadWriteAsync.cs,f
+stage/Examples/Read.Write.Async/ReadWriteAsync.vb,f
+stage/Examples/Read.Write.Event,d
+stage/Examples/Read.Write.Event/Properties,d
+stage/Examples/Read.Write.Event/Properties/AssemblyInfo.cs,f
+stage/Examples/Read.Write.Event/Read.Write.Event.csproj,f
+stage/Examples/Read.Write.Event/ReadWriteEventDriven.cs,f
+stage/Examples/Read.Write.Event/ReadWriteEventDriven.vb,f
+stage/Examples/Read.Write.Event/app.config,f
+stage/Examples/Read.Write,d
+stage/Examples/Read.Write/Properties,d
+stage/Examples/Read.Write/Properties/AssemblyInfo.cs,f
+stage/Examples/Read.Write/Read.Write.csproj,f
+stage/Examples/Read.Write/ReadWrite.cs,f
+stage/Examples/Read.Write/ReadWrite.vb,f
+stage/Examples/Read.Write/app.config,f
+stage/Examples/Show.Info,d
+stage/Examples/Show.Info/Properties,d
+stage/Examples/Show.Info/Properties/AssemblyInfo.cs,f
+stage/Examples/Show.Info/Show.Info.csproj,f
+stage/Examples/Show.Info/ShowInfo.cs,f
+stage/Examples/Show.Info/ShowInfo.vb,f
+stage/Examples/Show.Info/app.config,f
+stage/InfWizard,d
+stage/InfWizard/DeviceItem.cs,f
+stage/InfWizard/DeviceSelectionHelper.cs,f
+stage/InfWizard/DriverResource,d
+stage/InfWizard/DriverResource/DriverResManager.cs,f
+stage/InfWizard/DriverResource/DriverResource.cs,f
+stage/InfWizard/DriverResource/DriverResourceDownload.cs,f
+stage/InfWizard/DriverResource/DriverResourceDownloader.cs,f
+stage/InfWizard/DriverResource/DrvResKey.cs,f
+stage/InfWizard/DynamicProps,d
+stage/InfWizard/DynamicProps/DynamicPropDescriptor.cs,f
+stage/InfWizard/DynamicProps/DynamicPropWrapper.cs,f
+stage/InfWizard/DynamicProps/DynamicProps.cs,f
+stage/InfWizard/DynamicProps/DynamicTypeDescriptor.cs,f
+stage/InfWizard/FolderBrowserUITypeEditor.cs,f
+stage/InfWizard/InfWizard.csproj,f
+stage/InfWizard/InfWizard.ico,f
+stage/InfWizard/InfWizardForm.Designer.cs,f
+stage/InfWizard/InfWizardForm.DrvResDownload.cs,f
+stage/InfWizard/InfWizardForm.cs,f
+stage/InfWizard/InfWizardForm.resx,f
+stage/InfWizard/InfWizardStatus.cs,f
+stage/InfWizard/InfWriter.cs,f
+stage/InfWizard/Program.cs,f
+stage/InfWizard/Properties,d
+stage/InfWizard/Properties/AssemblyInfo.cs,f
+stage/InfWizard/Properties/Resources.resources,f
+stage/InfWizard/Properties/Settings.Designer.cs,f
+stage/InfWizard/Properties/Settings.settings,f
+stage/InfWizard/RemoveDeviceForm.Designer.cs,f
+stage/InfWizard/RemoveDeviceForm.cs,f
+stage/InfWizard/RemoveDeviceForm.resx,f
+stage/InfWizard/Resources,d
+stage/InfWizard/Resources/Close.gif,f
+stage/InfWizard/Resources/CloseFolderImage.gif,f
+stage/InfWizard/Resources/InfoImage.gif,f
+stage/InfWizard/Resources/LUDN_48x48.png,f
+stage/InfWizard/Resources/LeftArrowImage.gif,f
+stage/InfWizard/Resources/LibUsb-Win32-LUDN.Driver.Resources,f
+stage/InfWizard/Resources/OpenFolderImage.gif,f
+stage/InfWizard/Resources/RefreshImage.gif,f
+stage/InfWizard/Resources/RightArrowImage.gif,f
+stage/InfWizard/Resources/SaveImage.gif,f
+stage/InfWizard/Resources/StopImage.gif,f
+stage/InfWizard/Resources/YieldImage.gif,f
+stage/InfWizard/RtfSatusControl.Designer.cs,f
+stage/InfWizard/RtfSatusControl.cs,f
+stage/InfWizard/RtfSatusControl.resx,f
+stage/InfWizard/Settings.cs,f
+stage/InfWizard/SetupApi.cs,f
+stage/InfWizard/TagnReplace,d
+stage/InfWizard/TagnReplace/TagNReplace.cs,f
+stage/InfWizard/TagnReplace/TagNReplaceFile.cs,f
+stage/InfWizard/TagnReplace/TagNReplaceFormatters.cs,f
+stage/InfWizard/TagnReplace/TagNReplaceGlobals.cs,f
+stage/InfWizard/TagnReplace/TagNReplaceList.cs,f
+stage/InfWizard/TagnReplace/TagNReplaceString.FormatterCollection.cs,f
+stage/InfWizard/TagnReplace/TagNReplaceString.cs,f
+stage/InfWizard/WaitForSetupForm.Designer.cs,f
+stage/InfWizard/WaitForSetupForm.cs,f
+stage/InfWizard/WaitForSetupForm.resx,f
+stage/InfWizard/Wdi.cs,f
+stage/InfWizard/Wizard,d
+stage/InfWizard/Wizard/Header.cs,f
+stage/InfWizard/Wizard/Header.resources,f
+stage/InfWizard/Wizard/Header.resx,f
+stage/InfWizard/Wizard/HeaderDesigner.cs,f
+stage/InfWizard/Wizard/InfoContainer.cs,f
+stage/InfWizard/Wizard/InfoContainer.resources,f
+stage/InfWizard/Wizard/InfoContainer.resx,f
+stage/InfWizard/Wizard/InfoContainerDesigner.cs,f
+stage/InfWizard/Wizard/InfoPage.cs,f
+stage/InfWizard/Wizard/InfoPage.resources,f
+stage/InfWizard/Wizard/InfoPage.resx,f
+stage/InfWizard/Wizard/InfoPageDesigner.cs,f
+stage/InfWizard/Wizard/PageCollection.cs,f
+stage/InfWizard/Wizard/PageEventHandler.cs,f
+stage/InfWizard/Wizard/Wizard.bmp,f
+stage/InfWizard/Wizard/Wizard.cs,f
+stage/InfWizard/Wizard/Wizard.resources,f
+stage/InfWizard/Wizard/Wizard.resx,f
+stage/InfWizard/Wizard/WizardDesigner.cs,f
+stage/InfWizard/Wizard/WizardPage.cs,f
+stage/InfWizard/Wizard/WizardPage.resources,f
+stage/InfWizard/Wizard/WizardPage.resx,f
+stage/InfWizard/Wizard/WizardPageDesigner.cs,f
+stage/InfWizard/Wizard/wizBigOnlineFolder.gif,f
+stage/InfWizard/app.config,f
+stage/InfWizard/app.manifest,f
+stage/InfWizard/fInfWizard.resources,f
+stage/InfWizard/fRemoveDevice.resources,f
+stage/InfWizard/fSpawnDrivers.resources,f
+stage/InfWizard/resInfWizard.Designer.cs,f
+stage/InfWizard/resInfWizard.resx,f
+stage/InfWizard/resSpawnDriverLibusb.resources,f
+stage/InfWizard/resSpawnDriverWinusb.resources,f
+stage/LibUsbDotNet.sln,f
+stage/LibUsbDotNet,d
+stage/LibUsbDotNet/Descriptors,d
+stage/LibUsbDotNet/Descriptors/ClassCodeType.cs,f
+stage/LibUsbDotNet/Descriptors/DescriptorType.cs,f
+stage/LibUsbDotNet/Descriptors/LangStringDescriptor.cs,f
+stage/LibUsbDotNet/Descriptors/StringDescriptor.cs,f
+stage/LibUsbDotNet/Descriptors/UsbConfigDescriptor.cs,f
+stage/LibUsbDotNet/Descriptors/UsbDescriptor.cs,f
+stage/LibUsbDotNet/Descriptors/UsbDeviceDescriptor.cs,f
+stage/LibUsbDotNet/Descriptors/UsbEndpointDescriptor.cs,f
+stage/LibUsbDotNet/Descriptors/UsbInterfaceDescriptor.cs,f
+stage/LibUsbDotNet/DeviceNotify,d
+stage/LibUsbDotNet/DeviceNotify/DeviceNotifier.cs,f
+stage/LibUsbDotNet/DeviceNotify/DeviceNotifyEventArgs.cs,f
+stage/LibUsbDotNet/DeviceNotify/DeviceType.cs,f
+stage/LibUsbDotNet/DeviceNotify/EventType.cs,f
+stage/LibUsbDotNet/DeviceNotify/IDeviceNotifier.cs,f
+stage/LibUsbDotNet/DeviceNotify/Info,d
+stage/LibUsbDotNet/DeviceNotify/Info/IPortNotifyInfo.cs,f
+stage/LibUsbDotNet/DeviceNotify/Info/IUsbDeviceNotifyInfo.cs,f
+stage/LibUsbDotNet/DeviceNotify/Info/IVolumeNotifyInfo.cs,f
+stage/LibUsbDotNet/DeviceNotify/Info/PortNotifyInfo.cs,f
+stage/LibUsbDotNet/DeviceNotify/Info/UsbDeviceNotifyInfo.cs,f
+stage/LibUsbDotNet/DeviceNotify/Info/VolumeNotifyInfo.cs,f
+stage/LibUsbDotNet/DeviceNotify/Internal,d
+stage/LibUsbDotNet/DeviceNotify/Internal/DevBroadcastDeviceinterface.cs,f
+stage/LibUsbDotNet/DeviceNotify/Internal/DevBroadcastHdr.cs,f
+stage/LibUsbDotNet/DeviceNotify/Internal/DevBroadcastPort.cs,f
+stage/LibUsbDotNet/DeviceNotify/Internal/DevBroadcastVolume.cs,f
+stage/LibUsbDotNet/DeviceNotify/Internal/DevNotifyNativeWindow.cs,f
+stage/LibUsbDotNet/DeviceNotify/Internal/SafeHandleZeroOrMinusOneIsInvalid.cs,f
+stage/LibUsbDotNet/DeviceNotify/Internal/SafeNotifyHandle.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux,d
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxDevItem.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxDevItemList.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxDeviceNotifier.DevMonitor.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxDeviceNotifier.DeviceListPolling.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxDeviceNotifier.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxDeviceNotifierMode.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxDeviceNotifyEventArgs.cs,f
+stage/LibUsbDotNet/DeviceNotify/Linux/LinuxUsbDeviceNotifyInfo.cs,f
+stage/LibUsbDotNet/DeviceNotify/WindowsDeviceNotifier.cs,f
+stage/LibUsbDotNet/DeviceNotify/WindowsDeviceNotifyEventArgs.cs,f
+stage/LibUsbDotNet/IUsbDevice.cs,f
+stage/LibUsbDotNet/IUsbInterface.cs,f
+stage/LibUsbDotNet/Info,d
+stage/LibUsbDotNet/Info/UsbBaseInfo.cs,f
+stage/LibUsbDotNet/Info/UsbConfigInfo.cs,f
+stage/LibUsbDotNet/Info/UsbDeviceInfo.cs,f
+stage/LibUsbDotNet/Info/UsbEndpointInfo.cs,f
+stage/LibUsbDotNet/Info/UsbInterfaceInfo.cs,f
+stage/LibUsbDotNet/Internal,d
+stage/LibUsbDotNet/Internal/Kernel32.cs,f
+stage/LibUsbDotNet/Internal/OverlappedTransferContext.cs,f
+stage/LibUsbDotNet/Internal/RegistryKeyPermissionCheck.cs,f
+stage/LibUsbDotNet/Internal/SafeOverlapped.cs,f
+stage/LibUsbDotNet/Internal/SetupApi.cs,f
+stage/LibUsbDotNet/Internal/TransferContextBase.cs,f
+stage/LibUsbDotNet/Internal/UsbApiBase.cs,f
+stage/LibUsbDotNet/Internal/UsbRegex,d
+stage/LibUsbDotNet/Internal/UsbRegex/BaseRegSymbolicName.cs,f
+stage/LibUsbDotNet/Internal/UsbRegex/NamedGroup.cs,f
+stage/LibUsbDotNet/Internal/UsbRegex/RegHardwareID.cs,f
+stage/LibUsbDotNet/Internal/UsbRegex/RegSymbolicName.cs,f
+stage/LibUsbDotNet/LibUsb,d
+stage/LibUsbDotNet/LibUsb/Internal,d
+stage/LibUsbDotNet/LibUsb/Internal/LibUsbAPI.cs,f
+stage/LibUsbDotNet/LibUsb/Internal/LibUsbDriverIO.cs,f
+stage/LibUsbDotNet/LibUsb/Internal/LibUsbDriverIO_IOControlMessage.cs,f
+stage/LibUsbDotNet/LibUsb/Internal/LibUsbIoCtl.cs,f
+stage/LibUsbDotNet/LibUsb/Internal/LibUsbRequest.cs,f
+stage/LibUsbDotNet/LibUsb/LibUsbDevice.cs,f
+stage/LibUsbDotNet/LibUsb/LibUsbDeviceRegistryKeyRequest.cs,f
+stage/LibUsbDotNet/LibUsb/LibUsbKernelType.cs,f
+stage/LibUsbDotNet/LibUsb/LibUsbRegistry.cs,f
+stage/LibUsbDotNet/LibUsbDotNet.csproj,f
+stage/LibUsbDotNet/LibUsbDotNet.snk,f
+stage/LibUsbDotNet/LibUsbDotNet.xproj,f
+stage/LibUsbDotNet/Main,d
+stage/LibUsbDotNet/Main/ControlEpLockType.cs,f
+stage/LibUsbDotNet/Main/DataEpLockType.cs,f
+stage/LibUsbDotNet/Main/DataReceivedEnabledChangedEventArgs.cs,f
+stage/LibUsbDotNet/Main/DeviceLockType.cs,f
+stage/LibUsbDotNet/Main/DevicePropertyType.cs,f
+stage/LibUsbDotNet/Main/EndpointDataEventArgs.cs,f
+stage/LibUsbDotNet/Main/EndpointType.cs,f
+stage/LibUsbDotNet/Main/ErrorCode.cs,f
+stage/LibUsbDotNet/Main/Helper.cs,f
+stage/LibUsbDotNet/Main/LegacyUsbRegistry.cs,f
+stage/LibUsbDotNet/Main/ManualResetEventExtensions.cs,f
+stage/LibUsbDotNet/Main/ReadEndpointID.cs,f
+stage/LibUsbDotNet/Main/SPDRP.cs,f
+stage/LibUsbDotNet/Main/SafeContextHandle.cs,f
+stage/LibUsbDotNet/Main/SetupApiRegistry.cs,f
+stage/LibUsbDotNet/Main/UsbConstants.cs,f
+stage/LibUsbDotNet/Main/UsbCtrlFlags.cs,f
+stage/LibUsbDotNet/Main/UsbDeviceFinder.cs,f
+stage/LibUsbDotNet/Main/UsbEndpointBase.cs,f
+stage/LibUsbDotNet/Main/UsbEndpointDirection.cs,f
+stage/LibUsbDotNet/Main/UsbEndpointList.cs,f
+stage/LibUsbDotNet/Main/UsbException.cs,f
+stage/LibUsbDotNet/Main/UsbKernelVersion.cs,f
+stage/LibUsbDotNet/Main/UsbLockStyle.cs,f
+stage/LibUsbDotNet/Main/UsbRegDeviceList.cs,f
+stage/LibUsbDotNet/Main/UsbRegistry.cs,f
+stage/LibUsbDotNet/Main/UsbRequestRecipient.cs,f
+stage/LibUsbDotNet/Main/UsbRequestType.cs,f
+stage/LibUsbDotNet/Main/UsbSetupPacket.cs,f
+stage/LibUsbDotNet/Main/UsbStandardRequest.cs,f
+stage/LibUsbDotNet/Main/UsbStatusClodes.cs,f
+stage/LibUsbDotNet/Main/UsbStream.cs,f
+stage/LibUsbDotNet/Main/UsbSymbolicName.cs,f
+stage/LibUsbDotNet/Main/UsbTransfer.cs,f
+stage/LibUsbDotNet/Main/WriteEndpointID.cs,f
+stage/LibUsbDotNet/MonoLibUsb,d
+stage/LibUsbDotNet/MonoLibUsb/CallbackDelegates.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Descriptors,d
+stage/LibUsbDotNet/MonoLibUsb/Descriptors/MonoUsbAltInterfaceDescriptor.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Descriptors/MonoUsbConfigDescriptor.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Descriptors/MonoUsbDeviceDescriptor.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Descriptors/MonoUsbEndpointDescriptor.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Descriptors/MonoUsbInterface.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoLibUsbApi.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoUsbDevice.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoUsbDeviceHandle.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoUsbEndpointReader.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoUsbEndpointWriter.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoUsbError.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoUsbEventHandler.cs,f
+stage/LibUsbDotNet/MonoLibUsb/MonoUsbSessionHandle.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile,d
+stage/LibUsbDotNet/MonoLibUsb/Profile/AddRemoveEventArgs.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/AddRemoveType.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/MonoUsbConfigHandle.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/MonoUsbProfile.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/MonoUsbProfileHandle.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/MonoUsbProfileHandleEnumerator.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/MonoUsbProfileList.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/MonoUsbProfileListHandle.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Profile/PollfdItem.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer,d
+stage/LibUsbDotNet/MonoLibUsb/Transfer/Internal,d
+stage/LibUsbDotNet/MonoLibUsb/Transfer/Internal/libusb_control_setup.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/Internal/libusb_iso_packet_descriptor.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/Internal/libusb_transfer.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/MonoUsbControlSetup.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/MonoUsbControlSetupHandle.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/MonoUsbIsoPacket.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/MonoUsbTansferStatus.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/MonoUsbTransfer.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/MonoUsbTransferContext.cs,f
+stage/LibUsbDotNet/MonoLibUsb/Transfer/MonoUsbTransferFlags.cs,f
+stage/LibUsbDotNet/MonoLibUsb/UnixNativeTimeval.cs,f
+stage/LibUsbDotNet/Properties,d
+stage/LibUsbDotNet/Properties/AssemblyInfo.cs,f
+stage/LibUsbDotNet/UsbDevice.Common.cs,f
+stage/LibUsbDotNet/UsbDevice.Error.cs,f
+stage/LibUsbDotNet/UsbDevice.OS.Specific.cs,f
+stage/LibUsbDotNet/UsbDevice.cs,f
+stage/LibUsbDotNet/UsbEndpointReader.cs,f
+stage/LibUsbDotNet/UsbEndpointWriter.cs,f
+stage/LibUsbDotNet/UsbGlobals.cs,f
+stage/LibUsbDotNet/WinUsb,d
+stage/LibUsbDotNet/WinUsb/DeviceInformationTypes.cs,f
+stage/LibUsbDotNet/WinUsb/DeviceSpeedTypes.cs,f
+stage/LibUsbDotNet/WinUsb/Internal,d
+stage/LibUsbDotNet/WinUsb/Internal/SafeWinUsbInterfaceHandle.cs,f
+stage/LibUsbDotNet/WinUsb/Internal/WinUsbAPI.cs,f
+stage/LibUsbDotNet/WinUsb/PipeInformation.cs,f
+stage/LibUsbDotNet/WinUsb/PipePolicies.cs,f
+stage/LibUsbDotNet/WinUsb/PipePolicyType.cs,f
+stage/LibUsbDotNet/WinUsb/PowerPolicies.cs,f
+stage/LibUsbDotNet/WinUsb/PowerPolicyType.cs,f
+stage/LibUsbDotNet/WinUsb/WinUsbDevice.cs,f
+stage/LibUsbDotNet/WinUsb/WinUsbRegistry.cs,f
+stage/LibUsbDotNet/project.json,f
+stage/LibWinUsb,d
+stage/LibWinUsb/Internal,d
+stage/LibWinUsb/Internal/SetupApi.cs,f
+stage/MonoLibUsb,d
+stage/MonoLibUsb/MonoUsb.Async.ControlIO,d
+stage/MonoLibUsb/MonoUsb.Async.ControlIO/AsyncControlIO.cs,f
+stage/MonoLibUsb/MonoUsb.Async.ControlIO/MonoUsb.Async.ControlIO.csproj,f
+stage/MonoLibUsb/MonoUsb.Async.ControlIO/Properties,d
+stage/MonoLibUsb/MonoUsb.Async.ControlIO/Properties/AssemblyInfo.cs,f
+stage/MonoLibUsb/MonoUsb.BulkReadWrite,d
+stage/MonoLibUsb/MonoUsb.BulkReadWrite/BulkReadWrite.cs,f
+stage/MonoLibUsb/MonoUsb.BulkReadWrite/MonoUsb.BulkReadWrite.csproj,f
+stage/MonoLibUsb/MonoUsb.BulkReadWrite/Properties,d
+stage/MonoLibUsb/MonoUsb.BulkReadWrite/Properties/AssemblyInfo.cs,f
+stage/MonoLibUsb/MonoUsb.ShowConfig,d
+stage/MonoLibUsb/MonoUsb.ShowConfig/MonoUsb.ShowConfig.csproj,f
+stage/MonoLibUsb/MonoUsb.ShowConfig/Properties,d
+stage/MonoLibUsb/MonoUsb.ShowConfig/Properties/AssemblyInfo.cs,f
+stage/MonoLibUsb/MonoUsb.ShowConfig/ShowConfig.cs,f
+stage/MonoLibUsb/MonoUsb.ShowConfig/ShowConfig.vb,f
+stage/MonoLibUsb/MonoUsb.ShowInfo,d
+stage/MonoLibUsb/MonoUsb.ShowInfo/MonoUsb.ShowInfo.csproj,f
+stage/MonoLibUsb/MonoUsb.ShowInfo/Properties,d
+stage/MonoLibUsb/MonoUsb.ShowInfo/Properties/AssemblyInfo.cs,f
+stage/MonoLibUsb/MonoUsb.ShowInfo/ShowInfo.cs,f
+stage/MonoLibUsb/MonoUsb.ShowInfo/ShowInfo.vb,f
+stage/MonoLibUsb/MonoUsb.sln,f
+stage/MonoLibUsb/MonoUsbLib,d
+stage/MonoLibUsb/MonoUsbLib/MonoUsbLib.csproj,f
+stage/MonoLibUsb/MonoUsbLib/Properties,d
+stage/MonoLibUsb/MonoUsbLib/Properties/AssemblyInfo.cs,f
+stage/Test_Bulk,d
+stage/Test_Bulk/Program.cs,f
+stage/Test_Bulk/Properties,d
+stage/Test_Bulk/Properties/AssemblyInfo.cs,f
+stage/Test_Bulk/Properties/Resources.Designer.cs,f
+stage/Test_Bulk/Properties/Resources.resources,f
+stage/Test_Bulk/Properties/Resources.resx,f
+stage/Test_Bulk/Properties/Settings.Designer.cs,f
+stage/Test_Bulk/Properties/Settings.settings,f
+stage/Test_Bulk/ReadMe.txt,f
+stage/Test_Bulk/Test_Bulk.csproj,f
+stage/Test_Bulk/UsbIco.ico,f
+stage/Test_Bulk/fTestBulk.Designer.cs,f
+stage/Test_Bulk/fTestBulk.cs,f
+stage/Test_Bulk/fTestBulk.resources,f
+stage/Test_Bulk/fTestBulk.resx,f
+stage/Test_DeviceNotify,d
+stage/Test_DeviceNotify/Program.cs,f
+stage/Test_DeviceNotify/Properties,d
+stage/Test_DeviceNotify/Properties/AssemblyInfo.cs,f
+stage/Test_DeviceNotify/Properties/Resources.Designer.cs,f
+stage/Test_DeviceNotify/Properties/Resources.resources,f
+stage/Test_DeviceNotify/Properties/Resources.resx,f
+stage/Test_DeviceNotify/Properties/Settings.Designer.cs,f
+stage/Test_DeviceNotify/Properties/Settings.settings,f
+stage/Test_DeviceNotify/ReadMe.txt,f
+stage/Test_DeviceNotify/Test_DeviceNotify.csproj,f
+stage/Test_DeviceNotify/UsbIco.ico,f
+stage/Test_DeviceNotify/fTestDeviceNotify.Designer.cs,f
+stage/Test_DeviceNotify/fTestDeviceNotify.cs,f
+stage/Test_DeviceNotify/fTestDeviceNotify.resources,f
+stage/Test_DeviceNotify/fTestDeviceNotify.resx,f
+stage/Test_Info,d
+stage/Test_Info/Program.cs,f
+stage/Test_Info/Properties,d
+stage/Test_Info/Properties/AssemblyInfo.cs,f
+stage/Test_Info/Properties/Resources.Designer.cs,f
+stage/Test_Info/Properties/Resources.resources,f
+stage/Test_Info/Properties/Resources.resx,f
+stage/Test_Info/Properties/Settings.Designer.cs,f
+stage/Test_Info/Properties/Settings.settings,f
+stage/Test_Info/ReadMe.txt,f
+stage/Test_Info/Test_Info.csproj,f
+stage/Test_Info/UsbIco.ico,f
+stage/Test_Info/fTestInfo.Designer.cs,f
+stage/Test_Info/fTestInfo.cs,f
+stage/Test_Info/fTestInfo.resources,f
+stage/Test_Info/fTestInfo.resx,f
+stage/Utility,d
+stage/Utility/RegRep.exe,f
+stage/Utility/RegexClean.exe,f
+stage/build,d
+stage/build/CheckVars.txt.in,f
+stage/build/LibUsbDotNet.cfg,f
+stage/build/LibUsbDotNet.snk,f
+stage/build/LibUsbDotNet_Setup.Template.iss,f
+stage/build/copyright.txt,f
+stage/build/finalizeRelease.bat,f
+stage/build/make.bat,f
+stage/build/mergeChangeHistory.bat,f
+stage/build/updateAssemblyInfo.bat,f
+stage/build/updateRevisionFromSvn.bat,f
+stage/build/welcome.txt,f
+stage/clean.bat,f
+stage/cleansvn.bat,f
+stage/gpl-3.0.txt,f
+stage/lgpl-3.0.txt,f
+stage/superClean.bat,f

@@ -1,0 +1,13 @@
+.gitignore,f
+Cargo.toml,f
+README.md,f
+examples,d
+examples/example.rs,f
+src,d
+src/bin,d
+src/bin/keyring.rs,f
+src/error.rs,f
+src/lib.rs,f
+src/linux.rs,f
+src/macos.rs,f
+src/windows.rs,f

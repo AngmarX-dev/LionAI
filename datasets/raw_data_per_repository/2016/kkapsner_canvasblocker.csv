@@ -1,0 +1,40 @@
+.gitattributes,f
+.gitignore,f
+.jpmignore,f
+AllowIcon.png,f
+AskIcon.png,f
+Icon.png,f
+LICENSE.txt,f
+README.md,f
+Settings.png,f
+addon description,d
+addon description/de,d
+addon description/de/description.txt,f
+addon description/en,d
+addon description/en/description.txt,f
+canvasblocker.xpi,f
+data,d
+data/frame.js,f
+data/options.css,f
+doc,d
+doc/main.md,f
+lib,d
+lib/askForPermission.js,f
+lib/callingStack.js,f
+lib/check.js,f
+lib/intercept.js,f
+lib/lists.js,f
+lib/main.js,f
+lib/modifiedAPI.js,f
+lib/notifications.js,f
+lib/randomSupplies.js,f
+lib/stylePreferencePane.js,f
+locale,d
+locale/de-DE.json,f
+locale/en-US.json,f
+locales.json,f
+package.json,f
+releaseNotes.txt,f
+test,d
+test/iFrame_test.html,f
+test/test-main.js,f

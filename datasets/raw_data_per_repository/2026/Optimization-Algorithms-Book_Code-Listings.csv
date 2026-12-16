@@ -1,0 +1,615 @@
+.gitignore,f
+Appendix A,d
+Appendix A/Listing A.1_Mathematical_programming_solvers.ipynb,f
+Appendix A/Listing A.2_Graph_libraries.ipynb,f
+Appendix A/Listing A.3_Metaheuristics_libraries.ipynb,f
+Appendix A/Listing A.4_ML_libraries.ipynb,f
+Appendix A/README.md,f
+Appendix B,d
+Appendix B/Listing B.1_Optimization_test_functions.ipynb,f
+Appendix B/Listing B.2_CO_datasets.ipynb,f
+Appendix B/Listing B.3_Geospatial_data.ipynb,f
+Appendix B/Listing B.4_Geospatial_data_TBS.ipynb,f
+Appendix B/Listing B.5_ML_datasets.ipynb,f
+Appendix B/README.md,f
+Appendix B/data,d
+Appendix B/data/ALBP,d
+Appendix B/data/ALBP/ALB_TS_DATA.txt,f
+Appendix B/data/ALBP/ALB_TS_DATA2.txt,f
+Appendix B/data/ALBP/ALB_TS_PRECEDENCE.txt,f
+Appendix B/data/ALBP/ALB_TS_PRECEDENCE2.txt,f
+Appendix B/data/ALBP/SALBP-data-sets,d
+Appendix B/data/ALBP/SALBP-data-sets/SALBP data sets.xlsx,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs,d
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/ARC111.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/ARC83.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/BARTHOL2.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/BARTHOLD.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/BOWMAN8.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/BUXEY.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/GUNTHER.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/HAHN.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/HESKIA.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/JACKSON.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/JAESCHKE.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/KILBRID.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/LUTZ1.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/LUTZ2.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/LUTZ3.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/MANSOOR.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/MERTENS.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/MITCHELL.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/MUKHERJE.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/README.txt,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/ROSZIEG.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/SAWYER30.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/SCHOLL.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/TONGE70.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/WARNECKE.IN2,f
+Appendix B/data/ALBP/SALBP-data-sets/precedence graphs/WEE-MAG.IN2,f
+Appendix B/data/AdministrativeBoundaries,d
+Appendix B/data/AdministrativeBoundaries/aargau.geojson,f
+Appendix B/data/AdministrativeBoundaries/africa.geojson,f
+Appendix B/data/AdministrativeBoundaries/airports.geojson,f
+Appendix B/data/AdministrativeBoundaries/akron.geojson,f
+Appendix B/data/AdministrativeBoundaries/alameda.geojson,f
+Appendix B/data/AdministrativeBoundaries/alaska-iditarod-trail.geojson,f
+Appendix B/data/AdministrativeBoundaries/alaska-ipla.geojson,f
+Appendix B/data/AdministrativeBoundaries/albany.geojson,f
+Appendix B/data/AdministrativeBoundaries/amsterdam.geojson,f
+Appendix B/data/AdministrativeBoundaries/amusement-parks.geojson,f
+Appendix B/data/AdministrativeBoundaries/anchorage.geojson,f
+Appendix B/data/AdministrativeBoundaries/angers-loire-metropole.geojson,f
+Appendix B/data/AdministrativeBoundaries/angers.geojson,f
+Appendix B/data/AdministrativeBoundaries/antwerp.geojson,f
+Appendix B/data/AdministrativeBoundaries/apulia.geojson,f
+Appendix B/data/AdministrativeBoundaries/asia.geojson,f
+Appendix B/data/AdministrativeBoundaries/athens.geojson,f
+Appendix B/data/AdministrativeBoundaries/atlanta.geojson,f
+Appendix B/data/AdministrativeBoundaries/augsburg.geojson,f
+Appendix B/data/AdministrativeBoundaries/austin.geojson,f
+Appendix B/data/AdministrativeBoundaries/australia.geojson,f
+Appendix B/data/AdministrativeBoundaries/austria-oberoesterreich.geojson,f
+Appendix B/data/AdministrativeBoundaries/austria-states.geojson,f
+Appendix B/data/AdministrativeBoundaries/austria-steiermark.geojson,f
+Appendix B/data/AdministrativeBoundaries/baltimore.geojson,f
+Appendix B/data/AdministrativeBoundaries/bari.geojson,f
+Appendix B/data/AdministrativeBoundaries/basel.geojson,f
+Appendix B/data/AdministrativeBoundaries/bayern.geojson,f
+Appendix B/data/AdministrativeBoundaries/belgium-arrondissements.geojson,f
+Appendix B/data/AdministrativeBoundaries/berlin.geojson,f
+Appendix B/data/AdministrativeBoundaries/bern-districts.geojson,f
+Appendix B/data/AdministrativeBoundaries/bern-quarters.geojson,f
+Appendix B/data/AdministrativeBoundaries/birmingham.geojson,f
+Appendix B/data/AdministrativeBoundaries/blacksburg.geojson,f
+Appendix B/data/AdministrativeBoundaries/blumenau.geojson,f
+Appendix B/data/AdministrativeBoundaries/boston.geojson,f
+Appendix B/data/AdministrativeBoundaries/braunschweig.geojson,f
+Appendix B/data/AdministrativeBoundaries/brazil-states.geojson,f
+Appendix B/data/AdministrativeBoundaries/bremen.geojson,f
+Appendix B/data/AdministrativeBoundaries/bronx.geojson,f
+Appendix B/data/AdministrativeBoundaries/brooklyn.geojson,f
+Appendix B/data/AdministrativeBoundaries/calgary.geojson,f
+Appendix B/data/AdministrativeBoundaries/california-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/california-vista-points.geojson,f
+Appendix B/data/AdministrativeBoundaries/caltrain-stations.geojson,f
+Appendix B/data/AdministrativeBoundaries/canada.geojson,f
+Appendix B/data/AdministrativeBoundaries/canberra.geojson,f
+Appendix B/data/AdministrativeBoundaries/caribbean-islands.geojson,f
+Appendix B/data/AdministrativeBoundaries/chapel-hill.geojson,f
+Appendix B/data/AdministrativeBoundaries/charlottesville.geojson,f
+Appendix B/data/AdministrativeBoundaries/chemnitz.geojson,f
+Appendix B/data/AdministrativeBoundaries/chesapeake.geojson,f
+Appendix B/data/AdministrativeBoundaries/chicago-parks.geojson,f
+Appendix B/data/AdministrativeBoundaries/chicago.geojson,f
+Appendix B/data/AdministrativeBoundaries/china.geojson,f
+Appendix B/data/AdministrativeBoundaries/cincinnati.geojson,f
+Appendix B/data/AdministrativeBoundaries/cleveland.geojson,f
+Appendix B/data/AdministrativeBoundaries/cologne.geojson,f
+Appendix B/data/AdministrativeBoundaries/colorado-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/columbus.geojson,f
+Appendix B/data/AdministrativeBoundaries/copenhagen.geojson,f
+Appendix B/data/AdministrativeBoundaries/cuba.geojson,f
+Appendix B/data/AdministrativeBoundaries/dallas.geojson,f
+Appendix B/data/AdministrativeBoundaries/denmark-municipalities.geojson,f
+Appendix B/data/AdministrativeBoundaries/denver.geojson,f
+Appendix B/data/AdministrativeBoundaries/des-moines.geojson,f
+Appendix B/data/AdministrativeBoundaries/detroit.geojson,f
+Appendix B/data/AdministrativeBoundaries/dresden.geojson,f
+Appendix B/data/AdministrativeBoundaries/dublin.geojson,f
+Appendix B/data/AdministrativeBoundaries/duesseldorf.geojson,f
+Appendix B/data/AdministrativeBoundaries/edmonton.geojson,f
+Appendix B/data/AdministrativeBoundaries/eindhoven.geojson,f
+Appendix B/data/AdministrativeBoundaries/enschede.geojson,f
+Appendix B/data/AdministrativeBoundaries/esztergom.geojson,f
+Appendix B/data/AdministrativeBoundaries/europe-1914.geojson,f
+Appendix B/data/AdministrativeBoundaries/europe-1938.geojson,f
+Appendix B/data/AdministrativeBoundaries/europe-capitals.geojson,f
+Appendix B/data/AdministrativeBoundaries/europe.geojson,f
+Appendix B/data/AdministrativeBoundaries/fairbanks.geojson,f
+Appendix B/data/AdministrativeBoundaries/fargo.geojson,f
+Appendix B/data/AdministrativeBoundaries/fort-lauderdale.geojson,f
+Appendix B/data/AdministrativeBoundaries/france-departments.geojson,f
+Appendix B/data/AdministrativeBoundaries/france-regions.geojson,f
+Appendix B/data/AdministrativeBoundaries/frankfurt-main.geojson,f
+Appendix B/data/AdministrativeBoundaries/freiburg.geojson,f
+Appendix B/data/AdministrativeBoundaries/geneva.geojson,f
+Appendix B/data/AdministrativeBoundaries/germany-capitals.geojson,f
+Appendix B/data/AdministrativeBoundaries/germany.geojson,f
+Appendix B/data/AdministrativeBoundaries/ghent.geojson,f
+Appendix B/data/AdministrativeBoundaries/gisborne.geojson,f
+Appendix B/data/AdministrativeBoundaries/grand-rapids.geojson,f
+Appendix B/data/AdministrativeBoundaries/greece-prefectures.geojson,f
+Appendix B/data/AdministrativeBoundaries/greece-regions.geojson,f
+Appendix B/data/AdministrativeBoundaries/hamburg.geojson,f
+Appendix B/data/AdministrativeBoundaries/hampton.geojson,f
+Appendix B/data/AdministrativeBoundaries/hartford.geojson,f
+Appendix B/data/AdministrativeBoundaries/henderson.geojson,f
+Appendix B/data/AdministrativeBoundaries/honolulu.geojson,f
+Appendix B/data/AdministrativeBoundaries/houston.geojson,f
+Appendix B/data/AdministrativeBoundaries/hungary.geojson,f
+Appendix B/data/AdministrativeBoundaries/illinois-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/india.geojson,f
+Appendix B/data/AdministrativeBoundaries/indianapolis.geojson,f
+Appendix B/data/AdministrativeBoundaries/ireland-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/isle-of-man.geojson,f
+Appendix B/data/AdministrativeBoundaries/italy-provinces.geojson,f
+Appendix B/data/AdministrativeBoundaries/italy-regions.geojson,f
+Appendix B/data/AdministrativeBoundaries/james-city-county.geojson,f
+Appendix B/data/AdministrativeBoundaries/japan.geojson,f
+Appendix B/data/AdministrativeBoundaries/kansas-city.geojson,f
+Appendix B/data/AdministrativeBoundaries/las-vegas.geojson,f
+Appendix B/data/AdministrativeBoundaries/le-mans-cantons.geojson,f
+Appendix B/data/AdministrativeBoundaries/lexington.geojson,f
+Appendix B/data/AdministrativeBoundaries/liberia-central.geojson,f
+Appendix B/data/AdministrativeBoundaries/liberia-east.geojson,f
+Appendix B/data/AdministrativeBoundaries/liberia-west.geojson,f
+Appendix B/data/AdministrativeBoundaries/liberia.geojson,f
+Appendix B/data/AdministrativeBoundaries/lombardy.geojson,f
+Appendix B/data/AdministrativeBoundaries/london-underground.geojson,f
+Appendix B/data/AdministrativeBoundaries/london.geojson,f
+Appendix B/data/AdministrativeBoundaries/long-beach.geojson,f
+Appendix B/data/AdministrativeBoundaries/los-angeles-county.geojson,f
+Appendix B/data/AdministrativeBoundaries/los-angeles.geojson,f
+Appendix B/data/AdministrativeBoundaries/louisville.geojson,f
+Appendix B/data/AdministrativeBoundaries/luxembourg-cantons.geojson,f
+Appendix B/data/AdministrativeBoundaries/luxembourg-communes.geojson,f
+Appendix B/data/AdministrativeBoundaries/luzern.geojson,f
+Appendix B/data/AdministrativeBoundaries/macon.geojson,f
+Appendix B/data/AdministrativeBoundaries/madrid-districts.geojson,f
+Appendix B/data/AdministrativeBoundaries/madrid.geojson,f
+Appendix B/data/AdministrativeBoundaries/malaysia.geojson,f
+Appendix B/data/AdministrativeBoundaries/manhattan-bridges.geojson,f
+Appendix B/data/AdministrativeBoundaries/manhattan.geojson,f
+Appendix B/data/AdministrativeBoundaries/melbourne.geojson,f
+Appendix B/data/AdministrativeBoundaries/mexico.geojson,f
+Appendix B/data/AdministrativeBoundaries/miami.geojson,f
+Appendix B/data/AdministrativeBoundaries/milan.geojson,f
+Appendix B/data/AdministrativeBoundaries/milwaukee.geojson,f
+Appendix B/data/AdministrativeBoundaries/minneapolis-cities.geojson,f
+Appendix B/data/AdministrativeBoundaries/minneapolis.geojson,f
+Appendix B/data/AdministrativeBoundaries/mississauga.geojson,f
+Appendix B/data/AdministrativeBoundaries/montreal.geojson,f
+Appendix B/data/AdministrativeBoundaries/moscow.geojson,f
+Appendix B/data/AdministrativeBoundaries/muenster.geojson,f
+Appendix B/data/AdministrativeBoundaries/new-haven.geojson,f
+Appendix B/data/AdministrativeBoundaries/new-orleans.geojson,f
+Appendix B/data/AdministrativeBoundaries/new-york-areas-of-interest.geojson,f
+Appendix B/data/AdministrativeBoundaries/new-york-city-boroughs.geojson,f
+Appendix B/data/AdministrativeBoundaries/new-york-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/nordrhein-westfalen.geojson,f
+Appendix B/data/AdministrativeBoundaries/norfolk.geojson,f
+Appendix B/data/AdministrativeBoundaries/north-america.geojson,f
+Appendix B/data/AdministrativeBoundaries/north-carolina-cities.geojson,f
+Appendix B/data/AdministrativeBoundaries/oakland.geojson,f
+Appendix B/data/AdministrativeBoundaries/oceania.geojson,f
+Appendix B/data/AdministrativeBoundaries/oklahoma-cities.geojson,f
+Appendix B/data/AdministrativeBoundaries/oklahoma-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/olympia.geojson,f
+Appendix B/data/AdministrativeBoundaries/oman-provinces.geojson,f
+Appendix B/data/AdministrativeBoundaries/oman.geojson,f
+Appendix B/data/AdministrativeBoundaries/orlando.geojson,f
+Appendix B/data/AdministrativeBoundaries/pakistan.geojson,f
+Appendix B/data/AdministrativeBoundaries/paris.geojson,f
+Appendix B/data/AdministrativeBoundaries/peaks.geojson,f
+Appendix B/data/AdministrativeBoundaries/philadelphia.geojson,f
+Appendix B/data/AdministrativeBoundaries/phoenix.geojson,f
+Appendix B/data/AdministrativeBoundaries/pittsburgh.geojson,f
+Appendix B/data/AdministrativeBoundaries/poland-parks.geojson,f
+Appendix B/data/AdministrativeBoundaries/poland.geojson,f
+Appendix B/data/AdministrativeBoundaries/porirua.geojson,f
+Appendix B/data/AdministrativeBoundaries/portland.geojson,f
+Appendix B/data/AdministrativeBoundaries/portugal.geojson,f
+Appendix B/data/AdministrativeBoundaries/prague.geojson,f
+Appendix B/data/AdministrativeBoundaries/providence.geojson,f
+Appendix B/data/AdministrativeBoundaries/quebec.geojson,f
+Appendix B/data/AdministrativeBoundaries/queens.geojson,f
+Appendix B/data/AdministrativeBoundaries/raleigh.geojson,f
+Appendix B/data/AdministrativeBoundaries/red-deer.geojson,f
+Appendix B/data/AdministrativeBoundaries/richmond.geojson,f
+Appendix B/data/AdministrativeBoundaries/rio-de-janeiro.geojson,f
+Appendix B/data/AdministrativeBoundaries/rochester.geojson,f
+Appendix B/data/AdministrativeBoundaries/rockville.geojson,f
+Appendix B/data/AdministrativeBoundaries/roller-coasters-fastest-steel.geojson,f
+Appendix B/data/AdministrativeBoundaries/romania.geojson,f
+Appendix B/data/AdministrativeBoundaries/rome-rioni.geojson,f
+Appendix B/data/AdministrativeBoundaries/rotterdam.geojson,f
+Appendix B/data/AdministrativeBoundaries/russia.geojson,f
+Appendix B/data/AdministrativeBoundaries/sacramento.geojson,f
+Appendix B/data/AdministrativeBoundaries/salt-lake-city.geojson,f
+Appendix B/data/AdministrativeBoundaries/san-antonio.geojson,f
+Appendix B/data/AdministrativeBoundaries/san-diego.geojson,f
+Appendix B/data/AdministrativeBoundaries/san-francisco.geojson,f
+Appendix B/data/AdministrativeBoundaries/san-jose.geojson,f
+Appendix B/data/AdministrativeBoundaries/saskatoon.geojson,f
+Appendix B/data/AdministrativeBoundaries/seattle.geojson,f
+Appendix B/data/AdministrativeBoundaries/serbia.geojson,f
+Appendix B/data/AdministrativeBoundaries/silicon-valley.geojson,f
+Appendix B/data/AdministrativeBoundaries/south-africa.geojson,f
+Appendix B/data/AdministrativeBoundaries/south-america.geojson,f
+Appendix B/data/AdministrativeBoundaries/southeast-asia.geojson,f
+Appendix B/data/AdministrativeBoundaries/spain-communities.geojson,f
+Appendix B/data/AdministrativeBoundaries/spain-provinces.geojson,f
+Appendix B/data/AdministrativeBoundaries/springfield.geojson,f
+Appendix B/data/AdministrativeBoundaries/st-louis.geojson,f
+Appendix B/data/AdministrativeBoundaries/st-petersburg.geojson,f
+Appendix B/data/AdministrativeBoundaries/stamford.geojson,f
+Appendix B/data/AdministrativeBoundaries/staten-island.geojson,f
+Appendix B/data/AdministrativeBoundaries/surrey.geojson,f
+Appendix B/data/AdministrativeBoundaries/sweden-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/switzerland.geojson,f
+Appendix B/data/AdministrativeBoundaries/sydney.geojson,f
+Appendix B/data/AdministrativeBoundaries/szczecin.geojson,f
+Appendix B/data/AdministrativeBoundaries/taiwan.geojson,f
+Appendix B/data/AdministrativeBoundaries/tampa.geojson,f
+Appendix B/data/AdministrativeBoundaries/the-hague.geojson,f
+Appendix B/data/AdministrativeBoundaries/the-netherlands.geojson,f
+Appendix B/data/AdministrativeBoundaries/thessaloniki.geojson,f
+Appendix B/data/AdministrativeBoundaries/toronto.geojson,f
+Appendix B/data/AdministrativeBoundaries/turkey.geojson,f
+Appendix B/data/AdministrativeBoundaries/turku.geojson,f
+Appendix B/data/AdministrativeBoundaries/ulm.geojson,f
+Appendix B/data/AdministrativeBoundaries/united-kingdom-regions.geojson,f
+Appendix B/data/AdministrativeBoundaries/united-kingdom.geojson,f
+Appendix B/data/AdministrativeBoundaries/united-states-1810.geojson,f
+Appendix B/data/AdministrativeBoundaries/united-states-big-cities.geojson,f
+Appendix B/data/AdministrativeBoundaries/united-states-international-airports.geojson,f
+Appendix B/data/AdministrativeBoundaries/united-states-mlb-stadiums.geojson,f
+Appendix B/data/AdministrativeBoundaries/united-states.geojson,f
+Appendix B/data/AdministrativeBoundaries/unna.geojson,f
+Appendix B/data/AdministrativeBoundaries/utrecht.geojson,f
+Appendix B/data/AdministrativeBoundaries/vancouver.geojson,f
+Appendix B/data/AdministrativeBoundaries/venice.geojson,f
+Appendix B/data/AdministrativeBoundaries/venlo.geojson,f
+Appendix B/data/AdministrativeBoundaries/vermont-counties.geojson,f
+Appendix B/data/AdministrativeBoundaries/vienna.geojson,f
+Appendix B/data/AdministrativeBoundaries/villetta.geojson,f
+Appendix B/data/AdministrativeBoundaries/washington.geojson,f
+Appendix B/data/AdministrativeBoundaries/wellington.geojson,f
+Appendix B/data/AdministrativeBoundaries/west-linn.geojson,f
+Appendix B/data/AdministrativeBoundaries/west-palm-beach.geojson,f
+Appendix B/data/AdministrativeBoundaries/williamsburg.geojson,f
+Appendix B/data/AdministrativeBoundaries/windsor.geojson,f
+Appendix B/data/AdministrativeBoundaries/winterthur.geojson,f
+Appendix B/data/AdministrativeBoundaries/zurich-city.geojson,f
+Appendix B/data/AdministrativeBoundaries/zurich.geojson,f
+Appendix B/data/BikeShare,d
+Appendix B/data/BikeShare/station_information.json,f
+Appendix B/data/BikeShare/station_status.zip,f
+Appendix B/data/CanadaTraffic,d
+Appendix B/data/CanadaTraffic/Canada_traffic.csv,f
+Appendix B/data/CanadaTraffic/canada.geojson,f
+Appendix B/data/OntarioHealth,d
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.cpg,f
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.dbf,f
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.prj,f
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.sbn,f
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.sbx,f
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.shp,f
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.shp.xml,f
+Appendix B/data/OntarioHealth/Ontario_Health_Regions.shx,f
+Appendix B/data/Police,d
+Appendix B/data/Police/KSI.geojson,f
+Appendix B/data/PoliticalDistricting,d
+Appendix B/data/PoliticalDistricting/Toronto_Neighborhoods.csv,f
+Appendix B/data/PoliticalDistricting/toronto.geojson,f
+Appendix B/data/PtrNets,d
+Appendix B/data/PtrNets/convex_hull_10_test.txt,f
+Appendix B/data/PtrNets/tsp_20_test.txt,f
+Appendix B/data/TSP,d
+Appendix B/data/TSP/Walmart_ON.csv,f
+Appendix B/data/TSP/a280.tsp,f
+Appendix B/data/TSP/fi10639.tsp,f
+Appendix B/data/TSP/it16862.tsp,f
+Appendix B/data/TSP/qa194.tsp,f
+Appendix B/data/TSP/uy734.tsp,f
+Appendix B/data/TSP/wal_distkm.txt,f
+Appendix C,d
+Appendix C/Chapter 10,d
+Appendix C/Chapter 10/Listing C.17_Routing_ACO.ipynb,f
+Appendix C/Chapter 10/Listing C.18_Reverse_Osmosis_ACO_Scipy.ipynb,f
+Appendix C/Chapter 10/Listing C.19_Supply_demand_MIDACO.ipynb,f
+Appendix C/Chapter 10/MIDACO_SCREEN.TXT,f
+Appendix C/Chapter 10/MIDACO_SOLUTION.TXT,f
+Appendix C/Chapter 10/README.md,f
+Appendix C/Chapter 10/midaco.py,f
+Appendix C/Chapter 10/midacopy.dll,f
+Appendix C/Chapter 11,d
+Appendix C/Chapter 11/Listing C.20_SOM_TSP.ipynb,f
+Appendix C/Chapter 11/README.md,f
+Appendix C/Chapter 12,d
+Appendix C/Chapter 12/Listing C.21_MAB_digital_marketer.ipynb,f
+Appendix C/Chapter 12/Listing C.22_A2C_Taxi.ipynb,f
+Appendix C/Chapter 12/Listing C.23_CB_Airliner.ipynb,f
+Appendix C/Chapter 12/Listing C.24_electric_motor.ipynb,f
+Appendix C/Chapter 12/README.md,f
+Appendix C/Chapter 12/SCML_Overview.png,f
+Appendix C/Chapter 2,d
+Appendix C/Chapter 2/Blending_problem_data.csv,f
+Appendix C/Chapter 2/Listing C.1_AnimalFeedMix.ipynb,f
+Appendix C/Chapter 2/README.md,f
+Appendix C/Chapter 5,d
+Appendix C/Chapter 5/Listing C.2_TSP_US_1.ipynb,f
+Appendix C/Chapter 5/Listing C.3_TSP_US_2.ipynb,f
+Appendix C/Chapter 5/README.md,f
+Appendix C/Chapter 6,d
+Appendix C/Chapter 6/Listing C.4_Schwefel_TS.ipynb,f
+Appendix C/Chapter 6/Listing C.5_Laminate_TS.ipynb,f
+Appendix C/Chapter 6/Listing C.6_SALBP_TS.ipynb,f
+Appendix C/Chapter 6/README.md,f
+Appendix C/Chapter 7,d
+Appendix C/Chapter 7/Listing C.8_Ackley.ipynb,f
+Appendix C/Chapter 7/README.md,f
+Appendix C/Chapter 8,d
+Appendix C/Chapter 8/Cargo_bike_data.csv,f
+Appendix C/Chapter 8/Listing C.10_ALL_ONES.ipynb,f
+Appendix C/Chapter 8/Listing C.11_Cargo_bike.ipynb,f
+Appendix C/Chapter 8/Listing C.12_Opencast_mining.ipynb,f
+Appendix C/Chapter 8/Listing C.9_Facility.ipynb,f
+Appendix C/Chapter 8/README.md,f
+Appendix C/Chapter 9,d
+Appendix C/Chapter 9/Listing C.13_Trilateration.ipynb,f
+Appendix C/Chapter 9/Listing C.14_Coffee_shop.ipynb,f
+Appendix C/Chapter 9/Listing C.15_Doctor_scheduling.ipynb,f
+Appendix C/Chapter 9/Listing C.16_Supply_demand.ipynb,f
+Appendix C/Chapter 9/README.md,f
+Appendix C/README.md,f
+Chapter 1,d
+Chapter 1/Acceleration_vs_EPA.ipynb,f
+Chapter 1/MathPlots.ipynb,f
+Chapter 1/README.md,f
+Chapter 1/TicketPricing.ipynb,f
+Chapter 10,d
+Chapter 10/Listing 10.1_ShortestPath_ACO.ipynb,f
+Chapter 10/Listing 10.2_Rosenbrock_Function.ipynb,f
+Chapter 10/README.md,f
+Chapter 11,d
+Chapter 11/Listing 11.1_Tabular2Graph.ipynb,f
+Chapter 11/Listing 11.2_GCN.ipynb,f
+Chapter 11/Listing 11.3_Amortized_optimization.ipynb,f
+Chapter 11/Listing 11.4_TSP_ML.ipynb,f
+Chapter 11/Listing 11.5_TSP_SOM.ipynb,f
+Chapter 11/Listing 11.6_ConexHull_PtrNet.ipynb,f
+Chapter 11/README.md,f
+Chapter 11/extras,d
+Chapter 11/extras/Celestial_coordinate_system.ipynb,f
+Chapter 11/extras/SOM_Neighborhood_Function.ipynb,f
+Chapter 11/extras/SOM_Penguins.ipynb,f
+Chapter 11/learning_tsp,d
+Chapter 11/learning_tsp/README.md,f
+Chapter 11/learning_tsp/data,d
+Chapter 11/learning_tsp/data/tsp20-50_concorde.txt,f
+Chapter 11/learning_tsp/nets,d
+Chapter 11/learning_tsp/nets/__init__.py,f
+Chapter 11/learning_tsp/nets/attention_model.py,f
+Chapter 11/learning_tsp/nets/critic_network.py,f
+Chapter 11/learning_tsp/nets/encoders,d
+Chapter 11/learning_tsp/nets/encoders/__init__.py,f
+Chapter 11/learning_tsp/nets/encoders/gat_encoder.py,f
+Chapter 11/learning_tsp/nets/encoders/gnn_encoder.py,f
+Chapter 11/learning_tsp/nets/encoders/mlp_encoder.py,f
+Chapter 11/learning_tsp/nets/nar_model.py,f
+Chapter 11/learning_tsp/pretrained,d
+Chapter 11/learning_tsp/pretrained/tsp_20-50,d
+Chapter 11/learning_tsp/pretrained/tsp_20-50/rl-ar-var-20pnn-gnn-max-critic_20200313T002323,d
+Chapter 11/learning_tsp/pretrained/tsp_20-50/rl-ar-var-20pnn-gnn-max-critic_20200313T002323/args.json,f
+Chapter 11/learning_tsp/pretrained/tsp_20-50/rl-ar-var-20pnn-gnn-max-critic_20200313T002323/epoch-99.pt,f
+Chapter 11/learning_tsp/pretrained/tsp_20-50/rl-ar-var-20pnn-gnn-max_20200313T002243,d
+Chapter 11/learning_tsp/pretrained/tsp_20-50/rl-ar-var-20pnn-gnn-max_20200313T002243/args.json,f
+Chapter 11/learning_tsp/pretrained/tsp_20-50/rl-ar-var-20pnn-gnn-max_20200313T002243/epoch-99.pt,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50,d
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-max_20200308T172931,d
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-max_20200308T172931/args.json,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-max_20200308T172931/epoch-9.pt,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-mean_20200310T094833,d
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-mean_20200310T094833/args.json,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-mean_20200310T094833/epoch-9.pt,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-sum_20200310T094801,d
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-sum_20200310T094801/args.json,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-20pnn-gnn-sum_20200310T094801/epoch-9.pt,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-full-gat_20200521T141137,d
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-full-gat_20200521T141137/args.json,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-full-gat_20200521T141137/epoch-9.pt,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-full-mlp_20200306T182155,d
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-full-mlp_20200306T182155/args.json,f
+Chapter 11/learning_tsp/pretrained/tspsl_20-50/sl-ar-var-full-mlp_20200306T182155/epoch-9.pt,f
+Chapter 11/learning_tsp/problems,d
+Chapter 11/learning_tsp/problems/__init__.py,f
+Chapter 11/learning_tsp/problems/tsp,d
+Chapter 11/learning_tsp/problems/tsp/__init__.py,f
+Chapter 11/learning_tsp/problems/tsp/problem_tsp.py,f
+Chapter 11/learning_tsp/problems/tsp/state_tsp.py,f
+Chapter 11/learning_tsp/utils,d
+Chapter 11/learning_tsp/utils/__init__.py,f
+Chapter 11/learning_tsp/utils/beam_search.py,f
+Chapter 11/learning_tsp/utils/boolmask.py,f
+Chapter 11/learning_tsp/utils/functions.py,f
+Chapter 11/learning_tsp/utils/lexsort.py,f
+Chapter 11/learning_tsp/utils/nar_beam_search.py,f
+Chapter 11/learning_tsp/utils/tensor_functions.py,f
+Chapter 11/ptrnets,d
+Chapter 11/ptrnets/Data.py,f
+Chapter 11/ptrnets/README.md,f
+Chapter 11/ptrnets/ptr_net.py,f
+Chapter 11/som_tsp,d
+Chapter 11/som_tsp/README.md,f
+Chapter 11/som_tsp/helper.py,f
+Chapter 12,d
+Chapter 12/Listing 12.1_MAB.ipynb,f
+Chapter 12/Listing 12.2_A2C_CartPole.ipynb,f
+Chapter 12/Listing 12.3_PPO_CartPole.ipynb,f
+Chapter 12/Listing 12.4_Mobile_network.ipynb,f
+Chapter 12/Listing 12.5_CMAB.ipynb,f
+Chapter 12/README.md,f
+Chapter 12/extras,d
+Chapter 12/extras/Cartpole.ipynb,f
+Chapter 12/extras/KL_divergence.ipynb,f
+Chapter 12/mobile.gif,f
+Chapter 2,d
+Chapter 2/Listing 2.1_ObjFcn.ipynb,f
+Chapter 2/Listing 2.2_NQueen.ipynb,f
+Chapter 2/Listing 2.3_NQueen_OR.ipynb,f
+Chapter 2/Listing 2.4_TicketPrice.ipynb,f
+Chapter 2/Listing 2.5_Lagrange.ipynb,f
+Chapter 2/Listing 2.6_AnimalFeedMix.ipynb,f
+Chapter 2/Listing 2.7_BinPacking.ipynb,f
+Chapter 2/README.md,f
+Chapter 3,d
+Chapter 3/Comparison.ipynb,f
+Chapter 3/Extras,d
+Chapter 3/Extras/DIJ vs UCS.ipynb,f
+Chapter 3/Extras/bidirectional.ipynb,f
+Chapter 3/Extras/big_o.ipynb,f
+Chapter 3/Listing 3.10_puzzle_DFS.ipynb,f
+Chapter 3/Listing 3.1_undirected.ipynb,f
+Chapter 3/Listing 3.2_directed.ipynb,f
+Chapter 3/Listing 3.3_multigraph.ipynb,f
+Chapter 3/Listing 3.4_acyclic.ipynb,f
+Chapter 3/Listing 3.5_hypergraph.ipynb,f
+Chapter 3/Listing 3.6_weighted_graph.ipynb,f
+Chapter 3/Listing 3.7_UofT.ipynb,f
+Chapter 3/Listing 3.8_folium.ipynb,f
+Chapter 3/Listing 3.9_puzzle.ipynb,f
+Chapter 3/README.md,f
+Chapter 4,d
+Chapter 4/Listing 4.10_UofT_CH.ipynb,f
+Chapter 4/Listing 4.11_CH_pyrosm.ipynb,f
+Chapter 4/Listing 4.1_Kruskal.ipynb,f
+Chapter 4/Listing 4.2_MST_UofT.ipynb,f
+Chapter 4/Listing 4.3_puzzle_HC.ipynb,f
+Chapter 4/Listing 4.4_Beam.ipynb,f
+Chapter 4/Listing 4.5_routing_Astar.ipynb,f
+Chapter 4/Listing 4.6_CH.ipynb,f
+Chapter 4/Listing 4.7_UofT_HC.ipynb,f
+Chapter 4/Listing 4.8_UofT_Beam.ipynb,f
+Chapter 4/Listing 4.9_UofT_Astar.ipynb,f
+Chapter 4/README.md,f
+Chapter 5,d
+Chapter 5/Listing 5.1_FcnOpt.ipynb,f
+Chapter 5/Listing 5.2_FcnOpt_SA.ipynb,f
+Chapter 5/Listing 5.3_Sudoku.ipynb,f
+Chapter 5/Listing 5.4_TSP.ipynb,f
+Chapter 5/Listing 5.5_Berlin52.ipynb,f
+Chapter 5/Listing 5.6_Walmart.ipynb,f
+Chapter 5/README.md,f
+Chapter 5/extras,d
+Chapter 5/extras/Trend.ipynb,f
+Chapter 5/extras/acceptance_probability.ipynb,f
+Chapter 5/extras/cooling_schedules.ipynb,f
+Chapter 6,d
+Chapter 6/Listing 6.1_n-queen_TS.ipynb,f
+Chapter 6/Listing 6.2_FcnOpt_TS.ipynb,f
+Chapter 6/Listing 6.3_Berlin52_TSP.ipynb,f
+Chapter 6/Listing 6.4_Walmart.ipynb,f
+Chapter 6/Listing 6.5_SALBP_TS.ipynb,f
+Chapter 6/Listing 6.6_ALBP_Benchmarks.ipynb,f
+Chapter 6/README.md,f
+Chapter 7,d
+Chapter 7/Listing 7.1_Generating_initial_populations.ipynb,f
+Chapter 7/Listing 7.2_Ticket_pricing_GA.ipynb,f
+Chapter 7/Listing 7.3_Ticket_pricing_Pymoo.ipynb,f
+Chapter 7/README.md,f
+Chapter 8,d
+Chapter 8/Extras,d
+Chapter 8/Extras/EV_Pareto_front.ipynb,f
+Chapter 8/Extras/Gaussians.ipynb,f
+Chapter 8/Extras/Hamming_Cliff.ipynb,f
+Chapter 8/Listing 8.1_Curve_fitting.ipynb,f
+Chapter 8/Listing 8.2_Genetic_operators.ipynb,f
+Chapter 8/Listing 8.3_Manufacturing.ipynb,f
+Chapter 8/Listing 8.4_TSP.ipynb,f
+Chapter 8/Listing 8.5_PID.ipynb,f
+Chapter 8/Listing 8.6_Political_districting.ipynb,f
+Chapter 8/Projects,d
+Chapter 8/Projects/Bus_routing,d
+Chapter 8/Projects/Bus_routing/ACS_TSP.py,f
+Chapter 8/Projects/Bus_routing/Bus_routing.ipynb,f
+Chapter 8/Projects/Bus_routing/data,d
+Chapter 8/Projects/Bus_routing/data/Final_School_Bus_Stops_QES.csv,f
+Chapter 8/Projects/Bus_routing/data/Trip_matrix.csv,f
+Chapter 8/Projects/Bus_routing/mTSP.py,f
+Chapter 8/Projects/Location_allocation,d
+Chapter 8/Projects/Location_allocation/DatasetGen,d
+Chapter 8/Projects/Location_allocation/DatasetGen/.DS_Store,f
+Chapter 8/Projects/Location_allocation/DatasetGen/Datasets,d
+Chapter 8/Projects/Location_allocation/DatasetGen/Datasets/per_node_population_density.csv,f
+Chapter 8/Projects/Location_allocation/DatasetGen/Datasets/shop_locations.csv,f
+Chapter 8/Projects/Location_allocation/DatasetGen/GenerateSyntheticDataset.ipynb,f
+Chapter 8/Projects/Location_allocation/DatasetGen/synthetic_dataset.csv,f
+Chapter 8/Projects/Location_allocation/DatasetGen/synthetic_dataset_visualization.svg,f
+Chapter 8/Projects/Location_allocation/Location_Allocation_Problem.ipynb,f
+Chapter 8/Projects/Routing,d
+Chapter 8/Projects/Routing/Routing.ipynb,f
+Chapter 8/README.md,f
+Chapter 9,d
+Chapter 9/Listing 9.1_Michalewicz_function.ipynb,f
+Chapter 9/Listing 9.2_TSP.ipynb,f
+Chapter 9/Listing 9.3_NN_Training.ipynb,f
+Chapter 9/Projects,d
+Chapter 9/Projects/Bus_stops_placement,d
+Chapter 9/Projects/Bus_stops_placement/Bus_stops_placement.ipynb,f
+Chapter 9/Projects/Bus_stops_placement/data,d
+Chapter 9/Projects/Bus_stops_placement/data/Line4,d
+Chapter 9/Projects/Bus_stops_placement/data/Line4/Bus_population.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line4/Bus_stops.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line4/Distance_matrix.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line5,d
+Chapter 9/Projects/Bus_stops_placement/data/Line5/Bus_population.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line5/Bus_stops.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line5/Distance_matrix.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line7(default),d
+Chapter 9/Projects/Bus_stops_placement/data/Line7(default)/Bus_population.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line7(default)/Bus_stops.csv,f
+Chapter 9/Projects/Bus_stops_placement/data/Line7(default)/Distance_matrix.csv,f
+Chapter 9/Projects/Routing,d
+Chapter 9/Projects/Routing/Routing.ipynb,f
+Chapter 9/README.md,f
+Chapter 9/extra,d
+Chapter 9/extra/PSO_parameter_updates.ipynb,f
+Chapter 9/extra/sigmoid.ipynb,f
+LICENSE,f
+README.md,f
+errata.md,f
+images,d
+images/Khamis.jpg,f
+optalgotools,d
+optalgotools/LICENSE,f
+optalgotools/README.md,f
+optalgotools/__init__.py,f
+optalgotools/algorithms,d
+optalgotools/algorithms/__init__.py,f
+optalgotools/algorithms/_sa.py,f
+optalgotools/algorithms/_ts.py,f
+optalgotools/algorithms/graph_search.py,f
+optalgotools/problems,d
+optalgotools/problems/__init__.py,f
+optalgotools/problems/__problem_base.py,f
+optalgotools/problems/albp.py,f
+optalgotools/problems/sheets.py,f
+optalgotools/problems/sudoku.py,f
+optalgotools/problems/tsp.py,f
+optalgotools/routing.py,f
+optalgotools/structures.py,f
+optalgotools/utilities.py,f
+requirements.txt,f
+setup.py,f

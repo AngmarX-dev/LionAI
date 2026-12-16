@@ -1,0 +1,98 @@
+.editorconfig,f
+.gitignore,f
+.travis.yml,f
+LICENSE.txt,f
+MANIFEST,f
+MANIFEST.in,f
+README.md,f
+__init__.py,f
+data,d
+data/hnmr_spectra,d
+data/hnmr_spectra/ethanol_nmr.jdx,f
+data/infrared_spectra,d
+"data/infrared_spectra/1,1,1-trichloroethane.jdx",f
+"data/infrared_spectra/1,1-dichloroethene.jdx",f
+"data/infrared_spectra/1,2-dichloroethane.jdx",f
+"data/infrared_spectra/1,2-dimethylbenzene.jdx",f
+"data/infrared_spectra/1,3-butadiene.jdx",f
+"data/infrared_spectra/1,3-dimethylbenzene.jdx",f
+"data/infrared_spectra/1,4-dimethylbenzene.jdx",f
+data/infrared_spectra/1-butanol.jdx,f
+data/infrared_spectra/1-butene.jdx,f
+data/infrared_spectra/2-butanone.jdx,f
+data/infrared_spectra/acetone.jdx,f
+data/infrared_spectra/acetonitrile.jdx,f
+data/infrared_spectra/acrylonitrile.jdx,f
+data/infrared_spectra/ammonia.jdx,f
+data/infrared_spectra/benzene.jdx,f
+data/infrared_spectra/butadiene.jdx,f
+data/infrared_spectra/butane.jdx,f
+data/infrared_spectra/carbon dioxide.jdx,f
+data/infrared_spectra/carbon monoxide.jdx,f
+data/infrared_spectra/carbon tetrafluoride.jdx,f
+data/infrared_spectra/chlorobenzene.jdx,f
+data/infrared_spectra/chloroform.jdx,f
+data/infrared_spectra/cis-butene.jdx,f
+data/infrared_spectra/dichlorodifluoromethane.jdx,f
+data/infrared_spectra/dichloromethane.jdx,f
+data/infrared_spectra/ethane.jdx,f
+data/infrared_spectra/ethanol.jdx,f
+data/infrared_spectra/ethanol2.jdx,f
+data/infrared_spectra/ethyl acetate.jdx,f
+data/infrared_spectra/ethyl acrylate.jdx,f
+data/infrared_spectra/ethyl benzene.jdx,f
+data/infrared_spectra/ethyl tert-butyl ether.jdx,f
+data/infrared_spectra/ethylene oxide.jdx,f
+data/infrared_spectra/ethylene.jdx,f
+data/infrared_spectra/example_compound_file.jdx,f
+data/infrared_spectra/example_multiline_datasets.jdx,f
+"data/infrared_spectra/heptane-2,3-dimethylpentane.jdx",f
+data/infrared_spectra/hexafluoroethane.jdx,f
+data/infrared_spectra/hydrogen sulfide.jdx,f
+data/infrared_spectra/iso-butane.jdx,f
+data/infrared_spectra/iso-butylene.jdx,f
+data/infrared_spectra/iso-pentane.jdx,f
+data/infrared_spectra/isopropyl alcohol.jdx,f
+data/infrared_spectra/m-xylene.jdx,f
+data/infrared_spectra/methane.jdx,f
+data/infrared_spectra/methanol.jdx,f
+data/infrared_spectra/methyl bromide.jdx,f
+data/infrared_spectra/methyl tert-butyl ether.jdx,f
+data/infrared_spectra/methyl_iodide.jdx,f
+data/infrared_spectra/n-butane.jdx,f
+data/infrared_spectra/n-heptane.jdx,f
+data/infrared_spectra/n-pentane.jdx,f
+data/infrared_spectra/neo-pentane.jdx,f
+data/infrared_spectra/ozone.jdx,f
+data/infrared_spectra/p-xylene.jdx,f
+data/infrared_spectra/penta fluoroethane.jdx,f
+data/infrared_spectra/propane.jdx,f
+data/infrared_spectra/propylene oxide.jdx,f
+data/infrared_spectra/propylene.jdx,f
+data/infrared_spectra/sulfur dioxide.jdx,f
+data/infrared_spectra/sulphur hexafluoride.jdx,f
+data/infrared_spectra/tetrachloroethene.jdx,f
+data/infrared_spectra/toluene.jdx,f
+data/infrared_spectra/trans-butene.jdx,f
+data/infrared_spectra/vinyl acetate.jdx,f
+data/infrared_spectra/vinyl chloride.jdx,f
+data/infrared_spectra/water.jdx,f
+data/mass_spectra,d
+data/mass_spectra/1-propanol_ms.jdx,f
+data/mass_spectra/118-96-7-Mass.jdx,f
+data/mass_spectra/CH4_CI.jdx,f
+data/mass_spectra/Tetrachloroethylene_ms.jdx,f
+data/mass_spectra/ethanol_ms.jdx,f
+data/neutron_scattering_spectra,d
+data/neutron_scattering_spectra/emodine.jdx,f
+data/raman_spectra,d
+data/raman_spectra/tannic_acid.jdx,f
+data/uvvis_spectra,d
+data/uvvis_spectra/toluene.jdx,f
+doc,d
+doc/demo.ipynb,f
+jcamp.py,f
+setup.cfg,f
+setup.py,f
+tests.py,f
+tox.ini,f

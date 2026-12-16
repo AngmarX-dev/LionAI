@@ -1,0 +1,113 @@
+.github,d
+.github/workflows,d
+.github/workflows/ci.yml,f
+.gitignore,f
+CHANGELOG.md,f
+CHANGES.md,f
+CLAUDE.md,f
+CODE_OF_CONDUCT.md,f
+DEVREF.md,f
+INSTALL.md,f
+LICENSE,f
+PROJECT_SUMMARY.md,f
+QUICKSTART.md,f
+README.md,f
+STRUCTURE.md,f
+cursorrules.md,f
+custom_components,d
+custom_components/entity_manager,d
+custom_components/entity_manager/.claude,d
+custom_components/entity_manager/.claude/settings.local.json,f
+custom_components/entity_manager/CHANGELOG.md,f
+custom_components/entity_manager/__init__.py,f
+custom_components/entity_manager/brand,d
+custom_components/entity_manager/brand/icon.png,f
+custom_components/entity_manager/brand/icon.svg,f
+custom_components/entity_manager/brand/icon@2x.png,f
+custom_components/entity_manager/brand/logo.png,f
+custom_components/entity_manager/brand/logo.svg,f
+custom_components/entity_manager/brand/logo@2x.png,f
+custom_components/entity_manager/config_flow.py,f
+custom_components/entity_manager/const.py,f
+custom_components/entity_manager/en.json,f
+custom_components/entity_manager/frontend,d
+custom_components/entity_manager/frontend/entity-manager-panel.css,f
+custom_components/entity_manager/frontend/entity-manager-panel.js,f
+custom_components/entity_manager/frontend/tests,d
+custom_components/entity_manager/frontend/tests/entity-manager-panel.test.js,f
+custom_components/entity_manager/frontend/tests/vitest.setup.js,f
+custom_components/entity_manager/manifest.json,f
+custom_components/entity_manager/services.yaml,f
+custom_components/entity_manager/strings.json,f
+custom_components/entity_manager/translations,d
+custom_components/entity_manager/translations/en.json,f
+custom_components/entity_manager/voice_assistant.py,f
+custom_components/entity_manager/websocket_api.py,f
+eslint.config.js,f
+hacs.json,f
+info.md,f
+package-lock.json,f
+package.json,f
+pyrightconfig.json,f
+pytest.ini,f
+screenshots,d
+screenshots/Assign to a device confirm.png,f
+screenshots/Assign to a device.png,f
+screenshots/Automations scripts helpers open.png,f
+screenshots/Automations scripts helpers.png,f
+screenshots/Bulk rename.png,f
+screenshots/Card types 2.png,f
+screenshots/Card types.png,f
+screenshots/Cleanup and health 2.png,f
+screenshots/Cleanup and health.png,f
+screenshots/Cleanup.png,f
+screenshots/Devices All Types expanded.png,f
+screenshots/EM Front Dark view.png,f
+screenshots/EM Front HA Defult Theme.png,f
+screenshots/EM Front High Contrast Theme.png,f
+screenshots/EM Front Light Theme.png,f
+screenshots/EM Front OLED Theme.png,f
+screenshots/EM Front Theme Edit.png,f
+screenshots/Entity Sugestions.png,f
+screenshots/Entity card Integration.png,f
+screenshots/Entity card devices.png,f
+screenshots/Front wiew.png,f
+screenshots/HACS Store.png,f
+screenshots/Last Activity.png,f
+screenshots/Templates.png,f
+screenshots/Undo redo history.png,f
+screenshots/Updates view.png,f
+screenshots/automations-dialog.png,f
+screenshots/bulk-rename.png,f
+screenshots/card-types-dialog.png,f
+screenshots/cards-dialog.png,f
+screenshots/cleanup-dialog-expanded.png,f
+screenshots/cleanup-dialog.png,f
+screenshots/config-health-dialog.png,f
+screenshots/devices-view.png,f
+screenshots/entity-card-devices.png,f
+screenshots/entity-card-integration.png,f
+screenshots/hacs-store-dialog.png,f
+screenshots/helpers-dialog.png,f
+screenshots/main-panel-dark.png,f
+screenshots/main-panel-light.png,f
+screenshots/scripts-dialog.png,f
+screenshots/suggestions-area.png,f
+screenshots/suggestions-dialog.png,f
+screenshots/suggestions-naming.png,f
+screenshots/templates-dialog.png,f
+screenshots/theme-editor.png,f
+screenshots/theme-ha-default.png,f
+screenshots/theme-high-contrast.png,f
+screenshots/theme-oled.png,f
+screenshots/unavailable-dialog.png,f
+screenshots/updates-view.png,f
+sentences,d
+sentences/en,d
+sentences/en/entity_manager.yaml,f
+tests,d
+tests/__init__.py,f
+tests/conftest.py,f
+tests/test_const.py,f
+tests/test_websocket_api.py,f
+vitest.config.js,f

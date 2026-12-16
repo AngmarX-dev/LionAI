@@ -1,0 +1,874 @@
+.dvcignore,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/custom.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/ISSUE_TEMPLATE/pull_request_template.md,f
+.github/workflows,d
+.github/workflows/ci_cd_pipeline.yml,f
+.github/workflows/github_lab1_pytest_action.yml,f
+.github/workflows/github_lab2_model_calibration.yml,f
+.github/workflows/github_lab2_model_calibration_on_push.yml,f
+.github/workflows/github_lab2_unittest_action.yml,f
+.github/workflows/github_lab3_gcp_connection.yaml,f
+.gitignore,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+LICENSE,f
+Labs,d
+Labs/API_Labs,d
+Labs/API_Labs/FLASK_GCP_LAB,d
+Labs/API_Labs/FLASK_GCP_LAB/.gitignore,f
+Labs/API_Labs/FLASK_GCP_LAB/Dockerfile,f
+Labs/API_Labs/FLASK_GCP_LAB/README.md,f
+Labs/API_Labs/FLASK_GCP_LAB/model,d
+Labs/API_Labs/FLASK_GCP_LAB/model/model.pkl,f
+Labs/API_Labs/FLASK_GCP_LAB/requirements.txt,f
+Labs/API_Labs/FLASK_GCP_LAB/src,d
+Labs/API_Labs/FLASK_GCP_LAB/src/data,d
+Labs/API_Labs/FLASK_GCP_LAB/src/data/IRIS.csv,f
+Labs/API_Labs/FLASK_GCP_LAB/src/main.py,f
+Labs/API_Labs/FLASK_GCP_LAB/src/predict.py,f
+Labs/API_Labs/FLASK_GCP_LAB/src/test_api.py,f
+Labs/API_Labs/FLASK_GCP_LAB/src/train.py,f
+Labs/API_Labs/FLASK_GCP_LAB/streamlit_app.py,f
+Labs/API_Labs/FastAPI_Labs,d
+Labs/API_Labs/FastAPI_Labs/README.md,f
+Labs/API_Labs/FastAPI_Labs/assets,d
+Labs/API_Labs/FastAPI_Labs/assets/api_response.png,f
+Labs/API_Labs/FastAPI_Labs/assets/docs.png,f
+Labs/API_Labs/FastAPI_Labs/model,d
+Labs/API_Labs/FastAPI_Labs/model/iris_model.pkl,f
+Labs/API_Labs/FastAPI_Labs/requirements.txt,f
+Labs/API_Labs/FastAPI_Labs/src,d
+Labs/API_Labs/FastAPI_Labs/src/__init__.py,f
+Labs/API_Labs/FastAPI_Labs/src/data.py,f
+Labs/API_Labs/FastAPI_Labs/src/main.py,f
+Labs/API_Labs/FastAPI_Labs/src/predict.py,f
+Labs/API_Labs/FastAPI_Labs/src/train.py,f
+Labs/API_Labs/Streamlit_Labs,d
+Labs/API_Labs/Streamlit_Labs/README.md,f
+Labs/API_Labs/Streamlit_Labs/assets,d
+Labs/API_Labs/Streamlit_Labs/assets/dashboard.png,f
+Labs/API_Labs/Streamlit_Labs/assets/dashboard_1.png,f
+Labs/API_Labs/Streamlit_Labs/assets/hello_world_streamlit.png,f
+Labs/API_Labs/Streamlit_Labs/assets/pages_info.png,f
+Labs/API_Labs/Streamlit_Labs/assets/predict_button.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_error.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_file_uploader.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_file_uploader_not_permitted.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_info.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_spinner.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_sucess.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_toast.png,f
+Labs/API_Labs/Streamlit_Labs/assets/st_warning.png,f
+Labs/API_Labs/Streamlit_Labs/data,d
+Labs/API_Labs/Streamlit_Labs/data/test.json,f
+Labs/API_Labs/Streamlit_Labs/requirements.txt,f
+Labs/API_Labs/Streamlit_Labs/src,d
+Labs/API_Labs/Streamlit_Labs/src/Dashboard.py,f
+Labs/API_Labs/Streamlit_Labs/src/__init__.py,f
+Labs/Airflow_Labs,d
+Labs/Airflow_Labs/Lab_1,d
+Labs/Airflow_Labs/Lab_1/README.md,f
+Labs/Airflow_Labs/Lab_1/config,d
+Labs/Airflow_Labs/Lab_1/config/airflow.cfg,f
+Labs/Airflow_Labs/Lab_1/dags,d
+Labs/Airflow_Labs/Lab_1/dags/airflow.py,f
+Labs/Airflow_Labs/Lab_1/dags/data,d
+Labs/Airflow_Labs/Lab_1/dags/data/file.csv,f
+Labs/Airflow_Labs/Lab_1/dags/data/test.csv,f
+Labs/Airflow_Labs/Lab_1/dags/src,d
+Labs/Airflow_Labs/Lab_1/dags/src/__init__.py,f
+Labs/Airflow_Labs/Lab_1/dags/src/lab.py,f
+Labs/Airflow_Labs/Lab_1/setup.sh,f
+Labs/Airflow_Labs/Lab_2,d
+Labs/Airflow_Labs/Lab_2/README.md,f
+Labs/Airflow_Labs/Lab_2/config,d
+Labs/Airflow_Labs/Lab_2/config/airflow.cfg,f
+Labs/Airflow_Labs/Lab_2/config/airflow.cfg.bk,f
+Labs/Airflow_Labs/Lab_2/cookies.txt,f
+Labs/Airflow_Labs/Lab_2/dags,d
+Labs/Airflow_Labs/Lab_2/dags/Flask_API.py,f
+Labs/Airflow_Labs/Lab_2/dags/__init__.py,f
+Labs/Airflow_Labs/Lab_2/dags/data,d
+Labs/Airflow_Labs/Lab_2/dags/data/__init__.py,f
+Labs/Airflow_Labs/Lab_2/dags/data/advertising.csv,f
+Labs/Airflow_Labs/Lab_2/dags/main.py,f
+Labs/Airflow_Labs/Lab_2/dags/src,d
+Labs/Airflow_Labs/Lab_2/dags/src/__init__.py,f
+Labs/Airflow_Labs/Lab_2/dags/src/model_development.py,f
+Labs/Airflow_Labs/Lab_2/dags/templates,d
+Labs/Airflow_Labs/Lab_2/dags/templates/failure.html,f
+Labs/Airflow_Labs/Lab_2/dags/templates/success.html,f
+Labs/Airflow_Labs/Lab_2/requirements.txt,f
+Labs/Airflow_Labs/Lab_2/setup.sh,f
+Labs/Airflow_Labs/Lab_3,d
+Labs/Airflow_Labs/Lab_3/dags,d
+Labs/Airflow_Labs/Lab_3/dags/__init__.py,f
+Labs/Airflow_Labs/Lab_3/dags/data,d
+Labs/Airflow_Labs/Lab_3/dags/data/__init__.py,f
+Labs/Airflow_Labs/Lab_3/dags/data/advertising.csv,f
+Labs/Airflow_Labs/Lab_3/dags/my_dag.py,f
+Labs/Airflow_Labs/Lab_3/dags/src,d
+Labs/Airflow_Labs/Lab_3/dags/src/__init__.py,f
+Labs/Airflow_Labs/Lab_3/dags/src/model_development.py,f
+Labs/Airflow_Labs/Lab_3/dags/src/success_email.py,f
+Labs/Airflow_Labs/Lab_3/dags/templates,d
+Labs/Airflow_Labs/Lab_3/dags/templates/failure.html,f
+Labs/Airflow_Labs/Lab_3/dags/templates/success.html,f
+Labs/Airflow_Labs/Lab_3/readme.md,f
+Labs/Airflow_Labs/Lab_3/requirements.txt,f
+Labs/Airflow_Labs/README.md,f
+Labs/Airflow_Labs/assets,d
+Labs/Airflow_Labs/assets/Airflow.png,f
+Labs/Airflow_Labs/assets/demo_graph_view.png,f
+Labs/Airflow_Labs/assets/demo_grid_view.png,f
+Labs/Airflow_Labs/setup.sh,f
+Labs/Data_Labs,d
+Labs/Data_Labs/Apache_Beam_Labs,d
+Labs/Data_Labs/Apache_Beam_Labs/Try_Apache_Beam_Python.ipynb,f
+Labs/Data_Labs/Apache_Beam_Labs/data,d
+Labs/Data_Labs/Apache_Beam_Labs/data/kinglear.txt,f
+Labs/Data_Labs/Apache_Beam_Labs/outputs,d
+Labs/Data_Labs/Apache_Beam_Labs/outputs/part-00000-of-00001,f
+Labs/Data_Labs/DVC_Labs,d
+Labs/Data_Labs/DVC_Labs/Lab_1,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files/md5,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files/md5/21,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files/md5/21/607471d313844c590508a0f2eecbb6,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files/md5/42,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files/md5/42/a3a7bc8462fc881efef0c72489303d,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files/md5/48,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/cache/files/md5/48/ba769c96f7eccf8d206be7143e474f,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/config,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/tmp,d
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/tmp/btime,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/tmp/lock,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/tmp/rwlock,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.dvc/tmp/rwlock.lock,f
+Labs/Data_Labs/DVC_Labs/Lab_1/.gitignore,f
+Labs/Data_Labs/DVC_Labs/Lab_1/README.md,f
+Labs/Data_Labs/DVC_Labs/Lab_1/data,d
+Labs/Data_Labs/DVC_Labs/Lab_1/data/data.txt,f
+Labs/Data_Labs/DVC_Labs/Lab_1/data/data.txt.dvc,f
+Labs/Data_Labs/DVC_Labs/Lab_1/requirements.txt,f
+Labs/Data_Labs/Data_Labeling_Labs,d
+Labs/Data_Labs/Data_Labeling_Labs/01_spam_tutorial.ipynb,f
+Labs/Data_Labs/Data_Labeling_Labs/02_spam_data_augmentation_tutorial.ipynb,f
+Labs/Data_Labs/Data_Labeling_Labs/03_spam_data_slicing_tutorial.ipynb,f
+Labs/Data_Labs/Data_Labeling_Labs/README.md,f
+Labs/Data_Labs/Data_Labeling_Labs/data,d
+Labs/Data_Labs/Data_Labeling_Labs/data/Youtube01-Psy.csv,f
+Labs/Data_Labs/Data_Labeling_Labs/data/Youtube02-KatyPerry.csv,f
+Labs/Data_Labs/Data_Labeling_Labs/data/Youtube03-LMFAO.csv,f
+Labs/Data_Labs/Data_Labeling_Labs/data/Youtube04-Eminem.csv,f
+Labs/Data_Labs/Data_Labeling_Labs/data/Youtube05-Shakira.csv,f
+Labs/Data_Labs/Data_Labeling_Labs/requirements.txt,f
+Labs/Data_Labs/Data_Labeling_Labs/utils.py,f
+Labs/Data_Labs/Data_Monitoring,d
+Labs/Data_Labs/Data_Monitoring/Evidently_AI,d
+Labs/Data_Labs/Data_Monitoring/Evidently_AI/Lab1.ipynb,f
+Labs/Data_Labs/LLM_Data_Pipeline,d
+Labs/Data_Labs/LLM_Data_Pipeline/Lab1.ipynb,f
+Labs/Data_Labs/LLM_Data_Pipeline/Lab2.ipynb,f
+Labs/Data_Labs/LLM_Data_Pipeline/streaming_shard.py,f
+Labs/Data_Labs/LLM_Data_Pipeline/streaming_shard_gpt2.py,f
+Labs/Docker_Labs,d
+Labs/Docker_Labs/Docker_for_ML.webp,f
+Labs/Docker_Labs/Docker_image.webp,f
+Labs/Docker_Labs/Lab1,d
+Labs/Docker_Labs/Lab1/ReadMe.md,f
+Labs/Docker_Labs/Lab1/dockerfile,f
+Labs/Docker_Labs/Lab1/src,d
+Labs/Docker_Labs/Lab1/src/main.py,f
+Labs/Docker_Labs/Lab1/src/requirements.txt,f
+Labs/Docker_Labs/Lab2,d
+Labs/Docker_Labs/Lab2/HOWTO,f
+Labs/Docker_Labs/Lab2/docker-compose.yml,f
+Labs/Docker_Labs/Lab2/dockerfile,f
+Labs/Docker_Labs/Lab2/requirements.txt,f
+Labs/Docker_Labs/Lab2/src,d
+Labs/Docker_Labs/Lab2/src/main.py,f
+Labs/Docker_Labs/Lab2/src/model_training.py,f
+Labs/Docker_Labs/Lab2/src/statics,d
+Labs/Docker_Labs/Lab2/src/statics/setosa.jpeg,f
+Labs/Docker_Labs/Lab2/src/statics/versicolor.jpeg,f
+Labs/Docker_Labs/Lab2/src/statics/virginica.jpeg,f
+Labs/Docker_Labs/Lab2/src/templates,d
+Labs/Docker_Labs/Lab2/src/templates/predict.html,f
+Labs/Docker_Labs/README.md,f
+Labs/Docker_Labs/docker-containers.webp,f
+Labs/Docker_Labs/docker_registry.webp,f
+Labs/Docker_Labs/taxonomy-of-docker-terms-and-concepts.webp,f
+Labs/ELK_Labs,d
+Labs/ELK_Labs/ELK_Docker,d
+Labs/ELK_Labs/ELK_Docker/docker-compose.yml,f
+Labs/ELK_Labs/ELK_Docker/drift_detection.py,f
+Labs/ELK_Labs/ELK_Docker/filebeat.yml,f
+Labs/ELK_Labs/ELK_Docker/logstash,d
+Labs/ELK_Labs/ELK_Docker/logstash/logstash.conf,f
+Labs/ELK_Labs/ELK_Docker/logstash_ingest_data,d
+Labs/ELK_Labs/ELK_Docker/logstash_ingest_data/Air_Quality.csv,f
+Labs/ELK_Labs/ELK_Docker/metricbeat.yml,f
+Labs/ELK_Labs/ELK_Docker/train_model.py,f
+Labs/ELK_Labs/Lab1_Setup_Windows_WSL_Ubuntu,d
+Labs/ELK_Labs/Lab1_Setup_Windows_WSL_Ubuntu/LICENSE,f
+Labs/ELK_Labs/Lab1_Setup_Windows_WSL_Ubuntu/README copy.md,f
+Labs/ELK_Labs/Lab1_Setup_Windows_WSL_Ubuntu/README.md,f
+Labs/ELK_Labs/Lab1_Setup_Windows_WSL_Ubuntu/logstash.conf,f
+Labs/ELK_Labs/Lab1_Setup_Windows_WSL_Ubuntu/train_model.py,f
+Labs/ELK_Labs/Lab2_ELK_Setup_Mac,d
+Labs/ELK_Labs/Lab2_ELK_Setup_Mac/.gitignore,f
+Labs/ELK_Labs/Lab2_ELK_Setup_Mac/LICENSE,f
+Labs/ELK_Labs/Lab2_ELK_Setup_Mac/README.md,f
+Labs/ELK_Labs/Lab2_ELK_Setup_Mac/logstash.conf,f
+Labs/ELK_Labs/Lab2_ELK_Setup_Mac/train_model.py,f
+Labs/ELK_Labs/Lab3_Example,d
+Labs/ELK_Labs/Lab3_Example/README.md,f
+Labs/ELK_Labs/README.md,f
+Labs/Experiment_Tracking_Labs,d
+Labs/Experiment_Tracking_Labs/Logging_Labs,d
+Labs/Experiment_Tracking_Labs/Logging_Labs/Starter.ipynb,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs,d
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1,d
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/autologging-intro.png,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/course_notes.pdf,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/linear_regression.ipynb,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/linear_regression.py,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/requirements.txt,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/serving.ipynb,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/serving.py,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/starter.ipynb,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab1/tracking-basics.png,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2,d
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/README.md,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/Wine Quality Prediction Lab Documentation.pdf,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/data,d
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/data/winequality-red.csv,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/data/winequality-white.csv,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/data/winequality.names,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/requirements.txt,f
+Labs/Experiment_Tracking_Labs/Mlflow_Labs/Lab2/starter.ipynb,f
+Labs/Experiment_Tracking_Labs/W&B,d
+Labs/Experiment_Tracking_Labs/W&B/Lab1.ipynb,f
+Labs/Experiment_Tracking_Labs/W&B/Lab2.ipynb,f
+Labs/GCP_Labs,d
+Labs/GCP_Labs/CloudFunction_Labs,d
+Labs/GCP_Labs/CloudFunction_Labs/CloudFunction_Labs,d
+Labs/GCP_Labs/CloudFunction_Labs/CloudFunction_Labs/Lab-3,d
+Labs/GCP_Labs/CloudFunction_Labs/CloudFunction_Labs/Lab-3/main.py,f
+Labs/GCP_Labs/CloudFunction_Labs/CloudFunction_Labs/Lab-3/requirements.txt,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup/ML-Example,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup/ML-Example/main.py,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup/ML-Example/requirements.txt,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup/README.md,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup/main.py,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup/requirements.txt,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab1-CloudFunction_Setup/schemas.yaml,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/README.md,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/data,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/data/data.csv,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/data_processing,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/data_processing/main.py,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/data_processing/requirements.txt,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/serving,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/serving/main.py,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/serving/requirements.txt,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/training,d
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/training/main.py,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/src/training/requirements.txt,f
+Labs/GCP_Labs/CloudFunction_Labs/Lab2 - CloudFunction_Intermediate/workflow.yaml,f
+Labs/GCP_Labs/CloudFunction_Labs/README.md,f
+Labs/GCP_Labs/Cloud_Composer_Labs,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab1,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab1/README.md,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab1/airflow_lab1.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab2,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab2/README.md,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab2/__init__.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab2/airflow_lab-2.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab2/dag_functions.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/README.md,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/__init__.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/dags,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/dags/__init__.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/dags/dag_functions.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/dags/data_preparation_and_load_dag.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/dags/model_prediction_dag.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/dags/model_training_and_deployment_dag.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/data,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/data/Dirty_Energy_Consumption_Sample.csv,f
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/plugins,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/plugins/custom_operators,d
+Labs/GCP_Labs/Cloud_Composer_Labs/Lab3/plugins/custom_operators/ml_operators.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/README.md,f
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab,d
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/.gitignore,f
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/README.md,f
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/assets,d
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/assets/branching_already_exists.png,f
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/assets/branching_download.png,f
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/assets/dag_structure.png,f
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/gcs_to_bigquery_iris.py,f
+Labs/GCP_Labs/Cloud_Composer_Labs/composer-beginner-lab/notes.md,f
+Labs/GCP_Labs/Cloud_Composer_Labs/requirements.txt,f
+Labs/GCP_Labs/Cloud_Runner_Labs,d
+Labs/GCP_Labs/Cloud_Runner_Labs/Begineer_Lab,d
+Labs/GCP_Labs/Cloud_Runner_Labs/Begineer_Lab/Dockerfile,f
+Labs/GCP_Labs/Cloud_Runner_Labs/Begineer_Lab/README.md,f
+Labs/GCP_Labs/Cloud_Runner_Labs/Begineer_Lab/app.py,f
+Labs/GCP_Labs/Cloud_Runner_Labs/Intermediate_Lab,d
+Labs/GCP_Labs/Cloud_Runner_Labs/Intermediate_Lab/REAME.md,f
+Labs/GCP_Labs/Cloud_Runner_Labs/Intermediate_Lab/cloud-run-intermediate-app,d
+Labs/GCP_Labs/Cloud_Runner_Labs/Intermediate_Lab/cloud-run-intermediate-app/Dockerfile,f
+Labs/GCP_Labs/Cloud_Runner_Labs/Intermediate_Lab/cloud-run-intermediate-app/app.py,f
+Labs/GCP_Labs/Cloud_Runner_Labs/Intermediate_Lab/cloud-run-intermediate-app/requirements.txt,f
+Labs/GCP_Labs/Cloud_Runner_Labs/REAME.md,f
+Labs/GCP_Labs/Compute_Engine_Labs,d
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo,d
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/AB_NYC_2019.csv,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/README.md,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/airbnb_random_forest_regressor.py,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets,d
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/attach-disk-cpu-optimised-vm.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/attach-disk.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/cpu-optimised-machine-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/cpu-optimised-machine-metrics.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/detach-disk.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/disk-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/standard-machine-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/assets/standard-machine-metrics.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/attach_disk.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/config.yaml,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/connect_to_vm.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/create_disk.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/create_vm.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/install_dependencies.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Class_Demo/requirements.txt,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1,d
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/AB_NYC_2019.csv,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/README.md,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/airbnb_random_forest_regressor.py,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets,d
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/attach-disk-cpu-optimised-vm.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/attach-disk.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/cpu-optimised-machine-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/cpu-optimised-machine-metrics.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/detach-disk.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/disk-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/standard-machine-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/assets/standard-machine-metrics.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/attach_disk.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/config.yaml,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/connect_to_vm.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/create_disk.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/create_vm.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/install_dependencies.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab1/requirements.txt,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2,d
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/IMDb_Reviews.csv,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/README.MD,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets,d
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-1-create-vm.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-2-create-snapshot.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-2-create-vm-from-snapshot.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-2-delete-vm.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-3-create-custom-image.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-4-create-vpc.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-5-create-instance-template.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-5-create-mig.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-7-locust-load-test.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-7-test-load-balancer.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/assets/step-8-auto-scaling.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/attach_disk.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/connect_to_vm.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/connect_to_vm_copy.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_firewall.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_group.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_image.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_instance_template.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_lb.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_restore_machine.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_snapshot.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_vm.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/create_vpc.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/imdb_sentiment_analysis_service.py,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/install_dependencies.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/load_test.py,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/requirements.txt,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/setup.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/startup-script.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab2/stop_vm.sh,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3,d
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/README.MD,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/assets,d
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/assets/MIG-update-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/assets/canary-deployment-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/assets/create-spot-instance.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/assets/max-surge-configuration.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/assets/test-results.png,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/imdb_sentiment_analysis_service_v2.py,f
+Labs/GCP_Labs/Compute_Engine_Labs/Lab3/test_canary.py,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs,d
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab1,d
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab1/BigQuery,d
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab1/BigQuery/README.md,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab1/Buckets,d
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab1/Buckets/README.md,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab1/README.md,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab2,d
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab2/README.md,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab2/dataset,d
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab2/dataset/Iris.csv,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab2/dataset/README.md,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab3,d
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab3/Bikeshare_Trip_Dataset.csv,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/Lab3/README.md,f
+Labs/GCP_Labs/Data_Storage_Warehouse_Labs/README.md,f
+Labs/GCP_Labs/Kubernetes,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 1 - Introduction to KServer and K8s,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 1 - Introduction to KServer and K8s/README.md,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 1 - Introduction to KServer and K8s/assets,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 1 - Introduction to KServer and K8s/assets/kserve_2.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 2 - Installing KServe on K8s cluster,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 2 - Installing KServe on K8s cluster/README.md,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 2 - Installing KServe on K8s cluster/assets,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 2 - Installing KServe on K8s cluster/assets/cert-manager.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 2 - Installing KServe on K8s cluster/assets/istio_cover.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 2 - Installing KServe on K8s cluster/assets/kserver_main.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 2 - Installing KServe on K8s cluster/ingress-istio.yaml,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 3 - Deployment of first model,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 3 - Deployment of first model/README.md,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 3 - Deployment of first model/assets,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 3 - Deployment of first model/assets/model_deployment.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 3 - Deployment of first model/iris-inference-svc.yaml,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 4 - KServer HPA and Metrics,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/Lab 4 - KServer HPA and Metrics/README.md,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/README.md,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/assets,d
+Labs/GCP_Labs/Kubernetes/KServe_Labs/assets/kserve_3.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/assets/kserve_4.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/assets/kserver_main.png,f
+Labs/GCP_Labs/Kubernetes/KServe_Labs/ingress-istio.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs,d
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab1-Kubeflow_Setup,d
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab1-Kubeflow_Setup/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab1-Kubeflow_Setup/iris_pipeline.py,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab1-Kubeflow_Setup/model_pipeline.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab2-Kubeflow_Katlib,d
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab2-Kubeflow_Katlib/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab2-Kubeflow_Katlib/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab2-Kubeflow_Katlib/katib-experiment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab2-Kubeflow_Katlib/mnist.py,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab3-Advanced_Lab,d
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab3-Advanced_Lab/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab3-Advanced_Lab/credit_risk_dataset.csv,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab3-Advanced_Lab/model.py,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/Lab3-Advanced_Lab/model_pipeline.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubeflow_Labs/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 1-Creating GKE Cluster,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 1-Creating GKE Cluster/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 1-Creating GKE Cluster/create_cluster.sh,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/ .dockerignore,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/kubernetes/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/kubernetes/deployment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/kubernetes/namespace.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/kubernetes/service.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/main.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 2-Deploying App on GKE/requirements.txt,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/ .dockerignore,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/kubernetes/deployment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/kubernetes/hpa.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/kubernetes/namespace.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/kubernetes/service.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/load_test.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/main.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 3-Application Scaling/requirements.txt,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/ .dockerignore,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/deployment-blue.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/deployment-green.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/deployment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/hpa.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/namespace.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/service-blue.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/service-green.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/kubernetes/service.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/load_test.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/main.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 4-Deployment Strategies/requirements.txt,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/README.md,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/ .dockerignore,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/kubernetes/deployment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/kubernetes/namespace.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/kubernetes/service.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/main.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/backend/requirements.txt,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/frontend,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/frontend/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/frontend/index.html,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/frontend/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/frontend/kubernetes/deployment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab 5-Configuring Networking/frontend/kubernetes/service.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/apply_manifest.sh,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend/ .dockerignore,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend/kubernetes/backend-deployment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend/kubernetes/backend-service.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend/main.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/backend/requirements.txt,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/connect_to_k8.sh,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/create_cluster.sh,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend/Dockerfile,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend/favicon.ico,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend/index.html,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend/kubernetes/frontend-deployment.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend/kubernetes/frontend-service.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/frontend/nginx.conf,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/hpa,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/hpa/backend-hpa.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/hpa/frontend-hpa.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/kubernetes,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/kubernetes/namespace.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/load_test.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/main.py,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/network-policy,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/network-policy/backend-access-policy.yaml,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/requirements.txt,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/Lab_Class_Demo/rollout.sh,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets,d
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/Kubernetes_HPA_Guide.png,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/Kuberneteshpa_works.png,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/application_scaling.svg,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/bg-1.webp,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/bg-2.webp,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/bg-3.webp,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/bg-4.webp,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/canary.png,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/cluster-network.svg,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/rollback.png,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/rolling.svg,f
+Labs/GCP_Labs/Kubernetes/Kubernetes_Labs/assets/service-discovery.png,f
+Labs/GCP_Labs/Kubernetes/README.md,f
+Labs/GCP_Labs/Kubernetes/assets,d
+Labs/GCP_Labs/Kubernetes/assets/containers-vs-virtual-machine-architectures.png,f
+Labs/GCP_Labs/Kubernetes/assets/node.png,f
+Labs/GCP_Labs/Kubernetes/assets/pods.png,f
+Labs/GCP_Labs/README.md,f
+Labs/GCP_Labs/Vertex_AI,d
+Labs/GCP_Labs/Vertex_AI/Lab-2,d
+Labs/GCP_Labs/Vertex_AI/Lab-2/README.md,f
+Labs/GCP_Labs/Vertex_AI/Lab_1,d
+Labs/GCP_Labs/Vertex_AI/Lab_1/README.md,f
+Labs/GCP_Labs/Vertex_AI/Lab_2,d
+Labs/GCP_Labs/Vertex_AI/Lab_2/AutoML,d
+Labs/GCP_Labs/Vertex_AI/Lab_2/AutoML/MBA_data.csv,f
+Labs/GCP_Labs/Vertex_AI/Lab_2/AutoML/MBA_data.json,f
+Labs/GCP_Labs/Vertex_AI/Lab_2/Pre-built_container_and_custom_model,d
+Labs/GCP_Labs/Vertex_AI/Lab_2/Pre-built_container_and_custom_model/setup.py,f
+Labs/GCP_Labs/Vertex_AI/Lab_2/Pre-built_container_and_custom_model/stroke_data.csv,f
+Labs/GCP_Labs/Vertex_AI/Lab_2/Pre-built_container_and_custom_model/trainer,d
+Labs/GCP_Labs/Vertex_AI/Lab_2/Pre-built_container_and_custom_model/trainer/__init__.py,f
+Labs/GCP_Labs/Vertex_AI/Lab_2/Pre-built_container_and_custom_model/trainer/task.py,f
+Labs/GCP_Labs/Vertex_AI/Lab_2/README.md,f
+Labs/GCP_Labs/Vertex_AI/Lab_3,d
+Labs/GCP_Labs/Vertex_AI/Lab_3/Dockerfile,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images,d
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/JupyterLab.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/deployed model details.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/deployment.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/endpoint prediction.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/flow.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/model registry.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/monitoring 1.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/monitoring 2.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/monitoring 3.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/monitoring 4.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/training.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/Images/workbench.png,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/model_serving.ipynb,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/readme.md,f
+Labs/GCP_Labs/Vertex_AI/Lab_3/train.py,f
+Labs/GCP_Labs/assets,d
+Labs/GCP_Labs/assets/gcp_cloud_run.png,f
+Labs/Github_Labs,d
+Labs/Github_Labs/Lab1,d
+Labs/Github_Labs/Lab1/README.md,f
+Labs/Github_Labs/Lab1/data,d
+Labs/Github_Labs/Lab1/data/__init__.py,f
+Labs/Github_Labs/Lab1/requirements.txt,f
+Labs/Github_Labs/Lab1/src,d
+Labs/Github_Labs/Lab1/src/__init__.py,f
+Labs/Github_Labs/Lab1/src/calculator.py,f
+Labs/Github_Labs/Lab1/test,d
+Labs/Github_Labs/Lab1/test/__init__.py,f
+Labs/Github_Labs/Lab1/test/test_pytest.py,f
+Labs/Github_Labs/Lab1/test/test_unittest.py,f
+Labs/Github_Labs/Lab1/workflows,d
+Labs/Github_Labs/Lab1/workflows/github_lab1_pytest_action.yml,f
+Labs/Github_Labs/Lab1/workflows/github_lab2_unittest_action.yml,f
+Labs/Github_Labs/Lab2,d
+Labs/Github_Labs/Lab2/README.md,f
+Labs/Github_Labs/Lab2/requirements.txt,f
+Labs/Github_Labs/Lab2/src,d
+Labs/Github_Labs/Lab2/src/__init__.py,f
+Labs/Github_Labs/Lab2/src/evaluate_model.py,f
+Labs/Github_Labs/Lab2/src/test.ipynb,f
+Labs/Github_Labs/Lab2/src/train_model.py,f
+Labs/Github_Labs/Lab2/test,d
+Labs/Github_Labs/Lab2/test/__init__.py,f
+Labs/Github_Labs/Lab2/workflows,d
+Labs/Github_Labs/Lab2/workflows/model_calibration.yml,f
+Labs/Github_Labs/Lab2/workflows/model_calibration_on_push.yml,f
+Labs/Github_Labs/Lab3,d
+Labs/Github_Labs/Lab3/README.md,f
+Labs/Github_Labs/Lab3/requirements.txt,f
+Labs/Github_Labs/Lab3/train_and_save_model.py,f
+Labs/Github_Labs/Lab3/workflows,d
+Labs/Github_Labs/Lab3/workflows/run.yaml,f
+Labs/Github_Labs/Lab4,d
+Labs/Github_Labs/Lab4/.gitignore,f
+Labs/Github_Labs/Lab4/Dockerfile,f
+Labs/Github_Labs/Lab4/LICENSE,f
+Labs/Github_Labs/Lab4/Mock.md,f
+Labs/Github_Labs/Lab4/README.md,f
+Labs/Github_Labs/Lab4/requirements.txt,f
+Labs/Github_Labs/Lab4/src,d
+Labs/Github_Labs/Lab4/src/__init__.py,f
+Labs/Github_Labs/Lab4/src/train_and_save_model.py,f
+Labs/Github_Labs/Lab4/test,d
+Labs/Github_Labs/Lab4/test/__init__.py,f
+Labs/Github_Labs/Lab4/test/test_pytest.py,f
+Labs/Github_Labs/README.md,f
+Labs/MLMD_Labs,d
+Labs/MLMD_Labs/Lab1,d
+Labs/MLMD_Labs/Lab1/C2_W3_Lab_1_MLMetadata.ipynb,f
+Labs/MLMD_Labs/Lab1/data,d
+Labs/MLMD_Labs/Lab1/data/eval,d
+Labs/MLMD_Labs/Lab1/data/eval/data.csv,f
+Labs/MLMD_Labs/Lab1/data/serving,d
+Labs/MLMD_Labs/Lab1/data/serving/data.csv,f
+Labs/MLMD_Labs/Lab1/data/train,d
+Labs/MLMD_Labs/Lab1/data/train/data.csv,f
+Labs/MLMD_Labs/Lab1/img,d
+Labs/MLMD_Labs/Lab1/img/mlmd_overview.png,f
+Labs/MLMD_Labs/Lab1/schema.pbtxt,f
+Labs/MLMD_Labs/Lab2,d
+Labs/MLMD_Labs/Lab2/C2_W3_Lab_2_IterativeSchema.ipynb,f
+Labs/MLMD_Labs/README.md,f
+Labs/MLMD_Labs/assets,d
+Labs/MLMD_Labs/assets/mlmd_flow.png,f
+Labs/MLMD_Labs/assets/mlmd_overview.png,f
+Labs/Model_Development,d
+Labs/Model_Development/Distributed_Training,d
+Labs/Model_Development/Distributed_Training/Lab1,d
+Labs/Model_Development/Distributed_Training/Lab1/C3W3_Colab_Lab1_Distributed_Training.ipynb,f
+Labs/Model_Development/Distributed_Training/Lab1/main.py,f
+Labs/Model_Development/Distributed_Training/Lab1/mnist.py,f
+Labs/Model_Development/Distributed_Training/Lab2,d
+Labs/Model_Development/Distributed_Training/Lab2/Ray.ipynb,f
+Labs/Model_Development/Feature_Selection,d
+Labs/Model_Development/Feature_Selection/Feature_Selection.ipynb,f
+Labs/Model_Development/Feature_Selection/data,d
+Labs/Model_Development/Feature_Selection/data/breast_cancer_data.csv,f
+Labs/Model_Development/Fine Tuning,d
+Labs/Model_Development/Fine Tuning/Assignment.ipynb,f
+Labs/Model_Development/Fine Tuning/Fine Tuning with Few Shot Learning.ipynb,f
+Labs/Model_Development/Fine Tuning/Fine Tuning with LoRA and Q-LoRA.ipynb,f
+Labs/Model_Development/Fine Tuning/Fine Tuning with Zero Shot Learning.ipynb,f
+Labs/Model_Development/Fine Tuning/static,d
+Labs/Model_Development/Fine Tuning/static/image1.gif,f
+Labs/Model_Development/Fine Tuning/static/image2.gif,f
+Labs/Model_Development/Fine Tuning/static/image3.gif,f
+Labs/Model_Development/Fine Tuning/static/image4.jpg,f
+Labs/Model_Development/Fine Tuning/static/image5.avif,f
+Labs/Model_Development/Fine Tuning/tests,d
+Labs/Model_Development/Fine Tuning/tests/test_methods.py,f
+Labs/Model_Development/Hyper_Parameters_Tuning,d
+Labs/Model_Development/Hyper_Parameters_Tuning/Keras_Tuner.ipynb,f
+Labs/Model_Development/Knowledge_Distiltion,d
+Labs/Model_Development/Knowledge_Distiltion/Knowledge_Distillation.ipynb,f
+Labs/Model_Development/Knowledge_Distiltion/model.png,f
+Labs/Model_Development/Quantization_and_Pruning,d
+Labs/Model_Development/Quantization_and_Pruning/Quantization_and_Pruning.ipynb,f
+Labs/Model_Development/Ray,d
+Labs/Model_Development/Ray/Ray.ipynb,f
+Labs/Tensorflow_Labs,d
+Labs/Tensorflow_Labs/TFDV_Labs,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/.virtual_documents,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/.virtual_documents/TFDV_Lab1.ipynb,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/TFDV_Lab1.ipynb,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/data,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/data/adult.data,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/img,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/img/tfdv.png,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/slice_sample.csv,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab1/util.py,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab2,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab2/Excercise_2.ipynb,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3/C2W1_Assignment.ipynb,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3/data,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3/data/IDs_mapping.csv,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3/data/diabetic_data.csv,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3/output,d
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3/output/schema.pbtxt,f
+Labs/Tensorflow_Labs/TFDV_Labs/TFDV_Lab3/slice_sample.csv,f
+Labs/Tensorflow_Labs/TFDV_Labs/dockerfile,f
+Labs/Tensorflow_Labs/TFDV_TFX_Installation,d
+Labs/Tensorflow_Labs/TFDV_TFX_Installation/Miniforge3-MacOSX-arm64.sh,f
+Labs/Tensorflow_Labs/TFDV_TFX_Installation/README.md,f
+Labs/Tensorflow_Labs/TFT_Labs,d
+Labs/Tensorflow_Labs/TFT_Labs/C2_W4_Lab_1_WeatherData.ipynb,f
+Labs/Tensorflow_Labs/TFT_Labs/C2_W4_Lab_2_Signals.ipynb,f
+Labs/Tensorflow_Labs/TFT_Labs/data,d
+Labs/Tensorflow_Labs/TFT_Labs/data/WISDM_ar_v1.1,d
+Labs/Tensorflow_Labs/TFT_Labs/data/WISDM_ar_v1.1/WISDM_ar_v1.1_raw.txt,f
+Labs/Tensorflow_Labs/TFT_Labs/data/jena_climate_2009_2016.csv,f
+Labs/Tensorflow_Labs/TFX_Labs,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/C2_W2_Lab_2_Feature_Engineering_Pipeline.ipynb,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/census_constants.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/census_transform.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/data,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/data/breast_cancer_data.csv,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/data/census_data,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/data/census_data/adult.data,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab1/feature_eng_pipeline.png,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2/C2W2_Assignment.ipynb,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2/add_metadata.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2/data,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2/data/metro_traffic_volume.csv,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2/testing_values.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2/traffic_constants.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab2/traffic_transform.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/C2W3_Assignment.ipynb,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/add_metadata.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/cover_constants.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/cover_transform.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/data,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/data/serving,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/data/serving/serving_dataset.csv,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/data/training,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/data/training/dataset.csv,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/data/training/fselect,d
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/data/training/fselect/dataset.csv,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/testing_values.py,f
+Labs/Tensorflow_Labs/TFX_Labs/TFX_Lab3/util.py,f
+Labs/Tensorflow_Labs/TensorBoard,d
+Labs/Tensorflow_Labs/TensorBoard/Lab1.ipynb,f
+Labs/Tensorflow_Labs/TensorBoard/Lab2.ipynb,f
+Labs/Tensorflow_Labs/TensorBoard/Lab4.ipynb,f
+Labs/Tensorflow_Labs/TensorBoard/lAB3.ipynb,f
+Labs/Terraform_Labs,d
+Labs/Terraform_Labs/AWS,d
+Labs/Terraform_Labs/AWS/Lab1_Beginner,d
+Labs/Terraform_Labs/AWS/Lab1_Beginner/README.md,f
+Labs/Terraform_Labs/AWS/Lab1_Beginner/main.tf,f
+Labs/Terraform_Labs/GCP,d
+Labs/Terraform_Labs/GCP/Lab1_Beginner,d
+Labs/Terraform_Labs/GCP/Lab1_Beginner/README.md,f
+Labs/Terraform_Labs/GCP/Lab1_Beginner/main.tf,f
+Labs/Terraform_Labs/README.md,f
+Labs/Terraform_Labs/image-1.png,f
+Labs/Terraform_Labs/image.png,f
+MLOPs_Syllabus_IE7305.pdf,f
+README.md,f
+Reading Materials,d
+Reading Materials/Session 1 - Introduction,d
+Reading Materials/Session 1 - Introduction/Data_Concept_Drift.pptx,f
+Reading Materials/Session 1 - Introduction/GCP_MLops.max-1800x1800.jpg,f
+Reading Materials/Session 1 - Introduction/MLOps aims to unify ML system development _ Google Cloud Blog.pdf,f
+Reading Materials/Session 1 - Introduction/NIPS-2015-hidden-technical-debt-in-machine-learning-systems-Paper.pdf,f
+Reading Materials/Session 1 - Introduction/README.md,f
+Reading Materials/Session 1 - Introduction/Session_1.pdf,f
+Reading Materials/Session 1 - Introduction/key_requirments_of_MLOPS_fundations.pdf,f
+Reading Materials/Session 10 - Model Development,d
+Reading Materials/Session 10 - Model Development/Session_10.pdf,f
+Reading Materials/Session 10 - Model Development/Session_10_LLM.pdf,f
+Reading Materials/Session 11 - High Performance Training,d
+Reading Materials/Session 11 - High Performance Training/Session_11.pdf,f
+Reading Materials/Session 12 - Model Analysis,d
+Reading Materials/Session 12 - Model Analysis/Session_12.pdf,f
+Reading Materials/Session 12 - Model Analysis/Session_12_Interpretability.pdf,f
+Reading Materials/Session 13 - Model Deployment,d
+Reading Materials/Session 13 - Model Deployment/C4_W1.pdf,f
+Reading Materials/Session 13 - Model Deployment/C4_W2.pdf,f
+Reading Materials/Session 14 - Model Monitoring,d
+Reading Materials/Session 14 - Model Monitoring/Session 14.pdf,f
+Reading Materials/Session 2 - Scoping,d
+Reading Materials/Session 2 - Scoping/1706.06969.pdf,f
+Reading Materials/Session 2 - Scoping/Challenges_in_deploying_ML_models.pdf,f
+Reading Materials/Session 2 - Scoping/Fairness_in_ML.pdf,f
+Reading Materials/Session 2 - Scoping/People_AI_Guidebook_Errors_Graceful_Failure.pdf,f
+Reading Materials/Session 2 - Scoping/README.md,f
+Reading Materials/Session 2 - Scoping/Rules of Machine Learning_Google for Developers.pdf,f
+Reading Materials/Session 2 - Scoping/Session_2.pdf,f
+Reading Materials/Session 2 - Scoping/errors-failure.pdf,f
+Reading Materials/Session 2 - Scoping/user-needs.pdf,f
+Reading Materials/Session 3 - Data,d
+Reading Materials/Session 3 - Data/Bias_in_ML.pdf,f
+Reading Materials/Session 3 - Data/README.md,f
+Reading Materials/Session 3 - Data/Session_3.pdf,f
+Reading Materials/Session 3 - Data/Technology_readiness.pdf,f
+Reading Materials/Session 3 - Data/data-collection.pdf,f
+Reading Materials/Session 4 - Data Collection,d
+Reading Materials/Session 4 - Data Collection/People + AI Guidebook - Data Collection + Evaluation.pdf,f
+Reading Materials/Session 4 - Data Collection/README.md,f
+Reading Materials/Session 4 - Data Collection/Session_4.pdf,f
+Reading Materials/Session 4 - Data Collection/Software_2.0.docx,f
+Reading Materials/Session 4 - Data Collection/Technology_readiness.pdf,f
+Reading Materials/Session 4 - Data Collection/Towards Accountability for Machine Learning Datasets.pdf,f
+Reading Materials/Session 4 - Data Collection/Weak supervision_ a complete primer _ Snorkel AI.pdf,f
+Reading Materials/Session 4 - Data Collection/data-collection.pdf,f
+Reading Materials/Session 4 - Data Collection/sig-mlops_roadmap_2022_MLOpsRoadmap2022.md at main · cdfoundation_sig-mlops.pdf,f
+Reading Materials/Session 5 - Data Labeling,d
+Reading Materials/Session 5 - Data Labeling/README.md,f
+Reading Materials/Session 5 - Data Labeling/Session 5 - Advanced Data Labeling.pdf,f
+Reading Materials/Session 5 - Data Labeling/Session_5.pdf,f
+"Reading Materials/Session 6 - Data, Feature Engineering",d
+"Reading Materials/Session 6 - Data, Feature Engineering/Session_6.pdf",f
+Reading Materials/Session 7 - Data Journey,d
+Reading Materials/Session 7 - Data Journey/Session_7.pdf,f
+Reading Materials/Session 8 - Model Management,d
+Reading Materials/Session 8 - Model Management/Session_8.pdf,f
+Reading Materials/Session 9 - Model Resource Management,d
+Reading Materials/Session 9 - Model Resource Management/Session_9.pdf,f
+SECURITY.md,f
+requirements.txt,f

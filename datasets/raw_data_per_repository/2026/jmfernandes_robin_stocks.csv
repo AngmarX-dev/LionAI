@@ -1,0 +1,116 @@
+.github,d
+.github/workflows,d
+.github/workflows/pythonapp.yml,f
+.gitignore,f
+.readthedocs.yml,f
+.test.env,f
+LICENSE.txt,f
+MANIFEST.in,f
+README.rst,f
+Robinhood.rst,f
+contributing.md,f
+docs,d
+docs/Makefile,f
+docs/make.bat,f
+docs/source,d
+docs/source/_static,d
+docs/source/_static/favicon.ico,f
+docs/source/_static/pics,d
+docs/source/_static/pics/gemini,d
+docs/source/_static/pics/gemini/create.png,f
+docs/source/_static/pics/gemini/final.png,f
+docs/source/_static/pics/gemini/market.png,f
+docs/source/_static/pics/gemini/primary.png,f
+docs/source/_static/pics/gemini/settings.png,f
+docs/source/_static/pics/robin.jpg,f
+docs/source/_static/pics/robinyell.jpg,f
+docs/source/_static/pics/tda,d
+docs/source/_static/pics/tda/apps.png,f
+docs/source/_static/pics/tda/auth.png,f
+docs/source/_static/pics/tda/response.png,f
+docs/source/_static/pics/tda/url.png,f
+docs/source/_static/pics/title.PNG,f
+docs/source/_static/pics/two.jpg,f
+docs/source/_static/pics/veyron.jpg,f
+docs/source/_static/pics/wolf.jpg,f
+docs/source/_static/pics/yacht.jpg,f
+docs/source/_static/style.css,f
+docs/source/_templates,d
+docs/source/_templates/blurb.html,f
+docs/source/_templates/button.html,f
+docs/source/_templates/kofi.html,f
+docs/source/_templates/links.html,f
+docs/source/advanced.rst,f
+docs/source/conf.py,f
+docs/source/example.rst,f
+docs/source/gemini.rst,f
+docs/source/index.rst,f
+docs/source/install.rst,f
+docs/source/intro.rst,f
+docs/source/quickstart.rst,f
+docs/source/robinhood.rst,f
+docs/source/tda.rst,f
+examples,d
+examples/gemini examples,d
+examples/gemini examples/basic_private_api_usage.py,f
+examples/gemini examples/basic_public_api_usage.py,f
+examples/robinhood examples,d
+examples/robinhood examples/auto_retry_order.py,f
+examples/robinhood examples/check_performance.py,f
+examples/robinhood examples/close_option_position.py,f
+examples/robinhood examples/deposit_funds_to_robinhood_account.py,f
+examples/robinhood examples/get_accurate_gains.py,f
+examples/robinhood examples/get_data_from_tags.py,f
+examples/robinhood examples/get_option_historicals.py,f
+examples/robinhood examples/place_vertical_spread.py,f
+examples/robinhood examples/two_factor_log_in.py,f
+examples/robinhood examples/withdrawl_funds_to_bank_account.py,f
+examples/robinhood examples/write_options_to_file.py,f
+examples/tda examples,d
+examples/tda examples/basic_authentication.py,f
+examples/tda examples/place_order_and_cancel.py,f
+gemini.rst,f
+pytest.ini,f
+requirements.txt,f
+robin_stocks,d
+robin_stocks/__init__.py,f
+robin_stocks/gemini,d
+robin_stocks/gemini/__init__.py,f
+robin_stocks/gemini/account.py,f
+robin_stocks/gemini/authentication.py,f
+robin_stocks/gemini/crypto.py,f
+robin_stocks/gemini/globals.py,f
+robin_stocks/gemini/helper.py,f
+robin_stocks/gemini/orders.py,f
+robin_stocks/gemini/urls.py,f
+robin_stocks/robinhood,d
+robin_stocks/robinhood/__init__.py,f
+robin_stocks/robinhood/account.py,f
+robin_stocks/robinhood/authentication.py,f
+robin_stocks/robinhood/crypto.py,f
+robin_stocks/robinhood/export.py,f
+robin_stocks/robinhood/globals.py,f
+robin_stocks/robinhood/helper.py,f
+robin_stocks/robinhood/markets.py,f
+robin_stocks/robinhood/options.py,f
+robin_stocks/robinhood/orders.py,f
+robin_stocks/robinhood/profiles.py,f
+robin_stocks/robinhood/stocks.py,f
+robin_stocks/robinhood/urls.py,f
+robin_stocks/tda,d
+robin_stocks/tda/__init__.py,f
+robin_stocks/tda/accounts.py,f
+robin_stocks/tda/authentication.py,f
+robin_stocks/tda/globals.py,f
+robin_stocks/tda/helper.py,f
+robin_stocks/tda/markets.py,f
+robin_stocks/tda/orders.py,f
+robin_stocks/tda/stocks.py,f
+robin_stocks/tda/urls.py,f
+setup.py,f
+tda.rst,f
+tests,d
+tests/__init__.py,f
+tests/test_gemini.py,f
+tests/test_robinhood.py,f
+tests/test_tda.py,f

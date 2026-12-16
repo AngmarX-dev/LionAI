@@ -1,0 +1,242 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/ci.yml,f
+.github/workflows/docs.yml,f
+.github/workflows/release.yml,f
+.github/workflows/test-release.yaml,f
+.gitignore,f
+CONTRIBUTING.md,f
+LICENSE,f
+README.md,f
+docs,d
+docs/about.md,f
+docs/api,d
+docs/api/architecture.md,f
+docs/api/bar_chart,d
+docs/api/bar_chart/barchart.md,f
+docs/api/binary_tree_diagram,d
+docs/api/binary_tree_diagram/binarynodeobject.md,f
+docs/api/binary_tree_diagram/binarytreediagram.md,f
+docs/api/color_scheme.md,f
+docs/api/edges.md,f
+docs/api/extended_objects.md,f
+docs/api/file.md,f
+docs/api/legend,d
+docs/api/legend/legend.md,f
+docs/api/objects.md,f
+docs/api/page.md,f
+docs/api/parsed_diagrams.md,f
+docs/api/pie_chart,d
+docs/api/pie_chart/piechart.md,f
+docs/api/standard_colors.md,f
+docs/api/text_format.md,f
+docs/api/tree_diagram,d
+docs/api/tree_diagram/nodeobject.md,f
+docs/api/tree_diagram/treediagram.md,f
+docs/diagram_types,d
+docs/diagram_types/bar_charts.md,f
+docs/diagram_types/binary_tree_diagrams.md,f
+docs/diagram_types/legends.md,f
+docs/diagram_types/pie_charts.md,f
+docs/diagram_types/tree_diagrams.md,f
+docs/img,d
+docs/img/bar_chart,d
+docs/img/bar_chart/coffee_grinders_chart.png,f
+docs/img/binary_tree_diagram,d
+docs/img/binary_tree_diagram/coffee_grinders_binary_tree.png,f
+docs/img/edge_styles,d
+docs/img/edge_styles/connections_arrow.png,f
+docs/img/edge_styles/connections_default.png,f
+docs/img/edge_styles/connections_line.png,f
+docs/img/edge_styles/connections_link.png,f
+docs/img/edge_styles/connections_simple_arrow.png,f
+docs/img/edge_styles/coords_examples.png,f
+docs/img/edge_styles/coords_legend.png,f
+docs/img/edge_styles/effects_default.png,f
+docs/img/edge_styles/effects_flow_animation.png,f
+docs/img/edge_styles/effects_rounded.png,f
+docs/img/edge_styles/effects_shadow.png,f
+docs/img/edge_styles/effects_sketch.png,f
+docs/img/edge_styles/label_positions.png,f
+docs/img/edge_styles/line_end_ERmandOne.png,f
+docs/img/edge_styles/line_end_ERmany.png,f
+docs/img/edge_styles/line_end_ERone.png,f
+docs/img/edge_styles/line_end_ERoneToMany.png,f
+docs/img/edge_styles/line_end_ERzeroToMany.png,f
+docs/img/edge_styles/line_end_ERzeroToOne.png,f
+docs/img/edge_styles/line_end_async.png,f
+docs/img/edge_styles/line_end_async_filled.png,f
+docs/img/edge_styles/line_end_baseDash.png,f
+docs/img/edge_styles/line_end_block.png,f
+docs/img/edge_styles/line_end_blockThin.png,f
+docs/img/edge_styles/line_end_blockThin_filled.png,f
+docs/img/edge_styles/line_end_block_filled.png,f
+docs/img/edge_styles/line_end_circle.png,f
+docs/img/edge_styles/line_end_circlePlus.png,f
+docs/img/edge_styles/line_end_classic.png,f
+docs/img/edge_styles/line_end_classicThin.png,f
+docs/img/edge_styles/line_end_classicThin_filled.png,f
+docs/img/edge_styles/line_end_classic_filled.png,f
+docs/img/edge_styles/line_end_cross.png,f
+docs/img/edge_styles/line_end_dash.png,f
+docs/img/edge_styles/line_end_default.png,f
+docs/img/edge_styles/line_end_diamond.png,f
+docs/img/edge_styles/line_end_diamondThin.png,f
+docs/img/edge_styles/line_end_diamondThin_filled.png,f
+docs/img/edge_styles/line_end_diamond_filled.png,f
+docs/img/edge_styles/line_end_doubleBlock.png,f
+docs/img/edge_styles/line_end_doubleBlock_filled.png,f
+docs/img/edge_styles/line_end_halfCircle.png,f
+docs/img/edge_styles/line_end_open.png,f
+docs/img/edge_styles/line_end_openAsync.png,f
+docs/img/edge_styles/line_end_openThin.png,f
+docs/img/edge_styles/line_end_oval.png,f
+docs/img/edge_styles/line_end_oval_filled.png,f
+docs/img/edge_styles/line_jump_arc.png,f
+docs/img/edge_styles/line_jump_default.png,f
+docs/img/edge_styles/line_jump_gap.png,f
+docs/img/edge_styles/line_jump_line.png,f
+docs/img/edge_styles/line_jump_sharp.png,f
+docs/img/edge_styles/patterns_dashed_large.png,f
+docs/img/edge_styles/patterns_dashed_medium.png,f
+docs/img/edge_styles/patterns_dashed_small.png,f
+docs/img/edge_styles/patterns_default.png,f
+docs/img/edge_styles/patterns_dotted_large.png,f
+docs/img/edge_styles/patterns_dotted_medium.png,f
+docs/img/edge_styles/patterns_dotted_small.png,f
+docs/img/edge_styles/patterns_solid.png,f
+docs/img/edge_styles/waypoints_curved.png,f
+docs/img/edge_styles/waypoints_default.png,f
+docs/img/edge_styles/waypoints_entity_relation.png,f
+docs/img/edge_styles/waypoints_horizontal.png,f
+docs/img/edge_styles/waypoints_isometric.png,f
+docs/img/edge_styles/waypoints_isometric_vertical.png,f
+docs/img/edge_styles/waypoints_orthogonal.png,f
+docs/img/edge_styles/waypoints_straight.png,f
+docs/img/edge_styles/waypoints_vertical.png,f
+docs/img/legend,d
+docs/img/legend/legend.png,f
+docs/img/logo.png,f
+docs/img/object_styles,d
+docs/img/object_styles/list.png,f
+docs/img/object_styles/object_default.png,f
+docs/img/object_styles/object_default_fred.png,f
+docs/img/object_styles/stylestr_edit_style.png,f
+docs/img/object_styles/stylestr_styled_object.png,f
+docs/img/pie_chart,d
+docs/img/pie_chart/coffee_orders_chart.png,f
+docs/img/tree_diagram,d
+docs/img/tree_diagram/coffee_grinders_tree.png,f
+docs/index.md,f
+docs/usage,d
+docs/usage/basic_usage.md,f
+docs/usage/color_management.md,f
+docs/usage/edges.md,f
+docs/usage/extended_objects.md,f
+docs/usage/load_diagrams.md,f
+docs/usage/objects.md,f
+docs/usage/parent_child_objects.md,f
+docs/usage/shape_libs.md,f
+docs/usage/text_format.md,f
+etc,d
+etc/development scripts,d
+etc/development scripts/build_a_flowchart.py,f
+etc/development scripts/create_and_delete_pages.py,f
+etc/development scripts/create_azure_diagram.py,f
+etc/development scripts/generate_bar_chart.py,f
+etc/development scripts/generate_binary_tree_diagram.py,f
+etc/development scripts/generate_binary_tree_from_dict.py,f
+etc/development scripts/generate_legend.py,f
+etc/development scripts/generate_pie_chart.py,f
+etc/development scripts/generate_tree_diagram.py,f
+etc/development scripts/generate_tree_from_dict.py,f
+etc/development scripts/import_export.py,f
+etc/development scripts/load_from_drawio.py,f
+etc/development scripts/test_container_creation.py,f
+etc/development scripts/test_create_list.py,f
+etc/development scripts/test_debug_logging.py,f
+etc/development scripts/test_edge_creation.py,f
+etc/development scripts/test_flowchart_creation.py,f
+etc/development scripts/test_mxlibrary_import.py,f
+etc/development scripts/test_object_creation.py,f
+etc/development scripts/test_object_with_color_scheme.py,f
+etc/development scripts/test_object_with_standard_color.py,f
+etc/development scripts/test_objects_from_base.py,f
+etc/development scripts/test_style_from_string.py,f
+etc/development scripts/test_text_formatting.py,f
+etc/reference drawio charts,d
+etc/reference drawio charts/All Arrow Styles.drawio,f
+etc/reference drawio charts/All General Shapes.drawio,f
+etc/reference drawio charts/Edge labels.drawio,f
+etc/reference drawio charts/Flowchart Library.drawio,f
+etc/reference drawio charts/Infographic Shapes.drawio,f
+etc/reference drawio charts/Pourover Flowchart.drawio,f
+etc/reference drawio charts/Text Object.drawio,f
+etc/reference drawio charts/azure_diagram_test.drawio,f
+etc/reference drawio charts/object.drawio,f
+mkdocs.yml,f
+pyproject.toml,f
+src,d
+src/drawpyo,d
+src/drawpyo/__init__.py,f
+src/drawpyo/diagram,d
+src/drawpyo/diagram/__init__.py,f
+src/drawpyo/diagram/base_diagram.py,f
+src/drawpyo/diagram/edges.py,f
+src/drawpyo/diagram/extended_objects.py,f
+src/drawpyo/diagram/objects.py,f
+src/drawpyo/diagram/text_format.py,f
+src/drawpyo/diagram_types,d
+src/drawpyo/diagram_types/__init__.py,f
+src/drawpyo/diagram_types/bar_chart.py,f
+src/drawpyo/diagram_types/binary_tree.py,f
+src/drawpyo/diagram_types/class_diagram.py,f
+src/drawpyo/diagram_types/legend.py,f
+src/drawpyo/diagram_types/pie_chart.py,f
+src/drawpyo/diagram_types/tree.py,f
+src/drawpyo/drawio_import,d
+src/drawpyo/drawio_import/__init__.py,f
+src/drawpyo/drawio_import/drawio_parser.py,f
+src/drawpyo/drawio_import/mxlibrary_parser.py,f
+src/drawpyo/drawio_import/raw.py,f
+src/drawpyo/file.py,f
+src/drawpyo/formatting_database,d
+src/drawpyo/formatting_database/edge_styles.toml,f
+src/drawpyo/formatting_database/line_styles.toml,f
+src/drawpyo/library_manager.py,f
+src/drawpyo/page.py,f
+src/drawpyo/shape_libraries,d
+src/drawpyo/shape_libraries/flowchart.toml,f
+src/drawpyo/shape_libraries/general.toml,f
+src/drawpyo/shape_libraries/infographics.toml,f
+src/drawpyo/utils,d
+src/drawpyo/utils/__init__.py,f
+src/drawpyo/utils/color_scheme.py,f
+src/drawpyo/utils/logger.py,f
+src/drawpyo/utils/page_sizes.py,f
+src/drawpyo/utils/standard_colors.py,f
+src/drawpyo/xml_base.py,f
+tests,d
+tests/conftest.py,f
+tests/diagram_tests,d
+tests/diagram_tests/bar_chart_test.py,f
+tests/diagram_tests/base_diagram_test.py,f
+tests/diagram_tests/binary_tree_diagram_test.py,f
+tests/diagram_tests/color_management_test.py,f
+tests/diagram_tests/edge_test.py,f
+tests/diagram_tests/legend_test.py,f
+tests/diagram_tests/object_test.py,f
+tests/diagram_tests/pie_chart_test.py,f
+tests/file_test.py,f
+tests/import_tests,d
+tests/import_tests/fixtures,d
+tests/import_tests/fixtures/sample_library.xml,f
+tests/import_tests/test_import_drawio.py,f
+tests/import_tests/test_import_export_object_userobject.py,f
+tests/import_tests/test_mxlibrary_import.py,f
+tests/output,d
+tests/output/.gitkeep,f
+tests/page_test.py,f
+tests/xml_base_test.py,f
+tox.ini,f

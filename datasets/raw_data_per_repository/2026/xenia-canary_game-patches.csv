@@ -1,0 +1,495 @@
+.gitattributes,f
+.github,d
+.github/Plugin-Docs.md,f
+.github/README.md,f
+.github/README,d
+.github/README/patch_location.png,f
+.github/workflows,d
+.github/workflows/ci.yml,f
+.gitignore,f
+data,d
+data/FFXIII-font,d
+data/FFXIII-font/DDS.7z,f
+data/FFXIII-font/DebugFontTextureDDS.bin,f
+data/FFXIII-font/README.md,f
+data/FFXIII-font/ddspackbytes.py,f
+data/FFXIII-font/test.dds,f
+eslint.config.js,f
+package.json,f
+patches,d
+patches/354807D1 - Painkiller Hell & Damnation (TU1).patch.toml,f
+patches/354807D1 - Painkiller Hell & Damnation.patch.toml,f
+patches/354807D5 - Deadfall Adventures (TU1).patch.toml,f
+patches/354807D5 - Deadfall Adventures.patch.toml,f
+patches/415407D7 - Catherine (USA).patch.toml,f
+patches/415407DE - Game of Thrones (USA).patch.toml,f
+patches/415607D2 - Quake 4.patch.toml,f
+patches/415607D3 - Gun.patch.toml,f
+patches/415607D6 - Quake 2.patch.toml,f
+patches/415607D7 - Quake 4 (Germany).patch.toml,f
+patches/415607DA - Marvel Ultimate Alliance (Special Edition).patch.toml,f
+patches/415607DA - Marvel Ultimate Alliance (TU2).patch.toml,f
+patches/415607DA - Marvel Ultimate Alliance.patch.toml,f
+patches/415607DD - Tony Hawk's Project 8.patch.toml,f
+patches/415607E1 - Call Of Duty 3 (TU3).patch.toml,f
+patches/415607E1 - Call Of Duty 3 MP (TU3).patch.toml,f
+patches/415607E1 - Call Of Duty 3 MP.patch.toml,f
+patches/415607E1 - Call Of Duty 3.patch.toml,f
+patches/415607E6 - Call of Duty 4 Modern Warfare (TU4).patch.toml,f
+patches/415607E6 - Call of Duty 4 Modern Warfare MP (TU4).patch.toml,f
+patches/415607EF - Singularity (TU2).patch.toml,f
+patches/415607EF - Singularity.patch.toml,f
+patches/415607F2 - Kung Fu Panda.patch.toml,f
+patches/415607F5 - Bee Movie Game.patch.toml,f
+patches/415607FF - 007 Quantum of Solace MP (TU2).patch.toml,f
+patches/415607FF - 007 Quantum of Solace MP.patch.toml,f
+patches/415607FF - 007 Quantum of Solace.patch.toml,f
+patches/41560816 - X-Men Origins Wolverine.patch.toml,f
+patches/41560817 - Call of Duty - Modern Warfare 2 (TU0).patch.toml,f
+patches/41560817 - Call of Duty - Modern Warfare 2 (TU9).patch.toml,f
+patches/41560817 - Call of Duty - Modern Warfare 2 MP (TU0).patch.toml,f
+patches/41560817 - Call of Duty - Modern Warfare 2 MP (TU9).patch.toml,f
+patches/41560817 - Modern Warfare 2 (TU6).patch.toml,f
+"patches/4156081C - Call of Duty - World at War (Sep 27, 2008 Prototype) (MP).patch.toml",f
+"patches/4156081C - Call of Duty - World at War (Sep 27, 2008 Prototype) (SP).patch.toml",f
+patches/4156082F - Marvel Ultimate Alliance 2.patch.toml,f
+patches/41560845 - Blur (TU2).patch.toml,f
+patches/41560845 - Blur.patch.toml,f
+patches/4156084C - Transformers War for Cybertron (TU1).patch.toml,f
+patches/4156084C - Transformers War for Cybertron.patch.toml,f
+patches/4156088B - Apache Air Assault (TU1).patch.toml,f
+patches/4156088B - Apache Air Assault.patch.toml,f
+patches/4156089C - Transformers Fall of Cybertron (TU1).patch.toml,f
+patches/4156089C - Transformers Fall of Cybertron (TU2).patch.toml,f
+patches/4156089C - Transformers Fall of Cybertron.patch.toml,f
+patches/415608A4 - Transformers Dark of the Moon (TU1).patch.toml,f
+patches/415608A4 - Transformers Dark of the Moon.patch.toml,f
+patches/415608AF - GoldenEye 007 Reloaded.patch.toml,f
+patches/415608C5 - Family Guy Back to the Multiverse.patch.toml,f
+patches/415608EC - Deadpool.patch.toml,f
+patches/41560904 - Transformers-Rise of The Dark Spark.patch.toml,f
+patches/424107DC - Dragon Ball Z Burst Limit (EU).patch.toml,f
+patches/424107DC - Dragon Ball Z Burst Limit (US).patch.toml,f
+patches/425307D1 - The Elder Scrolls IV Oblivion (GOTY).patch.toml,f
+patches/425307D3 - Rogue Warrior (TU1).patch.toml,f
+patches/425307D3 - Rogue Warrior.patch.toml,f
+patches/425307D7 - Hunted The Demon's Forge (TU1).patch.toml,f
+patches/425307D7 - Hunted The Demon's Forge.patch.toml,f
+patches/425307DB - Wet.patch.toml,f
+patches/425307E3 - Dishonored (Europe).patch.toml,f
+"patches/425307E3 - Dishonored (Europe, USA)(TU4).patch.toml",f
+patches/425307E3 - Dishonored (USA).patch.toml,f
+patches/425307E6 - The Elder Scrolls V Skyrim.patch.toml,f
+patches/425307F1 - DOOM 3 BFG Edition.patch.toml,f
+patches/425607D1 - Pirates of the Caribbean.patch.toml,f
+patches/425607D3 - Turok (TU2).patch.toml,f
+patches/425607D3 - Turok.patch.toml,f
+patches/425607E5 - Toy Story 3.patch.toml,f
+patches/425607ED - Tron Evolution (TU1).patch.toml,f
+patches/425607ED - Tron Evolution.patch.toml,f
+patches/42560816 - Epic Mickey 2 The Power Of Two.patch.toml,f
+patches/434107D2 - Tetris The Grand Master Ace.patch.toml,f
+patches/434307D4 - Resident Evil 5.patch.toml,f
+patches/434307E0 - Dark Void (TU1).patch.toml,f
+patches/434307E0 - Dark Void.patch.toml,f
+patches/43430817 - Asura's Wrath (TU1).patch.toml,f
+patches/43430817 - Asura's Wrath.patch.toml,f
+patches/43430824 - DmC Devil May Cry (TU1).patch.toml,f
+patches/43430824 - DmC Devil May Cry.patch.toml,f
+patches/4343082F - Remember Me.patch.toml,f
+patches/43430830 - Lost Planet 3 (TU1).patch.toml,f
+patches/43430830 - Lost Planet 3.patch.toml,f
+patches/43430841 - Resident Evil.patch.toml,f
+patches/43430842 - Resident Evil 0.patch.toml,f
+patches/434D07DE - Rise of the Argonauts.patch.toml,f
+patches/434D07E0 - Turning Point Fall of Liberty.patch.toml,f
+patches/434D0806 - Damnation.patch.toml,f
+patches/434D0822 - Leisure Suit Larry Box Office Bust.patch.toml,f
+patches/435907D4 - Sniper Ghost Warrior 2 (TU2).patch.toml,f
+patches/435907D4 - Sniper Ghost Warrior 2.patch.toml,f
+patches/435907D5 - Enemy Front (TU1).patch.toml,f
+patches/435907D5 - Enemy Front.patch.toml,f
+patches/445007EA - Onechanbara Bikini Samurai Squad.patch.toml,f
+patches/445007F4 - お姉チャンバラZ～カグラ～.patch.toml,f
+patches/454107D9 - Need for Speed Most Wanted (2005).patch.toml,f
+patches/454107DC - Burnout Revenge.patch.toml,f
+patches/454107F8 - Army of Two (USA)(TU2).patch.toml,f
+patches/454107F8 - Army of Two (USA).patch.toml,f
+patches/454107F9 - Battlefield Bad Company.patch.toml,f
+patches/45410809 - The Simpsons Game.patch.toml,f
+patches/4541080F - The Orange Box (TU5) (GameUI_360.dll).patch.toml,f
+patches/4541080F - The Orange Box (TU5) (engine_360.dll).patch.toml,f
+patches/4541080F - The Orange Box (TU5) (tf-bin-Server_360.dll).patch.toml,f
+patches/4541080F - The Orange Box (default.xex).patch.toml,f
+patches/4541080F - The Orange Box (engine_360.dll).patch.toml,f
+patches/4541080F - The Orange Box (shaderapidx9_360.dll).patch.toml,f
+patches/4541080F - The Orange Box (tf-bin-Client_360.dll).patch.toml,f
+patches/4541084C - Army of Two (Europe)(TU2).patch.toml,f
+patches/4541084C - Army of Two (Europe).patch.toml,f
+patches/45410850 - Mirror's Edge (TU2).patch.toml,f
+patches/45410850 - Mirror's Edge.patch.toml,f
+patches/4541087F - Skate 2.patch.toml,f
+patches/454108CE - Mass Effect 2 (TU2).patch.toml,f
+patches/454108CE - Mass Effect 2.patch.toml,f
+patches/454108CF - Dante's Inferno (TU2).patch.toml,f
+patches/454108CF - Dante's Inferno.patch.toml,f
+patches/454108D8 - Army of Two The 40th Day (TU3).patch.toml,f
+patches/454108D8 - Army of Two The 40th Day.patch.toml,f
+patches/454108E3 - Crysis 2 (TU4).patch.toml,f
+patches/454108E3 - Crysis 2.patch.toml,f
+patches/454108E6 - Skate 3.patch.toml,f
+patches/454108EF - Bulletstorm (TU3).patch.toml,f
+patches/454108EF - Bulletstorm.patch.toml,f
+patches/454108F7 - Medal of Honor.patch.toml,f
+patches/45410914 - Rock Band 3 (TU5).patch.toml,f
+patches/45410914 - Rock Band 3.patch.toml,f
+patches/45410915 - Fight Night Champion (TU0).patch.toml,f
+patches/45410915 - Fight Night Champion (TU1).patch.toml,f
+patches/45410915 - Fight Night Champion (TU2).patch.toml,f
+patches/45410916 - Alice Madness Returns.patch.toml,f
+patches/4541092A - Shadows of the Damned.patch.toml,f
+patches/4541095D - Mass Effect 3 (TU6).patch.toml,f
+patches/4541095D - Mass Effect 3.patch.toml,f
+patches/45410968 - Crysis.patch.toml,f
+patches/4541096D - SSX.patch.toml,f
+patches/4541096E - Fuse.patch.toml,f
+patches/4541098E - Crysis 3 (TU3).patch.toml,f
+patches/4541098E - Crysis 3.patch.toml,f
+patches/464507DB - Game of Thrones (Europe 1).patch.toml,f
+patches/464507DB - Game of Thrones (Europe 2).patch.toml,f
+patches/464507DF - Sherlock Holmes Crimes & Punishments.patch.toml,f
+patches/464507E1 - Farming Simulator (TU1).patch.toml,f
+patches/464507E1 - Farming Simulator 15.patch.toml,f
+patches/464507E1 - Farming Simulator.patch.toml,f
+patches/464F07D1 - IL-2 Sturmovik Birds of Prey.patch.toml,f
+"patches/464F07E8 - Sniper Elite V2 (SSE, GOTY).patch.toml",f
+patches/464F07E8 - Sniper Elite V2 (TU2).patch.toml,f
+patches/464F07E8 - Sniper Elite V2.patch.toml,f
+patches/464F0803 - Sniper Elite 3 (TU5).patch.toml,f
+patches/464F0803 - Sniper Elite 3 (Ultimate Edition).patch.toml,f
+patches/464F0803 - Sniper Elite 3.patch.toml,f
+patches/465307D6 - Armored Core 4 (USA).patch.toml,f
+patches/465307D7 - Tenchu Z.patch.toml,f
+patches/474507D1 - Shutoko Battle X.patch.toml,f
+patches/475007D2 - Hail to the Chimp.patch.toml,f
+patches/475007D3 - Legendary.patch.toml,f
+patches/475007D4 - Section 8 (TU1).patch.toml,f
+patches/475007D4 - Section 8.patch.toml,f
+patches/475807D1 - Lucha Libre AAA Heroes del Ring.patch.toml,f
+patches/475807D7 - El Chavo Kart.patch.toml,f
+patches/494F07D1 - El Shaddai.patch.toml,f
+patches/4B4D07DF - Dead Island (GOTY).patch.toml,f
+patches/4B4D07DF - Dead Island (TU2).patch.toml,f
+patches/4B4D07DF - Dead Island.patch.toml,f
+patches/4B4D07E9 - Ride to Hell Retribution.patch.toml,f
+patches/4B4D07EA - Catherine (Europe).patch.toml,f
+patches/4B4D07F2 - Dead Island Riptide (Complete Edition).patch.toml,f
+patches/4B4D07F2 - Dead Island Riptide (TU2).patch.toml,f
+patches/4B4D07F2 - Dead Island Riptide.patch.toml,f
+patches/4B4E07DA - Pro Evolution Soccer 6 (TU3).patch.toml,f
+patches/4B4E07DA - Pro Evolution Soccer 6.patch.toml,f
+patches/4B4E0802 - Saw.patch.toml,f
+patches/4B4E081F - NeverDead (TU1).patch.toml,f
+patches/4B4E081F - NeverDead.patch.toml,f
+patches/4B4E0822 - Saw II Flesh & Blood.patch.toml,f
+patches/4B4E0823 - Silent Hill Downpour (TU1).patch.toml,f
+patches/4B4E0823 - Silent Hill Downpour.patch.toml,f
+patches/4B4E0838 - Blades of Time.patch.toml,f
+patches/4B4E0839 - Birds of Steel.patch.toml,f
+patches/4B4F07D7 - Fatal Inertia (TU1).patch.toml,f
+patches/4B4F07D7 - Fatal Inertia.patch.toml,f
+patches/4B5607E2 - Yaiba Ninja Gaiden Z.patch.toml,f
+patches/4B5607E8 - Dead or Alive 5 Ultimate.patch.toml,f
+patches/4C4107D7 - LEGO Star Wars The Complete Saga.patch.toml,f
+patches/4C4107F3 - LEGO Star Wars III The Clone Wars.patch.toml,f
+patches/4D4B07D6 - Carrier Command Gaea Mission (Europe).patch.toml,f
+patches/4D5307D1 - Project Gotham Racing 3 (v10.0 or higher).patch.toml,f
+patches/4D5307D1 - Project Gotham Racing 3 (v9.0 or lower).patch.toml,f
+patches/4D5307D2 - Kameo Elements of Power (TU2).patch.toml,f
+patches/4D5307D2 - Kameo Elements of Power.patch.toml,f
+patches/4D5307D3 - Perfect Dark Zero (Platinum Hits).patch.toml,f
+patches/4D5307D3 - Perfect Dark Zero (TU3).patch.toml,f
+patches/4D5307D3 - Perfect Dark Zero.patch.toml,f
+patches/4D5307D5 - Gears of War (Japan).patch.toml,f
+patches/4D5307D5 - Gears of War (TU5).patch.toml,f
+patches/4D5307D5 - Gears of War.patch.toml,f
+patches/4D5307DC - Crackdown (TU0).patch.toml,f
+patches/4D5307DC - Crackdown (TU2).patch.toml,f
+patches/4D5307DF - Blue Dragon.patch.toml,f
+patches/4D5307DF - ブルードラゴン.patch.toml,f
+patches/4D5307E6 - Halo 3.patch.toml,f
+patches/4D5307E8 - Mass Effect (Japan).patch.toml,f
+patches/4D5307E8 - Mass Effect (USA Rev 1).patch.toml,f
+patches/4D5307E8 - Mass Effect.patch.toml,f
+patches/4D5307EA - Forza Motorsport 2 (TU4).patch.toml,f
+patches/4D5307EA - Forza Motorsport 2.patch.toml,f
+"patches/4D5307ED - Banjo-Kazooie Nuts & Bolts (Sep 18, 2008 Prototype).patch.toml",f
+patches/4D5307ED - Banjo-Kazooie Nuts & Bolts (TU3).patch.toml,f
+patches/4D5307ED - Banjo-Kazooie Nuts & Bolts.patch.toml,f
+patches/4D5307F1 - Fable II (1).patch.toml,f
+patches/4D5307F1 - Fable II (2).patch.toml,f
+patches/4D5307F1 - Fable II (GOTY_Platinum Edition).patch.toml,f
+"patches/4D5307F1 - Fable II (GOTY_Platinum Edition, TU1).patch.toml",f
+patches/4D5307F2 - Viva Piñata.patch.toml,f
+patches/4D5307F9 - Project Gotham Racing 4 (TU2).patch.toml,f
+patches/4D5307F9 - Project Gotham Racing 4.patch.toml,f
+patches/4D5307FA - Lost Odyssey (NTSC-J).patch.toml,f
+patches/4D5307FA - Lost Odyssey.patch.toml,f
+patches/4D530805 - Alan Wake.patch.toml,f
+patches/4D53082D - Gears of War 2 (TU6).patch.toml,f
+patches/4D53082D - Gears of War 2.patch.toml,f
+patches/4D53084D - Forza Motorsport 3 Ultimate Collection.patch.toml,f
+patches/4D53085B - Halo Reach (TU1).patch.toml,f
+patches/4D53085B - Halo Reach.patch.toml,f
+patches/4D53085F - Viva Piñata Trouble in Paradise (TU1).patch.toml,f
+patches/4D53085F - Viva Piñata Trouble in Paradise.patch.toml,f
+patches/4D530877 - Halo 3 ODST.patch.toml,f
+patches/4D5308AB - Gears of War 3 (TU6 Disc; TU1 XBL).patch.toml,f
+patches/4D5308AB - Gears of War 3.patch.toml,f
+patches/4D5308BC - Crackdown 2 (TU0).patch.toml,f
+patches/4D5308BC - Crackdown 2 (TU5).patch.toml,f
+patches/4D5308C8 - Gears of War 2 (Japan).patch.toml,f
+patches/4D53090E - Kinect Star Wars.patch.toml,f
+patches/4D530919 - Halo 4 (TU10).patch.toml,f
+patches/4D530919 - Halo 4.patch.toml,f
+patches/4D5309B1 - Halo Combat Evolved Anniversary.patch.toml,f
+patches/4D5309C9 - Forza Horizon (E3 Demo).patch.toml,f
+patches/4D5309C9 - Forza Horizon (TU4).patch.toml,f
+patches/4D5309C9 - Forza Horizon.patch.toml,f
+patches/4D530A26 - Gears of War Judgment (TU4).patch.toml,f
+patches/4D530A26 - Gears of War Judgment.patch.toml,f
+patches/4D530A87 - Fable Anniversary (TU5).patch.toml,f
+patches/4D530A87 - Fable Anniversary.patch.toml,f
+"patches/4D530AA4 - Forza Horizon 2 (May 4, 2014 Prototype).patch.toml",f
+patches/4D530AA4 - Forza Horizon 2 (TU2).patch.toml,f
+patches/4D530AA4 - Forza Horizon 2.patch.toml,f
+patches/4D530AB5 - Forza Horizon 2 Presents Fast & Furious (TU1).patch.toml,f
+patches/4D530AB5 - Forza Horizon 2 Presents Fast & Furious.patch.toml,f
+patches/4D5387E0 - Kameo Elements of Power (kiosk demo).patch.toml,f
+patches/4D5387E9 - Kameo Elements of Power (demo).patch.toml,f
+patches/4D538803 - Pocketbike Racer.patch.toml,f
+patches/4D53880C - Halo 3 Alpha.patch.toml,f
+patches/4D53883A - Halo 3 Epsilon (Aug 20th).patch.toml,f
+patches/4D5388BF - Crackdown 2 Demo.patch.toml,f
+patches/4D5707D7 - Blacksite.patch.toml,f
+patches/4D5707D9 - Hour of Victory.patch.toml,f
+patches/4D5707DB - Unreal Tournament 3.patch.toml,f
+patches/4D5707DF - TNA Impact (TU1).patch.toml,f
+patches/4E4D07D3 - Ridge Racer 6.patch.toml,f
+patches/4E4D07F0 - Splatterhouse.patch.toml,f
+patches/4E4D07F1 - Enslaved Odyssey to the West (TU1).patch.toml,f
+patches/4E4D07F1 - Enslaved Odyssey to the West.patch.toml,f
+patches/4E4D080B - Magnacarta2.patch.toml,f
+patches/4E4D0859 - TEKKEN TAG 2 (TU0).patch.toml,f
+patches/4E4D0859 - TEKKEN TAG 2 (TU1).patch.toml,f
+patches/4E4D085B - Star Trek.patch.toml,f
+patches/504307D1 - Fairytale Fights (TU1).patch.toml,f
+patches/504307D1 - Fairytale Fights.patch.toml,f
+patches/534307E2 - Bionicle Heroes.patch.toml,f
+patches/534307F6 - Batman Arkham Asylum.patch.toml,f
+patches/5343080B - Batman Arkham Asylum GOTY.patch.toml,f
+patches/534507D2 - Condemned.patch.toml,f
+patches/534507D4 - Chromehounds (prototype).patch.toml,f
+patches/534507D4 - Syndicate.patch.toml,f
+patches/534507D6 - Sonic the Hedgehog (2006).patch.toml,f
+patches/534507E0 - Viking Battle for Asgard.patch.toml,f
+patches/5345080C - Aliens Colonial Marines (TU6).patch.toml,f
+patches/5345080C - Aliens Colonial Marines.patch.toml,f
+patches/5345080E - Alpha Protocol.patch.toml,f
+patches/53450812 - Sonic Unleashed (TU2).patch.toml,f
+patches/53450812 - Sonic Unleashed.patch.toml,f
+patches/53450813 - Bayonetta.patch.toml,f
+patches/5345082A - Aliens vs. Predator (TU3).patch.toml,f
+patches/5345082A - Aliens vs. Predator.patch.toml,f
+patches/5345082B - Planet 51 The Game.patch.toml,f
+patches/53450845 - Thor God of Thunder.patch.toml,f
+patches/53450848 - Sonic Generations (TU2).patch.toml,f
+patches/53450848 - Sonic Generations.patch.toml,f
+patches/5345085A - Dreamcast Collection.patch.toml,f
+patches/5345085E - Alien Isolation (TU2).patch.toml,f
+patches/5345085E - Alien Isolation.patch.toml,f
+patches/535107DA - The Last Remnant.patch.toml,f
+patches/535107E4 - Final Fantasy XIII.patch.toml,f
+patches/535107E8 - Nier.patch.toml,f
+patches/535107FA - Deus Ex Human Revolution Director's Cut.patch.toml,f
+patches/53510802 - Tomb Raider (TU3).patch.toml,f
+patches/53510802 - Tomb Raider.patch.toml,f
+patches/53510803 - Thief (TU2).patch.toml,f
+patches/53510803 - Thief.patch.toml,f
+patches/53510806 - Final Fantasy XIII-2.patch.toml,f
+patches/5351081E - Murdered Soul Suspect (TU1).patch.toml,f
+patches/5351081E - Murdered Soul Suspect.patch.toml,f
+patches/53518810 - Final Fantasy XIII-2 Demo.patch.toml,f
+patches/544307D1 - DEAD OR ALIVE 4 (PROTOTYPE).patch.toml,f
+patches/544307D1 - DEAD OR ALIVE 4 (Rev1).patch.toml,f
+patches/544307D1 - DEAD OR ALIVE 4 (TU1).patch.toml,f
+patches/544307D1 - DEAD OR ALIVE 4.patch.toml,f
+"patches/544307D5 - Ninja Gaiden II (Japan, TU3).patch.toml",f
+patches/544307D5 - Ninja Gaiden II (World).patch.toml,f
+"patches/544307D5 - Ninja Gaiden II (World, TU2).patch.toml",f
+patches/545107D1 - Saints Row (TU1).patch.toml,f
+patches/545107D1 - Saints Row.patch.toml,f
+patches/545107F1 - Ratatouille.patch.toml,f
+patches/545107F8 - Saints Row (Japan).patch.toml,f
+patches/545107FC - Saints Row 2 (TU3).patch.toml,f
+patches/545107FC - Saints Row 2.patch.toml,f
+patches/545107FE - DAH Path of the Furon.patch.toml,f
+patches/5451083B - 50 Cent Blood on the Sand.patch.toml,f
+patches/54510846 - Homefront (TU4).patch.toml,f
+patches/54510846 - Homefront.patch.toml,f
+patches/54510850 - SpongeBob - Truth or Square.patch.toml,f
+patches/54510865 - de Blob 2.patch.toml,f
+patches/54510866 - WWE All Stars.patch.toml,f
+patches/5451087D - UFC Undisputed 3.patch.toml,f
+patches/545407D4 - Amped 3.patch.toml,f
+patches/545407DD - The Bureau XCOM Declassified (TU1).patch.toml,f
+patches/545407DD - The Bureau XCOM Declassified.patch.toml,f
+patches/545407DF - Table Tennis.patch.toml,f
+patches/545407E0 - Prey (TU1).patch.toml,f
+patches/545407E0 - Prey.patch.toml,f
+patches/545407E4 - The Bigs.patch.toml,f
+patches/545407E7 - Borderlands (TU5).patch.toml,f
+patches/545407E7 - Borderlands.patch.toml,f
+patches/545407EE - The Darkness.patch.toml,f
+patches/545407F2 - Grand Theft Auto IV (TU8).patch.toml,f
+patches/545407F2 - Grand Theft Auto IV.patch.toml,f
+patches/545407F8 - Midnight Club Los Angeles (Complete Edition).patch.toml,f
+patches/545407F8 - Midnight Club Los Angeles.patch.toml,f
+"patches/5454082B - Red Dead Redemption (GOTY, Disc 1).patch.toml",f
+"patches/5454082B - Red Dead Redemption (GOTY, Disc 2).patch.toml",f
+"patches/5454082B - Red Dead Redemption (Original, NTSC).patch.toml",f
+"patches/5454082B - Red Dead Redemption (Original, NTSC, TU9).patch.toml",f
+patches/5454082B - Red Dead Redemption-Undead Nightmare (Platinum Hits).patch.toml,f
+patches/54540830 - The Bigs 2.patch.toml,f
+patches/54540843 - Spec Ops The Line (TU2).patch.toml,f
+patches/54540843 - Spec Ops The Line.patch.toml,f
+patches/5454085D - Bioshock Infinite (TU7).patch.toml,f
+patches/5454085D - Bioshock Infinite.patch.toml,f
+patches/5454087C - Borderlands 2 (TU14).patch.toml,f
+patches/5454087C - Borderlands 2.patch.toml,f
+patches/54540882 - XCOM Enemy Unknown (TU1).patch.toml,f
+patches/54540882 - XCOM Enemy Unknown (TU2).patch.toml,f
+patches/54540882 - XCOM Enemy Unknown.patch.toml,f
+patches/5454088D - The Darkness II (TU2).patch.toml,f
+patches/5454088D - The Darkness II.patch.toml,f
+patches/545408A7 - Grand Theft Auto V (TU10).patch.toml,f
+patches/545408A7 - Grand Theft Auto V (TU18).patch.toml,f
+patches/545408A7 - Grand Theft Auto V (TU26).patch.toml,f
+patches/545408A7 - Grand Theft Auto V (TU27).patch.toml,f
+patches/545408AE - XCOM Enemy Within (TU1).patch.toml,f
+patches/545408AE - XCOM Enemy Within.patch.toml,f
+patches/545408B4 - Borderlands The Pre-Sequel! (TU9).patch.toml,f
+patches/545408B4 - Borderlands The Pre-Sequel!.patch.toml,f
+patches/545A07D5 - Carrier Command Gaea Mission (USA).patch.toml,f
+patches/555307DC - Far Cry Instincts Predator.patch.toml,f
+patches/555307E5 - Naruto Rise of a Ninja.patch.toml,f
+patches/555307EA - Brothers in Arms Hell's Highway.patch.toml,f
+patches/555307EE - Import Tuner Challange.patch.toml,f
+patches/5553088C - Far Cry 3.patch.toml,f
+patches/555308BD - The Smurfs 2.patch.toml,f
+patches/565507D4 - The Bourne Conspiracy.patch.toml,f
+patches/565707D0 - Lollipop Chainsaw (Premium Edition).patch.toml,f
+patches/565707D0 - Lollipop Chainsaw.patch.toml,f
+patches/565707D6 - Killer Is Dead.patch.toml,f
+patches/575207D3 - F.E.A.R. 2 Project Origin (TU3).patch.toml,f
+patches/575207D3 - F.E.A.R. 2 Project Origin.patch.toml,f
+patches/57520802 - Batman Arkham City (TU6).patch.toml,f
+patches/57520802 - Batman Arkham City GOTY.patch.toml,f
+patches/57520802 - Batman Arkham City.patch.toml,f
+patches/57520828 - Batman Arkham Origins (TU3).patch.toml,f
+patches/57520828 - Batman Arkham Origins (TU4).patch.toml,f
+patches/57520828 - Batman Arkham Origins.patch.toml,f
+patches/5752082C - Middle-Earth Shadow of Mordor (TU2).patch.toml,f
+patches/5752082C - Middle-Earth Shadow of Mordor.patch.toml,f
+patches/584107D5 - Small Arms.patch.toml,f
+patches/5841086A - Boom Boom Rocket (TU2).patch.toml,f
+patches/5841086A - Boom Boom Rocket.patch.toml,f
+patches/58410873 - Undertow (TU2).patch.toml,f
+patches/58410873 - Undertow.patch.toml,f
+patches/58410889 - Peggle.patch.toml,f
+patches/58410898 - Military Madness Nectaris.patch.toml,f
+patches/584108A9 - Bean (GoldenEye 007).patch.toml,f
+patches/584108AA - 1942 Joint Strike.patch.toml,f
+patches/584108AB - WOTB Commando 3 (TU2).patch.toml,f
+patches/584108AB - WOTB Commando 3.patch.toml,f
+patches/584108C7 - Shrek n' Roll.patch.toml,f
+patches/584108C8 - Quake Arena Arcade.patch.toml,f
+patches/584108CB - Defense Grid The Awakening (TU5).patch.toml,f
+patches/584108CB - Defense Grid The Awakening.patch.toml,f
+patches/584108D3 - Boogie Bunnies.patch.toml,f
+patches/584108DB - A Kingdom for Keflings.patch.toml,f
+patches/584108F6 - Shadow Complex.patch.toml,f
+patches/58410908 - Gel Set & Match.patch.toml,f
+patches/5841090B - Doritos Dash of Destruction.patch.toml,f
+patches/58410921 - CellFactor PW.patch.toml,f
+patches/58410954 - Banjo-Kazooie (TU2).patch.toml,f
+patches/58410954 - Banjo-Kazooie.patch.toml,f
+patches/58410955 - Banjo-Tooie.patch.toml,f
+patches/58410964 - Alien Breed Episode 1.patch.toml,f
+patches/58410968 - Outrun Online Arcade.patch.toml,f
+patches/5841096A - Hydro Thunder Hurricane.patch.toml,f
+"patches/584109C2 - Perfect Dark (Dec 3, 2009 Prototype).patch.toml",f
+"patches/584109C2 - Perfect Dark (Mar 4, 2010 Prototype).patch.toml",f
+patches/584109C2 - Perfect Dark (TU3).patch.toml,f
+patches/584109C2 - Perfect Dark.patch.toml,f
+patches/584109DA - Serious Sam HD TFE.patch.toml,f
+patches/584109FF - Plants vs. Zombies.patch.toml,f
+patches/58410A05 - Outland.patch.toml,f
+patches/58410A22 - Alien Breed 2 Assault.patch.toml,f
+patches/58410A34 - Crazy Taxi.patch.toml,f
+patches/58410A39 - Space Channel 5 Part 2.patch.toml,f
+patches/58410A70 - Harm's Way.patch.toml,f
+patches/58410A72 - Serious Sam HD TSE.patch.toml,f
+patches/58410A8D - Dead Rising 2 Case Zero.patch.toml,f
+patches/58410A95 - Iron Brigade (TU6).patch.toml,f
+patches/58410A95 - Iron Brigade.patch.toml,f
+patches/58410AA2 - Dungeons & Dragons Daggerdale.patch.toml,f
+patches/58410AA3 - Alien Breed 3 Descent.patch.toml,f
+patches/58410B00 - Dead Rising 2 Case West.patch.toml,f
+patches/58410B22 - Alien Rage.patch.toml,f
+patches/58410B45 - Section 8 Prejudice (TU2).patch.toml,f
+patches/58410B45 - Section 8 Prejudice.patch.toml,f
+patches/58410B48 - Dead Block.patch.toml,f
+"patches/58410B52 - Warhammer 40,000 Kill Team.patch.toml",f
+patches/58410B55 - Who Wants to Be a Millionaire Special Editions.patch.toml,f
+patches/58410B6D - Dungeon Defenders (TU2).patch.toml,f
+patches/58410B6D - Dungeon Defenders.patch.toml,f
+patches/58410B7A - Bloodforge (TU1).patch.toml,f
+patches/58410B7A - Bloodforge.patch.toml,f
+patches/58410B8D - Deadlight (TU1).patch.toml,f
+patches/58410B8D - Deadlight.patch.toml,f
+patches/584111DC - Warp.patch.toml,f
+patches/584111E8 - State of Decay (TU5).patch.toml,f
+patches/584111E8 - State of Decay (TU7).patch.toml,f
+patches/584111E8 - State of Decay.patch.toml,f
+"patches/584111F7 - Minecraft (XBLA, TU0).patch.toml",f
+"patches/584111F7 - Minecraft (XBLA, TU1).patch.toml",f
+"patches/584111F7 - Minecraft (XBLA, TU2).patch.toml",f
+"patches/584111F7 - Minecraft (XBLA, TU3).patch.toml",f
+"patches/584111F7 - Minecraft (XBLA, TU4).patch.toml",f
+"patches/584111F7 - Minecraft (XBLA, TU75).patch.toml",f
+patches/58411233 - Alan Wake's American Nightmare.patch.toml,f
+patches/5841124B - The Expendables 2 Videogame.patch.toml,f
+patches/5841124F - Doritos Crash Course 2.patch.toml,f
+patches/5841125E - Joy Ride Turbo (TU1).patch.toml,f
+patches/5841125E - Joy Ride Turbo.patch.toml,f
+patches/58411277 - Zeno Clash 2 (TU1).patch.toml,f
+patches/58411277 - Zeno Clash 2.patch.toml,f
+patches/5841127F - Serious Sam 3 BFE.patch.toml,f
+patches/5841128C - Karateka.patch.toml,f
+patches/58411293 - Narco Terror.patch.toml,f
+patches/584112A5 - Brothers A Tale of Two Sons.patch.toml,f
+patches/584112AD - Special Forces Team X.patch.toml,f
+patches/584112B0 - Call of Juarez Gunslinger.patch.toml,f
+patches/58411329 - Sanctum 2.patch.toml,f
+patches/584113C2 - Teenage Mutant Ninja Turtles Out of the Shadows.patch.toml,f
+patches/584113F8 - Fireburst.patch.toml,f
+patches/584113FE - Flashback (TU1).patch.toml,f
+patches/584113FE - Flashback.patch.toml,f
+patches/58411403 - Marlow Briggs and the Mask of Death.patch.toml,f
+patches/58411408 - Castlevania LOS-MOF HD.patch.toml,f
+patches/5841141A - Contrast (TU1).patch.toml,f
+patches/5841141A - Contrast.patch.toml,f
+patches/58411436 - Peggle 2.patch.toml,f
+patches/5841147C - Life Is Strange (TU9).patch.toml,f
+patches/5841147C - Life Is Strange.patch.toml,f

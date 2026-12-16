@@ -1,0 +1,809 @@
+.github,d
+.github/workflows,d
+.github/workflows/release.yml,f
+.gitignore,f
+.vsconfig,f
+Assets,d
+Assets/AudioLink.meta,f
+Assets/AudioLink,d
+Assets/AudioLink/Planter.fbx,f
+Assets/AudioLink/Planter.fbx.meta,f
+Assets/AudioLink/StratumTree.meta,f
+Assets/AudioLink/StratumTree,d
+Assets/AudioLink/StratumTree/AudioLinkMixedBands_HSV.shader,f
+Assets/AudioLink/StratumTree/AudioLinkMixedBands_HSV.shader.meta,f
+Assets/AudioLink/StratumTree/Custom_AudioLinkMixedBands.mat,f
+Assets/AudioLink/StratumTree/Custom_AudioLinkMixedBands.mat.meta,f
+Assets/AudioLink/StratumTree/Custom_TreeTrunk.mat,f
+Assets/AudioLink/StratumTree/Custom_TreeTrunk.mat.meta,f
+Assets/AudioLink/StratumTree/STR-Leaves.tif,f
+Assets/AudioLink/StratumTree/STR-Leaves.tif.meta,f
+Assets/AudioLink/StratumTree/StratumTree.fbx,f
+Assets/AudioLink/StratumTree/StratumTree.fbx.meta,f
+Assets/Demos.meta,f
+Assets/Demos,d
+Assets/Demos/ACLHandlerTest.asset,f
+Assets/Demos/ACLHandlerTest.asset.meta,f
+Assets/Demos/ACLHandlerTest.cs,f
+Assets/Demos/ACLHandlerTest.cs.meta,f
+Assets/Demos/Album.meta,f
+Assets/Demos/Album,d
+Assets/Demos/Album/Album.asset,f
+Assets/Demos/Album/Album.asset.meta,f
+Assets/Demos/Album/Album.cs,f
+Assets/Demos/Album/Album.cs.meta,f
+Assets/Demos/Album/Album.prefab,f
+Assets/Demos/Album/Album.prefab.meta,f
+Assets/Demos/Album/AlbumArt.meta,f
+Assets/Demos/Album/AlbumArt,d
+Assets/Demos/Album/AlbumArt/atlas_512_4096.png,f
+Assets/Demos/Album/AlbumArt/atlas_512_4096.png.meta,f
+Assets/Demos/Album/AlbumArt/group1.png,f
+Assets/Demos/Album/AlbumArt/group1.png.meta,f
+Assets/Demos/Album/AlbumLoader.asset,f
+Assets/Demos/Album/AlbumLoader.asset.meta,f
+Assets/Demos/Album/AlbumLoader.cs,f
+Assets/Demos/Album/AlbumLoader.cs.meta,f
+Assets/Demos/Album/AlbumMat.meta,f
+Assets/Demos/Album/AlbumMat,d
+Assets/Demos/Album/AlbumMat/group1.mat,f
+Assets/Demos/Album/AlbumMat/group1.mat.meta,f
+Assets/Demos/Album/AlbumMat/group1raw.mat,f
+Assets/Demos/Album/AlbumMat/group1raw.mat.meta,f
+Assets/Demos/Album/AlbumSystem.prefab,f
+Assets/Demos/Album/AlbumSystem.prefab.meta,f
+Assets/Demos/Album/Audio.meta,f
+Assets/Demos/Album/Audio,d
+Assets/Demos/Album/Audio/Needle_Drop_No.1.mp3,f
+Assets/Demos/Album/Audio/Needle_Drop_No.1.mp3.meta,f
+Assets/Demos/Album/Audio/Record_scratch_Stop.mp3,f
+Assets/Demos/Album/Audio/Record_scratch_Stop.mp3.meta,f
+Assets/Demos/Album/Models.meta,f
+Assets/Demos/Album/Models,d
+Assets/Demos/Album/Models/album_lp.fbx,f
+Assets/Demos/Album/Models/album_lp.fbx.meta,f
+Assets/Demos/Album/Shaders.meta,f
+Assets/Demos/Album/Shaders,d
+Assets/Demos/Album/Shaders/AlbumShader.shader,f
+Assets/Demos/Album/Shaders/AlbumShader.shader.meta,f
+Assets/Demos/FresnelScreen.meta,f
+Assets/Demos/FresnelScreen,d
+Assets/Demos/FresnelScreen/New Amplify Shader.shader,f
+Assets/Demos/FresnelScreen/New Amplify Shader.shader.meta,f
+Assets/Demos/FresnelScreen/radial_normalmap.jpg,f
+Assets/Demos/FresnelScreen/radial_normalmap.jpg.meta,f
+Assets/Demos/Screens.meta,f
+Assets/Demos/Screens,d
+Assets/Demos/Screens/ScreenREG.mat,f
+Assets/Demos/Screens/ScreenREG.mat.meta,f
+Assets/Demos/Screens/ScreenRTOut.mat,f
+Assets/Demos/Screens/ScreenRTOut.mat.meta,f
+Assets/Demos/Screens/ScreenRTSrc.mat,f
+Assets/Demos/Screens/ScreenRTSrc.mat.meta,f
+Assets/Demos/Screens/ScreenUnlit.mat,f
+Assets/Demos/Screens/ScreenUnlit.mat.meta,f
+Assets/Demos/Screens/StreamCaptureLocal.mat,f
+Assets/Demos/Screens/StreamCaptureLocal.mat.meta,f
+Assets/Demos/Screens/StreamCaptureStream.mat,f
+Assets/Demos/Screens/StreamCaptureStream.mat.meta,f
+Assets/Demos/Screens/StreamCaptureVideo.mat,f
+Assets/Demos/Screens/StreamCaptureVideo.mat.meta,f
+Assets/Demos/Screens/VideoScreenTXLLocal Zone3.mat,f
+Assets/Demos/Screens/VideoScreenTXLLocal Zone3.mat.meta,f
+Assets/Demos/Screens/VideoScreenTXLLocal.mat,f
+Assets/Demos/Screens/VideoScreenTXLLocal.mat.meta,f
+Assets/Demos/Screens/VideoTXLRTLocal.renderTexture,f
+Assets/Demos/Screens/VideoTXLRTLocal.renderTexture.meta,f
+Assets/Demos/TextureRefresh.asset,f
+Assets/Demos/TextureRefresh.asset.meta,f
+Assets/Demos/TextureRefresh.cs,f
+Assets/Demos/TextureRefresh.cs.meta,f
+Assets/Gizmos.meta,f
+Assets/Resources.meta,f
+Assets/Resources,d
+Assets/Resources/BillingMode.json,f
+Assets/Resources/BillingMode.json.meta,f
+Assets/Resources/Wireframe.meta,f
+Assets/Resources/Wireframe,d
+Assets/Resources/Wireframe/Wireframe.cginc,f
+Assets/Resources/Wireframe/Wireframe.cginc.meta,f
+Assets/Resources/Wireframe/Wireframe.mat,f
+Assets/Resources/Wireframe/Wireframe.mat.meta,f
+Assets/Resources/Wireframe/WireframeTransparent.shader,f
+Assets/Resources/Wireframe/WireframeTransparent.shader.meta,f
+Assets/Scenes.meta,f
+Assets/Scenes,d
+Assets/Scenes/DemoScene.unity,f
+Assets/Scenes/DemoScene.unity.meta,f
+Assets/Scenes/Portal.meta,f
+Assets/Scenes/Portal.unity,f
+Assets/Scenes/Portal.unity.meta,f
+Assets/Temp.unity,f
+Assets/Temp.unity.meta,f
+Assets/Texel.meta,f
+Assets/Texel,d
+Assets/Texel/Audio.meta,f
+Assets/Texel/Audio,d
+Assets/Texel/Audio/Audio Controls 1Ch.prefab,f
+Assets/Texel/Audio/Audio Controls 1Ch.prefab.meta,f
+Assets/Texel/Audio/Audio Controls 3Ch.prefab,f
+Assets/Texel/Audio/Audio Controls 3Ch.prefab.meta,f
+Assets/Texel/Audio/Config Card.meta,f
+Assets/Texel/Audio/Config Card,d
+Assets/Texel/Audio/Config Card/AudioConfigCard.prefab,f
+Assets/Texel/Audio/Config Card/AudioConfigCard.prefab.meta,f
+Assets/Texel/Audio/Config Card/AudioDebugPanel.asset,f
+Assets/Texel/Audio/Config Card/AudioDebugPanel.asset.meta,f
+Assets/Texel/Audio/Config Card/AudioDebugPanel.cs,f
+Assets/Texel/Audio/Config Card/AudioDebugPanel.cs.meta,f
+Assets/Texel/Audio/Config Card/AudioSourceGrip.mat,f
+Assets/Texel/Audio/Config Card/AudioSourceGrip.mat.meta,f
+Assets/Texel/Audio/SyncAudioControls.asset,f
+Assets/Texel/Audio/SyncAudioControls.asset.meta,f
+Assets/Texel/Audio/SyncAudioControls.cs,f
+Assets/Texel/Audio/SyncAudioControls.cs.meta,f
+Assets/Texel/Audio/VolumeSlider.asset,f
+Assets/Texel/Audio/VolumeSlider.asset.meta,f
+Assets/Texel/Audio/VolumeSlider.cs,f
+Assets/Texel/Audio/VolumeSlider.cs.meta,f
+Assets/Texel/Audio/VolumeSlider.prefab,f
+Assets/Texel/Audio/VolumeSlider.prefab.meta,f
+Assets/Texel/Example.meta,f
+Assets/Texel/Example,d
+Assets/Texel/Example/Materials.meta,f
+Assets/Texel/Example/Materials,d
+Assets/Texel/Example/Materials/Couch.mat,f
+Assets/Texel/Example/Materials/Couch.mat.meta,f
+Assets/Texel/Example/Materials/LocalSharedScreen.mat,f
+Assets/Texel/Example/Materials/LocalSharedScreen.mat.meta,f
+Assets/Texel/Example/Materials/New Material.mat,f
+Assets/Texel/Example/Materials/New Material.mat.meta,f
+Assets/Texel/Example/Materials/RoomCeiling.mat,f
+Assets/Texel/Example/Materials/RoomCeiling.mat.meta,f
+Assets/Texel/Example/Materials/RoomFloor.mat,f
+Assets/Texel/Example/Materials/RoomFloor.mat.meta,f
+Assets/Texel/Example/Materials/RoomWalls.mat,f
+Assets/Texel/Example/Materials/RoomWalls.mat.meta,f
+Assets/Texel/Example/Materials/Screen16.9.mat,f
+Assets/Texel/Example/Materials/Screen16.9.mat.meta,f
+Assets/Texel/Example/Materials/Screen21.9.mat,f
+Assets/Texel/Example/Materials/Screen21.9.mat.meta,f
+Assets/Texel/Example/Materials/Screen4.3.mat,f
+Assets/Texel/Example/Materials/Screen4.3.mat.meta,f
+Assets/Texel/Example/Materials/ScreenTitle.mat,f
+Assets/Texel/Example/Materials/ScreenTitle.mat.meta,f
+Assets/Texel/Example/Materials/Sky.mat,f
+Assets/Texel/Example/Materials/Sky.mat.meta,f
+Assets/Texel/Example/Materials/StreamCapture_SyncZones.mat,f
+Assets/Texel/Example/Materials/StreamCapture_SyncZones.mat.meta,f
+Assets/Texel/Example/Materials/VideoScreenTXL.1.mat,f
+Assets/Texel/Example/Materials/VideoScreenTXL.1.mat.meta,f
+Assets/Texel/Example/Materials/VideoScreenTXL_SyncZones.mat,f
+Assets/Texel/Example/Materials/VideoScreenTXL_SyncZones.mat.meta,f
+Assets/Texel/Example/Materials/VideoScreenUnlit.mat,f
+Assets/Texel/Example/Materials/VideoScreenUnlit.mat.meta,f
+Assets/Texel/Example/Materials/VideoScreenUnlitTXL.mat,f
+Assets/Texel/Example/Materials/VideoScreenUnlitTXL.mat.meta,f
+Assets/Texel/Example/Materials/VideoTXLRT.1.renderTexture,f
+Assets/Texel/Example/Materials/VideoTXLRT.1.renderTexture.meta,f
+Assets/Texel/Example/Models.meta,f
+Assets/Texel/Example/Models,d
+Assets/Texel/Example/Models/box_speaker.fbx,f
+Assets/Texel/Example/Models/box_speaker.fbx.meta,f
+Assets/Texel/Example/Models/plush_chair.fbx,f
+Assets/Texel/Example/Models/plush_chair.fbx.meta,f
+Assets/Texel/Example/Models/plush_loveseat.fbx,f
+Assets/Texel/Example/Models/plush_loveseat.fbx.meta,f
+Assets/Texel/Example/Models/portal_room.fbx,f
+Assets/Texel/Example/Models/portal_room.fbx.meta,f
+Assets/Texel/Example/Models/room.fbx,f
+Assets/Texel/Example/Models/room.fbx.meta,f
+Assets/Texel/Example/Models/room2.fbx,f
+Assets/Texel/Example/Models/room2.fbx.meta,f
+Assets/Texel/Example/Models/room_ext.fbx,f
+Assets/Texel/Example/Models/room_ext.fbx.meta,f
+Assets/Texel/Example/Models/wall_tv.fbx,f
+Assets/Texel/Example/Models/wall_tv.fbx.meta,f
+Assets/Texel/Example/RenderTextures.meta,f
+Assets/Texel/Example/RenderTextures,d
+Assets/Texel/Example/RenderTextures/VideoTXLRT_SyncZones.renderTexture,f
+Assets/Texel/Example/RenderTextures/VideoTXLRT_SyncZones.renderTexture.meta,f
+Assets/Texel/Example/Scenes.meta,f
+Assets/Texel/Example/Scenes,d
+Assets/Texel/Example/Scenes/ConfigCardExampleScene.unity,f
+Assets/Texel/Example/Scenes/ConfigCardExampleScene.unity.meta,f
+Assets/Texel/Example/Scenes/VideoExampleScene.unity,f
+Assets/Texel/Example/Scenes/VideoExampleScene.unity.meta,f
+Assets/Texel/Example/Textures.meta,f
+Assets/Texel/Example/Textures,d
+Assets/Texel/Example/Textures/poes_logo.jpg,f
+Assets/Texel/Example/Textures/poes_logo.jpg.meta,f
+Assets/Texel/Resources.meta,f
+Assets/Texel/Resources,d
+Assets/Texel/Resources/BasicUI.png,f
+Assets/Texel/Resources/BasicUI.png.meta,f
+Assets/Texel/Resources/UI64.png,f
+Assets/Texel/Resources/UI64.png.meta,f
+Assets/Texel/Resources/UITemplate64.psd,f
+Assets/Texel/Resources/UITemplate64.psd.meta,f
+Assets/Texel/Resources/UITermplate128.psd,f
+Assets/Texel/Resources/UITermplate128.psd.meta,f
+Assets/Texel/readme.txt,f
+Assets/Texel/readme.txt.meta,f
+Assets/Texel/version.txt,f
+Assets/Texel/version.txt.meta,f
+Assets/TextMesh Pro.meta,f
+Assets/VRWorldToolkit.meta,f
+Assets/cnlohr.meta,f
+CHANGELOG.md,f
+Docs,d
+Docs/Images,d
+Docs/Images/audiozone1.png,f
+Docs/Images/audiozone2.png,f
+Docs/Images/audiozone_mic_defaultzone.png,f
+Docs/Images/audiozone_mic_override.png,f
+Docs/Images/audiozone_stage_defaultzone.png,f
+Docs/Images/audiozone_stage_manager.png,f
+Docs/Images/audiozone_stage_stagezone.png,f
+Docs/Images/main_controls.png,f
+Docs/Images/player_controls_inputevents.png,f
+Docs/Images/player_controls_inputfield.png,f
+Docs/Images/vrcsdk_urlinputfield.png,f
+LICENSE,f
+Packages,d
+Packages/.gitignore,f
+Packages/com.texelsaur.video,d
+Packages/com.texelsaur.video/Editor.meta,f
+Packages/com.texelsaur.video/Editor,d
+Packages/com.texelsaur.video/Editor/Common.meta,f
+Packages/com.texelsaur.video/Editor/Common,d
+Packages/com.texelsaur.video/Editor/Common/ReorderableListDisplay.cs,f
+Packages/com.texelsaur.video/Editor/Common/ReorderableListDisplay.cs.meta,f
+Packages/com.texelsaur.video/Editor/Common/SerializeUtility.cs,f
+Packages/com.texelsaur.video/Editor/Common/SerializeUtility.cs.meta,f
+Packages/com.texelsaur.video/Editor/Common/TXLEditor.cs,f
+Packages/com.texelsaur.video/Editor/Common/TXLEditor.cs.meta,f
+Packages/com.texelsaur.video/Editor/Common/TXLGUI.cs,f
+Packages/com.texelsaur.video/Editor/Common/TXLGUI.cs.meta,f
+Packages/com.texelsaur.video/Editor/Common/TXLUdon.cs,f
+Packages/com.texelsaur.video/Editor/Common/TXLUdon.cs.meta,f
+Packages/com.texelsaur.video/Editor/ControlUtils.cs,f
+Packages/com.texelsaur.video/Editor/ControlUtils.cs.meta,f
+Packages/com.texelsaur.video/Editor/EditorUrlResolver.cs,f
+Packages/com.texelsaur.video/Editor/EditorUrlResolver.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors,d
+Packages/com.texelsaur.video/Editor/Inspectors/ArcConfigInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/ArcConfigInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/AudioManagerInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/AudioManagerInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component,d
+Packages/com.texelsaur.video/Editor/Inspectors/Component/DependentSourceInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/DependentSourceInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/InputProxyInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/InputProxyInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/PlayerControlsInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/PlayerControlsInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/PlaylistDataInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/PlaylistDataInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/ScreenManagerInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/ScreenManagerInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/ScreenPropertyMapInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/ScreenPropertyMapInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/SourceManagerInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/SourceManagerInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/StaticUrlSourceInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/StaticUrlSourceInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source,d
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source/PlaylistInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source/PlaylistInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source/PlaylistQueueInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source/PlaylistQueueInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source/VideoUrlSourceInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/URL Source/VideoUrlSourceInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/UrlRemapperInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/UrlRemapperInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/VideoManagerInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/VideoManagerInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/VideoSourceInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/Component/VideoSourceInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/SyncPlayerInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/SyncPlayerInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/UI.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/UI,d
+Packages/com.texelsaur.video/Editor/Inspectors/UI/BasicPlayerControlsInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/UI/BasicPlayerControlsInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/Inspectors/UI/LocalControlsSlimInspector.cs,f
+Packages/com.texelsaur.video/Editor/Inspectors/UI/LocalControlsSlimInspector.cs.meta,f
+Packages/com.texelsaur.video/Editor/VideoComponentUpdater.cs,f
+Packages/com.texelsaur.video/Editor/VideoComponentUpdater.cs.meta,f
+Packages/com.texelsaur.video/Editor/VideoDefineManager.cs,f
+Packages/com.texelsaur.video/Editor/VideoDefineManager.cs.meta,f
+Packages/com.texelsaur.video/Editor/VideoSourcePreprocess.cs,f
+Packages/com.texelsaur.video/Editor/VideoSourcePreprocess.cs.meta,f
+Packages/com.texelsaur.video/Editor/VideoTxlManager.cs,f
+Packages/com.texelsaur.video/Editor/VideoTxlManager.cs.meta,f
+Packages/com.texelsaur.video/Editor/com.texelsaur.video.Editor.asmdef,f
+Packages/com.texelsaur.video/Editor/com.texelsaur.video.Editor.asmdef.meta,f
+Packages/com.texelsaur.video/README.md,f
+Packages/com.texelsaur.video/README.md.meta,f
+Packages/com.texelsaur.video/Runtime.meta,f
+Packages/com.texelsaur.video/Runtime,d
+Packages/com.texelsaur.video/Runtime/Materials.meta,f
+Packages/com.texelsaur.video/Runtime/Materials,d
+Packages/com.texelsaur.video/Runtime/Materials/MiniPlayerScreen.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/MiniPlayerScreen.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens,d
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenAudio.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenAudio.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenBlack.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenBlack.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenError.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenError.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenErrorBlocked.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenErrorBlocked.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenErrorInvalid.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenErrorInvalid.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenErrorRateLimited.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenErrorRateLimited.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenLoading.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenLoading.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenSync.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/Placeholder Screens/ScreenSync.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/StandardMaterialScreen.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/StandardMaterialScreen.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/StreamCapture.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/StreamCapture.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/StreamOutput.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/StreamOutput.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/StreamOutputVRSL.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/StreamOutputVRSL.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Materials/VideoScreenTXL.mat,f
+Packages/com.texelsaur.video/Runtime/Materials/VideoScreenTXL.mat.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/ARC.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/ARC.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Default AudioDMX.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Default AudioDMX.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Default.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Default.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Global.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Global.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Stereo.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Audio Groups/Stereo.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Fade Zone.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Fade Zone.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Manager.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Manager.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source/BaseAudioSource.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source/BaseAudioSource.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source/BlendAudioSource.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source/BlendAudioSource.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source/OverlayAudioSource.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Audio Source/OverlayAudioSource.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Dependent Source.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Dependent Source.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Playlist.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Playlist.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/PlaylistCatalog.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/PlaylistCatalog.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/PlaylistData.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/PlaylistData.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps/PropertyMap.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps/PropertyMap.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps/RenderOutProperties.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps/RenderOutProperties.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps/VideoTXLProperties.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Property Maps/VideoTXLProperties.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Queue.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Queue.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/RTBlank.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/RTBlank.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/ScreenManager.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/ScreenManager.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Source Manager.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Source Manager.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/SyncPlaybackZone.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/SyncPlaybackZone.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/URL Info Resolver.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/URL Info Resolver.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/URL Remapper.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/URL Remapper.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Video Manager.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Component/Video Manager.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Base.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Base,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Base/Local Video Player Base.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Base/Local Video Player Base.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Base/Sync Video Player Base.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Base/Sync Video Player Base.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Basic Sync Video Player.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Basic Sync Video Player.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Local Video Player AVPro.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Local Video Player AVPro.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Local Video Player Unity.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Local Video Player Unity.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Sync Video Player Full.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Other Video Players/Sync Video Player Full.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/README.md,f
+Packages/com.texelsaur.video/Runtime/Prefabs/README.md.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Sync Video Player.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Sync Video Player.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI,d
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles,d
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles/Black.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles/Black.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles/Gray.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles/Gray.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles/Teal.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Color Profiles/Teal.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Input Proxy.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Input Proxy.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal,d
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Catalog Entry.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Catalog Entry.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Playlist Content.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Playlist Content.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Playlist Entry.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Playlist Entry.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Queue Content.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Queue Content.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Queue Entry Buttons.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Queue Entry Buttons.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Queue Entry.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Queue Entry.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Video Source Button.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Internal/Video Source Button.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Load Playlist Button.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Load Playlist Button.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Load Url Button.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Load Url Button.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/LocalControlsSlim.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/LocalControlsSlim.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Options Panel.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Options Panel.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/PlayerControls.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/PlayerControls.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Playlist UI.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Playlist UI.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Queue UI.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Queue UI.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Video Source UI.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/UI/Video Source UI.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources,d
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro1080.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro1080.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro1080LL.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro1080LL.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro360.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro360.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro360LL.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro360LL.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro720.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro720.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro720LL.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVPro720LL.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVProTemplate.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/AVProTemplate.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/Unity1080.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/Unity1080.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/Unity360.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/Unity360.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/Unity720.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/Unity720.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/UnityTemplate.prefab,f
+Packages/com.texelsaur.video/Runtime/Prefabs/Video Sources/UnityTemplate.prefab.meta,f
+Packages/com.texelsaur.video/Runtime/RenderTextures.meta,f
+Packages/com.texelsaur.video/Runtime/RenderTextures,d
+Packages/com.texelsaur.video/Runtime/RenderTextures/VideoTXLCRT.asset,f
+Packages/com.texelsaur.video/Runtime/RenderTextures/VideoTXLCRT.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts,d
+Packages/com.texelsaur.video/Runtime/Scripts/ACL.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/ACL,d
+Packages/com.texelsaur.video/Runtime/Scripts/ACL/VideoLockAclHandler.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/ACL/VideoLockAclHandler.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/ACL/VideoLockAclHandler.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/ACL/VideoLockAclHandler.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/BasicSyncPlayer.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/BasicSyncPlayer.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/BasicSyncPlayer.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/BasicSyncPlayer.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component,d
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio,d
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/ArcConfig.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/ArcConfig.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/ArcConfig.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/ArcConfig.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannel.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannel.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannel.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannel.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannelGroup.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannelGroup.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannelGroup.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioChannelGroup.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioFadeZone.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioFadeZone.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioFadeZone.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioFadeZone.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioManager.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioManager.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioManager.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/AudioManager.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/SyncAudioManager.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/SyncAudioManager.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/SyncAudioManager.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/Audio/SyncAudioManager.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/DependentSource.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/DependentSource.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/DependentSource.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/DependentSource.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/InputProxy.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/InputProxy.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/InputProxy.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/InputProxy.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/RTBlank.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/RTBlank.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/RTBlank.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/RTBlank.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SRTCaptions.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SRTCaptions.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SRTCaptions.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SRTCaptions.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenManager.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenManager.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenManager.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenManager.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenPropertyMap.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenPropertyMap.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenPropertyMap.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/ScreenPropertyMap.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SourceManager.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SourceManager.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SourceManager.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/SourceManager.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/StaticUrlSource.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/StaticUrlSource.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/StaticUrlSource.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/StaticUrlSource.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source,d
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/Playlist.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/Playlist.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/Playlist.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/Playlist.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistCatalog.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistCatalog.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistCatalog.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistCatalog.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistData.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistData.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistData.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistData.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistQueue.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistQueue.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistQueue.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/PlaylistQueue.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/StreamSource.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/StreamSource.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/StreamSource.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/StreamSource.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/VideoUrlSource.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/URL Source/VideoUrlSource.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlInfoResolver.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlInfoResolver.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlInfoResolver.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlInfoResolver.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlRemapper.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlRemapper.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlRemapper.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/UrlRemapper.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoManager.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoManager.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoManager.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoManager.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSource.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSource.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSource.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSource.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSourceAudioGroup.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSourceAudioGroup.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSourceAudioGroup.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/Component/VideoSourceAudioGroup.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/LocalPlayer.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/LocalPlayer.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/LocalPlayer.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/LocalPlayer.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/SyncPlayer.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/SyncPlayer.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/SyncPlayer.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/SyncPlayer.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/TXLVideoPlayer.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/TXLVideoPlayer.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI,d
+Packages/com.texelsaur.video/Runtime/Scripts/UI/BasicPlayerControls.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/BasicPlayerControls.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/BasicPlayerControls.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/BasicPlayerControls.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/ControlColorProfile.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/ControlColorProfile.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/ControlColorProfile.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/ControlColorProfile.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LoadVideoUrl.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LoadVideoUrl.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LoadVideoUrl.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LoadVideoUrl.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LocalControlsSlim.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LocalControlsSlim.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LocalControlsSlim.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/LocalControlsSlim.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/OptionsUI.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/OptionsUI.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/OptionsUI.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/OptionsUI.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/PlayerControls.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/PlayerControls.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/PlayerControls.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/PlayerControls.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist,d
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUI.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUI.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUI.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUI.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUIEntry.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUIEntry.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUIEntry.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/CatalogUIEntry.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistLoadData.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistLoadData.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistLoadData.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistLoadData.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUI.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUI.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUI.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUI.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUIEntry.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUIEntry.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUIEntry.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Playlist/PlaylistUIEntry.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue,d
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/PlaylistQueueUI.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/PlaylistQueueUI.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/PlaylistQueueUI.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/PlaylistQueueUI.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/QueueUIEntry.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/QueueUIEntry.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/QueueUIEntry.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Queue/QueueUIEntry.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream,d
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUI.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUI.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUI.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUI.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUIEntry.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUIEntry.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUIEntry.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/Stream/StreamUIEntry.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source,d
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUI.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUI.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUI.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUI.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUIBase.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUIBase.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUIButton.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUIButton.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUIButton.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/URL Source/VideoSourceUIButton.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/UrlControl.asset,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/UrlControl.asset.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/UrlControl.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/UI/UrlControl.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Scripts/URLUtil.cs,f
+Packages/com.texelsaur.video/Runtime/Scripts/URLUtil.cs.meta,f
+Packages/com.texelsaur.video/Runtime/Shaders.meta,f
+Packages/com.texelsaur.video/Runtime/Shaders,d
+Packages/com.texelsaur.video/Runtime/Shaders/RealtimeEmissiveGamma.shader,f
+Packages/com.texelsaur.video/Runtime/Shaders/RealtimeEmissiveGamma.shader.meta,f
+Packages/com.texelsaur.video/Runtime/Shaders/RealtimeEmissiveGammaTransp.shader,f
+Packages/com.texelsaur.video/Runtime/Shaders/RealtimeEmissiveGammaTransp.shader.meta,f
+Packages/com.texelsaur.video/Runtime/Shaders/RenderOut.shader,f
+Packages/com.texelsaur.video/Runtime/Shaders/RenderOut.shader.meta,f
+Packages/com.texelsaur.video/Runtime/Shaders/RenderOutVRSL.shader,f
+Packages/com.texelsaur.video/Runtime/Shaders/RenderOutVRSL.shader.meta,f
+Packages/com.texelsaur.video/Runtime/Shaders/UnlitTexture.shader,f
+Packages/com.texelsaur.video/Runtime/Shaders/UnlitTexture.shader.meta,f
+Packages/com.texelsaur.video/Runtime/Shaders/VideoTXL.cginc,f
+Packages/com.texelsaur.video/Runtime/Shaders/VideoTXL.cginc.meta,f
+Packages/com.texelsaur.video/Runtime/Textures.meta,f
+Packages/com.texelsaur.video/Runtime/Textures,d
+Packages/com.texelsaur.video/Runtime/Textures/Black8px.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Black8px.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens,d
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/Error.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/Error.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ErrorBlocked.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ErrorBlocked.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ErrorInvalid.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ErrorInvalid.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ErrorRateLimited.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ErrorRateLimited.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenAudio.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenAudio.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenBlack.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenBlack.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenLoading.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenLoading.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenSynchronizing.jpg,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenSynchronizing.jpg.meta,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenTXL.png,f
+Packages/com.texelsaur.video/Runtime/Textures/Placeholder Screens/ScreenTXL.png.meta,f
+Packages/com.texelsaur.video/Runtime/VideoTXL.USharp.asset,f
+Packages/com.texelsaur.video/Runtime/VideoTXL.USharp.asset.meta,f
+Packages/com.texelsaur.video/Runtime/com.texelsaur.video.asmdef,f
+Packages/com.texelsaur.video/Runtime/com.texelsaur.video.asmdef.meta,f
+Packages/com.texelsaur.video/Runtime/readme.txt,f
+Packages/com.texelsaur.video/Runtime/readme.txt.meta,f
+Packages/com.texelsaur.video/package.json,f
+Packages/com.texelsaur.video/package.json.meta,f
+Packages/manifest.json,f
+Packages/packages-lock.json,f
+Packages/vpm-manifest.json,f
+ProjectSettings,d
+ProjectSettings/AudioManager.asset,f
+ProjectSettings/ClusterInputManager.asset,f
+ProjectSettings/DynamicsManager.asset,f
+ProjectSettings/EditorBuildSettings.asset,f
+ProjectSettings/EditorSettings.asset,f
+ProjectSettings/GraphicsSettings.asset,f
+ProjectSettings/InputManager.asset,f
+ProjectSettings/NavMeshAreas.asset,f
+ProjectSettings/NetworkManager.asset,f
+ProjectSettings/PackageManagerSettings.asset,f
+ProjectSettings/Packages,d
+ProjectSettings/Packages/com.vrchat.base,d
+ProjectSettings/Packages/com.vrchat.base/settings.json,f
+ProjectSettings/Physics2DSettings.asset,f
+ProjectSettings/PresetManager.asset,f
+ProjectSettings/ProjectSettings.asset,f
+ProjectSettings/ProjectVersion.txt,f
+ProjectSettings/QualitySettings.asset,f
+ProjectSettings/TagManager.asset,f
+ProjectSettings/TimeManager.asset,f
+ProjectSettings/UnityConnectSettings.asset,f
+ProjectSettings/VFXManager.asset,f
+ProjectSettings/XRSettings.asset,f
+README.md,f
+Website,d
+Website/app.js,f
+Website/banner.png,f
+Website/favicon.ico,f
+Website/index.html,f
+Website/styles.css,f

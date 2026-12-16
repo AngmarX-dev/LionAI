@@ -1,0 +1,296 @@
+.gitignore,f
+LICENSE,f
+README.md,f
+__init__.py,f
+attention_masks.py,f
+aura,d
+aura/mmdit.py,f
+beta,d
+beta/__init__.py,f
+beta/constants.py,f
+beta/deis_coefficients.py,f
+beta/noise_classes.py,f
+beta/phi_functions.py,f
+beta/rk_coefficients_beta.py,f
+beta/rk_guide_func_beta.py,f
+beta/rk_method_beta.py,f
+beta/rk_noise_sampler_beta.py,f
+beta/rk_sampler_beta.py,f
+beta/samplers.py,f
+beta/samplers_extensions.py,f
+chroma,d
+chroma/layers.py,f
+chroma/math.py,f
+chroma/model.py,f
+conditioning.py,f
+example_workflows,d
+example_workflows/blur_killing_style_guides,d
+example_workflows/blur_killing_style_guides/1.png,f
+example_workflows/blur_killing_style_guides/10.jpg,f
+example_workflows/blur_killing_style_guides/11.jpg,f
+example_workflows/blur_killing_style_guides/2.webp,f
+example_workflows/blur_killing_style_guides/3.jpg,f
+example_workflows/blur_killing_style_guides/4.jpg,f
+example_workflows/blur_killing_style_guides/5.jpeg,f
+example_workflows/blur_killing_style_guides/6.webp,f
+example_workflows/blur_killing_style_guides/7.jpg,f
+example_workflows/blur_killing_style_guides/8.jpg,f
+example_workflows/blur_killing_style_guides/9.jpg,f
+example_workflows/chroma regional antiblur WF.jpg,f
+example_workflows/chroma regional antiblur.jpg,f
+example_workflows/chroma regional antiblur.json,f
+example_workflows/chroma txt2img WF.jpg,f
+example_workflows/chroma txt2img.json,f
+example_workflows/comparison ksampler vs csksampler chain workflows.jpg,f
+example_workflows/comparison ksampler vs csksampler chain workflows.json,f
+example_workflows/flux faceswap WF.jpg,f
+example_workflows/flux faceswap sync WF.jpg,f
+example_workflows/flux faceswap sync pulid WF.jpg,f
+example_workflows/flux faceswap sync pulid.json,f
+example_workflows/flux faceswap sync.json,f
+example_workflows/flux faceswap.jpg,f
+example_workflows/flux faceswap.json,f
+example_workflows/flux inpaint area (source image).jpg,f
+example_workflows/flux inpaint area WF.jpg,f
+example_workflows/flux inpaint area.jpg,f
+example_workflows/flux inpaint area.json,f
+example_workflows/flux inpaint bongmath.jpg,f
+example_workflows/flux inpaint bongmath.json,f
+example_workflows/flux inpainting input.jpg,f
+example_workflows/flux inpainting.jpg,f
+example_workflows/flux inpainting.json,f
+example_workflows/flux inpainting.png,f
+example_workflows/flux regional antiblur WF.jpg,f
+example_workflows/flux regional antiblur.jpg,f
+example_workflows/flux regional antiblur.json,f
+example_workflows/flux regional redux (2 zone) WF.jpg,f
+example_workflows/flux regional redux (2 zone).jpg,f
+example_workflows/flux regional redux (2 zone).json,f
+example_workflows/flux regional redux (3 zone) WF.jpg,f
+example_workflows/flux regional redux (3 zone).jpg,f
+"example_workflows/flux regional redux (3 zone, nested) WF.jpg",f
+"example_workflows/flux regional redux (3 zone, nested).jpg",f
+"example_workflows/flux regional redux (3 zone, nested).json",f
+"example_workflows/flux regional redux (3 zone, overlapping) WF.jpg",f
+"example_workflows/flux regional redux (3 zone, overlapping).jpg",f
+"example_workflows/flux regional redux (3 zone, overlapping).json",f
+example_workflows/flux regional redux (3 zones).json,f
+example_workflows/flux style antiblur (input).jpg,f
+example_workflows/flux style antiblur WF.jpg,f
+example_workflows/flux style antiblur.jpg,f
+example_workflows/flux style antiblur.json,f
+example_workflows/flux style transfer gguf WF.jpg,f
+example_workflows/flux style transfer gguf.jpg,f
+example_workflows/flux style transfer gguf.json,f
+example_workflows/flux upscale thumbnail large (input).png,f
+example_workflows/flux upscale thumbnail large multistage.jpg,f
+example_workflows/flux upscale thumbnail large multistage.json,f
+example_workflows/flux upscale thumbnail large.jpg,f
+example_workflows/flux upscale thumbnail large.json,f
+example_workflows/flux upscale thumbnail widescreen WF.jpg,f
+example_workflows/flux upscale thumbnail widescreen.jpg,f
+example_workflows/flux upscale thumbnail widescreen.json,f
+example_workflows/hidream guide data projection WF.jpg,f
+example_workflows/hidream guide data projection.jpg,f
+example_workflows/hidream guide data projection.json,f
+example_workflows/hidream guide epsilon projection WF.jpg,f
+example_workflows/hidream guide epsilon projection.jpg,f
+example_workflows/hidream guide epsilon projection.json,f
+example_workflows/hidream guide flow WF.jpg,f
+example_workflows/hidream guide flow.jpg,f
+example_workflows/hidream guide flow.json,f
+example_workflows/hidream guide fully_pseudoimplicit WF.jpg,f
+example_workflows/hidream guide fully_pseudoimplicit.jpg,f
+example_workflows/hidream guide fully_pseudoimplicit.json,f
+example_workflows/hidream guide lure WF.jpg,f
+example_workflows/hidream guide lure.jpg,f
+example_workflows/hidream guide lure.json,f
+example_workflows/hidream guide pseudoimplicit WF.jpg,f
+example_workflows/hidream guide pseudoimplicit.jpg,f
+example_workflows/hidream guide pseudoimplicit.json,f
+example_workflows/hidream hires fix WF.jpg,f
+example_workflows/hidream hires fix.jpg,f
+example_workflows/hidream hires fix.json,f
+example_workflows/hidream regional 3 zones.jpg,f
+example_workflows/hidream regional 3 zones.json,f
+example_workflows/hidream regional 3 zones.png,f
+example_workflows/hidream regional antiblur WF.jpg,f
+example_workflows/hidream regional antiblur.jpg,f
+example_workflows/hidream regional antiblur.json,f
+example_workflows/hidream style antiblur (input).jpg,f
+example_workflows/hidream style antiblur WF.jpg,f
+example_workflows/hidream style antiblur.jpg,f
+example_workflows/hidream style antiblur.json,f
+example_workflows/hidream style transfer (input).png,f
+example_workflows/hidream style transfer (style reference).png,f
+example_workflows/hidream style transfer txt2img WF.jpg,f
+example_workflows/hidream style transfer txt2img.jpg,f
+example_workflows/hidream style transfer txt2img.json,f
+example_workflows/hidream style transfer v2 (bypassed style node).jpg,f
+example_workflows/hidream style transfer v2 (composition).jpg,f
+example_workflows/hidream style transfer v2 (style).jpg,f
+example_workflows/hidream style transfer v2 WF.jpg,f
+example_workflows/hidream style transfer v2.jpg,f
+example_workflows/hidream style transfer v2.json,f
+example_workflows/hidream style transfer.jpg,f
+example_workflows/hidream style transfer.json,f
+example_workflows/hidream style transfer.png,f
+example_workflows/hidream txt2img WF.jpg,f
+example_workflows/hidream txt2img.jpg,f
+example_workflows/hidream txt2img.json,f
+example_workflows/hidream unsampling 30 steps WF.jpg,f
+example_workflows/hidream unsampling 30 steps.jpg,f
+example_workflows/hidream unsampling WF.jpg,f
+example_workflows/hidream unsampling data WF.jpg,f
+example_workflows/hidream unsampling data WF.json,f
+example_workflows/hidream unsampling data.jpg,f
+example_workflows/hidream unsampling data.json,f
+example_workflows/hidream unsampling pseudoimplicit WF.jpg,f
+example_workflows/hidream unsampling pseudoimplicit.jpg,f
+example_workflows/hidream unsampling pseudoimplicit.json,f
+example_workflows/hidream unsampling.jpg,f
+example_workflows/hidream unsampling.json,f
+example_workflows/intro to clownsampling.jpg,f
+example_workflows/intro to clownsampling.json,f
+example_workflows/sd35 medium unsampling WF.jpg,f
+example_workflows/sd35 medium unsampling data WF.jpg,f
+example_workflows/sd35 medium unsampling data.jpg,f
+example_workflows/sd35 medium unsampling data.json,f
+example_workflows/sd35 medium unsampling input.jpg,f
+example_workflows/sd35 medium unsampling.jpg,f
+example_workflows/sd35 medium unsampling.json,f
+example_workflows/sdxl inpainting WF.jpg,f
+example_workflows/sdxl inpainting input.png,f
+example_workflows/sdxl inpainting.jpg,f
+example_workflows/sdxl regional antiblur WF.jpg,f
+example_workflows/sdxl regional antiblur.jpg,f
+example_workflows/sdxl regional antiblur.json,f
+example_workflows/sdxl style transfer WF.jpg,f
+example_workflows/sdxl style transfer.jpg,f
+example_workflows/sdxl style transfer.json,f
+example_workflows/style transfer WF.jpg,f
+example_workflows/style transfer.json,f
+example_workflows/ultracascade txt2img WF.jpg,f
+example_workflows/ultracascade txt2img style transfer (guide).jpg,f
+example_workflows/ultracascade txt2img style transfer WF.jpg,f
+example_workflows/ultracascade txt2img style transfer.jpg,f
+example_workflows/ultracascade txt2img style transfer.json,f
+example_workflows/ultracascade txt2img.jpg,f
+example_workflows/ultracascade txt2img.json,f
+example_workflows/wan img2vid 720p (fp8 fast) WF.jpg,f
+example_workflows/wan img2vid 720p (fp8 fast).jpg,f
+example_workflows/wan img2vid 720p (fp8 fast).json,f
+example_workflows/wan txt2img (fp8 fast) WF.jpg,f
+example_workflows/wan txt2img (fp8 fast).jpg,f
+example_workflows/wan txt2img (fp8 fast).json,f
+example_workflows/wan vid2vid WF.jpg,f
+example_workflows/wan vid2vid.jpg,f
+example_workflows/wan vid2vid.json,f
+example_workflows/wan vid2vid.webp,f
+flux,d
+flux/controlnet.py,f
+flux/layers.py,f
+flux/math.py,f
+flux/model.py,f
+flux/redux.py,f
+helper.py,f
+helper_sigma_preview_image_preproc.py,f
+hidream,d
+hidream/model.py,f
+images.py,f
+latent_images.py,f
+latents.py,f
+legacy,d
+legacy/__init__.py,f
+legacy/conditioning.py,f
+legacy/constants.py,f
+legacy/deis_coefficients.py,f
+legacy/flux,d
+legacy/flux/controlnet.py,f
+legacy/flux/layers.py,f
+legacy/flux/math.py,f
+legacy/flux/model.py,f
+legacy/flux/redux.py,f
+legacy/helper.py,f
+legacy/latents.py,f
+legacy/legacy_sampler_rk.py,f
+legacy/legacy_samplers.py,f
+legacy/models.py,f
+legacy/noise_classes.py,f
+legacy/noise_sigmas_timesteps_scaling.py,f
+legacy/phi_functions.py,f
+legacy/rk_coefficients.py,f
+legacy/rk_guide_func.py,f
+legacy/rk_method.py,f
+legacy/rk_sampler.py,f
+legacy/samplers.py,f
+legacy/samplers_extensions.py,f
+legacy/samplers_tiled.py,f
+legacy/sigmas.py,f
+legacy/tiling.py,f
+lightricks,d
+lightricks/model.py,f
+lightricks/symmetric_patchifier.py,f
+lightricks/vae,d
+lightricks/vae/causal_conv3d.py,f
+lightricks/vae/causal_video_autoencoder.py,f
+lightricks/vae/conv_nd_factory.py,f
+lightricks/vae/dual_conv3d.py,f
+lightricks/vae/pixel_norm.py,f
+loaders.py,f
+misc_scripts,d
+misc_scripts/replace_metadata.py,f
+models.py,f
+nodes_latents.py,f
+nodes_misc.py,f
+nodes_precision.py,f
+requirements.txt,f
+res4lyf.py,f
+rk_method_beta.py,f
+samplers_extensions.py,f
+sd,d
+sd/attention.py,f
+sd/openaimodel.py,f
+sd35,d
+sd35/mmdit.py,f
+sigmas.py,f
+style_transfer.py,f
+wan,d
+wan/model.py,f
+wan/vae.py,f
+web,d
+web/js,d
+web/js/RES4LYF_dynamicWidgets.js,f
+web/js/conditioningToBase64.js,f
+web/js/res4lyf.default.json,f
+workflows,d
+workflows/img2img dual guided masked unsampling SD35M input1.png,f
+workflows/img2img dual guided masked unsampling SD35M input2.png,f
+workflows/img2img dual guided masked unsampling SD35M mask.png,f
+workflows/img2img dual guided masked unsampling SD35M output.png,f
+workflows/img2img dual guided masked unsampling SD35M.png,f
+workflows/img2img guided unsampling SD35M input.png,f
+workflows/img2img guided unsampling SD35M output.png,f
+workflows/img2img guided unsampling SD35M.png,f
+workflows/img2img unsampling SD35L input.png,f
+workflows/img2img unsampling SD35L output.png,f
+workflows/img2img unsampling SD35L.png,f
+workflows/img2img unsampling SDXL input.png,f
+workflows/img2img unsampling SDXL output.png,f
+workflows/img2img unsampling SDXL.png,f
+workflows/inpainting WF flux.png,f
+workflows/inpainting flux.png,f
+workflows/txt2img SD35M output.png,f
+workflows/txt2img SD35M.png,f
+workflows/txt2img WF flux.png,f
+workflows/txt2img dual guides masked WF flux.png,f
+workflows/txt2img dual guides masked flux.png,f
+workflows/txt2img dual guides with mask SD35M input1.png,f
+workflows/txt2img dual guides with mask SD35M input2.png,f
+workflows/txt2img dual guides with mask SD35M mask.png,f
+workflows/txt2img dual guides with mask SD35M output.png,f
+workflows/txt2img dual guides with mask SD35M.png,f
+workflows/txt2img flux.png,f
+workflows/txt2img guided SD35M input.png,f
+workflows/txt2img guided SD35M output.png,f
+workflows/txt2img guided SD35M.png,f

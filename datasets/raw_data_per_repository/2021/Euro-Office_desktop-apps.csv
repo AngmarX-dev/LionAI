@@ -1,0 +1,2235 @@
+.gitattributes,f
+.gitignore,f
+LICENSE.txt,f
+Makefile,f
+README.md,f
+common,d
+common/converter,d
+common/converter/DoctRenderer.config,f
+common/converter/empty,d
+common/converter/empty/cs-CZ,d
+common/converter/empty/cs-CZ/new.docx,f
+common/converter/empty/cs-CZ/new.pptx,f
+common/converter/empty/cs-CZ/new.xlsx,f
+common/converter/empty/de-DE,d
+common/converter/empty/de-DE/new.docx,f
+common/converter/empty/de-DE/new.pptx,f
+common/converter/empty/de-DE/new.xlsx,f
+common/converter/empty/es-ES,d
+common/converter/empty/es-ES/new.docx,f
+common/converter/empty/es-ES/new.pptx,f
+common/converter/empty/es-ES/new.xlsx,f
+common/converter/empty/fr-FR,d
+common/converter/empty/fr-FR/new.docx,f
+common/converter/empty/fr-FR/new.pptx,f
+common/converter/empty/fr-FR/new.xlsx,f
+common/converter/empty/in_new.docx,f
+common/converter/empty/in_new.pptx,f
+common/converter/empty/in_new.xlsx,f
+common/converter/empty/it-IT,d
+common/converter/empty/it-IT/new.docx,f
+common/converter/empty/it-IT/new.pptx,f
+common/converter/empty/it-IT/new.xlsx,f
+common/converter/empty/mm_new.docx,f
+common/converter/empty/mm_new.pptx,f
+common/converter/empty/mm_new.xlsx,f
+common/converter/empty/pt-BR,d
+common/converter/empty/pt-BR/new.docx,f
+common/converter/empty/pt-BR/new.pptx,f
+common/converter/empty/pt-BR/new.xlsx,f
+common/converter/empty/ru-RU,d
+common/converter/empty/ru-RU/new.docx,f
+common/converter/empty/ru-RU/new.pptx,f
+common/converter/empty/ru-RU/new.xlsx,f
+common/loginpage,d
+common/loginpage/addon,d
+common/loginpage/addon/externalcloud.json,f
+common/loginpage/build,d
+common/loginpage/build/Gruntfile.js,f
+common/loginpage/build/package.json,f
+common/loginpage/build/startpage.json,f
+common/loginpage/locale,d
+common/loginpage/locale/ca.js,f
+common/loginpage/locale/da.js,f
+common/loginpage/locale/el.js,f
+common/loginpage/locale/fi.js,f
+common/loginpage/locale/ga.js,f
+common/loginpage/locale/hi.js,f
+common/loginpage/locale/hr.js,f
+common/loginpage/locale/hu.js,f
+common/loginpage/locale/hy.ts,f
+common/loginpage/locale/in.js,f
+common/loginpage/locale/ru.js,f
+common/loginpage/providers,d
+common/loginpage/providers/kdrive,d
+common/loginpage/providers/kdrive/assets,d
+common/loginpage/providers/kdrive/assets/buttonlogo.svg,f
+common/loginpage/providers/kdrive/assets/buttonlogo_dark.svg,f
+common/loginpage/providers/kdrive/assets/listicon.svg,f
+common/loginpage/providers/kdrive/assets/listicon_dark.svg,f
+common/loginpage/providers/kdrive/config.json,f
+common/loginpage/providers/liferay,d
+common/loginpage/providers/liferay/assets,d
+common/loginpage/providers/liferay/assets/buttonlogo.svg,f
+common/loginpage/providers/liferay/assets/buttonlogo_dark.svg,f
+common/loginpage/providers/liferay/assets/listicon.svg,f
+common/loginpage/providers/liferay/assets/listicon_dark.svg,f
+common/loginpage/providers/liferay/config.json,f
+common/loginpage/providers/nextcloud,d
+common/loginpage/providers/nextcloud/assets,d
+common/loginpage/providers/nextcloud/assets/buttonlogo.svg,f
+common/loginpage/providers/nextcloud/assets/buttonlogo_dark.svg,f
+common/loginpage/providers/nextcloud/assets/listicon.svg,f
+common/loginpage/providers/nextcloud/assets/listicon_dark.svg,f
+common/loginpage/providers/nextcloud/config.json,f
+common/loginpage/providers/onlyoffice,d
+common/loginpage/providers/onlyoffice/assets,d
+common/loginpage/providers/onlyoffice/assets/buttonlogo.svg,f
+common/loginpage/providers/onlyoffice/assets/buttonlogo_dark.svg,f
+common/loginpage/providers/onlyoffice/assets/listicon.svg,f
+common/loginpage/providers/onlyoffice/assets/listicon_dark.svg,f
+common/loginpage/providers/onlyoffice/config.json,f
+common/loginpage/providers/owncloud,d
+common/loginpage/providers/owncloud/assets,d
+common/loginpage/providers/owncloud/assets/buttonlogo.svg,f
+common/loginpage/providers/owncloud/assets/buttonlogo_dark.svg,f
+common/loginpage/providers/owncloud/assets/listicon.svg,f
+common/loginpage/providers/owncloud/assets/listicon_dark.svg,f
+common/loginpage/providers/owncloud/config.json,f
+common/loginpage/providers/seafile,d
+common/loginpage/providers/seafile/assets,d
+common/loginpage/providers/seafile/assets/buttonlogo.svg,f
+common/loginpage/providers/seafile/assets/buttonlogo_dark.svg,f
+common/loginpage/providers/seafile/assets/listicon.svg,f
+common/loginpage/providers/seafile/assets/listicon_dark.svg,f
+common/loginpage/providers/seafile/config.json,f
+common/loginpage/res,d
+common/loginpage/res/img,d
+common/loginpage/res/img/connect1.svg,f
+common/loginpage/res/img/connect1_dark.svg,f
+common/loginpage/res/img/connect2.svg,f
+common/loginpage/res/img/connect2_dark.svg,f
+common/loginpage/res/img/connect3.svg,f
+common/loginpage/res/img/connect3_dark.svg,f
+common/loginpage/res/img/icon_portals.svg,f
+common/loginpage/res/img/logo.svg,f
+common/loginpage/res/img/spinner-dark.png,f
+common/loginpage/res/img/spinner-dark@2x.png,f
+common/loginpage/res/img/spinner-light.png,f
+common/loginpage/res/img/spinner-light@2x.png,f
+common/loginpage/res/img/welcome.svg,f
+common/loginpage/res/img/welcome_dark.svg,f
+common/loginpage/src,d
+common/loginpage/src/base.js,f
+common/loginpage/src/css,d
+common/loginpage/src/css/colors.less,f
+common/loginpage/src/css/colors_classic.less,f
+common/loginpage/src/css/colors_dark.less,f
+common/loginpage/src/css/component.less,f
+common/loginpage/src/css/loader.less,f
+common/loginpage/src/css/variables.less,f
+common/loginpage/src/css/window.less,f
+common/loginpage/src/dialogconnect.js,f
+common/loginpage/src/dlglogin.js,f
+common/loginpage/src/events.js,f
+common/loginpage/src/formats.png,f
+common/loginpage/src/formats@1.25x.png,f
+common/loginpage/src/formats@1.5x.png,f
+common/loginpage/src/formats@1.75x.png,f
+common/loginpage/src/formats@2x.png,f
+common/loginpage/src/htmlutils.js,f
+common/loginpage/src/index.html,f
+common/loginpage/src/index.html.deploy,f
+common/loginpage/src/locale.js,f
+common/loginpage/src/menu.js,f
+common/loginpage/src/model.js,f
+common/loginpage/src/panelabout.js,f
+common/loginpage/src/panelconnect.js,f
+common/loginpage/src/panelexternal.js,f
+common/loginpage/src/panelfolders.js,f
+common/loginpage/src/panelrecent.js,f
+common/loginpage/src/panels.js,f
+common/loginpage/src/panelsettings.js,f
+common/loginpage/src/panelwelcome.js,f
+common/loginpage/src/sdk.js,f
+common/loginpage/src/sprite.png,f
+common/loginpage/src/sprite@1.25x.png,f
+common/loginpage/src/sprite@1.5x.png,f
+common/loginpage/src/sprite@1.75x.png,f
+common/loginpage/src/sprite@2x.png,f
+common/loginpage/src/styles.less,f
+common/loginpage/src/utils.js,f
+common/loginpage/src/welcome_image_small.png,f
+common/loginpage/vendor,d
+common/loginpage/vendor/bootstrap-select,d
+common/loginpage/vendor/bootstrap-select/CHANGELOG.md,f
+common/loginpage/vendor/bootstrap-select/CONTRIBUTING.md,f
+common/loginpage/vendor/bootstrap-select/Gruntfile.js,f
+common/loginpage/vendor/bootstrap-select/LICENSE,f
+common/loginpage/vendor/bootstrap-select/README.md,f
+common/loginpage/vendor/bootstrap-select/bower.json,f
+common/loginpage/vendor/bootstrap-select/composer.json,f
+common/loginpage/vendor/bootstrap-select/dist,d
+common/loginpage/vendor/bootstrap-select/dist/css,d
+common/loginpage/vendor/bootstrap-select/dist/css/bootstrap-select.css,f
+common/loginpage/vendor/bootstrap-select/dist/css/bootstrap-select.css.map,f
+common/loginpage/vendor/bootstrap-select/dist/css/bootstrap-select.min.css,f
+common/loginpage/vendor/bootstrap-select/dist/js,d
+common/loginpage/vendor/bootstrap-select/dist/js/bootstrap-select.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/bootstrap-select.js.map,f
+common/loginpage/vendor/bootstrap-select/dist/js/bootstrap-select.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n,d
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ar_AR.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ar_AR.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-bg_BG.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-bg_BG.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-cs_CZ.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-cs_CZ.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-da_DK.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-da_DK.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-de_DE.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-de_DE.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-en_US.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-en_US.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-es_CL.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-es_CL.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-es_ES.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-es_ES.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-et_EE.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-et_EE.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-eu.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-eu.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-fa_IR.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-fa_IR.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-fi_FI.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-fi_FI.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-fr_FR.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-fr_FR.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-hr_HR.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-hr_HR.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-hu_HU.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-hu_HU.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-id_ID.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-id_ID.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-it_IT.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-it_IT.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ja_JP.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ja_JP.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-kh_KM.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-kh_KM.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ko_KR.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ko_KR.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-lt_LT.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-lt_LT.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-nb_NO.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-nb_NO.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-nl_NL.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-nl_NL.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-pl_PL.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-pl_PL.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-pt_BR.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-pt_BR.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-pt_PT.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-pt_PT.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ro_RO.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ro_RO.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ru_RU.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ru_RU.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-sk_SK.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-sk_SK.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-sl_SI.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-sl_SI.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-sv_SE.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-sv_SE.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-tr_TR.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-tr_TR.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ua_UA.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-ua_UA.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-vi_VN.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-vi_VN.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-zh_CN.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-zh_CN.min.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-zh_TW.js,f
+common/loginpage/vendor/bootstrap-select/dist/js/i18n/defaults-zh_TW.min.js,f
+common/loginpage/vendor/bootstrap-select/less,d
+common/loginpage/vendor/bootstrap-select/less/bootstrap-select.less,f
+common/loginpage/vendor/bootstrap-select/less/variables.less,f
+common/loginpage/vendor/bootstrap-select/package.json,f
+common/loginpage/vendor/bootstrap-select/tests,d
+common/loginpage/vendor/bootstrap-select/tests/bootstrap3.html,f
+common/loginpage/vendor/bootstrap-select/tests/bootstrap4.html,f
+common/loginpage/vendor/bootstrap,d
+common/loginpage/vendor/bootstrap/bootstrap.mods.js,f
+common/loginpage/vendor/bootstrap/dropdown.js,f
+common/loginpage/vendor/bootstrap/dropdowns.less,f
+common/loginpage/vendor/bootstrap/variables.less,f
+common/loginpage/vendor/jquery,d
+common/loginpage/vendor/jquery/.bower.json,f
+common/loginpage/vendor/jquery/.gitignore,f
+common/loginpage/vendor/jquery/README.md,f
+common/loginpage/vendor/jquery/bower.json,f
+common/loginpage/vendor/jquery/component.json,f
+common/loginpage/vendor/jquery/composer.json,f
+common/loginpage/vendor/jquery/jquery-migrate.js,f
+common/loginpage/vendor/jquery/jquery-migrate.min.js,f
+common/loginpage/vendor/jquery/jquery.js,f
+common/loginpage/vendor/jquery/jquery.min.js,f
+common/loginpage/vendor/jquery/jquery.min.map,f
+common/loginpage/vendor/jquery/package.json,f
+common/loginpage/vendor/less,d
+common/loginpage/vendor/less/.bower.json,f
+common/loginpage/vendor/less/dist,d
+common/loginpage/vendor/less/dist/less.js,f
+common/loginpage/vendor/less/dist/less.min.js,f
+common/loginpage/vendor/less/dist/less.min.js.map,f
+common/loginpage/vendor/svg-injector,d
+common/loginpage/vendor/svg-injector/svg-injector.map.js,f
+common/loginpage/vendor/svg-injector/svg-injector.min.js,f
+common/package,d
+common/package/fonts,d
+common/package/fonts/ASANA.TTC,f
+common/package/fonts/Carlito-Bold.ttf,f
+common/package/fonts/Carlito-BoldItalic.ttf,f
+common/package/fonts/Carlito-Italic.ttf,f
+common/package/fonts/Carlito-Regular.ttf,f
+common/package/fonts/Comic_Sans_MS.ttf,f
+common/package/fonts/Comic_Sans_MS_Bold.ttf,f
+common/package/fonts/LICENSE.txt,f
+common/package/fonts/OpenSans-Bold.ttf,f
+common/package/fonts/OpenSans-BoldItalic.ttf,f
+common/package/fonts/OpenSans-ExtraBold.ttf,f
+common/package/fonts/OpenSans-ExtraBoldItalic.ttf,f
+common/package/fonts/OpenSans-Italic.ttf,f
+common/package/fonts/OpenSans-Light.ttf,f
+common/package/fonts/OpenSans-LightItalic.ttf,f
+common/package/fonts/OpenSans-Regular.ttf,f
+common/package/fonts/OpenSans-Semibold.ttf,f
+common/package/fonts/OpenSans-SemiboldItalic.ttf,f
+common/package/fonts/ariblk.ttf,f
+common/package/fonts/caladea-bold.ttf,f
+common/package/fonts/caladea-bolditalic.ttf,f
+common/package/fonts/caladea-italic.ttf,f
+common/package/fonts/caladea-regular.ttf,f
+common/package/license,d
+common/package/license/3dparty,d
+common/package/license/3dparty/3DPARTYLICENSE,f
+common/package/license/agpl-3.0.htm,f
+common/package/license/agpl-3.0.rtf,f
+macos,d
+macos/Gemfile,f
+macos/Localization,d
+macos/Localization/be.xliff,f
+macos/Localization/bg.xliff,f
+macos/Localization/ca.xliff,f
+macos/Localization/cs.xliff,f
+macos/Localization/da.xliff,f
+macos/Localization/de.xliff,f
+macos/Localization/el-GR.xliff,f
+macos/Localization/el.xliff,f
+macos/Localization/en.xliff,f
+macos/Localization/es.xliff,f
+macos/Localization/et.xliff,f
+macos/Localization/fi.xliff,f
+macos/Localization/fr.xliff,f
+macos/Localization/ga.xliff,f
+macos/Localization/gl.xliff,f
+macos/Localization/hi.xliff,f
+macos/Localization/hr.xliff,f
+macos/Localization/hu.xliff,f
+macos/Localization/hy.xliff,f
+macos/Localization/in.xliff,f
+macos/Localization/it.xliff,f
+macos/Localization/jp.xliff,f
+macos/Localization/ko.xliff,f
+macos/Localization/lo.xliff,f
+macos/Localization/lt.xliff,f
+macos/Localization/lv.xliff,f
+macos/Localization/nl.xliff,f
+macos/Localization/nn.xliff,f
+macos/Localization/pl.xliff,f
+macos/Localization/pt-BR.xliff,f
+macos/Localization/pt-PT.xliff,f
+macos/Localization/ro.xliff,f
+macos/Localization/ru.xliff,f
+macos/Localization/sk.xliff,f
+macos/Localization/sl.xliff,f
+macos/Localization/sv.xliff,f
+macos/Localization/tr.xliff,f
+macos/Localization/uk.xliff,f
+macos/Localization/vi.xliff,f
+macos/Localization/zh-Hans-CN.xliff,f
+macos/Localization/zh-Hant.xliff,f
+macos/ONLYOFFICE.xcodeproj,d
+macos/ONLYOFFICE.xcodeproj/project.pbxproj,f
+macos/ONLYOFFICE.xcodeproj/project.xcworkspace,d
+macos/ONLYOFFICE.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+macos/ONLYOFFICE.xcodeproj/project.xcworkspace/xcshareddata,d
+macos/ONLYOFFICE.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+macos/ONLYOFFICE.xcodeproj/xcshareddata,d
+macos/ONLYOFFICE.xcodeproj/xcshareddata/xcschemes,d
+macos/ONLYOFFICE.xcodeproj/xcshareddata/xcschemes/Localization.xcscheme,f
+macos/ONLYOFFICE.xcodeproj/xcshareddata/xcschemes/ONLYOFFICE-arm.xcscheme,f
+macos/ONLYOFFICE.xcodeproj/xcshareddata/xcschemes/ONLYOFFICE-v8.xcscheme,f
+macos/ONLYOFFICE.xcodeproj/xcshareddata/xcschemes/ONLYOFFICE-x86_64.xcscheme,f
+macos/ONLYOFFICE,d
+macos/ONLYOFFICE/AppDelegate.h,f
+macos/ONLYOFFICE/AppDelegate.mm,f
+macos/ONLYOFFICE/Base.lproj,d
+macos/ONLYOFFICE/Base.lproj/Document-Sign.storyboard,f
+macos/ONLYOFFICE/Base.lproj/Localizable.strings,f
+macos/ONLYOFFICE/Base.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/Base.lproj/Main.storyboard,f
+macos/ONLYOFFICE/Base.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/Base.lproj/Presentation-Reporter.storyboard,f
+macos/ONLYOFFICE/Code,d
+macos/ONLYOFFICE/Code/Controllers,d
+macos/ONLYOFFICE/Code/Controllers/About,d
+macos/ONLYOFFICE/Code/Controllers/About/ASCAboutController.h,f
+macos/ONLYOFFICE/Code/Controllers/About/ASCAboutController.m,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview,d
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificatePreviewController.h,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificatePreviewController.m,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificatePreviewTextViewController.h,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificatePreviewTextViewController.m,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificatePreviewTextWindowController.h,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificatePreviewTextWindowController.m,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificateQLPreview.h,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificateQLPreview.m,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificateQLPreviewController.h,f
+macos/ONLYOFFICE/Code/Controllers/CertificatePreview/ASCCertificateQLPreviewController.m,f
+macos/ONLYOFFICE/Code/Controllers/Common,d
+macos/ONLYOFFICE/Code/Controllers/Common/ASCApplicationManager.h,f
+macos/ONLYOFFICE/Code/Controllers/Common/ASCApplicationManager.mm,f
+macos/ONLYOFFICE/Code/Controllers/Common/ASCCommonViewController.h,f
+macos/ONLYOFFICE/Code/Controllers/Common/ASCCommonViewController.mm,f
+macos/ONLYOFFICE/Code/Controllers/Common/ASCEventsController.h,f
+macos/ONLYOFFICE/Code/Controllers/Common/ASCEventsController.mm,f
+macos/ONLYOFFICE/Code/Controllers/Common/ASCExternalController.h,f
+macos/ONLYOFFICE/Code/Controllers/Common/ASCExternalController.m,f
+macos/ONLYOFFICE/Code/Controllers/DocumentSignature,d
+macos/ONLYOFFICE/Code/Controllers/DocumentSignature/ASCDocSignController.h,f
+macos/ONLYOFFICE/Code/Controllers/DocumentSignature/ASCDocSignController.mm,f
+macos/ONLYOFFICE/Code/Controllers/DocumentSignature/ASCDocumentSignatureController.h,f
+macos/ONLYOFFICE/Code/Controllers/DocumentSignature/ASCDocumentSignatureController.m,f
+macos/ONLYOFFICE/Code/Controllers/DocumentSignature/ASCDocumentSignatureStepController.h,f
+macos/ONLYOFFICE/Code/Controllers/DocumentSignature/ASCDocumentSignatureStepController.mm,f
+macos/ONLYOFFICE/Code/Controllers/Download,d
+macos/ONLYOFFICE/Code/Controllers/Download/ASCDownloadController.h,f
+macos/ONLYOFFICE/Code/Controllers/Download/ASCDownloadController.mm,f
+macos/ONLYOFFICE/Code/Controllers/Download/ASCDownloadViewController.h,f
+macos/ONLYOFFICE/Code/Controllers/Download/ASCDownloadViewController.m,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow,d
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTabViewController.h,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTabViewController.m,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTitleBarController.h,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTitleBarController.m,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTitleWindow.h,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTitleWindow.m,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTitleWindowController.h,f
+macos/ONLYOFFICE/Code/Controllers/MainWindow/ASCTitleWindowController.mm,f
+macos/ONLYOFFICE/Code/Controllers/PresentationReporter,d
+macos/ONLYOFFICE/Code/Controllers/PresentationReporter/ASCPresentationReporter.h,f
+macos/ONLYOFFICE/Code/Controllers/PresentationReporter/ASCPresentationReporter.mm,f
+macos/ONLYOFFICE/Code/Controllers/UserInfo,d
+macos/ONLYOFFICE/Code/Controllers/UserInfo/ASCUserInfoViewController.h,f
+macos/ONLYOFFICE/Code/Controllers/UserInfo/ASCUserInfoViewController.m,f
+macos/ONLYOFFICE/Code/Controls,d
+macos/ONLYOFFICE/Code/Controls/ASCButton.h,f
+macos/ONLYOFFICE/Code/Controls/ASCButton.m,f
+macos/ONLYOFFICE/Code/Controls/ASCButtonCell.h,f
+macos/ONLYOFFICE/Code/Controls/ASCButtonCell.m,f
+macos/ONLYOFFICE/Code/Controls/ASCMenuButtonCell.h,f
+macos/ONLYOFFICE/Code/Controls/ASCMenuButtonCell.m,f
+macos/ONLYOFFICE/Code/Controls/ASCSavePanelWithFormatController.h,f
+macos/ONLYOFFICE/Code/Controls/ASCSavePanelWithFormatController.m,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs,d
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabCloseButtonCell.h,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabCloseButtonCell.m,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabView.h,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabView.m,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabViewCell.h,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabViewCell.m,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabsControl.h,f
+macos/ONLYOFFICE/Code/Controls/ASCTabs/ASCTabsControl.m,f
+macos/ONLYOFFICE/Code/Enums,d
+macos/ONLYOFFICE/Code/Enums/ASCDocumentType.h,f
+macos/ONLYOFFICE/Code/Enums/ASCTabViewType.h,f
+macos/ONLYOFFICE/Code/Extensions,d
+macos/ONLYOFFICE/Code/Extensions/GTMNSString+HTML.h,f
+macos/ONLYOFFICE/Code/Extensions/GTMNSString+HTML.m,f
+macos/ONLYOFFICE/Code/Extensions/NSAlert+SynchronousSheet.h,f
+macos/ONLYOFFICE/Code/Extensions/NSAlert+SynchronousSheet.m,f
+macos/ONLYOFFICE/Code/Extensions/NSApplication+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSApplication+Extensions.m,f
+macos/ONLYOFFICE/Code/Extensions/NSColor+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSColor+Extensions.m,f
+macos/ONLYOFFICE/Code/Extensions/NSDictionary+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSDictionary+Extensions.m,f
+macos/ONLYOFFICE/Code/Extensions/NSImage+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSImage+Extensions.m,f
+macos/ONLYOFFICE/Code/Extensions/NSLayoutConstraint+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSLayoutConstraint+Extensions.m,f
+macos/ONLYOFFICE/Code/Extensions/NSString+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSString+Extensions.mm,f
+macos/ONLYOFFICE/Code/Extensions/NSView+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSView+Extensions.m,f
+macos/ONLYOFFICE/Code/Extensions/NSWindow+Extensions.h,f
+macos/ONLYOFFICE/Code/Extensions/NSWindow+Extensions.m,f
+macos/ONLYOFFICE/Code/TouchBar,d
+macos/ONLYOFFICE/Code/TouchBar/Controllers,d
+macos/ONLYOFFICE/Code/TouchBar/Controllers/ASCTouchBarController.h,f
+macos/ONLYOFFICE/Code/TouchBar/Controllers/ASCTouchBarController.m,f
+macos/ONLYOFFICE/Code/TouchBar/Models,d
+macos/ONLYOFFICE/Code/TouchBar/Models/ASCTabTouchBar.h,f
+macos/ONLYOFFICE/Code/TouchBar/Models/ASCTabTouchBar.m,f
+macos/ONLYOFFICE/Code/TouchBar/Views,d
+macos/ONLYOFFICE/Code/TouchBar/Views/ASCTabTouchBarItem.h,f
+macos/ONLYOFFICE/Code/TouchBar/Views/ASCTabTouchBarItem.m,f
+macos/ONLYOFFICE/Code/TouchBar/Views/ASCTabsScrubberSelectionView.h,f
+macos/ONLYOFFICE/Code/TouchBar/Views/ASCTabsScrubberSelectionView.m,f
+macos/ONLYOFFICE/Code/Utils,d
+macos/ONLYOFFICE/Code/Utils/ASCBlockHolder.h,f
+macos/ONLYOFFICE/Code/Utils/ASCBlockHolder.m,f
+macos/ONLYOFFICE/Code/Utils/ASCConstants.h,f
+macos/ONLYOFFICE/Code/Utils/ASCConstants.m,f
+macos/ONLYOFFICE/Code/Utils/ASCHelper.h,f
+macos/ONLYOFFICE/Code/Utils/ASCHelper.m,f
+macos/ONLYOFFICE/Code/Utils/ASCMulticastDelegate.h,f
+macos/ONLYOFFICE/Code/Utils/ASCMulticastDelegate.m,f
+macos/ONLYOFFICE/Code/Utils/ASCReplacePresentationAnimator.h,f
+macos/ONLYOFFICE/Code/Utils/ASCReplacePresentationAnimator.mm,f
+macos/ONLYOFFICE/Code/Utils/ASCSharedSettings.h,f
+macos/ONLYOFFICE/Code/Utils/ASCSharedSettings.m,f
+macos/ONLYOFFICE/Code/Views,d
+macos/ONLYOFFICE/Code/Views/ASCDownloadCellView.h,f
+macos/ONLYOFFICE/Code/Views/ASCDownloadCellView.m,f
+macos/ONLYOFFICE/Code/Views/ASCPopoverLightView.h,f
+macos/ONLYOFFICE/Code/Views/ASCPopoverLightView.m,f
+macos/ONLYOFFICE/Code/Views/ASCTitleBackground.h,f
+macos/ONLYOFFICE/Code/Views/ASCTitleBackground.m,f
+macos/ONLYOFFICE/Code/Views/NSCefView.h,f
+macos/ONLYOFFICE/Code/Views/NSCefView.mm,f
+macos/ONLYOFFICE/Images.xcassets,d
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset,d
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/1024x1024.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/128x128.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/16x16.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/256x256-1.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/256x256.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/32x32-1.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/32x32.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/512x512-1.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/512x512.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/64x64.png,f
+macos/ONLYOFFICE/Images.xcassets/AppIcon.appiconset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors/brend-DocumentEditor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors/brend-DocumentEditor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors/brend-PresentationEditor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors/brend-PresentationEditor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors/brend-SpreadsheetEditor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Editors/brend-SpreadsheetEditor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-activeColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-activeColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-activeTextColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-activeTextColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-clickColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-clickColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-editorsActiveTextColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-editorsActiveTextColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-hoverActiveColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-hoverActiveColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-hoverInactiveColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-hoverInactiveColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-inactiveBorderColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-inactiveBorderColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-inactiveColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-inactiveColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-inactiveTextColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-inactiveTextColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-portal-activeColor.colorset,d
+macos/ONLYOFFICE/Images.xcassets/Colors/Tabs/tab-portal-activeColor.colorset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Sign,d
+macos/ONLYOFFICE/Images.xcassets/Sign/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Sign/next-button.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Sign/next-button.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Sign/next-button.imageset/next-button.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/next-button.imageset/next-button@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/next-button.imageset/next-button_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/next-button.imageset/next-button_white@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-cert.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-cert.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-cert.imageset/sign-open-cert.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-cert.imageset/sign-open-cert@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-key.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-key.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-key.imageset/sign-open-key.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-open-key.imageset/sign-open-key@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-password.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-password.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-password.imageset/sign-password.png,f
+macos/ONLYOFFICE/Images.xcassets/Sign/sign-password.imageset/sign-password@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_active.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_active.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_active.imageset/tab_close_dark_active.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_active.imageset/tab_close_dark_active_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_hover.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_hover.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_hover.imageset/tab_close_dark_hover.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_hover.imageset/tab_close_dark_hover_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_normal.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_normal.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_normal.imageset/tab_close_dark_normal.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_dark_normal.imageset/tab_close_dark_normal_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_active.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_active.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_active.imageset/tab_close_light_active.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_active.imageset/tab_close_light_active_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_hover.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_hover.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_hover.imageset/tab_close_light_hover.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_hover.imageset/tab_close_light_hover_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_normal.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_normal.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_normal.imageset/tab_close_light_normal.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Close/tab_close_light_normal.imageset/tab_close_light_normal_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-dark.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-dark.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-dark.imageset/loader-dark.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-dark.imageset/loader-dark@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-dark.imageset/loader-dark@3x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-light.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-light.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-light.imageset/loader-light.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-light.imageset/loader-light@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Loaders/tab-loader-light.imageset/loader-light@3x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_disabled.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_disabled.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_disabled.imageset/changetab_left_disabled.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_disabled.imageset/changetab_left_disabled@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_disabled.imageset/changetab_left_disabled_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_disabled.imageset/changetab_left_disabled_white@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_hover.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_hover.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_hover.imageset/changetab_left_hover.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_hover.imageset/changetab_left_hover@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_hover.imageset/changetab_left_hover_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_hover.imageset/changetab_left_hover_white@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_normal.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_normal.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_normal.imageset/changetab_left_active.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_normal.imageset/changetab_left_active@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_normal.imageset/changetab_left_normal_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_left_normal.imageset/changetab_left_normal_white@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_disabled.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_disabled.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_disabled.imageset/changetab_right_disabled.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_disabled.imageset/changetab_right_disabled@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_disabled.imageset/changetab_right_disabled_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_disabled.imageset/changetab_right_disabled_white@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_hover.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_hover.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_hover.imageset/changetab_right_hover.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_hover.imageset/changetab_right_hover@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_hover.imageset/changetab_right_hover_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_hover.imageset/changetab_right_hover_white@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_normal.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_normal.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_normal.imageset/changetab_right_normal.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_normal.imageset/changetab_right_normal@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_normal.imageset/changetab_right_normal_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/Scroll/change-tab_right_normal.imageset/changetab_right_normal_white@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_active.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_active.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_active.imageset/icon_tab_portal.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_active.imageset/icon_tab_portal@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_inactive.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_inactive.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_inactive.imageset/icon_tab_portal_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tab_portal_inactive.imageset/icon_tab_portal_white_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_active.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_active.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_active.imageset/doc_desktop.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_active.imageset/doc_desktop_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_inactive.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_inactive.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_inactive.imageset/doc_desktop.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_de_inactive.imageset/doc_desktop_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_active.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_active.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_active.imageset/ppt_desktop.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_active.imageset/ppt_desktop_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_inactive.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_inactive.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_inactive.imageset/ppt_desktop.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_pe_inactive.imageset/ppt_desktop_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_active.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_active.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_active.imageset/xls_desktop.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_active.imageset/xls_desktop_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_inactive.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_inactive.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_inactive.imageset/xls_desktop.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/icon_tabs_se_inactive.imageset/xls_desktop_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-dark.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-dark.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-dark.imageset/logo.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-dark.imageset/logo_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-light.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-light.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-light.imageset/logo_white.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/logo-tab-light.imageset/logo_white_2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/tab-icon_opening.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tabs/tab-icon_opening.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/tab-icon_opening.imageset/tab-icon_opening.png,f
+macos/ONLYOFFICE/Images.xcassets/Tabs/tab-icon_opening.imageset/tab-icon_opening@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tilte,d
+macos/ONLYOFFICE/Images.xcassets/Tilte/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_disabled.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_disabled.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_disabled.imageset/icon-login_disabled.png,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_disabled.imageset/icon-login_disabled@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_hover.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_hover.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_hover.imageset/icon-login_hover.png,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_hover.imageset/icon-login_hover@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_normal.imageset,d
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_normal.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_normal.imageset/icon-login_normal.png,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/icon-login_normal.imageset/icon-login_normal@2x.png,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/progress_download_icon.dataset,d
+macos/ONLYOFFICE/Images.xcassets/Tilte/progress_download_icon.dataset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/Tilte/progress_download_icon.dataset/progress_download_icon.gif,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar,d
+macos/ONLYOFFICE/Images.xcassets/TouchBar/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-document.imageset,d
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-document.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-document.imageset/document.png,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-presentation.imageset,d
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-presentation.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-presentation.imageset/presentation.png,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-spreadsheet.imageset,d
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-spreadsheet.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-spreadsheet.imageset/spreadsheet.png,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-startpage.imageset,d
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-startpage.imageset/Contents.json,f
+macos/ONLYOFFICE/Images.xcassets/TouchBar/touchbar-tab-startpage.imageset/start_logo3.png,f
+macos/ONLYOFFICE/Resources,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/Base.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/Base.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/Base.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/Info.plist,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/ONLYOFFICE.entitlements,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/de.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/de.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/de.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/es.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/es.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/es.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/fr.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/fr.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/fr.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/it.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/it.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/it.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/pl.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/pl.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/pl.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/pt-BR.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/pt-BR.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/pt-BR.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/ru.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/ru.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/ru.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/zh-Hans-CN.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/zh-Hans-CN.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-arm/zh-Hans-CN.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/Base.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/Base.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/Base.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/Info.plist,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/ONLYOFFICE.entitlements,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/de.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/de.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/de.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/es.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/es.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/es.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/fr.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/fr.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/fr.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/it.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/it.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/it.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/pl.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/pl.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/pl.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/pt-BR.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/pt-BR.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/pt-BR.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/ru.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/ru.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/ru.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/zh-Hans-CN.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/zh-Hans-CN.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-v8/zh-Hans-CN.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/Base.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/Base.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/Base.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/Info.plist,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/ONLYOFFICE.entitlements,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/de.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/de.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/de.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/es.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/es.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/es.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/fr.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/fr.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/fr.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/it.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/it.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/it.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/pl.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/pl.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/pl.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/pt-BR.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/pt-BR.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/pt-BR.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/ru.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/ru.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/ru.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/zh-Hans-CN.lproj,d
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/zh-Hans-CN.lproj/EULA.html,f
+macos/ONLYOFFICE/Resources/ONLYOFFICE-x86_64/zh-Hans-CN.lproj/InfoPlist.strings,f
+macos/ONLYOFFICE/Resources/acknowledgments.html,f
+macos/ONLYOFFICE/Resources/file-formats,d
+macos/ONLYOFFICE/Resources/file-formats/file-csv.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-djvu.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-doc.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-docx.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-epub.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-fb2.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-fobs.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-fodt.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-htm.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-html.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-mht.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-odp.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-ods.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-odt.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-otp.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-ots.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-ott.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-pdf.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-pps.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-ppsx.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-ppt.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-pptx.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-rtf.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-txt.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-xls.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-xlsx.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-xml.icns,f
+macos/ONLYOFFICE/Resources/file-formats/file-xps.icns,f
+macos/ONLYOFFICE/de.lproj,d
+macos/ONLYOFFICE/de.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/de.lproj/Localizable.strings,f
+macos/ONLYOFFICE/de.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/de.lproj/Main.strings,f
+macos/ONLYOFFICE/de.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/de.lproj/Presentation-Reporter.strings,f
+macos/ONLYOFFICE/es.lproj,d
+macos/ONLYOFFICE/es.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/es.lproj/Localizable.strings,f
+macos/ONLYOFFICE/es.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/es.lproj/Main.strings,f
+macos/ONLYOFFICE/es.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/es.lproj/Presentation-Reporter.strings,f
+macos/ONLYOFFICE/fr.lproj,d
+macos/ONLYOFFICE/fr.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/fr.lproj/Localizable.strings,f
+macos/ONLYOFFICE/fr.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/fr.lproj/Main.strings,f
+macos/ONLYOFFICE/fr.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/fr.lproj/Presentation-Reporter.strings,f
+macos/ONLYOFFICE/it.lproj,d
+macos/ONLYOFFICE/it.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/it.lproj/Localizable.strings,f
+macos/ONLYOFFICE/it.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/it.lproj/Main.strings,f
+macos/ONLYOFFICE/it.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/it.lproj/Presentation-Reporter.strings,f
+macos/ONLYOFFICE/main.mm,f
+macos/ONLYOFFICE/pl.lproj,d
+macos/ONLYOFFICE/pl.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/pl.lproj/Localizable.strings,f
+macos/ONLYOFFICE/pl.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/pl.lproj/Main.strings,f
+macos/ONLYOFFICE/pl.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/pl.lproj/Presentation-Reporter.strings,f
+macos/ONLYOFFICE/pt-BR.lproj,d
+macos/ONLYOFFICE/pt-BR.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/pt-BR.lproj/Localizable.strings,f
+macos/ONLYOFFICE/pt-BR.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/pt-BR.lproj/Main.strings,f
+macos/ONLYOFFICE/pt-BR.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/pt-BR.lproj/Presentation-Reporter.strings,f
+macos/ONLYOFFICE/ru.lproj,d
+macos/ONLYOFFICE/ru.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/ru.lproj/Localizable.strings,f
+macos/ONLYOFFICE/ru.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/ru.lproj/Main.strings,f
+macos/ONLYOFFICE/ru.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/ru.lproj/Presentation-Reporter.strings,f
+macos/ONLYOFFICE/update,d
+macos/ONLYOFFICE/update/onlyoffice-ru-free.xml,f
+macos/ONLYOFFICE/update/onlyoffice-x86.xml,f
+macos/ONLYOFFICE/update/onlyoffice.xml,f
+macos/ONLYOFFICE/update/updates,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.3,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.3/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.3/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.4,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.4/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.4/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8.7,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8.7/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8.7/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8.8,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8.8/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8.8/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/4.8/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.1,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.1/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.1/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.1,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.1/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.1/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.2,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.2/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.2/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.3,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.3/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2.3/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.2/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.3.3,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.3.3/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.3.3/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.3.5,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.3.5/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.3.5/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.4.1,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.4.1/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.4.1/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.4.2,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.4.2/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.4.2/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.5.1,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.5.1/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.5.1/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.6.4,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.6.4/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.6.4/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.6,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.6/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/5.6/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.0.2,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.0.2/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.0.2/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.0,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.0/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.1,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.1/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.1/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.2,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.2/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.2/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.3.1,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.3.1/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.3.1/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.4.1,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.4.1/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.4.1/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.4.2,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.4.2/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/6.4.2/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/old,d
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/old/ReleaseNotes.html,f
+macos/ONLYOFFICE/update/updates/ONLYOFFICE/changes/old/ReleaseNotesRU.html,f
+macos/ONLYOFFICE/zh-Hans-CN.lproj,d
+macos/ONLYOFFICE/zh-Hans-CN.lproj/Document-Sign.strings,f
+macos/ONLYOFFICE/zh-Hans-CN.lproj/Localizable.strings,f
+macos/ONLYOFFICE/zh-Hans-CN.lproj/Localizable.stringsdict,f
+macos/ONLYOFFICE/zh-Hans-CN.lproj/Main.strings,f
+macos/ONLYOFFICE/zh-Hans-CN.lproj/MoveApplication.strings,f
+macos/ONLYOFFICE/zh-Hans-CN.lproj/Presentation-Reporter.strings,f
+macos/Vendor,d
+macos/Vendor/CocoaAnalytics,d
+macos/Vendor/CocoaAnalytics/AnalyticsEvent.h,f
+macos/Vendor/CocoaAnalytics/AnalyticsEvent.m,f
+macos/Vendor/CocoaAnalytics/AnalyticsHelper.h,f
+macos/Vendor/CocoaAnalytics/AnalyticsHelper.m,f
+macos/Vendor/KSNavigationController,d
+macos/Vendor/KSNavigationController/KSNavigationController.h,f
+macos/Vendor/KSNavigationController/KSNavigationController.mm,f
+macos/Vendor/PFMoveApplication,d
+macos/Vendor/PFMoveApplication/PFMoveApplication.h,f
+macos/Vendor/PFMoveApplication/PFMoveApplication.m,f
+macos/Vendor/PureLayout,d
+macos/Vendor/PureLayout/ALView+PureLayout.h,f
+macos/Vendor/PureLayout/ALView+PureLayout.m,f
+macos/Vendor/PureLayout/NSArray+PureLayout.h,f
+macos/Vendor/PureLayout/NSArray+PureLayout.m,f
+macos/Vendor/PureLayout/NSLayoutConstraint+PureLayout.h,f
+macos/Vendor/PureLayout/NSLayoutConstraint+PureLayout.m,f
+macos/Vendor/PureLayout/PureLayout+Internal.h,f
+macos/Vendor/PureLayout/PureLayout.h,f
+macos/Vendor/PureLayout/PureLayoutDefines.h,f
+macos/Vendor/SFBPopover,d
+macos/Vendor/SFBPopover/SFBPopover.h,f
+macos/Vendor/SFBPopover/SFBPopover.m,f
+macos/Vendor/SFBPopover/SFBPopoverWindow.h,f
+macos/Vendor/SFBPopover/SFBPopoverWindow.m,f
+macos/Vendor/SFBPopover/SFBPopoverWindowFrame.h,f
+macos/Vendor/SFBPopover/SFBPopoverWindowFrame.m,f
+macos/Vendor/Sparkle,d
+macos/Vendor/Sparkle/CHANGELOG,f
+macos/Vendor/Sparkle/LICENSE,f
+macos/Vendor/Sparkle/SampleAppcast.xml,f
+macos/Vendor/Sparkle/Sparkle Test App.app.dSYM,d
+macos/Vendor/Sparkle/Sparkle Test App.app.dSYM/Contents,d
+macos/Vendor/Sparkle/Sparkle Test App.app.dSYM/Contents/Info.plist,f
+macos/Vendor/Sparkle/Sparkle Test App.app.dSYM/Contents/Resources,d
+macos/Vendor/Sparkle/Sparkle Test App.app.dSYM/Contents/Resources/DWARF,d
+macos/Vendor/Sparkle/Sparkle Test App.app.dSYM/Contents/Resources/DWARF/Sparkle Test App,f
+macos/Vendor/Sparkle/Sparkle Test App.app,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Resources,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Sparkle,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Info.plist,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/Autoupdate,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/fileop,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/PkgInfo,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/AppIcon.icns,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/SUStatus.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ar.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ar.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ca.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ca.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/cs.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/cs.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/da.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/da.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/de.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/de.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/el.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/el.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/en.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/en.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/es.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/es.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fi.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fi.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/he.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/he.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hu.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hu.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/is.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/is.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/it.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/it.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ja.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ja.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ko.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ko.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nb.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nb.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_BR.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_BR.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_PT.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_PT.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ro.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ro.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ru.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ru.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sk.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sv.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sv.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/th.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/th.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/tr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/tr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/uk.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/uk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_CN.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_CN.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_TW.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_TW.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/_CodeSignature,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/_CodeSignature/CodeResources,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/DarkAqua.css,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Info.plist,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/SUModelTranslation.plist,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/SUStatus.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ar.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ar.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ar.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ar.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ar.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ca.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ca.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/cs.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/cs.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/cs.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/cs.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/cs.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/da.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/da.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/da.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/da.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/da.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/de.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/de.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/de.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/de.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/de.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/el.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/el.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/el.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/el.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/el.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/en.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/en.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/en.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/en.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/en.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/es.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/es.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/es.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/es.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/es.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fi.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fi.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fi.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fi.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fi.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fr.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fr.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fr.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/fr_CA.lproj,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/he.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/he.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hr.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hr.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hr.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hu.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hu.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hu.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hu.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/hu.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/is.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/is.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/is.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/is.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/is.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/it.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/it.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/it.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/it.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/it.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ja.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ja.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ja.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ja.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ja.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ko.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ko.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ko.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ko.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ko.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nb.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nb.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nb.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nb.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nb.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nl.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nl.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nl.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/nl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pl.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pl.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pl.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt.lproj,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_BR.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_PT.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ro.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ro.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ro.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ro.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ro.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ru.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ru.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ru.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ru.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/ru.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sk.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sk.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sk.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sk.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sl.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sl.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sl.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sv.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sv.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sv.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sv.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/sv.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/th.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/th.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/th.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/th.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/th.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/tr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/tr.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/tr.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/tr.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/tr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/uk.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/uk.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/uk.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/uk.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/uk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_CN.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_TW.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/_CodeSignature,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/A/_CodeSignature/CodeResources,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Frameworks/Sparkle.framework/Versions/Current,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Info.plist,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/MacOS,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/MacOS/Sparkle Test App,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/PkgInfo,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/AppIcon.icns,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/Assets.car,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/SUUpdateSettingsWindowController.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ar.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ar.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ca.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ca.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/cs.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/cs.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/cy.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/cy.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/da.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/da.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/de.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/de.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/el.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/el.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/en.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/en.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/en.lproj/MainMenu.nib,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/es.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/es.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/fi.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/fi.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/fr-CA.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/fr-CA.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/fr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/fr.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/he.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/he.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/hr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/hr.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/hu.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/hu.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/id.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/id.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/is.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/is.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/it.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/it.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ja.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ja.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ko.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ko.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/nb.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/nb.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/nl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/nl.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pl.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pt-BR.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pt-BR.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pt-PT.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pt-PT.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pt.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/pt.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ro.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ro.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ru.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/ru.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/sk.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/sk.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/sl.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/sl.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/sparkletestcast.xml,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/sv.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/sv.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/th.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/th.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/tr.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/tr.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/uk.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/uk.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/zh-Hans.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/zh-Hans.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/zh-Hant.lproj,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/Resources/zh-Hant.lproj/InfoPlist.strings,f
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/_CodeSignature,d
+macos/Vendor/Sparkle/Sparkle Test App.app/Contents/_CodeSignature/CodeResources,f
+macos/Vendor/Sparkle/Sparkle.framework.dSYM,d
+macos/Vendor/Sparkle/Sparkle.framework.dSYM/Contents,d
+macos/Vendor/Sparkle/Sparkle.framework.dSYM/Contents/Info.plist,f
+macos/Vendor/Sparkle/Sparkle.framework.dSYM/Contents/Resources,d
+macos/Vendor/Sparkle/Sparkle.framework.dSYM/Contents/Resources/DWARF,d
+macos/Vendor/Sparkle/Sparkle.framework.dSYM/Contents/Resources/DWARF/Sparkle,f
+macos/Vendor/Sparkle/Sparkle.framework,d
+macos/Vendor/Sparkle/Sparkle.framework/Headers,f
+macos/Vendor/Sparkle/Sparkle.framework/Modules,f
+macos/Vendor/Sparkle/Sparkle.framework/PrivateHeaders,f
+macos/Vendor/Sparkle/Sparkle.framework/Resources,f
+macos/Vendor/Sparkle/Sparkle.framework/Sparkle,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SPUDownloadData.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SPUDownloader.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SPUDownloaderDelegate.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SPUDownloaderDeprecated.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SPUDownloaderProtocol.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SPUDownloaderSession.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SPUURLRequest.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUAppcast.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUAppcastItem.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUCodeSigningVerifier.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUErrors.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUExport.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUStandardVersionComparator.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUUpdater.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUUpdaterDelegate.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUVersionComparisonProtocol.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/SUVersionDisplayProtocol.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Headers/Sparkle.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Modules,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Modules/module.modulemap,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/PrivateHeaders,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/PrivateHeaders/SUUnarchiver.h,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Info.plist,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/Autoupdate,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/fileop,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/PkgInfo,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/AppIcon.icns,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/SUStatus.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ar.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ar.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ca.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ca.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/cs.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/cs.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/da.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/da.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/de.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/de.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/el.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/el.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/en.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/en.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/es.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/es.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fi.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fi.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fr.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/fr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/he.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/he.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hr.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hu.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/hu.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/is.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/is.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/it.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/it.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ja.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ja.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ko.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ko.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nb.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nb.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nl.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/nl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pl.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_BR.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_BR.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_PT.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/pt_PT.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ro.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ro.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ru.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/ru.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sk.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sl.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sv.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/sv.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/th.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/th.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/tr.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/tr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/uk.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/uk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_CN.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_CN.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_TW.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/Resources/zh_TW.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/_CodeSignature,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/_CodeSignature/CodeResources,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/DarkAqua.css,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/Info.plist,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/SUModelTranslation.plist,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/SUStatus.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ar.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ar.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ar.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ar.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ar.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ca.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ca.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/cs.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/cs.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/cs.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/cs.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/cs.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/da.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/da.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/da.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/da.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/da.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/de.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/de.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/de.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/de.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/de.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/el.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/el.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/el.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/el.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/el.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/en.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/en.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/en.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/en.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/en.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/es.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/es.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/es.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/es.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/es.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fi.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fi.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fi.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fi.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fi.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fr.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fr.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fr.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fr.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/fr_CA.lproj,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/he.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/he.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hr.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hr.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hr.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hr.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hu.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hu.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hu.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hu.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/hu.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/is.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/is.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/is.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/is.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/is.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/it.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/it.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/it.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/it.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/it.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ja.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ja.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ja.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ja.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ja.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ko.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ko.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ko.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ko.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ko.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nb.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nb.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nb.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nb.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nb.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nl.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nl.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nl.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nl.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/nl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pl.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pl.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pl.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pl.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt.lproj,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_BR.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_BR.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_PT.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/pt_PT.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ro.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ro.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ro.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ro.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ro.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ru.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ru.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ru.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ru.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/ru.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sk.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sk.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sk.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sk.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sl.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sl.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sl.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sl.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sl.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sv.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sv.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sv.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sv.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/sv.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/th.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/th.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/th.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/th.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/th.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/tr.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/tr.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/tr.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/tr.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/tr.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/uk.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/uk.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/uk.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/uk.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/uk.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_CN.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_CN.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_TW.lproj,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/SUAutomaticUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/SUUpdateAlert.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/SUUpdatePermissionPrompt.nib,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Resources/zh_TW.lproj/Sparkle.strings,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/Sparkle,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/_CodeSignature,d
+macos/Vendor/Sparkle/Sparkle.framework/Versions/A/_CodeSignature/CodeResources,f
+macos/Vendor/Sparkle/Sparkle.framework/Versions/Current,f
+macos/Vendor/Sparkle/bin,d
+macos/Vendor/Sparkle/bin/BinaryDelta,f
+macos/Vendor/Sparkle/bin/BinaryDelta.dSYM,d
+macos/Vendor/Sparkle/bin/BinaryDelta.dSYM/Contents,d
+macos/Vendor/Sparkle/bin/BinaryDelta.dSYM/Contents/Info.plist,f
+macos/Vendor/Sparkle/bin/BinaryDelta.dSYM/Contents/Resources,d
+macos/Vendor/Sparkle/bin/BinaryDelta.dSYM/Contents/Resources/DWARF,d
+macos/Vendor/Sparkle/bin/BinaryDelta.dSYM/Contents/Resources/DWARF/BinaryDelta,f
+macos/Vendor/Sparkle/bin/generate_appcast,f
+macos/Vendor/Sparkle/bin/generate_appcast.dSYM,d
+macos/Vendor/Sparkle/bin/generate_appcast.dSYM/Contents,d
+macos/Vendor/Sparkle/bin/generate_appcast.dSYM/Contents/Info.plist,f
+macos/Vendor/Sparkle/bin/generate_appcast.dSYM/Contents/Resources,d
+macos/Vendor/Sparkle/bin/generate_appcast.dSYM/Contents/Resources/DWARF,d
+macos/Vendor/Sparkle/bin/generate_appcast.dSYM/Contents/Resources/DWARF/generate_appcast,f
+macos/Vendor/Sparkle/bin/generate_keys,f
+macos/Vendor/Sparkle/bin/generate_keys.dSYM,d
+macos/Vendor/Sparkle/bin/generate_keys.dSYM/Contents,d
+macos/Vendor/Sparkle/bin/generate_keys.dSYM/Contents/Info.plist,f
+macos/Vendor/Sparkle/bin/generate_keys.dSYM/Contents/Resources,d
+macos/Vendor/Sparkle/bin/generate_keys.dSYM/Contents/Resources/DWARF,d
+macos/Vendor/Sparkle/bin/generate_keys.dSYM/Contents/Resources/DWARF/generate_keys,f
+macos/Vendor/Sparkle/bin/old_dsa_scripts,d
+macos/Vendor/Sparkle/bin/old_dsa_scripts/generate_dsa_keys_macos_10.12_only,f
+macos/Vendor/Sparkle/bin/old_dsa_scripts/sign_update,f
+macos/Vendor/Sparkle/bin/sign_update,f
+macos/Vendor/Sparkle/bin/sign_update.dSYM,d
+macos/Vendor/Sparkle/bin/sign_update.dSYM/Contents,d
+macos/Vendor/Sparkle/bin/sign_update.dSYM/Contents/Info.plist,f
+macos/Vendor/Sparkle/bin/sign_update.dSYM/Contents/Resources,d
+macos/Vendor/Sparkle/bin/sign_update.dSYM/Contents/Resources/DWARF,d
+macos/Vendor/Sparkle/bin/sign_update.dSYM/Contents/Resources/DWARF/sign_update,f
+macos/fastlane,d
+macos/fastlane/Appfile,f
+macos/fastlane/Fastfile,f
+macos/fastlane/resources,d
+macos/fastlane/resources/appdmg.json,f
+macos/fastlane/resources/background.png,f
+macos/fastlane/resources/background@2x.png,f
+win-linux,d
+win-linux/3dparty,d
+win-linux/3dparty/WinSparkle,d
+win-linux/3dparty/WinSparkle/AUTHORS,f
+win-linux/3dparty/WinSparkle/COPYING,f
+win-linux/3dparty/WinSparkle/NEWS,f
+win-linux/3dparty/WinSparkle/README,f
+win-linux/3dparty/WinSparkle/include,d
+win-linux/3dparty/WinSparkle/include/winsparkle-version.h,f
+win-linux/3dparty/WinSparkle/include/winsparkle.h,f
+win-linux/ASCDocumentEditor.pro,f
+win-linux/defaults.pri,f
+win-linux/extras,d
+win-linux/extras/projicons,d
+win-linux/extras/projicons/ProjIcons.pro,f
+win-linux/extras/projicons/common.pri,f
+win-linux/extras/projicons/res,d
+win-linux/extras/projicons/res/csv.ico,f
+win-linux/extras/projicons/res/desktopeditors.ico,f
+win-linux/extras/projicons/res/djvu.ico,f
+win-linux/extras/projicons/res/doc.ico,f
+win-linux/extras/projicons/res/docx.ico,f
+win-linux/extras/projicons/res/html.ico,f
+win-linux/extras/projicons/res/odp.ico,f
+win-linux/extras/projicons/res/ods.ico,f
+win-linux/extras/projicons/res/odt.ico,f
+win-linux/extras/projicons/res/pdf.ico,f
+win-linux/extras/projicons/res/pps.ico,f
+win-linux/extras/projicons/res/ppsx.ico,f
+win-linux/extras/projicons/res/ppt.ico,f
+win-linux/extras/projicons/res/pptx.ico,f
+win-linux/extras/projicons/res/rtf.ico,f
+win-linux/extras/projicons/res/txt.ico,f
+win-linux/extras/projicons/res/xls.ico,f
+win-linux/extras/projicons/res/xlsx.ico,f
+win-linux/extras/projicons/res/xps.ico,f
+win-linux/extras/projicons/src,d
+win-linux/extras/projicons/src/main.cpp,f
+win-linux/extras/projicons/src/version.h,f
+win-linux/extras/projicons/version.rc,f
+win-linux/langs,d
+win-linux/langs/be.qm,f
+win-linux/langs/be.ts,f
+win-linux/langs/bg.qm,f
+win-linux/langs/bg.ts,f
+win-linux/langs/ca.qm,f
+win-linux/langs/ca.ts,f
+win-linux/langs/cs.qm,f
+win-linux/langs/cs.ts,f
+win-linux/langs/da.qm,f
+win-linux/langs/da.ts,f
+win-linux/langs/de.qm,f
+win-linux/langs/de.ts,f
+win-linux/langs/el_GR.qm,f
+win-linux/langs/el_GR.ts,f
+win-linux/langs/en.qm,f
+win-linux/langs/en.ts,f
+win-linux/langs/es.qm,f
+win-linux/langs/es.ts,f
+win-linux/langs/et.qm,f
+win-linux/langs/et.ts,f
+win-linux/langs/fi.qm,f
+win-linux/langs/fi.ts,f
+win-linux/langs/fr.qm,f
+win-linux/langs/fr.ts,f
+win-linux/langs/ga.qm,f
+win-linux/langs/ga.ts,f
+win-linux/langs/gl.qm,f
+win-linux/langs/gl.ts,f
+win-linux/langs/hi.qm,f
+win-linux/langs/hi.ts,f
+win-linux/langs/hr.qm,f
+win-linux/langs/hr.ts,f
+win-linux/langs/hu.qm,f
+win-linux/langs/hu.ts,f
+win-linux/langs/hy.qm,f
+win-linux/langs/hy.ts,f
+win-linux/langs/in.qm,f
+win-linux/langs/in.ts,f
+win-linux/langs/it_IT.qm,f
+win-linux/langs/it_IT.ts,f
+win-linux/langs/ja.qm,f
+win-linux/langs/ja.ts,f
+win-linux/langs/ko.qm,f
+win-linux/langs/ko.ts,f
+win-linux/langs/lo.qm,f
+win-linux/langs/lo.ts,f
+win-linux/langs/lt.qm,f
+win-linux/langs/lt.ts,f
+win-linux/langs/lv.qm,f
+win-linux/langs/lv.ts,f
+win-linux/langs/nl.qm,f
+win-linux/langs/nl.ts,f
+win-linux/langs/no.qm,f
+win-linux/langs/no.ts,f
+win-linux/langs/pl.qm,f
+win-linux/langs/pl.ts,f
+win-linux/langs/pt_BR.qm,f
+win-linux/langs/pt_BR.ts,f
+win-linux/langs/pt_PT.qm,f
+win-linux/langs/pt_PT.ts,f
+win-linux/langs/qtbase_ru.qm,f
+win-linux/langs/ro.qm,f
+win-linux/langs/ro.ts,f
+win-linux/langs/ru.qm,f
+win-linux/langs/ru.ts,f
+win-linux/langs/sk.qm,f
+win-linux/langs/sk.ts,f
+win-linux/langs/sl.qm,f
+win-linux/langs/sl.ts,f
+win-linux/langs/sv.qm,f
+win-linux/langs/sv.ts,f
+win-linux/langs/tr.qm,f
+win-linux/langs/tr.ts,f
+win-linux/langs/uk.qm,f
+win-linux/langs/uk.ts,f
+win-linux/langs/vi.qm,f
+win-linux/langs/vi.ts,f
+win-linux/langs/zh_CN.qm,f
+win-linux/langs/zh_CN.ts,f
+win-linux/langs/zh_HK.qm,f
+win-linux/langs/zh_HK.ts,f
+win-linux/package,d
+win-linux/package/linux,d
+win-linux/package/linux/Makefile,f
+win-linux/package/linux/apt-rpm,d
+win-linux/package/linux/apt-rpm/package.spec,f
+win-linux/package/linux/apt-rpm/requires.spec,f
+win-linux/package/linux/branding,d
+win-linux/package/linux/branding/common,d
+win-linux/package/linux/branding/common/opt,d
+win-linux/package/linux/branding/common/opt/desktopeditors,d
+win-linux/package/linux/branding/common/opt/desktopeditors/asc-de-128.png,f
+win-linux/package/linux/branding/common/opt/desktopeditors/asc-de-16.png,f
+win-linux/package/linux/branding/common/opt/desktopeditors/asc-de-24.png,f
+win-linux/package/linux/branding/common/opt/desktopeditors/asc-de-256.png,f
+win-linux/package/linux/branding/common/opt/desktopeditors/asc-de-32.png,f
+win-linux/package/linux/branding/common/opt/desktopeditors/asc-de-48.png,f
+win-linux/package/linux/branding/common/opt/desktopeditors/asc-de-64.png,f
+win-linux/package/linux/branding/common/usr,d
+win-linux/package/linux/branding/common/usr/share,d
+win-linux/package/linux/branding/common/usr/share/applications,d
+win-linux/package/linux/branding/common/usr/share/applications/variables.m4,f
+win-linux/package/linux/branding/qt-installer,d
+win-linux/package/linux/branding/qt-installer/config,d
+win-linux/package/linux/branding/qt-installer/config/inst_banner_large_png.png,f
+win-linux/package/linux/branding/qt-installer/config/inst_banner_small_png.png,f
+win-linux/package/linux/branding/qt-installer/config/logo_png.png,f
+win-linux/package/linux/common,d
+win-linux/package/linux/common/usr,d
+win-linux/package/linux/common/usr/bin,d
+win-linux/package/linux/common/usr/bin/desktopeditors.m4,f
+win-linux/package/linux/common/usr/bin/imageviewer.m4,f
+win-linux/package/linux/common/usr/bin/videoplayer.m4,f
+win-linux/package/linux/common/usr/share,d
+win-linux/package/linux/common/usr/share/applications,d
+win-linux/package/linux/common/usr/share/applications/desktopeditors.desktop.m4,f
+win-linux/package/linux/common/usr/share/applications/imageviewer.desktop.m4,f
+win-linux/package/linux/common/usr/share/applications/videoplayer.desktop.m4,f
+win-linux/package/linux/common/usr/share/flyfm,d
+win-linux/package/linux/common/usr/share/flyfm/templates,d
+win-linux/package/linux/common/usr/share/flyfm/templates/desktopeditors.docx.desktop.m4,f
+win-linux/package/linux/common/usr/share/flyfm/templates/desktopeditors.pptx.desktop.m4,f
+win-linux/package/linux/common/usr/share/flyfm/templates/desktopeditors.xlsx.desktop.m4,f
+win-linux/package/linux/deb,d
+win-linux/package/linux/deb/debian,d
+win-linux/package/linux/deb/debian/changelog.m4,f
+win-linux/package/linux/deb/debian/compat,f
+win-linux/package/linux/deb/debian/control.m4,f
+win-linux/package/linux/deb/debian/package.dirs.m4,f
+win-linux/package/linux/deb/debian/package.install.m4,f
+win-linux/package/linux/deb/debian/package.links.m4,f
+win-linux/package/linux/deb/debian/postinst.m4,f
+win-linux/package/linux/deb/debian/postrm.m4,f
+win-linux/package/linux/deb/debian/prerm.m4,f
+win-linux/package/linux/deb/debian/rules.m4,f
+win-linux/package/linux/deb/debian/source,d
+win-linux/package/linux/deb/debian/source/format,f
+win-linux/package/linux/qt-installer,d
+win-linux/package/linux/qt-installer/config,d
+win-linux/package/linux/qt-installer/config/config.xml,f
+win-linux/package/linux/qt-installer/config/controlscript.qs,f
+win-linux/package/linux/qt-installer/make-install.sh,f
+win-linux/package/linux/qt-installer/packages,d
+win-linux/package/linux/qt-installer/packages/onlyoffice,d
+win-linux/package/linux/qt-installer/packages/onlyoffice/data,d
+win-linux/package/linux/qt-installer/packages/onlyoffice/data/DesktopEditors.sh,f
+win-linux/package/linux/qt-installer/packages/onlyoffice/data/onlyoffice.desktop,f
+win-linux/package/linux/qt-installer/packages/onlyoffice/data/onlyoffice.sh,f
+win-linux/package/linux/qt-installer/packages/onlyoffice/data/register-in-system.sh,f
+win-linux/package/linux/qt-installer/packages/onlyoffice/data/unregister-in-system.sh,f
+win-linux/package/linux/qt-installer/packages/onlyoffice/meta,d
+win-linux/package/linux/qt-installer/packages/onlyoffice/meta/installscript.qs,f
+win-linux/package/linux/qt-installer/packages/onlyoffice/meta/license.txt,f
+win-linux/package/linux/qt-installer/packages/onlyoffice/meta/package.xml,f
+win-linux/package/linux/rpm,d
+win-linux/package/linux/rpm/common.spec,f
+win-linux/package/linux/rpm/package.spec,f
+win-linux/package/linux/rpm/requires.spec,f
+win-linux/package/linux/urpmi,d
+win-linux/package/linux/urpmi/package.spec,f
+win-linux/package/linux/urpmi/requires-i586.spec,f
+win-linux/package/linux/urpmi/requires-x86_64.spec,f
+win-linux/package/windows,d
+win-linux/package/windows/DesktopEditors.aip,f
+win-linux/package/windows/Makefile.mk,f
+win-linux/package/windows/associate_page.iss,f
+win-linux/package/windows/common.bat,f
+win-linux/package/windows/common.iss,f
+win-linux/package/windows/data,d
+win-linux/package/windows/data/VisualElementsManifest.xml,f
+win-linux/package/windows/data/background.bmp,f
+win-linux/package/windows/data/banner.png,f
+win-linux/package/windows/data/dialogicon.bmp,f
+win-linux/package/windows/data/dialogpicture.bmp,f
+win-linux/package/windows/data/visual_elements_icon_150x150.png,f
+win-linux/package/windows/data/visual_elements_icon_71x71.png,f
+win-linux/package/windows/defines.iss,f
+win-linux/package/windows/install_update_x64.iss,f
+win-linux/package/windows/install_update_x64_xp.iss,f
+win-linux/package/windows/install_update_x86.iss,f
+win-linux/package/windows/install_update_x86_xp.iss,f
+win-linux/package/windows/install_x64.iss,f
+win-linux/package/windows/install_x64_xp.iss,f
+win-linux/package/windows/install_x86.iss,f
+win-linux/package/windows/install_x86_xp.iss,f
+win-linux/package/windows/launch.bat,f
+win-linux/package/windows/msi_win_32.bat,f
+win-linux/package/windows/msi_win_64.bat,f
+win-linux/package/windows/msiproduct.iss,f
+win-linux/package/windows/stringversion.iss,f
+win-linux/package/windows/uninstall_page.iss,f
+win-linux/package/windows/update,d
+win-linux/package/windows/update/appcast.xml.awk,f
+win-linux/package/windows/update/branding.awk,f
+win-linux/package/windows/update/changes.html.awk,f
+win-linux/package/windows/update/changes,d
+win-linux/package/windows/update/changes/5.6.4,d
+win-linux/package/windows/update/changes/5.6.4/en.html,f
+win-linux/package/windows/update/changes/5.6.4/ru.html,f
+win-linux/package/windows/update/changes/6.0.0,d
+win-linux/package/windows/update/changes/6.0.0/en.html,f
+win-linux/package/windows/update/changes/6.0.0/ru.html,f
+win-linux/package/windows/update/changes/6.1.0,d
+win-linux/package/windows/update/changes/6.1.0/en.html,f
+win-linux/package/windows/update/changes/6.1.0/ru.html,f
+win-linux/package/windows/update/changes/6.2.0,d
+win-linux/package/windows/update/changes/6.2.0/en.html,f
+win-linux/package/windows/update/changes/6.2.0/ru.html,f
+win-linux/package/windows/update/changes/6.3.0,d
+win-linux/package/windows/update/changes/6.3.0/en.html,f
+win-linux/package/windows/update/changes/6.3.0/ru.html,f
+win-linux/package/windows/update/changes/6.3.1,d
+win-linux/package/windows/update/changes/6.3.1/en.html,f
+win-linux/package/windows/update/changes/6.3.1/ru.html,f
+win-linux/package/windows/update/changes/6.4.1,d
+win-linux/package/windows/update/changes/6.4.1/en.html,f
+win-linux/package/windows/update/changes/6.4.1/ru.html,f
+win-linux/package/windows/update/changes/6.4.2,d
+win-linux/package/windows/update/changes/6.4.2/en.html,f
+win-linux/package/windows/update/changes/6.4.2/ru.html,f
+win-linux/package/windows/update_common.iss,f
+win-linux/package/windows/utils.iss,f
+win-linux/res,d
+win-linux/res/icons,d
+win-linux/res/icons/arrow_down.png,f
+win-linux/res/icons/arrow_down@1.25x.png,f
+win-linux/res/icons/arrow_down@1.5x.png,f
+win-linux/res/icons/arrow_down@1.75x.png,f
+win-linux/res/icons/arrow_down@2x.png,f
+win-linux/res/icons/arrow_down_dark.png,f
+win-linux/res/icons/checkbox.png,f
+win-linux/res/icons/checkbox@1.25x.png,f
+win-linux/res/icons/checkbox@1.5x.png,f
+win-linux/res/icons/checkbox@1.75x.png,f
+win-linux/res/icons/checkbox@2x.png,f
+win-linux/res/icons/desktopeditors.ico,f
+win-linux/res/icons/dock.png,f
+win-linux/res/icons/dock@1.5x.png,f
+win-linux/res/icons/dock@2x.png,f
+win-linux/res/icons/downloading.gif,f
+win-linux/res/icons/downloading@1.5x.gif,f
+win-linux/res/icons/downloading_2x.gif,f
+win-linux/res/icons/logo.svg,f
+win-linux/res/icons/maximize.png,f
+win-linux/res/icons/maximize@1.25x.png,f
+win-linux/res/icons/maximize@1.5x.png,f
+win-linux/res/icons/maximize@1.75x.png,f
+win-linux/res/icons/maximize@2x.png,f
+win-linux/res/icons/maximize_light.png,f
+win-linux/res/icons/maximize_light@1.25x.png,f
+win-linux/res/icons/maximize_light@1.5x.png,f
+win-linux/res/icons/maximize_light@1.75x.png,f
+win-linux/res/icons/maximize_light@2x.png,f
+win-linux/res/icons/menu-indicator-dark.png,f
+win-linux/res/icons/menu-indicator.png,f
+win-linux/res/icons/menu-indicator@1.25x.png,f
+win-linux/res/icons/menu-indicator@1.5x.png,f
+win-linux/res/icons/menu-indicator@1.75x.png,f
+win-linux/res/icons/menu-indicator@2x.png,f
+win-linux/res/icons/message_icons.png,f
+win-linux/res/icons/message_icons@1.25x.png,f
+win-linux/res/icons/message_icons@1.5x.png,f
+win-linux/res/icons/message_icons@1.75x.png,f
+win-linux/res/icons/message_icons@2x.png,f
+win-linux/res/icons/minimize-close.png,f
+win-linux/res/icons/minimize-close@1.25x.png,f
+win-linux/res/icons/minimize-close@1.5x.png,f
+win-linux/res/icons/minimize-close@1.75x.png,f
+win-linux/res/icons/minimize-close@2x.png,f
+win-linux/res/icons/minimize-close_light.png,f
+win-linux/res/icons/minimize-close_light@1.25x.png,f
+win-linux/res/icons/minimize-close_light@1.5x.png,f
+win-linux/res/icons/minimize-close_light@1.75x.png,f
+win-linux/res/icons/minimize-close_light@2x.png,f
+win-linux/res/icons/radiobox.png,f
+win-linux/res/icons/radiobox@1.25x.png,f
+win-linux/res/icons/radiobox@1.5x.png,f
+win-linux/res/icons/radiobox@1.75x.png,f
+win-linux/res/icons/radiobox@2x.png,f
+win-linux/res/icons/splash.svg,f
+win-linux/res/icons/tab_close_active.png,f
+win-linux/res/icons/tab_close_active_2x.png,f
+win-linux/res/icons/tab_close_hover.png,f
+win-linux/res/icons/tab_close_hover_2x.png,f
+win-linux/res/icons/tab_close_normal.png,f
+win-linux/res/icons/tab_close_normal_2x.png,f
+win-linux/res/icons/tabbar,d
+win-linux/res/icons/tabbar/changetab_left_active.png,f
+win-linux/res/icons/tabbar/changetab_left_active@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_left_active@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_left_active@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_left_active@2x.png,f
+win-linux/res/icons/tabbar/changetab_left_disabled.png,f
+win-linux/res/icons/tabbar/changetab_left_disabled@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_left_disabled@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_left_disabled@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_left_disabled@2x.png,f
+win-linux/res/icons/tabbar/changetab_left_hover.png,f
+win-linux/res/icons/tabbar/changetab_left_hover@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_left_hover@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_left_hover@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_left_hover@2x.png,f
+win-linux/res/icons/tabbar/changetab_left_normal.png,f
+win-linux/res/icons/tabbar/changetab_left_normal@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_left_normal@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_left_normal@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_left_normal@2x.png,f
+win-linux/res/icons/tabbar/changetab_right_active.png,f
+win-linux/res/icons/tabbar/changetab_right_active@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_right_active@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_right_active@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_right_active@2x.png,f
+win-linux/res/icons/tabbar/changetab_right_disabled.png,f
+win-linux/res/icons/tabbar/changetab_right_disabled@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_right_disabled@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_right_disabled@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_right_disabled@2x.png,f
+win-linux/res/icons/tabbar/changetab_right_hover.png,f
+win-linux/res/icons/tabbar/changetab_right_hover@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_right_hover@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_right_hover@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_right_hover@2x.png,f
+win-linux/res/icons/tabbar/changetab_right_normal.png,f
+win-linux/res/icons/tabbar/changetab_right_normal@1.25x.png,f
+win-linux/res/icons/tabbar/changetab_right_normal@1.5x.png,f
+win-linux/res/icons/tabbar/changetab_right_normal@1.75x.png,f
+win-linux/res/icons/tabbar/changetab_right_normal@2x.png,f
+win-linux/res/icons/tabbar/loading.svg,f
+win-linux/res/icons/tabbar/portal.png,f
+win-linux/res/icons/tabbar/portal@1.25x.png,f
+win-linux/res/icons/tabbar/portal@1.5x.png,f
+win-linux/res/icons/tabbar/portal@1.75x.png,f
+win-linux/res/icons/tabbar/portal@2x.png,f
+win-linux/res/icons/tabbar/portal_light.png,f
+win-linux/res/icons/tabbar/portal_light@1.25x.png,f
+win-linux/res/icons/tabbar/portal_light@1.5x.png,f
+win-linux/res/icons/tabbar/portal_light@1.75x.png,f
+win-linux/res/icons/tabbar/portal_light@2x.png,f
+win-linux/res/icons/tabbar/tab_close_dark.png,f
+win-linux/res/icons/tabbar/tab_close_dark@1.25x.png,f
+win-linux/res/icons/tabbar/tab_close_dark@1.5x.png,f
+win-linux/res/icons/tabbar/tab_close_dark@1.75x.png,f
+win-linux/res/icons/tabbar/tab_close_dark@2x.png,f
+win-linux/res/icons/tabbar/tab_close_light.png,f
+win-linux/res/icons/tabbar/tab_close_light@1.25x.png,f
+win-linux/res/icons/tabbar/tab_close_light@1.5x.png,f
+win-linux/res/icons/tabbar/tab_close_light@1.75x.png,f
+win-linux/res/icons/tabbar/tab_close_light@2x.png,f
+win-linux/res/icons/tabbar/tabicon_de_normal.png,f
+win-linux/res/icons/tabbar/tabicon_de_normal_1.25x.png,f
+win-linux/res/icons/tabbar/tabicon_de_normal_1.5x.png,f
+win-linux/res/icons/tabbar/tabicon_de_normal_1.75x.png,f
+win-linux/res/icons/tabbar/tabicon_de_normal_2x.png,f
+win-linux/res/icons/tabbar/tabicon_pe_normal.png,f
+win-linux/res/icons/tabbar/tabicon_pe_normal_1.25x.png,f
+win-linux/res/icons/tabbar/tabicon_pe_normal_1.5x.png,f
+win-linux/res/icons/tabbar/tabicon_pe_normal_1.75x.png,f
+win-linux/res/icons/tabbar/tabicon_pe_normal_2x.png,f
+win-linux/res/icons/tabbar/tabicon_se_normal.png,f
+win-linux/res/icons/tabbar/tabicon_se_normal_1.25x.png,f
+win-linux/res/icons/tabbar/tabicon_se_normal_1.5x.png,f
+win-linux/res/icons/tabbar/tabicon_se_normal_1.75x.png,f
+win-linux/res/icons/tabbar/tabicon_se_normal_2x.png,f
+win-linux/res/icons/tabbar/tabicon_undefined.png,f
+win-linux/res/icons/tabbar/tabicon_undefined_1.25x.png,f
+win-linux/res/icons/tabbar/tabicon_undefined_1.5x.png,f
+win-linux/res/icons/tabbar/tabicon_undefined_1.75x.png,f
+win-linux/res/icons/tabbar/tabicon_undefined_2x.png,f
+win-linux/res/icons/user.png,f
+win-linux/res/icons/user@1.5x.png,f
+win-linux/res/icons/user@2x.png,f
+win-linux/res/icons/webeditor,d
+win-linux/res/icons/webeditor/buttons.svg,f
+win-linux/res/icons/webeditor/secureicon.svg,f
+win-linux/res/manifest,d
+win-linux/res/manifest/DesktopEditors.manifest,f
+win-linux/res/styles,d
+win-linux/res/styles/message.qss,f
+win-linux/res/styles/styles.qss,f
+win-linux/res/styles/styles@1.25x.qss,f
+win-linux/res/styles/styles@1.5x.qss,f
+win-linux/res/styles/styles@1.75x.qss,f
+win-linux/res/styles/styles@2x.qss,f
+win-linux/res/styles/tabbar.qss,f
+win-linux/res/styles/tabbar@1.25x.qss,f
+win-linux/res/styles/tabbar@1.5x.qss,f
+win-linux/res/styles/tabbar@1.75x.qss,f
+win-linux/res/styles/tabbar@2x.qss,f
+win-linux/res/styles/tabbar_nix.qss,f
+win-linux/res/styles/tabbar_nix@2x.qss,f
+win-linux/res/styles/theme-classic-light.json,f
+win-linux/res/styles/theme-dark.json,f
+win-linux/res/styles/theme-light.json,f
+win-linux/resources.qrc,f
+win-linux/src,d
+win-linux/src/asctabwidget.cpp,f
+win-linux/src/asctabwidget.h,f
+win-linux/src/canimatedicon.cpp,f
+win-linux/src/canimatedicon.h,f
+win-linux/src/cappeventfilter.cpp,f
+win-linux/src/cappeventfilter.h,f
+win-linux/src/cappupdater.cpp,f
+win-linux/src/cappupdater.h,f
+win-linux/src/cascapplicationmanagerwrapper.cpp,f
+win-linux/src/cascapplicationmanagerwrapper.h,f
+win-linux/src/cascapplicationmanagerwrapper_private.h,f
+win-linux/src/casclabel.cpp,f
+win-linux/src/casclabel.h,f
+win-linux/src/casctabdata.cpp,f
+win-linux/src/casctabdata.h,f
+win-linux/src/ccefeventsgate.cpp,f
+win-linux/src/ccefeventsgate.h,f
+win-linux/src/ccefeventstransformer.cpp,f
+win-linux/src/ccefeventstransformer.h,f
+win-linux/src/cdownloadwidget.cpp,f
+win-linux/src/cdownloadwidget.h,f
+win-linux/src/ceditortools.cpp,f
+win-linux/src/ceditortools.h,f
+win-linux/src/ceditorwindow.cpp,f
+win-linux/src/ceditorwindow.h,f
+win-linux/src/ceditorwindow_p.h,f
+win-linux/src/ceventdriver.cpp,f
+win-linux/src/ceventdriver.h,f
+win-linux/src/cfilechecker.cpp,f
+win-linux/src/cfilechecker.h,f
+win-linux/src/cfiledialog.cpp,f
+win-linux/src/cfiledialog.h,f
+win-linux/src/chelp.cpp,f
+win-linux/src/chelp.h,f
+win-linux/src/clangater.cpp,f
+win-linux/src/clangater.h,f
+win-linux/src/clogger.cpp,f
+win-linux/src/clogger.h,f
+win-linux/src/cmainpanel.cpp,f
+win-linux/src/cmainpanel.h,f
+win-linux/src/cmainwindowbase.cpp,f
+win-linux/src/cmainwindowbase.h,f
+win-linux/src/cmessage.cpp,f
+win-linux/src/cmessage.h,f
+win-linux/src/cmyapplicationmanager.h,f
+win-linux/src/cprintprogress.cpp,f
+win-linux/src/cprintprogress.h,f
+win-linux/src/cpushbutton.cpp,f
+win-linux/src/cpushbutton.h,f
+win-linux/src/cscalingwrapper.cpp,f
+win-linux/src/cscalingwrapper.h,f
+win-linux/src/csinglewindowbase.cpp,f
+win-linux/src/csinglewindowbase.h,f
+win-linux/src/csplash.cpp,f
+win-linux/src/csplash.h,f
+win-linux/src/cstyletweaks.cpp,f
+win-linux/src/cstyletweaks.h,f
+win-linux/src/csvgpushbutton.cpp,f
+win-linux/src/csvgpushbutton.h,f
+win-linux/src/ctabbar.cpp,f
+win-linux/src/ctabbar.h,f
+win-linux/src/ctabpanel.cpp,f
+win-linux/src/ctabpanel.h,f
+win-linux/src/ctabstyle.cpp,f
+win-linux/src/ctabstyle.h,f
+win-linux/src/ctabundockevent.cpp,f
+win-linux/src/ctabundockevent.h,f
+win-linux/src/cthemes.cpp,f
+win-linux/src/cthemes.h,f
+win-linux/src/cwindowbase.h,f
+win-linux/src/cwindowsqueue.h,f
+win-linux/src/defines.h,f
+win-linux/src/editorwidget.h,f
+win-linux/src/linux,d
+win-linux/src/linux/cdialogcertificateinfo.cpp,f
+win-linux/src/linux/cdialogcertificateinfo.h,f
+win-linux/src/linux/cdialogopenssl.cpp,f
+win-linux/src/linux/cdialogopenssl.h,f
+win-linux/src/linux/cmainwindow.cpp,f
+win-linux/src/linux/cmainwindow.h,f
+win-linux/src/linux/csinglewindow.cpp,f
+win-linux/src/linux/csinglewindow.h,f
+win-linux/src/linux/csinglewindowplatform.cpp,f
+win-linux/src/linux/csinglewindowplatform.h,f
+win-linux/src/linux/cx11caption.cpp,f
+win-linux/src/linux/cx11decoration.cpp,f
+win-linux/src/linux/cx11decoration.h,f
+win-linux/src/linux/gtk_addon.cpp,f
+win-linux/src/linux/gtk_addon.h,f
+win-linux/src/linux/singleapplication.cpp,f
+win-linux/src/linux/singleapplication.h,f
+win-linux/src/main.cpp,f
+win-linux/src/prop,d
+win-linux/src/prop/cascapplicationmanagerwrapperintf.h,f
+win-linux/src/prop/cmainpanelimpl.cpp,f
+win-linux/src/prop/cmainpanelimpl.h,f
+win-linux/src/prop/csplash_p.h,f
+win-linux/src/prop/defines_p.h,f
+win-linux/src/prop/utils.cpp,f
+win-linux/src/prop/version_p.h,f
+win-linux/src/utils.cpp,f
+win-linux/src/utils.h,f
+win-linux/src/version.h,f
+win-linux/src/win,d
+win-linux/src/win/cprintdialog.cpp,f
+win-linux/src/win/cprintdialog.h,f
+win-linux/src/win/csinglewindow.cpp,f
+win-linux/src/win/csinglewindow.h,f
+win-linux/src/win/csinglewindowplatform.cpp,f
+win-linux/src/win/csinglewindowplatform.h,f
+win-linux/src/win/cwinpanel.cpp,f
+win-linux/src/win/cwinpanel.h,f
+win-linux/src/win/cwinwindow.cpp,f
+win-linux/src/win/cwinwindow.h,f
+win-linux/src/win/mainwindow.cpp,f
+win-linux/src/win/mainwindow.h,f
+win-linux/src/win/qwinhost.cpp,f
+win-linux/src/win/qwinhost.h,f
+win-linux/src/win/qwinwidget.cpp,f
+win-linux/src/win/qwinwidget.h,f
+win-linux/version.rc,f

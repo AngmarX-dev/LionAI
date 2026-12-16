@@ -1,0 +1,2234 @@
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/ISSUE_TEMPLATE/other-issues.md,f
+.github/ISSUE_TEMPLATE/post-a-question.md,f
+.gitignore,f
+Assets,d
+Assets/ICO,d
+Assets/ICO/Main Icon,d
+Assets/ICO/Main Icon/24 x 24,d
+Assets/ICO/Main Icon/24 x 24/Krypton Canary.ico,f
+Assets/ICO/Main Icon/24 x 24/Krypton Stable.ico,f
+Assets/ICO/Main Icon/256 x 256,d
+Assets/ICO/Main Icon/256 x 256/Krypton Canary.ico,f
+Assets/ICO/Main Icon/256 x 256/Krypton Stable.ico,f
+Assets/ICO/Main Icon/48 x 48,d
+Assets/ICO/Main Icon/48 x 48/Krypton Canary.ico,f
+Assets/ICO/Main Icon/48 x 48/Krypton Stable.ico,f
+Assets/PDN,d
+Assets/PDN/New Logo Green.pdn,f
+Assets/PDN/New Logo.pdn,f
+Assets/PNG,d
+Assets/PNG/Help,d
+Assets/PNG/Help/Help-6656410655.png,f
+Assets/PNG/Help/Help-7372613239.png,f
+Assets/PNG/Help/Help_1_48_x_48.png,f
+Assets/PNG/Help/help-6525410648.png,f
+Assets/PNG/Main Icon,d
+Assets/PNG/Main Icon/128 x 128,d
+Assets/PNG/Main Icon/128 x 128/Main Icon 128 x 128 Canary.png,f
+Assets/PNG/Main Icon/128 x 128/Main Icon 128 x 128 Nightly.png,f
+Assets/PNG/Main Icon/128 x 128/Square Design 128 x 128 Green.png,f
+Assets/PNG/Main Icon/16 x 16,d
+Assets/PNG/Main Icon/16 x 16/Main Icon 16 x 16 Canary.png,f
+Assets/PNG/Main Icon/16 x 16/Main Icon 16 x 16 Nightly.png,f
+Assets/PNG/Main Icon/16 x 16/Square Design 16 x 16 Green.png,f
+Assets/PNG/Main Icon/24 x 24,d
+Assets/PNG/Main Icon/24 x 24/Main Icon 24 x 24 Canary.png,f
+Assets/PNG/Main Icon/24 x 24/Main Icon 24 x 24 Nightly.png,f
+Assets/PNG/Main Icon/24 x 24/Square Design 24 x 24 Green.png,f
+Assets/PNG/Main Icon/256 x 256,d
+Assets/PNG/Main Icon/256 x 256/Main Icon 256 x 256 Canary.png,f
+Assets/PNG/Main Icon/256 x 256/Main Icon 256 x 256 Nightly.png,f
+Assets/PNG/Main Icon/256 x 256/Square Design 256 x 256 Green.png,f
+Assets/PNG/Main Icon/32 x 32,d
+Assets/PNG/Main Icon/32 x 32/Main Icon 32 x 32 Canary.png,f
+Assets/PNG/Main Icon/32 x 32/Main Icon 32 x 32 Nightly.png,f
+Assets/PNG/Main Icon/32 x 32/Square Design 32 x 32 Green.png,f
+Assets/PNG/Main Icon/48 x 48,d
+Assets/PNG/Main Icon/48 x 48/Main Icon 48 x 48 Canary.png,f
+Assets/PNG/Main Icon/48 x 48/Main Icon 48 x 48 Nightly.png,f
+Assets/PNG/Main Icon/48 x 48/Square Design 48 x 48 Green.png,f
+Assets/PNG/Main Icon/512 x 512,d
+Assets/PNG/Main Icon/512 x 512/Main Icon 512 x 512 Canary.png,f
+Assets/PNG/Main Icon/512 x 512/Main Icon 512 x 512 Nightly.png,f
+Assets/PNG/Main Icon/512 x 512/Square Design 512 x 512 Green.png,f
+Assets/PNG/Main Icon/64 x 64,d
+Assets/PNG/Main Icon/64 x 64/Main Icon 64 x 64 Canary.png,f
+Assets/PNG/Main Icon/64 x 64/Main Icon 64 x 64 Nightly.png,f
+Assets/PNG/Main Icon/64 x 64/Main Icon 64 x 64.png,f
+Assets/PNG/NuGet Package Icons,d
+Assets/PNG/NuGet Package Icons/Krypton Canary.png,f
+Assets/PNG/NuGet Package Icons/Krypton Nightly.png,f
+Assets/PNG/NuGet Package Icons/Krypton Stable.png,f
+Assets/PNG/Readme Images,d
+Assets/PNG/Readme Images/KryptonDockingExampleCustomised.png,f
+Assets/PNG/Readme Images/KryptonNavigatorExample.png,f
+Assets/PNG/Readme Images/KryptonRibbonExample.png,f
+Assets/PNG/Readme Images/KryptonToolkitExampleForm.png,f
+Assets/PNG/Readme Images/KryptonToolkitExampleGroup.png,f
+Assets/PNG/Readme Images/KryptonWorkspaceExample.png,f
+Assets/PNG/Supporter Logos,d
+Assets/PNG/Supporter Logos/jetbrains-logo.png,f
+Assets/PNG/Supporter Logos/yourkit-logo.png,f
+Assets/PSD,d
+Assets/PSD/Main Icon,d
+Assets/PSD/Main Icon/New Logo Canary.psd,f
+Assets/PSD/Main Icon/New Logo Green.psd,f
+Assets/PSD/Main Icon/New Logo Template.psd,f
+Directory.Build.props,f
+Documents,d
+Documents/Build System,d
+Documents/Build System/2022,d
+Documents/Build System/2022/build.cmd,f
+Documents/Build System/2022/buildsolution.cmd,f
+Documents/Build System/2022/pack.cmd,f
+Documents/Build System/2022/purge.cmd,f
+Documents/Build System/2022/run.cmd,f
+Documents/Development,d
+Documents/Development/Development-Workflow.md,f
+Documents/Development/How to Manage Using Statements.md,f
+Documents/Development/How-to-Build.md,f
+Documents/Help,d
+Documents/Help/Changelog.md,f
+Documents/Help/Designer Fix.md,f
+Krypton.png,f
+LICENSE,f
+README.md,f
+Source,d
+Source/.editorconfig,f
+Source/Krypton Components,d
+Source/Krypton Components/Directory.Build.props,f
+Source/Krypton Components/Directory.Build.targets,f
+Source/Krypton Components/Krypton Components Suite 2019.sln.DotSettings,f
+Source/Krypton Components/Krypton Toolkit Suite 2019.sln,f
+Source/Krypton Components/Krypton Toolkit Suite 2019.sln.DotSettings,f
+Source/Krypton Components/Krypton.Docking,d
+Source/Krypton Components/Krypton.Docking/Control Docking,d
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonAutoHiddenGroup.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonAutoHiddenPanel.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonAutoHiddenProxyPage.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonAutoHiddenSlidePanel.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonDockableNavigator.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonDockableWorkspace.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonDockspace.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonDockspaceSeparator.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonDockspaceSlide.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonFloatingWindow.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonFloatspace.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonSpace.cs,f
+Source/Krypton Components/Krypton.Docking/Control Docking/KryptonStorePage.cs,f
+Source/Krypton Components/Krypton.Docking/Dragging,d
+Source/Krypton Components/Krypton.Docking/Dragging/DockingDragManager.cs,f
+Source/Krypton Components/Krypton.Docking/Dragging/DockingDragTargetProvider.cs,f
+Source/Krypton Components/Krypton.Docking/Dragging/DragTargetControlEdge.cs,f
+Source/Krypton Components/Krypton.Docking/Dragging/DragTargetNull.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Base,d
+Source/Krypton Components/Krypton.Docking/Elements Base/DockingElement.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Base/DockingElementClosedCollection.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Base/DockingElementOpenCollection.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl,d
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingAutoHiddenGroup.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingControl.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingDockspace.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingEdge.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingEdgeAutoHidden.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingEdgeDocked.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingFloating.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingFloatingWindow.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingFloatspace.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingManager.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingNavigator.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingSpace.cs,f
+Source/Krypton Components/Krypton.Docking/Elements Impl/KryptonDockingWorkspace.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args,d
+Source/Krypton Components/Krypton.Docking/Event Args/AutoHiddenGroupEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/AutoHiddenGroupPanelEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/AutoHiddenSeparatorResizeEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/AutoHiddenShowingStateEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/CancelDropDownEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/CancelUniqueNameEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/CloseRequestEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/ContextPageEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockGlobalLoadingEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockGlobalSavingEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockPageLoadingEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockPageSavingEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockableNavigatorEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockableWorkspaceCellEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockableWorkspaceEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockspaceCellEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockspaceEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockspaceSeparatorEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/DockspaceSeparatorResizeEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/FloatingWindowEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/FloatspaceCellEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/FloatspaceEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/PagesEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/ScreenAndOffsetEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/StorePageEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/UniqueNameEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/Event Args/UniqueNamesEventArgs.cs,f
+Source/Krypton Components/Krypton.Docking/General,d
+Source/Krypton Components/Krypton.Docking/General/Definitions.cs,f
+Source/Krypton Components/Krypton.Docking/General/DockingHelper.cs,f
+Source/Krypton Components/Krypton.Docking/General/DockingMultiUpdate.cs,f
+Source/Krypton Components/Krypton.Docking/General/ObscureControl.cs,f
+Source/Krypton Components/Krypton.Docking/Global,d
+Source/Krypton Components/Krypton.Docking/Global/GlobalDeclarations.cs,f
+Source/Krypton Components/Krypton.Docking/Krypton.Docking 2019.csproj,f
+Source/Krypton Components/Krypton.Docking/Krypton.Docking 2019.csproj.DotSettings,f
+Source/Krypton Components/Krypton.Docking/Krypton.Docking.licenseheader,f
+Source/Krypton Components/Krypton.Docking/Krypton.ico,f
+Source/Krypton Components/Krypton.Docking/Palette,d
+Source/Krypton Components/Krypton.Docking/Palette/DockingManagerStrings.cs,f
+Source/Krypton Components/Krypton.Docking/Resources,d
+Source/Krypton Components/Krypton.Docking/Resources/GenericImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Docking/Resources/GenericImageResources.resx,f
+Source/Krypton Components/Krypton.Docking/Resources/check2.png,f
+Source/Krypton Components/Krypton.Docking/Resources/delete2.png,f
+Source/Krypton Components/Krypton.Docking/Resources/help2.png,f
+Source/Krypton Components/Krypton.Docking/StrongKrypton.snk,f
+Source/Krypton Components/Krypton.Docking/ToolboxBitmaps,d
+Source/Krypton Components/Krypton.Docking/ToolboxBitmaps/KryptonDockableNavigator.bmp,f
+Source/Krypton Components/Krypton.Docking/ToolboxBitmaps/KryptonDockableWorkspace.bmp,f
+Source/Krypton Components/Krypton.Docking/ToolboxBitmaps/KryptonDockingManager.bmp,f
+Source/Krypton Components/Krypton.Docking/ViewDraw,d
+Source/Krypton Components/Krypton.Docking/ViewDraw/ViewDrawAutoHiddenTab.cs,f
+Source/Krypton Components/Krypton.Docking/app.manifest,f
+Source/Krypton Components/Krypton.Navigator,d
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs,d
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavClose.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavContext.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavFixed.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavFixedConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavManagerLayoutBar.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavManagerLayoutHeaderBar.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavNext.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavPrevious.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavRemap.cs,f
+Source/Krypton Components/Krypton.Navigator/ButtonSpecs/ButtonSpecNavigator.cs,f
+Source/Krypton Components/Krypton.Navigator/Controller,d
+Source/Krypton Components/Krypton.Navigator/Controller/DragViewController.cs,f
+Source/Krypton Components/Krypton.Navigator/Controller/OutlookMiniController.cs,f
+Source/Krypton Components/Krypton.Navigator/Controller/PageButtonController.cs,f
+Source/Krypton Components/Krypton.Navigator/Controls Navigator,d
+Source/Krypton Components/Krypton.Navigator/Controls Navigator/KryptonNavigator.cs,f
+Source/Krypton Components/Krypton.Navigator/Controls Navigator/KryptonNavigatorControlCollection.cs,f
+Source/Krypton Components/Krypton.Navigator/Controls Visuals,d
+Source/Krypton Components/Krypton.Navigator/Controls Visuals/VisualPopupPage.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters,d
+Source/Krypton Components/Krypton.Navigator/Converters/BarItemSizingConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/ButtonDisplayConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/ButtonDisplayLogicConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/CloseButtonActionConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/ContextButtonActionConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/DirectionButtonActionConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/MapKryptonPageImageConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/MapKryptonPageTextConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/NavigatorModeConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/PaletteButtonSpecStyleConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/PopupPageAllowConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Converters/PopupPagePositionConverter.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging,d
+Source/Krypton Components/Krypton.Navigator/Dragging/DragFeedback.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DragFeedbackDocking.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DragFeedbackSolid.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DragManager.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DragTarget.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DragTargetNavigatorTransfer.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DropDockingIndicatorsRounded.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DropDockingIndicatorsSquare.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/DropSolidWindow.cs,f
+Source/Krypton Components/Krypton.Navigator/Dragging/PageDragEndData.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs,d
+Source/Krypton Components/Krypton.Navigator/EventArgs/CloseActionEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/ContextActionEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/CtrlTabCancelEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/DirectionActionEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/KryptonContextMenuStripEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/KryptonPageCancelEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/KryptonPageFlagsEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/PageDragCancelEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/PageDragEndEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/PageDragEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/PageDropEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/PageMovedEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/PageReorderEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/PopupPageEventArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/EventArgs/ShowContextMenuArgs.cs,f
+Source/Krypton Components/Krypton.Navigator/General,d
+Source/Krypton Components/Krypton.Navigator/General/Definitions.cs,f
+Source/Krypton Components/Krypton.Navigator/General/PageToToolTipMapping.cs,f
+Source/Krypton Components/Krypton.Navigator/Global,d
+Source/Krypton Components/Krypton.Navigator/Global/GlobalDeclarations.cs,f
+Source/Krypton Components/Krypton.Navigator/Krypton.Navigator 2019.csproj,f
+Source/Krypton Components/Krypton.Navigator/Krypton.Navigator 2019.csproj.DotSettings,f
+Source/Krypton Components/Krypton.Navigator/Krypton.Navigator.licenseheader,f
+Source/Krypton Components/Krypton.Navigator/Krypton.ico,f
+Source/Krypton Components/Krypton.Navigator/Navigator,d
+Source/Krypton Components/Krypton.Navigator/Navigator/KryptonNavigatorActionList.cs,f
+Source/Krypton Components/Krypton.Navigator/Navigator/KryptonNavigatorDesigner.cs,f
+Source/Krypton Components/Krypton.Navigator/Navigator/KryptonPageActionList.cs,f
+Source/Krypton Components/Krypton.Navigator/Navigator/KryptonPageDesigner.cs,f
+Source/Krypton Components/Krypton.Navigator/Navigator/KryptonPageFormEditFlags.Designer.cs,f
+Source/Krypton Components/Krypton.Navigator/Navigator/KryptonPageFormEditFlags.cs,f
+Source/Krypton Components/Krypton.Navigator/Navigator/KryptonPageFormEditFlags.resx,f
+Source/Krypton Components/Krypton.Navigator/Navigator/NavigatorPageCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Navigator/Page,d
+Source/Krypton Components/Krypton.Navigator/Page/KryptonPage.cs,f
+Source/Krypton Components/Krypton.Navigator/Page/KryptonPageCollection.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette,d
+Source/Krypton Components/Krypton.Navigator/Palette/HeaderGroupMappingBase.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/HeaderGroupMappingPrimary.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/HeaderGroupMappingSecondary.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorBar.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorButton.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorHeader.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorOutlook.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorOutlookFull.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorOutlookMini.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorPanel.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorPopupPages.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorStack.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/NavigatorToolTips.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteBarRedirect.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteMetrics.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavContent.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavContentText.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigator.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigatorHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigatorHeaderGroupRedirect.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigatorOther.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigatorOtherEx.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigatorOtherOverride.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigatorOtherRedirect.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteNavigatorRedirect.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PalettePage.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PalettePageRedirect.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteRedirectRibbonTabContent.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteRibbonGeneralRedirect.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteRibbonTabContent.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteRibbonTabContentInheritOverride.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/PaletteRibbonTabContentRedirect.cs,f
+Source/Krypton Components/Krypton.Navigator/Palette/RibbonTabToContent.cs,f
+Source/Krypton Components/Krypton.Navigator/Properties,d
+Source/Krypton Components/Krypton.Navigator/Properties/Resources.Designer.cs,f
+Source/Krypton Components/Krypton.Navigator/Properties/Resources.resx,f
+Source/Krypton Components/Krypton.Navigator/Resources,d
+Source/Krypton Components/Krypton.Navigator/Resources/BlueDown.bmp,f
+Source/Krypton Components/Krypton.Navigator/Resources/BlueUp.bmp,f
+Source/Krypton Components/Krypton.Navigator/Resources/CF_Logo.bmp,f
+Source/Krypton Components/Krypton.Navigator/Resources/DocumentInvalid.cur,f
+Source/Krypton Components/Krypton.Navigator/Resources/DocumentValid.cur,f
+Source/Krypton Components/Krypton.Navigator/Resources/PageLarge.png,f
+Source/Krypton Components/Krypton.Navigator/Resources/PageMedium.png,f
+Source/Krypton Components/Krypton.Navigator/Resources/PageSmall.png,f
+Source/Krypton Components/Krypton.Navigator/Resources/check2.png,f
+Source/Krypton Components/Krypton.Navigator/Resources/delete2.png,f
+Source/Krypton Components/Krypton.Navigator/Resources/help2.png,f
+Source/Krypton Components/Krypton.Navigator/StrongKrypton.snk,f
+Source/Krypton Components/Krypton.Navigator/ToolboxBitmaps,d
+Source/Krypton Components/Krypton.Navigator/ToolboxBitmaps/KryptonNavigator.bmp,f
+Source/Krypton Components/Krypton.Navigator/ToolboxBitmaps/KryptonPage.bmp,f
+Source/Krypton Components/Krypton.Navigator/View Builder,d
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarCheckButtonGroupInside.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarCheckButtonGroupOnly.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarCheckButtonGroupOutside.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarCheckButtonOnly.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarItemBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarRibbonTabBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarRibbonTabGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarRibbonTabOnly.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarTabBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarTabGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBarTabOnly.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderHeaderBarCheckButtonBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderHeaderBarCheckButtonGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderHeaderBarCheckButtonHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderHeaderBarCheckButtonOnly.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderHeaderBarTabGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderItemBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderOutlookBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderOutlookFull.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderOutlookMini.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderPanel.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderStackCheckButtonBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderStackCheckButtonGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewBuilderStackCheckButtonHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewletHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Navigator/View Builder/ViewletHeaderGroupOutlook.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw,d
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavCheckButtonBar.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavCheckButtonBase.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavCheckButtonStack.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavCheckButtonTab.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavOutlookMini.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavOutlookOverflow.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavOutlookStack.cs,f
+Source/Krypton Components/Krypton.Navigator/View Draw/ViewDrawNavRibbonTab.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout,d
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutBar.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutBarForTabs.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutDockerOverlap.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutInsetOverlap.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutOutlookFull.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutOutlookMini.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutPageHide.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutPageShow.cs,f
+Source/Krypton Components/Krypton.Navigator/View Layout/ViewLayoutPopupPage.cs,f
+Source/Krypton Components/Krypton.Navigator/app.manifest,f
+Source/Krypton Components/Krypton.Ribbon,d
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec,d
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecAppMenu.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecExpandRibbon.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecManagerLayoutAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecManagerLayoutRibbon.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecMdiChildClose.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecMdiChildFixed.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecMdiChildMin.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecMdiChildRestore.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecMinimizeRibbon.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecViewAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/ButtonSpec/ButtonSpecViewRibbon.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller,d
+Source/Krypton Components/Krypton.Ribbon/Controller/AppButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/AppTabController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/ButtonSpecAppButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/ButtonSpecRibbonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/CollapsedGroupController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/ComboBoxController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/ContextClickController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/ContextTitleController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/CustomControlController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/DateTimePickerController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/DialogLauncherButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/DomainUpDownController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/GalleryButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/GalleryController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/GalleryItemController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/GroupButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/GroupCheckBoxController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/GroupRadioButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/LeftDownButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/LeftUpButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/MaskedTextBoxController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/NullController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/NumericUpDownController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/QATButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/QATExtraButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/RecentDocController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/RepeatButtonController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/RibbonTabController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/RibbonTabsController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/RichTextBoxController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/TextBoxController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/TrackBarController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controller/ViewHighlightController.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon Install,d
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon Install/KryptonGalleryLicence.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon,d
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonGallery.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonGalleryRange.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonGalleryRangeCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbon.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonContext.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonContextCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonGroup.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonGroupCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonQATButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonQATButtonCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonRecentDoc.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonRecentDocCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Ribbon/KryptonRibbonTabCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Visuals,d
+Source/Krypton Components/Krypton.Ribbon/Controls Visuals/KeyTipControl.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Visuals/VisualPopupAppMenu.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Visuals/VisualPopupGroup.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Visuals/VisualPopupMinimized.cs,f
+Source/Krypton Components/Krypton.Ribbon/Controls Visuals/VisualPopupQATOverflow.cs,f
+Source/Krypton Components/Krypton.Ribbon/EventArgs,d
+Source/Krypton Components/Krypton.Ribbon/EventArgs/GalleryDropMenuEventArgs.cs,f
+Source/Krypton Components/Krypton.Ribbon/General,d
+Source/Krypton Components/Krypton.Ribbon/General/AppButtonMenuProvider.cs,f
+Source/Krypton Components/Krypton.Ribbon/General/CalculatedValues.cs,f
+Source/Krypton Components/Krypton.Ribbon/General/Definitions.cs,f
+Source/Krypton Components/Krypton.Ribbon/General/DesignTimeDraw.cs,f
+Source/Krypton Components/Krypton.Ribbon/General/ItemGroupSizeWidth.cs,f
+Source/Krypton Components/Krypton.Ribbon/General/KeyTipInfo.cs,f
+Source/Krypton Components/Krypton.Ribbon/Global,d
+Source/Krypton Components/Krypton.Ribbon/Global/GlobalDeclarations.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents,d
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupCheckBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupCluster.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupClusterButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupClusterCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupClusterColorButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupColorButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupComboBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupContainer.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupContainerCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupCustomControl.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupDateTimePicker.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupDomainUpDown.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupGallery.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupItem.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupLabel.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupLines.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupLinesCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupMaskedTextBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupNumericUpDown.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupRadioButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupRichTextBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupSeparator.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupTextBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupTrackBar.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupTriple.cs,f
+Source/Krypton Components/Krypton.Ribbon/Group Contents/KryptonRibbonGroupTripleCollection.cs,f
+Source/Krypton Components/Krypton.Ribbon/Krypton.Ribbon 2019.csproj,f
+Source/Krypton Components/Krypton.Ribbon/Krypton.Ribbon.licenseheader,f
+Source/Krypton Components/Krypton.Ribbon/Krypton.ico,f
+Source/Krypton Components/Krypton.Ribbon/Palette,d
+Source/Krypton Components/Krypton.Ribbon/Palette/AppButtonToolTipToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/ApplicationTabToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/ContextTabSet.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/ContextToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/DesignTextToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/GroupItemToolTipToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteCaptionRedirect.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteGalleryBackBorder.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteGalleryRedirect.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteGalleryState.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRedirectRibbonAeroOverride.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonAppGroupTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonContextBack.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonContextDouble.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonDisabled.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonFocus.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonGroupAreaTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonGroupTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonImages.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonJustGroup.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonJustTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonNormal.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonRedirect.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/PaletteRibbonStyles.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/QATButtonToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/QATButtonToolTipToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonGroupLabelTextToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonGroupNormalDisabledTextToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonGroupTextToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonRecentDocsEntryToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonRecentDocsShortCutToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonRecentDocsTitleToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonShortcuts.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonStrings.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonTabToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonThemeManager.cs,f
+Source/Krypton Components/Krypton.Ribbon/Palette/RibbonToContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/Properties,d
+Source/Krypton Components/Krypton.Ribbon/Properties/Resources.Designer.cs,f
+Source/Krypton Components/Krypton.Ribbon/Properties/Resources.resx,f
+Source/Krypton Components/Krypton.Ribbon/Resources,d
+Source/Krypton Components/Krypton.Ribbon/Resources/AppButtonDefault.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/ButtonColorImageLarge.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/ButtonColorImageSmall.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/ButtonImageLarge.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/ButtonImageSmall.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/ButtonNoColor.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/CF_logo.bmp,f
+Source/Krypton Components/Krypton.Ribbon/Resources/GroupImageDefault.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/MoveFirst.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/MoveLast.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/MoveNext.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/MovePrevious.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/QATButtonDefault.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/check2.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/delete2.png,f
+Source/Krypton Components/Krypton.Ribbon/Resources/help2.png,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon,d
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonGalleryActionList.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonGalleryDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonActionList.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupCheckBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupClusterButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupClusterCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupClusterColorButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupClusterDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupColorButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupComboBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupContainerCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupCustomControlDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupDateTimePickerDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupDomainUpDownDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupGalleryDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupLabelDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupLinesCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupLinesDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupMaskedTextBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupNumericUpDownDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupRadioButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupRichTextBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupSeparatorDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupTextBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupTrackBarDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupTripleCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonGroupTripleDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonQATButtonCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonRecentDocCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Ribbon/Ribbon/KryptonRibbonTabDesigner.cs,f
+Source/Krypton Components/Krypton.Ribbon/StrongKrypton.snk,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps,d
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonGallery.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonGalleryRange.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbon.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonContext.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroup.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupButton.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupCheckBox.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupCluster.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupClusterButton.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupClusterColorButton.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupColorButton.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupComboBox.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupCustomControl.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupDateTimePicker.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupDomainUpDown.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupLabel.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupLines.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupMaskedTextBox.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupNumericUpDown.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupRadioButton.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupRichTextBox.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupSeparator.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupTextBox.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupTrackBar.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonGroupTriple.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonQATButton.bmp,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonRecentDoc.png,f
+Source/Krypton Components/Krypton.Ribbon/ToolboxBitmaps/KryptonRibbonTab.bmp,f
+Source/Krypton Components/Krypton.Ribbon/View Base,d
+Source/Krypton Components/Krypton.Ribbon/View Base/ViewRibbonManager.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Base/ViewRibbonMinimizedManager.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Base/ViewRibbonPopupGroupManager.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Base/ViewRibbonQATOverflowManager.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw,d
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonAppMenu.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonAppMenuDocs.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonAppMenuInner.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonAppMenuOuter.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonAppMenuRecentDoc.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonAppTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonCaptionArea.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonCompoRightBorder.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonComposition.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonContextTitle.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDesignBase.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDesignCluster.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDesignGroup.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDesignGroupContainer.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDesignGroupLines.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDesignGroupTriple.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDesignTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonDropArrow.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGalleryButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGalleryItem.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroup.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupButtonBackBorder.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupButtonImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupButtonText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupCheckBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupCheckBoxImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupCheckBoxText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterButtonImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterButtonText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterColorButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterColorButtonImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterColorButtonText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterEdge.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupClusterSeparator.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupColorButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupColorButtonImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupColorButtonText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupComboBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupCustomControl.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupDateTimePicker.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupDialogButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupDomainUpDown.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupGallery.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupGalleryImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupGalleryText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupImageBase.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupLabel.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupLabelImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupLabelText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupMaskedTextBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupNumericUpDown.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupRadioButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupRadioButtonImage.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupRadioButtonText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupRichTextBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupSeparator.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupText.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupTextBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupTitle.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupTrackBar.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupsBorder.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonGroupsBorderSynch.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonKeyTip.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonMinimizeBar.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonPanel.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonQATBorder.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonQATButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonQATExtraButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonQATExtraButtonMini.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonQATOverflow.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonRecentDocs.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonRecentShortcut.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonScrollButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Draw/ViewDrawRibbonTabSep.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout Demo,d
+Source/Krypton Components/Krypton.Ribbon/View Layout Demo/ViewLayoutRibbonAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout Demo/ViewLayoutRibbonAppTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout Install,d
+Source/Krypton Components/Krypton.Ribbon/View Layout Install/ViewLayoutRibbonAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout Install/ViewLayoutRibbonAppTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout,d
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonAppButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonAppTab.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonCenter.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonCenterPadding.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonCheckBox.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonContextTitles.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGalleryButtons.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGalleryItems.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGroupButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGroupCluster.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGroupContent.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGroupLines.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGroupTriple.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGroups.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonGroupsArea.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonPadding.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonQATContents.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonQATFromOverflow.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonQATFromRibbon.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonQATMini.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonRadioButton.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonRowCenter.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonScrollPort.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonScroller.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonSeparator.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonTabs.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonTabsArea.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonTabsSpare.cs,f
+Source/Krypton Components/Krypton.Ribbon/View Layout/ViewLayoutRibbonTitle.cs,f
+Source/Krypton Components/Krypton.Ribbon/app.manifest,f
+Source/Krypton Components/Krypton.Toolkit,d
+Source/Krypton Components/Krypton.Toolkit/AccurateText,d
+Source/Krypton Components/Krypton.Toolkit/AccurateText/AccurateText.cs,f
+Source/Krypton Components/Krypton.Toolkit/AccurateText/AccurateTextMemento.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec,d
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpec.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecAny.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecCalendar.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecCollection.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecFormFixed.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecFormWindowClose.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecFormWindowMax.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecFormWindowMin.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecManagerBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecManagerDraw.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecManagerLayout.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecRemapByContentBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecRemapByContentCache.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecRemapByContentView.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecToContent.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecView.cs,f
+Source/Krypton Components/Krypton.Toolkit/ButtonSpec/ButtonSpecViewControllers.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu,d
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuCheckBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuCheckButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuCollections.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuColorColumns.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuHeading.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuImageSelect.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuItem.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuItemBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuItems.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuLinkLabel.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuMonthCalendar.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuRadioButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/ContextMenu/KryptonContextMenuSeparator.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller,d
+Source/Krypton Components/Krypton.Toolkit/Controller/ButtonController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/CheckBoxController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/ContextMenuController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/ControllerDefinitions.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/LinkLabelController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MenuCheckBoxController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MenuCheckButtonController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MenuColorBlockController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MenuImageSelectController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MenuItemController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MenuLinkLabelController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MenuRadioButtonController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/MonthCalendarController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/RadioButtonController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/SeparatorController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/TooltipController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/TrackBarController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controller/TrackPositionController.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit,d
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonBorderEdge.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonBreadCrumb.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonBreadCrumbItem.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonCheckBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonCheckButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonCheckSet.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonCheckedListBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonColorButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonColorDialog.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonComboBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonCommand.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonContextMenu.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridView.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewButtonCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewButtonColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewCheckBoxCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewCheckBoxColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewComboBoxCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewComboBoxColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewComboBoxEditingControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewCustomEditingControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewDateTimePickerCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewDateTimePickerColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewDateTimePickerEditingControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewDomainUpDownCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewDomainUpDownColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewDomainUpDownEditingControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewIconColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewLinkCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewLinkColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewMaskedTextBoxCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewMaskedTextBoxColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewMaskedTextBoxEditingControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewNumericUpDownCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewNumericUpDownColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewNumericUpDownEditingControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewTextBoxCell.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewTextBoxColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDataGridViewTextBoxEditingControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDateTimePicker.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDomainUpDown.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonDropButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonFontDialog.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonGroup.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonGroupBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonGroupBoxPanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonGroupPanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonHeader.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonInputBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonInputBox.resx,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonInputBoxManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonLabel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonLinkLabel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonListBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonListItem.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonListView.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonMaskedTextBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonMessageBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonMonthCalendar.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonNumericUpDown.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonPalette.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonPanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonPrintDialog.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonPropertyGrid.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonRadioButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonRichTextBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonScrollBar.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonSeparator.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonSplitContainer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonSplitterPanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonStatusStrip.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonTableLayoutPanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonTaskDialog.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonTaskDialogCommand.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonTextBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonThemeComboBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonToolStrip.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonTrackBar.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonTreeNode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonTreeView.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonWebBrowser.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Toolkit/KryptonWrapLabel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals,d
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/CommonDialogHandler.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/KryptonMessageBoxForm.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/KryptonMessageBoxForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/KryptonMessageBoxForm.resx,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/MultilineStringEditor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualBlur.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualContainerControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualContainerControlBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualContextMenu.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualContextMenuDTP.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualControlBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualControlContainment.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualPanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualPopup.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualPopupManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualPopupShadow.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualPopupTooltip.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualShadowBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualSimple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualSimpleBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualTaskDialog.cs,f
+Source/Krypton Components/Krypton.Toolkit/Controls Visuals/VisualTaskDialog.resx,f
+Source/Krypton Components/Krypton.Toolkit/Converters,d
+Source/Krypton Components/Krypton.Toolkit/Converters/ButtonSpecFormFixedConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/ButtonStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/DataGridViewStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/DateTimeNullableConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/GridStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/HeaderGroupCollapseTargetConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/HeaderStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/InputControlStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/KryptonCheckedButtonConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/KryptonLinkBehaviorConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/LabelStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteBackStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteBorderStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteButtonOrientationConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteButtonSpecStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteButtonStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteContentStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteDrawBordersConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteImageEffectConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteImageStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteModeConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteModeManagerConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PaletteTextTrimConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/PlacementModeConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/SeparatorStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/StringLookupConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/TabBorderStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Converters/TabStyleConverter.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers,d
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists,d
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonBorderEdgeActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonBreadCrumbActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonButtonActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonCheckBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonCheckButtonActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonCheckSetActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonCheckedListBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonColorButtonActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonComboBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonCommandActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonContextMenuActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonDateTimePickerActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonDomainUpDownActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonDropButtonActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonFormActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonGroupActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonGroupBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonHeaderActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonHeaderGroupActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonLabelActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonLinkLabelActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonListBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonListViewActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonManagerActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonMaskedTextBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonMonthCalendarActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonNumericUpDownActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonPaletteActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonPanelActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonPropertyGridActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonRadioButtonActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonRichTextBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonScrollBarActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonSeparatorActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonSplitContainerActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonTextBoxActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonTrackBarActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonTreeViewActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Action Lists/KryptonWrapLabelActionList.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/AssemblyRef.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers,d
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonBorderEdgeDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonBreadCrumbDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonBreadCrumbItemDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonCheckBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonCheckButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonCheckSetDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonCheckedListBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonColorButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonComboBoxColumnDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonComboBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonCommandDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonContextMenuDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonContextMenuItemDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonContextMenuItemsDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonDataGridViewDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonDateTimePickerColumnDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonDateTimePickerDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonDomainUpDownColumnDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonDomainUpDownDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonDropButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonFormDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonGroupBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonGroupDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonGroupPanelDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonHeaderDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonHeaderGroupDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonLabelDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonLinkLabelDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonListBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonListViewDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonManagerDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonMaskedTextBoxColumnDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonMaskedTextBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonMonthCalendarDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonNumericUpDownColumnDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonNumericUpDownDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonPaletteDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonPanelDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonPropertyGridDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonRadioButtonDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonRichTextBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonScrollBarDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonSeparatorDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonSplitContainerDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonSplitterPanelDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonTextBoxColumnDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonTextBoxDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonTrackBarDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonTreeViewDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonWebBrowserDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/KryptonWrapLabelDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Designers/ScrollBarControlDesigner.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Editors,d
+Source/Krypton Components/Krypton.Toolkit/Designers/Editors/KryptonBreadCrumbItemsEditor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Editors/KryptonCheckButtonCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Editors/KryptonContextMenuCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Editors/KryptonContextMenuItemCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Editors/PaletteDrawBordersEditor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Other,d
+Source/Krypton Components/Krypton.Toolkit/Designers/Other/KryptonDesignerActionItem.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Other/KryptonSplitContainerBehavior.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Other/KryptonSplitContainerGlyph.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Other/OverrideComboBoxStyleDropDownStyle.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Other/PaletteDrawBordersSelector.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Other/PaletteDrawBordersSelector.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/Other/PaletteDrawBordersSelector.resx,f
+Source/Krypton Components/Krypton.Toolkit/Designers/System.ComponentModel.Design.png,f
+Source/Krypton Components/Krypton.Toolkit/Designers/System.Windows.Forms.Design.png,f
+Source/Krypton Components/Krypton.Toolkit/Designers/UX,d
+Source/Krypton Components/Krypton.Toolkit/Designers/UX/KryptonCheckButtonCollectionForm.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/UX/KryptonCheckButtonCollectionForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/UX/KryptonCheckButtonCollectionForm.resx,f
+Source/Krypton Components/Krypton.Toolkit/Designers/UX/KryptonContextMenuCollectionForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/Designers/UX/KryptonContextMenuCollectionForm.resx,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs,d
+Source/Krypton Components/Krypton.Toolkit/EventArgs/BreadCrumbMenuArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ButtonDragOffsetEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ButtonDragRectangleEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ButtonSpecEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/CloseReasonEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ColorEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ContextMenuArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ContextPositionMenuArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/DataGridViewButtonSpecClickEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/DateTimePickerCloseArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/DateTimePickerDropArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/HoveredSelectionChangedEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ImageSelectEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/NeedLayoutEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/PaletteLayoutEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/PointEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/PointEventCancelArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/PointOffsetEventCancelArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/SplitterMoveRectEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ToolTipNeededEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/TooltipEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/TypedCollectionEventArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/EventArgs/ViewControlHitTestArgs.cs,f
+Source/Krypton Components/Krypton.Toolkit/General,d
+Source/Krypton Components/Krypton.Toolkit/General/AntiAlias.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/BlurManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/BoolFlags31.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Clipping.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/CommonHelper.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/ContextMenuProvider.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/ControlObscurer.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/CorrectContextControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/DataGridViewColumnSpecCollection.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Definitions.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/DesktopWindowManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/GlobalId.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/GlobalStaticValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/GlobalStrings.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/GlobalSuppressions.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/GraphicsHint.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/GraphicsTextHint.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/HResult.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/HSL.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/KryptonControlCollection.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/KryptonDefaultColorAttribute.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/KryptonReadOnlyControls.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/ModalWaitDialog.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/ModalWaitDialog.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/ModalWaitDialog.resx,f
+Source/Krypton Components/Krypton.Toolkit/General/NullContentValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/OperationThread.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/PlatformInvoke.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Scroll Bars,d
+Source/Krypton Components/Krypton.Toolkit/General/Scroll Bars/Enumerations.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Scroll Bars/HScrollSkin.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Scroll Bars/ScrollBarExtendedRenderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Scroll Bars/ScrollBarKryptonRenderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Scroll Bars/VScrollSkin.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Scroll Bars/WIN32ScrollBars.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/ShadowManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/Storage.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/TooltipManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/TypedCollection.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/TypedRestrictCollection.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/WindowStylesHelper.cs,f
+Source/Krypton Components/Krypton.Toolkit/General/XmlHelper.cs,f
+Source/Krypton Components/Krypton.Toolkit/Global,d
+Source/Krypton Components/Krypton.Toolkit/Global/GlobalDeclarations.cs,f
+Source/Krypton Components/Krypton.Toolkit/Krypton.Toolkit 2019.csproj,f
+Source/Krypton Components/Krypton.Toolkit/Krypton.Toolkit 2019.csproj.DotSettings,f
+Source/Krypton Components/Krypton.Toolkit/Krypton.Toolkit.licenseheader,f
+Source/Krypton Components/Krypton.Toolkit/Krypton.ico,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBack.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBackColor1.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBackInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBackInheritForced.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBackInheritOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBackInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBackLightenColors.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBack/PaletteBackToPalette.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBorder,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBorder/PaletteBorder.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBorder/PaletteBorderInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBorder/PaletteBorderInheritForced.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBorder/PaletteBorderInheritOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBorder/PaletteBorderInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteBorder/PaletteBorderToPalette.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContent.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentImage.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentInheritForced.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentInheritOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentJustImage.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentJustShortText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentJustText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteContent/PaletteContentToPalette.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDefinitions.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDouble,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDouble/PaletteDouble.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDouble/PaletteDoubleMetric.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDouble/PaletteDoubleMetricRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDouble/PaletteDoubleOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDouble/PaletteDoubleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDragDrop,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteDragDrop/PaletteDragDrop.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteElementColor,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteElementColor/PaletteElementColor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteElementColor/PaletteElementColorInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteElementColor/PaletteElementColorInheritOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteElementColor/PaletteElementColorInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteElementColor/PaletteElementColorRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteMetric,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteMetric/PaletteMetricRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectBack.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectBorder.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectBorderEdge.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectButtonSpec.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectContent.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectDouble.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectDoubleMetric.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectGrids.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectMetric.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectRibbonBack.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectRibbonDouble.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectRibbonGeneral.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectTriple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRedirect/PaletteRedirectTripleMetric.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonBack.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonBackInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonBackInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonBackRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonDouble.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonDoubleInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonDoubleInheritOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonDoubleInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonDoubleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonGeneral.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonGeneralInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonGeneralInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonTextInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteRibbon/PaletteRibbonTextInheritRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTab,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTab/PaletteTabBorder.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTab/PaletteTabTriple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTab/PaletteTabTripleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTools,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTools/PaletteTools.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple,d
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTriple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTripleJustImage.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTripleJustImageRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTripleMetric.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTripleMetricRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTripleOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTripleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Base/PaletteTriple/PaletteTripleToPalette.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007Base.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007Black.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007BlackDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007Blue.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007BlueDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007BlueLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007Silver.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007SilverDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007SilverLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2007/PaletteOffice2007White.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010Base.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010Black.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010BlackDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010Blue.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010BlueDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010BlueLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010Silver.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010SilverDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010SilverLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2010/PaletteOffice2010White.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2013,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2013/PaletteOffice2013.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2013/PaletteOffice2013Base.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 2013/PaletteOffice2013White.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/Bases,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/Bases/PaletteOffice365Base.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/Bases/PaletteOffice365BlackThemeBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/Bases/PaletteOffice365BlackThemeDarkModeBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/Bases/PaletteOffice365BlueThemeDarkModeBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365Black.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365BlackDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365Blue.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365BlueDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365BlueLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365Silver.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365SilverDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365SilverLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Office 365/PaletteOffice365White.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/PaletteBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/PaletteVisualStudioBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Professional,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Professional/PaletteProfessionalOffice2003.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Professional/PaletteProfessionalSystem.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle,d
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparkleBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparkleBlue.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparkleBlueDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparkleBlueLighMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparkleOrange.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparkleOrangeDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparkleOrangeLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparklePurple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparklePurpleDarkMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Builtin/Sparkle/PaletteSparklePurpleLightMode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component,d
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonInternalKCT.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteButtonSpecBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteButtonSpecTyped.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteButtonSpecs.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteCalendarDay.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteCargo.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteCheckButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteCheckButtons.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteCommon.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteContextMenu.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteControls.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteDouble3.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteForms.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteGrid.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteGrids.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteHeader.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteHeaderGroupState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteHeaders.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImagesCheckBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImagesContextMenu.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImagesDropDownButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImagesGalleryButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImagesGalleryButtons.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImagesRadioButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteImagesTreeView.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteInputControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteInputControls.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteLabel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteLabels.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteNavigator.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteNavigatorState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteNavigatorStateBar.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPalettePanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPalettePanels.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPalettePropertyGrid.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbon.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonAppButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupArea.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupBaseText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupButtonText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupCheckBoxText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupCollapsedBack.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupCollapsedBorder.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupCollapsedFrameBack.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupCollapsedFrameBorder.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupCollapsedText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupLabelText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupNormalBorder.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupNormalTitle.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonGroupRadioButtonText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonQATMinibar.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteRibbonTab.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteSeparator.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteSeparators.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMS.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSGrip.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSMenu.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSMenuStrip.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSRafting.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSSeparator.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSStatusStrip.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTMSToolStrip.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTabButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTabButtons.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Component/KryptonPaletteTrackBar.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls,d
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTable.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTable2007.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTable2010.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTable2013.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTable365.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTableOffice365.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTableSparkle.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonColorTableVisualStudio2019.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonDataGridViewStyles.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonPersistAttribute.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonProfessionalCustomKCT.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/KryptonProfessionalKCT.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/LinkLabelBehaviorInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteBackInheritNode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteBorderEdge.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteBorderEdgeRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteBreadCrumbDoubleState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteBreadCrumbRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteBreadCrumbState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteColorButtonStrings.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteComboBoxJustComboStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteComboBoxJustItemStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteComboBoxRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteComboBoxStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteContentInheritNode.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteContextMenuItemState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteContextMenuItemStateChecked.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteContextMenuItemStateHighlight.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteContextMenuItemStateRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteContextMenuRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteCueHintText.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewAll.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewBackInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewCells.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewContentCommon.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewContentInherit.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewContentStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewHeaders.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewTripleCommon.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewTripleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteDataGridViewTripleStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteFormRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteGroupBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteGroupBoxRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteHeaderButtonRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteHeaderGroup.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteHeaderGroupRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteHeaderPaddingRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteHeaderRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteInputControlBackStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteInputControlContentStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteInputControlTripleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteInputControlTripleStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteListItemTriple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteListItemTripleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteListState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteListStateRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteMonthCalendarDoubleState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteMonthCalendarRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteMonthCalendarState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteMonthCalendarStateRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteNodeOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteRedirectBreadCrumb.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteRedirectCheckBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteRedirectCommon.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteRedirectContextMenu.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteRedirectDropDownButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteRedirectRadioButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteRedirectTreeView.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteSeparatorPadding.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteSeparatorPaddingRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteSplitContainer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteSplitContainerRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTrackBarPositionStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTrackBarPositionStatesOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTrackBarRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTrackBarStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTrackBarStatesOverride.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTreeNodeTriple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTreeNodeTripleRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTreeState.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteTreeStateRedirect.cs,f
+Source/Krypton Components/Krypton.Toolkit/Palette Controls/PaletteWrapLabel.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering,d
+Source/Krypton Components/Krypton.Toolkit/Rendering/KryptonOffice2007Renderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/KryptonOffice2010Renderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/KryptonOffice2013Renderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/KryptonOffice365Renderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/KryptonProfessionalRenderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/KryptonSparkleRenderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/KryptonStandardRenderer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderContext.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderDefinitions.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderDragDockingData.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderExpertHelpers.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderGlassHelpers.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderMementos.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderOffice2007.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderOffice2010.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderOffice2013.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderOffice365.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderProfessional.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderSparkle.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/RenderStandard.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/ThemeManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/Win10Glass,d
+Source/Krypton Components/Krypton.Toolkit/Rendering/Win10Glass/AccentColorService.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/Win10Glass/BlurWindowExtensions.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/Win10Glass/ThemeService.cs,f
+Source/Krypton Components/Krypton.Toolkit/Rendering/Win10Glass/UserSystemPreferencesService.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources,d
+Source/Krypton Components/Krypton.Toolkit/Resources/2010BlackContextMenuSub.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010BlackDropDownButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010BlueContextMenuSub.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010BlueDropDownButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonClose.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonCloseBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonCloseH.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDIClose.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDICloseBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDIMax.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDIMaxBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDIMin.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDIMinBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDIRestore.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMDIRestoreBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMax.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMaxBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMin.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonMinBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonRestore.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/2010ButtonRestoreBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Asterisk.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/AsteriskSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlackButtonCollapse.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlackButtonExpand.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlackContextMenuSub.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlackDropDownButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlueArrowResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlueArrowResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlueContextMenuSub.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/BlueDropDownButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ButtonColorImageSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ButtonNoColor.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStrip2007Black.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStrip2007Blue.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStrip2007Silver.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStrip2010Black.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStrip2010Blue.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStrip2010Silver.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStripResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStripResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStripSparkle.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStripSparkleOrange.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CheckBoxStripSparklePurple.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CollapseIcon.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CollapseIcon2010.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Colour2scale_generic_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Colour3scale_generic_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ColourScaleImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ColourScaleImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Critical.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CriticalSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CursorResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/CursorResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DataBarImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DataBarImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient2_blue_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient_blue_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient_green_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient_pink_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient_red_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient_rose_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient_violet_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_gradient_yellow_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_solid_blue_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_solid_green_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_solid_pink_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_solid_red_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_solid_rose_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_solid_violet_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Databar_solid_yellow_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DisabledDropDownButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DisabledDropDownButton2.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DisabledDropUpButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DisabledGalleryDropButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DropDownArrowImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DropDownArrowImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DropDownArrowResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/DropDownArrowResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ElementsImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ElementsImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Empty16x16.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ExpandIcon.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ExpandIcon2010.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Gallery2010.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GalleryBlue.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GalleryImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GalleryImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GallerySilverBlack.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2007ImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2007ImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2010HelpIcon.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2010HelpIconBlack.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2010HelpIconBlue.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2010HelpIconDisabled.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2010HelpIconHover.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2010HelpIconSilver.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice2010HelpIconWhite.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice365HelpIcon.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice365HelpIconBlack.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice365HelpIconBlue.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice365HelpIconDisabled.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice365HelpIconHover.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice365HelpIconSilver.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericOffice365HelpIconWhite.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericPre2010HelpIcon.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericPre2010HelpIconBlack.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericPre2010HelpIconBlue.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericPre2010HelpIconDisabled.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericPre2010HelpIconHover.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericPre2010HelpIconSilver.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericPre2010HelpIconWhite.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericProfessionalImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericProfessionalImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericSparkleImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericSparkleImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericWhiteCloseButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericWhiteMaximize.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericWhiteMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericWhiteRestore.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GenericWhiteRestoreNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GridErrorIcon.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GridImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GridImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GridRowIndicators.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/GridSortOrder.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Hand.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/HandSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/HelpIconResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/HelpIconResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/HourGlass.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Information.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/InformationSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonBorderEdge.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonBreadCrumb.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonBreadCrumbItem.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonButtonSpec.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonCheckBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonCheckButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonCheckSet.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonCheckedListBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonColorButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonComboBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonCommand.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonContextMenu.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonContextMenuColorColumns.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonContextMenuHeading.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonContextMenuImageSelect.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonContextMenuItem.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonContextMenuItems.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonContextMenuSeparator.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonDataGridView.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonDateTimePicker.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonDomainUpDown.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonDropButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonForm.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonGallery.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonGenericResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonGenericResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonGroup.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonGroupBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonGroupPanel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonHeader.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonHeaderGroup.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonLabel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonLinkLabel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonListBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonLogoGeneric.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonManager.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonMaskedTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonMonthCalendar.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonNumericUpDown.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonPalette.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonPanel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRadioButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonContext.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroup.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupCheckBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupCluster.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupClusterButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupClusterColorButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupColorButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupComboBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupCustomControl.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupDateTimePicker.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupDomainUpDown.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupLabel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupLines.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupMaskedTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupNumericUpDown.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupRadioButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupRichTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupSeparator.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupTrackBar.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonGroupTriple.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonQATButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonRecentDoc.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRibbonTab.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonRichTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonSeparator.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonSplitContainer.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/KryptonWrapLabel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MDIImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MDIImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MdiClose.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MdiMin.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MdiRestore.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MdiRibbonExpand.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MdiRibbonMinimize.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MessageBoxResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MessageBoxResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MoveFirst.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MoveLast.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MoveNext.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/MovePrevious.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonCloseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonCloseHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonCloseNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonMaxDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonMaxHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonMaxNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonMinHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonRestoreDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonRestoreHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackControlBoxButtonRestoreNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlackRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonCloseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonCloseHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonMaxDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonMaxHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonMinHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonRestoreDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueControlBoxButtonRestoreHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007BlueRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007Checked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007ControlBoxResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007ControlBoxResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007Indeterminate.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonCloseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonCloseHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonMaxDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonMaxHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonMinHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonRestoreDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverControlBoxButtonRestoreHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2007SilverRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010Arrows.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010Arrows.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlackControlBoxButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlackControlBoxButtonMinHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlackControlBoxButtonMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlackMinimiseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlueControlBoxButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlueControlBoxButtonMinHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlueControlBoxButtonMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlueMinimiseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlueRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010BlueRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010ControlBoxResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010ControlBoxResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010SilverControlBoxButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010SilverControlBoxButtonMinHover.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010SilverControlBoxButtonMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010SilverMinimiseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010SilverRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Office2010SilverRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalArrowDownButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalArrowLeftButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalArrowRightButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalArrowUpButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonCloseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonCloseNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonMaxDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonMaxNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonRestoreDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonRestoreNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonSpecResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalButtonSpecResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalCloseButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalContextButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalControlBoxResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalControlBoxResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalDropDownButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalMaximize.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalNextButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantCloseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantCloseNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantExpandDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantExpandNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantMinimizeDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantMinimizeNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantRestoreDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPendantRestoreNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPinHorizontalButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPinImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPinImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPinVerticalButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalPreviousButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ProfessionalRestore.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Question.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/QuestionSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlackN.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlackNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlackP.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlackPC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlackT.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlackTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007Blue.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlueD.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlueDC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlueN.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlueNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlueP.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BluePC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlueT.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007BlueTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007SilverN.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007SilverNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007SilverP.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007SilverPC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007SilverT.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2007SilverTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BlueD.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BlueDC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BlueN.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BlueNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BlueP.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BluePC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BlueT.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010BlueTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010SilverN.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010SilverNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010SilverPC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButton2010SilverTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleD.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleDC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleGrayIndeterminate.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleIndeterminate.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleN.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleOrangeNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleOrangeP.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleOrangePC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleOrangeT.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleOrangeTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleP.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparklePC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparklePurpleNC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparklePurpleP.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparklePurplePC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparklePurpleT.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparklePurpleTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleT.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonSparkleTC.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonVisualStudio2017Checked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RadioButtonVisualStudio2017NotChecked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RibbonArrowImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RibbonArrowImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RibbonDown2010.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RibbonDown2010Black.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RibbonUp2010.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/RibbonUp2010Black.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SelectParentControl.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SelectParentControlFlipped.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SilverContextMenuSub.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SilverDropDownButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SortArrowImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SortArrowImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleBlueRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleBlueRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonCloseDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonCloseNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonMaxDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonMaxNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonMinDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonMinNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonRestoreDisabled.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleButtonRestoreNormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleChecked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleContextMenuSub.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleControlBoxResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleControlBoxResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleDropDownButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleDropDownOutlineButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleDropUpButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleGalleryDropButton.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleGeneralRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleGeneralRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleGrayChecked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleOrangeRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparkleOrangeRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparklePurpleRadioButtonResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SparklePurpleRadioButtonResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SplitHorizontal.cur,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SplitVertical.cur,f
+Source/Krypton Components/Krypton.Toolkit/Resources/StarImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/StarImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Stop.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/StopSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SystemChecked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SystemContextMenuSub.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/SystemIndeterminate.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ThreeColours_blue_white_red_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ThreeColours_green_white_red_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ThreeColours_green_yellow_red_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ThreeColours_red_white_blue_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ThreeColours_red_white_green_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/ThreeColours_red_yellow_green_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeCollapseBlack.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeCollapseDark.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeCollapseMinus.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeExpandDark.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeExpandPlus.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeExpandWhite.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeItemImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeItemImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreeMinusBox.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TreePlusBox.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_blue_white_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_green_white_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_pink_white_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_red_white_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_violet_white_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_white_blue_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_white_green_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_white_pink_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_white_red_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_white_violet_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_white_yellow_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/TwoColours_yellow_white_32.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/VisualStudioCheckBoxChecked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/VisualStudioCheckBoxDisabled.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/VisualStudioCheckBoxUnchecked.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/VisualStudioImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/VisualStudioImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/VisualTaskDialogImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/VisualTaskDialogImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/Warning.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WarningSmall.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteArrowDownButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteArrowLeftButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteArrowRightButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteArrowUpButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteButtonClose.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteCloseButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteContextButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteDropDownButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteImageResources.Designer.cs,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteImageResources.resx,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteMaximize.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteNextButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePendantClosenormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePendantMinnormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePendantRestorenormal.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePendantRibbonExpand.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePendantRibbonMinimize.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePinHorizontalButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePinVerticalButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhitePreviousButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/WhiteRestore.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Resources/add.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/arrow_down_blue.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/arrow_up_blue.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/databar_generic_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/delete2.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/element.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/element_delete.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/element_minus_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/element_plus_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/element_selection_delete.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/elements_minus_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/elements_plus_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/eraser.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/fit_to_size.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/navigate_minus.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/navigate_plus.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/paint_bucket_green.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/sort_az_ascending2.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/sort_az_descending2.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/sort_up_down_delete_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star0.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star1.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star2.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star3.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star4.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star5.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star_yellow.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star_yellow_disabled.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/star_yellow_half_16.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/starhot0.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/starhot1.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/starhot2.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/starhot3.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/starhot4.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/starhot5.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/table2_selection_column.png,f
+Source/Krypton Components/Krypton.Toolkit/Resources/table_conditional_16.png,f
+Source/Krypton Components/Krypton.Toolkit/StrongKrypton.snk,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps,d
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonBorderEdge.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonBreadCrumb.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonBreadCrumbItem.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonButtonSpec.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonCheckBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonCheckButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonCheckSet.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonCheckedListBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonColorButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonComboBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonCommand.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonContextMenu.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonContextMenuColorColumns.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonContextMenuHeading.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonContextMenuImageSelect.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonContextMenuItem.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonContextMenuItems.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonContextMenuSeparator.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonDataGridView.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonDateTimePicker.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonDomainUpDown.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonDropButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonForm.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonGroup.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonGroupBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonGroupPanel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonHeader.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonHeaderGroup.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonInputBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonLabel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonLinkLabel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonListBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonManager.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonMaskedTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonMessageBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonMonthCalendar.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonNumericUpDown.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonPalette.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonPanel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonRadioButton.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonRichTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonSeparator.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonSplitContainer.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonTaskDialog.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonTaskDialogCommand.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonTextBox.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonTrackBar.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonTreeView.bmp,f
+Source/Krypton Components/Krypton.Toolkit/ToolboxBitmaps/KryptonWrapLabel.bmp,f
+Source/Krypton Components/Krypton.Toolkit/Tooling,d
+Source/Krypton Components/Krypton.Toolkit/Tooling/ExceptionHandler.cs,f
+Source/Krypton Components/Krypton.Toolkit/Toolkit.Test,d
+Source/Krypton Components/Krypton.Toolkit/Toolkit.Test/Toolkit.Test.sln,f
+Source/Krypton Components/Krypton.Toolkit/Utilities,d
+Source/Krypton Components/Krypton.Toolkit/Utilities/IconExtractor.cs,f
+Source/Krypton Components/Krypton.Toolkit/Utilities/IconUtilities.cs,f
+Source/Krypton Components/Krypton.Toolkit/Utilities/ImageNativeMethods.cs,f
+Source/Krypton Components/Krypton.Toolkit/Utilities/PaletteImageScaler.cs,f
+Source/Krypton Components/Krypton.Toolkit/Utilities/Portable.System.ValueTuple.cs,f
+Source/Krypton Components/Krypton.Toolkit/Utilities/RoundedRectangleF.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values,d
+Source/Krypton Components/Krypton.Toolkit/Values/BlurValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/ButtonImageStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/ButtonValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/CaptionValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/CheckBoxImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/CheckButtonImageStates.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/CheckButtonValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/ColorButtonValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/ContextMenuImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/DropDownButtonImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/FixedContentValue.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/GalleryButtonImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/GalleryImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/HeaderGroupValuesPrimary.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/HeaderGroupValuesSecondary.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/HeaderValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/HeaderValuesBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/LabelValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/PopupPositionValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/RadioButtonImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/ShadowValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/ShortTextValue.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/ToolTipValues.cs,f
+Source/Krypton Components/Krypton.Toolkit/Values/TreeViewImages.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base,d
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewBase.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewComposite.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewContext.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewContextMenuManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewDecorator.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewLeaf.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Base/ViewManager.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Decorator,d
+Source/Krypton Components/Krypton.Toolkit/View Decorator/ViewDecoratorFixedSize.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw,d
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawBorderEdge.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawCanvas.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawCheckBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawContent.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawDateTimeButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawDateTimeText.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawDebug.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawDocker.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawDropDownButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawEmptyContent.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawForm.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawGroupBoxDocker.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuCheckBox.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuCheckButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuColorBlock.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuColorColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuColorColumns.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuHeading.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuImageCanvas.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuImageColumn.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuImageSelectItem.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuItem.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuItemContent.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuLinkLabel.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuMonthCalendar.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuRadioButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMenuSeparator.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMonth.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMonthDayNames.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMonthDays.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawMonthUpDown.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawNull.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawPanel.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawRadioButton.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawScrollBar.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawSeparator.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawSplitCanvas.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawToday.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawTrackBar.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawTrackPosition.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawTrackTP.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawTrackTicks.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawTrackTrack.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Draw/ViewDrawWeekNumbers.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout,d
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutCenter.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutColorStack.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutContext.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutControl.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutCrumbs.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutDocker.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutFill.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutFit.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutMenuItemSelect.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutMenuItemsPile.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutMenuSepGap.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutMetricSpacer.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutMonths.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutNull.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutPadding.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutPile.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutScrollViewport.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutSeparator.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutStack.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutStretch.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutViewport.cs,f
+Source/Krypton Components/Krypton.Toolkit/View Layout/ViewLayoutWeekCorner.cs,f
+Source/Krypton Components/Krypton.Toolkit/app.manifest,f
+Source/Krypton Components/Krypton.Workspace,d
+Source/Krypton Components/Krypton.Workspace/Controls Workspace,d
+Source/Krypton Components/Krypton.Workspace/Controls Workspace/KryptonWorkspace.cs,f
+Source/Krypton Components/Krypton.Workspace/Controls Workspace/KryptonWorkspaceCell.cs,f
+Source/Krypton Components/Krypton.Workspace/Controls Workspace/KryptonWorkspaceCollection.cs,f
+Source/Krypton Components/Krypton.Workspace/Controls Workspace/KryptonWorkspaceSequence.cs,f
+Source/Krypton Components/Krypton.Workspace/Controls Workspace/KryptonWorkspaceSequenceConverter.cs,f
+Source/Krypton Components/Krypton.Workspace/Dragging,d
+Source/Krypton Components/Krypton.Workspace/Dragging/DragTargetWorkspace.cs,f
+Source/Krypton Components/Krypton.Workspace/Dragging/DragTargetWorkspaceCellEdge.cs,f
+Source/Krypton Components/Krypton.Workspace/Dragging/DragTargetWorkspaceCellTransfer.cs,f
+Source/Krypton Components/Krypton.Workspace/Dragging/DragTargetWorkspaceEdge.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs,d
+Source/Krypton Components/Krypton.Workspace/EventArgs/ActiveCellChangedEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/ActivePageChangedEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/CellDragCancelEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/PageLoadingEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/PageSavingEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/PagesUnmatchedEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/RecreateLoadingPageEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/WorkspaceCellEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/XmlLoadingEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/EventArgs/XmlSavingEventArgs.cs,f
+Source/Krypton Components/Krypton.Workspace/General,d
+Source/Krypton Components/Krypton.Workspace/General/CellPageNotify.cs,f
+Source/Krypton Components/Krypton.Workspace/General/Definitions.cs,f
+Source/Krypton Components/Krypton.Workspace/General/PlatformInvoke.cs,f
+Source/Krypton Components/Krypton.Workspace/General/StarNumber.cs,f
+Source/Krypton Components/Krypton.Workspace/General/StarSize.cs,f
+Source/Krypton Components/Krypton.Workspace/Global,d
+Source/Krypton Components/Krypton.Workspace/Global/GlobalDeclarations.cs,f
+Source/Krypton Components/Krypton.Workspace/Krypton.Workspace 2019.csproj,f
+Source/Krypton Components/Krypton.Workspace/Krypton.Workspace 2019.csproj.DotSettings,f
+Source/Krypton Components/Krypton.Workspace/Krypton.Workspace.licenseheader,f
+Source/Krypton Components/Krypton.Workspace/Krypton.ico,f
+Source/Krypton Components/Krypton.Workspace/Palette Demo,d
+Source/Krypton Components/Krypton.Workspace/Palette Demo/WorkspacePageMenuBase.cs,f
+Source/Krypton Components/Krypton.Workspace/Palette Install,d
+Source/Krypton Components/Krypton.Workspace/Palette Install/WorkspacePageMenuBase.cs,f
+Source/Krypton Components/Krypton.Workspace/Palette,d
+Source/Krypton Components/Krypton.Workspace/Palette/WorkspacePageMenu.cs,f
+Source/Krypton Components/Krypton.Workspace/Properties,d
+Source/Krypton Components/Krypton.Workspace/Properties/Resources.Designer.cs,f
+Source/Krypton Components/Krypton.Workspace/Properties/Resources.resx,f
+Source/Krypton Components/Krypton.Workspace/Resources,d
+Source/Krypton Components/Krypton.Workspace/Resources/CF_Logo.bmp,f
+Source/Krypton Components/Krypton.Workspace/Resources/add.png,f
+Source/Krypton Components/Krypton.Workspace/Resources/arrow_down_blue.png,f
+Source/Krypton Components/Krypton.Workspace/Resources/arrow_up_blue.png,f
+Source/Krypton Components/Krypton.Workspace/Resources/check2.png,f
+Source/Krypton Components/Krypton.Workspace/Resources/delete2.png,f
+Source/Krypton Components/Krypton.Workspace/Resources/help2.png,f
+Source/Krypton Components/Krypton.Workspace/StrongKrypton.snk,f
+Source/Krypton Components/Krypton.Workspace/ToolboxBitmaps,d
+Source/Krypton Components/Krypton.Workspace/ToolboxBitmaps/KryptonWorkspace.bmp,f
+Source/Krypton Components/Krypton.Workspace/ToolboxBitmaps/KryptonWorkspaceCell.bmp,f
+Source/Krypton Components/Krypton.Workspace/ToolboxBitmaps/KryptonWorkspaceSequence.bmp,f
+Source/Krypton Components/Krypton.Workspace/View Draw,d
+Source/Krypton Components/Krypton.Workspace/View Draw/ViewDrawWorkspaceSeparator.cs,f
+Source/Krypton Components/Krypton.Workspace/Workspace,d
+Source/Krypton Components/Krypton.Workspace/Workspace/KryptonWorkspaceActionList.cs,f
+Source/Krypton Components/Krypton.Workspace/Workspace/KryptonWorkspaceCellDesigner.cs,f
+Source/Krypton Components/Krypton.Workspace/Workspace/KryptonWorkspaceCollectionEditor.cs,f
+Source/Krypton Components/Krypton.Workspace/Workspace/KryptonWorkspaceDesigner.cs,f
+Source/Krypton Components/Krypton.Workspace/Workspace/KryptonWorkspaceSequenceDesigner.cs,f
+Source/Krypton Components/Krypton.Workspace/app.manifest,f
+build-2022.cmd,f
+build.cmd,f
+build.proj,f
+buildsolution.cmd,f
+createnightlyzip.cmd,f
+debug.cmd,f
+debug.proj,f
+pack.cmd,f
+publish-to-github.cmd,f
+publish.cmd,f
+purge.cmd,f
+run.cmd,f

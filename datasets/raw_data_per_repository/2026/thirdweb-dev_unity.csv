@@ -1,0 +1,406 @@
+.editorconfig,f
+.gitignore,f
+.vscode,d
+.vscode/extensions.json,f
+.vscode/launch.json,f
+.vscode/settings.json,f
+.vsconfig,f
+Assets,d
+Assets/Plugins.meta,f
+Assets/Plugins,d
+Assets/Plugins/Android.meta,f
+Assets/Plugins/Android,d
+Assets/Plugins/Android/AndroidManifest.xml,f
+Assets/Plugins/Android/AndroidManifest.xml.meta,f
+Assets/Plugins/Android/androidx.annotation.annotation-1.1.0.jar,f
+Assets/Plugins/Android/androidx.annotation.annotation-1.1.0.jar.meta,f
+Assets/Plugins/Android/androidx.arch.core.core-common-2.0.0.jar,f
+Assets/Plugins/Android/androidx.arch.core.core-common-2.0.0.jar.meta,f
+Assets/Plugins/Android/androidx.browser.browser-1.4.0.aar,f
+Assets/Plugins/Android/androidx.browser.browser-1.4.0.aar.meta,f
+Assets/Plugins/Android/androidx.collection.collection-1.1.0.jar,f
+Assets/Plugins/Android/androidx.collection.collection-1.1.0.jar.meta,f
+Assets/Plugins/Android/androidx.concurrent.concurrent-futures-1.0.0.jar,f
+Assets/Plugins/Android/androidx.concurrent.concurrent-futures-1.0.0.jar.meta,f
+Assets/Plugins/Android/androidx.core.core-1.1.0.aar,f
+Assets/Plugins/Android/androidx.core.core-1.1.0.aar.meta,f
+Assets/Plugins/Android/androidx.interpolator.interpolator-1.0.0.aar,f
+Assets/Plugins/Android/androidx.interpolator.interpolator-1.0.0.aar.meta,f
+Assets/Plugins/Android/androidx.lifecycle.lifecycle-common-2.0.0.jar,f
+Assets/Plugins/Android/androidx.lifecycle.lifecycle-common-2.0.0.jar.meta,f
+Assets/Plugins/Android/androidx.lifecycle.lifecycle-runtime-2.0.0.aar,f
+Assets/Plugins/Android/androidx.lifecycle.lifecycle-runtime-2.0.0.aar.meta,f
+Assets/Plugins/Android/androidx.versionedparcelable.versionedparcelable-1.1.0.aar,f
+Assets/Plugins/Android/androidx.versionedparcelable.versionedparcelable-1.1.0.aar.meta,f
+Assets/Plugins/Android/com.google.guava.listenablefuture-1.0.jar,f
+Assets/Plugins/Android/com.google.guava.listenablefuture-1.0.jar.meta,f
+Assets/TextMesh Pro.meta,f
+Assets/TextMesh Pro,d
+Assets/TextMesh Pro/Fonts.meta,f
+Assets/TextMesh Pro/Fonts,d
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt,f
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta,f
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf,f
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta,f
+Assets/TextMesh Pro/Resources.meta,f
+Assets/TextMesh Pro/Resources,d
+Assets/TextMesh Pro/Resources/Fonts & Materials.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials,d
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta,f
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt,f
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta,f
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt,f
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta,f
+Assets/TextMesh Pro/Resources/Sprite Assets.meta,f
+Assets/TextMesh Pro/Resources/Sprite Assets,d
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset,f
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta,f
+Assets/TextMesh Pro/Resources/Style Sheets.meta,f
+Assets/TextMesh Pro/Resources/Style Sheets,d
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset,f
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta,f
+Assets/TextMesh Pro/Resources/TMP Settings.asset,f
+Assets/TextMesh Pro/Resources/TMP Settings.asset.meta,f
+Assets/TextMesh Pro/Shaders.meta,f
+Assets/TextMesh Pro/Shaders,d
+Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl,f
+Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMPro.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro.cginc.meta,f
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta,f
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta,f
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta,f
+Assets/TextMesh Pro/Sprites.meta,f
+Assets/TextMesh Pro/Sprites,d
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt,f
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta,f
+Assets/TextMesh Pro/Sprites/EmojiOne.json,f
+Assets/TextMesh Pro/Sprites/EmojiOne.json.meta,f
+Assets/TextMesh Pro/Sprites/EmojiOne.png,f
+Assets/TextMesh Pro/Sprites/EmojiOne.png.meta,f
+Assets/Thirdweb.meta,f
+Assets/Thirdweb,d
+Assets/Thirdweb/Editor.meta,f
+Assets/Thirdweb/Editor,d
+Assets/Thirdweb/Editor/Postprocessor.cs,f
+Assets/Thirdweb/Editor/Postprocessor.cs.meta,f
+Assets/Thirdweb/Editor/ThirdwebDependencies.xml,f
+Assets/Thirdweb/Editor/ThirdwebDependencies.xml.meta,f
+Assets/Thirdweb/Editor/ThirdwebManagerEditor.cs,f
+Assets/Thirdweb/Editor/ThirdwebManagerEditor.cs.meta,f
+Assets/Thirdweb/Examples.meta,f
+Assets/Thirdweb/Examples,d
+Assets/Thirdweb/Examples/Scenes.meta,f
+Assets/Thirdweb/Examples/Scenes,d
+Assets/Thirdweb/Examples/Scenes/Scene_Playground.unity,f
+Assets/Thirdweb/Examples/Scenes/Scene_Playground.unity.meta,f
+Assets/Thirdweb/Examples/Scripts.meta,f
+Assets/Thirdweb/Examples/Scripts,d
+Assets/Thirdweb/Examples/Scripts/PlaygroundManager.cs,f
+Assets/Thirdweb/Examples/Scripts/PlaygroundManager.cs.meta,f
+Assets/Thirdweb/Examples/UI.meta,f
+Assets/Thirdweb/Examples/UI,d
+Assets/Thirdweb/Examples/UI/Button_Action.prefab,f
+Assets/Thirdweb/Examples/UI/Button_Action.prefab.meta,f
+Assets/Thirdweb/Examples/UI/thirdweb_logo.png,f
+Assets/Thirdweb/Examples/UI/thirdweb_logo.png.meta,f
+Assets/Thirdweb/Plugins.meta,f
+Assets/Thirdweb/Plugins,d
+Assets/Thirdweb/Plugins/Android.meta,f
+Assets/Thirdweb/Plugins/Android,d
+Assets/Thirdweb/Plugins/Android/ThirdwebAndroidPlugin.java,f
+Assets/Thirdweb/Plugins/Android/ThirdwebAndroidPlugin.java.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager,d
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor,d
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183,d
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.IOSResolver.dll,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.IOSResolver.dll.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.JarResolver.dll,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.JarResolver.dll.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.PackageManagerResolver.dll,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.PackageManagerResolver.dll.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.VersionHandlerImpl.dll,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/1.2.183/Google.VersionHandlerImpl.dll.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/Google.VersionHandler.dll,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/Google.VersionHandler.dll.meta,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/external-dependency-manager_version-1.2.183_manifest.txt,f
+Assets/Thirdweb/Plugins/ExternalDependencyManager/Editor/external-dependency-manager_version-1.2.183_manifest.txt.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher,d
+Assets/Thirdweb/Plugins/ThreadingPatcher/Editor.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Editor,d
+Assets/Thirdweb/Plugins/ThreadingPatcher/Editor/WebGLThreadingPatcher.asmdef,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Editor/WebGLThreadingPatcher.asmdef.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Editor/WebGLThreadingPatcher.cs,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Editor/WebGLThreadingPatcher.cs.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Plugins.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Plugins,d
+Assets/Thirdweb/Plugins/ThreadingPatcher/Plugins/Mono.Cecil.dll,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Plugins/Mono.Cecil.dll.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Plugins/SystemThreadingTimer.jslib,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Plugins/SystemThreadingTimer.jslib.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Runtime.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Runtime,d
+Assets/Thirdweb/Plugins/ThreadingPatcher/Runtime/TimerRunner.cs,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Runtime/TimerRunner.cs.meta,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Runtime/WebGLThreadingPatcher.Runtime.asmdef,f
+Assets/Thirdweb/Plugins/ThreadingPatcher/Runtime/WebGLThreadingPatcher.Runtime.asmdef.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Detail.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Detail,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Detail/RebuildChecker.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Detail/RebuildChecker.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Detail/Support.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Detail/Support.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Events.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Events,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Events/KeyboardEvent.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Events/KeyboardEvent.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Mobile.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Mobile,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Mobile/WebGLInputMobile.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Mobile/WebGLInputMobile.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Mobile/WebGLInputMobile.jslib,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Mobile/WebGLInputMobile.jslib.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/UIToolKit.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/UIToolKit,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/UIToolKit/WebGLInputManipulator.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/UIToolKit/WebGLInputManipulator.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/UIToolKit/WebGLUIToolkitTextField.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/UIToolKit/WebGLUIToolkitTextField.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/WebGLInput.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/WebGLInput.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/WebGLInput.jslib,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/WebGLInput.jslib.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/IInputField.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/IInputField.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/WrappedInputField.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/WrappedInputField.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/WrappedTMPInputField.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/WrappedTMPInputField.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/WrappedUIToolkit.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLInput/Wrapper/WrappedUIToolkit.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLWindow.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLWindow,d
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLWindow/WebGLWindow.cs,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLWindow/WebGLWindow.cs.meta,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLWindow/WebGLWindow.jslib,f
+Assets/Thirdweb/Plugins/WebGLInputCopy/WebGLWindow/WebGLWindow.jslib.meta,f
+Assets/Thirdweb/Plugins/iOS.meta,f
+Assets/Thirdweb/Plugins/iOS,d
+Assets/Thirdweb/Plugins/iOS/Common.h,f
+Assets/Thirdweb/Plugins/iOS/Common.h.meta,f
+Assets/Thirdweb/Plugins/iOS/iOSBrowser.mm,f
+Assets/Thirdweb/Plugins/iOS/iOSBrowser.mm.meta,f
+Assets/Thirdweb/Plugins/macOS.meta,f
+Assets/Thirdweb/Plugins/macOS,d
+Assets/Thirdweb/Plugins/macOS/MacBrowser.mm,f
+Assets/Thirdweb/Plugins/macOS/MacBrowser.mm.meta,f
+Assets/Thirdweb/Plugins/macOS/README.md,f
+Assets/Thirdweb/Plugins/macOS/README.md.meta,f
+Assets/Thirdweb/Plugins/macOS/libMacBrowser.dylib,f
+Assets/Thirdweb/Plugins/macOS/libMacBrowser.dylib.meta,f
+Assets/Thirdweb/Plugins/zxing.meta,f
+Assets/Thirdweb/Plugins/zxing,d
+Assets/Thirdweb/Plugins/zxing/zxing.unity.dll,f
+Assets/Thirdweb/Plugins/zxing/zxing.unity.dll.meta,f
+Assets/Thirdweb/Resources.meta,f
+Assets/Thirdweb/Resources,d
+Assets/Thirdweb/Resources/EditorBanner.png,f
+Assets/Thirdweb/Resources/EditorBanner.png.meta,f
+Assets/Thirdweb/Runtime.meta,f
+Assets/Thirdweb/Runtime,d
+Assets/Thirdweb/Runtime/NET.meta,f
+Assets/Thirdweb/Runtime/NET,d
+Assets/Thirdweb/Runtime/NET/ADRaffy.ENSNormalize.dll,f
+Assets/Thirdweb/Runtime/NET/ADRaffy.ENSNormalize.dll.meta,f
+Assets/Thirdweb/Runtime/NET/BouncyCastle.Crypto.dll,f
+Assets/Thirdweb/Runtime/NET/BouncyCastle.Crypto.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Microsoft.Extensions.Logging.Abstractions.dll,f
+Assets/Thirdweb/Runtime/NET/Microsoft.Extensions.Logging.Abstractions.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.ABI.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.ABI.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Contracts.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Contracts.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Hex.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Hex.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.JsonRpc.Client.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.JsonRpc.Client.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Merkle.Patricia.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Merkle.Patricia.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Model.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Model.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.RLP.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.RLP.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.RPC.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.RPC.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Signer.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Signer.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Util.Rest.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Util.Rest.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Util.dll,f
+Assets/Thirdweb/Runtime/NET/Nethereum.Util.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Newtonsoft.Json.dll,f
+Assets/Thirdweb/Runtime/NET/Newtonsoft.Json.dll.meta,f
+Assets/Thirdweb/Runtime/NET/System.Buffers.dll,f
+Assets/Thirdweb/Runtime/NET/System.Buffers.dll.meta,f
+Assets/Thirdweb/Runtime/NET/System.ComponentModel.Annotations.dll,f
+Assets/Thirdweb/Runtime/NET/System.ComponentModel.Annotations.dll.meta,f
+Assets/Thirdweb/Runtime/NET/System.Memory.dll,f
+Assets/Thirdweb/Runtime/NET/System.Memory.dll.meta,f
+Assets/Thirdweb/Runtime/NET/System.Numerics.Vectors.dll,f
+Assets/Thirdweb/Runtime/NET/System.Numerics.Vectors.dll.meta,f
+Assets/Thirdweb/Runtime/NET/System.Runtime.CompilerServices.Unsafe.dll,f
+Assets/Thirdweb/Runtime/NET/System.Runtime.CompilerServices.Unsafe.dll.meta,f
+Assets/Thirdweb/Runtime/NET/Thirdweb.dll,f
+Assets/Thirdweb/Runtime/NET/Thirdweb.dll.meta,f
+Assets/Thirdweb/Runtime/Unity.meta,f
+Assets/Thirdweb/Runtime/Unity,d
+Assets/Thirdweb/Runtime/Unity/Browser.meta,f
+Assets/Thirdweb/Runtime/Unity/Browser,d
+Assets/Thirdweb/Runtime/Unity/Browser/AndroidBrowser.cs,f
+Assets/Thirdweb/Runtime/Unity/Browser/AndroidBrowser.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Browser/CrossPlatformUnityBrowser.cs,f
+Assets/Thirdweb/Runtime/Unity/Browser/CrossPlatformUnityBrowser.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Browser/WebGLInAppWalletBrowser.cs,f
+Assets/Thirdweb/Runtime/Unity/Browser/WebGLInAppWalletBrowser.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Browser/iOSBrowser.cs,f
+Assets/Thirdweb/Runtime/Unity/Browser/iOSBrowser.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Http.meta,f
+Assets/Thirdweb/Runtime/Unity/Http,d
+Assets/Thirdweb/Runtime/Unity/Http/CrossPlatformUnityHttpClient.cs,f
+Assets/Thirdweb/Runtime/Unity/Http/CrossPlatformUnityHttpClient.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Http/ThirdwebMainThreadExecutor.cs,f
+Assets/Thirdweb/Runtime/Unity/Http/ThirdwebMainThreadExecutor.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Http/ThirdwebUnityHttpClient.cs,f
+Assets/Thirdweb/Runtime/Unity/Http/ThirdwebUnityHttpClient.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Prefabs.meta,f
+Assets/Thirdweb/Runtime/Unity/Prefabs,d
+Assets/Thirdweb/Runtime/Unity/Prefabs/DefaultOTPModal.prefab,f
+Assets/Thirdweb/Runtime/Unity/Prefabs/DefaultOTPModal.prefab.meta,f
+Assets/Thirdweb/Runtime/Unity/Prefabs/ThirdwebManager.prefab,f
+Assets/Thirdweb/Runtime/Unity/Prefabs/ThirdwebManager.prefab.meta,f
+Assets/Thirdweb/Runtime/Unity/Prefabs/ThirdwebManagerServer.prefab,f
+Assets/Thirdweb/Runtime/Unity/Prefabs/ThirdwebManagerServer.prefab.meta,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebDebug.cs,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebDebug.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebManager.cs,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebManager.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebManagerBase.cs,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebManagerBase.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebManagerServer.cs,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebManagerServer.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebUnityExtensions.cs,f
+Assets/Thirdweb/Runtime/Unity/ThirdwebUnityExtensions.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets,d
+Assets/Thirdweb/Runtime/Unity/Wallets/Reown.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets/Reown,d
+Assets/Thirdweb/Runtime/Unity/Wallets/Reown/ReownWallet.cs,f
+Assets/Thirdweb/Runtime/Unity/Wallets/Reown/ReownWallet.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI,d
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/AbstractOTPVerifyModal.cs,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/AbstractOTPVerifyModal.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/DefaultOTPVerifyModal.cs,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/DefaultOTPVerifyModal.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/EcosystemWalletModal.cs,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/EcosystemWalletModal.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/InAppWalletModal.cs,f
+Assets/Thirdweb/Runtime/Unity/Wallets/UI/InAppWalletModal.cs.meta,f
+Assets/Thirdweb/Runtime/Unity/WebGL.meta,f
+Assets/Thirdweb/Runtime/Unity/WebGL,d
+Assets/Thirdweb/Runtime/Unity/WebGL/WebGLCopyBuffer.jslib,f
+Assets/Thirdweb/Runtime/Unity/WebGL/WebGLCopyBuffer.jslib.meta,f
+Assets/Thirdweb/Runtime/Unity/WebGL/WebGLInAppWalletBrowser.jslib,f
+Assets/Thirdweb/Runtime/Unity/WebGL/WebGLInAppWalletBrowser.jslib.meta,f
+Assets/Thirdweb/Runtime/link.xml,f
+Assets/Thirdweb/Runtime/link.xml.meta,f
+Assets/csc.rsp,f
+Assets/csc.rsp.meta,f
+LICENSE,f
+Packages,d
+Packages/manifest.json,f
+Packages/packages-lock.json,f
+ProjectSettings,d
+ProjectSettings/AndroidResolverDependencies.xml,f
+ProjectSettings/AudioManager.asset,f
+ProjectSettings/ClusterInputManager.asset,f
+ProjectSettings/DynamicsManager.asset,f
+ProjectSettings/EditorBuildSettings.asset,f
+ProjectSettings/EditorSettings.asset,f
+ProjectSettings/GraphicsSettings.asset,f
+ProjectSettings/GvhProjectSettings.xml,f
+ProjectSettings/InputManager.asset,f
+ProjectSettings/MemorySettings.asset,f
+ProjectSettings/MultiplayerManager.asset,f
+ProjectSettings/NavMeshAreas.asset,f
+ProjectSettings/PackageManagerSettings.asset,f
+ProjectSettings/Physics2DSettings.asset,f
+ProjectSettings/PresetManager.asset,f
+ProjectSettings/ProjectSettings.asset,f
+ProjectSettings/ProjectVersion.txt,f
+ProjectSettings/QualitySettings.asset,f
+ProjectSettings/SceneTemplateSettings.json,f
+ProjectSettings/TagManager.asset,f
+ProjectSettings/TimeManager.asset,f
+ProjectSettings/TimelineSettings.asset,f
+ProjectSettings/UnityConnectSettings.asset,f
+ProjectSettings/VFXManager.asset,f
+ProjectSettings/VersionControlSettings.asset,f
+ProjectSettings/XRSettings.asset,f
+README.md,f

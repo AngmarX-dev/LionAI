@@ -1,0 +1,122 @@
+.gitignore,f
+Preview Content,d
+Preview Content/Preview Assets.xcassets,d
+Preview Content/Preview Assets.xcassets/Contents.json,f
+README.md,f
+Resources,d
+Resources/Assets.xcassets,d
+Resources/Assets.xcassets/Complication.complicationset,d
+Resources/Assets.xcassets/Complication.complicationset/Circular.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Circular.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Extra Large.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Extra Large.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Graphic Extra Large.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Graphic Extra Large.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Modular.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Modular.imageset/Contents.json,f
+Resources/Assets.xcassets/Complication.complicationset/Utilitarian.imageset,d
+Resources/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Contents.json,f
+Resources/Assets.xcassets/Contents.json,f
+Resources/Info.plist,f
+Resources/PushNotificationPayload.apns,f
+Resources/Watch The Matrix WatchKit Extension.entitlements,f
+Resources/de.lproj,d
+Resources/de.lproj/Localizable.strings,f
+Resources/en.lproj,d
+Resources/en.lproj/Localizable.strings,f
+Resources/es.lproj,d
+Resources/es.lproj/Localizable.strings,f
+Resources/fr.lproj,d
+Resources/fr.lproj/Localizable.strings,f
+Sources,d
+Sources/ExtensionDelegate.swift,f
+Sources/Extensions,d
+Sources/Extensions/Date-Formatting.swift,f
+Sources/Extensions/MatrixError-Identifiable.swift,f
+Sources/Model,d
+Sources/Model/DataController.swift,f
+Sources/Model/Edit.swift,f
+Sources/Model/Matrix.xcdatamodeld,d
+Sources/Model/Matrix.xcdatamodeld/Model.xcdatamodel,d
+Sources/Model/Matrix.xcdatamodeld/Model.xcdatamodel/contents,f
+Sources/Model/MatrixController.swift,f
+Sources/Model/Member.swift,f
+Sources/Model/Message.swift,f
+Sources/Model/Reaction.swift,f
+Sources/Model/Redaction.swift,f
+Sources/Model/Room.swift,f
+Sources/Model/SyncState.swift,f
+Sources/Model/TestData.swift,f
+Sources/Model/Transactions,d
+Sources/Model/Transactions/MessageTransaction.swift,f
+Sources/Model/Transactions/TransactionManager.swift,f
+Sources/Model/Transactions/TransactionStore.swift,f
+Sources/Views,d
+Sources/Views/ImageBubble.swift,f
+Sources/Views/Layout,d
+Sources/Views/Layout/AlignedScrollView.swift,f
+Sources/Views/Layout/MessageAligner.swift,f
+Sources/Views/LoginView.swift,f
+Sources/Views/LoginViewModel.swift,f
+Sources/Views/MessageBubble.swift,f
+Sources/Views/MessageComposer.swift,f
+Sources/Views/MessageTransactionView.swift,f
+Sources/Views/MessageView.swift,f
+Sources/Views/ReactionPicker.swift,f
+Sources/Views/ReactionsView.swift,f
+Sources/Views/RoomCell.swift,f
+Sources/Views/RoomView.swift,f
+Sources/Views/RootView.swift,f
+Sources/Views/SettingsView.swift,f
+Sources/WatchTheMatrixApp.swift,f
+Sources/watchOS Extras,d
+Sources/watchOS Extras/ComplicationController.swift,f
+Sources/watchOS Extras/NotificationController.swift,f
+Sources/watchOS Extras/NotificationView.swift,f
+Tests,d
+Tests/BaseTestCase.swift,f
+Tests/DataControllerTests.swift,f
+Tests/EventProcessingTests.swift,f
+Tests/Fixtures,d
+Tests/Fixtures/NewJoinedRoom.json,f
+Tests/Fixtures/SyncMessageJoinedRoom.json,f
+Tests/Info.plist,f
+Tests/MemberTests.swift,f
+Tests/MessageTests.swift,f
+Tests/RoomTests.swift,f
+Watch App,d
+Watch App/Assets.xcassets,d
+Watch App/Assets.xcassets/AccentColor.colorset,d
+Watch App/Assets.xcassets/AccentColor.colorset/Contents.json,f
+Watch App/Assets.xcassets/AppIcon.appiconset,d
+Watch App/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_108@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_24@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_27.5@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_29@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_29@3x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_40@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_44@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_50@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_86@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_98@2x.png,f
+Watch App/Assets.xcassets/AppIcon.appiconset/Icon_AppStore.png,f
+Watch App/Assets.xcassets/Contents.json,f
+Watch App/Info.plist,f
+Watch The Matrix.xcodeproj,d
+Watch The Matrix.xcodeproj/project.pbxproj,f
+Watch The Matrix.xcodeproj/project.xcworkspace,d
+Watch The Matrix.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Watch The Matrix.xcodeproj/project.xcworkspace/xcshareddata,d
+Watch The Matrix.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Watch The Matrix.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+Watch The Matrix.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f

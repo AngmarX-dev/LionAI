@@ -1,0 +1,292 @@
+.github,d
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.gitignore,f
+.vscode,d
+.vscode/settings.json,f
+Commands.md,f
+FodyWeavers.xml,f
+Getting Started.md,f
+LICENSE,f
+MigrationBackup,d
+MigrationBackup/301b44c9,d
+MigrationBackup/301b44c9/Songify Slim,d
+MigrationBackup/301b44c9/Songify Slim/Songify Slim.csproj,f
+MigrationBackup/301b44c9/Songify Slim/packages.config,f
+Pear 🍐 (Youtube-Music).md,f
+README.md,f
+ResXManager.config.xml,f
+Songify Slim.sln,f
+Songify Slim,d
+Songify Slim/.gitignore,f
+Songify Slim/App.config,f
+Songify Slim/App.xaml,f
+Songify Slim/App.xaml.cs,f
+Songify Slim/FodyWeavers.xml,f
+Songify Slim/FodyWeavers.xsd,f
+Songify Slim/GlobalSuppressions.cs,f
+Songify Slim/Models,d
+Songify Slim/Models/Blocklist,d
+Songify Slim/Models/Blocklist/BlockedArtist.cs,f
+Songify Slim/Models/Blocklist/BlockedSong.cs,f
+Songify Slim/Models/Blocklist/BlockedUser.cs,f
+Songify Slim/Models/Blocklist/IBlacklistItem.cs,f
+Songify Slim/Models/Pear,d
+Songify Slim/Models/Pear/Pear.cs,f
+Songify Slim/Models/Pear/PearQueue.cs,f
+Songify Slim/Models/Pear/PearResponse.cs,f
+Songify Slim/Models/Pear/PearSearch.cs,f
+Songify Slim/Models/Pear/WebSocket,d
+Songify Slim/Models/Pear/WebSocket/PearImage.cs,f
+Songify Slim/Models/Pear/WebSocket/PearMessage.cs,f
+Songify Slim/Models/Pear/WebSocket/PearSong.cs,f
+Songify Slim/Models/Pear/WebSocket/PlayerStateChanged.cs,f
+Songify Slim/Models/Pear/WebSocket/PositionChangedMessage .cs,f
+Songify Slim/Models/Pear/WebSocket/VideoChangedMessage .cs,f
+Songify Slim/Models/Placeholders,d
+Songify Slim/Models/Placeholders/PlaceholderContext.cs,f
+Songify Slim/Models/Queue,d
+Songify Slim/Models/Queue/QueueItem.cs,f
+Songify Slim/Models/RequestModel.cs,f
+Songify Slim/Models/Responses,d
+Songify Slim/Models/Responses/BotResponseItem.cs,f
+Songify Slim/Models/Responses/PSA.cs,f
+Songify Slim/Models/SongUploadPayload.cs,f
+Songify Slim/Models/Spotify,d
+Songify Slim/Models/Spotify/PlaylistSnapshot.cs,f
+Songify Slim/Models/Spotify/SongInfo.cs,f
+Songify Slim/Models/Spotify/SpotifyPlaylistCache.cs,f
+Songify Slim/Models/Spotify/SpotifyPlaylistItem.cs,f
+Songify Slim/Models/Spotify/SpotifySnapshotResponse.cs,f
+Songify Slim/Models/Spotify/TrackInfo.cs,f
+Songify Slim/Models/Twitch,d
+Songify Slim/Models/Twitch/PollItem.cs,f
+Songify Slim/Models/Twitch/SimpleTwitchUser.cs,f
+Songify Slim/Models/Twitch/TwitchChatAccount.cs,f
+Songify Slim/Models/Twitch/TwitchCommand.cs,f
+Songify Slim/Models/Twitch/TwitchCommandParams.cs,f
+Songify Slim/Models/Twitch/TwitchPollSettings.cs,f
+Songify Slim/Models/WebSocket,d
+Songify Slim/Models/WebSocket/QueueAddData.cs,f
+Songify Slim/Models/WebSocket/SrScopeData.cs,f
+Songify Slim/Models/WebSocket/VolumeData.cs,f
+Songify Slim/Models/WebSocket/WebSocketCommand.cs,f
+Songify Slim/Models/WebSocket/YoutubeData.cs,f
+Songify Slim/PostBuild.ps1,f
+Songify Slim/Properties,d
+Songify Slim/Properties/AssemblyInfo.cs,f
+Songify Slim/Properties/Resources.Designer.cs,f
+Songify Slim/Properties/Resources.be-BY.Designer.cs,f
+Songify Slim/Properties/Resources.be-BY.resx,f
+Songify Slim/Properties/Resources.de-DE.Designer.cs,f
+Songify Slim/Properties/Resources.de-DE.resx,f
+Songify Slim/Properties/Resources.es.Designer.cs,f
+Songify Slim/Properties/Resources.es.resx,f
+Songify Slim/Properties/Resources.fr.Designer.cs,f
+Songify Slim/Properties/Resources.fr.resx,f
+Songify Slim/Properties/Resources.it-IT.Designer.cs,f
+Songify Slim/Properties/Resources.it-IT.resx,f
+Songify Slim/Properties/Resources.nl.resx,f
+Songify Slim/Properties/Resources.pl-PL.Designer.cs,f
+Songify Slim/Properties/Resources.pl-PL.resx,f
+Songify Slim/Properties/Resources.pt-BR.Designer.cs,f
+Songify Slim/Properties/Resources.pt-BR.resx,f
+Songify Slim/Properties/Resources.pt-PT.Designer.cs,f
+Songify Slim/Properties/Resources.pt-PT.resx,f
+Songify Slim/Properties/Resources.resx,f
+Songify Slim/Properties/Resources.ru-RU.Designer.cs,f
+Songify Slim/Properties/Resources.ru-RU.resx,f
+Songify Slim/Properties/TranslationContext.md,f
+Songify Slim/Resources,d
+Songify Slim/Resources/CustomToolTipStyle.xaml,f
+Songify Slim/Resources/Strings.xaml,f
+Songify Slim/Resources/WebSocketDocs.html,f
+Songify Slim/Resources/_songify.ico,f
+Songify Slim/Resources/_songifyBeta (2).ico,f
+Songify Slim/Resources/_songifyBeta.ico,f
+Songify Slim/Resources/icon.ico,f
+Songify Slim/Resources/img,d
+Songify Slim/Resources/img/1.png,f
+Songify Slim/Resources/img/100.png,f
+Songify Slim/Resources/img/1000.png,f
+Songify Slim/Resources/img/10000.png,f
+Songify Slim/Resources/img/5000.png,f
+Songify Slim/Resources/img/default-1.png,f
+Songify Slim/Resources/songify.ico,f
+Songify Slim/Resources/songifyBeta.ico,f
+Songify Slim/Resources/thirdparty.json,f
+Songify Slim/Songify Slim.csproj,f
+Songify Slim/UpdateAssemblyInfo.ps1,f
+Songify Slim/UserControls,d
+Songify Slim/UserControls/PsaControl.xaml,f
+Songify Slim/UserControls/PsaControl.xaml.cs,f
+Songify Slim/UserControls/UC_AccountItem.xaml,f
+Songify Slim/UserControls/UC_AccountItem.xaml.cs,f
+Songify Slim/UserControls/UC_BlacklistEntry.xaml,f
+Songify Slim/UserControls/UC_BlacklistEntry.xaml.cs,f
+Songify Slim/UserControls/UC_BotResponses.xaml,f
+Songify Slim/UserControls/UC_BotResponses.xaml.cs,f
+Songify Slim/UserControls/UC_CommandItem.xaml,f
+Songify Slim/UserControls/UC_CommandItem.xaml.cs,f
+Songify Slim/UserControls/UC_PlaylistItem.xaml,f
+Songify Slim/UserControls/UC_PlaylistItem.xaml.cs,f
+Songify Slim/UserControls/UC_RewardItem.xaml,f
+Songify Slim/UserControls/UC_RewardItem.xaml.cs,f
+Songify Slim/UserControls/UC_TwitchReward.xaml,f
+Songify Slim/UserControls/UC_TwitchReward.xaml.cs,f
+Songify Slim/UserControls/UcUserLevelItem.xaml,f
+Songify Slim/UserControls/UcUserLevelItem.xaml.cs,f
+Songify Slim/Util,d
+Songify Slim/Util/BooleanToVisibilityConverter.cs,f
+Songify Slim/Util/Configuration,d
+Songify Slim/Util/Configuration/ConfigComparer.cs,f
+Songify Slim/Util/Configuration/ConfigHandler.cs,f
+Songify Slim/Util/Configuration/ListStringOrObjectConverter.cs,f
+Songify Slim/Util/Configuration/PlayerTypeYamlConverter.cs,f
+Songify Slim/Util/Configuration/Settings.cs,f
+Songify Slim/Util/Configuration/SongBlacklistConverter .cs,f
+Songify Slim/Util/Configuration/YamlTypeConverters.cs,f
+Songify Slim/Util/General,d
+Songify Slim/Util/General/CombineStringConverter.cs,f
+Songify Slim/Util/General/DurationHelper.cs,f
+Songify Slim/Util/General/EnumExtension.cs,f
+Songify Slim/Util/General/EnumHelper.cs,f
+Songify Slim/Util/General/Enums.cs,f
+Songify Slim/Util/General/GlobalObjects.cs,f
+Songify Slim/Util/General/HttpClientPatchExtensions.cs,f
+Songify Slim/Util/General/IOManager.cs,f
+Songify Slim/Util/General/ImageConverter.cs,f
+Songify Slim/Util/General/ListItemVisibilityConverter.cs,f
+Songify Slim/Util/General/Logger.cs,f
+Songify Slim/Util/General/MathUtils.cs,f
+Songify Slim/Util/General/PipeMessenger.cs,f
+Songify Slim/Util/General/RegisterFirewall.cs,f
+Songify Slim/Util/General/ServiceToolTip.cs,f
+Songify Slim/Util/General/SingleInstanceHelper.cs,f
+Songify Slim/Util/General/StringExtension.cs,f
+Songify Slim/Util/General/SubtractConverter.cs,f
+Songify Slim/Util/General/TaskQueue.cs,f
+Songify Slim/Util/General/ThemeHandler.cs,f
+Songify Slim/Util/General/ThirdPartyLibrary.cs,f
+Songify Slim/Util/General/ThumbnailConverter.cs,f
+Songify Slim/Util/General/Utils.cs,f
+Songify Slim/Util/General/WebServer.cs,f
+Songify Slim/Util/General/WebSocketCommandCatalog.cs,f
+Songify Slim/Util/Songify,d
+Songify Slim/Util/Songify/APIs,d
+Songify Slim/Util/Songify/APIs/SongifyApi.cs,f
+Songify Slim/Util/Songify/ApiClient.cs,f
+Songify Slim/Util/Songify/CanvasService.cs,f
+Songify Slim/Util/Songify/Pear,d
+Songify Slim/Util/Songify/Pear/PearApi.cs,f
+Songify Slim/Util/Songify/PsaService.cs,f
+Songify Slim/Util/Songify/QueueService.cs,f
+Songify Slim/Util/Songify/SongFetcher.cs,f
+Songify Slim/Util/Songify/SongifyService.cs,f
+Songify Slim/Util/Songify/SpotifyApiClient.cs,f
+Songify Slim/Util/Songify/Twitch,d
+Songify Slim/Util/Songify/Twitch/SharedChatExtensions.cs,f
+Songify Slim/Util/Songify/Twitch/TwitchApiHelper.cs,f
+Songify Slim/Util/Songify/Twitch/TwitchCommandHandler.cs,f
+Songify Slim/Util/Songify/Twitch/TwitchHandler.cs,f
+Songify Slim/Util/Songify/Twitch/WebSocketHostedService.cs,f
+Songify Slim/Util/Songify/TwitchOAuth,d
+Songify Slim/Util/Songify/TwitchOAuth/ApplicationDetails.cs,f
+Songify Slim/Util/Songify/TwitchOAuth/ImplicitOAuth.cs,f
+Songify Slim/Util/Songify/TwitchOAuth/Scopes.cs,f
+Songify Slim/Util/Songify/WebHelper.cs,f
+Songify Slim/Util/Songify/WebTitleFetcher.cs,f
+Songify Slim/Util/Spotify,d
+Songify Slim/Util/Spotify/ApiCallMeter.cs,f
+Songify Slim/Util/Spotify/SpotifyApiHandler.cs,f
+Songify Slim/Util/Spotify/SpotifyEmbedNextData.cs,f
+Songify Slim/Util/Spotify/SpotifyOEmbedClient.cs,f
+Songify Slim/Util/Spotify/SpotifyPkceAuthService.cs,f
+Songify Slim/Util/Youtube,d
+Songify Slim/Util/Youtube/Pear,d
+Songify Slim/Util/Youtube/Pear/PearWebSocketClient.cs,f
+Songify Slim/Util/Youtube/Pear/QueueParser.cs,f
+Songify Slim/Util/Youtube/Pear/YTHCHSearchParser.cs,f
+Songify Slim/Util/Youtube/Pear/YtmDesktopClient.cs,f
+Songify Slim/Util/Youtube/Youtube,d
+Songify Slim/Util/Youtube/Youtube/YoutubeDataApiClient.cs,f
+Songify Slim/Util/i18n,d
+Songify Slim/Util/i18n/Loc.cs,f
+Songify Slim/Views,d
+Songify Slim/Views/AboutWindow.xaml,f
+Songify Slim/Views/AboutWindow.xaml.cs,f
+Songify Slim/Views/ApiChart.xaml,f
+Songify Slim/Views/ApiChart.xaml.cs,f
+Songify Slim/Views/ApiMetricsVm.cs,f
+Songify Slim/Views/HistoryWindow.xaml,f
+Songify Slim/Views/HistoryWindow.xaml.cs,f
+Songify Slim/Views/MainWindow.xaml,f
+Songify Slim/Views/MainWindow.xaml.cs,f
+Songify Slim/Views/SettingsWindow.xaml,f
+Songify Slim/Views/SettingsWindow.xaml.cs,f
+Songify Slim/Views/Window_Blacklist.xaml,f
+Songify Slim/Views/Window_Blacklist.xaml.cs,f
+Songify Slim/Views/Window_CloudImportPreview.xaml,f
+Songify Slim/Views/Window_CloudImportPreview.xaml.cs,f
+Songify Slim/Views/Window_Console.xaml,f
+Songify Slim/Views/Window_Console.xaml.cs,f
+Songify Slim/Views/Window_CreateCustomReward.xaml,f
+Songify Slim/Views/Window_CreateCustomReward.xaml.cs,f
+Songify Slim/Views/Window_ManualTwitchLogin.xaml,f
+Songify Slim/Views/Window_ManualTwitchLogin.xaml.cs,f
+Songify Slim/Views/Window_Patchnotes.xaml,f
+Songify Slim/Views/Window_Patchnotes.xaml.cs,f
+Songify Slim/Views/Window_Queue.xaml,f
+Songify Slim/Views/Window_Queue.xaml.cs,f
+Songify Slim/Views/Window_ResponseParams.xaml,f
+Songify Slim/Views/Window_ResponseParams.xaml.cs,f
+Songify Slim/Views/Window_UniversalDialog.xaml,f
+Songify Slim/Views/Window_UniversalDialog.xaml.cs,f
+Songify Slim/Views/Window_Userlist.xaml,f
+Songify Slim/Views/Window_Userlist.xaml.cs,f
+Songify Slim/app.manifest,f
+Songify Slim/default_site,d
+Songify Slim/default_site/favicon.ico,f
+Songify Slim/default_site/index.html,f
+Songify Slim/docs,d
+Songify Slim/docs/Spotify-fetch-test-mode.md,f
+Songify Slim/songify.ico,f
+Songify.Abstractions,d
+Songify.Abstractions/IMainWindowApi.cs,f
+Songify.Abstractions/IPremiumInjector.cs,f
+Songify.Abstractions/IUserSettings.cs,f
+Songify.Abstractions/Properties,d
+Songify.Abstractions/Properties/AssemblyInfo.cs,f
+Songify.Abstractions/Songify.Abstractions.csproj,f
+Statistics,f
+WebSockets.md,f
+YTMDestkop.md,f
+YouTube Data API Key.md,f
+_FodyWeavers.xml,f
+beta_update.md,f
+docs,d
+docs/wiki,d
+docs/wiki/Getting-Started.md,f
+docs/wiki/Home.md,f
+docs/wiki/Music-sources.md,f
+docs/wiki/Pear-YouTube-Music.md,f
+docs/wiki/README.md,f
+docs/wiki/Settings-reference.md,f
+docs/wiki/Song-requests.md,f
+docs/wiki/Songify-Premium.md,f
+docs/wiki/Spotify-setup.md,f
+docs/wiki/Syncing-the-wiki.md,f
+docs/wiki/Troubleshooting.md,f
+docs/wiki/Twitch-commands.md,f
+docs/wiki/Twitch-setup.md,f
+docs/wiki/Web-server-and-API.md,f
+docs/wiki/WebSocket-commands.md,f
+docs/wiki/Widget-and-OBS.md,f
+docs/wiki/YTM-Desktop.md,f
+docs/wiki/_Sidebar.md,f
+premium.md,f
+scripts,d
+scripts/Sync-Wiki.ps1,f
+songify-5.png,f

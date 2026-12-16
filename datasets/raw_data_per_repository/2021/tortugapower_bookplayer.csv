@@ -1,0 +1,851 @@
+.editorconfig,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug.md,f
+.github/ISSUE_TEMPLATE/feature.md,f
+.github/PULL_REQUEST_TEMPLATE.md,f
+.github/app-store-badge.svg,f
+.github/lokalise@2x.png,f
+.github/readme-header@2x.png,f
+.github/readme-screenshots@2x.png,f
+.github/workflows,d
+.github/workflows/ci.yml,f
+.gitignore,f
+.swiftformat,f
+.swiftlint.yml,f
+BookPlayer.xcodeproj,d
+BookPlayer.xcodeproj/project.pbxproj,f
+BookPlayer.xcodeproj/xcshareddata,d
+BookPlayer.xcodeproj/xcshareddata/xcschemes,d
+BookPlayer.xcodeproj/xcshareddata/xcschemes/BookPlayer.xcscheme,f
+BookPlayer.xcodeproj/xcshareddata/xcschemes/BookPlayerIntents.xcscheme,f
+BookPlayer.xcodeproj/xcshareddata/xcschemes/BookPlayerKit.xcscheme,f
+BookPlayer.xcodeproj/xcshareddata/xcschemes/BookPlayerWatch (Complication).xcscheme,f
+BookPlayer.xcodeproj/xcshareddata/xcschemes/BookPlayerWatch (Notification).xcscheme,f
+BookPlayer.xcodeproj/xcshareddata/xcschemes/BookPlayerWatch.xcscheme,f
+BookPlayer,d
+BookPlayer/AppDelegate.swift,f
+BookPlayer/AppNavigationController.swift,f
+BookPlayer/Assets.xcassets,d
+BookPlayer/Assets.xcassets/AppIcon.appiconset,d
+BookPlayer/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/Icon.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_20pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_20pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_20pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_29pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_29pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_29pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_40pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_40pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_40pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_60pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_60pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_76pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_76pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.appiconset/icon_83.5@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset,d
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/Contents.json,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/Icon.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_20pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_20pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_20pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_29pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_29pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_29pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_40pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_40pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_40pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_60pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_60pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_76pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_76pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.beta.appiconset/icon_83.5@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset,d
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/Contents.json,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/Icon.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_20pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_20pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_20pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_29pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_29pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_29pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_40pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_40pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_40pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_60pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_60pt@3x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_76pt.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_76pt@2x.png,f
+BookPlayer/Assets.xcassets/AppIcon.debug.appiconset/icon_83.5@2x.png,f
+BookPlayer/Assets.xcassets/Contents.json,f
+BookPlayer/Assets.xcassets/appIconMask.imageset,d
+BookPlayer/Assets.xcassets/appIconMask.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/appIconMask.imageset/appIconMask.png,f
+BookPlayer/Assets.xcassets/appIconMask.imageset/appIconMask@2x.png,f
+BookPlayer/Assets.xcassets/appIconMask.imageset/appIconMask@3x.png,f
+BookPlayer/Assets.xcassets/artworkControls,d
+BookPlayer/Assets.xcassets/artworkControls/Contents.json,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconForward.imageset,d
+BookPlayer/Assets.xcassets/artworkControls/playerIconForward.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconForward.imageset/playerIconForward.png,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconForward.imageset/playerIconForward@2x.png,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconForward.imageset/playerIconForward@3x.png,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconRewind.imageset,d
+BookPlayer/Assets.xcassets/artworkControls/playerIconRewind.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconRewind.imageset/playerIconRewind.png,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconRewind.imageset/playerIconRewind@2x.png,f
+BookPlayer/Assets.xcassets/artworkControls/playerIconRewind.imageset/playerIconRewind@3x.png,f
+BookPlayer/Assets.xcassets/completionIndicatorDone.imageset,d
+BookPlayer/Assets.xcassets/completionIndicatorDone.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/completionIndicatorDone.imageset/completionIndicatorDone.png,f
+BookPlayer/Assets.xcassets/completionIndicatorDone.imageset/completionIndicatorDone@2x.png,f
+BookPlayer/Assets.xcassets/completionIndicatorDone.imageset/completionIndicatorDone@3x.png,f
+BookPlayer/Assets.xcassets/currentScreenBrightnessIndicator.imageset,d
+BookPlayer/Assets.xcassets/currentScreenBrightnessIndicator.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/currentScreenBrightnessIndicator.imageset/currentScreenBrightnessIndicator.png,f
+BookPlayer/Assets.xcassets/currentScreenBrightnessIndicator.imageset/currentScreenBrightnessIndicator@2x.png,f
+BookPlayer/Assets.xcassets/currentScreenBrightnessIndicator.imageset/currentScreenBrightnessIndicator@3x.png,f
+BookPlayer/Assets.xcassets/defaultArtwork.imageset,d
+BookPlayer/Assets.xcassets/defaultArtwork.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/defaultArtwork.imageset/defaultArtwork.png,f
+BookPlayer/Assets.xcassets/defaultArtwork.imageset/defaultArtwork@2x.png,f
+BookPlayer/Assets.xcassets/defaultArtwork.imageset/defaultArtwork@3x.png,f
+BookPlayer/Assets.xcassets/defaultDarkThemeThreshold.imageset,d
+BookPlayer/Assets.xcassets/defaultDarkThemeThreshold.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/defaultDarkThemeThreshold.imageset/defaultDarkThemeThreshold.png,f
+BookPlayer/Assets.xcassets/defaultDarkThemeThreshold.imageset/defaultDarkThemeThreshold@2x.png,f
+BookPlayer/Assets.xcassets/defaultDarkThemeThreshold.imageset/defaultDarkThemeThreshold@3x.png,f
+BookPlayer/Assets.xcassets/defaultPlaylist.imageset,d
+BookPlayer/Assets.xcassets/defaultPlaylist.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/defaultPlaylist.imageset/defaultPlaylist.png,f
+BookPlayer/Assets.xcassets/defaultPlaylist.imageset/defaultPlaylist@2x.png,f
+BookPlayer/Assets.xcassets/defaultPlaylist.imageset/defaultPlaylist@3x.png,f
+BookPlayer/Assets.xcassets/emptyLibrary.imageset,d
+BookPlayer/Assets.xcassets/emptyLibrary.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/emptyLibrary.imageset/emptyLibrary.png,f
+BookPlayer/Assets.xcassets/emptyLibrary.imageset/emptyLibrary@2x.png,f
+BookPlayer/Assets.xcassets/emptyLibrary.imageset/emptyLibrary@3x.png,f
+BookPlayer/Assets.xcassets/emptyPlaylist.imageset,d
+BookPlayer/Assets.xcassets/emptyPlaylist.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/emptyPlaylist.imageset/emptyPlaylist.png,f
+BookPlayer/Assets.xcassets/emptyPlaylist.imageset/emptyPlaylist@2x.png,f
+BookPlayer/Assets.xcassets/emptyPlaylist.imageset/emptyPlaylist@3x.png,f
+BookPlayer/Assets.xcassets/libraryIconDelete.imageset,d
+BookPlayer/Assets.xcassets/libraryIconDelete.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/libraryIconDelete.imageset/libraryIconDelete.png,f
+BookPlayer/Assets.xcassets/libraryIconDelete.imageset/libraryIconDelete@2x.png,f
+BookPlayer/Assets.xcassets/libraryIconDelete.imageset/libraryIconDelete@3x.png,f
+BookPlayer/Assets.xcassets/libraryIconMove.imageset,d
+BookPlayer/Assets.xcassets/libraryIconMove.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/libraryIconMove.imageset/libraryIconMove.png,f
+BookPlayer/Assets.xcassets/libraryIconMove.imageset/libraryIconMove@2x.png,f
+BookPlayer/Assets.xcassets/libraryIconMove.imageset/libraryIconMove@3x.png,f
+BookPlayer/Assets.xcassets/libraryIconSort.imageset,d
+BookPlayer/Assets.xcassets/libraryIconSort.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/libraryIconSort.imageset/libraryIconSort.png,f
+BookPlayer/Assets.xcassets/libraryIconSort.imageset/libraryIconSort@2x.png,f
+BookPlayer/Assets.xcassets/libraryIconSort.imageset/libraryIconSort@3x.png,f
+BookPlayer/Assets.xcassets/listAdd.imageset,d
+BookPlayer/Assets.xcassets/listAdd.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/listAdd.imageset/listAdd.png,f
+BookPlayer/Assets.xcassets/listAdd.imageset/listAdd@2x.png,f
+BookPlayer/Assets.xcassets/listAdd.imageset/listAdd@3x.png,f
+BookPlayer/Assets.xcassets/maskPlayerClose.imageset,d
+BookPlayer/Assets.xcassets/maskPlayerClose.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/maskPlayerClose.imageset/mask_player_button_close.png,f
+BookPlayer/Assets.xcassets/maskPlayerClose.imageset/mask_player_button_close@2x.png,f
+BookPlayer/Assets.xcassets/maskPlayerClose.imageset/mask_player_button_close@3x.png,f
+BookPlayer/Assets.xcassets/plus,d
+BookPlayer/Assets.xcassets/plus/BookPlayerPlus.imageset,d
+BookPlayer/Assets.xcassets/plus/BookPlayerPlus.imageset/BookPlayerPlus.png,f
+BookPlayer/Assets.xcassets/plus/BookPlayerPlus.imageset/BookPlayerPlus@2x.png,f
+BookPlayer/Assets.xcassets/plus/BookPlayerPlus.imageset/BookPlayerPlus@3x.png,f
+BookPlayer/Assets.xcassets/plus/BookPlayerPlus.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/Contents.json,f
+BookPlayer/Assets.xcassets/plus/confetti,d
+BookPlayer/Assets.xcassets/plus/confetti/Contents.json,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_heart.imageset,d
+BookPlayer/Assets.xcassets/plus/confetti/confetti_heart.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_heart.imageset/confetti_heart.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_heart.imageset/confetti_heart@2x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_heart.imageset/confetti_heart@3x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_hole.imageset,d
+BookPlayer/Assets.xcassets/plus/confetti/confetti_hole.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_hole.imageset/confetti_hole.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_hole.imageset/confetti_hole@2x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_hole.imageset/confetti_hole@3x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_paper.imageset,d
+BookPlayer/Assets.xcassets/plus/confetti/confetti_paper.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_paper.imageset/confetti_paper.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_paper.imageset/confetti_paper@2x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_paper.imageset/confetti_paper@3x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_squiggle.imageset,d
+BookPlayer/Assets.xcassets/plus/confetti/confetti_squiggle.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_squiggle.imageset/confetti_squiggle.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_squiggle.imageset/confetti_squiggle@2x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_squiggle.imageset/confetti_squiggle@3x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_star.imageset,d
+BookPlayer/Assets.xcassets/plus/confetti/confetti_star.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_star.imageset/confetti_star.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_star.imageset/confetti_star@2x.png,f
+BookPlayer/Assets.xcassets/plus/confetti/confetti_star.imageset/confetti_star@3x.png,f
+BookPlayer/Assets.xcassets/plus/plusImageAppIcons.imageset,d
+BookPlayer/Assets.xcassets/plus/plusImageAppIcons.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/plusImageAppIcons.imageset/plusImageAppIcons.png,f
+BookPlayer/Assets.xcassets/plus/plusImageAppIcons.imageset/plusImageAppIcons@2x.png,f
+BookPlayer/Assets.xcassets/plus/plusImageAppIcons.imageset/plusImageAppIcons@3x.png,f
+BookPlayer/Assets.xcassets/plus/plusImageSupport.imageset,d
+BookPlayer/Assets.xcassets/plus/plusImageSupport.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/plusImageSupport.imageset/plusImageSupport.png,f
+BookPlayer/Assets.xcassets/plus/plusImageSupport.imageset/plusImageSupport@2x.png,f
+BookPlayer/Assets.xcassets/plus/plusImageSupport.imageset/plusImageSupport@3x.png,f
+BookPlayer/Assets.xcassets/plus/plusImageThemes.imageset,d
+BookPlayer/Assets.xcassets/plus/plusImageThemes.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/plus/plusImageThemes.imageset/plusImageThemes.png,f
+BookPlayer/Assets.xcassets/plus/plusImageThemes.imageset/plusImageThemes@2x.png,f
+BookPlayer/Assets.xcassets/plus/plusImageThemes.imageset/plusImageThemes@3x.png,f
+BookPlayer/Assets.xcassets/premiumFeature.imageset,d
+BookPlayer/Assets.xcassets/premiumFeature.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/premiumFeature.imageset/premiumFeature.png,f
+BookPlayer/Assets.xcassets/premiumFeature.imageset/premiumFeature@2x.png,f
+BookPlayer/Assets.xcassets/premiumFeature.imageset/premiumFeature@3x.png,f
+BookPlayer/Assets.xcassets/themes,d
+BookPlayer/Assets.xcassets/themes/Contents.json,f
+BookPlayer/Assets.xcassets/themes/themeColorAccentMask.imageset,d
+BookPlayer/Assets.xcassets/themes/themeColorAccentMask.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/themes/themeColorAccentMask.imageset/themeColorAccentMask.png,f
+BookPlayer/Assets.xcassets/themes/themeColorAccentMask.imageset/themeColorAccentMask@2x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorAccentMask.imageset/themeColorAccentMask@3x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorBackgroundMask.imageset,d
+BookPlayer/Assets.xcassets/themes/themeColorBackgroundMask.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/themes/themeColorBackgroundMask.imageset/themeColorBackgroundMask.png,f
+BookPlayer/Assets.xcassets/themes/themeColorBackgroundMask.imageset/themeColorBackgroundMask@2x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorBackgroundMask.imageset/themeColorBackgroundMask@3x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorPrimaryMask.imageset,d
+BookPlayer/Assets.xcassets/themes/themeColorPrimaryMask.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/themes/themeColorPrimaryMask.imageset/themeColorPrimaryMask.png,f
+BookPlayer/Assets.xcassets/themes/themeColorPrimaryMask.imageset/themeColorPrimaryMask@2x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorPrimaryMask.imageset/themeColorPrimaryMask@3x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorSecondaryMask.imageset,d
+BookPlayer/Assets.xcassets/themes/themeColorSecondaryMask.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/themes/themeColorSecondaryMask.imageset/themeColorSecondaryMask.png,f
+BookPlayer/Assets.xcassets/themes/themeColorSecondaryMask.imageset/themeColorSecondaryMask@2x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorSecondaryMask.imageset/themeColorSecondaryMask@3x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorShadow.imageset,d
+BookPlayer/Assets.xcassets/themes/themeColorShadow.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/themes/themeColorShadow.imageset/themeColorShadow.png,f
+BookPlayer/Assets.xcassets/themes/themeColorShadow.imageset/themeColorShadow@2x.png,f
+BookPlayer/Assets.xcassets/themes/themeColorShadow.imageset/themeColorShadow@3x.png,f
+BookPlayer/Assets.xcassets/thumbImageDefault.imageset,d
+BookPlayer/Assets.xcassets/thumbImageDefault.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/thumbImageDefault.imageset/thumbImageDefault.png,f
+BookPlayer/Assets.xcassets/thumbImageDefault.imageset/thumbImageDefault@2x.png,f
+BookPlayer/Assets.xcassets/thumbImageDefault.imageset/thumbImageDefault@3x.png,f
+BookPlayer/Assets.xcassets/thumbImageSelected.imageset,d
+BookPlayer/Assets.xcassets/thumbImageSelected.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/thumbImageSelected.imageset/thumbImageSelected.png,f
+BookPlayer/Assets.xcassets/thumbImageSelected.imageset/thumbImageSelected@2x.png,f
+BookPlayer/Assets.xcassets/thumbImageSelected.imageset/thumbImageSelected@3x.png,f
+BookPlayer/Assets.xcassets/toolbarIconBookmark.imageset,d
+BookPlayer/Assets.xcassets/toolbarIconBookmark.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/toolbarIconBookmark.imageset/toolbarIconBookmark.png,f
+BookPlayer/Assets.xcassets/toolbarIconBookmark.imageset/toolbarIconBookmark@2x.png,f
+BookPlayer/Assets.xcassets/toolbarIconBookmark.imageset/toolbarIconBookmark@3x.png,f
+BookPlayer/Assets.xcassets/toolbarIconMore.imageset,d
+BookPlayer/Assets.xcassets/toolbarIconMore.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/toolbarIconMore.imageset/toolbarIconMore.png,f
+BookPlayer/Assets.xcassets/toolbarIconMore.imageset/toolbarIconMore@2x.png,f
+BookPlayer/Assets.xcassets/toolbarIconMore.imageset/toolbarIconMore@3x.png,f
+BookPlayer/Assets.xcassets/toolbarIconTimer.imageset,d
+BookPlayer/Assets.xcassets/toolbarIconTimer.imageset/Contents.json,f
+BookPlayer/Assets.xcassets/toolbarIconTimer.imageset/toolbarIconTimer.png,f
+BookPlayer/Assets.xcassets/toolbarIconTimer.imageset/toolbarIconTimer@2x.png,f
+BookPlayer/Assets.xcassets/toolbarIconTimer.imageset/toolbarIconTimer@3x.png,f
+BookPlayer/Base.lproj,d
+BookPlayer/Base.lproj/LaunchScreen.storyboard,f
+BookPlayer/Base.lproj/Localizable.strings,f
+BookPlayer/Base.lproj/Main.storyboard,f
+BookPlayer/BookPlayer-NoCarPlay.entitlements,f
+BookPlayer/BookPlayer.entitlements,f
+BookPlayer/Coordinators,d
+BookPlayer/Coordinators/BookmarkCoordinator.swift,f
+BookPlayer/Coordinators/ChapterCoordinator.swift,f
+BookPlayer/Coordinators/Coordinator.swift,f
+BookPlayer/Coordinators/FolderListCoordinator.swift,f
+BookPlayer/Coordinators/ImportCoordinator.swift,f
+BookPlayer/Coordinators/ItemListCoordinator.swift,f
+BookPlayer/Coordinators/LibraryListCoordinator.swift,f
+BookPlayer/Coordinators/LoadingCoordinator.swift,f
+BookPlayer/Coordinators/MainCoordinator.swift,f
+BookPlayer/Coordinators/PlayerCoordinator.swift,f
+BookPlayer/Coordinators/SettingsCoordinator.swift,f
+BookPlayer/Coordinators/StorageCoordinator.swift,f
+BookPlayer/Credits.html,f
+BookPlayer/Import,d
+BookPlayer/Import/ImportManager.swift,f
+BookPlayer/Import/ImportViewController.swift,f
+BookPlayer/Import/ImportViewModel.swift,f
+BookPlayer/Import/Models,d
+BookPlayer/Import/Models/ImportFileItem.swift,f
+BookPlayer/Import/Models/ImportOperation.swift,f
+BookPlayer/Import/Views,d
+BookPlayer/Import/Views/ImportTableViewCell.swift,f
+BookPlayer/Info.plist,f
+BookPlayer/Intents.intentdefinition,f
+BookPlayer/Library,d
+BookPlayer/Library/ItemList Screen,d
+BookPlayer/Library/ItemList Screen/ItemListTableDataSource.swift,f
+BookPlayer/Library/ItemList Screen/ItemListViewController.swift,f
+BookPlayer/Library/ItemList Screen/ItemListViewModel.swift,f
+BookPlayer/Library/ItemList Screen/Models,d
+BookPlayer/Library/ItemList Screen/Models/ImportableItem.swift,f
+BookPlayer/Library/ItemList Screen/Views,d
+BookPlayer/Library/ItemList Screen/Views/AddButton.swift,f
+BookPlayer/Library/ItemList Screen/Views/AddCellView.swift,f
+BookPlayer/Library/ItemList Screen/Views/Base.lproj,d
+BookPlayer/Library/ItemList Screen/Views/Base.lproj/AddCellView.xib,f
+BookPlayer/Library/ItemList Screen/Views/Base.lproj/LoadingView.xib,f
+BookPlayer/Library/ItemList Screen/Views/BookCellView.swift,f
+BookPlayer/Library/ItemList Screen/Views/BookCellView.xib,f
+BookPlayer/Library/ItemList Screen/Views/BulkControlsView.swift,f
+BookPlayer/Library/ItemList Screen/Views/BulkControlsView.xib,f
+BookPlayer/Library/ItemList Screen/Views/CheckboxSelectionView.swift,f
+BookPlayer/Library/ItemList Screen/Views/ItemProgress.swift,f
+BookPlayer/Library/ItemList Screen/Views/LoadingView.swift,f
+BookPlayer/Library/ItemSelection Screen,d
+BookPlayer/Library/ItemSelection Screen/ItemSelectionViewController.swift,f
+BookPlayer/Library/MiniPlayer,d
+BookPlayer/Library/MiniPlayer/MiniPlayerViewController.swift,f
+BookPlayer/Library/MiniPlayer/MiniPlayerViewModel.swift,f
+BookPlayer/Loading,d
+BookPlayer/Loading/LoadingViewController.swift,f
+BookPlayer/Loading/LoadingViewModel.swift,f
+BookPlayer/Player,d
+BookPlayer/Player/Base.lproj,d
+BookPlayer/Player/Base.lproj/Player.storyboard,f
+BookPlayer/Player/Bookmarks Screen,d
+BookPlayer/Player/Bookmarks Screen/BookmarkTableViewCell.swift,f
+BookPlayer/Player/Bookmarks Screen/BookmarksViewController.swift,f
+BookPlayer/Player/Bookmarks Screen/BookmarksViewModel.swift,f
+BookPlayer/Player/Chapters Screen,d
+BookPlayer/Player/Chapters Screen/ChaptersViewController.swift,f
+BookPlayer/Player/Chapters Screen/ChaptersViewModel.swift,f
+BookPlayer/Player/Player Screen,d
+BookPlayer/Player/Player Screen/PlayerViewController.swift,f
+BookPlayer/Player/Player Screen/PlayerViewModel.swift,f
+BookPlayer/Player/Player Screen/ProgressObject.swift,f
+BookPlayer/Player/Player Screen/Views,d
+BookPlayer/Player/Player Screen/Views/ArtworkControl.swift,f
+BookPlayer/Player/Player Screen/Views/ArtworkControl.xib,f
+BookPlayer/Player/Player Screen/Views/PlayPauseIconView.swift,f
+BookPlayer/Player/Player Screen/Views/PlayPauseIconView.xib,f
+BookPlayer/Player/Player Screen/Views/PlayerJumpIcon.swift,f
+BookPlayer/Player/Player Screen/Views/ProgressSlider.swift,f
+BookPlayer/Player/PlayerManager.swift,f
+BookPlayer/Player/SleepTimer.swift,f
+BookPlayer/Player/SpeedManager.swift,f
+BookPlayer/RootViewController.swift,f
+BookPlayer/Services,d
+BookPlayer/Services/ActionParserService.swift,f
+BookPlayer/Services/BookActivityItemProvider.swift,f
+BookPlayer/Services/CarPlayManager.swift,f
+BookPlayer/Services/NetworkService.swift,f
+BookPlayer/Services/Telemetry,d
+BookPlayer/Services/Telemetry/TelemetryProtocol.swift,f
+BookPlayer/Services/Telemetry/TelemetrySignal.swift,f
+BookPlayer/Services/UserActivityManager.swift,f
+BookPlayer/Services/VoiceOverService.swift,f
+BookPlayer/Settings,d
+BookPlayer/Settings/Base.lproj,d
+BookPlayer/Settings/Base.lproj/Settings.storyboard,f
+BookPlayer/Settings/Cells,d
+BookPlayer/Settings/Cells/StaticCellView.swift,f
+BookPlayer/Settings/CreditsViewController.swift,f
+BookPlayer/Settings/Icons Screen,d
+BookPlayer/Settings/Icons Screen/Icon.swift,f
+BookPlayer/Settings/Icons Screen/Icons.json,f
+BookPlayer/Settings/Icons Screen/IconsViewController.swift,f
+BookPlayer/Settings/Icons Screen/Views,d
+BookPlayer/Settings/Icons Screen/Views/IconCellView.swift,f
+BookPlayer/Settings/Icons Screen/assets,d
+BookPlayer/Settings/Icons Screen/assets/iPad,d
+BookPlayer/Settings/Icons Screen/assets/iPad/ayu-light-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/ayu-light-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/dark-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/dark-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/default-icon-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/default-icon-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/forest-green-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/forest-green-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/fruit-based-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/fruit-based-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/neon-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/neon-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/retro-icon-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/retro-icon-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/retro-modern-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/retro-modern-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/songs-ipad@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPad/songs-ipad@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone,d
+BookPlayer/Settings/Icons Screen/assets/iPhone/ayu-light@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/ayu-light@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/dark@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/dark@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/default-icon@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/default-icon@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/forest-green@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/forest-green@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/fruit-based@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/fruit-based@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/neon@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/neon@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/retro-icon@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/retro-icon@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/retro-modern@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/retro-modern@3x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/songs@2x.png,f
+BookPlayer/Settings/Icons Screen/assets/iPhone/songs@3x.png,f
+BookPlayer/Settings/PlayerSettingsViewController.swift,f
+BookPlayer/Settings/Plus Screen,d
+BookPlayer/Settings/Plus Screen/PlusNavigationController.swift,f
+BookPlayer/Settings/Plus Screen/PlusViewController.swift,f
+BookPlayer/Settings/Plus Screen/Views,d
+BookPlayer/Settings/Plus Screen/Views/Base.lproj,d
+BookPlayer/Settings/Plus Screen/Views/Base.lproj/PlusBannerView.xib,f
+BookPlayer/Settings/Plus Screen/Views/ContributorCellView.swift,f
+BookPlayer/Settings/Plus Screen/Views/PlusBannerView.swift,f
+BookPlayer/Settings/SettingsViewController.swift,f
+BookPlayer/Settings/SettingsViewModel.swift,f
+BookPlayer/Settings/SkipDurationViewController.swift,f
+BookPlayer/Settings/Storage,d
+BookPlayer/Settings/Storage/StorageItem.swift,f
+BookPlayer/Settings/Storage/StorageTableViewCell.swift,f
+BookPlayer/Settings/Storage/StorageViewController.swift,f
+BookPlayer/Settings/Storage/StorageViewModel.swift,f
+BookPlayer/Settings/Themes Screen,d
+BookPlayer/Settings/Themes Screen/ThemeManager.swift,f
+BookPlayer/Settings/Themes Screen/Themes.json,f
+BookPlayer/Settings/Themes Screen/ThemesViewController.swift,f
+BookPlayer/Settings/Themes Screen/Views,d
+BookPlayer/Settings/Themes Screen/Views/ThemeCellView.swift,f
+BookPlayer/Utils,d
+BookPlayer/Utils/BaseViewController.swift,f
+BookPlayer/Utils/BookSortService+SortError+PlayListSortOrder.swift,f
+BookPlayer/Utils/Extensions,d
+BookPlayer/Utils/Extensions/AVPlayer+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/Combine+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/IndexPath+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/Notification+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/Sequence+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/UIImage+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/UIView+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/UIViewController+BookPlayer.swift,f
+BookPlayer/Utils/Extensions/UserDefaults+BookPlayer.swift,f
+BookPlayer/Utils/Storyboarded.swift,f
+BookPlayer/Utils/Views,d
+BookPlayer/Utils/Views/BPArtworkView.swift,f
+BookPlayer/Utils/Views/BPMarqueeLabel.swift,f
+BookPlayer/Utils/Views/LocalizableButton.swift,f
+BookPlayer/Utils/Views/LocalizableLabel.swift,f
+BookPlayer/Utils/Views/NibLoadableView.swift,f
+BookPlayer/Utils/Views/ThemedTableViewCell.swift,f
+BookPlayer/Utils/limitPanAngle.swift,f
+BookPlayer/Utils/rubberBandDistance.swift,f
+BookPlayer/ar.lproj,d
+BookPlayer/ar.lproj/Localizable.strings,f
+BookPlayer/ar.lproj/Localizable.stringsdict,f
+BookPlayer/cs.lproj,d
+BookPlayer/cs.lproj/Localizable.strings,f
+BookPlayer/cs.lproj/Localizable.stringsdict,f
+BookPlayer/da.lproj,d
+BookPlayer/da.lproj/Localizable.strings,f
+BookPlayer/da.lproj/Localizable.stringsdict,f
+BookPlayer/de.lproj,d
+BookPlayer/de.lproj/Localizable.strings,f
+BookPlayer/de.lproj/Localizable.stringsdict,f
+BookPlayer/en.lproj,d
+BookPlayer/en.lproj/Localizable.strings,f
+BookPlayer/en.lproj/Localizable.stringsdict,f
+BookPlayer/es.lproj,d
+BookPlayer/es.lproj/Localizable.strings,f
+BookPlayer/es.lproj/Localizable.stringsdict,f
+BookPlayer/fr.lproj,d
+BookPlayer/fr.lproj/Localizable.strings,f
+BookPlayer/fr.lproj/Localizable.stringsdict,f
+BookPlayer/hu.lproj,d
+BookPlayer/hu.lproj/Localizable.strings,f
+BookPlayer/hu.lproj/Localizable.stringsdict,f
+BookPlayer/it.lproj,d
+BookPlayer/it.lproj/Localizable.strings,f
+BookPlayer/it.lproj/Localizable.stringsdict,f
+BookPlayer/pl.lproj,d
+BookPlayer/pl.lproj/Localizable.strings,f
+BookPlayer/pl.lproj/Localizable.stringsdict,f
+BookPlayer/pt-BR.lproj,d
+BookPlayer/pt-BR.lproj/Localizable.strings,f
+BookPlayer/pt-BR.lproj/Localizable.stringsdict,f
+BookPlayer/ro.lproj,d
+BookPlayer/ro.lproj/Localizable.strings,f
+BookPlayer/ro.lproj/Localizable.stringsdict,f
+BookPlayer/ru.lproj,d
+BookPlayer/ru.lproj/Localizable.strings,f
+BookPlayer/ru.lproj/Localizable.stringsdict,f
+BookPlayer/sk-SK.lproj,d
+BookPlayer/sk-SK.lproj/Localizable.strings,f
+BookPlayer/sk-SK.lproj/Localizable.stringsdict,f
+BookPlayer/sv.lproj,d
+BookPlayer/sv.lproj/Localizable.strings,f
+BookPlayer/sv.lproj/Localizable.stringsdict,f
+BookPlayer/tr.lproj,d
+BookPlayer/tr.lproj/Localizable.strings,f
+BookPlayer/tr.lproj/Localizable.stringsdict,f
+BookPlayer/uk.lproj,d
+BookPlayer/uk.lproj/Localizable.strings,f
+BookPlayer/uk.lproj/Localizable.stringsdict,f
+BookPlayer/zh-Hans.lproj,d
+BookPlayer/zh-Hans.lproj/Localizable.strings,f
+BookPlayer/zh-Hans.lproj/Localizable.stringsdict,f
+BookPlayerIntents,d
+BookPlayerIntents/Info.plist,f
+BookPlayerIntents/IntentHandler.swift,f
+BookPlayerIntents/PlayAndSleepActionHandler.swift,f
+BookPlayerIntents/PlayMediaIntentHandler.swift,f
+BookPlayerIntents/SleepTimerHandler.swift,f
+BookPlayerKit,d
+BookPlayerKit/BookPlayerKit.h,f
+BookPlayerKit/Info.plist,f
+BookPlayerTests,d
+BookPlayerTests/Coordinators,d
+BookPlayerTests/Coordinators/ItemListCoordinatorTests.swift,f
+BookPlayerTests/Coordinators/LoadingCoordinatorTests.swift,f
+BookPlayerTests/Coordinators/MainCoordinatorTests.swift,f
+BookPlayerTests/Coordinators/PlayerCoordinatorTests.swift,f
+BookPlayerTests/Coordinators/SettingsCoordinatorTests.swift,f
+BookPlayerTests/DataManagerTests.swift,f
+BookPlayerTests/FolderTests.swift,f
+BookPlayerTests/ImportOperationTests.swift,f
+BookPlayerTests/Info.plist,f
+BookPlayerTests/ItemListViewModelTests.swift,f
+BookPlayerTests/LibraryTests.swift,f
+BookPlayerTests/MiniPlayerViewModelTests.swift,f
+BookPlayerTests/Mocks,d
+BookPlayerTests/Mocks/PlayerManagerMock.swift,f
+BookPlayerTests/Services,d
+BookPlayerTests/Services/BookSortServiceTest.swift,f
+BookPlayerTests/Services/LibraryServiceTests.swift,f
+BookPlayerTests/Services/VoiceOverServiceTest.swift,f
+BookPlayerTests/StorageViewModelTests.swift,f
+BookPlayerTests/Support,d
+BookPlayerTests/Support/DataTestUtils.swift,f
+BookPlayerTests/Support/StubFactory.swift,f
+BookPlayerWatch Extension,d
+BookPlayerWatch Extension/Assets.xcassets,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/CircularSmall-Ring-32x32.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/CircularSmall-Ring-36x36-1.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/CircularSmall-Ring-36x36.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/CircularSmall-Ring-38mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/ExtraLarge-Simple-38mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/ExtraLarge-Simple-40mm-42mm-1.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/ExtraLarge-Simple-40mm-42mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/ExtraLarge-Simple-44mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/ExtraLarge-Simple-38mm-1.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/ExtraLarge-Simple-38mm-2.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/ExtraLarge-Simple-38mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/ExtraLarge-Simple-38mm-1.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/ExtraLarge-Simple-38mm-2.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/ExtraLarge-Simple-38mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/CircularSmall-Ring-38mm-1.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/CircularSmall-Ring-38mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/CircularSmall-Ring-40mm-42mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/ModularSmall-Simple-38mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/ModularSmall-Simple-40mm-42mm-1.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/ModularSmall-Simple-40mm-42mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/ModularSmall-Simple-44mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset,d
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Contents.json,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/UtilitarianSmall-Square-38mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/UtilitarianSmall-Square-40mm-42mm-1.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/UtilitarianSmall-Square-40mm-42mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/UtilitarianSmall-Square-44mm.png,f
+BookPlayerWatch Extension/Assets.xcassets/Contents.json,f
+BookPlayerWatch Extension/BookPlayerWatch Extension.entitlements,f
+BookPlayerWatch Extension/Controllers,d
+BookPlayerWatch Extension/Controllers/ComplicationController.swift,f
+BookPlayerWatch Extension/Controllers/LibraryInterfaceController.swift,f
+BookPlayerWatch Extension/Controllers/NotificationController.swift,f
+BookPlayerWatch Extension/Controllers/NowPlayingController.swift,f
+BookPlayerWatch Extension/DataManager+WatchApp.swift,f
+BookPlayerWatch Extension/ExtensionDelegate.swift,f
+BookPlayerWatch Extension/Info.plist,f
+BookPlayerWatch Extension/ItemRow.swift,f
+BookPlayerWatch Extension/Notification+BookPlayerWatchApp.swift,f
+BookPlayerWatch Extension/PushNotificationPayload.apns,f
+BookPlayerWatch,d
+BookPlayerWatch/Assets.xcassets,d
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset,d
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-1024x1024.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-108x108@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-24x24@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-27.5x27.5@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-29x29@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-29x29@3x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-40x40@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-44x44@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-50x50@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-86x86@2x.png,f
+BookPlayerWatch/Assets.xcassets/AppIcon.appiconset/Icon-AppleWatch-98x98@2x.png,f
+BookPlayerWatch/Assets.xcassets/Contents.json,f
+BookPlayerWatch/Assets.xcassets/back-button.imageset,d
+BookPlayerWatch/Assets.xcassets/back-button.imageset/Contents.json,f
+BookPlayerWatch/Assets.xcassets/back-button.imageset/back-button41x41.png,f
+BookPlayerWatch/Assets.xcassets/back-button.imageset/back-button41x41@2x.png,f
+BookPlayerWatch/Assets.xcassets/back-button.imageset/back-button41x41@3x.png,f
+BookPlayerWatch/Assets.xcassets/detail-icon.imageset,d
+BookPlayerWatch/Assets.xcassets/detail-icon.imageset/Contents.json,f
+BookPlayerWatch/Assets.xcassets/detail-icon.imageset/detail-icon24x24.png,f
+BookPlayerWatch/Assets.xcassets/detail-icon.imageset/detail-icon24x24@2x.png,f
+BookPlayerWatch/Assets.xcassets/detail-icon.imageset/detail-icon24x24@3x.png,f
+BookPlayerWatch/Assets.xcassets/forward-icon.imageset,d
+BookPlayerWatch/Assets.xcassets/forward-icon.imageset/Contents.json,f
+BookPlayerWatch/Assets.xcassets/forward-icon.imageset/playerIconForward.png,f
+BookPlayerWatch/Assets.xcassets/forward-icon.imageset/playerIconForward@2x.png,f
+BookPlayerWatch/Assets.xcassets/forward-icon.imageset/playerIconForward@3x.png,f
+BookPlayerWatch/Assets.xcassets/rewind-icon.imageset,d
+BookPlayerWatch/Assets.xcassets/rewind-icon.imageset/Contents.json,f
+BookPlayerWatch/Assets.xcassets/rewind-icon.imageset/playerIconRewind.png,f
+BookPlayerWatch/Assets.xcassets/rewind-icon.imageset/playerIconRewind@2x.png,f
+BookPlayerWatch/Assets.xcassets/rewind-icon.imageset/playerIconRewind@3x.png,f
+BookPlayerWatch/Base.lproj,d
+BookPlayerWatch/Base.lproj/Interface.storyboard,f
+BookPlayerWatch/Base.lproj/Localizable.strings,f
+BookPlayerWatch/BookPlayerWatch.entitlements,f
+BookPlayerWatch/Info.plist,f
+BookPlayerWatch/ar.lproj,d
+BookPlayerWatch/ar.lproj/Localizable.strings,f
+BookPlayerWatch/cs.lproj,d
+BookPlayerWatch/cs.lproj/Localizable.strings,f
+BookPlayerWatch/da.lproj,d
+BookPlayerWatch/da.lproj/Localizable.strings,f
+BookPlayerWatch/de.lproj,d
+BookPlayerWatch/de.lproj/Localizable.strings,f
+BookPlayerWatch/en.lproj,d
+BookPlayerWatch/en.lproj/Localizable.strings,f
+BookPlayerWatch/es.lproj,d
+BookPlayerWatch/es.lproj/Localizable.strings,f
+BookPlayerWatch/fr.lproj,d
+BookPlayerWatch/fr.lproj/Localizable.strings,f
+BookPlayerWatch/hu.lproj,d
+BookPlayerWatch/hu.lproj/Localizable.strings,f
+BookPlayerWatch/it.lproj,d
+BookPlayerWatch/it.lproj/Localizable.strings,f
+BookPlayerWatch/pl.lproj,d
+BookPlayerWatch/pl.lproj/Localizable.strings,f
+BookPlayerWatch/pt-BR.lproj,d
+BookPlayerWatch/pt-BR.lproj/Localizable.strings,f
+BookPlayerWatch/ro.lproj,d
+BookPlayerWatch/ro.lproj/Localizable.strings,f
+BookPlayerWatch/ru.lproj,d
+BookPlayerWatch/ru.lproj/Localizable.strings,f
+BookPlayerWatch/sk-SK.lproj,d
+BookPlayerWatch/sk-SK.lproj/Localizable.strings,f
+BookPlayerWatch/sv.lproj,d
+BookPlayerWatch/sv.lproj/Localizable.strings,f
+BookPlayerWatch/tr.lproj,d
+BookPlayerWatch/tr.lproj/Localizable.strings,f
+BookPlayerWatch/uk.lproj,d
+BookPlayerWatch/uk.lproj/Localizable.strings,f
+BookPlayerWatch/zh-Hans.lproj,d
+BookPlayerWatch/zh-Hans.lproj/Localizable.strings,f
+BookPlayerWatchKit,d
+BookPlayerWatchKit/BookPlayerWatchKit.h,f
+BookPlayerWatchKit/Info.plist,f
+BookPlayerWidgetUI,d
+BookPlayerWidgetUI/Assets.xcassets,d
+BookPlayerWidgetUI/Assets.xcassets/AccentColor.colorset,d
+BookPlayerWidgetUI/Assets.xcassets/AccentColor.colorset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/AppIcon.appiconset,d
+BookPlayerWidgetUI/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Ayu Light.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Ayu Light.imageset/Ayu Light.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Ayu Light.imageset/Ayu Light@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Ayu Light.imageset/Ayu Light@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Ayu Light.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Dark.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Dark.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Dark.imageset/Dark.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Dark.imageset/Dark@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Dark.imageset/Dark@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Default.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Default.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Default.imageset/WidgetAppIconDark.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Default.imageset/WidgetAppIconDark@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Default.imageset/WidgetAppIconDark@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Forest Green.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Forest Green.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Forest Green.imageset/Forest Green.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Forest Green.imageset/Forest Green@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Forest Green.imageset/Forest Green@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Neon.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Neon.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Neon.imageset/Neon.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Neon.imageset/Neon@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Neon.imageset/Neon@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro Modern.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro Modern.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro Modern.imageset/Retro Modern.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro Modern.imageset/Retro Modern@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro Modern.imageset/Retro Modern@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro.imageset/Retro.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro.imageset/Retro@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Retro.imageset/Retro@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Songs.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/Icons/Songs.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Songs.imageset/Songs.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Songs.imageset/Songs@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/Icons/Songs.imageset/Songs@3x.png,f
+BookPlayerWidgetUI/Assets.xcassets/WidgetBackground.colorset,d
+BookPlayerWidgetUI/Assets.xcassets/WidgetBackground.colorset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/defaultArtwork.imageset,d
+BookPlayerWidgetUI/Assets.xcassets/defaultArtwork.imageset/Contents.json,f
+BookPlayerWidgetUI/Assets.xcassets/defaultArtwork.imageset/defaultArtwork.png,f
+BookPlayerWidgetUI/Assets.xcassets/defaultArtwork.imageset/defaultArtwork@2x.png,f
+BookPlayerWidgetUI/Assets.xcassets/defaultArtwork.imageset/defaultArtwork@3x.png,f
+BookPlayerWidgetUI/BookPlayerWidgetUI.swift,f
+BookPlayerWidgetUI/Info.plist,f
+BookPlayerWidgetUI/LastPlayedWidgetView.swift,f
+BookPlayerWidgetUI/RecentBooksWidgetView.swift,f
+BookPlayerWidgetUI/TimeListened,d
+BookPlayerWidgetUI/TimeListened/BarView.swift,f
+BookPlayerWidgetUI/TimeListened/TimeListenedMediumView.swift,f
+BookPlayerWidgetUI/TimeListened/TimeListenedSmallView.swift,f
+BookPlayerWidgetUI/TimeListened/TimeListenedWidgetView.swift,f
+BookPlayerWidgetUI/WidgetUtils.swift,f
+BookPlayerWidgetUIExtension.entitlements,f
+BuildConfiguration,d
+BuildConfiguration/Debug.template.xcconfig,f
+BuildConfiguration/Release.xcconfig,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+Crashlytics.framework,d
+Crashlytics.framework/Crashlytics,f
+Crashlytics.framework/Headers,d
+Crashlytics.framework/Headers/ANSCompatibility.h,f
+Crashlytics.framework/Headers/Answers.h,f
+Crashlytics.framework/Headers/CLSAttributes.h,f
+Crashlytics.framework/Headers/CLSLogging.h,f
+Crashlytics.framework/Headers/CLSReport.h,f
+Crashlytics.framework/Headers/CLSStackFrame.h,f
+Crashlytics.framework/Headers/Crashlytics.h,f
+Crashlytics.framework/Info.plist,f
+Crashlytics.framework/Modules,d
+Crashlytics.framework/Modules/module.modulemap,f
+Crashlytics.framework/run,f
+Crashlytics.framework/submit,f
+Crashlytics.framework/uploadDSYM,f
+LICENSE,f
+PRIVACY_POLICY.md,f
+README.md,f
+Shared,d
+Shared/Artwork,d
+Shared/Artwork/AVAudioAssetImageDataProvider.swift,f
+Shared/Artwork/ArtworkService.swift,f
+Shared/BookPlayerError.swift,f
+Shared/CommandParser.swift,f
+Shared/Configuration.swift,f
+Shared/Constants.swift,f
+Shared/CoreData,d
+Shared/CoreData/Backed-Models,d
+Shared/CoreData/Backed-Models/Book+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/Book+CoreDataProperties.swift,f
+Shared/CoreData/Backed-Models/Bookmark+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/Bookmark+CoreDataProperties.swift,f
+Shared/CoreData/Backed-Models/BookmarkType.swift,f
+Shared/CoreData/Backed-Models/Chapter+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/Chapter+CoreDataProperties.swift,f
+Shared/CoreData/Backed-Models/Folder+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/Folder+CoreDataProperties.swift,f
+Shared/CoreData/Backed-Models/FolderType.swift,f
+Shared/CoreData/Backed-Models/Library+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/Library+CoreDataProperties.swift,f
+Shared/CoreData/Backed-Models/LibraryItem+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/LibraryItem+CoreDataProperties.swift,f
+Shared/CoreData/Backed-Models/PlaybackRecord+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/PlaybackRecord+CoreDataProperties.swift,f
+Shared/CoreData/Backed-Models/Theme+CoreDataClass.swift,f
+Shared/CoreData/Backed-Models/Theme+CoreDataProperties.swift,f
+Shared/CoreData/BookPlayer.xcdatamodeld,d
+Shared/CoreData/BookPlayer.xcdatamodeld/.xccurrentversion,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 2.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 2.xcdatamodel/contents,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 3.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 3.xcdatamodel/contents,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 4.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 4.xcdatamodel/contents,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 5.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 5.xcdatamodel/contents,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 6.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 6.xcdatamodel/contents,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 7.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 7.xcdatamodel/contents,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 8.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player 8.xcdatamodel/contents,f
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player.xcdatamodel,d
+Shared/CoreData/BookPlayer.xcdatamodeld/Audiobook Player.xcdatamodel/contents,f
+Shared/CoreData/CoreDataStack.swift,f
+Shared/CoreData/DataManager.swift,f
+Shared/CoreData/DeleteMode.swift,f
+Shared/CoreData/Lightweight-Models,d
+Shared/CoreData/Lightweight-Models/PlayableChapter.swift,f
+Shared/CoreData/Lightweight-Models/PlayableItem.swift,f
+Shared/CoreData/Lightweight-Models/PlaybackState.swift,f
+Shared/CoreData/Lightweight-Models/SimpleItemType.swift,f
+Shared/CoreData/Lightweight-Models/SimpleLibraryItem.swift,f
+Shared/CoreData/Lightweight-Models/SimpleTheme.swift,f
+Shared/CoreData/Migrations,d
+Shared/CoreData/Migrations/DBVersion.swift,f
+Shared/CoreData/Migrations/DataMigrationManager.swift,f
+Shared/CoreData/Migrations/FolderMigrationUtils.swift,f
+Shared/CoreData/Migrations/ManualOrderMigrationUtils.swift,f
+Shared/CoreData/Migrations/MappingModel_v1_to_v2.xcmappingmodel,d
+Shared/CoreData/Migrations/MappingModel_v1_to_v2.xcmappingmodel/xcmapping.xml,f
+Shared/CoreData/Migrations/MappingModel_v2_to_v3.xcmappingmodel,d
+Shared/CoreData/Migrations/MappingModel_v2_to_v3.xcmappingmodel/xcmapping.xml,f
+Shared/CoreData/Migrations/MappingModel_v3_to_v4.xcmappingmodel,d
+Shared/CoreData/Migrations/MappingModel_v3_to_v4.xcmappingmodel/xcmapping.xml,f
+Shared/CoreData/Migrations/MappingModel_v7_to_v8.xcmappingmodel,d
+Shared/CoreData/Migrations/MappingModel_v7_to_v8.xcmappingmodel/xcmapping.xml,f
+Shared/Extensions,d
+Shared/Extensions/Bundle+BookPlayer.swift,f
+Shared/Extensions/Notification+BookPlayerKit.swift,f
+Shared/Extensions/String+BookPlayer.swift,f
+Shared/Extensions/UIColor+BookPlayer.swift,f
+Shared/Extensions/UIColor+Sweetercolor.swift,f
+Shared/Extensions/URL+BookPlayer.swift,f
+Shared/Services,d
+Shared/Services/LibraryService.swift,f
+Shared/Services/PlaybackService.swift,f
+Shared/WatchConnectivityService.swift,f

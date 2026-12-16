@@ -1,0 +1,14 @@
+.gitignore,f
+.swiftpm,d
+.swiftpm/xcode,d
+.swiftpm/xcode/package.xcworkspace,d
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata,f
+LICENSE,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/Alley,d
+Sources/Alley/Alley.swift,f
+Sources/Alley/NetworkError-Localized.swift,f
+Sources/Alley/NetworkError-Retries.swift,f
+Sources/Alley/NetworkError.swift,f

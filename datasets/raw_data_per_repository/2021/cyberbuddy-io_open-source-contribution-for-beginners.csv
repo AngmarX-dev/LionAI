@@ -1,0 +1,238 @@
+.gitignore,f
+Android Development,d
+Android Development/News,d
+Android Development/News/.gitignore,f
+Android Development/News/.idea,d
+Android Development/News/.idea/.gitignore,f
+Android Development/News/.idea/compiler.xml,f
+Android Development/News/.idea/deploymentTargetDropDown.xml,f
+Android Development/News/.idea/git_toolbox_prj.xml,f
+Android Development/News/.idea/gradle.xml,f
+Android Development/News/.idea/misc.xml,f
+Android Development/News/.idea/vcs.xml,f
+Android Development/News/README.md,f
+Android Development/News/app,d
+Android Development/News/app/.gitignore,f
+Android Development/News/app/build.gradle,f
+Android Development/News/app/proguard-rules.pro,f
+Android Development/News/app/release,d
+Android Development/News/app/release/app-release.aab,f
+Android Development/News/app/src,d
+Android Development/News/app/src/androidTest,d
+Android Development/News/app/src/androidTest/java,d
+Android Development/News/app/src/androidTest/java/com,d
+Android Development/News/app/src/androidTest/java/com/sayam,d
+Android Development/News/app/src/androidTest/java/com/sayam/news,d
+Android Development/News/app/src/androidTest/java/com/sayam/news/ExampleInstrumentedTest.java,f
+Android Development/News/app/src/main,d
+Android Development/News/app/src/main/AndroidManifest.xml,f
+Android Development/News/app/src/main/java,d
+Android Development/News/app/src/main/java/com,d
+Android Development/News/app/src/main/java/com/sayam,d
+Android Development/News/app/src/main/java/com/sayam/news,d
+Android Development/News/app/src/main/java/com/sayam/news/Adapter,d
+Android Development/News/app/src/main/java/com/sayam/news/Adapter/CategoriesRVAdapter.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Adapter/NewsRVAdapter.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Interface,d
+Android Development/News/app/src/main/java/com/sayam/news/Interface/RetrofitApi.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Model,d
+Android Development/News/app/src/main/java/com/sayam/news/Model/Articles.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Model/CategoryRVModel.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Model/NewsModel.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Screens,d
+Android Development/News/app/src/main/java/com/sayam/news/Screens/MainActivity.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Screens/NewsDetailActivity.java,f
+Android Development/News/app/src/main/java/com/sayam/news/Screens/SplashScreen.java,f
+Android Development/News/app/src/main/res,d
+Android Development/News/app/src/main/res/drawable-v24,d
+Android Development/News/app/src/main/res/drawable-v24/ic_launcher_foreground.xml,f
+Android Development/News/app/src/main/res/drawable,d
+Android Development/News/app/src/main/res/drawable/ic_launcher_background.xml,f
+Android Development/News/app/src/main/res/layout,d
+Android Development/News/app/src/main/res/layout/activity_main.xml,f
+Android Development/News/app/src/main/res/layout/activity_news_detail.xml,f
+Android Development/News/app/src/main/res/layout/activity_splash_screen.xml,f
+Android Development/News/app/src/main/res/layout/categories.xml,f
+Android Development/News/app/src/main/res/layout/news.xml,f
+Android Development/News/app/src/main/res/mipmap-anydpi-v26,d
+Android Development/News/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,f
+Android Development/News/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,f
+Android Development/News/app/src/main/res/mipmap-hdpi,d
+Android Development/News/app/src/main/res/mipmap-hdpi/ic_launcher.png,f
+Android Development/News/app/src/main/res/mipmap-hdpi/ic_launcher_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-hdpi/ic_launcher_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-hdpi/ic_launcher_round.png,f
+Android Development/News/app/src/main/res/mipmap-hdpi/ic_launcher_round_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-hdpi/ic_launcher_round_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-mdpi,d
+Android Development/News/app/src/main/res/mipmap-mdpi/ic_launcher.png,f
+Android Development/News/app/src/main/res/mipmap-mdpi/ic_launcher_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-mdpi/ic_launcher_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-mdpi/ic_launcher_round.png,f
+Android Development/News/app/src/main/res/mipmap-mdpi/ic_launcher_round_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-mdpi/ic_launcher_round_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-xhdpi,d
+Android Development/News/app/src/main/res/mipmap-xhdpi/ic_launcher.png,f
+Android Development/News/app/src/main/res/mipmap-xhdpi/ic_launcher_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-xhdpi/ic_launcher_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,f
+Android Development/News/app/src/main/res/mipmap-xhdpi/ic_launcher_round_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-xhdpi/ic_launcher_round_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-xxhdpi,d
+Android Development/News/app/src/main/res/mipmap-xxhdpi/ic_launcher.png,f
+Android Development/News/app/src/main/res/mipmap-xxhdpi/ic_launcher_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-xxhdpi/ic_launcher_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,f
+Android Development/News/app/src/main/res/mipmap-xxhdpi/ic_launcher_round_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-xxhdpi/ic_launcher_round_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-xxxhdpi,d
+Android Development/News/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,f
+Android Development/News/app/src/main/res/mipmap-xxxhdpi/ic_launcher_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-xxxhdpi/ic_launcher_adaptive_fore.png,f
+Android Development/News/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,f
+Android Development/News/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round_adaptive_back.png,f
+Android Development/News/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round_adaptive_fore.png,f
+Android Development/News/app/src/main/res/values-night,d
+Android Development/News/app/src/main/res/values-night/themes.xml,f
+Android Development/News/app/src/main/res/values,d
+Android Development/News/app/src/main/res/values/colors.xml,f
+Android Development/News/app/src/main/res/values/strings.xml,f
+Android Development/News/app/src/main/res/values/themes.xml,f
+Android Development/News/app/src/test,d
+Android Development/News/app/src/test/java,d
+Android Development/News/app/src/test/java/com,d
+Android Development/News/app/src/test/java/com/sayam,d
+Android Development/News/app/src/test/java/com/sayam/news,d
+Android Development/News/app/src/test/java/com/sayam/news/ExampleUnitTest.java,f
+Android Development/News/build.gradle,f
+Android Development/News/gradle.properties,f
+Android Development/News/gradle,d
+Android Development/News/gradle/wrapper,d
+Android Development/News/gradle/wrapper/gradle-wrapper.jar,f
+Android Development/News/gradle/wrapper/gradle-wrapper.properties,f
+Android Development/News/gradlew,f
+Android Development/News/gradlew.bat,f
+Android Development/News/settings.gradle,f
+C Language,d
+C Language/agecalculator.c,f
+C Language/basicloginform.c,f
+C Language/digitalclock.c,f
+C Language/randomnum.c,f
+C Language/rockpapersizer.c,f
+C++,d
+C++/Copyconstructor.cpp,f
+C++/Guess-My-Number-Game.cpp,f
+C++/Infinite_Timer.cpp,f
+C++/LCM_of_two_numbers.cpp,f
+C++/addition_operator_overloading.cpp,f
+C++/amstrong.cpp,f
+C++/area.cpp,f
+C++/array.cpp,f
+C++/bubble sort.cpp,f
+C++/check_pow_of_2.cpp,f
+C++/diagonal_sum.cpp,f
+C++/hello.cpp,f
+C++/implementing_stack_using_array.c,f
+C++/inputarray_sumprime.cpp,f
+C++/insertAtIndex_class.cpp,f
+C++/linear_search.cpp,f
+C++/multilevel_inheritance.cpp,f
+C++/reverse_array_dy.cpp,f
+C++/sumofprimenumber_inarray.cpp,f
+C++/theory,d
+C++/theory/10_getline_ignore.cpp,f
+C++/theory/11_if_else.cpp,f
+C++/theory/12_loops.cpp,f
+C++/theory/13_break_continue.cpp,f
+C++/theory/14_pointers.cpp,f
+C++/theory/15_structure.cpp,f
+C++/theory/16_arrays.cpp,f
+C++/theory/16_selection_sort.cpp,f
+C++/theory/17_strings.cpp,f
+C++/theory/18_fun_overloading.cpp,f
+C++/theory/18_functions.cpp,f
+C++/theory/18_recursions.cpp,f
+C++/theory/1_first.cpp,f
+C++/theory/2_variables.cpp,f
+C++/theory/3_variable_scope.cpp,f
+C++/theory/4_input_sum.cpp,f
+C++/theory/5_operators.cpp,f
+C++/theory/6_datatypes.cpp,f
+C++/theory/7_build_in_datatypes.cpp,f
+C++/theory/8_typecasting.cpp,f
+C++/theory/9_constants.cpp,f
+C++/virtual_Rules.cpp,f
+CSS only,d
+CSS only/loading screen,d
+CSS only/loading screen/index.html,f
+CSS only/loading screen/style.css,f
+GOLANG,d
+GOLANG/a1.go,f
+GOLANG/g1.go,f
+GOLANG/j1.go,f
+GOLANG/j3.go,f
+GOLANG/j4.go,f
+GOLANG/k1.go,f
+GOLANG/k2.go,f
+GOLANG/k3.go,f
+GOLANG/k4.go,f
+GOLANG/l1.go,f
+GOLANG/l2.go,f
+GOLANG/l3.go,f
+GOLANG/l4.go,f
+GOLANG/l5.go,f
+GOLANG/l6.go,f
+HTML,d
+HTML/Forms.html,f
+HTML/Html.html,f
+Javascript,d
+Javascript/change_btn_color.html,f
+Javascript/clock project.html,f
+Javascript/form.html,f
+Javascript/hollow_pattern.html,f
+Javascript/prime_numbers.html,f
+Javascript/shapes.html,f
+LICENSE,f
+Powershell Scripts,d
+Powershell Scripts/star-pattern.ps1,f
+Python,d
+Python/OOPs(basic) (1).py,f
+Python/barplotraceusingfuncfn.py,f
+Python/clock.py,f
+Python/contact.py,f
+Python/dictionarymethods.py,f
+Python/food system.py,f
+Python/generatorforfibonacci.py,f
+Python/generatorobjexample.py,f
+Python/generatorobjfn.py,f
+Python/listmethods.py,f
+Python/passwordgenerator.py,f
+Python/symbol.py,f
+Python/tuplemethods2.py,f
+Python/usingfuncanimationfnanimation.py,f
+Python/usingpausefnanimation.py,f
+README.md,f
+bootstrap,d
+bootstrap/study-snake-main,d
+bootstrap/study-snake-main/css,d
+bootstrap/study-snake-main/css/bootstrap.min.css,f
+bootstrap/study-snake-main/css/style.css,f
+bootstrap/study-snake-main/fonts,d
+bootstrap/study-snake-main/fonts/glyphicons-halflings-regular.eot,f
+bootstrap/study-snake-main/fonts/glyphicons-halflings-regular.svg,f
+bootstrap/study-snake-main/fonts/glyphicons-halflings-regular.ttf,f
+bootstrap/study-snake-main/fonts/glyphicons-halflings-regular.woff,f
+bootstrap/study-snake-main/fonts/glyphicons-halflings-regular.woff2,f
+bootstrap/study-snake-main/images,d
+bootstrap/study-snake-main/images/img1.png,f
+bootstrap/study-snake-main/images/img2.png,f
+bootstrap/study-snake-main/images/img3.png,f
+bootstrap/study-snake-main/images/img4.png,f
+bootstrap/study-snake-main/images/img5.png,f
+bootstrap/study-snake-main/images/img6.png,f
+bootstrap/study-snake-main/images/img7.png,f
+bootstrap/study-snake-main/index.html,f
+bootstrap/study-snake-main/js,d
+bootstrap/study-snake-main/js/bootstrap.min.js,f
+bootstrap/study-snake-main/js/jquery-2.2.4.min.js,f
+bootstrap/study-snake-main/js/script-slider.js,f

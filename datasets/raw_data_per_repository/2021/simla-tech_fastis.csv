@@ -1,0 +1,74 @@
+.gitignore,f
+Cartfile,f
+Cartfile.resolved,f
+Derived,d
+Derived/Sources,d
+Derived/Sources/Assets+Fastis.swift,f
+Derived/Sources/Bundle+Fastis.swift,f
+Documentation,d
+Documentation/top_screen.jpg,f
+Example,d
+Example/FastisExample.xcodeproj,d
+Example/FastisExample.xcodeproj/project.pbxproj,f
+Example/FastisExample.xcodeproj/project.xcworkspace,d
+Example/FastisExample.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Example/FastisExample.xcodeproj/project.xcworkspace/xcshareddata,d
+Example/FastisExample.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Example/Podfile,f
+Example/Podfile.lock,f
+Example/Source,d
+Example/Source/AppDelegate.swift,f
+Example/Source/Assets.xcassets,d
+Example/Source/Assets.xcassets/AppIcon.appiconset,d
+Example/Source/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-1024@1x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-20@1x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-20@2x 2.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-20@2x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-20@3x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-29@1x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-29@2x 2.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-29@2x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-29@3x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-40@1x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-40@2x 2.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-40@2x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-40@3x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-60@2x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-60@3x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-76@1x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-76@2x.png,f
+Example/Source/Assets.xcassets/AppIcon.appiconset/icon-ios-83.5@2x.png,f
+Example/Source/Assets.xcassets/Contents.json,f
+Example/Source/Base.lproj,d
+Example/Source/Base.lproj/LaunchScreen.storyboard,f
+Example/Source/Info.plist,f
+Example/Source/ViewController.swift,f
+Fastis.podspec,f
+LICENSE,f
+Package.swift,f
+Project.swift,f
+README.md,f
+Resources,d
+Resources/Media.xcassets,d
+Resources/Media.xcassets/Contents.json,f
+Resources/Media.xcassets/icon_clear.imageset,d
+Resources/Media.xcassets/icon_clear.imageset/Contents.json,f
+Resources/Media.xcassets/icon_clear.imageset/clear_circle_outlined.pdf,f
+Sources,d
+Sources/Extensions,d
+Sources/Extensions/Date + Utilits.swift,f
+Sources/Extensions/String + CapitalizeFirstLetter.swift,f
+Sources/Extensions/UIImage + BundleInit.swift,f
+Sources/Models,d
+Sources/Models/Config.swift,f
+Sources/Models/Shortcut.swift,f
+Sources/Models/Value.swift,f
+Sources/Views,d
+Sources/Views/Controller.swift,f
+Sources/Views/CurrentValueView.swift,f
+Sources/Views/DayCell.swift,f
+Sources/Views/MonthHeader.swift,f
+Sources/Views/ShortcutContainerView.swift,f
+Sources/Views/ShortcutItemView.swift,f
+Sources/Views/WeekView.swift,f

@@ -1,0 +1,161 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/ISSUE_TEMPLATE/something-else.md,f
+.github/stale.yml,f
+.gitignore,f
+.prettierrc,f
+COPYING,f
+Makefile,f
+README.md,f
+eslint.config.js,f
+img,d
+img/highlight_stacked_bg.svg,f
+img/highlight_stacked_bg_2.svg,f
+img/highlight_stacked_bg_3.svg,f
+img/kofi.png,f
+img/paypal.png,f
+img/stripe.png,f
+img/zorin-os.svg,f
+media,d
+media/design,d
+media/design/AI,d
+media/design/AI/D2P_logo.ai,f
+media/design/AI/GitHub-Gnome_logos.ai,f
+media/design/AI/running_indicators,d
+media/design/AI/running_indicators/ciliora-dashes.png,f
+media/design/AI/running_indicators/ciliora.png,f
+media/design/AI/running_indicators/dash-panel2.png,f
+media/design/AI/running_indicators/dashes.png,f
+media/design/AI/running_indicators/dots-solid.png,f
+media/design/AI/running_indicators/metro.png,f
+media/design/AI/running_indicators/runnig indicators.ai,f
+media/design/AI/running_indicators/squares-segments.png,f
+media/design/gif,d
+media/design/gif/Intellihide.gif,f
+media/design/gif/customizable.gif,f
+media/design/gif/previews.gif,f
+media/design/png,d
+media/design/png/ciliora-dashes.png,f
+media/design/png/ciliora.png,f
+media/design/png/copyleft-16.png,f
+media/design/png/dash-to-panel-logo-dark.png,f
+media/design/png/dash-to-panel-logo-light.png,f
+media/design/png/dashes.png,f
+media/design/png/done.png,f
+media/design/png/dots-solid.png,f
+media/design/png/dtp-main-p2.png,f
+media/design/png/indicators-num.png.png,f
+media/design/png/metro.png,f
+media/design/png/planned.png,f
+media/design/png/squares-segments.png,f
+media/design/svg,d
+media/design/svg/D2P_logo.svg,f
+media/design/svg/GitHub_logo.svg,f
+media/design/svg/Gnome_logo.svg,f
+media/design/svg/dash-to-panel-logo-dark.svg,f
+media/design/svg/dash-to-panel-logo-light.svg,f
+media/sources,d
+media/sources/Backgrounds,d
+media/sources/Backgrounds/ArtisticBackground.jpg,f
+media/sources/Backgrounds/Kodama.png,f
+media/sources/Backgrounds/Moutain_intellihide.png,f
+media/sources/Backgrounds/PLantsWhiteBG.jpg,f
+media/sources/Backgrounds/SpiritedAway.jpg,f
+media/sources/Backgrounds/Star Wars Force Awakens Minimalist Wallpaper   Awesome Wallpapers and.jpg,f
+media/sources/Backgrounds/Star Wars Force Awakens crop.jpg,f
+media/sources/Backgrounds/Thumbs.db,f
+media/sources/Backgrounds/Wolf.jpg,f
+media/sources/Backgrounds/abstract-astro-astronomy-956999.jpg,f
+media/sources/Backgrounds/cropped fortnite-1920x1080-wallpaper-brite-gunner.png,f
+media/sources/Backgrounds/fortnite-1920x1080-wallpaper-brite-gunner.jpg,f
+media/sources/Backgrounds/mountain_vector.png,f
+media/sources/D2P_import settings,d
+media/sources/D2P_import settings/Artist_design,f
+media/sources/D2P_import settings/Fortnite_Brite gunner,f
+media/sources/D2P_import settings/Galaxy_bizouneur,f
+media/sources/D2P_import settings/Ghibli_student,f
+media/sources/D2P_import settings/Mountain_intellihide,f
+media/sources/D2P_import settings/Plants_Solitaire,f
+media/sources/D2P_import settings/Star Wars_gamer,f
+media/sources/D2P_import settings/Wolf_programmer,f
+media/sources/Sources.odt,f
+media/sources/Theme tweaks,d
+media/sources/Theme tweaks/Artist_design.png,f
+media/sources/Theme tweaks/Charles_wolf.png,f
+media/sources/Theme tweaks/Fortnite_gamer.png,f
+media/sources/Theme tweaks/Galaxy_bizouneur.png,f
+media/sources/Theme tweaks/Ghibli_student.png,f
+media/sources/Theme tweaks/PLants_solitaire.png,f
+media/sources/Theme tweaks/Star Wars_gamer.png,f
+metadata.json,f
+package.json,f
+po,d
+po/cs.po,f
+po/de.po,f
+po/es.po,f
+po/fa.po,f
+po/fr.po,f
+po/gl.po,f
+po/hu.po,f
+po/it.po,f
+po/ja.po,f
+po/ka.po,f
+po/kk.po,f
+po/ko.po,f
+po/nl.po,f
+po/pl.po,f
+po/pt_BR.po,f
+po/ru.po,f
+po/sk.po,f
+po/sv.po,f
+po/tr.po,f
+po/uk.po,f
+po/zh_CN.po,f
+po/zh_TW.po,f
+schemas,d
+schemas/org.gnome.shell.extensions.dash-to-panel.gschema.xml,f
+src,d
+src/appIcons.js,f
+src/desktopIconsIntegration.js,f
+src/extension.js,f
+src/intellihide.js,f
+src/notificationsMonitor.js,f
+src/overview.js,f
+src/panel.js,f
+src/panelManager.js,f
+src/panelPositions.js,f
+src/panelSettings.js,f
+src/panelStyle.js,f
+src/prefs.js,f
+src/proximity.js,f
+src/stylesheet.css,f
+src/taskbar.js,f
+src/transparency.js,f
+src/utils.js,f
+src/windowPreview.js,f
+ui,d
+ui/BoxAnimateAppIconHoverOptions.ui,f
+ui/BoxDotOptions.ui,f
+ui/BoxDynamicOpacityOptions.ui,f
+ui/BoxGroupAppsOptions.ui,f
+ui/BoxHighlightAppIconHoverOptions.ui,f
+ui/BoxIntellihideOptions.ui,f
+ui/BoxIsolateMonitorsOptions.ui,f
+ui/BoxIsolateWorkspacesOptions.ui,f
+ui/BoxMiddleClickOptions.ui,f
+ui/BoxOverlayShortcut.ui,f
+ui/BoxScrollIconOptions.ui,f
+ui/BoxScrollPanelOptions.ui,f
+ui/BoxSecondaryMenuOptions.ui,f
+ui/BoxShowApplicationsOptions.ui,f
+ui/BoxShowDesktopOptions.ui,f
+ui/BoxWindowPreviewOptions.ui,f
+ui/SettingsAbout.ui,f
+ui/SettingsAction.ui,f
+ui/SettingsBehavior.ui,f
+ui/SettingsFineTune.ui,f
+ui/SettingsPosition.ui,f
+ui/SettingsStyle.ui,f
+yarn.lock,f

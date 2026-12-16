@@ -1,0 +1,226 @@
+.github,d
+.github/FUNDING.yml,f
+.github/workflows,d
+.github/workflows/Documentation.yml,f
+.github/workflows/DocumentationUpload.yml,f
+.github/workflows/Security.yml,f
+.github/workflows/SemanticRelease.yml,f
+.github/workflows/SemanticTitle.yml,f
+.github/workflows/Tests.yml,f
+.gitignore,f
+Benchmarks,d
+Benchmarks/Package.swift,f
+Benchmarks/Sources,d
+Benchmarks/Sources/Benchmark,d
+Benchmarks/Sources/Benchmark/Benchmark.swift,f
+LICENSE,f
+NOTICE,f
+Package.swift,f
+README.md,f
+Scripts,d
+Scripts/Benchmark,f
+Scripts/TestAll,f
+Snippets,d
+Snippets/DecodingArrays.swift,f
+Snippets/DecodingObjects.swift,f
+Snippets/DecodingWithCodable.swift,f
+Snippets/EncodingArrays.swift,f
+Snippets/Parsing.swift,f
+Snippets/ParsingErrors.swift,f
+Snippets/QueriesAndModifications.swift,f
+Snippets/_Anchor,d
+Snippets/_Anchor/anchor.swift,f
+Sources,d
+Sources/JQ,d
+Sources/JQ/JSON.Array (ext).swift,f
+Sources/JQ/JSON.ArrayAccessor.swift,f
+Sources/JQ/JSON.Node (ext).swift,f
+Sources/JQ/JSON.NodeAccess.swift,f
+Sources/JQ/JSON.NodeAccessError.swift,f
+Sources/JQ/JSON.NodeAccessor.swift,f
+Sources/JQ/JSON.PathComponent.swift,f
+Sources/JQ/lexemes.swift,f
+Sources/JQ/warnings.swift,f
+Sources/JQTests,d
+Sources/JQTests/AccessArrayTests.swift,f
+Sources/JQTests/AccessObjectTests.swift,f
+Sources/JSON,d
+Sources/JSON/JSON (ext).swift,f
+Sources/JSON/docs.docc,d
+Sources/JSON/docs.docc/Decoding.md,f
+Sources/JSON/docs.docc/JSON.md,f
+Sources/JSON/exports.swift,f
+Sources/JSONAST,d
+Sources/JSONAST/JSON.Array.swift,f
+Sources/JSONAST/JSON.EscapeCode.swift,f
+Sources/JSONAST/JSON.IntegerOverflowError.swift,f
+Sources/JSONAST/JSON.Key.swift,f
+Sources/JSONAST/JSON.Literal.swift,f
+Sources/JSONAST/JSON.Node.swift,f
+Sources/JSONAST/JSON.Number.Base10.swift,f
+Sources/JSONAST/JSON.Number.Inline.swift,f
+Sources/JSONAST/JSON.Number.swift,f
+Sources/JSONAST/JSON.NumericOverflowError.swift,f
+Sources/JSONAST/JSON.Object.swift,f
+Sources/JSONAST/JSON.TypecastError.swift,f
+Sources/JSONAST/JSON.swift,f
+Sources/JSONAST/String (ext).swift,f
+Sources/JSONDecoding,d
+Sources/JSONDecoding/Conformances,d
+Sources/JSONDecoding/Conformances/Array (ext).swift,f
+Sources/JSONDecoding/Conformances/Bool (ext).swift,f
+Sources/JSONDecoding/Conformances/Character (ext).swift,f
+Sources/JSONDecoding/Conformances/Dictionary (ext).swift,f
+Sources/JSONDecoding/Conformances/Double (ext).swift,f
+Sources/JSONDecoding/Conformances/Float (ext).swift,f
+Sources/JSONDecoding/Conformances/Float16 (ext).swift,f
+Sources/JSONDecoding/Conformances/Float80 (ext).swift,f
+Sources/JSONDecoding/Conformances/Int (ext).swift,f
+Sources/JSONDecoding/Conformances/Int128 (ext).swift,f
+Sources/JSONDecoding/Conformances/Int16 (ext).swift,f
+Sources/JSONDecoding/Conformances/Int32 (ext).swift,f
+Sources/JSONDecoding/Conformances/Int64 (ext).swift,f
+Sources/JSONDecoding/Conformances/Int8 (ext).swift,f
+Sources/JSONDecoding/Conformances/Set (ext).swift,f
+Sources/JSONDecoding/Conformances/String (ext).swift,f
+Sources/JSONDecoding/Conformances/UInt (ext).swift,f
+Sources/JSONDecoding/Conformances/UInt128 (ext).swift,f
+Sources/JSONDecoding/Conformances/UInt16 (ext).swift,f
+Sources/JSONDecoding/Conformances/UInt32 (ext).swift,f
+Sources/JSONDecoding/Conformances/UInt64 (ext).swift,f
+Sources/JSONDecoding/Conformances/UInt8 (ext).swift,f
+Sources/JSONDecoding/Conformances/Unicode.Scalar (ext).swift,f
+Sources/JSONDecoding/Decoding,d
+Sources/JSONDecoding/Decoding/JSON.ArrayShape.swift,f
+Sources/JSONDecoding/Decoding/JSON.ArrayShapeCriteria.swift,f
+Sources/JSONDecoding/Decoding/JSON.ArrayShapeError.swift,f
+Sources/JSONDecoding/Decoding/JSON.DecodingError.swift,f
+Sources/JSONDecoding/Decoding/JSON.ObjectDecoder.swift,f
+Sources/JSONDecoding/Decoding/JSON.ObjectKeyError.swift,f
+Sources/JSONDecoding/Decoding/JSON.SingleKeyError.swift,f
+Sources/JSONDecoding/Decoding/JSON.ValueError.swift,f
+Sources/JSONDecoding/Fields,d
+Sources/JSONDecoding/Fields/JSON.FieldDecoder.swift,f
+Sources/JSONDecoding/Fields/JSON.OptionalDecoder.swift,f
+Sources/JSONDecoding/Fields/JSON.TraceableDecoder.swift,f
+Sources/JSONDecoding/JSON.Array (ext).swift,f
+Sources/JSONDecoding/JSON.Object (ext).swift,f
+Sources/JSONDecoding/JSONDecodable.swift,f
+Sources/JSONDecoding/JSONObjectDecodable.swift,f
+Sources/JSONDecoding/JSONStringDecodable.swift,f
+Sources/JSONDecoding/Never (ext).swift,f
+Sources/JSONDecoding/Optional (ext).swift,f
+Sources/JSONDecoding/exports.swift,f
+Sources/JSONEncoding,d
+Sources/JSONEncoding/Conformances,d
+Sources/JSONEncoding/Conformances/Array (ext).swift,f
+Sources/JSONEncoding/Conformances/ArraySlice (ext).swift,f
+Sources/JSONEncoding/Conformances/Bool (ext).swift,f
+Sources/JSONEncoding/Conformances/Character (ext).swift,f
+Sources/JSONEncoding/Conformances/Double (ext).swift,f
+Sources/JSONEncoding/Conformances/Float (ext).swift,f
+Sources/JSONEncoding/Conformances/Float16 (ext).swift,f
+Sources/JSONEncoding/Conformances/Float80 (ext).swift,f
+Sources/JSONEncoding/Conformances/Int (ext).swift,f
+Sources/JSONEncoding/Conformances/Int128 (ext).swift,f
+Sources/JSONEncoding/Conformances/Int16 (ext).swift,f
+Sources/JSONEncoding/Conformances/Int32 (ext).swift,f
+Sources/JSONEncoding/Conformances/Int64 (ext).swift,f
+Sources/JSONEncoding/Conformances/Int8 (ext).swift,f
+Sources/JSONEncoding/Conformances/LazyDropWhileSequence (ext).swift,f
+Sources/JSONEncoding/Conformances/LazyFilterSequence (ext).swift,f
+Sources/JSONEncoding/Conformances/LazyMapSequence (ext).swift,f
+Sources/JSONEncoding/Conformances/LazyPrefixWhileSequence (ext).swift,f
+Sources/JSONEncoding/Conformances/Sequence (ext).swift,f
+Sources/JSONEncoding/Conformances/StaticString (ext).swift,f
+Sources/JSONEncoding/Conformances/String (ext).swift,f
+Sources/JSONEncoding/Conformances/Substring (ext).swift,f
+Sources/JSONEncoding/Conformances/UInt (ext).swift,f
+Sources/JSONEncoding/Conformances/UInt128 (ext).swift,f
+Sources/JSONEncoding/Conformances/UInt16 (ext).swift,f
+Sources/JSONEncoding/Conformances/UInt32 (ext).swift,f
+Sources/JSONEncoding/Conformances/UInt64 (ext).swift,f
+Sources/JSONEncoding/Conformances/UInt8 (ext).swift,f
+Sources/JSONEncoding/Conformances/Unicode.Scalar (ext).swift,f
+Sources/JSONEncoding/Encoders,d
+Sources/JSONEncoding/Encoders/JSON.ArrayEncoder.Index.swift,f
+Sources/JSONEncoding/Encoders/JSON.ArrayEncoder.swift,f
+Sources/JSONEncoding/Encoders/JSON.InlineEncoder.swift,f
+Sources/JSONEncoding/Encoders/JSON.Literal (ext).swift,f
+Sources/JSONEncoding/Encoders/JSON.ObjectEncoder.swift,f
+Sources/JSONEncoding/JSON (ext).swift,f
+Sources/JSONEncoding/JSONEncodable.swift,f
+Sources/JSONEncoding/JSONObjectEncodable.swift,f
+Sources/JSONEncoding/JSONStringEncodable.swift,f
+Sources/JSONEncoding/Never (ext).swift,f
+Sources/JSONEncoding/Optional (ext).swift,f
+Sources/JSONEncoding/exports.swift,f
+Sources/JSONLegacy,d
+Sources/JSONLegacy/CodableCompatibility,d
+Sources/JSONLegacy/CodableCompatibility/JSON.KeyedDecoder.Super.swift,f
+Sources/JSONLegacy/CodableCompatibility/JSON.KeyedDecoder.swift,f
+Sources/JSONLegacy/CodableCompatibility/JSON.Node (ext).swift,f
+Sources/JSONLegacy/CodableCompatibility/JSON.SingleValueDecoder.swift,f
+Sources/JSONLegacy/CodableCompatibility/JSON.UnkeyedDecoder.Index.swift,f
+Sources/JSONLegacy/CodableCompatibility/JSON.UnkeyedDecoder.swift,f
+Sources/JSONLegacy/DecodingError (ext).swift,f
+Sources/JSONLegacy/exports.swift,f
+Sources/JSONParsing,d
+Sources/JSONParsing/JSON.Array (ext).swift,f
+Sources/JSONParsing/JSON.InvalidUnicodeScalarError.swift,f
+Sources/JSONParsing/JSON.Node (ext).swift,f
+Sources/JSONParsing/JSON.Object (ext).swift,f
+Sources/JSONParsing/Rules,d
+Sources/JSONParsing/Rules/JSON (ext).swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.Array.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.False.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.Inf.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.NaN.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.Nonfinite.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.Null.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.Object.Item.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.Object.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.True.swift,f
+Sources/JSONParsing/Rules/JSON.NodeRule.swift,f
+Sources/JSONParsing/Rules/JSON.Number.Exp10.swift,f
+Sources/JSONParsing/Rules/JSON.NumberRule.PlusOrMinus.swift,f
+Sources/JSONParsing/Rules/JSON.NumberRule.swift,f
+Sources/JSONParsing/Rules/JSON.RootRule.swift,f
+Sources/JSONParsing/Rules/JSON.StringRule.CodeUnit.swift,f
+Sources/JSONParsing/Rules/JSON.StringRule.EscapeSequence.swift,f
+Sources/JSONParsing/Rules/JSON.StringRule.EscapedCodeUnit.swift,f
+Sources/JSONParsing/Rules/JSON.StringRule.swift,f
+Sources/JSONParsing/Rules/JSON.WhitespaceRule.swift,f
+Sources/JSONParsing/exports.swift,f
+Sources/JSONTests,d
+Sources/JSONTests/IntegerOverflow.swift,f
+Sources/JSONTests/Parsing.swift,f
+Sources/JSONTests/ParsingNumerics.swift,f
+Sources/JavaScriptPersistence,d
+Sources/JavaScriptPersistence/Array (ext).swift,f
+Sources/JavaScriptPersistence/BinaryFloatingPoint (ext).swift,f
+Sources/JavaScriptPersistence/Bool (ext).swift,f
+Sources/JavaScriptPersistence/ConstructibleFromJSValue.swift,f
+Sources/JavaScriptPersistence/ConvertibleToJSValue.swift,f
+Sources/JavaScriptPersistence/Double (ext).swift,f
+Sources/JavaScriptPersistence/Float (ext).swift,f
+Sources/JavaScriptPersistence/Int (ext).swift,f
+Sources/JavaScriptPersistence/Int16 (ext).swift,f
+Sources/JavaScriptPersistence/Int32 (ext).swift,f
+Sources/JavaScriptPersistence/Int64 (ext).swift,f
+Sources/JavaScriptPersistence/Int8 (ext).swift,f
+Sources/JavaScriptPersistence/JSBigInt.swift,f
+Sources/JavaScriptPersistence/JSObject.swift,f
+Sources/JavaScriptPersistence/JSString.swift,f
+Sources/JavaScriptPersistence/JSSymbol.swift,f
+Sources/JavaScriptPersistence/JSValue.Storage.swift,f
+Sources/JavaScriptPersistence/JSValue.swift,f
+Sources/JavaScriptPersistence/Optional (ext).swift,f
+Sources/JavaScriptPersistence/String (ext).swift,f
+Sources/JavaScriptPersistence/UInt (ext).swift,f
+Sources/JavaScriptPersistence/UInt16 (ext).swift,f
+Sources/JavaScriptPersistence/UInt32 (ext).swift,f
+Sources/JavaScriptPersistence/UInt64 (ext).swift,f
+Sources/JavaScriptPersistence/UInt8 (ext).swift,f
+Sources/JavaScriptPersistence/docs.docc,d
+Sources/JavaScriptPersistence/docs.docc/JavaScriptPersistence.md,f

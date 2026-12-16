@@ -1,0 +1,110 @@
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/workflows,d
+.github/workflows/create_zip_release.yml,f
+.gitignore,f
+MuSkeMo manual,d
+MuSkeMo manual/MuSkeMo manual.bbl-SAVE-ERROR,f
+MuSkeMo manual/MuSkeMo manual.pdf,f
+MuSkeMo manual/MuSkeMo manual.tex,f
+MuSkeMo manual/MyLibrary.bib,f
+MuSkeMo manual/figures,d
+MuSkeMo manual/figures/HKA_momentarms_emu-eps-converted-to.pdf,f
+MuSkeMo manual/figures/HKA_momentarms_emu.eps,f
+MuSkeMo manual/figures/Multipanel figure cropped.png,f
+MuSkeMo manual/figures/MuscleSettingsComparison_v1.png,f
+MuSkeMo manual/figures/MuscleSettingsModifierPanel.png,f
+MuSkeMo manual/figures/MuscleShapeCurve.png,f
+MuSkeMo manual/figures/cheetah_hull.PNG,f
+MuSkeMo manual/figures/composite_body.PNG,f
+MuSkeMo manual/figures/cover_pic.png,f
+MuSkeMo manual/figures/emu_momentarms_individual-eps-converted-to.pdf,f
+MuSkeMo manual/figures/emu_momentarms_individual.eps,f
+MuSkeMo manual/figures/emu_momentarms_individual_v2-eps-converted-to.pdf,f
+MuSkeMo manual/figures/emu_momentarms_individual_v2.eps,f
+MuSkeMo manual/figures/install_instructions.png,f
+MuSkeMo manual/figures/moment_arm_hyperplane.pdf,f
+MuSkeMo manual/figures/panels_coll_props-eps-converted-to.pdf,f
+MuSkeMo manual/figures/panels_coll_props.PNG,f
+MuSkeMo manual/figures/panels_coll_props.eps,f
+MuSkeMo manual/figures/pose_sample_for_manual.png,f
+MuSkeMo manual/figures/screwtest_combined_fig.pdf,f
+MuSkeMo utilities,d
+MuSkeMo utilities/CompareVolMuscVizVolumes.py,f
+MuSkeMo utilities/ComputeClosestPointBetweenMeshes.py,f
+MuSkeMo utilities/ISB_shoulder_ACS.py,f
+MuSkeMo utilities/Joint ROM and pose sampling,d
+MuSkeMo utilities/Joint ROM and pose sampling/6DOFPoseSampleTest.py,f
+MuSkeMo utilities/Joint ROM and pose sampling/NeckJointRomExample.py,f
+MuSkeMo utilities/Joint ROM and pose sampling/PoseSampleExample.py,f
+MuSkeMo utilities/Model conversion,d
+MuSkeMo utilities/Model conversion/CreateOpenSimModelFunc.m,f
+MuSkeMo utilities/Model conversion/MuSkeMo_to_OpenSim.m,f
+MuSkeMo utilities/Moment arms analysis,d
+MuSkeMo utilities/Moment arms analysis/moment_arm_analysis.py,f
+MuSkeMo utilities/Moment arms analysis/moment_arm_analysis_plot.m,f
+MuSkeMo utilities/Moment arms analysis/moment_arm_hyperplane.py,f
+MuSkeMo utilities/MoveNeckJointsDistally.py,f
+MuSkeMo utilities/MuscleLineOfActionFitter.py,f
+MuSkeMo utilities/muscle_length_script.py,f
+MuSkeMo utilities/readme.md,f
+MuSkeMo utilities/update_MuSkeMo_properties_to_v063.py,f
+README.md,f
+__init__.py,f
+citation.cff,f
+scripts,d
+scripts/assign_muscle_wrap_func.py,f
+scripts/axis_angle.py,f
+scripts/body_panel.py,f
+scripts/compute_curve_length.py,f
+scripts/contact_panel.py,f
+scripts/create_2D_plot.py,f
+scripts/create_body_func.py,f
+scripts/create_contact_func.py,f
+scripts/create_frame_func.py,f
+scripts/create_joint_func.py,f
+scripts/create_landmark_func.py,f
+scripts/create_muscle_func.py,f
+scripts/create_muscle_material_func.py,f
+scripts/create_transparent_material_func.py,f
+scripts/create_wrapgeom_func.py,f
+scripts/euler_XYZ_body.py,f
+scripts/export_panel.py,f
+scripts/fit_cylinder_eberly.py,f
+scripts/frame_panel.py,f
+scripts/global_settings_panel.py,f
+scripts/icp_point_to_plane.py,f
+scripts/import_gaitsym_model.py,f
+scripts/import_mujoco_model.py,f
+scripts/import_opensim_model.py,f
+scripts/import_panel.py,f
+scripts/import_trajectory.py,f
+scripts/import_vtp.py,f
+scripts/inertial_properties_panel.py,f
+scripts/inertial_properties_presets.py,f
+scripts/inertialproperties_func.py,f
+scripts/joint_panel.py,f
+scripts/landmark_marker_panel.py,f
+scripts/live_length_viewer_node.py,f
+scripts/mesh_tools_panel.py,f
+scripts/muscle_geonodes_v6.blend,f
+scripts/muscle_geonodes_v7.1.blend,f
+scripts/muscle_panel.py,f
+scripts/muscle_wrapper_experimental_v1.blend,f
+scripts/muscle_wrapper_v8.blend,f
+scripts/muskemo_properties.py,f
+scripts/quaternions.py,f
+scripts/reflection_panel.py,f
+scripts/selected_objects_panel_row_func.py,f
+scripts/simple_muscle_viz_node.py,f
+scripts/two_object_intersection_func.py,f
+scripts/visualization_panel.py,f
+scripts/write_frames_func.py,f
+scripts/write_inprop_func.py,f
+scripts/write_joints_func.py,f
+scripts/write_muscles_func.py,f
+scripts/write_pos_and_pbody_func.py,f
+scripts/write_wrapping_func.py,f

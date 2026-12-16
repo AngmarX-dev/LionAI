@@ -1,0 +1,675 @@
+.gitignore,f
+Delphi,d
+Delphi/COPYING,f
+Delphi/TODO.txt,f
+Delphi/apache,d
+Delphi/apache/httpd24.pas,f
+Delphi/apache/xxmAhttpd.cfg,f
+Delphi/apache/xxmAhttpd.dof,f
+Delphi/apache/xxmAhttpd.dpr,f
+Delphi/apache/xxmAhttpd.dproj,f
+Delphi/apache/xxmAhttpd.res,f
+Delphi/apache/xxmAhttpdAU.cfg,f
+Delphi/apache/xxmAhttpdAU.dof,f
+Delphi/apache/xxmAhttpdAU.dpr,f
+Delphi/apache/xxmAhttpdAU.dproj,f
+Delphi/apache/xxmAhttpdAU.res,f
+Delphi/apache/xxmAhttpdAU_Icon.ico,f
+Delphi/apache/xxmAhttpdClientStream.pas,f
+Delphi/apache/xxmAhttpdContext.pas,f
+Delphi/apache/xxmAhttpdDev.cfg,f
+Delphi/apache/xxmAhttpdDev.dof,f
+Delphi/apache/xxmAhttpdDev.dpr,f
+Delphi/apache/xxmAhttpdDev.dproj,f
+Delphi/apache/xxmAhttpdDev.res,f
+Delphi/apache/xxmAhttpdDev_Icon.ico,f
+Delphi/apache/xxmAhttpdModule.pas,f
+Delphi/apache/xxmAhttpdPars.pas,f
+Delphi/apache/xxmAhttpd_Icon.ico,f
+Delphi/bin,d
+Delphi/bin/proto,d
+Delphi/bin/proto/Web.cfg,f
+Delphi/bin/proto/Web.dof,f
+Delphi/bin/proto/Web.dpr,f
+Delphi/bin/proto/xxm.pas,f
+Delphi/bin/proto/xxmi.pas,f
+Delphi/bin/proto/xxmp.pas,f
+Delphi/bin/public,d
+Delphi/bin/public/xxm.pas,f
+Delphi/bin/public/xxmFReg.pas,f
+Delphi/bin/public/xxmHeaders.pas,f
+Delphi/bin/public/xxmSession.pas,f
+Delphi/bin/public/xxmStream.pas,f
+Delphi/bin/public/xxmString.pas,f
+Delphi/bin/public/xxmWebSocket.pas,f
+Delphi/bin/xxmRun.ini,f
+Delphi/build_for_release.cmd,f
+Delphi/cgi,d
+Delphi/cgi/xxmCGI.cfg,f
+Delphi/cgi/xxmCGI.dof,f
+Delphi/cgi/xxmCGI.dpr,f
+Delphi/cgi/xxmCGIHeader.pas,f
+Delphi/cgi/xxmCGIThread.pas,f
+Delphi/cgi/xxmCGI_protocol.txt,f
+Delphi/cgi/xxmHost.cfg,f
+Delphi/cgi/xxmHost.dof,f
+Delphi/cgi/xxmHost.dpr,f
+Delphi/cgi/xxmHost.res,f
+Delphi/cgi/xxmHostAU.cfg,f
+Delphi/cgi/xxmHostAU.dof,f
+Delphi/cgi/xxmHostAU.dpr,f
+Delphi/cgi/xxmHostAU.res,f
+Delphi/cgi/xxmHostDev.cfg,f
+Delphi/cgi/xxmHostDev.dof,f
+Delphi/cgi/xxmHostDev.dpr,f
+Delphi/cgi/xxmHostDev.res,f
+Delphi/cgi/xxmHostMain.pas,f
+Delphi/cgi/xxmHostRun.pas,f
+Delphi/cgi/xxmHostSvc.cfg,f
+Delphi/cgi/xxmHostSvc.dof,f
+Delphi/cgi/xxmHostSvc.dpr,f
+Delphi/cgi/xxmHostSvc.res,f
+Delphi/cgi/xxmHostSvcAU.cfg,f
+Delphi/cgi/xxmHostSvcAU.dof,f
+Delphi/cgi/xxmHostSvcAU.dpr,f
+Delphi/cgi/xxmHostSvcAU.res,f
+Delphi/cgi/xxmHostSvcMain.dfm,f
+Delphi/cgi/xxmHostSvcMain.pas,f
+Delphi/changelog.txt,f
+Delphi/common,d
+Delphi/common/MSXML2_TLB.pas,f
+Delphi/common/berror.html,f
+Delphi/common/bfail.html,f
+Delphi/common/error.html,f
+Delphi/common/fnf.html,f
+Delphi/common/jsonDoc.pas,f
+Delphi/common/xxmAU.manifest,f
+Delphi/common/xxmAU_manifest.rc,f
+Delphi/common/xxmAutoBuild.pas,f
+Delphi/common/xxmAutoUpdate.pas,f
+Delphi/common/xxmCommonUtils.pas,f
+Delphi/common/xxmContext.pas,f
+Delphi/common/xxmConvertXML.pas,f
+Delphi/common/xxmData.rc,f
+Delphi/common/xxmData.res,f
+Delphi/common/xxmDataDev.rc,f
+Delphi/common/xxmDataDev.res,f
+Delphi/common/xxmPReg.pas,f
+Delphi/common/xxmPRegJson.pas,f
+Delphi/common/xxmPRegLocal.pas,f
+Delphi/common/xxmParUtils.pas,f
+Delphi/common/xxmParams.pas,f
+Delphi/common/xxmThreadPool.pas,f
+Delphi/conv,d
+Delphi/conv/LineMap,d
+Delphi/conv/LineMap/LineMap.cfg,f
+Delphi/conv/LineMap/LineMap.dof,f
+Delphi/conv/LineMap/LineMap.dpr,f
+Delphi/conv/LineMap/LineMap.res,f
+Delphi/conv/LineMap/LineMap1.dfm,f
+Delphi/conv/LineMap/LineMap1.pas,f
+Delphi/conv/proto_apache,d
+Delphi/conv/proto_apache/Web.cfg,f
+Delphi/conv/proto_apache/Web.dof,f
+Delphi/conv/proto_apache/Web.dpr,f
+Delphi/conv/proto_apache/Web.res,f
+Delphi/conv/proto_hsys1,d
+Delphi/conv/proto_hsys1/Web.cfg,f
+Delphi/conv/proto_hsys1/Web.dof,f
+Delphi/conv/proto_hsys1/Web.dpr,f
+Delphi/conv/proto_hsys1/Web.res,f
+Delphi/conv/proto_hsys2,d
+Delphi/conv/proto_hsys2/Web.cfg,f
+Delphi/conv/proto_hsys2/Web.dof,f
+Delphi/conv/proto_hsys2/Web.dpr,f
+Delphi/conv/proto_hsys2/Web.res,f
+Delphi/conv/proto_http,d
+Delphi/conv/proto_http/Web.cfg,f
+Delphi/conv/proto_http/Web.dof,f
+Delphi/conv/proto_http/Web.dpr,f
+Delphi/conv/proto_http/Web.res,f
+Delphi/conv/proto_http_localOnly,d
+Delphi/conv/proto_http_localOnly/Web.cfg,f
+Delphi/conv/proto_http_localOnly/Web.dof,f
+Delphi/conv/proto_http_localOnly/Web.dpr,f
+Delphi/conv/proto_http_localOnly/Web.res,f
+Delphi/conv/proto_http_localOnly/xxmLocalOnly.pas,f
+Delphi/conv/proto_isapi,d
+Delphi/conv/proto_isapi/Web.cfg,f
+Delphi/conv/proto_isapi/Web.dof,f
+Delphi/conv/proto_isapi/Web.dpr,f
+Delphi/conv/proto_isapi/Web.res,f
+Delphi/conv/proto_local,d
+Delphi/conv/proto_local/Web.cfg,f
+Delphi/conv/proto_local/Web.dof,f
+Delphi/conv/proto_local/Web.dpr,f
+Delphi/conv/proto_local/Web.res,f
+Delphi/conv/xxmConv.cfg,f
+Delphi/conv/xxmConv.dof,f
+Delphi/conv/xxmConv.dpr,f
+Delphi/conv/xxmConv.dproj,f
+Delphi/conv/xxmConv.res,f
+Delphi/conv/xxmConv_Icon.ico,f
+Delphi/conv/xxmConvert1.pas,f
+Delphi/conv/xxmConvert2.pas,f
+Delphi/conv/xxmEditProject.dfm,f
+Delphi/conv/xxmEditProject.pas,f
+Delphi/conv/xxmPRegJson.pas,f
+Delphi/conv/xxmPRegLocal.pas,f
+Delphi/conv/xxmPageParse.pas,f
+Delphi/conv/xxmProject.cfg,f
+Delphi/conv/xxmProject.dof,f
+Delphi/conv/xxmProject.dpr,f
+Delphi/conv/xxmProject.dproj,f
+Delphi/conv/xxmProject.res,f
+Delphi/conv/xxmProject_Icon.ico,f
+Delphi/conv/xxmProtoParse.pas,f
+Delphi/conv/xxmUtilities.pas,f
+Delphi/conv/xxmWebProject.pas,f
+Delphi/demo2,d
+Delphi/demo2/01 Hello World,d
+Delphi/demo2/01 Hello World/Chunk.xxmi,f
+Delphi/demo2/01 Hello World/Default.xxm,f
+Delphi/demo2/01 Hello World/Hello1.xxm,f
+Delphi/demo2/01 Hello World/Web.xxmp,f
+Delphi/demo2/01 Hello World/readme.html,f
+Delphi/demo2/01 Hello World/xxmp.pas,f
+Delphi/demo2/02 Session,d
+Delphi/demo2/02 Session/Default.xxm,f
+Delphi/demo2/02 Session/Login.xxm,f
+Delphi/demo2/02 Session/Logout.xxm,f
+Delphi/demo2/02 Session/Web.xxmp,f
+Delphi/demo2/02 Session/readme.html,f
+Delphi/demo2/02 Session/xxmSession.pas,f
+Delphi/demo2/02 Session/xxmp.pas,f
+Delphi/demo2/03 Data ADO,d
+Delphi/demo2/03 Data ADO/ADODB_TLB.pas,f
+Delphi/demo2/03 Data ADO/Default.xxm,f
+Delphi/demo2/03 Data ADO/Delete.xxm,f
+Delphi/demo2/03 Data ADO/Edit.xxm,f
+Delphi/demo2/03 Data ADO/Web.xxmp,f
+Delphi/demo2/03 Data ADO/demo.mdb,f
+Delphi/demo2/03 Data ADO/demo.udl,f
+Delphi/demo2/03 Data ADO/queries.sql,f
+Delphi/demo2/03 Data ADO/readme.html,f
+Delphi/demo2/03 Data ADO/xxmData.pas,f
+Delphi/demo2/03 Data ADO/xxmSession.pas,f
+Delphi/demo2/03 Data ADO/xxmp.pas,f
+Delphi/demo2/03 Data MongoDB,d
+Delphi/demo2/03 Data MongoDB/Default.xxm,f
+Delphi/demo2/03 Data MongoDB/Delete.xxm,f
+Delphi/demo2/03 Data MongoDB/Edit.xxm,f
+Delphi/demo2/03 Data MongoDB/Web.xxmp,f
+Delphi/demo2/03 Data MongoDB/bsonDoc.pas,f
+Delphi/demo2/03 Data MongoDB/mongoWire.pas,f
+Delphi/demo2/03 Data MongoDB/readme.html,f
+Delphi/demo2/03 Data MongoDB/xxmSession.pas,f
+Delphi/demo2/03 Data MongoDB/xxmp.pas,f
+Delphi/demo2/03 Data SQLite,d
+Delphi/demo2/03 Data SQLite/Default.xxm,f
+Delphi/demo2/03 Data SQLite/Delete.xxm,f
+Delphi/demo2/03 Data SQLite/Edit.xxm,f
+Delphi/demo2/03 Data SQLite/SQLite.pas,f
+Delphi/demo2/03 Data SQLite/SQLiteData.pas,f
+Delphi/demo2/03 Data SQLite/Web.xxmp,f
+Delphi/demo2/03 Data SQLite/demo.db,f
+Delphi/demo2/03 Data SQLite/readme.html,f
+Delphi/demo2/03 Data SQLite/xxmSession.pas,f
+Delphi/demo2/03 Data SQLite/xxmp.pas,f
+Delphi/demo2/04 Upload,d
+Delphi/demo2/04 Upload/Default.xxm,f
+Delphi/demo2/04 Upload/Web.xxmp,f
+Delphi/demo2/04 Upload/aAdd.xxm,f
+Delphi/demo2/04 Upload/demo4.css,f
+Delphi/demo2/04 Upload/fAdd.xxm,f
+Delphi/demo2/04 Upload/files,d
+Delphi/demo2/04 Upload/files/Default.xxm,f
+Delphi/demo2/04 Upload/iFoot.xxmi,f
+Delphi/demo2/04 Upload/iHead.xxmi,f
+Delphi/demo2/04 Upload/readme.html,f
+Delphi/demo2/04 Upload/xxmp.pas,f
+Delphi/demo2/05 Image,d
+Delphi/demo2/05 Image/Default.xxm,f
+Delphi/demo2/05 Image/Web.xxmp,f
+Delphi/demo2/05 Image/readme.html,f
+Delphi/demo2/05 Image/xxmp.pas,f
+Delphi/demo2/06 URL routing,d
+Delphi/demo2/06 URL routing/Default.xxm,f
+Delphi/demo2/06 URL routing/FRegRouting.pas,f
+Delphi/demo2/06 URL routing/Search.xxm,f
+Delphi/demo2/06 URL routing/Web.xxmp,f
+Delphi/demo2/06 URL routing/files,d
+Delphi/demo2/06 URL routing/files/test.html,f
+Delphi/demo2/06 URL routing/proto,d
+Delphi/demo2/06 URL routing/proto/Web.cfg,f
+Delphi/demo2/06 URL routing/proto/Web.dof,f
+Delphi/demo2/06 URL routing/proto/Web.dpr,f
+Delphi/demo2/06 URL routing/proto/xxm.pas,f
+Delphi/demo2/06 URL routing/proto/xxmi.pas,f
+Delphi/demo2/06 URL routing/proto/xxmp.pas,f
+Delphi/demo2/06 URL routing/readme.html,f
+Delphi/demo2/07 Resources,d
+Delphi/demo2/07 Resources/Default.xxm,f
+Delphi/demo2/07 Resources/Web.xxmp,f
+Delphi/demo2/07 Resources/prebuild,d
+Delphi/demo2/07 Resources/prebuild/prepres.cfg,f
+Delphi/demo2/07 Resources/prebuild/prepres.dof,f
+Delphi/demo2/07 Resources/prebuild/prepres.dpr,f
+Delphi/demo2/07 Resources/readme.html,f
+Delphi/demo2/07 Resources/res,d
+Delphi/demo2/07 Resources/res/test.css,f
+Delphi/demo2/07 Resources/res/test.png,f
+Delphi/demo2/07 Resources/xxmp.pas,f
+Delphi/demo2/08 Cross Project Includes,d
+Delphi/demo2/08 Cross Project Includes/Default.xxm,f
+Delphi/demo2/08 Cross Project Includes/Web.xxmp,f
+Delphi/demo2/08 Cross Project Includes/readme.html,f
+Delphi/demo2/08 Cross Project Includes/sub1,d
+Delphi/demo2/08 Cross Project Includes/sub1/A.xxmi,f
+Delphi/demo2/08 Cross Project Includes/sub1/Default.xxm,f
+Delphi/demo2/08 Cross Project Includes/sub1/Web.xxmp,f
+Delphi/demo2/08 Cross Project Includes/sub2,d
+Delphi/demo2/08 Cross Project Includes/sub2/A.xxmi,f
+Delphi/demo2/08 Cross Project Includes/sub2/Default.xxm,f
+Delphi/demo2/08 Cross Project Includes/sub2/Web.xxmp,f
+Delphi/demo2/08 Cross Project Includes/xxmp.pas,f
+Delphi/demo2/09 Upload Progress,d
+Delphi/demo2/09 Upload Progress/Default.xxm,f
+Delphi/demo2/09 Upload Progress/Progress.xxm,f
+Delphi/demo2/09 Upload Progress/Web.xxmp,f
+Delphi/demo2/09 Upload Progress/aAdd.xxm,f
+Delphi/demo2/09 Upload Progress/demo9.css,f
+Delphi/demo2/09 Upload Progress/fAdd.xxm,f
+Delphi/demo2/09 Upload Progress/files,d
+Delphi/demo2/09 Upload Progress/files/Default.xxm,f
+Delphi/demo2/09 Upload Progress/iFoot.xxmi,f
+Delphi/demo2/09 Upload Progress/iHead.xxmi,f
+Delphi/demo2/09 Upload Progress/readme.html,f
+Delphi/demo2/09 Upload Progress/xxmSession.pas,f
+Delphi/demo2/09 Upload Progress/xxmp.pas,f
+Delphi/demo2/10 Override Parser Values,d
+Delphi/demo2/10 Override Parser Values/Default.xxm,f
+Delphi/demo2/10 Override Parser Values/Web.xxmp,f
+Delphi/demo2/10 Override Parser Values/proto,d
+Delphi/demo2/10 Override Parser Values/proto/xxm.pas,f
+Delphi/demo2/10 Override Parser Values/proto/xxmi.pas,f
+Delphi/demo2/10 Override Parser Values/readme.html,f
+Delphi/demo2/11 Basic Authentication,d
+Delphi/demo2/11 Basic Authentication/Default.xxm,f
+Delphi/demo2/11 Basic Authentication/Secret.xxm,f
+Delphi/demo2/11 Basic Authentication/Web.xxmp,f
+Delphi/demo2/11 Basic Authentication/readme.html,f
+Delphi/demo2/11 Basic Authentication/xxmp.pas,f
+Delphi/demo2/12 Long Polling,d
+Delphi/demo2/12 Long Polling/Default.xxm,f
+Delphi/demo2/12 Long Polling/Drop.xxmi,f
+Delphi/demo2/12 Long Polling/ES.xxm,f
+Delphi/demo2/12 Long Polling/ES1.xxm,f
+Delphi/demo2/12 Long Polling/ES2.xxmi,f
+Delphi/demo2/12 Long Polling/ES3.xxmi,f
+Delphi/demo2/12 Long Polling/Next.xxmi,f
+Delphi/demo2/12 Long Polling/Web.xxmp,f
+Delphi/demo2/12 Long Polling/readme.html,f
+Delphi/demo2/12 Long Polling/xxmp.pas,f
+Delphi/demo2/13 WebSockets,d
+Delphi/demo2/13 WebSockets/Default.xxm,f
+Delphi/demo2/13 WebSockets/Web.xxmp,f
+Delphi/demo2/13 WebSockets/readme.html,f
+Delphi/demo2/13 WebSockets/ws1.pas,f
+Delphi/demo2/13 WebSockets/xxmp.pas,f
+Delphi/demo2/listprojects,d
+Delphi/demo2/listprojects/Default.xxm,f
+Delphi/demo2/listprojects/Web.xxmp,f
+Delphi/demo2/listprojects/jsonDoc.pas,f
+Delphi/demo2/listprojects/readme.html,f
+Delphi/demo2/listprojects/xxmp.pas,f
+Delphi/demo2/readme.html,f
+Delphi/demo2/svnwiki,d
+Delphi/demo2/svnwiki/BackLinks.xxm,f
+Delphi/demo2/svnwiki/Default.xxm,f
+Delphi/demo2/svnwiki/MSXML2_TLB.pas,f
+Delphi/demo2/svnwiki/Search.xxm,f
+Delphi/demo2/svnwiki/VBScript_RegExp_55_TLB.pas,f
+Delphi/demo2/svnwiki/Web.xxmp,f
+Delphi/demo2/svnwiki/WikiEngine_TLB.pas,f
+Delphi/demo2/svnwiki/iFoot.xxmi,f
+Delphi/demo2/svnwiki/iHead.xxmi,f
+Delphi/demo2/svnwiki/sisterwikis.xml,f
+Delphi/demo2/svnwiki/svnwiki.css,f
+Delphi/demo2/svnwiki/wikiObj.pas,f
+Delphi/demo2/svnwiki/wikiparse_pmwiki.xml,f
+Delphi/demo2/svnwiki/xxmp.pas,f
+Delphi/docs,d
+Delphi/docs/bitcoin.png,f
+Delphi/docs/download.html,f
+Delphi/docs/faq.html,f
+Delphi/docs/favicon.ico,f
+Delphi/docs/index.html,f
+Delphi/docs/install.html,f
+Delphi/docs/overview1.png,f
+Delphi/docs/overview1.svg,f
+Delphi/docs/ref.html,f
+Delphi/docs/sec.html,f
+Delphi/docs/tips.html,f
+Delphi/docs/tutorial01,d
+Delphi/docs/tutorial01/index.html,f
+Delphi/docs/tutorial01/snap00.png,f
+Delphi/docs/tutorial01/snap01.png,f
+Delphi/docs/tutorial01/snap02.png,f
+Delphi/docs/tutorial01/snap03.png,f
+Delphi/docs/tutorial01/snap04.png,f
+Delphi/docs/tutorial01/snap05.png,f
+Delphi/docs/tutorial01/snap06.png,f
+Delphi/docs/tutorial01/snap07.png,f
+Delphi/docs/tutorial01/snap08.png,f
+Delphi/docs/tutorial01/snap09.png,f
+Delphi/docs/tutorial01/snap10.png,f
+Delphi/docs/tutorial01/snap11.png,f
+Delphi/docs/tutorial01/snap12.png,f
+Delphi/docs/tutorial01/snap13.png,f
+Delphi/docs/tutorial01/snap14.png,f
+Delphi/docs/tutorial01/snap15.png,f
+Delphi/docs/tutorial01/snap16.png,f
+Delphi/docs/tutorial01/snap17.png,f
+Delphi/docs/tutorial01/snap18.png,f
+Delphi/docs/tutorial01/snap19.png,f
+Delphi/docs/tutorial01/snap20.png,f
+Delphi/docs/tutorial01/snap21.png,f
+Delphi/docs/tutorial01/snap22.png,f
+Delphi/docs/tutorial01/snap23.png,f
+Delphi/docs/tutorial01/snap24.png,f
+Delphi/docs/tutorial01/snaps.js,f
+Delphi/docs/why.html,f
+Delphi/docs/xxm.css,f
+Delphi/docs/xxm.png,f
+Delphi/docs/xxm_icon.png,f
+Delphi/gecko,d
+Delphi/gecko/readme_debugging.txt,f
+Delphi/gecko/setup,d
+Delphi/gecko/setup/make_xxmGeckoDev_xpi.cmd,f
+Delphi/gecko/setup/xxmGeckoDev on addons.mozilla.org.url,f
+Delphi/gecko/setup/xxmGeckoDev,d
+Delphi/gecko/setup/xxmGeckoDev/chrome.manifest,f
+Delphi/gecko/setup/xxmGeckoDev/components,d
+Delphi/gecko/setup/xxmGeckoDev/components/xxmGecko.js,f
+Delphi/gecko/setup/xxmGeckoDev/components/xxmGeckoW.js,f
+Delphi/gecko/setup/xxmGeckoDev/icon.png,f
+Delphi/gecko/setup/xxmGeckoDev/install.rdf,f
+Delphi/gecko/xxmGecko.cfg,f
+Delphi/gecko/xxmGecko.dof,f
+Delphi/gecko/xxmGecko.dpr,f
+Delphi/gecko/xxmGecko.res,f
+Delphi/gecko/xxmGeckoAU.cfg,f
+Delphi/gecko/xxmGeckoAU.dof,f
+Delphi/gecko/xxmGeckoAU.dpr,f
+Delphi/gecko/xxmGeckoAU.res,f
+Delphi/gecko/xxmGeckoChannel.pas,f
+Delphi/gecko/xxmGeckoDev.cfg,f
+Delphi/gecko/xxmGeckoDev.dof,f
+Delphi/gecko/xxmGeckoDev.dpr,f
+Delphi/gecko/xxmGeckoDev.res,f
+Delphi/gecko/xxmGeckoSettings.pas,f
+Delphi/guids.txt,f
+Delphi/hsys,d
+Delphi/hsys/httpapi1.pas,f
+Delphi/hsys/httpapi2.pas,f
+Delphi/hsys/xxmHSys1.cfg,f
+Delphi/hsys/xxmHSys1.dof,f
+Delphi/hsys/xxmHSys1.dpr,f
+Delphi/hsys/xxmHSys1.dproj,f
+Delphi/hsys/xxmHSys1.res,f
+Delphi/hsys/xxmHSys1AU.cfg,f
+Delphi/hsys/xxmHSys1AU.dof,f
+Delphi/hsys/xxmHSys1AU.dpr,f
+Delphi/hsys/xxmHSys1AU.dproj,f
+Delphi/hsys/xxmHSys1AU.res,f
+Delphi/hsys/xxmHSys1AU_Icon.ico,f
+Delphi/hsys/xxmHSys1Dev.cfg,f
+Delphi/hsys/xxmHSys1Dev.dof,f
+Delphi/hsys/xxmHSys1Dev.dpr,f
+Delphi/hsys/xxmHSys1Dev.res,f
+Delphi/hsys/xxmHSys1Dev_Icon.ico,f
+Delphi/hsys/xxmHSys1Run.pas,f
+Delphi/hsys/xxmHSys1Svc.cfg,f
+Delphi/hsys/xxmHSys1Svc.dof,f
+Delphi/hsys/xxmHSys1Svc.dpr,f
+Delphi/hsys/xxmHSys1Svc.dproj,f
+Delphi/hsys/xxmHSys1Svc.res,f
+Delphi/hsys/xxmHSys1SvcAU.cfg,f
+Delphi/hsys/xxmHSys1SvcAU.dof,f
+Delphi/hsys/xxmHSys1SvcAU.dpr,f
+Delphi/hsys/xxmHSys1SvcAU.dproj,f
+Delphi/hsys/xxmHSys1SvcAU.res,f
+Delphi/hsys/xxmHSys1SvcAU_Icon.ico,f
+Delphi/hsys/xxmHSys1Svc_Icon.ico,f
+Delphi/hsys/xxmHSys1_Icon.ico,f
+Delphi/hsys/xxmHSys2.cfg,f
+Delphi/hsys/xxmHSys2.dof,f
+Delphi/hsys/xxmHSys2.dpr,f
+Delphi/hsys/xxmHSys2.dproj,f
+Delphi/hsys/xxmHSys2.res,f
+Delphi/hsys/xxmHSys2AU.cfg,f
+Delphi/hsys/xxmHSys2AU.dof,f
+Delphi/hsys/xxmHSys2AU.dpr,f
+Delphi/hsys/xxmHSys2AU.dproj,f
+Delphi/hsys/xxmHSys2AU.res,f
+Delphi/hsys/xxmHSys2AU_Icon.ico,f
+Delphi/hsys/xxmHSys2Dev.cfg,f
+Delphi/hsys/xxmHSys2Dev.dof,f
+Delphi/hsys/xxmHSys2Dev.dpr,f
+Delphi/hsys/xxmHSys2Dev.dproj,f
+Delphi/hsys/xxmHSys2Dev.res,f
+Delphi/hsys/xxmHSys2Dev_Icon.ico,f
+Delphi/hsys/xxmHSys2Run.pas,f
+Delphi/hsys/xxmHSys2Svc.cfg,f
+Delphi/hsys/xxmHSys2Svc.dof,f
+Delphi/hsys/xxmHSys2Svc.dpr,f
+Delphi/hsys/xxmHSys2Svc.dproj,f
+Delphi/hsys/xxmHSys2Svc.res,f
+Delphi/hsys/xxmHSys2SvcAU.cfg,f
+Delphi/hsys/xxmHSys2SvcAU.dof,f
+Delphi/hsys/xxmHSys2SvcAU.dpr,f
+Delphi/hsys/xxmHSys2SvcAU.dproj,f
+Delphi/hsys/xxmHSys2SvcAU.res,f
+Delphi/hsys/xxmHSys2SvcAU_Icon.ico,f
+Delphi/hsys/xxmHSys2Svc_Icon.ico,f
+Delphi/hsys/xxmHSys2_Icon.ico,f
+Delphi/hsys/xxmHSysHeaders.pas,f
+Delphi/hsys/xxmHSysMain.pas,f
+Delphi/hsys/xxmHSysSvcMain.dfm,f
+Delphi/hsys/xxmHSysSvcMain.pas,f
+Delphi/hsys/xxmSSPI.pas,f
+Delphi/http,d
+Delphi/http/tools,d
+Delphi/http/tools/xxmHttpQuit.cfg,f
+Delphi/http/tools/xxmHttpQuit.dof,f
+Delphi/http/tools/xxmHttpQuit.dpr,f
+Delphi/http/tools/xxmHttpQuit.res,f
+Delphi/http/xxmAU_manifest.res,f
+Delphi/http/xxmHttp.cfg,f
+Delphi/http/xxmHttp.dof,f
+Delphi/http/xxmHttp.dpr,f
+Delphi/http/xxmHttp.dproj,f
+Delphi/http/xxmHttp.res,f
+Delphi/http/xxmHttpAU.cfg,f
+Delphi/http/xxmHttpAU.dof,f
+Delphi/http/xxmHttpAU.dpr,f
+Delphi/http/xxmHttpAU.dproj,f
+Delphi/http/xxmHttpAU.res,f
+Delphi/http/xxmHttpAU_Icon.ico,f
+Delphi/http/xxmHttpCtx.pas,f
+Delphi/http/xxmHttpDev.cfg,f
+Delphi/http/xxmHttpDev.dof,f
+Delphi/http/xxmHttpDev.dpr,f
+Delphi/http/xxmHttpDev.dproj,f
+Delphi/http/xxmHttpDev.res,f
+Delphi/http/xxmHttpDev_Icon.ico,f
+Delphi/http/xxmHttpRun.pas,f
+Delphi/http/xxmHttpSvc.cfg,f
+Delphi/http/xxmHttpSvc.dof,f
+Delphi/http/xxmHttpSvc.dpr,f
+Delphi/http/xxmHttpSvc.dproj,f
+Delphi/http/xxmHttpSvc.res,f
+Delphi/http/xxmHttpSvcAU.cfg,f
+Delphi/http/xxmHttpSvcAU.dof,f
+Delphi/http/xxmHttpSvcAU.dpr,f
+Delphi/http/xxmHttpSvcAU.dproj,f
+Delphi/http/xxmHttpSvcAU.res,f
+Delphi/http/xxmHttpSvcAU_Icon.ico,f
+Delphi/http/xxmHttpSvcMain.dfm,f
+Delphi/http/xxmHttpSvcMain.pas,f
+Delphi/http/xxmHttpSvc_Icon.ico,f
+Delphi/http/xxmHttp_Icon.ico,f
+Delphi/http/xxmKeptCon.pas,f
+Delphi/http/xxmReadHandler.pas,f
+Delphi/http/xxmSock.pas,f
+Delphi/http/xxmSpoolingCon.pas,f
+Delphi/img,d
+Delphi/img/xxl.ico,f
+Delphi/img/xxm.ico,f
+Delphi/img/xxm.png,f
+Delphi/img/xxm.psd,f
+Delphi/img/xxm_doc.ico,f
+Delphi/img/xxmi.ico,f
+Delphi/img/xxmp.ico,f
+Delphi/img/xxu.ico,f
+Delphi/isapi,d
+Delphi/isapi/IISProcess.reg,f
+Delphi/isapi/IISService.reg,f
+Delphi/isapi/isapi4.pas,f
+Delphi/isapi/xxmIsapiAU.cfg,f
+Delphi/isapi/xxmIsapiAU.dof,f
+Delphi/isapi/xxmIsapiAU.dpr,f
+Delphi/isapi/xxmIsapiAU.res,f
+Delphi/isapi/xxmIsapiDev.cfg,f
+Delphi/isapi/xxmIsapiDev.dof,f
+Delphi/isapi/xxmIsapiDev.dpr,f
+Delphi/isapi/xxmIsapiDev.res,f
+Delphi/isapi/xxmIsapiEx.cfg,f
+Delphi/isapi/xxmIsapiEx.dof,f
+Delphi/isapi/xxmIsapiEx.dpr,f
+Delphi/isapi/xxmIsapiEx.res,f
+Delphi/isapi/xxmIsapiMain.pas,f
+Delphi/isapi/xxmIsapiStream.pas,f
+Delphi/local,d
+Delphi/local/xxmAuth.dfm,f
+Delphi/local/xxmAuth.pas,f
+Delphi/local/xxmHandler.pas,f
+Delphi/local/xxmLoader.pas,f
+Delphi/local/xxmLocal.cfg,f
+Delphi/local/xxmLocal.dof,f
+Delphi/local/xxmLocal.dpr,f
+Delphi/local/xxmLocal.dproj,f
+Delphi/local/xxmLocal.res,f
+Delphi/local/xxmLocalAU.cfg,f
+Delphi/local/xxmLocalAU.dof,f
+Delphi/local/xxmLocalAU.dpr,f
+Delphi/local/xxmLocalAU.dproj,f
+Delphi/local/xxmLocalAU.res,f
+Delphi/local/xxmLocalAU_Icon.ico,f
+Delphi/local/xxmLocalDev.cfg,f
+Delphi/local/xxmLocalDev.dof,f
+Delphi/local/xxmLocalDev.dpr,f
+Delphi/local/xxmLocalDev.dproj,f
+Delphi/local/xxmLocalDev.res,f
+Delphi/local/xxmLocalDev_Icon.ico,f
+Delphi/local/xxmLocal_Icon.ico,f
+Delphi/local/xxmSettings.pas,f
+Delphi/local/xxmWinInet.pas,f
+Delphi/next_version.txt,f
+Delphi/proto,d
+Delphi/proto/WhatsThis.txt,f
+Delphi/proto/xxmProto.cfg,f
+Delphi/proto/xxmProto.dof,f
+Delphi/proto/xxmProto.dpr,f
+Delphi/proto/xxmProto.res,f
+Delphi/proto/xxmProtoFragment.pas,f
+Delphi/proto/xxmProtoInclude.pas,f
+Delphi/proto/xxmProtoPage.pas,f
+Delphi/proto/xxmProtoProject.pas,f
+Delphi/readme.html,f
+Delphi/run,d
+Delphi/run/xxmRun.cfg,f
+Delphi/run/xxmRun.dof,f
+Delphi/run/xxmRun.dpr,f
+Delphi/run/xxmRun.dproj,f
+Delphi/run/xxmRun.res,f
+Delphi/run/xxmRun_Icon.ico,f
+Delphi/scgi,d
+Delphi/scgi/xxmKeptCon.pas,f
+Delphi/scgi/xxmSCGI.cfg,f
+Delphi/scgi/xxmSCGI.dof,f
+Delphi/scgi/xxmSCGI.dpr,f
+Delphi/scgi/xxmSCGI.dproj,f
+Delphi/scgi/xxmSCGI.res,f
+Delphi/scgi/xxmSCGIAU.cfg,f
+Delphi/scgi/xxmSCGIAU.dof,f
+Delphi/scgi/xxmSCGIAU.dpr,f
+Delphi/scgi/xxmSCGIAU.dproj,f
+Delphi/scgi/xxmSCGIAU.res,f
+Delphi/scgi/xxmSCGIAU_Icon.ico,f
+Delphi/scgi/xxmSCGIDev.cfg,f
+Delphi/scgi/xxmSCGIDev.dof,f
+Delphi/scgi/xxmSCGIDev.dpr,f
+Delphi/scgi/xxmSCGIDev.dproj,f
+Delphi/scgi/xxmSCGIDev.res,f
+Delphi/scgi/xxmSCGIDev_Icon.ico,f
+Delphi/scgi/xxmSCGIMain.pas,f
+Delphi/scgi/xxmSCGISvc.cfg,f
+Delphi/scgi/xxmSCGISvc.dof,f
+Delphi/scgi/xxmSCGISvc.dpr,f
+Delphi/scgi/xxmSCGISvc.dproj,f
+Delphi/scgi/xxmSCGISvc.res,f
+Delphi/scgi/xxmSCGISvcAU.cfg,f
+Delphi/scgi/xxmSCGISvcAU.dof,f
+Delphi/scgi/xxmSCGISvcAU.dpr,f
+Delphi/scgi/xxmSCGISvcAU.dproj,f
+Delphi/scgi/xxmSCGISvcAU.res,f
+Delphi/scgi/xxmSCGISvcAU_Icon.ico,f
+Delphi/scgi/xxmSCGISvcMain.dfm,f
+Delphi/scgi/xxmSCGISvcMain.pas,f
+Delphi/scgi/xxmSCGISvc_Icon.ico,f
+Delphi/scgi/xxmSCGI_Icon.ico,f
+Delphi/scgi/xxmSpoolingCon.pas,f
+Delphi/synapse,d
+Delphi/synapse/synapse,d
+Delphi/synapse/synapse/README.txt,f
+Delphi/synapse/xxmReadHandler.pas,f
+Delphi/synapse/xxmSyna.cfg,f
+Delphi/synapse/xxmSyna.dof,f
+Delphi/synapse/xxmSyna.dpr,f
+Delphi/synapse/xxmSyna.dproj,f
+Delphi/synapse/xxmSyna.res,f
+Delphi/synapse/xxmSynaAU.cfg,f
+Delphi/synapse/xxmSynaAU.dof,f
+Delphi/synapse/xxmSynaAU.dpr,f
+Delphi/synapse/xxmSynaAU.dproj,f
+Delphi/synapse/xxmSynaAU.res,f
+Delphi/synapse/xxmSynaAU_Icon.ico,f
+Delphi/synapse/xxmSynaDev.cfg,f
+Delphi/synapse/xxmSynaDev.dof,f
+Delphi/synapse/xxmSynaDev.dpr,f
+Delphi/synapse/xxmSynaDev.dproj,f
+Delphi/synapse/xxmSynaDev.res,f
+Delphi/synapse/xxmSynaDev_Icon.ico,f
+Delphi/synapse/xxmSynaKept.pas,f
+Delphi/synapse/xxmSynaMain.pas,f
+Delphi/synapse/xxmSynaSpool.pas,f
+Delphi/synapse/xxmSynaSvc.cfg,f
+Delphi/synapse/xxmSynaSvc.dof,f
+Delphi/synapse/xxmSynaSvc.dpr,f
+Delphi/synapse/xxmSynaSvc.dproj,f
+Delphi/synapse/xxmSynaSvc.res,f
+Delphi/synapse/xxmSynaSvcAU.cfg,f
+Delphi/synapse/xxmSynaSvcAU.dof,f
+Delphi/synapse/xxmSynaSvcAU.dpr,f
+Delphi/synapse/xxmSynaSvcAU.dproj,f
+Delphi/synapse/xxmSynaSvcAU.res,f
+Delphi/synapse/xxmSynaSvcAU_Icon.ico,f
+Delphi/synapse/xxmSynaSvcMain.dfm,f
+Delphi/synapse/xxmSynaSvcMain.pas,f
+Delphi/synapse/xxmSynaSvc_Icon.ico,f
+Delphi/synapse/xxmSyna_Icon.ico,f
+Delphi/xxm.bpg,f
+Delphi/xxm.groupproj,f
+README.md,f

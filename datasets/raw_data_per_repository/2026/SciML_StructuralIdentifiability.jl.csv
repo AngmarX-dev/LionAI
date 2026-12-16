@@ -1,0 +1,626 @@
+.github,d
+.github/dependabot.yml,f
+.github/workflows,d
+.github/workflows/CI.yml,f
+.github/workflows/CI_extensions.yml,f
+.github/workflows/CompatHelper.yml,f
+.github/workflows/Documentation.yml,f
+.github/workflows/Downgrade.yml,f
+.github/workflows/FormatCheck.yml,f
+.github/workflows/PerformanceCheck.yml,f
+.github/workflows/SpellCheck.yml,f
+.github/workflows/TagBot.yml,f
+.gitignore,f
+.typos.toml,f
+LICENSE.md,f
+Project.toml,f
+README.md,f
+benchmarking,d
+benchmarking/CI-scripts,d
+benchmarking/CI-scripts/Project.toml,f
+benchmarking/CI-scripts/common.jl,f
+benchmarking/CI-scripts/run-on-master,d
+benchmarking/CI-scripts/run-on-master/Project.toml,f
+benchmarking/CI-scripts/run-on-master/run_benchmarks.jl,f
+benchmarking/CI-scripts/run-on-nightly,d
+benchmarking/CI-scripts/run-on-nightly/Project.toml,f
+benchmarking/CI-scripts/run-on-nightly/run_benchmarks.jl,f
+benchmarking/CI-scripts/run_benchmarks.jl,f
+benchmarking/CI-scripts/runtests.jl,f
+benchmarking/IdentifiabilityAssessmentComparison,d
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS,d
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/Akt-pathway.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/CD8-T-cell-differentiation.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/Chemical-reaction-network.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/Goodwin-oscillator.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/HIV.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/MAPK-model-(5-outputs).txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/MAPK-model-(5-outputs-bis).txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/MAPK-model-(6-outputs).txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/Modified-LV-for-testing.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/NFkB.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/Pharm.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/SEAIJRC-Covid-model.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/SIRS-forced.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/SIWR-original.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/COMBOS/SIWR-with-extra-output.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY,d
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/Akt-pathway.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/CD8-T-cell-differentiation.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/Chemical-reaction-network.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/Goodwin-oscillator.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/HIV.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/MAPK-model-(5-outputs).txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/MAPK-model-(5-outputs-bis).txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/MAPK-model-(6-outputs).txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/Modified-LV-for-testing.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/NFkB.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/Pharm.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/SEAIJRC-Covid-model.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/SIRS-forced.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/SIWR-original.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DAISY/SIWR-with-extra-output.txt,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas,d
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/Akt-pathway.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/CD8-T-cell-differentiation.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/Chemical-reaction-network.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/Goodwin-oscillator.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/HIV.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/MAPK-model-(5-outputs).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/MAPK-model-(5-outputs-bis).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/MAPK-model-(6-outputs).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/Modified-LV-for-testing.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/NFkB.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/Pharm.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/SEAIJRC-Covid-model.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/SIRS-forced.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/SIWR-original.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/DifferentialThomas/SIWR-with-extra-output.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI,d
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/Akt-pathway.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/CD8-T-cell-differentiation.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/Chemical-reaction-network.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/Goodwin-oscillator.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/HIV.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/MAPK-model-(5-outputs).m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/MAPK-model-(5-outputs-bis).m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/MAPK-model-(6-outputs).m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/Modified-LV-for-testing.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/NFkB.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/Pharm.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/SEAIJRC-Covid-model.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/SIRS-forced.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/SIWR-original.m,f
+benchmarking/IdentifiabilityAssessmentComparison/GenSSI/SIWR-with-extra-output.m,f
+benchmarking/IdentifiabilityAssessmentComparison/README.md,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner,d
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/Akt-pathway.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/CD8-T-cell-differentiation.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/Chemical-reaction-network.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/Goodwin-oscillator.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/HIV.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/MAPK-model-(5-outputs).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/MAPK-model-(5-outputs-bis).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/MAPK-model-(6-outputs).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/Modified-LV-for-testing.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/NFkB.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/Pharm.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/SEAIJRC-Covid-model.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/SIRS-forced.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/SIWR-original.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/RosenfeldGroebner/SIWR-with-extra-output.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN,d
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/Akt-pathway.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/CD8-T-cell-differentiation.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/Chemical-reaction-network.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/Goodwin-oscillator.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/HIV.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/MAPK-model-(5-outputs).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/MAPK-model-(5-outputs-bis).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/MAPK-model-(6-outputs).mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/Modified-LV-for-testing.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/NFkB.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/Pharm.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/SEAIJRC-Covid-model.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/SIRS-forced.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/SIWR-original.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/SIAN/SIWR-with-extra-output.mpl,f
+benchmarking/IdentifiabilityAssessmentComparison/generate_benchmarks.jl,f
+benchmarking/IdentifiableFunctions,d
+benchmarking/IdentifiableFunctions/.gitignore,f
+benchmarking/IdentifiableFunctions/COMBOS,d
+benchmarking/IdentifiableFunctions/COMBOS/Akt_pathway,f
+benchmarking/IdentifiableFunctions/COMBOS/Bilirubin2_io,f
+benchmarking/IdentifiableFunctions/COMBOS/Biohydrogenation,f
+benchmarking/IdentifiableFunctions/COMBOS/CGV1990,f
+benchmarking/IdentifiableFunctions/COMBOS/HIV,f
+benchmarking/IdentifiableFunctions/COMBOS/HighDimNonLin,f
+benchmarking/IdentifiableFunctions/COMBOS/MAPK_5o,f
+benchmarking/IdentifiableFunctions/COMBOS/MAPK_6o,f
+benchmarking/IdentifiableFunctions/COMBOS/PK1,f
+benchmarking/IdentifiableFunctions/COMBOS/PK2,f
+benchmarking/IdentifiableFunctions/COMBOS/QY,f
+benchmarking/IdentifiableFunctions/COMBOS/SEAIJRC_covid,f
+benchmarking/IdentifiableFunctions/COMBOS/SIRS_forced,f
+benchmarking/IdentifiableFunctions/COMBOS/SLIQR,f
+benchmarking/IdentifiableFunctions/COMBOS/goodwin,f
+benchmarking/IdentifiableFunctions/COMBOS/llw1987,f
+benchmarking/IdentifiableFunctions/SIAN,d
+benchmarking/IdentifiableFunctions/SIAN/Akt_pathway,f
+benchmarking/IdentifiableFunctions/SIAN/Biohydrogenation,f
+benchmarking/IdentifiableFunctions/SIAN/CGV1990,f
+benchmarking/IdentifiableFunctions/SIAN/HIV,f
+benchmarking/IdentifiableFunctions/SIAN/HighDimNonLin,f
+benchmarking/IdentifiableFunctions/SIAN/MAPK_5o,f
+benchmarking/IdentifiableFunctions/SIAN/MAPK_6o,f
+benchmarking/IdentifiableFunctions/SIAN/PK1,f
+benchmarking/IdentifiableFunctions/SIAN/PK2,f
+benchmarking/IdentifiableFunctions/SIAN/QY,f
+benchmarking/IdentifiableFunctions/SIAN/SEAIJRC_covid,f
+benchmarking/IdentifiableFunctions/SIAN/SIRS_forced,f
+benchmarking/IdentifiableFunctions/SIAN/SLIQR,f
+benchmarking/IdentifiableFunctions/SIAN/goodwin,f
+benchmarking/IdentifiableFunctions/SIAN/llw1987,f
+benchmarking/IdentifiableFunctions/benchmark_result.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_01-09-23.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_04-07-23.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_06-08-23.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_07-09-23.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_08-08-23-x2.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_08-08-23.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_13-09-23-I.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_13-09-23-II.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_20-07-23.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_22-07-23.md,f
+benchmarking/IdentifiableFunctions/benchmark_result_31-08-23.md,f
+benchmarking/IdentifiableFunctions/experiments.jl,f
+benchmarking/IdentifiableFunctions/homogenization.jl,f
+benchmarking/IdentifiableFunctions/non-polynomial.jl,f
+benchmarking/IdentifiableFunctions/param.jl,f
+benchmarking/IdentifiableFunctions/results,d
+benchmarking/IdentifiableFunctions/results/Akt pathway,d
+benchmarking/IdentifiableFunctions/results/Akt pathway/Akt pathway.jl,f
+"benchmarking/IdentifiableFunctions/results/Akt pathway/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Akt pathway/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Akt pathway/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Akt pathway/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Bilirubin2_io,d
+benchmarking/IdentifiableFunctions/results/Bilirubin2_io/Bilirubin2_io.jl,f
+"benchmarking/IdentifiableFunctions/results/Bilirubin2_io/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Bilirubin2_io/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Bilirubin2_io/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Bilirubin2_io/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Biohydrogenation_io,d
+benchmarking/IdentifiableFunctions/results/Biohydrogenation_io/Biohydrogenation_io.jl,f
+"benchmarking/IdentifiableFunctions/results/Biohydrogenation_io/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Biohydrogenation_io/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Biohydrogenation_io/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Biohydrogenation_io/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Bruno2016,d
+benchmarking/IdentifiableFunctions/results/Bruno2016/Bruno2016.jl,f
+"benchmarking/IdentifiableFunctions/results/Bruno2016/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Bruno2016/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Bruno2016/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Bruno2016/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/CD8 T cell differentiation,d
+benchmarking/IdentifiableFunctions/results/CD8 T cell differentiation/CD8 T cell differentiation.jl,f
+"benchmarking/IdentifiableFunctions/results/CD8 T cell differentiation/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/CD8 T cell differentiation/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/CD8 T cell differentiation/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/CD8 T cell differentiation/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/CGV1990,d
+benchmarking/IdentifiableFunctions/results/CGV1990/CGV1990.jl,f
+"benchmarking/IdentifiableFunctions/results/CGV1990/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/CGV1990/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/CGV1990/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/CGV1990/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Chemical reaction network,d
+benchmarking/IdentifiableFunctions/results/Chemical reaction network/Chemical reaction network.jl,f
+"benchmarking/IdentifiableFunctions/results/Chemical reaction network/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Chemical reaction network/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Chemical reaction network/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Chemical reaction network/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Crauste_SI,d
+benchmarking/IdentifiableFunctions/results/Crauste_SI/Crauste_SI.jl,f
+"benchmarking/IdentifiableFunctions/results/Crauste_SI/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Crauste_SI/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Crauste_SI/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Crauste_SI/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Fujita,d
+benchmarking/IdentifiableFunctions/results/Fujita/Fujita.jl,f
+"benchmarking/IdentifiableFunctions/results/Fujita/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Fujita/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Fujita/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Fujita/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Goodwin oscillator,d
+benchmarking/IdentifiableFunctions/results/Goodwin oscillator/Goodwin oscillator.jl,f
+"benchmarking/IdentifiableFunctions/results/Goodwin oscillator/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Goodwin oscillator/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Goodwin oscillator/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Goodwin oscillator/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/HIV,d
+benchmarking/IdentifiableFunctions/results/HIV/HIV.jl,f
+"benchmarking/IdentifiableFunctions/results/HIV/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HIV/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HIV/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HIV/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/HIV2_io,d
+benchmarking/IdentifiableFunctions/results/HIV2_io/HIV2_io.jl,f
+"benchmarking/IdentifiableFunctions/results/HIV2_io/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HIV2_io/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HIV2_io/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HIV2_io/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/HighDimNonLin,d
+benchmarking/IdentifiableFunctions/results/HighDimNonLin/HighDimNonLin.jl,f
+"benchmarking/IdentifiableFunctions/results/HighDimNonLin/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HighDimNonLin/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HighDimNonLin/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/HighDimNonLin/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/JAK-STAT 1,d
+benchmarking/IdentifiableFunctions/results/JAK-STAT 1/JAK-STAT 1.jl,f
+benchmarking/IdentifiableFunctions/results/KD1999,d
+benchmarking/IdentifiableFunctions/results/KD1999/KD1999.jl,f
+"benchmarking/IdentifiableFunctions/results/KD1999/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/KD1999/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/KD1999/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/KD1999/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/LLW1987_io,d
+benchmarking/IdentifiableFunctions/results/LLW1987_io/LLW1987_io.jl,f
+"benchmarking/IdentifiableFunctions/results/LLW1987_io/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/LLW1987_io/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/LLW1987_io/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/LLW1987_io/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/LeukaemiaLeon2021,d
+benchmarking/IdentifiableFunctions/results/LeukaemiaLeon2021/LeukaemiaLeon2021.jl,f
+benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs bis),d
+benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs bis)/MAPK model (5 outputs bis).jl,f
+benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs),d
+benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs)/MAPK model (5 outputs).jl,f
+"benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs)/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs)/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs)/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/MAPK model (5 outputs)/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/MAPK model (6 outputs),d
+benchmarking/IdentifiableFunctions/results/MAPK model (6 outputs)/MAPK model (6 outputs).jl,f
+"benchmarking/IdentifiableFunctions/results/MAPK model (6 outputs)/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/MAPK model (6 outputs)/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/MAPK model (6 outputs)/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/MAPK model (6 outputs)/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Modified LV for testing,d
+benchmarking/IdentifiableFunctions/results/Modified LV for testing/Modified LV for testing.jl,f
+"benchmarking/IdentifiableFunctions/results/Modified LV for testing/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Modified LV for testing/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Modified LV for testing/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Modified LV for testing/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/NFkB,d
+benchmarking/IdentifiableFunctions/results/NFkB/NFkB.jl,f
+benchmarking/IdentifiableFunctions/results/PK1,d
+benchmarking/IdentifiableFunctions/results/PK1/PK1.jl,f
+"benchmarking/IdentifiableFunctions/results/PK1/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/PK1/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/PK1/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/PK1/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/PK2,d
+benchmarking/IdentifiableFunctions/results/PK2/PK2.jl,f
+"benchmarking/IdentifiableFunctions/results/PK2/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/PK2/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/PK2/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/PK2/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Pharm,d
+benchmarking/IdentifiableFunctions/results/Pharm/Pharm.jl,f
+"benchmarking/IdentifiableFunctions/results/Pharm/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Pharm/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Pharm/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Pharm/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Phosphorylation,d
+benchmarking/IdentifiableFunctions/results/Phosphorylation/Phosphorylation.jl,f
+"benchmarking/IdentifiableFunctions/results/Phosphorylation/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Phosphorylation/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Phosphorylation/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Phosphorylation/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Pivastatin,d
+benchmarking/IdentifiableFunctions/results/Pivastatin/Pivastatin.jl,f
+"benchmarking/IdentifiableFunctions/results/Pivastatin/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Pivastatin/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Pivastatin/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Pivastatin/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/QWWC,d
+benchmarking/IdentifiableFunctions/results/QWWC/QWWC.jl,f
+benchmarking/IdentifiableFunctions/results/QY,d
+benchmarking/IdentifiableFunctions/results/QY/QY.jl,f
+"benchmarking/IdentifiableFunctions/results/QY/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/QY/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/QY/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/QY/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Ruminal lipolysis,d
+benchmarking/IdentifiableFunctions/results/Ruminal lipolysis/Ruminal lipolysis.jl,f
+"benchmarking/IdentifiableFunctions/results/Ruminal lipolysis/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Ruminal lipolysis/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Ruminal lipolysis/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Ruminal lipolysis/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SEAIJRC Covid model,d
+benchmarking/IdentifiableFunctions/results/SEAIJRC Covid model/SEAIJRC Covid model.jl,f
+"benchmarking/IdentifiableFunctions/results/SEAIJRC Covid model/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEAIJRC Covid model/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEAIJRC Covid model/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEAIJRC Covid model/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SEIR 34,d
+benchmarking/IdentifiableFunctions/results/SEIR 34/SEIR 34.jl,f
+"benchmarking/IdentifiableFunctions/results/SEIR 34/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR 34/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR 34/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR 34/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SEIR 36 ref,d
+benchmarking/IdentifiableFunctions/results/SEIR 36 ref/SEIR 36 ref.jl,f
+"benchmarking/IdentifiableFunctions/results/SEIR 36 ref/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR 36 ref/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR 36 ref/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR 36 ref/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SEIR2T,d
+benchmarking/IdentifiableFunctions/results/SEIR2T/SEIR2T.jl,f
+"benchmarking/IdentifiableFunctions/results/SEIR2T/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR2T/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR2T/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR2T/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SEIRT,d
+benchmarking/IdentifiableFunctions/results/SEIRT/SEIRT.jl,f
+"benchmarking/IdentifiableFunctions/results/SEIRT/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIRT/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIRT/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIRT/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SEIR_1_io,d
+benchmarking/IdentifiableFunctions/results/SEIR_1_io/SEIR_1_io.jl,f
+"benchmarking/IdentifiableFunctions/results/SEIR_1_io/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR_1_io/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR_1_io/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SEIR_1_io/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SEUIR,d
+benchmarking/IdentifiableFunctions/results/SEUIR/SEUIR.jl,f
+"benchmarking/IdentifiableFunctions/results/SEUIR/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SIR 19,d
+benchmarking/IdentifiableFunctions/results/SIR 19/SIR 19.jl,f
+"benchmarking/IdentifiableFunctions/results/SIR 19/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SIR 21,d
+benchmarking/IdentifiableFunctions/results/SIR 21/SIR 21.jl,f
+"benchmarking/IdentifiableFunctions/results/SIR 21/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 21/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 21/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 21/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SIR 24,d
+benchmarking/IdentifiableFunctions/results/SIR 24/SIR 24.jl,f
+"benchmarking/IdentifiableFunctions/results/SIR 24/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 24/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 24/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 24/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SIR 6,d
+benchmarking/IdentifiableFunctions/results/SIR 6/SIR 6.jl,f
+"benchmarking/IdentifiableFunctions/results/SIR 6/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 6/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 6/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIR 6/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SIRS forced,d
+benchmarking/IdentifiableFunctions/results/SIRS forced/SIRS forced.jl,f
+"benchmarking/IdentifiableFunctions/results/SIRS forced/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIRS forced/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIRS forced/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIRS forced/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SIWR original,d
+benchmarking/IdentifiableFunctions/results/SIWR original/SIWR original.jl,f
+"benchmarking/IdentifiableFunctions/results/SIWR original/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIWR original/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIWR original/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIWR original/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SIWR with extra output,d
+benchmarking/IdentifiableFunctions/results/SIWR with extra output/SIWR with extra output.jl,f
+"benchmarking/IdentifiableFunctions/results/SIWR with extra output/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIWR with extra output/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIWR with extra output/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SIWR with extra output/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/SLIQR,d
+benchmarking/IdentifiableFunctions/results/SLIQR/SLIQR.jl,f
+"benchmarking/IdentifiableFunctions/results/SLIQR/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SLIQR/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SLIQR/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/SLIQR/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/St,d
+benchmarking/IdentifiableFunctions/results/St/St.jl,f
+"benchmarking/IdentifiableFunctions/results/St/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/St/logs_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/St/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/St/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Transfection_4State,d
+benchmarking/IdentifiableFunctions/results/Transfection_4State/Transfection_4State.jl,f
+"benchmarking/IdentifiableFunctions/results/Transfection_4State/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Transfection_4State/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Transfection_4State/logs_with_states,f
+"benchmarking/IdentifiableFunctions/results/Transfection_4State/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Transfection_4State/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Treatment_io,d
+benchmarking/IdentifiableFunctions/results/Treatment_io/Treatment_io.jl,f
+"benchmarking/IdentifiableFunctions/results/Treatment_io/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Treatment_io/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/Treatment_io/logs_with_states,f
+"benchmarking/IdentifiableFunctions/results/Treatment_io/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/Treatment_io/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/TumorHu2019,d
+benchmarking/IdentifiableFunctions/results/TumorHu2019/TumorHu2019.jl,f
+benchmarking/IdentifiableFunctions/results/TumorPillis2007,d
+benchmarking/IdentifiableFunctions/results/TumorPillis2007/TumorPillis2007.jl,f
+benchmarking/IdentifiableFunctions/results/cLV1 (1o),d
+benchmarking/IdentifiableFunctions/results/cLV1 (1o)/cLV1 (1o).jl,f
+benchmarking/IdentifiableFunctions/results/cLV1 (2o),d
+benchmarking/IdentifiableFunctions/results/cLV1 (2o)/cLV1 (2o).jl,f
+"benchmarking/IdentifiableFunctions/results/cLV1 (2o)/data_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/cLV1 (2o)/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/cLV1 (2o)/logs_with_states,f
+"benchmarking/IdentifiableFunctions/results/cLV1 (2o)/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/cLV1 (2o)/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/cholera,d
+benchmarking/IdentifiableFunctions/results/cholera/cholera.jl,f
+"benchmarking/IdentifiableFunctions/results/cholera/data_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/cholera/logs,f
+"benchmarking/IdentifiableFunctions/results/cholera/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/cholera/logs_with_states,f
+"benchmarking/IdentifiableFunctions/results/cholera/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/cholera/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o),d
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o)/data_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o)/generalizedLoktaVolterra (1o).jl,f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o)/logs,f
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o)/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o)/logs_with_states,f
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o)/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (1o)/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o),d
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o)/data_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o)/generalizedLoktaVolterra (2o).jl,f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o)/logs,f
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o)/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o)/logs_with_states,f
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o)/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/generalizedLoktaVolterra (2o)/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/p53,d
+"benchmarking/IdentifiableFunctions/results/p53/data_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/p53/logs,f
+"benchmarking/IdentifiableFunctions/results/p53/logs_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/results/p53/logs_with_states,f
+benchmarking/IdentifiableFunctions/results/p53/p53.jl,f
+"benchmarking/IdentifiableFunctions/results/p53/result_(normalforms, 2)_with_states",f
+"benchmarking/IdentifiableFunctions/results/p53/timings_(normalforms, 2)_with_states",f
+benchmarking/IdentifiableFunctions/run_benchmarks.jl,f
+benchmarking/IdentifiableFunctions/run_single_benchmark.jl,f
+benchmarking/IdentifiableFunctions/run_st.jl,f
+benchmarking/IdentifiableFunctions/sugar.jl,f
+benchmarking/IdentifiableFunctions/utils.jl,f
+benchmarking/benchmark_result.md,f
+benchmarking/benchmarks.jl,f
+benchmarking/bib.bib,f
+benchmarking/run_benchmarks.jl,f
+benchmarking/run_sian_julia.jl,f
+docs,d
+docs/.gitignore,f
+docs/Project.toml,f
+docs/make.jl,f
+docs/pages.jl,f
+docs/src,d
+docs/src/assets,d
+docs/src/assets/Project.toml,f
+docs/src/assets/favicon.ico,f
+docs/src/assets/logo.png,f
+docs/src/export,d
+docs/src/export/export.md,f
+docs/src/identifiability,d
+docs/src/identifiability/identifiability.md,f
+docs/src/index.md,f
+docs/src/input,d
+docs/src/input/input.md,f
+docs/src/ioequations,d
+docs/src/ioequations/ioequations.md,f
+docs/src/tutorials,d
+docs/src/tutorials/creating_ode.md,f
+docs/src/tutorials/discrete_time.md,f
+docs/src/tutorials/identifiability.md,f
+docs/src/tutorials/identifiable_functions.md,f
+docs/src/tutorials/reparametrization.md,f
+docs/src/utils,d
+docs/src/utils/elimination.md,f
+docs/src/utils/local_identifiability.md,f
+docs/src/utils/ode.md,f
+docs/src/utils/power_series_utils.md,f
+docs/src/utils/primality.md,f
+docs/src/utils/reparametrization.md,f
+docs/src/utils/util.md,f
+docs/src/utils/wronskian.md,f
+examples,d
+examples/CRN.jl,f
+examples/Crauste.jl,f
+examples/Fujita.jl,f
+examples/Goodwin.jl,f
+examples/HIV.jl,f
+examples/LV.jl,f
+examples/MAPK.jl,f
+examples/NFkB.jl,f
+examples/Pharm.jl,f
+examples/QWWC.jl,f
+examples/SEAIJRC.jl,f
+examples/SIAR.jl,f
+examples/SIRS_forced.jl,f
+examples/SIR_discrete.jl,f
+examples/SIWR.jl,f
+examples/SIWR_multioutput.jl,f
+examples/multiout_counterexample.jl,f
+ext,d
+ext/ModelingToolkitSIExt.jl,f
+src,d
+src/ODE.jl,f
+src/ODEexport.jl,f
+src/StructuralIdentifiability.jl,f
+src/discrete.jl,f
+src/elimination.jl,f
+src/global_identifiability.jl,f
+src/identifiable_functions.jl,f
+src/input_macro.jl,f
+src/io_equation.jl,f
+src/known_ic.jl,f
+src/lincomp.jl,f
+src/local_identifiability.jl,f
+src/logging.jl,f
+src/output_saturation.jl,f
+src/parametrizations.jl,f
+src/pb_representation.jl,f
+src/power_series_utils.jl,f
+src/precompile.jl,f
+src/primality_check.jl,f
+src/states.jl,f
+src/submodels.jl,f
+src/util.jl,f
+src/wronskian.jl,f
+test,d
+test/check_primality_zerodim.jl,f
+test/common_ring.jl,f
+test/decompose_derivative.jl,f
+test/det_minor_expansion.jl,f
+test/diff_sequence_solution.jl,f
+test/differentiate_output.jl,f
+test/diffreduction.jl,f
+test/exp_vec_trie.jl,f
+test/exports.jl,f
+test/extensions,d
+test/extensions/modelingtoolkit.jl,f
+test/extract_coefficients.jl,f
+test/find_leader.jl,f
+test/identifiability.jl,f
+test/identifiable_functions.jl,f
+test/io_cases.jl,f
+test/io_projections.jl,f
+test/known_ic.jl,f
+test/lc_univariate.jl,f
+test/lie_derivative.jl,f
+test/linear_compartment.jl,f
+test/local_identifiability.jl,f
+test/local_identifiability_discrete.jl,f
+test/local_identifiability_discrete_aux.jl,f
+test/local_identifiability_me.jl,f
+test/logging.jl,f
+test/monomial_compress.jl,f
+test/ode.jl,f
+test/ode_ps_solution.jl,f
+test/paradigm_shift.jl,f
+test/parent_ring_change.jl,f
+test/pb_representation.jl,f
+test/ps_diff.jl,f
+test/ps_integrate.jl,f
+test/ps_inverse.jl,f
+test/ps_matrix_homlinear.jl,f
+test/ps_matrix_linear.jl,f
+test/ps_matrix_log.jl,f
+test/pseudodivision.jl,f
+test/qa.jl,f
+test/raw_generators.jl,f
+test/reduce_ode_mod_p.jl,f
+test/runtests.jl,f
+test/sequence_solution.jl,f
+test/set_parameter_values.jl,f
+test/state_generators.jl,f
+test/submodels.jl,f
+test/y_saturation.jl,f

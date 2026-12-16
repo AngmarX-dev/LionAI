@@ -1,0 +1,115 @@
+.gitignore,f
+.nojekyll,f
+.travis.yml,f
+AUTHORS.rst,f
+CONTRIBUTING.rst,f
+HISTORY.rst,f
+LICENSE,f
+MANIFEST.in,f
+Makefile,f
+README.rst,f
+docs,d
+docs/Makefile,f
+docs/_build,d
+docs/_build/singlehtml,d
+docs/_build/singlehtml/_images,d
+docs/_build/singlehtml/_images/example1.png,f
+docs/_build/singlehtml/_images/example2.png,f
+docs/_build/singlehtml/_images/example3.png,f
+docs/_build/singlehtml/_images/example4.png,f
+docs/_build/singlehtml/_images/example5_1.png,f
+docs/_build/singlehtml/_images/example5_2.png,f
+docs/_build/singlehtml/_images/example6.png,f
+docs/_build/singlehtml/_images/hidden_editor.png,f
+docs/_build/singlehtml/_images/hidden_eeschema.png,f
+docs/_build/singlehtml/_static,d
+docs/_build/singlehtml/_static/ajax-loader.gif,f
+docs/_build/singlehtml/_static/basic.css,f
+docs/_build/singlehtml/_static/classic.css,f
+docs/_build/singlehtml/_static/comment-bright.png,f
+docs/_build/singlehtml/_static/comment-close.png,f
+docs/_build/singlehtml/_static/comment.png,f
+docs/_build/singlehtml/_static/default.css,f
+docs/_build/singlehtml/_static/doctools.js,f
+docs/_build/singlehtml/_static/down-pressed.png,f
+docs/_build/singlehtml/_static/down.png,f
+docs/_build/singlehtml/_static/file.png,f
+docs/_build/singlehtml/_static/jquery-1.11.1.js,f
+docs/_build/singlehtml/_static/jquery.js,f
+docs/_build/singlehtml/_static/minus.png,f
+docs/_build/singlehtml/_static/plus.png,f
+docs/_build/singlehtml/_static/pygments.css,f
+docs/_build/singlehtml/_static/searchtools.js,f
+docs/_build/singlehtml/_static/sidebar.js,f
+docs/_build/singlehtml/_static/underscore-1.3.1.js,f
+docs/_build/singlehtml/_static/underscore.js,f
+docs/_build/singlehtml/_static/up-pressed.png,f
+docs/_build/singlehtml/_static/up.png,f
+docs/_build/singlehtml/_static/websupport.js,f
+docs/_build/singlehtml/index.html,f
+docs/authors.rst,f
+docs/conf.py,f
+docs/contributing.rst,f
+docs/example.csv,f
+docs/example1.lib,f
+docs/example1.png,f
+docs/example2.png,f
+docs/example3.png,f
+docs/example4.png,f
+docs/example5_1.png,f
+docs/example5_2.png,f
+docs/example6.png,f
+docs/hidden_editor.png,f
+docs/hidden_eeschema.png,f
+docs/history.rst,f
+docs/index.rst,f
+docs/installation.rst,f
+docs/make.bat,f
+docs/readme.rst,f
+docs/usage.rst,f
+docs/xess.ico,f
+docs/xess.png,f
+index.html,f
+kipart,d
+kipart/__init__.py,f
+kipart/__main__.py,f
+kipart/common.py,f
+kipart/generic_reader.py,f
+kipart/kilib2csv.py,f
+kipart/kipart.py,f
+kipart/psoc5lp_reader.py,f
+kipart/py_2_3.py,f
+kipart/stm32cube_reader.py,f
+kipart/xilinx6s_reader.py,f
+kipart/xilinx6v_reader.py,f
+kipart/xilinx7_reader.py,f
+kipart/xilinxultra_reader.py,f
+requirements.txt,f
+setup.cfg,f
+setup.py,f
+tests,d
+tests/__init__.py,f
+tests/conftest.py,f
+tests/example1 - Copy.lib,f
+tests/example1.csv,f
+tests/example2 - Copy.lib,f
+tests/example2.csv,f
+tests/example3 - Copy.lib,f
+tests/example3.csv,f
+tests/example4 - Copy.lib,f
+tests/example4.csv,f
+tests/example5 - Copy.lib,f
+tests/example6 - Copy.lib,f
+tests/helwig - Copy.lib,f
+tests/helwig.csv,f
+tests/helwig1.lib,f
+tests/hidden_test - Copy.lib,f
+tests/hidden_test.csv,f
+tests/hyozd.csv,f
+tests/lt1512 - Copy.lib,f
+tests/lt1512.csv,f
+tests/random_csv.py,f
+tests/test.mk,f
+tests/test1 - Copy.lib,f
+tests/test1.csv,f
+tox.ini,f

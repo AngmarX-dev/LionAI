@@ -1,0 +1,45 @@
+.gitignore,f
+.rubocop.yml,f
+.ruby-version,f
+.travis.yml,f
+Changelog.md,f
+Dangerfile,f
+Gemfile,f
+Gemfile.lock,f
+Guardfile,f
+LICENSE,f
+README.md,f
+Rakefile,f
+bin,d
+bin/danger-swiftlint,f
+circle.yml,f
+danger-swiftlint.gemspec,f
+ext,d
+ext/swiftlint,d
+ext/swiftlint/Rakefile,f
+ext/swiftlint/downloadSwiftlint.sh,f
+ext/swiftlint/swiftlint.rb,f
+lib,d
+lib/danger_plugin.rb,f
+lib/version.rb,f
+spec,d
+spec/.rubocop.yml,f
+spec/danger_plugin_spec.rb,f
+spec/fixtures,d
+spec/fixtures/SwiftFile.diff,f
+spec/fixtures/SwiftFile.swift,f
+spec/fixtures/another_config.yml,f
+spec/fixtures/empty_excluded.yml,f
+spec/fixtures/empty_included.yml,f
+spec/fixtures/environment_variable_config.yml,f
+spec/fixtures/excluded_dir,d
+spec/fixtures/excluded_dir/SwiftFile WithEscaped+CharactersThatShouldNotBeIncluded.swift,f
+spec/fixtures/excluded_dir/SwiftFileThatShouldNotBeIncluded.swift,f
+spec/fixtures/multi_include.yml,f
+spec/fixtures/some dir,d
+spec/fixtures/some dir/SwiftFile.swift,f
+spec/fixtures/some_config.yml,f
+spec/fixtures/some_dir,d
+spec/fixtures/some_dir/SwiftFile.swift,f
+spec/spec_helper.rb,f
+spec/swiftlint_spec.rb,f

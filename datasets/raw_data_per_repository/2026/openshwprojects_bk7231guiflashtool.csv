@@ -1,0 +1,190 @@
+.github,d
+.github/workflows,d
+.github/workflows/build.yml,f
+.gitignore,f
+BK7231Flasher.sln,f
+BK7231Flasher,d
+BK7231Flasher/BK7231Flasher.csproj,f
+BK7231Flasher/CommandLineRunner.cs,f
+BK7231Flasher/Flashers,d
+BK7231Flasher/Flashers/BK7231Flasher.cs,f
+BK7231Flasher/Flashers/BKChipIdentity.cs,f
+BK7231Flasher/Flashers/BL602Flasher.cs,f
+BK7231Flasher/Flashers/BaseFlasher.cs,f
+BK7231Flasher/Flashers/ECR6600Flasher.cs,f
+BK7231Flasher/Flashers/ESPFlasher.cs,f
+BK7231Flasher/Flashers/LN882HFlasher.cs,f
+BK7231Flasher/Flashers/RDAFlasher.cs,f
+BK7231Flasher/Flashers/RTLFlasher.cs,f
+BK7231Flasher/Flashers/RTLZ2Flasher.cs,f
+BK7231Flasher/Flashers/SPIFlasher.cs,f
+BK7231Flasher/Flashers/SPIFlasher_Beken.cs,f
+BK7231Flasher/Flashers/TR6260Flasher.cs,f
+BK7231Flasher/Flashers/WMFlasher.cs,f
+BK7231Flasher/Flashers/XR806Flasher.cs,f
+BK7231Flasher/Flashers/XR809Flasher.cs,f
+BK7231Flasher/Flashers/XR872Flasher.cs,f
+BK7231Flasher/Floaders,d
+BK7231Flasher/Floaders/AmebaDFLoader.bin,f
+BK7231Flasher/Floaders/AmebaZ_NewFloader.bin,f
+BK7231Flasher/Floaders/BK7231N_1_0_1.bin,f
+BK7231Flasher/Floaders/BK7231N_1_0_13.bin,f
+BK7231Flasher/Floaders/BL602Floader.bin,f
+BK7231Flasher/Floaders/BL602_Boot.bin,f
+BK7231Flasher/Floaders/BL602_Dts.bin,f
+BK7231Flasher/Floaders/BL702Floader.bin,f
+BK7231Flasher/Floaders/ECR6600_Stub_Custom.bin,f
+BK7231Flasher/Floaders/ESP32C3_Stub.json,f
+BK7231Flasher/Floaders/ESP32S3_Stub.json,f
+BK7231Flasher/Floaders/ESP32_Stub.json,f
+BK7231Flasher/Floaders/ESP8266_Stub.json,f
+BK7231Flasher/Floaders/LN882H_RamCode.bin,f
+BK7231Flasher/Floaders/LN88xx_RamCode.bin,f
+BK7231Flasher/Floaders/TR6260_Boot.bin,f
+BK7231Flasher/Floaders/TR6260_Partition.bin,f
+BK7231Flasher/Floaders/W800_Stub.bin,f
+BK7231Flasher/Floaders/XR809_Stub.bin,f
+BK7231Flasher/FormCustom.Designer.cs,f
+BK7231Flasher/FormCustom.cs,f
+BK7231Flasher/FormCustom.resx,f
+BK7231Flasher/FormDownloader.Designer.cs,f
+BK7231Flasher/FormDownloader.cs,f
+BK7231Flasher/FormDownloader.resx,f
+BK7231Flasher/FormExtractedConfig.Designer.cs,f
+BK7231Flasher/FormExtractedConfig.cs,f
+BK7231Flasher/FormExtractedConfig.resx,f
+BK7231Flasher/FormMain.Decryption.cs,f
+BK7231Flasher/FormMain.Designer.cs,f
+BK7231Flasher/FormMain.cs,f
+BK7231Flasher/FormMain.resx,f
+BK7231Flasher/FormMain_Net_Scanner.cs,f
+BK7231Flasher/FormMain_Net_SingleDevice.cs,f
+BK7231Flasher/FormMain_TuyaConfigExtractor.cs,f
+BK7231Flasher/FormOBKConfig.Designer.cs,f
+BK7231Flasher/FormOBKConfig.cs,f
+BK7231Flasher/FormOBKConfig.resx,f
+BK7231Flasher/FormPin.Designer.cs,f
+BK7231Flasher/FormPin.cs,f
+BK7231Flasher/FormPin.resx,f
+BK7231Flasher/FormPrompt.Designer.cs,f
+BK7231Flasher/FormPrompt.cs,f
+BK7231Flasher/FormPrompt.resx,f
+BK7231Flasher/Helpers,d
+BK7231Flasher/Helpers/BitUtils.cs,f
+BK7231Flasher/Helpers/Colors.cs,f
+BK7231Flasher/Helpers/ConsoleLogListener.cs,f
+BK7231Flasher/Helpers/FLoaders.cs,f
+BK7231Flasher/Helpers/ILogListener.cs,f
+BK7231Flasher/Helpers/ModifyProgressBarColor.cs,f
+BK7231Flasher/Helpers/Rand.cs,f
+BK7231Flasher/Helpers/RichTextUtil.cs,f
+BK7231Flasher/Misc,d
+BK7231Flasher/Misc/BKFlashList.cs,f
+BK7231Flasher/Misc/BL602FlashList.cs,f
+BK7231Flasher/Misc/BL602Utils.cs,f
+BK7231Flasher/Misc/ConfigBase.cs,f
+BK7231Flasher/Misc/MySettings.cs,f
+BK7231Flasher/Misc/OBKConfig.cs,f
+BK7231Flasher/Misc/OBKDeviceAPI.cs,f
+BK7231Flasher/Misc/OBKFlags.cs,f
+BK7231Flasher/Misc/OBKFlashLayout.cs,f
+BK7231Flasher/Misc/OBKMassBackup.cs,f
+BK7231Flasher/Misc/OBKRoles.cs,f
+BK7231Flasher/Misc/OBKScanner.cs,f
+BK7231Flasher/Misc/TuyaModules.cs,f
+BK7231Flasher/Program.cs,f
+BK7231Flasher/Properties,d
+BK7231Flasher/Properties/AssemblyInfo.cs,f
+BK7231Flasher/Properties/Resources.Designer.cs,f
+BK7231Flasher/Properties/Resources.resx,f
+BK7231Flasher/Properties/Settings.Designer.cs,f
+BK7231Flasher/Properties/Settings.settings,f
+BK7231Flasher/Utils,d
+BK7231Flasher/Utils/Beken_Crypto.cs,f
+BK7231Flasher/Utils/CH341DEV.cs,f
+BK7231Flasher/Utils/CRC.cs,f
+BK7231Flasher/Utils/EasyFlash.cs,f
+BK7231Flasher/Utils/MiscUtils.cs,f
+BK7231Flasher/Utils/RFPartitionUtil.cs,f
+BK7231Flasher/Utils/TuyaConfig.cs,f
+BK7231Flasher/Utils/Xmodem.cs,f
+BK7231Flasher/Utils/YModem.cs,f
+BK7231Flasher/app.config,f
+BK7231Flasher/bk_icon.ico,f
+BK7231Flasher/easyflash,d
+BK7231Flasher/easyflash/WinEF_ECR_x64.dll,f
+BK7231Flasher/easyflash/WinEF_ECR_x86.dll,f
+BK7231Flasher/easyflash/WinEF_GRAN8_x64.dll,f
+BK7231Flasher/easyflash/WinEF_GRAN8_x86.dll,f
+BK7231Flasher/easyflash/WinEF_x64.dll,f
+BK7231Flasher/easyflash/WinEF_x86.dll,f
+BK7231Flasher/easyflash/libef.so,f
+BK7231Flasher/easyflash/libef_ECR.so,f
+BK7231Flasher/easyflash/libef_GRAN8.so,f
+BK7231Flasher/testDumps,d
+BK7231Flasher/testDumps/Allegro Berge MI0014 30 x 5 cm Milio.bin,f
+BK7231Flasher/testDumps/BK7231N_LSPA9_Clone_First_ByDarkMan-topic3887748.bin,f
+BK7231Flasher/testDumps/BK7231N_LSPA9_Clone_Second_ByDarkMan-topic3887748.bin.bin,f
+BK7231Flasher/testDumps/BK7231T_TuyaConfig_PC44HA.bin,f
+BK7231Flasher/testDumps/Biltema 24264 A15 E27 CCT Mini-Globe Bulb.bin,f
+BK7231Flasher/testDumps/Brilo 8464455 Ceiling Light.bin,f
+BK7231Flasher/testDumps/Daybetter FLSL501115WIFITY RGB LED Strip.bin,f
+BK7231Flasher/testDumps/ELEGRP DPR10 Touch Dimmer Switch TuyaMCU.bin,f
+BK7231Flasher/testDumps/Feconn FE-MR16-5W GU5.3 RGBCT Bulb.bin,f
+BK7231Flasher/testDumps/Feit SYW-BR30-RGBW-CA-AG Bulb.bin,f
+BK7231Flasher/testDumps/Globe Electric 37783 RGBCT Bulb v2.0.0.bin,f
+BK7231Flasher/testDumps/Kanlux 33643 S GU10 RGBCCT Bulb.bin,f
+BK7231Flasher/testDumps/LED Moon 18W CCT Kobi.bin,f
+BK7231Flasher/testDumps/Lepro WiFi Smart Bulb GU10 RGBW 902002-eu-2.bin,f
+BK7231Flasher/testDumps/MOES WK-US2-TC In-Wall Outlet.bin,f
+BK7231Flasher/testDumps/Mirabella Genio I003632 Plug.bin,f
+BK7231Flasher/testDumps/QS-WIFI-C03 wifi gate opener module.bin,f
+BK7231Flasher/testDumps/SmartLED 8044 1 Gange Smart Switch.bin,f
+BK7231Flasher/testDumps/SmartLED 8046 2 Gang Smart Switch.bin,f
+BK7231Flasher/testDumps/Tuya Generic AP-SMT-Breaker02-1CH Smart Relay.bin,f
+BK7231Flasher/testDumps/Tuya Generic DS-101JL 4 Gang Smart Switch.bin,f
+BK7231Flasher/testDumps/Tuya Generic GR-W-105 Water Shutoff Valve v1.1.5.bin,f
+BK7231Flasher/testDumps/Tuya Generic Motion Sensor CBU v1.0.6 Kraslaw.bin,f
+BK7231Flasher/testDumps/Tuya Generic TYWB 4CH-RF Smart Switch.bin,f
+README.md,f
+build.bat,f
+developer_notes.md,f
+docker,d
+docker/Dockerfile,f
+docker/README.md,f
+docker/build_app.py,f
+tests,d
+tests/bk7238_test_4K_115200.bat,f
+tests/bk7238_test_4K_230400.bat,f
+tests/bk7238_test_4K_460800.bat,f
+tests/bk7238_test_4K_921600.bat,f
+tests/bk7238_test_512K_115200.bat,f
+tests/bk7238_test_512K_230400.bat,f
+tests/bk7238_test_512K_460800.bat,f
+tests/bk7238_test_512K_921600.bat,f
+tests/bk7238_test_64K_115200.bat,f
+tests/bk7238_test_64K_230400.bat,f
+tests/bk7238_test_64K_460800.bat,f
+tests/bk7238_test_64K_921600.bat,f
+tests/esp32_read_2MB_1500000.bat,f
+tests/esp32_read_2MB_230400.bat,f
+tests/esp32_read_4MB_1500000.bat,f
+tests/esp32_read_4MB_230400.bat,f
+tests/esp32_read_512KB_1500000.bat,f
+tests/esp32_read_512KB_921600.bat,f
+tests/esp32_read_64KB_1500000.bat,f
+tests/esp32_read_64KB_230400.bat,f
+tests/esp32_read_8MB_1500000.bat,f
+tests/esp32_read_8MB_230400.bat,f
+tests/esp32_test_4K_115200.bat,f
+tests/esp32_test_4K_230400.bat,f
+tests/esp32_test_4K_460800.bat,f
+tests/esp32_test_4K_921600.bat,f
+tests/esp32_test_512K_115200.bat,f
+tests/esp32_test_512K_230400.bat,f
+tests/esp32_test_512K_460800.bat,f
+tests/esp32_test_512K_921600.bat,f
+tests/esp32_test_64K_115200.bat,f
+tests/esp32_test_64K_230400.bat,f
+tests/esp32_test_64K_460800.bat,f
+tests/esp32_test_64K_921600.bat,f

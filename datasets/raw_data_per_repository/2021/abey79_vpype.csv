@@ -1,0 +1,347 @@
+.github,d
+.github/FUNDING.yml,f
+.github/dependabot.yml,f
+.github/pull_request_template.md,f
+.github/workflows,d
+.github/workflows/benchmarks.yml,f
+.github/workflows/python-lint-tests.yml,f
+.github/workflows/release.yml,f
+.gitignore,f
+.readthedocs.yml,f
+CHANGELOG.md,f
+LICENSE,f
+README.md,f
+docs,d
+docs/.gitignore,f
+docs/CHANGELOG.md,f
+docs/Makefile,f
+docs/_static,d
+docs/_static/.gitignore,f
+docs/_templates,d
+docs/_templates/class.rst,f
+docs/_templates/module.rst,f
+docs/api.rst,f
+docs/conf.py,f
+docs/contributing.rst,f
+docs/cookbook.rst,f
+docs/fundamentals.rst,f
+docs/images,d
+docs/images/banner.png,f
+docs/images/block.svg,f
+docs/images/circle_grid.png,f
+docs/images/command_line.svg,f
+docs/images/command_types.svg,f
+docs/images/layers.svg,f
+docs/images/ldelete_grid.png,f
+docs/images/pipeline.svg,f
+docs/images/random_grid.png,f
+docs/index.rst,f
+docs/install.rst,f
+docs/license.rst,f
+docs/make.bat,f
+docs/plugins.rst,f
+docs/reference.rst,f
+examples,d
+examples/.gitignore,f
+examples/alien.sh,f
+examples/alien2.sh,f
+examples/alien_letter.py,f
+examples/bc.sh,f
+examples/bc_template.svg,f
+examples/skewed_bg.sh,f
+examples/skewed_bg.vpy,f
+examples/star,d
+examples/star/README.md,f
+examples/star/setup.py,f
+examples/star/star,d
+examples/star/star/__init__.py,f
+examples/star/star/star.py,f
+poetry.lock,f
+pyproject.toml,f
+scripts,d
+scripts/build.bat,f
+scripts/doc.ico,f
+scripts/headerimage.bmp,f
+scripts/hooks,d
+scripts/hooks/hook-pnoise.py,f
+scripts/hooks/hook-vpype.py,f
+scripts/installer.ico,f
+scripts/installer_win.nsi,f
+scripts/run_vpype.py,f
+scripts/uninstaller.ico,f
+scripts/vpype.ico,f
+tests,d
+tests/__init__.py,f
+tests/conftest.py,f
+tests/data,d
+tests/data/baseline,d
+tests/data/baseline/test_show---s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_show--begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_show--c--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_show--c-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_show--c-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_show--c-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_show--circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_show--d--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_show--d-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_show--d-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_show--d-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_show--o--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_show--o-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_show--o-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_show--o-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_show--p--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_show--p-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_show--p-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_show--p-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_show--rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-ag -u cm--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-ag -u cm-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-ag -u cm-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-ag -u cm-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_-ag--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-ag-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-ag-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-ag-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_-ah--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-ah-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-ah-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-ah-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-c--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-c-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-c-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-c-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-d--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-d-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-d-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-d-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_-h--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-h-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-h-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-h-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_-p--s 0 random -a 10cm 10cm -n 100.png,f
+tests/data/baseline/test_showmpl_-p-begin grid -o 3cm 3cm 5 5 circle 0 0 5cm end.png,f
+tests/data/baseline/test_showmpl_-p-circle 15cm 10cm 10cm pagesize -l a4.png,f
+tests/data/baseline/test_showmpl_-p-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_showmpl_-rect 1cm 1cm 10cm 15cm.png,f
+tests/data/baseline/test_text_block_render-center-1-False-futural.png,f
+tests/data/baseline/test_text_block_render-center-1-False-gothiceng.png,f
+tests/data/baseline/test_text_block_render-center-1-False-timesg.png,f
+tests/data/baseline/test_text_block_render-left-1-False-futural.png,f
+tests/data/baseline/test_text_block_render-left-1-False-gothiceng.png,f
+tests/data/baseline/test_text_block_render-left-1-False-timesg.png,f
+tests/data/baseline/test_text_block_render-left-1-True-futural.png,f
+tests/data/baseline/test_text_block_render-left-1-True-gothiceng.png,f
+tests/data/baseline/test_text_block_render-left-1-True-timesg.png,f
+tests/data/baseline/test_text_block_render-left-2-False-futural.png,f
+tests/data/baseline/test_text_block_render-left-2-False-gothiceng.png,f
+tests/data/baseline/test_text_block_render-left-2-False-timesg.png,f
+tests/data/baseline/test_text_block_render-right-1-False-futural.png,f
+tests/data/baseline/test_text_block_render-right-1-False-gothiceng.png,f
+tests/data/baseline/test_text_block_render-right-1-False-timesg.png,f
+tests/data/baseline/test_viewer-colorful_points-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-colorful_points-misc_empty.png,f
+tests/data/baseline/test_viewer-colorful_points-misc_multilayer.png,f
+tests/data/baseline/test_viewer-outline-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-outline-misc_empty.png,f
+tests/data/baseline/test_viewer-outline-misc_multilayer.png,f
+tests/data/baseline/test_viewer-outline_colorful-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-outline_colorful-misc_empty.png,f
+tests/data/baseline/test_viewer-outline_colorful-misc_multilayer.png,f
+tests/data/baseline/test_viewer-outline_imperial-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-outline_imperial-misc_empty.png,f
+tests/data/baseline/test_viewer-outline_imperial-misc_multilayer.png,f
+tests/data/baseline/test_viewer-outline_metric-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-outline_metric-misc_empty.png,f
+tests/data/baseline/test_viewer-outline_metric-misc_multilayer.png,f
+tests/data/baseline/test_viewer-outline_pen_up-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-outline_pen_up-misc_empty.png,f
+tests/data/baseline/test_viewer-outline_pen_up-misc_multilayer.png,f
+tests/data/baseline/test_viewer-outline_pixels-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-outline_pixels-misc_empty.png,f
+tests/data/baseline/test_viewer-outline_pixels-misc_multilayer.png,f
+tests/data/baseline/test_viewer-points-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-points-misc_empty.png,f
+tests/data/baseline/test_viewer-points-misc_multilayer.png,f
+tests/data/baseline/test_viewer-preview-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-preview-misc_empty.png,f
+tests/data/baseline/test_viewer-preview-misc_multilayer.png,f
+tests/data/baseline/test_viewer-preview_pen_up-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-preview_pen_up-misc_empty.png,f
+tests/data/baseline/test_viewer-preview_pen_up-misc_multilayer.png,f
+tests/data/baseline/test_viewer-preview_thick-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-preview_thick-misc_empty.png,f
+tests/data/baseline/test_viewer-preview_thick-misc_multilayer.png,f
+tests/data/baseline/test_viewer-preview_transparent-issue_124_plotter.png,f
+tests/data/baseline/test_viewer-preview_transparent-misc_empty.png,f
+tests/data/baseline/test_viewer-preview_transparent-misc_multilayer.png,f
+tests/data/baseline/test_viewer_debug.png,f
+tests/data/baseline/test_viewer_scale_origin.png,f
+tests/data/baseline/test_viewer_zoom_scale.png,f
+tests/data/include.vpy,f
+tests/data/sub_include.vpy,f
+tests/data/test_svg,d
+tests/data/test_svg/arc_with_rotate,d
+tests/data/test_svg/arc_with_rotate/arc_with_rotate.svg,f
+tests/data/test_svg/arc_with_rotate/arc_with_rotate_simple.svg,f
+tests/data/test_svg/benchmark,d
+tests/data/test_svg/benchmark/300_beziers.svg,f
+tests/data/test_svg/benchmark/500_circles.svg,f
+tests/data/test_svg/benchmark/500_polylines.svg,f
+tests/data/test_svg/benchmark/7k_lines.svg,f
+tests/data/test_svg/benchmark/900_quad_beziers.svg,f
+tests/data/test_svg/benchmark/bar_nodef_path_polylines.svg,f
+tests/data/test_svg/benchmark/multi_skull.svg,f
+tests/data/test_svg/issue_124,d
+tests/data/test_svg/issue_124/plotter.svg,f
+tests/data/test_svg/issue_58,d
+tests/data/test_svg/issue_58/a49n.svg,f
+tests/data/test_svg/issue_58/circlelines_2.svg,f
+tests/data/test_svg/issue_58/circlelines_3.svg,f
+tests/data/test_svg/issue_58/voronoi.svg,f
+tests/data/test_svg/issue_58/voronoi_working.svg,f
+tests/data/test_svg/issue_59,d
+tests/data/test_svg/issue_59/halftone_1600487839466.svg,f
+tests/data/test_svg/issue_59/minimal.svg,f
+tests/data/test_svg/misc,d
+tests/data/test_svg/misc/all_shapes.svg,f
+tests/data/test_svg/misc/empty.svg,f
+tests/data/test_svg/misc/few_beziers.svg,f
+tests/data/test_svg/misc/few_circles.svg,f
+tests/data/test_svg/misc/few_quad_beziers.svg,f
+tests/data/test_svg/misc/multilayer.svg,f
+tests/data/test_svg/svg_width_height,d
+tests/data/test_svg/svg_width_height/fixed_size_200_600.svg,f
+tests/data/test_svg/svg_width_height/fixed_size_500x300.svg,f
+tests/data/test_svg/svg_width_height/fixed_size_viewbox_mismatch.svg,f
+tests/data/test_svg/svg_width_height/no_size.svg,f
+tests/data/test_svg/svg_width_height/no_size_viewbox.svg,f
+tests/data/test_svg/svg_width_height/no_size_viewbox_no_preserveAR.svg,f
+tests/data/test_svg/svg_width_height/percent_size.svg,f
+tests/data/test_svg/svg_width_height/percent_size_viewbox.svg,f
+tests/data/test_svg/svg_width_height/percent_size_viewbox_no_preserveAR.svg,f
+tests/test_benchmarks.py,f
+tests/test_command_files.py,f
+tests/test_commands.py,f
+tests/test_config.py,f
+tests/test_files.py,f
+tests/test_geometry.py,f
+tests/test_hpgl.py,f
+tests/test_layers.py,f
+tests/test_line_index.py,f
+tests/test_model.py,f
+tests/test_show.py,f
+tests/test_text.py,f
+tests/test_viewer.py,f
+tests/test_vpype_primitives.py,f
+tests/utils.py,f
+vpype,d
+vpype/__init__.py,f
+vpype/config.py,f
+vpype/decorators.py,f
+vpype/filters.py,f
+vpype/fonts,d
+vpype/fonts/astrology.pickle,f
+vpype/fonts/cursive.pickle,f
+vpype/fonts/cyrilc_1.pickle,f
+vpype/fonts/cyrillic.pickle,f
+vpype/fonts/futural.pickle,f
+vpype/fonts/futuram.pickle,f
+vpype/fonts/gothgbt.pickle,f
+vpype/fonts/gothgrt.pickle,f
+vpype/fonts/gothiceng.pickle,f
+vpype/fonts/gothicger.pickle,f
+vpype/fonts/gothicita.pickle,f
+vpype/fonts/gothitt.pickle,f
+vpype/fonts/greek.pickle,f
+vpype/fonts/greekc.pickle,f
+vpype/fonts/greeks.pickle,f
+vpype/fonts/japanese.pickle,f
+vpype/fonts/markers.pickle,f
+vpype/fonts/mathlow.pickle,f
+vpype/fonts/mathupp.pickle,f
+vpype/fonts/meteorology.pickle,f
+vpype/fonts/music.pickle,f
+vpype/fonts/rowmand.pickle,f
+vpype/fonts/rowmans.pickle,f
+vpype/fonts/rowmant.pickle,f
+vpype/fonts/scriptc.pickle,f
+vpype/fonts/scripts.pickle,f
+vpype/fonts/symbolic.pickle,f
+vpype/fonts/timesg.pickle,f
+vpype/fonts/timesi.pickle,f
+vpype/fonts/timesib.pickle,f
+vpype/fonts/timesr.pickle,f
+vpype/fonts/timesrb.pickle,f
+vpype/geometry.py,f
+vpype/hpgl_devices.toml,f
+vpype/io.py,f
+vpype/layers.py,f
+vpype/line_index.py,f
+vpype/model.py,f
+vpype/primitives.py,f
+vpype/text.py,f
+vpype/utils.py,f
+vpype_cli,d
+vpype_cli/__init__.py,f
+vpype_cli/__main__.py,f
+vpype_cli/blocks.py,f
+vpype_cli/cli.py,f
+vpype_cli/debug.py,f
+vpype_cli/filters.py,f
+vpype_cli/frames.py,f
+vpype_cli/generators.py,f
+vpype_cli/layerops.py,f
+vpype_cli/operations.py,f
+vpype_cli/primitives.py,f
+vpype_cli/read.py,f
+vpype_cli/script.py,f
+vpype_cli/show.py,f
+vpype_cli/text.py,f
+vpype_cli/transforms.py,f
+vpype_cli/write.py,f
+vpype_viewer,d
+vpype_viewer/__init__.py,f
+vpype_viewer/_painters.py,f
+vpype_viewer/_scales.py,f
+vpype_viewer/_utils.py,f
+vpype_viewer/engine.py,f
+vpype_viewer/image,d
+vpype_viewer/image/__init__.py,f
+vpype_viewer/qtviewer,d
+vpype_viewer/qtviewer/__init__.py,f
+vpype_viewer/qtviewer/resources,d
+vpype_viewer/qtviewer/resources/eye-outline-dark.svg,f
+vpype_viewer/qtviewer/resources/eye-outline.svg,f
+vpype_viewer/qtviewer/resources/fit-to-page-outline-dark.svg,f
+vpype_viewer/qtviewer/resources/fit-to-page-outline.svg,f
+vpype_viewer/qtviewer/resources/layers-triple-outline-dark.svg,f
+vpype_viewer/qtviewer/resources/layers-triple-outline.svg,f
+vpype_viewer/qtviewer/resources/ruler-square-dark.svg,f
+vpype_viewer/qtviewer/resources/ruler-square.svg,f
+vpype_viewer/qtviewer/utils.py,f
+vpype_viewer/qtviewer/viewer.py,f
+vpype_viewer/resources,d
+vpype_viewer/resources/VeraMono.png,f
+vpype_viewer/shaders,d
+vpype_viewer/shaders/fast_line_fragment.glsl,f
+vpype_viewer/shaders/fast_line_mono_fragment.glsl,f
+vpype_viewer/shaders/fast_line_mono_vertex.glsl,f
+vpype_viewer/shaders/fast_line_vertex.glsl,f
+vpype_viewer/shaders/label_fragment.glsl,f
+vpype_viewer/shaders/label_geometry.glsl,f
+vpype_viewer/shaders/label_vertex.glsl,f
+vpype_viewer/shaders/preview_line_fragment.glsl,f
+vpype_viewer/shaders/preview_line_geometry.glsl,f
+vpype_viewer/shaders/preview_line_vertex.glsl,f
+vpype_viewer/shaders/ruler_patch_fragment.glsl,f
+vpype_viewer/shaders/ruler_patch_vertex.glsl,f
+vpype_viewer/shaders/ruler_text_fragment.glsl,f
+vpype_viewer/shaders/ruler_text_geometry.glsl,f
+vpype_viewer/shaders/ruler_text_vertex.glsl,f
+vpype_viewer/shaders/ruler_ticks_fragment.glsl,f
+vpype_viewer/shaders/ruler_ticks_geometry.glsl,f
+vpype_viewer/shaders/ruler_ticks_vertex.glsl,f

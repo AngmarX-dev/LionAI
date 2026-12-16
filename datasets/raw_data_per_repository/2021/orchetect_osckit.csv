@@ -1,0 +1,61 @@
+.github,d
+.github/workflows,d
+.github/workflows/build.yml,f
+.gitignore,f
+.swiftpm,d
+.swiftpm/xcode,d
+.swiftpm/xcode/package.xcworkspace,d
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata,f
+.swiftpm/xcode/xcshareddata,d
+.swiftpm/xcode/xcshareddata/xcschemes,d
+.swiftpm/xcode/xcshareddata/xcschemes/OSCKit-CI.xcscheme,f
+Examples,d
+Examples/OSCKitExample,d
+Examples/OSCKitExample/OSCKitExample.xcodeproj,d
+Examples/OSCKitExample/OSCKitExample.xcodeproj/project.pbxproj,f
+Examples/OSCKitExample/OSCKitExample.xcodeproj/project.xcworkspace,d
+Examples/OSCKitExample/OSCKitExample.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Examples/OSCKitExample/OSCKitExample.xcodeproj/project.xcworkspace/xcshareddata,d
+Examples/OSCKitExample/OSCKitExample.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Examples/OSCKitExample/OSCKitExample.xcodeproj/xcshareddata,d
+Examples/OSCKitExample/OSCKitExample.xcodeproj/xcshareddata/xcschemes,d
+Examples/OSCKitExample/OSCKitExample.xcodeproj/xcshareddata/xcschemes/OSCKitExample.xcscheme,f
+Examples/OSCKitExample/OSCKitExample,d
+Examples/OSCKitExample/OSCKitExample/AppDelegate.swift,f
+Examples/OSCKitExample/OSCKitExample/Support,d
+Examples/OSCKitExample/OSCKitExample/Support/Base.lproj,d
+Examples/OSCKitExample/OSCKitExample/Support/Base.lproj/Main.storyboard,f
+Examples/OSCKitExample/OSCKitExample/Support/Info.plist,f
+Examples/OSCKitExample/OSCKitExample/Support/OSCKitExample.entitlements,f
+Examples/OSCKitExample/OSCKitExample/UDPClient.swift,f
+Examples/OSCKitExample/OSCKitExample/UDPServer.swift,f
+Examples/OSCKitExample/OSCKitExample/ViewController.swift,f
+LICENSE,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/OSCKit,d
+Sources/OSCKit/Abstraction,d
+Sources/OSCKit/Abstraction/Value Masks.swift,f
+Sources/OSCKit/Errors.swift,f
+Sources/OSCKit/OSCBundle.swift,f
+Sources/OSCKit/OSCKit.swift,f
+Sources/OSCKit/OSCMessage.swift,f
+Sources/OSCKit/OSCMessageValue.swift,f
+Sources/OSCKit/OSCObject.swift,f
+Sources/OSCKit/OSCPayload.swift,f
+Sources/OSCKit/Utilities,d
+Sources/OSCKit/Utilities/Data Extensions.swift,f
+Sources/OSCKit/Utilities/Log.swift,f
+Tests,d
+Tests/LinuxMain.swift,f
+Tests/OSCKitTests,d
+Tests/OSCKitTests/Abstraction,d
+Tests/OSCKitTests/Abstraction/Value Masks Tests.swift,f
+Tests/OSCKitTests/OSCBundle Tests.swift,f
+Tests/OSCKitTests/OSCMessage Tests.swift,f
+Tests/OSCKitTests/OSCMessageValue Tests.swift,f
+Tests/OSCKitTests/OSCObject Parse Tests.swift,f
+Tests/OSCKitTests/OSCObject Tests.swift,f
+Tests/OSCKitTests/Utilities,d
+Tests/OSCKitTests/Utilities/Data Extensions Tests.swift,f

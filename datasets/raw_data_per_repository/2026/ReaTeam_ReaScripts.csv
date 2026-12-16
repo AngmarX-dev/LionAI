@@ -1,0 +1,1811 @@
+.github,d
+.github/workflows,d
+.github/workflows/check.yml,f
+.github/workflows/deploy.yml,f
+.reapack-index.conf,f
+Cursor,d
+"Cursor/BuyOne_Move edit cursor to snap offset cursor;  fades;  take, stretch markers; media cues; razor edit area edges.lua",f
+"Cursor/BuyOne_Snap edit cursor to item edges, snap offset, fades within X ms across tracks (see settings).lua",f
+Cursor/Lokasenna_Move edit cursor ahead five seconds.lua,f
+Cursor/Lokasenna_Move edit cursor ahead one minute.lua,f
+Cursor/Lokasenna_Move edit cursor ahead one second.lua,f
+Cursor/Lokasenna_Move edit cursor ahead ten seconds.lua,f
+Cursor/Lokasenna_Move edit cursor ahead thirty seconds.lua,f
+Cursor/Lokasenna_Move edit cursor ahead two seconds.lua,f
+Cursor/Lokasenna_Move edit cursor back five seconds.lua,f
+Cursor/Lokasenna_Move edit cursor back one minute.lua,f
+Cursor/Lokasenna_Move edit cursor back one second.lua,f
+Cursor/Lokasenna_Move edit cursor back ten seconds.lua,f
+Cursor/Lokasenna_Move edit cursor back thirty seconds.lua,f
+Cursor/Lokasenna_Move edit cursor back two seconds.lua,f
+Cursor/Lokasenna_Move edit cursor to start of first item in project.lua,f
+Cursor/Lokasenna_Move edit cursor to start of first item in selected tracks.lua,f
+Cursor/Place play cursor into view (when playing) or Center edit cursor (when stopped).eel,f
+Cursor/amagalma_Move edit cursor to closest item edge (among the selected items).lua,f
+Cursor/amagalma_Move edit cursor to closest item edge in project.lua,f
+Cursor/amagalma_Move edit cursor to next possible bad or missing items crossfade on selected tracks.lua,f
+Cursor/amagalma_Move edit cursor to next visible grid line.lua,f
+Cursor/amagalma_Move edit cursor to previous possible bad or missing items crossfade on selected tracks.lua,f
+Cursor/amagalma_Move edit cursor to previous visible grid line.lua,f
+Cursor/amagalma_Transport Play from start of arrange view - Stop at play cursor (editing).lua,f
+Cursor/az_Go To Timecode.lua,f
+Cursor/az_Go To Timecode,d
+Cursor/az_Go To Timecode/TimecodeInput_Module_AZ.lua,f
+Cursor/az_Play from mouse cursor with 2 sec shift (move edit cursor).lua,f
+Cursor/az_Play item or track under mouse until shortcut released.lua,f
+Cursor/az_Play item or track under mouse until shortcut released,d
+Cursor/az_Play item or track under mouse until shortcut released/speaker.cur,f
+Cursor/cfillion_Copy current position to clipboard.lua,f
+Cursor/rodilab_Move cursor to nearest item edge in selected track.lua,f
+Cursor/rodilab_Move cursor to nearest item edge in selected track,d
+Cursor/rodilab_Move cursor to nearest item edge in selected track/rodilab_Move cursor left to nearest item edge in selected tracks ans set time selection.lua,f
+Cursor/rodilab_Move cursor to nearest item edge in selected track/rodilab_Move cursor left to nearest item edge in selected tracks.lua,f
+Cursor/rodilab_Move cursor to nearest item edge in selected track/rodilab_Move cursor right to nearest item edge in selected tracks ans set time selection.lua,f
+Cursor/rodilab_Move cursor to nearest item edge in selected track/rodilab_Move cursor right to nearest item edge in selected tracks.lua,f
+Cursor/spk77_Move edit cursor back by 1 frame (or 1 beat).eel,f
+Cursor/spk77_Move edit cursor forward by 1 frame (or 1 beat).eel,f
+Cursor/spk77_Move edit cursor to start of current measure.eel,f
+Development,d
+Development/Lokasenna_GUI library v2 (developer tools).lua,f
+Development/Lokasenna_GUI library v2.lua,f
+Development/Lokasenna_GUI v2,d
+Development/Lokasenna_GUI v2/Developer Tools,d
+Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates,d
+"Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Example - Adding a Main loop, working with Z layers, and Rewriting Methods.lua",f
+Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Example - Creating elements with keyed tables.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Example - General demonstration.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Example - GetUserInputs module.lua,f
+"Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Example - Menubar, Listbox, and TextEditor.lua",f
+Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Example - Typical script options.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Template - Blank GUI script.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/Examples and Templates/Template - Blank class.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder,d
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/Lokasenna_GUI Builder.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules,d
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/class_Properties.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/data_Elements.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/func_Elements.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/func_Export.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/func_Menu.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/func_Prefs.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/func_Project.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/tab_Properties.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/wnd_Help.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/wnd_Prefs.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/wnd_Project.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/GUI Builder/modules/wnd_Sidebar.lua,f
+Development/Lokasenna_GUI v2/Developer Tools/Open Lokasenna_GUI v2 Developer Tools folder.lua,f
+Development/Lokasenna_GUI v2/Library,d
+Development/Lokasenna_GUI v2/Library/Classes,d
+Development/Lokasenna_GUI v2/Library/Classes/Class - Button.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Frame.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Knob.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Label.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Listbox.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Menubar.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Menubox.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Options.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Slider.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Tabs.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - TextEditor.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Textbox.lua,f
+Development/Lokasenna_GUI v2/Library/Classes/Class - Window.lua,f
+Development/Lokasenna_GUI v2/Library/Core.lua,f
+Development/Lokasenna_GUI v2/Library/Modules,d
+Development/Lokasenna_GUI v2/Library/Modules/Window - GetUserInputs.lua,f
+Development/Lokasenna_GUI v2/Library/Set Lokasenna_GUI v2 library path.lua,f
+Development/Lokasenna_Run Lua script in debug mode.lua,f
+Development/Lokasenna_Run last Lua script in debug mode.lua,f
+Development/Lokasenna_Script Compiler.lua,f
+Development/Lokasenna_Scythe library v3 (developer tools).lua,f
+Development/Lokasenna_Scythe library v3.lua,f
+Development/RPP-Parser,d
+Development/RPP-Parser/Reateam_RPP-Parser.lua,f
+Development/RPP-Parser/Reateam_RPP-Parser_test.lua,f
+Development/RPP-Parser/amagalma_Display all referenced media files in all projects residing in a folder path.lua,f
+Development/Virtual-Key Codes.lua,f
+Development/X-Raym_Color_functions.lua,f
+Development/amagalma_Find action or script name by its Command ID.lua,f
+"Development/amagalma_Search for the selected action in the Action List, or the open script in the IDE, in ReaPack.lua",f
+"Development/amagalma_Show the ReaPack ' about dialog ' of the given package entry, for the selected action in the Action List.lua",f
+Development/amagalma_Theme variable descriptions.lua,f
+Development/cfillion_Color inspector.lua,f
+Development/cfillion_Dump file to string literal.lua,f
+Development/cfillion_GFX Input Inspector.lua,f
+Development/cfillion_Interactive ReaScript.lua,f
+Development/cfillion_Joystick inspector.lua,f
+Development/cfillion_Lua profiler.lua,f
+Development/cfillion_SWS CF_Preview API demo.lua,f
+Development/cfillion_Search action by command ID or name.lua,f
+Development/pandabot_Convert image to Lua function.lua,f
+Development/talagan_EmojImGui.lua,f
+Development/talagan_EmojImGui,d
+Development/talagan_EmojImGui/actions,d
+Development/talagan_EmojImGui/actions/talagan_EmojImGui Demo.lua,f
+Development/talagan_EmojImGui/assets,d
+Development/talagan_EmojImGui/assets/build,d
+Development/talagan_EmojImGui/assets/build/OpenMoji-color-glyf_colr_0-patched.ttf,f
+Development/talagan_EmojImGui/assets/build/TweMoji-color-glyf_colr_0-patched.ttf,f
+Development/talagan_EmojImGui/assets/build/openmoji-spec.json,f
+Development/talagan_EmojImGui/assets/build/openmoji-spec.lua,f
+Development/talagan_EmojImGui/assets/build/twemoji-spec.json,f
+Development/talagan_EmojImGui/assets/build/twemoji-spec.lua,f
+Development/talagan_EmojImGui/emojimgui.lua,f
+Development/talagan_EmojImGui/emojimgui,d
+Development/talagan_EmojImGui/emojimgui/ext,d
+Development/talagan_EmojImGui/emojimgui/ext/imgui.lua,f
+Development/talagan_EmojImGui/emojimgui/ext/json.lua,f
+Development/talagan_EmojImGui/emojimgui/ext/serpent.lua,f
+Development/talagan_EmojImGui/emojimgui/modules,d
+Development/talagan_EmojImGui/emojimgui/modules/assets.lua,f
+Development/talagan_EmojImGui/emojimgui/widgets,d
+Development/talagan_EmojImGui/emojimgui/widgets/picker.lua,f
+Development/talagan_Mouse cursor library.lua,f
+Development/talagan_Mouse cursor library,d
+Development/talagan_Mouse cursor library/actions,d
+Development/talagan_Mouse cursor library/actions/talagan_Mouse cursor brute force lister.lua,f
+Development/talagan_Mouse cursor library/mouse_cursor_library.lua,f
+Development/talagan_Mouse cursor library/mouse_cursor_library,d
+Development/talagan_Mouse cursor library/mouse_cursor_library/spec,d
+Development/talagan_Mouse cursor library/mouse_cursor_library/spec/spec.lua,f
+Development/talagan_ReaImGui Markdown.lua,f
+Development/talagan_ReaImGui Markdown,d
+Development/talagan_ReaImGui Markdown/actions,d
+Development/talagan_ReaImGui Markdown/actions/talagan_ReaImGui Markdown Demo.lua,f
+Development/talagan_ReaImGui Markdown/reaimgui_markdown.lua,f
+Development/talagan_ReaImGui Markdown/reaimgui_markdown,d
+Development/talagan_ReaImGui Markdown/reaimgui_markdown/ext,d
+Development/talagan_ReaImGui Markdown/reaimgui_markdown/ext/imgui.lua,f
+Development/talagan_ReaImGui Markdown/reaimgui_markdown/markdown-ast.lua,f
+Development/talagan_ReaImGui Markdown/reaimgui_markdown/markdown-html.lua,f
+Development/talagan_ReaImGui Markdown/reaimgui_markdown/markdown-imgui.lua,f
+Development/talagan_ReaImGui Markdown/reaimgui_markdown/markdown-test.lua,f
+Development/talagan_ReaImGui Markdown/reaimgui_markdown/markdown-text.lua,f
+Development/willdevelop_Read tags (for plugin tag system).lua,f
+Envelopes,d
+Envelopes/Automation Items,d
+Envelopes/Automation Items/Select all visible synchronous pooled instances of selected automation items across tracks.lua,f
+Envelopes/Automation Items/amagalma_Insert pooled instances of automation items in all Razor Edit areas for each envelope type (according to envelope name).lua,f
+Envelopes/Automation Items/amagalma_Insert pooled instances of one automation item in all Razor Edit areas.lua,f
+Envelopes/Automation Items/amagalma_Insert pooled instances of one automation item in time selection for selected tracks and selected envelope.lua,f
+Envelopes/Automation Items/amagalma_Select all visible pooled instances of selected automation items in project.lua,f
+Envelopes/Automation Items/cfillion_Automation item selection bundle.lua,f
+Envelopes/Automation Items/cfillion_Enable or disable automation item loop.lua,f
+Envelopes/Automation Items/cfillion_Move right edge of selected automation items to end of time selection.lua,f
+Envelopes/Automation Items/cfillion_Split selected automation items at project markers and regions.lua,f
+Envelopes/Automation Items/edgemeal_Set first selected point to last selected point value in AI.lua,f
+Envelopes/Automation Items/edgemeal_Set last selected point to first selected point value in AI.lua,f
+Envelopes/BuyOne_(Un)Collapse envelope lanes.lua,f
+Envelopes/BuyOne_Move selected FX envelope in track to top_bottom_upwards_downwards.lua,f
+Envelopes/Lokasenna_Switch to next track envelope in selected tracks.lua,f
+Envelopes/Takes,d
+Envelopes/Takes/Lokasenna_Toggle take FX envelope visibility in selected items.lua,f
+Envelopes/Takes/Odedd_Convert item fades to take volume envelopes.lua,f
+Envelopes/Takes/amagalma_Change Take Volume (insert 4 points) for selected items (or selected take vol env) in time selection by set amount (Settings).lua,f
+Envelopes/Takes/amagalma_Change Take Volume (insert 4 points) for selected items (or selected take vol env) in time selection by set amount (down).lua,f
+Envelopes/Takes/amagalma_Change Take Volume (insert 4 points) for selected items (or selected take vol env) in time selection by set amount (up).lua,f
+Envelopes/Takes/amagalma_Clear all take envelopes for all selected items.lua,f
+Envelopes/Takes/edgemeal_Toggle last touched take FX envelope.lua,f
+Envelopes/Takes/edgemeal_Toggle selected items take envelopes.lua,f
+Envelopes/Takes/edgemeal_Toggle selected take envelopes.lua,f
+Envelopes/Takes/spk77_Copy take mute envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Copy take pan envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Copy take pitch envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Copy take volume envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Create take mute envelope from active take to other takes in item.eel,f
+Envelopes/Takes/spk77_Create take pan envelope from active take to other takes in item.eel,f
+Envelopes/Takes/spk77_Create take pan envelope from take pan.eel,f
+Envelopes/Takes/spk77_Create take pitch envelope from active take in other takes in item.eel,f
+Envelopes/Takes/spk77_Create take volume envelope from active take to other takes in item.eel,f
+Envelopes/Takes/spk77_Paste stored take mute envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take mute envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste stored take pan envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take pan envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste stored take pitch envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take pitch envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste stored take vol envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take vol envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste take envelopes from active take to other takes.eel,f
+Envelopes/Takes/spk77_Store take envelope source.eel,f
+Envelopes/amagalma_Clear multiple track envelopes for all selected tracks or for all tracks in project.lua,f
+Envelopes/amagalma_Set envelope segment under mouse cursor to 0 dB or center.lua,f
+Envelopes/amagalma_Toggle active take volume envelope visible for selected item(s).lua,f
+Envelopes/amagalma_Toggle take volume envelope visible for all takes of all items in project.lua,f
+Envelopes/amagalma_Toggle volume envelope visibility for selected tracks or items depending on mouse position or last context.lua,f
+Envelopes/amagalma_spk77_Adjust envelope point at mouse cursor via mousewheel.lua,f
+Envelopes/az_Set envelope in time selection or segment under mouse to 0 dB or center.lua,f
+Envelopes/cfillion_Delete points before or after the edit cursor in selected envelope.lua,f
+Envelopes/cfillion_Delete points outside of the time selection in selected envelope.lua,f
+Envelopes/cfillion_Linear ramp selected envelope points.lua,f
+Envelopes/cool_MK ShaperStutter.lua,f
+Envelopes/edgemeal_Scroll last touched track FX envelope into view.lua,f
+Envelopes/edgemeal_Toggle active envelopes inlane for selected track.lua,f
+Envelopes/edgemeal_Toggle envelope lanes for selected track.lua,f
+Envelopes/edgemeal_Toggle visible envelopes inlane for selected track.lua,f
+Envelopes/jreverb_Snap selected tcpfx envelope points to semitones.lua,f
+Envelopes/jreverb_Snap selected tcpfx envelope points to semitones,d
+Envelopes/jreverb_Snap selected tcpfx envelope points to semitones/jreverb_Snap selected tcpfx AI envelope points to semitones negative 24 steps.lua,f
+Envelopes/jreverb_Snap selected tcpfx envelope points to semitones/jreverb_Snap selected tcpfx AI envelope points to semitones positive 24 steps.lua,f
+Envelopes/jreverb_Snap selected tcpfx envelope points to semitones/jreverb_Snap selected tcpfx envelope points to semitones negative 24 steps.lua,f
+Envelopes/jreverb_Snap selected tcpfx envelope points to semitones/jreverb_Snap selected tcpfx envelope points to semitones positive 24 steps.lua,f
+Envelopes/js_Envelope LFO generator and shaper.lua,f
+Envelopes/mespotine_Toggle height of selected track envelope.lua,f
+Envelopes/saull_Peak envelope generator.lua,f
+Envelopes/spk77_Adjust volume envelope point at mouse cursor via mousewheel.lua,f
+Envelopes/spk77_Compress or expand selected envelope points.lua,f
+Envelopes/spk77_Create envelope points from FX param values.lua,f
+Envelopes/spk77_Delete track FX envelope points in time selection (last focused FX) .lua,f
+Envelopes/talagan_Minimize all track envelopes.lua,f
+Envelopes/tilr_Snapshooter.lua,f
+Envelopes/tilr_Snapshooter,d
+Envelopes/tilr_Snapshooter/rtk.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter apply snap 1.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter apply snap 2.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter apply snap 3.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter apply snap 4.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter save snap 1.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter save snap 2.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter save snap 3.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter save snap 4.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter write snap 1.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter write snap 2.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter write snap 3.lua,f
+Envelopes/tilr_Snapshooter/tilr_Snapshooter write snap 4.lua,f
+FX,d
+FX/80icio_Floating FX bypass toggle.lua,f
+FX/BuyOne_(Un)Tag FX with (in)active envelopes (settings inside).lua,f
+FX/BuyOne_(Un)Tag FX with (in)active parameter modulation (sett. inside).lua,f
+FX/BuyOne_FX presets menu (guide inside).lua,f
+FX/BuyOne_FX presets navigation.lua,f
+FX/BuyOne_FX presets navigation,d
+FX/BuyOne_FX presets navigation/BuyOne_Cycle through focused FX presets backwards (guide inside).lua,f
+FX/BuyOne_FX presets navigation/BuyOne_Cycle through focused FX presets forward (guide inside).lua,f
+FX/BuyOne_FX presets navigation/BuyOne_Dedicated FX presets backwards switcher (FX ID dependent) (guide inside).lua,f
+FX/BuyOne_FX presets navigation/BuyOne_Dedicated FX presets backwards switcher (TAG dependent) (guide inside).lua,f
+FX/BuyOne_FX presets navigation/BuyOne_Dedicated FX presets forward switcher (FX ID dependent) (guide inside).lua,f
+FX/BuyOne_FX presets navigation/BuyOne_Dedicated FX presets forward switcher (TAG dependent) (guide inside).lua,f
+"FX/BuyOne_FX presets navigation/BuyOne_Extract focused FX preset count, list, active preset number and name.lua",f
+FX/BuyOne_Generate .reabank file from FX preset list.lua,f
+FX/BuyOne_Insert selected FX or FX chain presets in OR copy focused FX to selected objects.lua,f
+FX/BuyOne_Link two FX parameters via parameter modulation (guide inside).lua,f
+FX/BuyOne_List all linked FX parameters in the project.lua,f
+FX/BuyOne_Load FX chain on selected objects via file dialogue (guide inside).lua,f
+FX/BuyOne_Lock FX and FX chains.lua,f
+FX/BuyOne_Lock FX and FX chains,d
+FX/BuyOne_Lock FX and FX chains/BuyOne_Lock FX and FX chains (guide inside).lua,f
+FX/BuyOne_Lock FX and FX chains/BuyOne_Lock FX and FX chains - append or remove lock tag (guide inside).lua,f
+FX/BuyOne_Toggle (Un)Bypass input FX for selected tracks.lua,f
+FX/BuyOne_Toggle bypass;offline state of all FX in a focused;selected item;take + visual indication (guide inside).lua,f
+FX/BuyOne_Update FX chain at object selection when one FX window at a time enabled.lua,f
+FX/Fabian_MFXlist.lua,f
+FX/Lokasenna_Adjust ReaSamplomatic 5000 Pitch Offset.lua,f
+FX/Lokasenna_Toggle FX bypass by track and slot.lua,f
+FX/amagalma_Calculate difference in LUFS for selected or all FX of focused FX chain.lua,f
+FX/amagalma_Center in screen the floating FX or FX Chain.lua,f
+FX/amagalma_Copy - Paste the selected or all the FX from the focused FX chain to all the selected items or tracks.lua,f
+FX/amagalma_Float centered exclusively the next FX for the current track.lua,f
+FX/amagalma_Float centered exclusively the previous FX for the current track.lua,f
+FX/amagalma_List parameters ID numbers and names for focused FX.lua,f
+FX/amagalma_Re-open and float the last touched and closed FX.lua,f
+FX/amagalma_Toggle wet 0-100% (or current value) for focused FX.lua,f
+FX/cfillion_Monitoring FX bypass bundle.lua,f
+FX/cfillion_Repair missing JSFX files in current project.lua,f
+FX/cfillion_Show ReaPack about dialog for the focused JSFX.lua,f
+FX/cfillion_Toggle bypass or offline of selected FX in the focused FX chain window.lua,f
+FX/cfillion_Toggle input FX bypass for selected tracks.lua,f
+"FX/daodan_Alt+shift+left click to exclusive solo FX (bypass others) in TCP, MCP FX list (background).lua",f
+FX/edgemeal_Copy FX from item under mouse to selected items.lua,f
+FX/edgemeal_Display last touched FX parameter.lua,f
+FX/edgemeal_Save and restore selected tracks floating FX windows (4 slots).lua,f
+FX/edgemeal_Save and restore selected tracks floating FX windows (4 slots),d
+FX/edgemeal_Save and restore selected tracks floating FX windows (4 slots)/edgemeal_Restore tracks floating FX windows.lua,f
+FX/edgemeal_Save and restore selected tracks floating FX windows (4 slots)/edgemeal_Save selected tracks floating FX windows.lua,f
+FX/edgemeal_Save selected tracks floating Input FX windows to slot.lua,f
+FX/edgemeal_Save selected tracks floating Input FX windows to slot,d
+FX/edgemeal_Save selected tracks floating Input FX windows to slot/edgemeal_Restore tracks floating Input fx windows from slot 1.lua,f
+FX/edgemeal_Save selected tracks floating Input FX windows to slot/edgemeal_Save selected tracks floating input FX windows to slot 1.lua,f
+FX/edgemeal_Toggle show monitoring FX chain.lua,f
+FX/jrtaylormusic_Get and propagate last touched FX parameter to all instances.lua,f
+FX/js_Track FX grouping.lua,f
+FX/kawa_TrackFXs_Routing_Matrix_DS_KW.lua,f
+FX/larryseyer_Live keys scripts.lua,f
+FX/larryseyer_Live keys scripts,d
+FX/larryseyer_Live keys scripts/action.lua,f
+FX/sexan_Lil FX Slot Homie.lua,f
+FX/spk77_Link selected tracks FX parameters.lua,f
+FX/tagirijus_FX list menu.lua,f
+FX/tagirijus_Toggle bypass non-instrument FX on selected track.lua,f
+FX/tilr_RS5K Mapper.lua,f
+FX/tilr_RS5K Mapper,d
+FX/tilr_RS5K Mapper/rtk.lua,f
+FX/tompad_FX chain AB.lua,f
+Items Editing,d
+Items Editing/80icio_Perfect Timing! - Audio Quantizer.lua,f
+Items Editing/Add project markers as cue points to selected items and replace source files.lua,f
+Items Editing/Argitoth_Select items with color of selected items.eel,f
+Items Editing/AtmanActive_Apply track-take FX to selected items and propagate new files to other items with same source.eel,f
+Items Editing/Breeder_spk77_GlueTools.lua,f
+Items Editing/BuyOne_Create pitch-rate (vari-speed) take envelope and render to new take.lua,f
+Items Editing/BuyOne_Delete selected item(s) and select next or previous (settings inside).lua,f
+Items Editing/BuyOne_Exclusively solo or mute only selected grouped items (settings inside).lua,f
+Items Editing/BuyOne_Explode MIDI note rows (pitch) to new items (keyboard note order).lua,f
+Items Editing/BuyOne_Explode multichannel MIDI to new one-channel items obeying keyboard note order.lua,f
+Items Editing/BuyOne_Manipulate overlapping items in lanes.lua,f
+Items Editing/BuyOne_Move items from one track to many or from many to one.lua,f
+"Items Editing/BuyOne_Propagate items in current region to other regions by name, color or index.lua",f
+Items Editing/BuyOne_Ripple edit per track when selected item length changes (settings inside).lua,f
+Items Editing/BuyOne_Split grouped items keeping splits in the same group as the originals.lua,f
+Items Editing/BuyOne_Split selected MIDI item at every note or chord.lua,f
+Items Editing/BuyOne_Swap 2 items (select both).lua,f
+Items Editing/Demoji_Next Variation.lua,f
+Items Editing/ED_Select items with take FX in active take.lua,f
+Items Editing/ED_Select items with take FX.lua,f
+Items Editing/ED_Set envelope to maximum value within time selection.lua,f
+Items Editing/ED_Set envelope to minimum value within time selection.lua,f
+Items Editing/ED_Toggle selecting all items on the track under mouse cursor.lua,f
+Items Editing/FnA_Unselect First-Last Selected Item.lua,f
+Items Editing/JRT_Split all items at time selection or edit cursor.lua,f
+Items Editing/JerContact_Zero crossing loop maker for items.lua,f
+Items Editing/Lokasenna_Fill selected MIDI item with notes... .lua,f
+Items Editing/Lokasenna_Fill time selection with empty items.lua,f
+Items Editing/Lokasenna_Insert empty item for each selected track.lua,f
+Items Editing/Lokasenna_Pad item start and end with 15 frames of silence.lua,f
+Items Editing/Lokasenna_Select all MIDI notes in selected items.lua,f
+Items Editing/Lokasenna_Set item start and end (spot mode).lua,f
+Items Editing/Lokasenna_Shuffle selected items to mouse cursor.lua,f
+Items Editing/Lokasenna_Smart fill gaps by stretching item tails.lua,f
+Items Editing/Lokasenna_Trim items to specified length.lua,f
+Items Editing/Lokasenna_Unselect all MIDI notes in selected items.lua,f
+Items Editing/MK Slicer (80icio MOD).lua,f
+Items Editing/Mordi_Move selected items content to previous cue (align with snap offset).lua,f
+Items Editing/Mordi_Move selected items content to previous cue (align with snap offset),d
+Items Editing/Mordi_Move selected items content to previous cue (align with snap offset)/Mordi_Move selected items content to next cue (align with snap offset).lua,f
+Items Editing/Mordi_spk77_Sort items by length.lua,f
+Items Editing/ak5k_Drums to MIDI.lua,f
+Items Editing/ak5k_Toms tool.lua,f
+Items Editing/amagalma_Add all completely visible items in arrange viewport to selection (for all completely visible tracks).lua,f
+Items Editing/amagalma_Add all completely visible items in arrange viewport to selection (for selected tracks).lua,f
+Items Editing/amagalma_Apply track-take FX to items (mono output) and place in new track.lua,f
+Items Editing/amagalma_Apply track-take FX to items (stereo output) and place in new track.lua,f
+Items Editing/amagalma_Close gaps (remove space) between all items of selected tracks.lua,f
+Items Editing/amagalma_Close gaps (remove space) between selected items.lua,f
+Items Editing/amagalma_Convert empty items with notes to dedicated video processor item named after the notes.lua,f
+Items Editing/amagalma_Copy - Paste items' edges' positions ( item start and end ).lua,f
+Items Editing/amagalma_Crossfade any overlapping items (even on different tracks).lua,f
+Items Editing/amagalma_Delete CC-Text-Sysex events by type for selected midi items' active takes.lua,f
+Items Editing/amagalma_Delete and retain selected items in project.lua,f
+Items Editing/amagalma_Delete crossfade under mouse cursor.lua,f
+"Items Editing/amagalma_Explode takes of items across children tracks, optionally mute and lock original items.lua",f
+Items Editing/amagalma_Explode takes of items across tracks (according to source files).lua,f
+Items Editing/amagalma_Explode video items to separate audio and video items in separate tracks.lua,f
+Items Editing/amagalma_Fill space between selected items with empty items.lua,f
+Items Editing/amagalma_Implode enclosed items as takes of longer items on the same track.lua,f
+Items Editing/amagalma_Implode items across tracks into takes (keep splits).lua,f
+Items Editing/amagalma_Move closest crossfade to mouse cursor.lua,f
+Items Editing/amagalma_Nudge to source preferred position (used by BWF) for selected items' active takes.lua,f
+Items Editing/amagalma_Remove selected items' active takes' source file cue points (WAV only) - NO UNDO.lua,f
+Items Editing/amagalma_Remove selected items' cue points and replace source file (WAV only).lua,f
+Items Editing/amagalma_Remove visible content (trim) behind items.lua,f
+Items Editing/amagalma_Remove visible fades from selected items.lua,f
+"Items Editing/amagalma_Set items' rate according to their BPM metadata tag, if present.lua",f
+Items Editing/amagalma_Show menu for all Normalize Items actions.lua,f
+Items Editing/amagalma_Smart Crossfade.lua,f
+Items Editing/amagalma_Snap MIDI item(s) edges to grid without changing content position.lua,f
+Items Editing/amagalma_Split item at mouse cursor position ( use defined crossfade and selection settings ).lua,f
+Items Editing/amagalma_Split item at mouse cursor position ( use defined crossfade and selection settings ),d
+Items Editing/amagalma_Split item at mouse cursor position ( use defined crossfade and selection settings )/amagalma_Split item at mouse cursor position ( Define crossfade and selection settings ).lua,f
+Items Editing/amagalma_Split items at timeline grid (with extra options).lua,f
+Items Editing/amagalma_Split items under mouse with selection option (selected items get priority over grouped).lua,f
+Items Editing/amagalma_Toggle guide line size between full arrange or item height.lua,f
+Items Editing/amagalma_Toggle show editing guide line on item under mouse cursor in Main Window or in MIDI Editor.lua,f
+Items Editing/az_Conform project using metadata (post-production tools).lua,f
+Items Editing/az_Conform project using metadata (post-production tools),d
+Items Editing/az_Conform project using metadata (post-production tools)/az_Conform project_Core.lua,f
+Items Editing/az_Conform project using metadata (post-production tools)/az_Rename takes with last used settings (post-production tools).lua,f
+Items Editing/az_Crop items on selected tracks by reference selected items (useful for ambiences).lua,f
+"Items Editing/az_Fade tool (work on context of mouse, razor or time selection).lua",f
+"Items Editing/az_Fade tool (work on context of mouse, razor or time selection)",d
+"Items Editing/az_Fade tool (work on context of mouse, razor or time selection)/az_Open options for az_Fade tool.lua",f
+"Items Editing/az_Fade tool (work on context of mouse, razor or time selection)/az_Options window for az_Fade tool.lua",f
+Items Editing/az_Open item copy in primary external editor with handles.lua,f
+Items Editing/az_Smart split items by mouse cursor.lua,f
+Items Editing/az_Smart split items by mouse cursor,d
+Items Editing/az_Smart split items by mouse cursor/az_Open options for az_Smart split items by mouse cursor.lua,f
+"Items Editing/az_Trim left, right or both item edges via mouse and razor.lua",f
+"Items Editing/az_Trim left, right or both item edges via mouse and razor",d
+"Items Editing/az_Trim left, right or both item edges via mouse and razor/az_Open options for az_Trim left, right or both item edges via mouse and razor.lua",f
+Items Editing/beaunus_Name item takes by last marker to cut item.lua,f
+Items Editing/bfut_Extract loop section under mouse cursor to new item.lua,f
+Items Editing/bfut_Select items of less than 1 sample in length.lua,f
+Items Editing/bfut_Split looped item into separate items.lua,f
+Items Editing/bfut_Trim to source media lengths (limit items lengths).lua,f
+Items Editing/bfut_Unselect items touching time selection.lua,f
+Items Editing/bfut_Unselect items within time selection.lua,f
+Items Editing/boringcactus_BeatPermute.lua,f
+Items Editing/cfillion_Move selected items to a FIPM lane.lua,f
+Items Editing/cfillion_Move selected items to one FIPM lane per color.lua,f
+Items Editing/cfillion_Set item end to cursor and resize trailing MIDI notes.lua,f
+Items Editing/cfillion_Show all saved nudge settings.lua,f
+Items Editing/cfillion_Split selected non-locked items at edit cursor.lua,f
+Items Editing/cool_MK Slicer.lua,f
+Items Editing/ilovemedia_Replace with an empty item.lua,f
+Items Editing/js_Comp items - Unmute item under mouse and mute overlapping items.lua,f
+Items Editing/js_Edit - Insert chased CCs at edit cursor in selected MIDI items.lua,f
+"Items Editing/js_Remove all CCs, pitch, channel pressure and program change events from all tracks.lua",f
+Items Editing/js_Render items INTO next take (and toggle freeze active take).lua,f
+Items Editing/js_Render items INTO next take (apply track FX and toggle freeze active take FX).lua,f
+Items Editing/kkkanten_Deselect odd-numbered items from selected items.lua,f
+Items Editing/mendel_Restore ripple mode from persistent ExtState.lua,f
+Items Editing/mendel_Save ripple mode to persistent ExtState.lua,f
+Items Editing/mordi_Align grouped items to selected items respectively.lua,f
+"Items Editing/mordi_Glue items, add take markers and name after first item.lua",f
+Items Editing/mordi_Move cursor or content to next or previous transient after X ms silence.lua,f
+Items Editing/mordi_Move cursor or content to next or previous transient after X ms silence,d
+Items Editing/mordi_Move cursor or content to next or previous transient after X ms silence/Mordi_Move to next transient after X ms silence.lua,f
+Items Editing/mordi_Move cursor or content to next or previous transient after X ms silence/Mordi_Move to previous transient after X ms silence.lua,f
+Items Editing/mordi_Move cursor or content to next or previous transient after X ms silence/Mordi_Scroll item content to next transient after X ms silence.lua,f
+Items Editing/mordi_Move cursor or content to next or previous transient after X ms silence/Mordi_Scroll item content to previous transient after X ms silence.lua,f
+Items Editing/mordi_Move selected items to markers with the same name as the active take.lua,f
+Items Editing/mordi_Move selected items to new individual tracks.lua,f
+Items Editing/mrtnz_Preview item from Starkovsky.lua,f
+Items Editing/pandabot_Copy and paste rhythm.lua,f
+Items Editing/pandabot_Copy and paste rhythm,d
+Items Editing/pandabot_Copy and paste rhythm/pandabot_Copy rhythm.lua,f
+Items Editing/pandabot_Copy and paste rhythm/pandabot_Paste rhythm.lua,f
+Items Editing/pandabot_Extend items by note divisions.lua,f
+Items Editing/pandabot_Extend items by note divisions,d
+Items Editing/pandabot_Extend items by note divisions/pandabot_Extend items by eighth note.lua,f
+Items Editing/pandabot_Extend items by note divisions/pandabot_Extend items by hundred twenty eighth note.lua,f
+Items Editing/pandabot_Extend items by note divisions/pandabot_Extend items by quarter note.lua,f
+Items Editing/pandabot_Extend items by note divisions/pandabot_Extend items by sixteenth note.lua,f
+Items Editing/pandabot_Extend items by note divisions/pandabot_Extend items by sixty fourth note.lua,f
+Items Editing/pandabot_Extend items by note divisions/pandabot_Extend items by thirty second note.lua,f
+Items Editing/pandabot_Isolate items by note divisions.lua,f
+Items Editing/pandabot_Isolate items by note divisions,d
+Items Editing/pandabot_Isolate items by note divisions/pandabot_Isolate items by eighth note.lua,f
+Items Editing/pandabot_Isolate items by note divisions/pandabot_Isolate items by hundred twenty eighth note.lua,f
+Items Editing/pandabot_Isolate items by note divisions/pandabot_Isolate items by quarter note.lua,f
+Items Editing/pandabot_Isolate items by note divisions/pandabot_Isolate items by sixteenth note.lua,f
+Items Editing/pandabot_Isolate items by note divisions/pandabot_Isolate items by sixty fourth note.lua,f
+Items Editing/pandabot_Isolate items by note divisions/pandabot_Isolate items by thirty second note.lua,f
+Items Editing/pandabot_Isolate time selection by note divisions.lua,f
+Items Editing/pandabot_Isolate time selection by note divisions,d
+Items Editing/pandabot_Isolate time selection by note divisions/pandabot_Isolate time selection by eighth note.lua,f
+Items Editing/pandabot_Isolate time selection by note divisions/pandabot_Isolate time selection by hundred twenty eighth note.lua,f
+Items Editing/pandabot_Isolate time selection by note divisions/pandabot_Isolate time selection by quarter note.lua,f
+Items Editing/pandabot_Isolate time selection by note divisions/pandabot_Isolate time selection by sixteenth note.lua,f
+Items Editing/pandabot_Isolate time selection by note divisions/pandabot_Isolate time selection by sixty fourth note.lua,f
+Items Editing/pandabot_Isolate time selection by note divisions/pandabot_Isolate time selection by thirty second note.lua,f
+Items Editing/pandabot_Select every N items within selection.eel,f
+Items Editing/pandabot_Select every N tracks within selection.eel,f
+Items Editing/rodilab_Duplicate items or tracks (depending on focus and time selection).lua,f
+Items Editing/rodilab_Explode multichannel items to mono items in new tracks (without render).lua,f
+Items Editing/rodilab_Implode items on same track into takes (align with snap offset).lua,f
+Items Editing/rodilab_Implode mono items into stereo item.lua,f
+Items Editing/rodilab_Limit items edges at source start and stop.lua,f
+Items Editing/rodilab_Match criteria (match with BWF and iXML metadata).lua,f
+Items Editing/rodilab_Move items to synchronize with the TimeRef of the first selected item (BWF metadata).lua,f
+"Items Editing/rodilab_Move items, preserving crossfade lengths.lua",f
+"Items Editing/rodilab_Move items, preserving crossfade lengths",d
+"Items Editing/rodilab_Move items, preserving crossfade lengths/Move items left, preserving crossfade lengths.lua",f
+"Items Editing/rodilab_Move items, preserving crossfade lengths/Move items right, preserving crossfade lengths.lua",f
+Items Editing/rodilab_Move selected notes to a new MIDI item.lua,f
+Items Editing/rodilab_Reorganize vertically all items in selected tracks  according to track index metadata.lua,f
+"Items Editing/rodilab_Smart copy, and move cursor to start of items (if copying items).lua",f
+"Items Editing/rodilab_Smart cut, and move cursor to start of items (if cuting items).lua",f
+Items Editing/rodilab_Trim oversized edges.lua,f
+Items Editing/solger_Smart split MIDI item.lua,f
+Items Editing/spk77_Copy items and store positions.eel,f
+Items Editing/spk77_Glue selected items preserving names.eel,f
+Items Editing/spk77_Paste items and recall positions.eel,f
+Items Editing/spk77_Remove contents of time sel (from selected items).eel,f
+Items Editing/spk77_Replace selected items with item under mouse cursor.lua,f
+Items Editing/spk77_Select every N-th item within time selection.eel,f
+Items Editing/spk77_Select items within time selection on selected tracks.eel,f
+Items Editing/spk77_Split all items at edit cursor.lua,f
+Items Editing/spk77_Split all non-locked MIDI items at edit cursor.lua,f
+Items Editing/spk77_Split all non-locked audio items at edit cursor.lua,f
+Items Editing/spk77_Split and implode items across tracks into takes.eel,f
+Items Editing/spk77_Split selected items at mouse cursor.eel,f
+Items Editing/tagirijus_Open item and center track.lua,f
+Items Editing/triode_Track-based item selection.lua,f
+Items Editing/triode_Track-based item selection,d
+Items Editing/triode_Track-based item selection/triode_Individual item range selection (compatible with track-based item selection).lua,f
+Items Editing/triode_Track-based item selection/triode_Individual item selection (compatible with track-based item selection).lua,f
+Items Editing/triode_Track-based item selection/triode_Individual non-contiguous item selection (compatible with track-based item selection).lua,f
+Items Editing/triode_Track-based item selection/triode_Play-Stop Toggle (compatible with track based item selection).lua,f
+Items Editing/triode_Track-based item selection/triode_Record Toggle (compatible with track based item selection).lua,f
+Items Editing/triode_Track-based item selection/triode_Track-based item range selection.lua,f
+Items Editing/triode_Track-based item selection/triode_Track-based item selection.lua,f
+Items Editing/triode_Track-based item selection/triode_Track-based non-contiguous item selection.lua,f
+Items Editing/triode_Track-based item selection/triode_Track-based split items (select left).lua,f
+Items Editing/triode_Track-based item selection/triode_Track-based split items (select right).lua,f
+Items Editing/triode_Track-based item selection/triode_Unselect all items (track-based item selection).lua,f
+Items Properties,d
+"Items Properties/BuyOne_Apply fade-in, fade-out and crossfade to selected items.lua",f
+Items Properties/BuyOne_Fade presets.lua,f
+Items Properties/IXix_delete selected items active take envelopes.lua,f
+Items Properties/Lokasenna_Item properties - Loop item source - On and Off.lua,f
+Items Properties/Lokasenna_Item selection follows the edit cursor for selected tracks.lua,f
+Items Properties/Lokasenna_Toggle item under mouse cursor's image between notes and background.lua,f
+Items Properties/Lokasenna_Toggle selected item's image between notes and background.lua,f
+Items Properties/Lokasenna_Track selection follows item selection.lua,f
+Items Properties/Nantho_Item Auto-Gain Staging - Peak vs. RMS.lua,f
+Items Properties/Nantho_item Auto Gain Staging - Peak vs. LUFS.lua,f
+Items Properties/acendan_Set subprojects in selected items to custom color slot.lua,f
+Items Properties/acendan_Set subprojects in selected items to custom color slot,d
+Items Properties/acendan_Set subprojects in selected items to custom color slot/acendan_Set subprojects in selected items to color.lua,f
+Items Properties/acendan_Set subprojects in selected items to custom color slot/acendan_Set subprojects in selected items to random colors.lua,f
+Items Properties/acendan_Set subprojects in selected items to custom color slot/acendan_Set subprojects in selected items to random custom colors.lua,f
+Items Properties/amagalma_Apply track fader volume to all items in selected tracks and reset faders to 0dB.lua,f
+Items Properties/amagalma_Choose active take for item under mouse (show menu).lua,f
+Items Properties/amagalma_Disable 'No autofades property for selected items.lua,f
+Items Properties/amagalma_Enable 'No autofades' property for selected items.lua,f
+Items Properties/amagalma_Explode selected item active take to new track (remove take from original item).lua,f
+Items Properties/amagalma_Group selected items vertically.lua,f
+Items Properties/amagalma_Lock all items in project to their active take (mouse click will not change active take).lua,f
+Items Properties/amagalma_Name selected items notes after the region they are in.lua,f
+Items Properties/amagalma_Paste text from clipboard to selected items' notes (one line per item).lua,f
+Items Properties/amagalma_Select all items in track that have exactly the same video processors as the selected item (unselect original item).lua,f
+Items Properties/amagalma_Select all items in track that have exactly the same video processors as the selected item.lua,f
+Items Properties/amagalma_Select next item with take FX.lua,f
+Items Properties/amagalma_Select previous item with take FX.lua,f
+Items Properties/amagalma_Switch unlocked items only to previous or next take bundle.lua,f
+Items Properties/cfillion_Set item volume control mode.lua,f
+Items Properties/mordi_Rename take markers from 1 to X.lua,f
+"Items Properties/rodilab_Loop section of audiomidi item source within time selection, if any.lua",f
+Items Properties/rodilab_Rename takes and item notes with BWF and iXML metadata.lua,f
+Items Properties/rodilab_Set items snap offset to max peak.lua,f
+Items Properties/spk77_Breeder_PL9_Copy paste item properties (incl BWF).eel,f
+Items Properties/spk77_Export item names and time stamps to text file.lua,f
+Items Properties/spk77_Get max peak val and pos from take_function.lua,f
+Items Properties/spk77_Normalize selected items to given range.eel,f
+Items Properties/spk77_Rename items to track name.eel,f
+Items Properties/spk77_Trim item volumes.eel,f
+Items Properties/tagirijus_Toggle loop source on item under cursor in selected track.lua,f
+Items Properties/willdevelop_Pitch scale generator.lua,f
+Items Properties/yatsumehole_Turn item pitch in the selected track into MIDI notes.lua,f
+MIDI Editor,d
+MIDI Editor/BuyOne_Convert selected notes to dotted (settings inside).lua,f
+MIDI Editor/BuyOne_Copy or Move all notes and-or other MIDI events to specified MIDI channels.lua,f
+MIDI Editor/BuyOne_Copy or Move selected notes and-or other MIDI events in visible lanes to specified MIDI channels.lua,f
+MIDI Editor/BuyOne_Insert note at constant velocity depending on dummy toggle scripts.lua,f
+MIDI Editor/BuyOne_Insert note at constant velocity set via a dialogue (guide inside).lua,f
+MIDI Editor/BuyOne_Move pitch cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor,d
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Add notes at pitch cursor to selection.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Deselect only notes at pitch cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move edit and pitch cursors to the next note relative to edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move edit and pitch cursors to the previous note relative to edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to selected note.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the first note left of edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the first note right of edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the first note.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the first of selected notes.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the highest note left of edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the highest note right of edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the highest note.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the highest of selected notes.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the last note.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the last of selected notes.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the lowest note left of edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the lowest note right of edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the lowest note.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the lowest of selected notes.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the note ending at edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the note nearest to or under edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Move pitch cursor to the note starting at edit cursor.lua,f
+MIDI Editor/BuyOne_Move pitch cursor/BuyOne_Select only notes at pitch cursor.lua,f
+MIDI Editor/BuyOne_Move selected notes to a new MIDI item.lua,f
+MIDI Editor/BuyOne_Paste notes at edit cursor obeying pitch cursor position.lua,f
+MIDI Editor/BuyOne_Switch to next;previous active CC envelope.lua,f
+MIDI Editor/Buy_One_Time selection - set start ; end point.lua,f
+MIDI Editor/Flaneurette_GuitarChorder.py,f
+MIDI Editor/Flaneurette_ReaChorder.py,f
+MIDI Editor/Flaneurette_ReaChorder,d
+MIDI Editor/Flaneurette_ReaChorder/LICENSE.txt,f
+MIDI Editor/Flaneurette_ReaChorder/ReaChorderBassSection.ini,f
+MIDI Editor/Flaneurette_ReaChorder/ReaChorderChordSection.ini,f
+MIDI Editor/Flaneurette_ReaChorder/ReaChorderDrumSection.ini,f
+MIDI Editor/Flaneurette_ReaChorder/ReaChorderGuitarSection.ini,f
+MIDI Editor/Flaneurette_ReaChorder/ReaChorderMain.ini,f
+MIDI Editor/Flaneurette_ReaChorder/ReaChorderMelodySection.ini,f
+MIDI Editor/Flaneurette_ReaChorder/_getdirectory_.py,f
+MIDI Editor/Flaneurette_ReaChorder/bass_section.py,f
+MIDI Editor/Flaneurette_ReaChorder/chord_section.py,f
+MIDI Editor/Flaneurette_ReaChorder/debug.py,f
+MIDI Editor/Flaneurette_ReaChorder/drum_section.py,f
+MIDI Editor/Flaneurette_ReaChorder/drumpatterns.json,f
+MIDI Editor/Flaneurette_ReaChorder/guitar_section.py,f
+MIDI Editor/Flaneurette_ReaChorder/melody_section.py,f
+MIDI Editor/Flaneurette_ReaChorder/reaChord_data.py,f
+MIDI Editor/Flaneurette_ReaChorder/reaper_track.py,f
+MIDI Editor/Flaneurette_ReaChorder/rs_midi.py,f
+MIDI Editor/Flaneurette_ReaChorder/rs_statemanager.py,f
+MIDI Editor/Flaneurette_ReaChorder/scales.py,f
+MIDI Editor/Flaneurette_ReaChorder/screenshot.png,f
+MIDI Editor/Flaneurette_ReaChorder/wizard_section.py,f
+MIDI Editor/FnA_Join selected overlapping and consecutive notes with spacing below threshold - input and no input versions.lua,f
+MIDI Editor/JRT_Navigate-Next or previous note OR measure.lua,f
+MIDI Editor/JRT_Navigate-Next or previous note OR measure,d
+MIDI Editor/JRT_Navigate-Next or previous note OR measure/JRT_Navigate-Next note OR measure.lua,f
+MIDI Editor/JRT_Navigate-Next or previous note OR measure/JRT_Navigate-Previous note OR measure.lua,f
+MIDI Editor/JRT_Navigate-Zoom vertically OR move notes up or down ignoring key.lua,f
+MIDI Editor/JRT_Navigate-Zoom vertically OR move notes up or down ignoring key,d
+MIDI Editor/JRT_Navigate-Zoom vertically OR move notes up or down ignoring key/JRT_Navigate-Zoom in vertically OR move notes up ignoring key.lua,f
+MIDI Editor/JRT_Navigate-Zoom vertically OR move notes up or down ignoring key/JRT_Navigate-Zoom out vertically OR move notes down ignoring key.lua,f
+MIDI Editor/JRT_Scroll view OR move notes up or down.lua,f
+MIDI Editor/JRT_Scroll view OR move notes up or down,d
+MIDI Editor/JRT_Scroll view OR move notes up or down/JRT_Navigate-Scroll view OR move notes down.lua,f
+MIDI Editor/JRT_Scroll view OR move notes up or down/JRT_Navigate-Scroll view OR move notes up.lua,f
+MIDI Editor/Lokasenna_CC Ryder.lua,f
+MIDI Editor/Lokasenna_CC Ryder,d
+MIDI Editor/Lokasenna_CC Ryder/restore_1.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_10.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_11.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_12.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_13.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_14.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_15.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_16.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_17.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_18.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_19.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_2.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_20.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_3.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_4.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_5.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_6.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_7.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_8.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_9.png,f
+MIDI Editor/Lokasenna_CC Ryder/restore_label.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_1.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_10.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_11.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_12.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_13.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_14.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_15.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_16.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_17.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_18.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_19.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_2.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_20.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_3.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_4.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_5.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_6.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_7.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_8.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_9.png,f
+MIDI Editor/Lokasenna_CC Ryder/save_label.png,f
+MIDI Editor/Lokasenna_Convert current scale to ix_scale.lua,f
+MIDI Editor/Lokasenna_Copy values from selected midi notes.lua,f
+MIDI Editor/Lokasenna_Delete all notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Delete note under mouse cursor.lua,f
+MIDI Editor/Lokasenna_Delete selected notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically,d
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 1 semitone.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 10 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 11 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 2 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 3 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 4 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 5 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 6 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 7 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 8 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes down 9 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 1 semitone.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 10 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 11 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 2 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 3 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 4 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 5 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 6 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 7 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 8 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes chromatically/Lokasenna_Duplicate selected notes up 9 semitones.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically,d
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a fifth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a fourth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a ninth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a second diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a seventh diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a sixth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a tenth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down a third diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down an eighth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes down an eleventh diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a fifth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a fourth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a ninth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a second diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a seventh diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a sixth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a tenth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up a third diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up an eighth diatonically.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes diatonically/Lokasenna_Duplicate selected notes up an eleventh diatonically.lua,f
+MIDI Editor/Lokasenna_Invert selected CC event values.lua,f
+MIDI Editor/Lokasenna_MIDI Note Selector.lua,f
+MIDI Editor/Lokasenna_MIDI Randomization Tool.lua,f
+MIDI Editor/Lokasenna_Mute all notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Mute selected notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Pedal Steel.lua,f
+MIDI Editor/Lokasenna_Pedal Steel,d
+MIDI Editor/Lokasenna_Pedal Steel/grid_1.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_10.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_100.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_104.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_108.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_112.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_116.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_12.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_120.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_14.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_16.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_18.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_2.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_20.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_22.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_24.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_28.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_3.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_32.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_36.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_4.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_40.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_44.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_48.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_5.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_52.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_56.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_6.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_60.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_64.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_68.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_7.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_72.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_76.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_8.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_80.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_84.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_88.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_92.png,f
+MIDI Editor/Lokasenna_Pedal Steel/grid_96.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_+1.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_-1.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_10.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_20.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_30.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_40.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_50.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_60.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_70.png,f
+MIDI Editor/Lokasenna_Pedal Steel/left_80.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_B1-A#2.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_B2-E4.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_D#3-G#4.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_D2-C#3.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_E2-D#3.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_E3-A4.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_F#2-F3.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_F#3-B4.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_G#2-C#4.png,f
+MIDI Editor/Lokasenna_Pedal Steel/range_G#3-C#5.png,f
+MIDI Editor/Lokasenna_Pedal Steel/top_CC1.png,f
+MIDI Editor/Lokasenna_Pedal Steel/top_CC2.png,f
+MIDI Editor/Lokasenna_Pedal Steel/top_CC3.png,f
+MIDI Editor/Lokasenna_Pedal Steel/top_CC4.png,f
+MIDI Editor/Lokasenna_Pedal Steel/top_Main.png,f
+MIDI Editor/Lokasenna_Select note and note row under mouse cursor.lua,f
+MIDI Editor/Lokasenna_Select notes above or below note number... .lua,f
+MIDI Editor/Lokasenna_Set selected note lengths to at least X.lua,f
+MIDI Editor/Lokasenna_Theory Helper.lua,f
+MIDI Editor/Mordi-ahmusic_Search selected notes in scale finder.lua,f
+MIDI Editor/Mordi_Search selected notes in chord finder.lua,f
+MIDI Editor/amagalma_Delete CC-Text-Sysex events by type.lua,f
+MIDI Editor/amagalma_MIDI note velocity Statistics - compress or expand above and below threshold.lua,f
+MIDI Editor/cfillion_Clamp velocity of selected MIDI notes.lua,f
+MIDI Editor/cfillion_Set space between selected notes from grid size.lua,f
+MIDI Editor/cfillion_Step sequencing (replace mode).jsfx,f
+MIDI Editor/cfillion_Step sequencing (replace mode).lua,f
+MIDI Editor/cfillion_Toggle MIDI preview on transport change.lua,f
+MIDI Editor/daodan_Resample notes.lua,f
+MIDI Editor/daodan_Resample notes,d
+MIDI Editor/daodan_Resample notes/Resample Notes Presets,d
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Duplicate notes octave up (with fx).lua,f
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Duplicate notes octave up.lua,f
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Resample notes default.lua,f
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Reverse notes and sample +pitch.lua,f
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Reverse notes and sample.lua,f
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Reversed on midi ch 2.lua,f
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Reversed on new track.lua,f
+MIDI Editor/daodan_Resample notes/Resample Notes Presets/daodan_Swell FX (reverse sample).lua,f
+MIDI Editor/daodan_Resample notes/daodan_Resample notes - GUI.lua,f
+MIDI Editor/daodan_Resample notes/daodan_Resample notes.lua,f
+MIDI Editor/edgemeal_Close all floating MIDI windows.lua,f
+MIDI Editor/eriklandskov_Select all MIDI notes that share MIDI channel with selection.lua,f
+MIDI Editor/gofer_spk77_Smooth CCs.eel,f
+MIDI Editor/js_Deselect all MIDI except in active channel of active take.lua,f
+MIDI Editor/js_Deselect all events outside time selection (from all tracks).lua,f
+MIDI Editor/js_Fit all selected events to time selection.lua,f
+MIDI Editor/js_Fit selected events to time selection in lane under mouse.lua,f
+MIDI Editor/js_Fit selected events to time selection in last clicked lane.lua,f
+"MIDI Editor/js_Insert CC or pitch at mouse position, leaving other selected.lua",f
+MIDI Editor/js_Insert pitch reset at start of each selected note (all editable takes).lua,f
+"MIDI Editor/js_LFO Tool (MIDI editor version, apply to existing CCs or velocities in lane under mouse).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, apply to existing CCs or velocities in last clicked lane).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs in time selection in lane under mouse).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs in time selection in last clicked lane).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs under selected notes in lane under mouse).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs under selected notes in last clicked lane).lua",f
+MIDI Editor/js_MIDI Inspector.lua,f
+MIDI Editor/js_Mouse editing - Arch and Tilt.cur,f
+MIDI Editor/js_Mouse editing - Connect nodes.lua,f
+MIDI Editor/js_Mouse editing - Draw LFO.lua,f
+MIDI Editor/js_Mouse editing - Draw ramp.lua,f
+MIDI Editor/js_Mouse editing - Extract nodes.cur,f
+MIDI Editor/js_Mouse editing - Extract nodes.lua,f
+MIDI Editor/js_Mouse editing - Multi compress.cur,f
+MIDI Editor/js_Mouse editing - Multi tool.lua,f
+MIDI Editor/js_Mouse editing - Redo.cur,f
+MIDI Editor/js_Mouse editing - Run script that is armed in toolbar.lua,f
+MIDI Editor/js_Mouse editing - Scale bottom.cur,f
+MIDI Editor/js_Mouse editing - Scale top.cur,f
+MIDI Editor/js_Mouse editing - Slice notes.cur,f
+MIDI Editor/js_Mouse editing - Slice notes.lua,f
+MIDI Editor/js_Mouse editing - Stretch bottom.cur,f
+MIDI Editor/js_Mouse editing - Stretch top.cur,f
+MIDI Editor/js_Mouse editing - Swipe select.lua,f
+MIDI Editor/js_Mouse editing - Undo.cur,f
+MIDI Editor/js_Notation - Select all notes that have customized display lengths or positions.lua,f
+MIDI Editor/js_Notation - Select notes by notation keywords.lua,f
+MIDI Editor/js_Notation - Select notes by user-supplied notation text.lua,f
+MIDI Editor/js_Notation - Set beaming of selected notes to custom rhythm.lua,f
+MIDI Editor/js_Notation - Set display length of selected notes to double and add staccato articulation.lua,f
+MIDI Editor/js_Notation - Set display length of selected notes to quadruple and add staccatissimo articulation.lua,f
+MIDI Editor/js_Notation - Set displayed length of selected notes to custom value.lua,f
+MIDI Editor/js_Option - Selecting single note or CC in active take sets channel for new events.lua,f
+MIDI Editor/js_Option - Switching active take sets channel for new events to channel of existing events.lua,f
+MIDI Editor/js_Option - Toggle skip redundant events when inserting CCs.lua,f
+MIDI Editor/js_Panic - Stop all keystroke intercepts by scripts.lua,f
+MIDI Editor/js_Remove redundant CCs (from selected events in lane under mouse).lua,f
+MIDI Editor/js_Remove redundant CCs (from selected events in last clicked lane).lua,f
+MIDI Editor/js_Remove redundant CCs.lua,f
+MIDI Editor/js_Select and deselect MIDI notes by step pattern.lua,f
+MIDI Editor/js_Select channel for new events for inline MIDI editor under mouse.lua,f
+MIDI Editor/js_Set time selection to selected events in lane under mouse.lua,f
+MIDI Editor/js_Set time selection to selected events in last clicked lane.lua,f
+MIDI Editor/js_Tilt selected events in lane under mouse to fit both sides.lua,f
+MIDI Editor/js_Zoom MIDI editor to 5 measures at mouse position.lua,f
+MIDI Editor/kl_Preset velocity.lua,f
+MIDI Editor/kl_Preset velocity,d
+MIDI Editor/kl_Preset velocity/Note Preview.jsfx,f
+MIDI Editor/kl_Preset velocity/Velocity Slider.jsfx,f
+MIDI Editor/pandabot_Select every N notes within selection.eel,f
+MIDI Editor/spk77_Add to selection next note at same pitch.eel,f
+MIDI Editor/spk77_Add to selection previous note at same pitch.eel,f
+MIDI Editor/spk77_MIDI velocity tool.eel,f
+MIDI Editor/spk77_Move edit cursor to start of next note + preview.eel,f
+MIDI Editor/spk77_Move edit cursor to start of next note.eel,f
+MIDI Editor/spk77_Move edit cursor to start of previous measure.eel,f
+MIDI Editor/spk77_Move edit cursor to start of previous note.eel,f
+MIDI Editor/spk77_Remove redundant CCs.eel,f
+MIDI Editor/spk77_Restrict polyphony.eel,f
+MIDI Editor/spk77_Select all MIDI notes and events right of cursor.eel,f
+MIDI Editor/spk77_Set random velocities for selected notes.eel,f
+MIDI Editor/spk77_Split selected takes to MIDI notes boundaries.eel,f
+MIDI Editor/talagan_Distribute MIDI notes evenly action.lua,f
+MIDI Editor/talagan_Distribute MIDI notes evenly lib.lua,f
+MIDI Editor/talagan_Find overlapping notes.lua,f
+MIDI Editor/talagan_Find overlapping notes,d
+MIDI Editor/talagan_Find overlapping notes/actions,d
+MIDI Editor/talagan_Find overlapping notes/actions/talagan_Find overlapping notes in active take and select them.lua,f
+MIDI Editor/talagan_Find overlapping notes/actions/talagan_Find overlapping notes in project and report items.lua,f
+MIDI Editor/talagan_Find overlapping notes/overlapping_lib.lua,f
+MIDI Editor/talagan_Legatool.lua,f
+MIDI Editor/talagan_Legatool,d
+MIDI Editor/talagan_Legatool/app.lua,f
+MIDI Editor/talagan_Legatool/ext,d
+MIDI Editor/talagan_Legatool/ext/dependencies.lua,f
+MIDI Editor/talagan_Legatool/ext/imgui.lua,f
+MIDI Editor/talagan_Legatool/modules,d
+MIDI Editor/talagan_Legatool/modules/context.lua,f
+MIDI Editor/talagan_Legatool/modules/debug.lua,f
+MIDI Editor/talagan_Legatool/modules/log.lua,f
+MIDI Editor/talagan_Legatool/modules/settings.lua,f
+MIDI Editor/talagan_Legatool/modules/snap.lua,f
+MIDI Editor/talagan_Legatool/modules/utils.lua,f
+MIDI Editor/talagan_MaCCLane.lua,f
+MIDI Editor/talagan_MaCCLane,d
+MIDI Editor/talagan_MaCCLane/actions,d
+MIDI Editor/talagan_MaCCLane/actions/generic_action.lua,f
+MIDI Editor/talagan_MaCCLane/app.lua,f
+MIDI Editor/talagan_MaCCLane/classes,d
+MIDI Editor/talagan_MaCCLane/classes/add_tab_tab.lua,f
+MIDI Editor/talagan_MaCCLane/classes/combo_search.lua,f
+MIDI Editor/talagan_MaCCLane/classes/enum.lua,f
+MIDI Editor/talagan_MaCCLane/classes/global_scope_repo.lua,f
+MIDI Editor/talagan_MaCCLane/classes/midi_editor_context.lua,f
+MIDI Editor/talagan_MaCCLane/classes/multi_export_window.lua,f
+MIDI Editor/talagan_MaCCLane/classes/settings_window.lua,f
+MIDI Editor/talagan_MaCCLane/classes/tab.lua,f
+MIDI Editor/talagan_MaCCLane/classes/tab_editor.lua,f
+MIDI Editor/talagan_MaCCLane/classes/tab_popup_menu.lua,f
+MIDI Editor/talagan_MaCCLane/classes/template_hierarchy.lua,f
+MIDI Editor/talagan_MaCCLane/data,d
+MIDI Editor/talagan_MaCCLane/data/_PUT_YOUR_MACCLANE_TEMPLATES_HERE.md,f
+MIDI Editor/talagan_MaCCLane/data/toolbar_icons,d
+MIDI Editor/talagan_MaCCLane/data/toolbar_icons/toolbar_macclane.png,f
+MIDI Editor/talagan_MaCCLane/ext,d
+MIDI Editor/talagan_MaCCLane/ext/dependencies.lua,f
+MIDI Editor/talagan_MaCCLane/images,d
+MIDI Editor/talagan_MaCCLane/images/read.lua,f
+MIDI Editor/talagan_MaCCLane/lib,d
+MIDI Editor/talagan_MaCCLane/lib/inspect.lua,f
+MIDI Editor/talagan_MaCCLane/lib/json.lua,f
+MIDI Editor/talagan_MaCCLane/modules,d
+MIDI Editor/talagan_MaCCLane/modules/action_interface.lua,f
+MIDI Editor/talagan_MaCCLane/modules/actions.lua,f
+MIDI Editor/talagan_MaCCLane/modules/cc_lane_list.lua,f
+MIDI Editor/talagan_MaCCLane/modules/chunk.lua,f
+MIDI Editor/talagan_MaCCLane/modules/context.lua,f
+MIDI Editor/talagan_MaCCLane/modules/debug.lua,f
+MIDI Editor/talagan_MaCCLane/modules/defines.lua,f
+MIDI Editor/talagan_MaCCLane/modules/file.lua,f
+MIDI Editor/talagan_MaCCLane/modules/grid.lua,f
+MIDI Editor/talagan_MaCCLane/modules/log.lua,f
+MIDI Editor/talagan_MaCCLane/modules/midi.lua,f
+MIDI Editor/talagan_MaCCLane/modules/modifiers.lua,f
+MIDI Editor/talagan_MaCCLane/modules/piano_roll.lua,f
+MIDI Editor/talagan_MaCCLane/modules/pitch_snap.lua,f
+MIDI Editor/talagan_MaCCLane/modules/serializing.lua,f
+MIDI Editor/talagan_MaCCLane/modules/settings.lua,f
+MIDI Editor/talagan_MaCCLane/modules/tab_params.lua,f
+MIDI Editor/talagan_MaCCLane/modules/tab_state.lua,f
+MIDI Editor/talagan_MaCCLane/modules/timeline.lua,f
+MIDI Editor/talagan_MaCCLane/modules/utils.lua,f
+MIDI Editor/talagan_MaCCLane/modules/vellane.lua,f
+MIDI Editor/talagan_OneSmallStep.lua,f
+MIDI Editor/talagan_OneSmallStep,d
+MIDI Editor/talagan_OneSmallStep/One Small Step Helper.jsfx,f
+MIDI Editor/talagan_OneSmallStep/actions,d
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change edit mode - (MIDI).lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change edit mode.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change input mode - (MIDI).lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change input mode.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change note len - (MIDI).lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change note len modifier - (MIDI).lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change note len modifier.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change note len param source - (MIDI).lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change note len param source.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Change note len.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Cleanup helper JSFXs.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Decrease note len.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Edit Action.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Increase note len.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Playback.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Set or remove operation marker.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Set or remove playback marker.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Toggle Debugger.lua,f
+MIDI Editor/talagan_OneSmallStep/actions/talagan_OneSmallStep Toggle armed.lua,f
+MIDI Editor/talagan_OneSmallStep/classes,d
+MIDI Editor/talagan_OneSmallStep/classes/engine_lib.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/helper_lib.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/input_managers,d
+MIDI Editor/talagan_OneSmallStep/classes/input_managers/KeyActivityManager.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/input_managers/KeyPressActivityManager.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/input_managers/KeyReleaseActivityManager.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/lib,d
+MIDI Editor/talagan_OneSmallStep/classes/lib/MIDIUtils.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules,d
+MIDI Editor/talagan_OneSmallStep/classes/modules/action_triggers.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/articulations.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/debugger.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/defines.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/edition.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/focus.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/markers.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/modifiers.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/notes.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/settings.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/snap.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/target.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/modules/time.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations,d
+MIDI Editor/talagan_OneSmallStep/classes/operations/generic.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations/insert.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations/navigate.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations/repitch.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations/replace.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations/stretch.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations/stuff.lua,f
+MIDI Editor/talagan_OneSmallStep/classes/operations/write.lua,f
+MIDI Editor/talagan_OneSmallStep/images,d
+MIDI Editor/talagan_OneSmallStep/images/edit_mode_insert.lua,f
+MIDI Editor/talagan_OneSmallStep/images/edit_mode_navigate.lua,f
+MIDI Editor/talagan_OneSmallStep/images/edit_mode_repitch.lua,f
+MIDI Editor/talagan_OneSmallStep/images/edit_mode_replace.lua,f
+MIDI Editor/talagan_OneSmallStep/images/edit_mode_write.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_1.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_1_16.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_1_2.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_1_4.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_1_8.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_1_n.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_2.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_2_3.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_3_2.lua,f
+MIDI Editor/talagan_OneSmallStep/images/frac_4.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_compress.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_insert_back.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_insert_forward.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_navigate_back.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_navigate_forward.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_repitch_back.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_repitch_forward.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_replace_back.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_replace_forward.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_stretch.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_stuff.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_unstuff.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_write_back.lua,f
+MIDI Editor/talagan_OneSmallStep/images/indicator_write_forward.lua,f
+MIDI Editor/talagan_OneSmallStep/images/input_mode_action.lua,f
+MIDI Editor/talagan_OneSmallStep/images/input_mode_keyboard_press.lua,f
+MIDI Editor/talagan_OneSmallStep/images/input_mode_keyboard_release.lua,f
+MIDI Editor/talagan_OneSmallStep/images/input_mode_pedal.lua,f
+MIDI Editor/talagan_OneSmallStep/images/marker.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_1.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_1_16.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_1_2.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_1_32.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_1_4.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_1_64.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_1_8.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_dotted.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_highlighting.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_len_mode_auto.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_len_mode_inote.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_len_mode_oss.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_len_mode_pgrid.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_modified.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_triplet.lua,f
+MIDI Editor/talagan_OneSmallStep/images/note_tuplet.lua,f
+MIDI Editor/talagan_OneSmallStep/images/playback.lua,f
+MIDI Editor/talagan_OneSmallStep/images/settings.lua,f
+MIDI Editor/talagan_OneSmallStep/images/snap.lua,f
+MIDI Editor/talagan_OneSmallStep/images/snap_btn_ibounds.lua,f
+MIDI Editor/talagan_OneSmallStep/images/snap_btn_igrid.lua,f
+MIDI Editor/talagan_OneSmallStep/images/snap_btn_note.lua,f
+MIDI Editor/talagan_OneSmallStep/images/snap_btn_pgrid.lua,f
+MIDI Editor/talagan_OneSmallStep/toolbar_icons,d
+MIDI Editor/talagan_OneSmallStep/toolbar_icons/toolbar_one_small_step.png,f
+MIDI Editor/talagan_OneSmallStep/toolbar_icons/toolbar_one_small_step_cleanup.png,f
+MIDI Editor/talagan_Scroll TCP to track currently edited in active MIDI editor.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit,d
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - FlipH.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - FlipV.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - Glue.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - Gluex2.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - RotateL.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - RotateR.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - Split.lua,f
+MIDI Editor/tilr_HighRoller - MIDI Toolkit/tilr_HighRoller - Splitx2.lua,f
+MIDI Editor/timtam_AccessiChords.lua,f
+MIDI Editor/timtam_AccessiChords,d
+MIDI Editor/timtam_AccessiChords/smallfolk.lua,f
+MIDI Editor/timtam_AccessiChords/timtam_AccessiChords insert selected chord for pitch cursor.lua,f
+MIDI Editor/timtam_AccessiChords/timtam_AccessiChords select next chord for pitch cursor.lua,f
+MIDI Editor/timtam_AccessiChords/timtam_AccessiChords select next chord inversion.lua,f
+MIDI Editor/timtam_AccessiChords/timtam_AccessiChords select previous chord for pitch cursor.lua,f
+MIDI Editor/timtam_AccessiChords/timtam_AccessiChords select previous chord inversion.lua,f
+MIDI Editor/timtam_AccessiChords/timtam_AccessiChords stop notes.lua,f
+MIDI Editor/timtam_AccessiChords/timtam_AccessiChords.lua,f
+MIDI Editor/ugurcanorcun_ReaKS.lua,f
+MIDI Inline Editor,d
+MIDI Inline Editor/js_Deselect all MIDI except in active channel of inline MIDI editor under mouse.lua,f
+MIDI Inline Editor/js_Select CC lanes to show in MIDI item under mouse.lua,f
+MIDI Inline Editor/js_Select CC lanes to show in selected MIDI items.lua,f
+MIDI Inline Editor/js_Select channel for new events for MIDI editor under mouse.lua,f
+Markers,d
+Markers/BuyOne_Insert project marker with current timestamp at edit;mouse cursor (options).lua,f
+Markers/BuyOne_Insert take marker with current timestamp at edit;mouse cursor in selected items;takes (options).lua,f
+Markers/BuyOne_Set markers and-or regions to random color(s).lua,f
+Markers/Hypex_Tempo marker list.eel,f
+Markers/Hypex_Tempo marker list,d
+Markers/Hypex_Tempo marker list/Hypex_Tempo marker list in time selection.eel,f
+Markers/Lokasenna_Fill time selection with markers.lua,f
+Markers/Lokasenna_Go to marker 00.lua,f
+Markers/Mordi_Create tempo-map from markers.lua,f
+Markers/acendan_Find and Replace in Marker Region Names.lua,f
+Markers/amagalma_Go to marker (choose from menu list).lua,f
+Markers/amagalma_Insert time signature changes Tool.lua,f
+Markers/amagalma_Rename region at edit cursor after the first selected item.lua,f
+Markers/amagalma_Rename region at edit cursor after the first selected track.lua,f
+Markers/amagalma_Write project markers as media cues to selected items active takes source files.lua,f
+Markers/az_Insert project marker under mouse or play cursor.lua,f
+Markers/az_Insert project marker under mouse or play cursor,d
+Markers/az_Insert project marker under mouse or play cursor/az_Insert project marker and edit it under mouse or play cursor.lua,f
+Markers/beaunus_Add markers for lyrics in selected items.lua,f
+Markers/cfillion_Copy and paste project markers and regions.lua,f
+Markers/cfillion_Delete last marker left of the play or edit cursor.lua,f
+Markers/cfillion_Export markers to mkvmerge simple chapter format.lua,f
+Markers/cfillion_Insert regions at markers and vice versa in time selection.lua,f
+Markers/daxliniere_Live recording take commenter.lua,f
+Markers/js_Stretch tempo markers to edit cursor.lua,f
+Markers/mordi_Add project markers as take markers into selected items.lua,f
+Markers/mordi_Replace string in marker and region names.lua,f
+Markers/rekseffeks_protoolsmarkerjump.lua,f
+Markers/spk77_Duplicate previous marker.lua,f
+Markers/spk77_Move nearest marker to edit cursor.eel,f
+Markers/tormyvancool_Audiobooks chapter marker updater.lua,f
+Markers/tormyvancool_Audiobooks chapter marker.lua,f
+Project Properties,d
+Project Properties/BenjyO_Reset project start measure.lua,f
+Project Properties/BenjyO_Reset project start time.lua,f
+Project Properties/BenjyO_Set measure 1 to current edit cursor position (rounded).lua,f
+Project Properties/BuyOne_Close tab or quit REAPER without Save prompt (see settings).lua,f
+Project Properties/BuyOne_Export project tabs and import from dump (settings inside).lua,f
+Project Properties/BuyOne_Load instance of current project in another tab.lua,f
+Project Properties/BuyOne_Open recent projects in new tab (settings inside).lua,f
+Project Properties/BuyOne_Save-Load window set #1-10 with Mixer scroll position.lua,f
+Project Properties/BuyOne_Scroll named track into view in the Mixer (guide inside).lua,f
+Project Properties/JerContact_Open project based on file in clipboard.lua,f
+Project Properties/amagalma_Disable Project Bay option Automatically retain items when removed from project.lua,f
+Project Properties/amagalma_Enable Project Bay option Automatically retain items when removed from project.lua,f
+Project Properties/amagalma_Set project grid (via dropdown menu).lua,f
+Project Properties/amagalma_Set project length limit to edit cursor position.lua,f
+Project Properties/amagalma_Set project samplerate to that of the first selected item (if different).lua,f
+Project Properties/amagalma_Toggle Project Bay option Automatically retain items when removed from project.lua,f
+Project Properties/cfillion_Normalize peaks display gain.lua,f
+Project Properties/cfillion_Normalize project encoding.lua,f
+"Project Properties/cfillion_Set master track mono mode to L+R, L, R or L-R.lua",f
+Project Properties/cfillion_Set timecode at edit cursor.lua,f
+Project Properties/edgemeal_Do not process muted tracks toggle.lua,f
+Project Properties/edgemeal_Save project plugin info to text file.lua,f
+Project Properties/edgemeal_Save project plugin info to text file,d
+Project Properties/edgemeal_Save project plugin info to text file/edgemeal_Save project plugin info to text file (Don't open notepad on Windows).lua,f
+Project Properties/jd_Kanban.lua,f
+Project Properties/nickstomp_Import Export track group names.lua,f
+Project Properties/nickstomp_Import Export track group names,d
+Project Properties/nickstomp_Import Export track group names/nickstomp_Export track group names.lua,f
+Project Properties/nickstomp_Import Export track group names/nickstomp_Import track group names.lua,f
+Project Properties/solger_ReaLauncher.lua,f
+Project Properties/wikylepedia_Export track names to channel list CSV.lua,f
+README.md,f
+Razor Edit,d
+Razor Edit/amagalma_Add Razor Edit on selected tracks within Region bounds under mouse or edit cursor (keep other RE areas).lua,f
+Razor Edit/amagalma_Create Razor Edit on selected tracks within Region bounds under mouse or edit cursor (clear other RE areas).lua,f
+Razor Edit/amagalma_Crossfade items in Razor Edit area.lua,f
+Razor Edit/amagalma_Delete all envelope points inside Razor Edit areas  (do not add edge points).lua,f
+Razor Edit/amagalma_Delete razor edit areas' contents moving later items (ripple per track).lua,f
+Razor Edit/amagalma_Insert empty space at Razor Edit areas moving later items (ripple per track).lua,f
+Razor Edit/amagalma_Remove all item fades within Razor Edit areas.lua,f
+Razor Edit/amagalma_Set time selection to razor edits' start and end (selected tracks only).lua,f
+Razor Edit/amagalma_Set time selection to razor edits' start and end.lua,f
+Razor Edit/amagalma_Split media items at Razor Edit area edges (crossfades to the left of the splits).lua,f
+Razor Edit/az_Exclude tracks or envelopes from razor area depending on mouse placement.lua,f
+Razor Edit/js_Razor edit - Apply LFO to razor areas by converting to temporary automation items.lua,f
+Razor Edit/js_Razor edit - Enclose selected media items and automation items in minimal razor areas.lua,f
+Regions,d
+Regions/BuyOne_Set region at play or edit cursor to a predefined color.lua,f
+Regions/BuyOne_Sort by length region bars displayed in lanes (respecting time sel.).lua,f
+Regions/HeDa_RegionMatrixAutoTrack.lua,f
+Regions/Mordi_Create single region from selected items (get name and color from folder track).lua,f
+Regions/Mordi_Create single region from selected items (get name and color from folder track),d
+Regions/Mordi_Create single region from selected items (get name and color from folder track)/Mordi_Create single region from selected items (get name and color from folder track) and mark it in region render matrix via master.lua,f
+Regions/Mordi_Create single region from selected items (get name and color from folder track)/Mordi_Create single region from selected items (get name and color from folder track) and mark it in region render matrix.lua,f
+Regions/Mordi_Set render matrix by comparing track names and region names.lua,f
+Regions/Thonex_Set region at edit cursor to time selection.lua,f
+Regions/Thonex_Set time selection to region at edit cursor.lua,f
+Regions/amagalma_Go to region marker (choose from menu list).lua,f
+Regions/amagalma_Move cursor to equivalent position inside next similarly named Region.lua,f
+Regions/amagalma_Move cursor to equivalent position inside previous similarly named Region.lua,f
+Regions/ausbaxter_Save and Load region render matrix.lua,f
+Regions/bertrandc_Quad Cortex MIDI control.lua,f
+Regions/bertrandc_Quad Cortex MIDI control,d
+Regions/bertrandc_Quad Cortex MIDI control/bertrandc_Quad Cortex MIDI control (setup).lua,f
+Regions/bertrandc_Quad Cortex MIDI control/lib.lua,f
+Regions/cfillion_Nudge start or end of regions in time selection.lua,f
+Regions/edgemeal_Select region in region manager window.lua,f
+Regions/edgemeal_Select region in region manager window,d
+Regions/edgemeal_Select region in region manager window/edgemeal_Select next region in region manager window.lua,f
+Regions/edgemeal_Select region in region manager window/edgemeal_Select previous region in region manager window.lua,f
+Regions/epacheco_Create a single region with name and tail length from selected items.lua,f
+Regions/epacheco_Create a single region with name from selected items.lua,f
+Regions/micheldejoode_Mute - unmute tracks per region by Region Render Matrix.lua,f
+Regions/spk77_Create regions (with tail) from selected items.lua,f
+Regions/stepanhlavsa_Big region progress bar for live use.lua,f
+Regions/tormyvancool_Chapter region for podcasts and recorded broadcasts.lua,f
+Rendering,d
+Rendering/BuyOne_Play a file when rendering is finished (guide inside).lua,f
+Rendering/BuyOne_Render each item in place separately (guide inside).lua,f
+Rendering/DSG_Render time selection to new track.lua,f
+Rendering/cfillion_Apply render preset.lua,f
+Rendering/rodilab_Render whole items in new take.lua,f
+Rendering/rodilab_Render whole items in new take,d
+Rendering/rodilab_Render whole items in new take/rodilab_Render whole items in new take (preserve take name).lua,f
+Rendering/uorcun_Insert start and end markers to time selection for subprojects.lua,f
+Stretch Markers,d
+Stretch Markers/Argitoth_Split selected items at stretch markers.eel,f
+Stretch Markers/Hypex_Item stretch list.eel,f
+Stretch Markers/Hypex_Item stretch list,d
+Stretch Markers/Hypex_Item stretch list/Hypex_Item stretch list in time selection.eel,f
+Stretch Markers/js_Adjust audio items to tempo changes using stretch markers.lua,f
+"Stretch Markers/js_Convert all stretch markers in selected items to slopes with starting rate 1.0, to protect transients.lua",f
+"Stretch Markers/js_Convert all stretch markers in take under mouse to slopes with starting rate 1.0, to protect transients.lua",f
+Stretch Markers/spk77_Copy stretch markers from selected item to other items in group.eel,f
+Stretch Markers/spk77_Quantize stretch markers.eel,f
+Takes Properties,d
+Takes Properties/Argitoth_Convert all takes pitch to rate.eel,f
+Takes Properties/Argitoth_Convert all takes rate to pitch.eel,f
+Takes Properties/BuyOne_Randomize active take in items (settings inside).lua,f
+Takes Properties/BuyOne_Reverse order of all takes in items.lua,f
+Takes Properties/Mordi_Add count of same-named takes to selected takes names (starting from 1).lua,f
+Takes Properties/Mordi_Move first character of active takes name to end (on selected items).lua,f
+Takes Properties/Mordi_Namecount from x.lua,f
+Takes Properties/Mordi_Set selected items active takes name to track name.lua,f
+Takes Properties/Nagasaki45_Randomize active takes pan in selected items.lua,f
+Takes Properties/amagalma_Set all take markers' color for selected items in time selection.lua,f
+Takes Properties/az_Propagate project Pitch Shift mode to all takes with default mode.lua,f
+Takes Properties/cfillion_Select the item with highest or lowest pitch.lua,f
+Takes Properties/cfillion_Toggle take FX bypass for selected items.lua,f
+Takes Properties/edgemeal_Cycle item last selected take up-down.lua,f
+Takes Properties/js_Sort takes by LUFS.lua,f
+Takes Properties/myrrc_Toggle take two mono to stereo play (doubletrack mode).lua,f
+Takes Properties/spk77_Pan active takes randomly.eel,f
+Takes Properties/spk77_Randomize active takes pitch in selected items.eel,f
+Takes Properties/spk77_Reset takes pan to center.eel,f
+Time Selection,d
+Time Selection/BuyOne_Create time selection between two marked points from the closest to cursor on the left (guide inside).lua,f
+Time Selection/JRT_Extend selection to start of session.lua,f
+Time Selection/Lokasenna_Create time selection at edit cursor... .lua,f
+Time Selection/Lokasenna_Create time selection at play cursor... .lua,f
+Time Selection/Lokasenna_Move time selection left by time selection length.lua,f
+Time Selection/Lokasenna_Move time selection right by time selection length.lua,f
+Time Selection/Lokasenna_Set time selection from edit cursor to play cursor.lua,f
+Time Selection/Lokasenna_Snap time selection or loop points to grid.lua,f
+Time Selection/az_Link time selection or loop points to arrange view.lua,f
+Time Selection/az_Set time selection to envelope points (selected or around mouse cursor).lua,f
+Time Selection/cfillion_Extend time selection to cover selected items.lua,f
+Time Selection/cfillion_Insert empty space from time selection at edit cursor (moving later items).lua,f
+Time Selection/edgemeal_Move time selection to cursor.lua,f
+Time Selection/edgemeal_Playhead follower.lua,f
+Time Selection/edgemeal_Select muted items within time selection.lua,f
+Time Selection/edgemeal_Select non-locked items in time selection.lua,f
+Time Selection/edgemeal_Unselect items not within time selection.lua,f
+Time Selection/js_Time selection - Insert empty beats at time selection (moving later items).lua,f
+Time Selection/rodilab_Play next item once.lua,f
+Time Selection/rodilab_Set time selection to fade under mouse cursor.lua,f
+Time Selection/spk77_Set time selection from edit cursor to end of items.eel,f
+Time Selection/spk77_Set time selection from edit cursor to end of selected tracks.eel,f
+Time Selection/spk77_Set time selection to item fade-in.lua,f
+Time Selection/spk77_Set time selection to item fade-out.lua,f
+Tracks Properties,d
+Tracks Properties/AZ_Toggle exclusive solo for track under mouse.eel,f
+Tracks Properties/Argitoth_Set number of channels for selected tracks.eel,f
+Tracks Properties/BuyOne_(Re)Store Mixer scroll position per project.lua,f
+"Tracks Properties/BuyOne_Automatically increase height of selected tracks, decrease others'.lua",f
+Tracks Properties/BuyOne_Mute empty tracks with FX and optionally set their FX offline (guide inside).lua,f
+Tracks Properties/BuyOne_Navigate to track send destination or receive source track via menu.lua,f
+Tracks Properties/BuyOne_Save track template with items selected or within time selection.lua,f
+Tracks Properties/BuyOne_Scroll to or exclusively show track(s) by name or index.lua,f
+Tracks Properties/BuyOne_Set sends;receives in selected tracks to the next mode (relative to the current).lua,f
+Tracks Properties/BuyOne_Set sends;receives in selected tracks to the same mode and cycle through the modes.lua,f
+Tracks Properties/DP_Set track playback offset.lua,f
+Tracks Properties/ED_Toggle free item positioning mode with track name marker.lua,f
+Tracks Properties/ICio_Set color gradient to children tracks starting from parent color.lua,f
+Tracks Properties/JRT_Mute and hide selected tracks.lua,f
+Tracks Properties/Lokasenna_Append selected track names with their first send destination.lua,f
+Tracks Properties/Lokasenna_Create bus after selected tracks and reroute them.lua,f
+Tracks Properties/Lokasenna_Create bus before selected tracks and reroute them.lua,f
+Tracks Properties/Lokasenna_Create folder to contain selected tracks.lua,f
+Tracks Properties/Lokasenna_Create send from selected tracks.lua,f
+Tracks Properties/Lokasenna_Select tracks by name.lua,f
+Tracks Properties/Lokasenna_Select tracks in selection with items.lua,f
+Tracks Properties/Lokasenna_Select tracks in selection with no items.lua,f
+Tracks Properties/Lokasenna_Show only specified tracks.lua,f
+Tracks Properties/Mordi_Insert new track (inherit color from parent).lua,f
+Tracks Properties/Will-Develop_Random track order for selected tracks.lua,f
+Tracks Properties/airon_Show VCA Followers of selected VCA Leader.lua,f
+Tracks Properties/airon_vca_show_leaders.lua,f
+Tracks Properties/ak5k_Toggle track visibility by items in current region.lua,f
+Tracks Properties/amagalma_Cycle layout for track under mouse cursor (applies to other selected tracks if track selected).lua,f
+Tracks Properties/amagalma_Fit vertically all tracks into view (if possible).lua,f
+Tracks Properties/amagalma_Insert a new track as the last child for each selected track (optionally enumerate and name).lua,f
+"Tracks Properties/amagalma_Normalize selected tracks - calculate only for the time selection, if present (peakRMSLUFS)....lua",f
+Tracks Properties/amagalma_Route selected tracks to new Channel Selector track above them.lua,f
+Tracks Properties/amagalma_Smart track layout picker (categories with sub-menus).lua,f
+Tracks Properties/amagalma_Toggle fixed item lanes (convert takes to lanes) and keep the same track height.lua,f
+Tracks Properties/bryanchi_FXD - Vertical FX list.lua,f
+Tracks Properties/bryanchi_FXD - Vertical FX list,d
+Tracks Properties/bryanchi_FXD - Vertical FX list/Functions,d
+Tracks Properties/bryanchi_FXD - Vertical FX list/Functions/FX Adder.Lua,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Functions/General Functions.Lua,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images,d
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images/hide.png,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images/link.png,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images/receive.png,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images/send.png,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images/show.png,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images/star.png,f
+Tracks Properties/bryanchi_FXD - Vertical FX list/Images/starHollow.png,f
+Tracks Properties/cfillion_Bypass all input FX for selected tracks.lua,f
+Tracks Properties/cfillion_Disable audio or MIDI source of all sends on selected tracks.lua,f
+Tracks Properties/cfillion_Duplicate tracks (preserving SWS track notes).lua,f
+Tracks Properties/cfillion_Explode selected tracks to mono tracks.lua,f
+Tracks Properties/cfillion_Remove hardware outputs of selected tracks.lua,f
+Tracks Properties/cfillion_Rename selected tracks from clipboard lines.lua,f
+Tracks Properties/cfillion_Reset TCP height of selected tracks to default.lua,f
+Tracks Properties/cfillion_Reset stereo width of selected tracks to 100%.lua,f
+Tracks Properties/cfillion_Select destination tracks of selected tracks sends recursively.lua,f
+Tracks Properties/cfillion_Select source tracks of selected tracks receives recursively.lua,f
+Tracks Properties/cfillion_Select track FX by name.lua,f
+Tracks Properties/cfillion_Set audio source of all sends on selected tracks to all channels.lua,f
+Tracks Properties/cfillion_Set destination or source bus of MIDI sends on selected tracks.lua,f
+Tracks Properties/cfillion_Toggle track FX bypass by name.lua,f
+Tracks Properties/cfillion_Toggle visibility of empty non-folder tracks.lua,f
+Tracks Properties/cfillion_Toggle visual spacer before or after selected tracks.lua,f
+Tracks Properties/cfillion_Unselect hidden tracks.lua,f
+Tracks Properties/edgemeal_Disable multichannel metering on selected tracks.lua,f
+Tracks Properties/edgemeal_Enable playback offset for selected tracks.lua,f
+Tracks Properties/edgemeal_Enable track playback offset for selected tracks (Samples).lua,f
+Tracks Properties/edgemeal_Remove muted track sends from selected tracks.lua,f
+Tracks Properties/edgemeal_Remove muted track sends.lua,f
+Tracks Properties/edgemeal_Select tracks with locked items.lua,f
+Tracks Properties/edgemeal_Show VSTi from selected MIDI track sends.lua,f
+Tracks Properties/edgemeal_Unselect last (bottom) selected track.lua,f
+Tracks Properties/jmieszkowski_Create folders from selected tracks based on their names and color them.lua,f
+Tracks Properties/jmieszkowski_Set the color of selected tracks from their parent tracks.lua,f
+Tracks Properties/js_Autoincrement MIDI send channels of selected tracks.lua,f
+Tracks Properties/js_Propagate note and CC names of last clicked track to all selected tracks.lua,f
+Tracks Properties/js_Set MIDI send channel of selected tracks to channel of existing MIDI events in track.lua,f
+Tracks Properties/mordi_Paste text from clipboard to selected tracks names (separate by newline).lua,f
+Tracks Properties/mordi_Set media playback offset for selected tracks.lua,f
+Tracks Properties/mordi_Sort selected tracks alphabetically.lua,f
+Tracks Properties/ook_Insert new track with two-way midiaudio send to selected track.lua,f
+Tracks Properties/patrickmartin_Setup Multi-Out VST.lua,f
+Tracks Properties/reaperblog_+3dB trim send levels on selected track.eel,f
+Tracks Properties/reaperblog_-3dB trim send levels on selected track.eel,f
+Tracks Properties/rodilab_Toggle hide tracks with no items in current time selection.lua,f
+Tracks Properties/rodilab_Track name groups.lua,f
+Tracks Properties/smandrap_SendBox.lua,f
+Tracks Properties/spk77_Adjust all receive volumes on selected track by x dB.eel,f
+Tracks Properties/spk77_Adjust all send volumes on selected track by x dB.eel,f
+Tracks Properties/spk77_Rename tracks after first program change (for General MIDI).eel,f
+Tracks Properties/spk77_Reset all tracks pan.eel,f
+Tracks Properties/spk77_Reset all tracks volume.eel,f
+Tracks Properties/spk77_Set pan for selected tracks.lua,f
+Tracks Properties/spk77_Set solo for send X.lua,f
+Tracks Properties/spk77_Set track names to first item (active take) name.eel,f
+Tracks Properties/spk77_Set track names to source filename (remove extension).eel,f
+Tracks Properties/spk77_Set volume for selected tracks.lua,f
+Tracks Properties/spk77_Sexan_Folder Record and Monitor Arm To Children.lua,f
+Tracks Properties/talagan_Track color layouts.lua,f
+Tracks Properties/talagan_Track color layouts,d
+Tracks Properties/talagan_Track color layouts/talagan_Track color layouts lib.lua,f
+Tracks Properties/talagan_Track color layouts/toolbar_talagan_track_color_layout_1.png,f
+Tracks Properties/talagan_Track color layouts/toolbar_talagan_track_color_layout_2.png,f
+Tracks Properties/talagan_Track color layouts/toolbar_talagan_track_color_layout_3.png,f
+Tracks Properties/talagan_Track color layouts/toolbar_talagan_track_color_layout_4.png,f
+Tracks Properties/tm_Set hardware outputs of selected tracks to post-fader.lua,f
+Tracks Properties/tm_Set hardware outputs of selected tracks to pre-fader (post-fx).lua,f
+Tracks Properties/tm_Set hardware outputs of selected tracks to pre-fader (pre-fx).lua,f
+Tracks Properties/triode_Adjust selected tracks sends via send window (or fader volume if no send window).lua,f
+Tracks Properties/triode_Adjust selected tracks sends via send window (or fader volume if no send window),d
+Tracks Properties/triode_Adjust selected tracks sends via send window (or fader volume if no send window)/triode_Add 1db to selected tracks sends via send window (or fader volume if no send window).lua,f
+Tracks Properties/triode_Adjust selected tracks sends via send window (or fader volume if no send window)/triode_Subtract 1db from selected tracks sends via send window (or fader volume if no send window).lua,f
+Tracks,d
+Tracks/JWM_Group selected track sends.lua,f
+Tracks/cfillion_Remove empty tracks.lua,f
+"Tracks/daodan_Exclusive solo, mute, rec-arm via middle mouse click on track buttons (background).lua",f
+"Tracks/daodan_Solo, mute, rec-arm indicator (global, interactive).lua",f
+Tracks/edgemeal_Play lanes in time selection.lua,f
+Tracks/gus-lan_Select folder tracks of depth X.lua,f
+Tracks/kaddaok_Import UVR separations into comping lane structure.lua,f
+Tracks/neftovsky_Floating solo toolbar.lua,f
+Tracks/reapertips_Track icon selector.lua,f
+Tracks/reatips_Track icon selector,d
+Tracks/reatips_Track icon selector/Menu.png,f
+Tracks/reatips_Track icon selector/Reset.png,f
+Tracks/tilr_Keyboard splitter.lua,f
+Tracks/tilr_Keyboard splitter,d
+Tracks/tilr_Keyboard splitter/MIDI Keyvel Filter.jsfx,f
+Tracks/tilr_Keyboard splitter/rtk.lua,f
+Various,d
+Various/Airon_Colour Swatch.lua,f
+"Various/BuyOne_Adjust track, item, envelope points, FX parameters with mousewheel.lua",f
+Various/BuyOne_Check length of custom action(s).lua,f
+Various/BuyOne_Convert custom actions to Lua ReaScript.lua,f
+Various/BuyOne_Cursor toggleable docked toolbars,d
+Various/BuyOne_Cursor toggleable docked toolbars/BuyOne_Cursor toggleable Toolbar Docker (settings inside).lua,f
+Various/BuyOne_Cursor toggleable docked toolbars/BuyOne_Cursor toggleable Toolbar Docker simpler (settings inside).lua,f
+Various/BuyOne_Cursor toggleable docked toolbars/BuyOne_Cursor toggleable Toolbar Docker simplest.lua,f
+Various/BuyOne_Cursor toggleable docked toolbars/BuyOne_Cursor toggleable sidebars (settings inside).lua,f
+Various/BuyOne_Cursor toggleable docked toolbars/BuyOne_Cursor toggleable toolbar at top of main window.lua,f
+Various/BuyOne_Cursor toggleable toolbars.lua,f
+"Various/BuyOne_Duplicate selected tracks, media or automation items with input box.lua",f
+Various/BuyOne_Dynamic ReaperMenu (guide inside).lua,f
+Various/BuyOne_Exclusive dummy toggles.lua,f
+Various/BuyOne_Exclusive dummy toggles,d
+Various/BuyOne_Exclusive dummy toggles/BuyOne_Exclusive dummy toggle - spawn new script.lua,f
+Various/BuyOne_Exclusive dummy toggles/BuyOne_Exclusive dummy toggle startup script.lua,f
+Various/BuyOne_REAPER Profile terminal.lua,f
+Various/BuyOne_REAPER Profile terminal,d
+Various/BuyOne_REAPER Profile terminal/BuyOne_REAPER Profile terminal (autosave all) (guide inside).lua,f
+Various/BuyOne_REAPER Profile terminal/BuyOne_REAPER Profile terminal (guide inside).lua,f
+Various/BuyOne_Scroll horizontally and;or move loop and;or time selection by user defined interval.lua,f
+Various/BuyOne_Select source object of a focused FX chain or FX window.lua,f
+Various/BuyOne_Select track of the currently focused track FX window.lua,f
+Various/BuyOne_Skip marker(s) or region(s) with the keyword in the name.lua,f
+Various/Dfk_Project map navigator.lua,f
+"Various/ED_Smart toggle mute (items, automation items, tracks).lua",f
+Various/FnA_Ensure toggle OFF (item grouping).lua,f
+Various/FnA_Ensure toggle ON (item grouping).lua,f
+Various/FnA_Solo in front dimming louder.eel,f
+Various/FnA_Solo in front dimming quieter.eel,f
+Various/FnA_Solo in front dimming with mousewheel.eel,f
+Various/HeDa_AutoSend.lua,f
+Various/HeDa_Crop Region to selected item.lua,f
+Various/HeDa_View Scroll Bottom.lua,f
+Various/HeDa_View Scroll Top.lua,f
+Various/JamesHE_Audition Takes of Selected items.eel,f
+Various/JamesHE_Comps Display.eel,f
+Various/JamesHE_gfx and string functions.eel,f
+Various/Lokasenna_Add real-life timestamps.lua,f
+Various/Lokasenna_Create action to open a file... .lua,f
+Various/Lokasenna_Create mix bus and reroute all selected tracks to it.lua,f
+Various/Lokasenna_Create mix bus and reroute all top-level tracks to it.lua,f
+Various/Lokasenna_Enable metronome until playback reaches edit cursor.lua,f
+Various/Lokasenna_Generate script from custom action.lua,f
+Various/Lokasenna_Insert most recent exported file....lua,f
+Various/Lokasenna_Open Reaper folder.lua,f
+Various/Lokasenna_Open Resource folder.lua,f
+Various/Lokasenna_Radial Menu.lua,f
+Various/Lokasenna_Radial Menu,d
+Various/Lokasenna_Radial Menu/Lokasenna_Radial Menu - example settings.txt,f
+Various/Lokasenna_Radial Menu/Lokasenna_Radial Menu Setup.lua,f
+Various/Lokasenna_Refresh current theme.lua,f
+Various/Lokasenna_Repeat Action - Add new action.lua,f
+Various/Lokasenna_Repeat Action.lua,f
+Various/Lokasenna_Reverse order of selected tracks.lua,f
+Various/Lokasenna_Scroll mixer to first selected track.lua,f
+Various/Lokasenna_Toolbar button shortcuts.lua,f
+Various/PL9-amagalma_Source Time Position Tool v2.lua,f
+Various/PL9_Source Time Position Tool.eel,f
+Various/SampleSamurai.lua,f
+Various/amagalma_Add smart metronome click track below the selected track.lua,f
+Various/amagalma_Adjust theme colors.lua,f
+Various/amagalma_Backup Limit Automatic - Keep x number of most recent timestamped backups of current project file.lua,f
+Various/amagalma_Backup Limit Manual - Keep x number of most recent timestamped backups of current project file.lua,f
+Various/amagalma_Backup Limit Settings - Keep x number of most recent timestamped backups of current project file.lua,f
+Various/amagalma_Backup Limit Stand-Alone - Keep x number of most recent timestamped backups of the selected project(s) (browse to specify).lua,f
+Various/amagalma_Calculate difference in LUFS when take and track FX are applied to selected item via dry run.lua,f
+Various/amagalma_Chunk ViewerEditor find.lua,f
+Various/amagalma_Chunk ViewerEditor.lua,f
+Various/amagalma_Create Impulse Response (IR) of the FX chain of the selected track.lua,f
+Various/amagalma_Distinguish visually the ripple editing modes.lua,f
+Various/amagalma_Edgemeal_Get number of all actions in the Action List.lua,f
+Various/amagalma_Enclose selected or focused FX in visible chain with ABLM2 Level Matching VST.lua,f
+Various/amagalma_Go to track (mousewheel only) reverse.eel,f
+Various/amagalma_Grid Settings button.lua,f
+Various/amagalma_Grid Settings button,d
+Various/amagalma_Grid Settings button/amagalma_dot.png,f
+Various/amagalma_Grid Settings button/amagalma_eighth_note.png,f
+Various/amagalma_Grid Settings button/amagalma_grid_button.png,f
+Various/amagalma_Grid Settings button/amagalma_half_note.png,f
+Various/amagalma_Grid Settings button/amagalma_quarter_note.png,f
+Various/amagalma_Grid Settings button/amagalma_sixteenth_note.png,f
+Various/amagalma_Grid Settings button/amagalma_sixtyfourth_note.png,f
+Various/amagalma_Grid Settings button/amagalma_thirtysecond_note.png,f
+Various/amagalma_Grid Settings button/amagalma_triplet.png,f
+Various/amagalma_Grid Settings button/amagalma_whole_note.png,f
+Various/amagalma_Horizontal Zoom preset bundle.lua,f
+Various/amagalma_Implode items across tracks into takes (remove empty tracks).lua,f
+Various/amagalma_Insert or remove space at project start (moving everything and optionally keep same arrange view position).lua,f
+Various/amagalma_Move selected track to dedicated Melodyne subproject.lua,f
+Various/amagalma_ReaNamer Replace Help.lua,f
+Various/amagalma_ReaNamer utf8data.lua,f
+Various/amagalma_ReaNoir track-item-take coloring utility.lua,f
+Various/amagalma_Reaper GUI color controls XL.lua,f
+Various/amagalma_Remove all invalid file paths from the Recent Project list.lua,f
+Various/amagalma_Ripple recording.lua,f
+Various/amagalma_Save current Horizontal Zoom as preset bundle.lua,f
+Various/amagalma_Save current Vertical Zoom as preset bundle.lua,f
+Various/amagalma_Set Solo in Front dimming and state.lua,f
+Various/amagalma_Set size of Vertical Zoom presets.lua,f
+Various/amagalma_Show menu for dry run (calculate loudness) actions.lua,f
+Various/amagalma_Show offscreen item selection as a tooltip.lua,f
+"Various/amagalma_Show path from list menu (Resource, Selected Item, Project File, Record, Secondary Record, Render).lua",f
+Various/amagalma_Simulate tempo with playrate.lua,f
+Various/amagalma_Smart automatic record mode.eel,f
+Various/amagalma_Smart contextual zoom.lua,f
+Various/amagalma_Spectral Edits Preset System.lua,f
+"Various/amagalma_Toggle Select all tracks, items or envelope points under mouse (smart select all).eel",f
+Various/amagalma_Toggle behavior of Play-Stop buttons.lua,f
+Various/amagalma_Toggle enclose focused FX chain with ABLM2 Level Matching VST.lua,f
+Various/amagalma_Toggle enclose focused FX chain with AB_LM Level Matching VST or JSFX.lua,f
+Various/amagalma_Toggle enclose selected or focused FX in visible chain with ABLM2 Level Matching VST.lua,f
+Various/amagalma_Toggle enclose selected or focused FX in visible chain with AB_LM Level Matching VST or JSFX.lua,f
+"Various/amagalma_Toggle show media itemtake or automation item properties, depending on last touched context.lua",f
+Various/amagalma_Transport Play (with memory - no undo).lua,f
+Various/amagalma_Transport Play-Stop (with memory - no undo).lua,f
+Various/amagalma_Transport Stop - Toggle position (with memory - no undo).lua,f
+Various/amagalma_Vertical Zoom preset bundle.lua,f
+Various/amagalma_gianfini_ReaNamer (track-item-region-marker renaming utility).lua,f
+"Various/amagalma_mespotine_Create MIDI Morse Message Item at edit cursor position, grid length duration, first selectedlast touched or first track.lua",f
+Various/ausbaxter_Render item columns.lua,f
+Various/az_Auto-send all inputs to the virtual midi keyboard (VKB) if mouse is in empty track space or recording is running (Background).lua,f
+Various/az_Simple project reconform.lua,f
+Various/az_Simple project reconform,d
+Various/az_Simple project reconform/az_Common reconform functions.lua,f
+Various/az_Simple project reconform/az_Comparison assistant for az_Simple project reconform.lua,f
+Various/beaunus_Clip_Splicer,d
+Various/beaunus_Clip_Splicer/README.md,f
+Various/beaunus_Clip_Splicer/example,d
+Various/beaunus_Clip_Splicer/example/example.json,f
+Various/beaunus_Clip_Splicer/schema,d
+Various/beaunus_Clip_Splicer/schema/ClipSplicerSchema.json,f
+Various/beaunus_Import_clip_splicer_specification_json.py,f
+Various/buyone_Convert custom actions to Lua ReaScript,d
+Various/buyone_Convert custom actions to Lua ReaScript/BuyOne_Convert custom action to Lua ReaScript.lua,f
+Various/buyone_Convert custom actions to Lua ReaScript/BuyOne_Convert custom actions in batch to Lua ReaScripts or dump as Lua code.lua,f
+Various/buyone_Convert custom actions to Lua ReaScript/BuyOne_Convert filtered custom actions to Lua ReaScripts or dump as Lua code.lua,f
+Various/cfillion_Big Repeat Button.lua,f
+Various/cfillion_Docker placeholders.lua,f
+Various/cfillion_Enable or disable external timecode synchronization.lua,f
+Various/cfillion_Find shortcut in the Action List.lua,f
+Various/cfillion_Open preferences page.lua,f
+Various/cfillion_Project underrun monitor (xrun).lua,f
+Various/cfillion_Song switcher.lua,f
+Various/cfillion_Song switcher,d
+Various/cfillion_Song switcher/cfillion_Song switcher - Send signal.lua,f
+Various/cfillion_Song switcher/song_switcher.html,f
+Various/cool_MK ReSampler.lua,f
+Various/edgemeal_Maximize foreground window.lua,f
+Various/edgemeal_Reset VU Meters.lua,f
+Various/edgemeal_Restore foreground window.lua,f
+Various/edgemeal_Toggle snap grid settings.lua,f
+Various/ilovemedia_ReaLoop Arranged Live Looper.lua,f
+Various/jrtaylormusic_Toggle snap globally (Main and MIDI Editor).lua,f
+Various/js_Hotstrings.lua,f
+Various/mespotine_Show item name as tooltip.lua,f
+Various/mschnell_Mini song switcher.eel,f
+Various/mschnell_Mini song switcher,d
+Various/mschnell_Mini song switcher/mschnell_Mini song switcher project.eel,f
+Various/mschnell_Mute Track X.eel,f
+Various/muorsic_Smart tempo and time signature changes.lua,f
+Various/pandabot_ChordGun.lua,f
+Various/pandabot_ChordGun,d
+Various/pandabot_ChordGun/pandabot_ChordGun decrement chord inversion.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun decrement chord type.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun decrement octave.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun decrement scale tonic note.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun decrement scale type.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun double grid size.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun halve grid size.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun higher scale note 1.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun higher scale note 2.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun higher scale note 3.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun higher scale note 4.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun higher scale note 5.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun higher scale note 6.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun higher scale note 7.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun increment chord inversion.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun increment chord type.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun increment octave.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun increment scale tonic note.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun increment scale type.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun lower scale note 1.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun lower scale note 2.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun lower scale note 3.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun lower scale note 4.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun lower scale note 5.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun lower scale note 6.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun lower scale note 7.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale chord 1.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale chord 2.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale chord 3.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale chord 4.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale chord 5.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale chord 6.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale chord 7.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale note 1.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale note 2.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale note 3.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale note 4.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale note 5.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale note 6.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun scale note 7.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun stop all notes from playing.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGun.lua,f
+Various/pandabot_ChordGun/pandabot_ChordGunMini.lua,f
+Various/patrickmartin_Split at transients and create regions named from pitches.lua,f
+Various/rodilab_Color palette.lua,f
+Various/rodilab_Color palette,d
+Various/rodilab_Color palette/color_palette_arm.cur,f
+Various/rodilab_Color palette/color_palette_arm_insert.cur,f
+Various/rodilab_Smart remove.lua,f
+"Various/rodilab_Smart select all (depending on focus, tracks selected and time selection).lua",f
+Various/rxfx_ReaPad.eel,f
+Various/sexan_Project time counter.lua,f
+Various/spk77_Clock.eel,f
+Various/spk77_Convert MIDI notes to stretch markers.eel,f
+Various/spk77_Convert stretch markers to MIDI notes.eel,f
+Various/spk77_Info display (mouse cursor context).eel,f
+Various/spk77_Insert empty space at time selection (prevent moving locked items).eel,f
+Various/spk77_Time display tool.eel,f
+Various/spk77_Track FX selector.eel,f
+Various/spk77_Track IO mixer.lua,f
+Various/spk77_Track IO mixer,d
+Various/spk77_Track IO mixer/spk77_class_function.lua,f
+Various/spk77_Track IO mixer/spk77_menu class_function.lua,f
+Various/spk77_Track IO mixer/spk77_mouse_function.lua,f
+Various/spk77_Track IO mixer/spk77_reaper track_function.lua,f
+Various/spk77_Track IO mixer/spk77_slider class_function.lua,f
+Various/spk77_Track IO mixer/spk77_volthumb_47x21.png,f
+Various/spk77_Track Tags.lua,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll.lua,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll,d
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll/starmidi,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll/starshine_Starmidi - Flatten.eel,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll/starshine_Starmidi - Parser.eel,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll/starshine_Starmidi - Sharpen.eel,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll/starshine_Starmidi - Small step down.eel,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll/starshine_Starmidi - Small step up.eel,f
+Various/starshine_Starmidi - microtonal scales using lanes as piano roll/starshine_Starmidi - UI.eel,f
+Various/tagirijus_Delete backups in project folder.lua,f
+Various/tagirijus_Prevent item extend on record.lua,f
+Various/tagirijus_Save project and move backups.lua,f
+Various/talagan_Reannotate.lua,f
+Various/talagan_Reannotate,d
+Various/talagan_Reannotate/actions,d
+Various/talagan_Reannotate/actions/talagan_Reannotate Quick Preview.lua,f
+Various/talagan_Reannotate/classes,d
+Various/talagan_Reannotate/classes/app_context.lua,f
+Various/talagan_Reannotate/classes/arrange_view_watcher.lua,f
+Various/talagan_Reannotate/classes/color.lua,f
+Various/talagan_Reannotate/classes/launch_context.lua,f
+Various/talagan_Reannotate/classes/mem_cache.lua,f
+Various/talagan_Reannotate/classes/mouse_observer.lua,f
+Various/talagan_Reannotate/classes/notes.lua,f
+Various/talagan_Reannotate/classes/sticker.lua,f
+Various/talagan_Reannotate/ext,d
+Various/talagan_Reannotate/ext/dependencies.lua,f
+Various/talagan_Reannotate/ext/imgui.lua,f
+Various/talagan_Reannotate/ext/json.lua,f
+Various/talagan_Reannotate/images,d
+Various/talagan_Reannotate/images/settings.lua,f
+Various/talagan_Reannotate/modules,d
+Various/talagan_Reannotate/modules/checkbox_helper.lua,f
+Various/talagan_Reannotate/modules/debug.lua,f
+Various/talagan_Reannotate/modules/defines.lua,f
+Various/talagan_Reannotate/modules/project_settings.lua,f
+Various/talagan_Reannotate/modules/reaper_ext.lua,f
+Various/talagan_Reannotate/modules/settings.lua,f
+Various/talagan_Reannotate/modules/unit_tests.lua,f
+Various/talagan_Reannotate/widgets,d
+Various/talagan_Reannotate/widgets/note_editor.lua,f
+Various/talagan_Reannotate/widgets/overlay_canvas.lua,f
+Various/talagan_Reannotate/widgets/quick_preview_overlay.lua,f
+Various/talagan_Reannotate/widgets/settings_editor.lua,f
+Various/talagan_Reannotate/widgets/sticker_editor.lua,f
+Various/talagan_Reannotate/widgets/sticker_picker.lua,f
+Various/talagan_Spectracular.lua,f
+Various/talagan_Spectracular,d
+Various/talagan_Spectracular/actions,d
+Various/talagan_Spectracular/actions/talagan_Spectracular generic action.lua,f
+Various/talagan_Spectracular/app.lua,f
+Various/talagan_Spectracular/classes,d
+Various/talagan_Spectracular/classes/sample_accessor.lua,f
+Various/talagan_Spectracular/classes/spectrogram.lua,f
+Various/talagan_Spectracular/classes/spectrogram_chunk.lua,f
+Various/talagan_Spectracular/classes/spectrum_analysis_context.lua,f
+Various/talagan_Spectracular/classes/take_watcher.lua,f
+Various/talagan_Spectracular/ext,d
+Various/talagan_Spectracular/ext/dependencies.lua,f
+Various/talagan_Spectracular/ext/imgui.lua,f
+Various/talagan_Spectracular/images,d
+Various/talagan_Spectracular/images/spectracular.png,f
+Various/talagan_Spectracular/modules,d
+Various/talagan_Spectracular/modules/csv.lua,f
+Various/talagan_Spectracular/modules/debug.lua,f
+Various/talagan_Spectracular/modules/dsp.lua,f
+Various/talagan_Spectracular/modules/dsp,d
+Various/talagan_Spectracular/modules/dsp/analysis_data_extractor.eel,f
+Various/talagan_Spectracular/modules/dsp/analysis_data_to_rgb_array.eel,f
+Various/talagan_Spectracular/modules/dsp/array_fill.eel,f
+Various/talagan_Spectracular/modules/dsp/array_interleave.eel,f
+Various/talagan_Spectracular/modules/dsp/array_op.eel,f
+Various/talagan_Spectracular/modules/dsp/fft_bins_to_db.eel,f
+Various/talagan_Spectracular/modules/dsp/fft_to_fft_bins.eel,f
+Various/talagan_Spectracular/modules/dsp/fft_window.eel,f
+Various/talagan_Spectracular/modules/dsp/resampler_akima.eel,f
+Various/talagan_Spectracular/modules/dsp/resampler_cubic.eel,f
+Various/talagan_Spectracular/modules/dsp/resampler_linear.eel,f
+Various/talagan_Spectracular/modules/dsp/rmse.eel,f
+Various/talagan_Spectracular/modules/log.lua,f
+Various/talagan_Spectracular/modules/midi.lua,f
+Various/talagan_Spectracular/modules/render.lua,f
+Various/talagan_Spectracular/modules/settings.lua,f
+Various/talagan_Spectracular/modules/tracks.lua,f
+Various/talagan_Spectracular/modules/unit_test.lua,f
+Various/talagan_Spectracular/modules/utils.lua,f
+Various/talagan_Spectracular/unit_tests,d
+Various/talagan_Spectracular/unit_tests/dsp.lua,f
+Various/talagan_Spectracular/widgets,d
+Various/talagan_Spectracular/widgets/help_window.lua,f
+Various/talagan_Spectracular/widgets/lr_mix.lua,f
+Various/talagan_Spectracular/widgets/lr_switch.lua,f
+Various/talagan_Spectracular/widgets/main.lua,f
+Various/talagan_Spectracular/widgets/profiles,d
+Various/talagan_Spectracular/widgets/profiles/frequency_slice_profile.lua,f
+Various/talagan_Spectracular/widgets/profiles/spectrograph_time_profile.lua,f
+Various/talagan_Spectracular/widgets/rmse.lua,f
+Various/talagan_Spectracular/widgets/ruler.lua,f
+Various/talagan_Spectracular/widgets/scale_label.lua,f
+Various/talagan_Spectracular/widgets/spectrograph.lua,f
+Various/talagan_Spectracular/widgets/spectrograph_image_strip.lua,f
+Various/talagan_Spectracular/widgets/theme.lua,f
+Various/talagan_Spectracular/widgets/ticks_overlay.lua,f
+Various/timtam_IntelliFreeze.lua,f
+Various/timtam_IntelliFreeze,d
+Various/timtam_IntelliFreeze/timtam_IntelliFreeze Freeze all selected tracks to mono recursively.lua,f
+Various/timtam_IntelliFreeze/timtam_IntelliFreeze Freeze all selected tracks to multi-channel recursively.lua,f
+Various/timtam_IntelliFreeze/timtam_IntelliFreeze Freeze all selected tracks to stereo recursively.lua,f
+Various/timtam_IntelliFreeze/timtam_IntelliFreeze Unfreeze all selected tracks recursively.lua,f
+Various/timtam_IntelliFreeze/timtam_IntelliFreeze.lua,f
+Various/tompad_MusicMath.lua,f
+Various/tompad_Practice coach.lua,f
+Various/tompad_obliques.lua,f
+Various/tompad_obliques,d
+Various/tompad_obliques/obliques,f
+Various/vo_Pomodoro.lua,f
+Video,d
+Video/amagalma_Copy video processor parameter values from focused FX or first selected dedicated video processor item.lua,f
+Video/amagalma_Paste video processor parameter values to focused video FX or to all selected items.lua,f
+Video/js_Video - Automatically adjust size of thumbnail items when zooming.lua,f
+Video/js_Video - Create thumbnail items in selected track for selected video items.lua,f
+"Video/js_Video - Extract thumbnails of video items to empty, MIDI or video processor items.lua",f
+Video/yatsumehole_Auto screen flipping videos.lua,f
+View,d
+View/amagalma_Scroll the arrange view to center the middle of the track lane or envelope under the mouse cursor.lua,f
+View/amagalma_Scroll the arrange view to the top of the track lane or envelope under the mouse cursor.lua,f
+View/amagalma_Smooth scroll arrange view 1 measure left.lua,f
+View/amagalma_Smooth scroll arrange view 1 measure right.lua,f
+View/amagalma_Smooth scroll arrange view left.lua,f
+View/amagalma_Smooth scroll arrange view right.lua,f
+View/amagalma_Smooth scroll view Settings.lua,f
+View/amagalma_Zoom to current region (where edit cursor is).lua,f
+View/talagan_Docking tools.lua,f
+View/talagan_Docking tools,d
+View/talagan_Docking tools/actions,d
+View/talagan_Docking tools/actions/talagan_Generic dock resize action.lua,f
+View/talagan_Docking tools/docking_lib.lua,f
+Web Interfaces,d
+Web Interfaces/rxfx_Turing-complete.www,f
+Web Interfaces/rxfx_Turing-complete,d
+"Web Interfaces/rxfx_Turing-complete/OpenSans-VariableFont_wdth,wght.ttf",f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Cycle track record arm.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - New project.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Open selected project.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Read current project.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Rename track from ExtState.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Save project as.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Save project.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Send project list.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Send tempo.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Set time selection from markers.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_Turing-complete - Set time signature.lua,f
+Web Interfaces/rxfx_Turing-complete/rxfx_turing_complete.html,f
+index.xml,f

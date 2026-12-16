@@ -1,0 +1,14 @@
+.github,d
+.github/workflows,d
+.github/workflows/workflow-docker-manual.yml,f
+.github/workflows/workflow-docker-release.yml,f
+Dockerfile,f
+LICENSE,f
+README.md,f
+build,d
+build/privoxy.conf,f
+build/root,d
+build/root/install.sh,f
+run,d
+run/nobody,d
+run/nobody/watchdog.sh,f

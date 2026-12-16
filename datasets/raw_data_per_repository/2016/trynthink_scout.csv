@@ -1,0 +1,82 @@
+.gitignore,f
+.travis.yml,f
+1999 Commercial heating and cooling loads component analysis.pdf,f
+1999 Residential heating and cooling loads component analysis.pdf,f
+Com_Cdiv_Czone_ConvertTable_Final.txt,f
+Com_Cdiv_Czone_ConvertTable_Rev_Final.txt,f
+Com_TLoads_Base.csv,f
+Com_TLoads_Final.txt,f
+LICENSE.md,f
+README.md,f
+Res_Cdiv_Czone_ConvertTable_Final.txt,f
+Res_Cdiv_Czone_ConvertTable_Rev_Final.txt,f
+Res_TLoads_Base.csv,f
+Res_TLoads_Final.txt,f
+ecm_definitions,d
+"ecm_definitions/Commercial Fenestration, IECC c. 2015.json",f
+"ecm_definitions/Commercial Floors, IECC c. 2015.json",f
+"ecm_definitions/Commercial Gas Boiler, 90.1 c. 2013.json",f
+"ecm_definitions/Commercial Gas Furnace, 90.1 c. 2013.json",f
+"ecm_definitions/Commercial Lighting, IECC c. 2015.json",f
+"ecm_definitions/Commercial Roofs, IECC c. 2015.json",f
+"ecm_definitions/Commercial Walls, IECC c. 2015.json",f
+ecm_definitions/ENERGY STAR Air Source HP v. 5.0.json,f
+ecm_definitions/ENERGY STAR Central AC v 5.0.json,f
+ecm_definitions/ENERGY STAR Fluorescent Bulbs v. 1.2.json,f
+ecm_definitions/ENERGY STAR Gas Boiler v. 3.0.json,f
+ecm_definitions/ENERGY STAR Gas Furnace v. 4.0.json,f
+ecm_definitions/ENERGY STAR LED Bulbs v. 1.2 c. 2012.json,f
+ecm_definitions/ENERGY STAR RTU v. 2.2.json,f
+ecm_definitions/ENERGY STAR Rooftop HP v. 2.2.json,f
+ecm_definitions/ENERGY STAR Windows v. 6.0.json,f
+"ecm_definitions/Incandescent Bulbs, Fed. Min. c. 2012.json",f
+"ecm_definitions/Residential Floors, IECC c. 2015.json",f
+"ecm_definitions/Residential Walls, IECC c. 2015.json",f
+ecm_definitions/energyplus_data,d
+ecm_definitions/energyplus_data/energyplus_test_fail,d
+ecm_definitions/energyplus_data/energyplus_test_fail/fullservicerestaurant_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok,d
+ecm_definitions/energyplus_data/energyplus_test_ok/fullservicerestaurant_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/hospital_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/primaryschool_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/secondaryschool_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/smallhotel_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/fullservicerestaurant_scout_2016-07-23-16-03-52.csv,f
+ecm_definitions/energyplus_data/midriseapartment_scout_2016-07-23-16-40-25.csv,f
+ecm_definitions/energyplus_data/primaryschool_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/quickservicerestaurant_scout_2016-07-23-15-59-34.csv,f
+ecm_definitions/energyplus_data/retailstandalone_scout_2016-07-23-17-35-07.csv,f
+ecm_definitions/energyplus_data/retailstripmall_scout_2016-07-23-18-03-54.csv,f
+ecm_definitions/energyplus_data/warehouse_scout_2016-07-23-15-54-27.csv,f
+ecm_definitions/package_ecms.json,f
+ecm_prep.py,f
+ecm_prep_test.py,f
+microsegments.json,f
+mseg.py,f
+mseg_techdata.py,f
+mseg_techdata_test.py,f
+mseg_test.py,f
+plots.R,f
+requirements.txt,f
+results,d
+results/ecm_results.json,f
+results/plots,d
+results/plots/max_adopt_potential,d
+results/plots/max_adopt_potential/.gitignore,f
+results/plots/tech_potential,d
+results/plots/tech_potential/.gitignore,f
+run.py,f
+run_setup.json,f
+run_test.py,f
+supporting_data,d
+supporting_data/convert_data,d
+supporting_data/convert_data/cbecs_sf_byvintage.json,f
+supporting_data/convert_data/cpi.csv,f
+supporting_data/convert_data/ecm_cost_convert.json,f
+supporting_data/convert_data/site_source_co2_conversions.json,f
+supporting_data/ecm_competition_data,d
+supporting_data/ecm_competition_data/.gitignore,f
+supporting_data/ecm_prep.json,f
+supporting_data/stock_energy_tech_data,d
+supporting_data/stock_energy_tech_data/cpl_res_com_cz.json,f
+supporting_data/stock_energy_tech_data/mseg_res_com_cz.json,f

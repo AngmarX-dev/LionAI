@@ -1,0 +1,63 @@
+.codacy,d
+.codacy/codacy.yaml,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.gitignore,f
+.vscode,d
+.vscode/build.sh,f
+.vscode/config.sh,f
+.vscode/defsettings.json,f
+.vscode/setup.sh,f
+.vscode/tasks.json,f
+LICENSE,f
+README.md,f
+assets,d
+assets/header-banner.png,f
+assets/optiscaler_final.png,f
+deck.json,f
+decky.pyi,f
+defaults,d
+defaults/assets,d
+defaults/assets/fgmod-remover.sh,f
+defaults/assets/fgmod-uninstaller.sh,f
+defaults/assets/fgmod.sh,f
+defaults/assets/licenses,d
+defaults/assets/licenses/LICENSE (DLSSG to FSR3 mod).txt,f
+defaults/assets/licenses/LICENSE (NVIDIA driver),f
+defaults/assets/licenses/READ ME (DLSSG to FSR3 mod).txt,f
+defaults/assets/licenses/Readme (DLSS enabler).txt,f
+defaults/assets/licenses/XESS LICENSE.md,f
+defaults/assets/update-optiscaler-config.py,f
+justfile,f
+main.py,f
+package.json,f
+plugin.json,f
+pnpm-lock.yaml,f
+rollup.config.js,f
+src,d
+src/api,d
+src/api/index.ts,f
+src/components,d
+src/components/ClipboardCommands.tsx,f
+src/components/CustomPathOverride.tsx,f
+src/components/InstallationStatus.tsx,f
+src/components/InstalledGamesSection.tsx,f
+src/components/InstructionCard.tsx,f
+src/components/OptiScalerControls.tsx,f
+src/components/OptiScalerHeader.tsx,f
+src/components/OptiScalerWiki.tsx,f
+src/components/ResultDisplay.tsx,f
+src/components/SmartClipboardButton.tsx,f
+src/components/SteamGamePatcher.tsx,f
+src/components/UninstallButton.tsx,f
+src/components/index.ts,f
+src/exports.ts,f
+src/index.tsx,f
+src/types.d.ts,f
+src/types,d
+src/types/index.ts,f
+src/utils,d
+src/utils/constants.ts,f
+src/utils/index.ts,f
+tsconfig.json,f

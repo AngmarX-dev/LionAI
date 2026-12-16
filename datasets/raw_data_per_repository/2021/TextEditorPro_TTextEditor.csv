@@ -1,0 +1,250 @@
+.gitignore,f
+Assetts,d
+Assetts/TTextEditor_Icon.png,f
+Delphinus.Info.json,f
+Delphinus.Install.json,f
+Demos,d
+Demos/Simple,d
+Demos/Simple/TTextEditorDemo.Form.Main.dfm,f
+Demos/Simple/TTextEditorDemo.Form.Main.pas,f
+Demos/Simple/TTextEditorDemo.dpr,f
+Demos/Simple/TTextEditorDemo.dproj,f
+Demos/Simple/TTextEditorDemo.res,f
+Highlighters,d
+Highlighters/ABAP.json,f
+Highlighters/ASP.json,f
+Highlighters/AWK.json,f
+Highlighters/ActionScript.json,f
+Highlighters/Assembler - 6502.json,f
+Highlighters/Assembler - 68HC11.json,f
+Highlighters/AutoHotkey.json,f
+Highlighters/AutoIt v3.json,f
+Highlighters/Bash.json,f
+Highlighters/C#.json,f
+Highlighters/C++.json,f
+Highlighters/C.json,f
+Highlighters/CSS.json,f
+Highlighters/CoffeeScript.json,f
+Highlighters/D.json,f
+Highlighters/DWScript.json,f
+Highlighters/Dart.json,f
+Highlighters/Delphi Form Module.json,f
+Highlighters/Diff.json,f
+Highlighters/Eiffel.json,f
+Highlighters/Elm.json,f
+Highlighters/Erlang.json,f
+Highlighters/Euphoria.json,f
+Highlighters/F#.json,f
+Highlighters/Free Pascal.json,f
+Highlighters/FreeBASIC.json,f
+Highlighters/GDScript.json,f
+Highlighters/GLSL.json,f
+Highlighters/Git Ignore.json,f
+Highlighters/Go.json,f
+Highlighters/Gravity.json,f
+Highlighters/Groovy.json,f
+Highlighters/HTML with Scripts.json,f
+Highlighters/INI.json,f
+Highlighters/Inno Setup.json,f
+Highlighters/JSON.json,f
+Highlighters/Java.json,f
+Highlighters/JavaScript.json,f
+Highlighters/Julia.json,f
+Highlighters/Kotlin.json,f
+Highlighters/LaTex.json,f
+Highlighters/Lisp.json,f
+Highlighters/Lua.json,f
+Highlighters/MATLAB.json,f
+Highlighters/MIME.json,f
+Highlighters/MS-DOS Batch.json,f
+Highlighters/Markdown.json,f
+Highlighters/NSIS.json,f
+Highlighters/OCaml.json,f
+Highlighters/Object Pascal.json,f
+Highlighters/Objective-C.json,f
+Highlighters/PHP.json,f
+Highlighters/Perl.json,f
+Highlighters/PowerShell.json,f
+Highlighters/Python.json,f
+Highlighters/R.json,f
+Highlighters/Red.json,f
+Highlighters/Ruby.json,f
+Highlighters/Rust.json,f
+Highlighters/SQL - Firebird.json,f
+Highlighters/SQL - InterBase.json,f
+Highlighters/SQL - MariaDB.json,f
+Highlighters/SQL - MySQL.json,f
+Highlighters/SQL - Oracle.json,f
+Highlighters/SQL - PostgreSQL.json,f
+Highlighters/SQL - SQLite.json,f
+Highlighters/SQL - Standard.json,f
+Highlighters/SQL - Sybase.json,f
+Highlighters/SQL - Transact.json,f
+Highlighters/Scala.json,f
+Highlighters/Structured Text.json,f
+Highlighters/Swift.json,f
+Highlighters/TclTk.json,f
+Highlighters/Text.json,f
+Highlighters/TypeScript.json,f
+Highlighters/UnrealScript.json,f
+Highlighters/VRCalc++.json,f
+Highlighters/Visual Basic.json,f
+Highlighters/Visual FoxPro.json,f
+Highlighters/XML.json,f
+Highlighters/XSL.json,f
+Highlighters/YAML.json,f
+LICENSE,f
+Packages,d
+Packages/Images,d
+Packages/Images/TDBTextEditor.bmp,f
+Packages/Images/TTextEditor.bmp,f
+Packages/Images/TTextEditorCompareScrollBar.bmp,f
+Packages/Images/TTextEditorMacroRecorder.bmp,f
+Packages/Images/TTextEditorPrint.bmp,f
+Packages/Images/TTextEditorPrintPreview.bmp,f
+Packages/Images/TTextEditorSpellCheck.bmp,f
+Packages/TextEditor.Delphi.Alexandria.Designtime.dpk,f
+Packages/TextEditor.Delphi.Alexandria.Designtime.dproj,f
+Packages/TextEditor.Delphi.Alexandria.Designtime.dres,f
+Packages/TextEditor.Delphi.Alexandria.Runtime.dpk,f
+Packages/TextEditor.Delphi.Alexandria.Runtime.dproj,f
+Packages/TextEditor.Delphi.Alexandria.groupproj,f
+Packages/TextEditor.Delphi.Sydney.Designtime.dpk,f
+Packages/TextEditor.Delphi.Sydney.Designtime.dproj,f
+Packages/TextEditor.Delphi.Sydney.Designtime.dres,f
+Packages/TextEditor.Delphi.Sydney.Runtime.dpk,f
+Packages/TextEditor.Delphi.Sydney.Runtime.dproj,f
+Packages/TextEditor.Delphi.Sydney.groupproj,f
+README.md,f
+Source,d
+Source/TextEditor.ActiveLine.Colors.pas,f
+Source/TextEditor.ActiveLine.pas,f
+Source/TextEditor.Caret.MultiEdit.Colors.pas,f
+Source/TextEditor.Caret.MultiEdit.pas,f
+Source/TextEditor.Caret.NonBlinking.Colors.pas,f
+Source/TextEditor.Caret.NonBlinking.pas,f
+Source/TextEditor.Caret.Offsets.pas,f
+Source/TextEditor.Caret.Styles.pas,f
+Source/TextEditor.Caret.pas,f
+Source/TextEditor.CodeFolding.Colors.pas,f
+Source/TextEditor.CodeFolding.Hint.Colors.pas,f
+Source/TextEditor.CodeFolding.Hint.Form.pas,f
+Source/TextEditor.CodeFolding.Hint.Indicator.Colors.pas,f
+Source/TextEditor.CodeFolding.Hint.Indicator.pas,f
+Source/TextEditor.CodeFolding.Hint.pas,f
+Source/TextEditor.CodeFolding.Ranges.pas,f
+Source/TextEditor.CodeFolding.Regions.pas,f
+Source/TextEditor.CodeFolding.pas,f
+Source/TextEditor.Colors.pas,f
+Source/TextEditor.Compare.ScrollBar.pas,f
+Source/TextEditor.CompletionProposal.Colors.pas,f
+Source/TextEditor.CompletionProposal.PopupWindow.pas,f
+Source/TextEditor.CompletionProposal.Snippets.pas,f
+Source/TextEditor.CompletionProposal.Trigger.pas,f
+Source/TextEditor.CompletionProposal.pas,f
+Source/TextEditor.Consts.pas,f
+Source/TextEditor.Encoding.pas,f
+Source/TextEditor.Export.HTML.pas,f
+Source/TextEditor.Glyph.pas,f
+Source/TextEditor.Highlighter.Attributes.pas,f
+Source/TextEditor.Highlighter.Colors.pas,f
+Source/TextEditor.Highlighter.Comments.pas,f
+Source/TextEditor.Highlighter.Import.JSON.Parser.pas,f
+Source/TextEditor.Highlighter.Import.JSON.pas,f
+Source/TextEditor.Highlighter.Info.pas,f
+Source/TextEditor.Highlighter.Rules.pas,f
+Source/TextEditor.Highlighter.Token.pas,f
+Source/TextEditor.Highlighter.pas,f
+Source/TextEditor.InternalImage.pas,f
+Source/TextEditor.KeyCommands.pas,f
+Source/TextEditor.KeyboardHandler.pas,f
+Source/TextEditor.Language.pas,f
+Source/TextEditor.LeftMargin.Bookmarks.pas,f
+Source/TextEditor.LeftMargin.Border.pas,f
+Source/TextEditor.LeftMargin.Colors.pas,f
+Source/TextEditor.LeftMargin.LineNumbers.pas,f
+Source/TextEditor.LeftMargin.LineState.pas,f
+Source/TextEditor.LeftMargin.Marks.pas,f
+Source/TextEditor.LeftMargin.MarksPanel.pas,f
+Source/TextEditor.LeftMargin.pas,f
+Source/TextEditor.Lines.pas,f
+Source/TextEditor.MacroRecorder.pas,f
+Source/TextEditor.Marks.pas,f
+Source/TextEditor.MatchingPair.Colors.pas,f
+Source/TextEditor.MatchingPairs.pas,f
+Source/TextEditor.Minimap.Colors.pas,f
+Source/TextEditor.Minimap.Indicator.pas,f
+Source/TextEditor.Minimap.Shadow.pas,f
+Source/TextEditor.Minimap.pas,f
+Source/TextEditor.PaintHelper.pas,f
+Source/TextEditor.PopupWindow.pas,f
+Source/TextEditor.Print.HeaderFooter.pas,f
+Source/TextEditor.Print.Margins.pas,f
+Source/TextEditor.Print.Preview.pas,f
+Source/TextEditor.Print.PrinterInfo.pas,f
+Source/TextEditor.Print.pas,f
+Source/TextEditor.Register.pas,f
+Source/TextEditor.RegisterProperty.pas,f
+Source/TextEditor.Replace.pas,f
+Source/TextEditor.RightMargin.Colors.pas,f
+Source/TextEditor.RightMargin.pas,f
+Source/TextEditor.Ruler.Colors.pas,f
+Source/TextEditor.Ruler.pas,f
+Source/TextEditor.Scroll.Hint.pas,f
+Source/TextEditor.Scroll.Shadow.pas,f
+Source/TextEditor.Scroll.pas,f
+Source/TextEditor.Scrolling.pas,f
+Source/TextEditor.Search.Base.pas,f
+Source/TextEditor.Search.Highlighter.Colors.pas,f
+Source/TextEditor.Search.Highlighter.pas,f
+Source/TextEditor.Search.InSelection.pas,f
+Source/TextEditor.Search.Map.Colors.pas,f
+Source/TextEditor.Search.Map.pas,f
+Source/TextEditor.Search.Normal.pas,f
+Source/TextEditor.Search.RegularExpressions.pas,f
+Source/TextEditor.Search.Wildcard.pas,f
+Source/TextEditor.Search.pas,f
+Source/TextEditor.Selection.Colors.pas,f
+Source/TextEditor.Selection.pas,f
+Source/TextEditor.SkipRegions.pas,f
+Source/TextEditor.SpecialChars.LineBreak.pas,f
+Source/TextEditor.SpecialChars.Selection.pas,f
+Source/TextEditor.SpecialChars.pas,f
+Source/TextEditor.SpellCheck.pas,f
+Source/TextEditor.Splash.pas,f
+Source/TextEditor.StyleHooks.pas,f
+Source/TextEditor.SyncEdit.Colors.pas,f
+Source/TextEditor.SyncEdit.pas,f
+Source/TextEditor.Tabs.pas,f
+Source/TextEditor.TextFolding.pas,f
+Source/TextEditor.Types.pas,f
+Source/TextEditor.Undo.Item.pas,f
+Source/TextEditor.Undo.List.pas,f
+Source/TextEditor.Undo.pas,f
+Source/TextEditor.UnknownChars.pas,f
+Source/TextEditor.Utils.pas,f
+Source/TextEditor.WordWrap.Colors.pas,f
+Source/TextEditor.WordWrap.pas,f
+Source/TextEditor.pas,f
+Source/TextEditor.res,f
+Themes,d
+Themes/Blue.json,f
+Themes/Classic.json,f
+Themes/Darcula.json,f
+Themes/Dark Icon.json,f
+Themes/Dark.json,f
+Themes/Darker.json,f
+Themes/Default.json,f
+Themes/Fluent Night.json,f
+Themes/GitHub Dark.json,f
+Themes/Monokai Distilled.json,f
+Themes/Monokai.json,f
+Themes/Oblivion.json,f
+Themes/Obsidian.json,f
+Themes/Ocean.json,f
+Themes/Oceanic.json,f
+Themes/Okaidia.json,f
+Themes/Purple.json,f
+Themes/Twilight.json,f
+Themes/Visual Studio Dark.json,f
+Themes/Visual Studio.json,f

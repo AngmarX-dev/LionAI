@@ -1,0 +1,208 @@
+.github,d
+.github/FUNDING.yml,f
+.github/sourceforge-awards-231123.jpeg,f
+.github/zadark-by-quaric.svg,f
+.github/zadark-icon.png,f
+.github/zadark-mascot-1.1.png,f
+.gitignore,f
+.husky,d
+.husky/.gitignore,f
+.husky/pre-commit,f
+.vscode,d
+.vscode/extensions.json,f
+.vscode/settings.json,f
+CHANGELOG.md,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+DEVELOPMENT.md,f
+LICENSE,f
+README.md,f
+assets,d
+assets/zadark-icons,d
+assets/zadark-icons/icon-group.svg,f
+assets/zadark-icons/icon-question.svg,f
+assets/zadark-icons/icon-user.svg,f
+assets/zadark-icons/icon-zadark.svg,f
+assets/zalo-emoji-pos.json,f
+assets/zalo-reactions-emoji-pos.json,f
+assets/zalo-reactions.json,f
+dist-utils.js,f
+generate-zalo-reactions-emoji-pos.js,f
+gulpfile.js,f
+package.json,f
+pkg.config.json,f
+src,d
+src/core,d
+src/core/fonts,d
+src/core/fonts/ZaDarkIcons.svg,f
+src/core/fonts/ZaDarkIcons.ttf,f
+src/core/fonts/ZaDarkIcons.woff,f
+src/core/fonts/bk,d
+src/core/fonts/bk/ZaDarkIcons.svg,f
+src/core/fonts/bk/ZaDarkIcons.ttf,f
+src/core/fonts/bk/ZaDarkIcons.woff,f
+src/core/images,d
+src/core/images/zadark-lockup.svg,f
+src/core/images/zalo-emoji-md.png,f
+src/core/js,d
+src/core/js/zadark-reaction.js,f
+src/core/js/zadark-shared.js,f
+src/core/js/zadark-translate.js,f
+src/core/js/zadark-zconv.js,f
+src/core/scss,d
+src/core/scss/_fonts.scss,f
+src/core/scss/_zadark-icons.scss,f
+src/core/scss/_zadark-prv.scss,f
+src/core/scss/_zadark-reaction.scss,f
+src/core/scss/_zadark-translate.scss,f
+src/core/scss/zadark-popup.scss,f
+src/core/scss/zadark-znotification.scss,f
+src/core/scss/zadark.scss,f
+src/pc,d
+src/pc/assets,d
+src/pc/assets/js,d
+src/pc/assets/js/zadark-main.js,f
+src/pc/assets/js/zadark-popup-viewer.js,f
+src/pc/assets/js/zadark-znotification.js,f
+src/pc/assets/js/zadark.js,f
+src/pc/assets/libs,d
+src/pc/assets/libs/zadark-hotkeys-js.min.js,f
+src/pc/assets/libs/zadark-introjs.min.js,f
+src/pc/assets/libs/zadark-jquery.min.js,f
+src/pc/assets/libs/zadark-localforage.min.js,f
+src/pc/assets/libs/zadark-popper.min.js,f
+src/pc/assets/libs/zadark-tippy.min.js,f
+src/pc/assets/libs/zadark-toastify.min.js,f
+src/pc/assets/libs/zadark-webfont.min.js,f
+src/pc/assets/scss,d
+src/pc/assets/scss/zadark-fonts.scss,f
+src/pc/constants.js,f
+src/pc/index.js,f
+src/pc/package.json,f
+src/pc/packages,d
+src/pc/packages/ps-list,d
+src/pc/packages/ps-list/index.js,f
+src/pc/packages/ps-list/vendor,d
+src/pc/packages/ps-list/vendor/fastlist-0.3.0-x64.exe,f
+src/pc/packages/ps-list/vendor/fastlist-0.3.0-x86.exe,f
+src/pc/utils.js,f
+src/pc/zadark-pc.js,f
+src/web,d
+src/web/_locales,d
+src/web/_locales/vi,d
+src/web/_locales/vi/messages.json,f
+src/web/images,d
+src/web/images/zadark-icon-128.png,f
+src/web/images/zadark-icon-16.png,f
+src/web/images/zadark-icon-32.png,f
+src/web/images/zadark-icon-48.png,f
+src/web/js,d
+src/web/js/fonts.js,f
+src/web/js/popup.js,f
+src/web/js/utils.js,f
+src/web/js/zadark.js,f
+src/web/libs,d
+src/web/libs/1-jquery.min.js,f
+src/web/libs/2-bowser-es5.min.js,f
+src/web/libs/3-popper.min.js,f
+src/web/libs/4-tippy.min.js,f
+src/web/libs/5-hotkeys-js.min.js,f
+src/web/libs/6-toastify.min.js,f
+src/web/libs/7-introjs.min.js,f
+src/web/popup.html,f
+src/web/rules,d
+src/web/rules/rules_block_delivered.json,f
+src/web/rules/rules_block_seen.json,f
+src/web/rules/rules_block_typing.json,f
+src/web/scss,d
+src/web/scss/popup.scss,f
+src/web/vendor,d
+src/web/vendor/chrome,d
+src/web/vendor/chrome/browser.js,f
+src/web/vendor/chrome/manifest.json,f
+src/web/vendor/chrome/service-worker.js,f
+src/web/vendor/chrome/zadark-fonts.scss,f
+src/web/vendor/edge,d
+src/web/vendor/edge/browser.js,f
+src/web/vendor/edge/manifest.json,f
+src/web/vendor/edge/service-worker.js,f
+src/web/vendor/edge/zadark-fonts.scss,f
+src/web/vendor/firefox,d
+src/web/vendor/firefox/browser.js,f
+src/web/vendor/firefox/manifest.json,f
+src/web/vendor/firefox/service-worker.js,f
+src/web/vendor/firefox/zadark-fonts.scss,f
+src/web/vendor/safari,d
+src/web/vendor/safari/ZaDark Extension,d
+src/web/vendor/safari/ZaDark Extension/Info.plist,f
+src/web/vendor/safari/ZaDark Extension/Resources,d
+src/web/vendor/safari/ZaDark Extension/Resources/.gitkeep,f
+src/web/vendor/safari/ZaDark Extension/Resources/images,d
+src/web/vendor/safari/ZaDark Extension/Resources/images/quaric-lockup-dark.svg,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/quaric-lockup-light.svg,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-coffee.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-icon-128.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-icon-256.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-icon-48.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-icon-512.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-icon-64.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-icon-96.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-lockup.svg,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-toolbar-icon-16.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-toolbar-icon-19.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-toolbar-icon-32.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-toolbar-icon-38.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-toolbar-icon-48.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zadark-toolbar-icon-72.png,f
+src/web/vendor/safari/ZaDark Extension/Resources/images/zalo-emoji-md.png,f
+src/web/vendor/safari/ZaDark Extension/SafariWebExtensionHandler.swift,f
+src/web/vendor/safari/ZaDark Extension/ZaDark_Extension.entitlements,f
+src/web/vendor/safari/ZaDark.xcodeproj,d
+src/web/vendor/safari/ZaDark.xcodeproj/project.pbxproj,f
+src/web/vendor/safari/ZaDark.xcodeproj/project.xcworkspace,d
+src/web/vendor/safari/ZaDark.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+src/web/vendor/safari/ZaDark.xcodeproj/project.xcworkspace/xcshareddata,d
+src/web/vendor/safari/ZaDark.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+src/web/vendor/safari/ZaDark.xcodeproj/xcshareddata,d
+src/web/vendor/safari/ZaDark.xcodeproj/xcshareddata/xcschemes,d
+src/web/vendor/safari/ZaDark.xcodeproj/xcshareddata/xcschemes/ZaDark.xcscheme,f
+src/web/vendor/safari/ZaDark,d
+src/web/vendor/safari/ZaDark/AppDelegate.swift,f
+src/web/vendor/safari/ZaDark/Assets.xcassets,d
+src/web/vendor/safari/ZaDark/Assets.xcassets/AccentColor.colorset,d
+src/web/vendor/safari/ZaDark/Assets.xcassets/AccentColor.colorset/Contents.json,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset,d
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_128x128.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_16x16.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_16x16@2x.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_256x256.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_256x256@2x.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_32x32.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_32x32@2x.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_512x512.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/Contents.json,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/LargeIcon.imageset,d
+src/web/vendor/safari/ZaDark/Assets.xcassets/LargeIcon.imageset/Contents.json,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/LargeIcon.imageset/icon_256x256.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/LargeIcon.imageset/icon_256x256@2x.png,f
+src/web/vendor/safari/ZaDark/Assets.xcassets/LargeIcon.imageset/icon_512x512@2x.png,f
+src/web/vendor/safari/ZaDark/Base.lproj,d
+src/web/vendor/safari/ZaDark/Base.lproj/Main.html,f
+src/web/vendor/safari/ZaDark/Base.lproj/Main.storyboard,f
+src/web/vendor/safari/ZaDark/Info.plist,f
+src/web/vendor/safari/ZaDark/Resources,d
+src/web/vendor/safari/ZaDark/Resources/Icon.png,f
+src/web/vendor/safari/ZaDark/Resources/Script.js,f
+src/web/vendor/safari/ZaDark/Resources/Style.css,f
+src/web/vendor/safari/ZaDark/ViewController.swift,f
+src/web/vendor/safari/ZaDark/ZaDark.entitlements,f
+src/web/vendor/safari/browser.js,f
+src/web/vendor/safari/manifest.json,f
+src/web/vendor/safari/service-worker.js,f
+src/web/vendor/safari/zadark-fonts.scss,f
+yarn.lock,f
+zadark.ico,f
+zalo-api.md,f

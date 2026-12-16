@@ -1,0 +1,379 @@
+.gitignore,f
+.gitlab-ci.yml,f
+AnalyzeCells,d
+AnalyzeCells/README.md,f
+AnalyzeCells/analyze_cells2.py,f
+AnalyzeCells/pyproject.toml,f
+AnalyzeCells/uv.lock,f
+CapturePacketsTweak,d
+CapturePacketsTweak/.gitignore,f
+CapturePacketsTweak/CPTBaseTweakManager.h,f
+CapturePacketsTweak/CPTBaseTweakManager.m,f
+CapturePacketsTweak/CPTManager.h,f
+CapturePacketsTweak/CPTManager.m,f
+CapturePacketsTweak/CaptureCellsTweak.xcodeproj,d
+CapturePacketsTweak/CaptureCellsTweak.xcodeproj/project.pbxproj,f
+CapturePacketsTweak/CaptureCellsTweak.xcodeproj/project.xcworkspace,d
+CapturePacketsTweak/CaptureCellsTweak.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+CapturePacketsTweak/CapturePackets.plist,f
+CapturePacketsTweak/Makefile,f
+CapturePacketsTweak/README.md,f
+CapturePacketsTweak/Tweak.x,f
+CapturePacketsTweak/control,f
+CapturePacketsTweak/layout,d
+CapturePacketsTweak/layout/DEBIAN,d
+CapturePacketsTweak/layout/DEBIAN/postinst,f
+CellGuardAppRust,d
+CellGuardAppRust/Cargo.lock,f
+CellGuardAppRust/Cargo.toml,f
+CellGuardAppRust/README.md,f
+CellGuardAppRust/build.rs,f
+CellGuardAppRust/src,d
+CellGuardAppRust/src/csv_parser.rs,f
+CellGuardAppRust/src/lib.rs,f
+CellGuardAppSwift,d
+CellGuardAppSwift/.gitignore,f
+CellGuardAppSwift/.swift-format.json,f
+CellGuardAppSwift/.swiftlint.yml,f
+CellGuardAppSwift/BridgingHeader.h,f
+CellGuardAppSwift/CellGuard.xcodeproj,d
+CellGuardAppSwift/CellGuard.xcodeproj/project.pbxproj,f
+CellGuardAppSwift/CellGuard.xcodeproj/project.xcworkspace,d
+CellGuardAppSwift/CellGuard.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+CellGuardAppSwift/CellGuard.xcodeproj/project.xcworkspace/xcshareddata,d
+CellGuardAppSwift/CellGuard.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+CellGuardAppSwift/CellGuard.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+CellGuardAppSwift/CellGuard.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+CellGuardAppSwift/CellGuard.xcodeproj/xcshareddata,d
+CellGuardAppSwift/CellGuard.xcodeproj/xcshareddata/xcschemes,d
+CellGuardAppSwift/CellGuard.xcodeproj/xcshareddata/xcschemes/CellGuard (AppStore).xcscheme,f
+CellGuardAppSwift/CellGuard.xcodeproj/xcshareddata/xcschemes/CellGuard (Jailbreak).xcscheme,f
+CellGuardAppSwift/CellGuard,d
+CellGuardAppSwift/CellGuard/API,d
+CellGuardAppSwift/CellGuard/API/CellGuardURLs.swift,f
+CellGuardAppSwift/CellGuard/API/StudyClient.swift,f
+CellGuardAppSwift/CellGuard/API/StudyClientSamples.swift,f
+CellGuardAppSwift/CellGuard/API/StudyClientScores.swift,f
+CellGuardAppSwift/CellGuard/API/StudyPacketFilter.swift,f
+CellGuardAppSwift/CellGuard/API/StudyTask.swift,f
+CellGuardAppSwift/CellGuard/AppIcon.icon,d
+CellGuardAppSwift/CellGuard/AppIcon.icon/Assets,d
+CellGuardAppSwift/CellGuard/AppIcon.icon/Assets/bars 2.svg,f
+CellGuardAppSwift/CellGuard/AppIcon.icon/Assets/shield 2.svg,f
+CellGuardAppSwift/CellGuard/AppIcon.icon/icon.json,f
+CellGuardAppSwift/CellGuard/Apple Location Service,d
+CellGuardAppSwift/CellGuard/Apple Location Service/ALSClient.swift,f
+CellGuardAppSwift/CellGuard/Apple Location Service/ALSTechnology.swift,f
+CellGuardAppSwift/CellGuard/Apple Location Service/CoreLocationALS.pb.swift,f
+CellGuardAppSwift/CellGuard/AppleURLs.swift,f
+CellGuardAppSwift/CellGuard/Assets.xcassets,d
+CellGuardAppSwift/CellGuard/Assets.xcassets/AccentColor.colorset,d
+CellGuardAppSwift/CellGuard/Assets.xcassets/AccentColor.colorset/Contents.json,f
+CellGuardAppSwift/CellGuard/Assets.xcassets/AppIcon.appiconset,d
+CellGuardAppSwift/CellGuard/Assets.xcassets/AppIcon.appiconset/App_store_1024_1x.png,f
+CellGuardAppSwift/CellGuard/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+CellGuardAppSwift/CellGuard/Assets.xcassets/AppIcon.appiconset/Icon_Art_Dark (Edit Me) Tinted.png,f
+CellGuardAppSwift/CellGuard/Assets.xcassets/AppIcon.appiconset/Icon_Art_Dark (Edit Me).png,f
+CellGuardAppSwift/CellGuard/Assets.xcassets/Contents.json,f
+CellGuardAppSwift/CellGuard/CellGuardApp.swift,f
+CellGuardAppSwift/CellGuard/CellGuardAppDelegate.swift,f
+CellGuardAppSwift/CellGuard/CellGuardSceneDelegate.swift,f
+CellGuardAppSwift/CellGuard/Cells,d
+CellGuardAppSwift/CellGuard/Cells/.gitignore,f
+CellGuardAppSwift/CellGuard/Cells/CellIdentification.swift,f
+CellGuardAppSwift/CellGuard/Cells/OperatorDefinitions.swift,f
+CellGuardAppSwift/CellGuard/Cells/Verification,d
+CellGuardAppSwift/CellGuard/Cells/Verification/CGVerificationPipeline.swift,f
+CellGuardAppSwift/CellGuard/Cells/Verification/CellLocationDistance.swift,f
+CellGuardAppSwift/CellGuard/Cells/Verification/SNVerificationPipeline.swift,f
+CellGuardAppSwift/CellGuard/Cells/Verification/VerificationPipeline.swift,f
+CellGuardAppSwift/CellGuard/Cells/countries.csv.gz,f
+CellGuardAppSwift/CellGuard/Cells/countries.geojson.gz,f
+CellGuardAppSwift/CellGuard/Cells/operators.csv.gz,f
+CellGuardAppSwift/CellGuard/Core Data,d
+CellGuardAppSwift/CellGuard/Core Data/CellFileKeys.swift,f
+CellGuardAppSwift/CellGuard/Core Data/CellFileTypeIcon.png,f
+CellGuardAppSwift/CellGuard/Core Data/CellGuard.xcdatamodeld,d
+CellGuardAppSwift/CellGuard/Core Data/CellGuard.xcdatamodeld/.xccurrentversion,f
+CellGuardAppSwift/CellGuard/Core Data/CellGuard.xcdatamodeld/CellGuard.xcdatamodel,d
+CellGuardAppSwift/CellGuard/Core Data/CellGuard.xcdatamodeld/CellGuard.xcdatamodel/contents,f
+CellGuardAppSwift/CellGuard/Core Data/Import & Export,d
+CellGuardAppSwift/CellGuard/Core Data/Import & Export/FirstLastDates.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Import & Export/ImportResult.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Import & Export/PersistenceCSVExporter.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Import & Export/PersistenceCSVImporter.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Import & Export/PersistenceCategories.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Import & Export/PortStatus.swift,f
+CellGuardAppSwift/CellGuard/Core Data/LocationSource.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects,d
+CellGuardAppSwift/CellGuard/Core Data/Objects/Cell.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects/CellALS+CoreDataClass.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects/CellTweak+CoreDataClass.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects/ConnectivityEvent+CoreDataClass.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects/Packet.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects/PacketARI+CoreDataClass.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects/PacketQMI+CoreDataClass.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Objects/Sysdiagnose+CoreDataClass.swift,f
+CellGuardAppSwift/CellGuard/Core Data/PersistenceController.swift,f
+CellGuardAppSwift/CellGuard/Core Data/PersistenceError.swift,f
+CellGuardAppSwift/CellGuard/Core Data/PersistencePreview.swift,f
+CellGuardAppSwift/CellGuard/Core Data/PreviewInfo.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries,d
+CellGuardAppSwift/CellGuard/Core Data/Queries/QCellALS.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QCellTweak.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QCommonDeletion.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QCommonFetch.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QConnectivityEvent.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QLocationUser.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QNotifications.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QPackets.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QRiskStatus.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QStudy.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QSysdiagnose.swift,f
+CellGuardAppSwift/CellGuard/Core Data/Queries/QVerification.swift,f
+CellGuardAppSwift/CellGuard/Info.plist,f
+CellGuardAppSwift/CellGuard/Locations,d
+CellGuardAppSwift/CellGuard/Locations/LocationDataManager.swift,f
+CellGuardAppSwift/CellGuard/Locations/TrackedUserLocation.swift,f
+CellGuardAppSwift/CellGuard/Notifications,d
+CellGuardAppSwift/CellGuard/Notifications/CGNotificationManager.swift,f
+CellGuardAppSwift/CellGuard/Notifications/UpdateCheckTask.swift,f
+CellGuardAppSwift/CellGuard/Preview Content,d
+CellGuardAppSwift/CellGuard/Preview Content/Preview Assets.xcassets,d
+CellGuardAppSwift/CellGuard/Preview Content/Preview Assets.xcassets/Contents.json,f
+CellGuardAppSwift/CellGuard/SwiftExtensions.swift,f
+CellGuardAppSwift/CellGuard/System Diagnoses,d
+CellGuardAppSwift/CellGuard/System Diagnoses/LogArchiveReader.swift,f
+CellGuardAppSwift/CellGuard/System Diagnoses/ProfileTask.swift,f
+CellGuardAppSwift/CellGuard/System Diagnoses/SysdiagTask.swift,f
+CellGuardAppSwift/CellGuard/TestDetection.swift,f
+CellGuardAppSwift/CellGuard/Tweaks,d
+CellGuardAppSwift/CellGuard/Tweaks/Capture Cells,d
+CellGuardAppSwift/CellGuard/Tweaks/Capture Cells/AriCellParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Cells/CCTParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Cells/QmiCellParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Cells/SampleCellParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets,d
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/ARIContentParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/ARIDefinitions.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/ARIParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/CPTClient.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/CPTCollector.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/CommonDefinitions.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/CommonParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/ConnectivityEventParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/PacketConstants.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/QMIContentParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/QMIDefinitions.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/QMIParser.swift,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/ari-definitions.json.gz,f
+CellGuardAppSwift/CellGuard/Tweaks/Capture Packets/qmi-definitions.json.gz,f
+CellGuardAppSwift/CellGuard/Tweaks/TweakClient.swift,f
+CellGuardAppSwift/CellGuard/User Interface,d
+CellGuardAppSwift/CellGuard/User Interface/Cells,d
+CellGuardAppSwift/CellGuard/User Interface/Cells/CellCountryNetworkSection.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/CellDetailsIdentification.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/CellDetailsTowerView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/CellDetailsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/CellListFilterView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/CellListView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/CellStatusIcon.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/CountryDetailsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/GroupedMeasurements.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/OperatorDetailsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/OperatorLookupView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/Verification State,d
+CellGuardAppSwift/CellGuard/User Interface/Cells/Verification State/VerificationRelatedObjectId.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/Verification State/VerificationStateLog.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/Verification State/VerificationStateStudy.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Cells/Verification State/VerificationStateView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Connectivity,d
+CellGuardAppSwift/CellGuard/User Interface/Connectivity/ConnectivityDetailsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Connectivity/ConnectivityFilterView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Connectivity/ConnectivityView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Connectivity/GroupedConnectivityEvents.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers,d
+CellGuardAppSwift/CellGuard/User Interface/Helpers/BackgroundState.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/CGIcons.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/CGStringPickerView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/CGTabBarAppearance.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/CellTechnologyFormatter.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/CenteredTitleIconTextView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/CircularProgressView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/DetailsRow.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/DeviceModel.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/DistinctStringPicker.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/FilterSimSlot.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/Formatters.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/Icons.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/KeyValueListRow.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/LabelNumberField.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/LargeButton.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/LeadingTitleIconTextView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/ListNavigationButton.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/ListNavigationLink.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/NavListIds.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/NavObjectId.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/SelectDateSheet.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/SysdiagUrls.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Helpers/URLIdentifiable.swift,f
+CellGuardAppSwift/CellGuard/User Interface/HomeTabView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction,d
+CellGuardAppSwift/CellGuard/User Interface/Introduction/CellDetectionView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction/IntroductionView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction/LocationPermissionView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction/NotificationPermissionView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction/SysDiagnoseView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction/UpdateCheckView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction/UserStudyView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Introduction/WelcomeView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/LaunchScreen.storyboard,f
+CellGuardAppSwift/CellGuard/User Interface/Map,d
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations,d
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/CellAnnotation.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/CellAnnotationView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/CellClusterAnnotation.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/CellClusterAnnotationView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/DatabaseAnnotation.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/LocationAnnotation.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/LocationAnnotationView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/LocationClusterAnnotation.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/TowerAnnotation.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/Annotations/TowerAnnotationView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/CellMapDelegate.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/CellReachOverlay.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/CommonCellMap.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/ExpandableMap.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/MapInfoSheet.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/MapTabView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/MultiCellMap.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/SingleCellMap.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Map/TowerCellMap.swift,f
+CellGuardAppSwift/CellGuard/User Interface/NavigationDestinations.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Packets,d
+CellGuardAppSwift/CellGuard/User Interface/Packets/PacketARIDetailsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Packets/PacketCell.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Packets/PacketCommonDetails.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Packets/PacketFilterView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Packets/PacketNavigationPath.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Packets/PacketQMIDetailsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Packets/PacketTabView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings,d
+CellGuardAppSwift/CellGuard/User Interface/Settings/AcknowledgementView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/ActivityViewController.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/AdvancedSettingsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/DeleteView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/ExportView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/ImportErrorView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/ImportStatusRow.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/ImportView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/InformationContactView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Settings/SettingsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Study,d
+CellGuardAppSwift/CellGuard/User Interface/Study/StudyContributionsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Study/StudyWeeklyScoresView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary,d
+CellGuardAppSwift/CellGuard/User Interface/Summary/CellInformationCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/DataSummaryView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/DebugAddCellView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/DebugProfileCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/DebugProfileDetailedView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/NoneModeCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/RiskIndicatorCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/RiskInfoView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/SummaryNavigationPath.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/SummaryTabView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/SysdiagInstructionsCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/SysdiagInstructionsDetailedView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/SysdiagOpenSettingsCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/SysdiagOpenSettingsDetailedView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/TweakInstallInfoCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/UpdateCheckInfoCard.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Summary/VerificationProgressView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Sysdiagnose,d
+CellGuardAppSwift/CellGuard/User Interface/Sysdiagnose/SysdiagnoseCell.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Sysdiagnose/SysdiagnoseDetailsView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Sysdiagnose/SysdiagnoseFilterView.swift,f
+CellGuardAppSwift/CellGuard/User Interface/Sysdiagnose/SysdiagnoseListView.swift,f
+CellGuardAppSwift/CellGuard/UserDefaultsKeys.swift,f
+CellGuardAppSwift/CellGuardTests,d
+CellGuardAppSwift/CellGuardTests/Apple Location Service,d
+CellGuardAppSwift/CellGuardTests/Apple Location Service/ALSClientTests.swift,f
+CellGuardAppSwift/CellGuardTests/Apple Location Service/ALSVerifierTests.swift,f
+CellGuardAppSwift/CellGuardTests/CellGuardTests.swift,f
+CellGuardAppSwift/CellGuardTests/System DIagnoses,d
+CellGuardAppSwift/CellGuardTests/System DIagnoses/LogArchiveReaderTests.swift,f
+CellGuardAppSwift/CellGuardTests/TestPlan.xctestplan,f
+CellGuardAppSwift/CellGuardTests/Tweaks,d
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Cells,d
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Cells/CCTParserTests.swift,f
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Cells/CCTResponse.txt,f
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Packets,d
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Packets/ARIDefinitionTests.swift,f
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Packets/ARIParserTests.swift,f
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Packets/QMIDefinitionsTests.swift,f
+CellGuardAppSwift/CellGuardTests/Tweaks/Capture Packets/QMIParserTests.swift,f
+CellGuardAppSwift/CellGuardUITests,d
+CellGuardAppSwift/CellGuardUITests/CellGuardUITests.swift,f
+CellGuardAppSwift/CellGuardUITests/CellGuardUITestsLaunchTests.swift,f
+CellGuardAppSwift/Config,d
+CellGuardAppSwift/Config/.gitignore,f
+CellGuardAppSwift/Config/Config.xcconfig,f
+CellGuardAppSwift/Config/Developer.xcconfig.template,f
+CellGuardAppSwift/Config/Version.xcconfig,f
+CellGuardAppSwift/Generated,d
+CellGuardAppSwift/Generated/.gitignore,f
+CellGuardAppSwift/Icons,d
+CellGuardAppSwift/Icons/App_store_1024_1x.png,f
+CellGuardAppSwift/Icons/CellFileTypeIcon.png,f
+CellGuardAppSwift/Icons/CellGuard Icon – Figma.webloc,f
+CellGuardAppSwift/Icons/CellGuard.svg,f
+CellGuardAppSwift/Icons/README-Screenshots.webp,f
+CellGuardAppSwift/Makefile,f
+CellGuardAppSwift/PrivacyInfo.xcprivacy,f
+CellGuardAppSwift/README.md,f
+CellGuardAppSwift/build-rust.sh,f
+CellGuardAppSwift/build_ipa.py,f
+CellGuardAppSwift/cargo-licenses.json.gz,f
+CellGuardAppSwift/entitlements-deb.plist,f
+CellGuardAppSwift/entitlements-trollstore.plist,f
+CellGuardAppSwift/generate_ari_json.py,f
+CellGuardAppSwift/generate_operators.py,f
+CellGuardAppSwift/layout,d
+CellGuardAppSwift/layout/DEBIAN,d
+CellGuardAppSwift/layout/DEBIAN/control,f
+CellGuardAppSwift/layout/DEBIAN/postinst,f
+CellGuardAppSwift/pyproject.toml,f
+CellGuardAppSwift/uv.lock,f
+LICENSE,f
+README.md,f
+RotateKeysDaemon,d
+RotateKeysDaemon/.gitignore,f
+RotateKeysDaemon/Makefile,f
+RotateKeysDaemon/README.md,f
+RotateKeysDaemon/RotateKeysDaemon.xcodeproj,d
+RotateKeysDaemon/RotateKeysDaemon.xcodeproj/project.pbxproj,f
+RotateKeysDaemon/RotateKeysDaemon.xcodeproj/project.xcworkspace,d
+RotateKeysDaemon/RotateKeysDaemon.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+RotateKeysDaemon/RotateKeysDaemon.xcodeproj/xcshareddata,d
+RotateKeysDaemon/RotateKeysDaemon.xcodeproj/xcshareddata/xcschemes,d
+RotateKeysDaemon/RotateKeysDaemon.xcodeproj/xcshareddata/xcschemes/RotateKeysDaemon.xcscheme,f
+RotateKeysDaemon/control,f
+RotateKeysDaemon/entitlements.plist,f
+RotateKeysDaemon/file.swift,f
+RotateKeysDaemon/keychain.swift,f
+RotateKeysDaemon/layout-arm,d
+RotateKeysDaemon/layout-arm/DEBIAN,d
+RotateKeysDaemon/layout-arm/DEBIAN/extrainst_,f
+RotateKeysDaemon/layout-arm/DEBIAN/prerm,f
+RotateKeysDaemon/layout-arm/Library,d
+RotateKeysDaemon/layout-arm/Library/LaunchDaemons,d
+RotateKeysDaemon/layout-arm/Library/LaunchDaemons/de.tudarmstadt.seemoo.rotatekeys.plist,f
+RotateKeysDaemon/layout-arm64,d
+RotateKeysDaemon/layout-arm64/DEBIAN,d
+RotateKeysDaemon/layout-arm64/DEBIAN/extrainst_,f
+RotateKeysDaemon/layout-arm64/DEBIAN/prerm,f
+RotateKeysDaemon/layout-arm64/Library,d
+RotateKeysDaemon/layout-arm64/Library/LaunchDaemons,d
+RotateKeysDaemon/layout-arm64/Library/LaunchDaemons/de.tudarmstadt.seemoo.rotatekeys.plist,f
+RotateKeysDaemon/main.swift,f

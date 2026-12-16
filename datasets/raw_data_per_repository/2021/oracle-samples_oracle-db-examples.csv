@@ -1,0 +1,2367 @@
+.gitignore,f
+.gitmodules,f
+CONTRIBUTING.md,f
+LICENSE.md,f
+README.md,f
+apex,d
+apex/README.md,f
+apex/plugins,d
+apex/plugins/README.md,f
+apex/plugins/rest-source,d
+apex/plugins/rest-source/README.md,f
+apex/plugins/rest-source/fixed-page-size,d
+apex/plugins/rest-source/fixed-page-size/README.md,f
+apex/plugins/rest-source/fixed-page-size/plugin-plsql-code.sql,f
+apex/plugins/rest-source/fixed-page-size/sample-application.sql,f
+apex/plugins/rest-source/fixed-page-size/web_source_type_fixedpagesize.sql,f
+apex/sample-code,d
+apex/sample-code/README.md,f
+apex/sample-code/data-export,d
+apex/sample-code/data-export/1-basic.sql,f
+apex/sample-code/data-export/2-columns.sql,f
+apex/sample-code/data-export/3-column-groups.sql,f
+apex/sample-code/data-export/4-highlights.sql,f
+apex/sample-code/data-export/5-aggregates.sql,f
+apex/sample-code/data-export/6-styling.sql,f
+apex/sample-code/data-export/7-mail.sql,f
+apex/sample-code/data-export/README.md,f
+aqteqworkflows,d
+aqteqworkflows/Lab1,d
+aqteqworkflows/Lab1/ClassicQueue.java,f
+aqteqworkflows/Lab1/classicQueue-PL_SQL,f
+aqteqworkflows/Lab2,d
+aqteqworkflows/Lab2/DeliveryExample.java,f
+aqteqworkflows/Lab2/JsonUtils.java,f
+aqteqworkflows/Lab2/UserDetails.java,f
+db-sample-schemas,commit
+dotnet,commit
+java,d
+java/AoJ,d
+java/AoJ/README.md,f
+java/AoJ/sql,d
+java/AoJ/sql/README.md,f
+java/AoJ/sql/derby.adba copy.sql,f
+java/AoJ/src,d
+java/AoJ/src/README.md,f
+java/AoJ/src/ReadMe.java,f
+java/AoJ/src/com,d
+java/AoJ/src/com/oracle,d
+java/AoJ/src/com/oracle/adbaoverjdbc,d
+java/AoJ/src/com/oracle/adbaoverjdbc/com,d
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle,d
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc,d
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/ArrayCountOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/CountOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/DataSource.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/DataSourceBuilder.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/DataSourceFactory.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/JdbcConnectionProperties.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/LocalOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/MultiOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/Operation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/OperationGroup.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/OutOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/ParameterizedOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/Result.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/RowBaseOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/RowOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/RowPublisherOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/Session.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/SessionBuilder.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/SimpleOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/SqlOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/Submission.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/TransactionCompletion.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/com/oracle/adbaoverjdbc/UnskippableOperation.java,f
+java/AoJ/src/com/oracle/adbaoverjdbc/module-info.java,f
+java/AoJ/test,d
+java/AoJ/test/com,d
+java/AoJ/test/com/oracle,d
+java/AoJ/test/com/oracle/adbaoverjdbc,d
+java/AoJ/test/com/oracle/adbaoverjdbc/test,d
+java/AoJ/test/com/oracle/adbaoverjdbc/test/ArrayRowCountOperationTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/DataSourceFactoryTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/DataSourceFactoryTest2.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/DataSourcePropertyTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/DataSourceTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/FirstLight.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/HelloWorld.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/MultiOperationTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/NewEmptyJUnitTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/OutOperationTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/RowCountOperationTestWithDMLReturning.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/RowOperationTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/RowPublisherOperationTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/SessionOperationGroupTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/SessionPropertyTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/SessionTest.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/TestConfig.java,f
+java/AoJ/test/com/oracle/adbaoverjdbc/test/TestFixtures.java,f
+java/HRWebApp,d
+java/HRWebApp/HRWebApp_Architecture.jpg,f
+java/HRWebApp/Readme.md,f
+java/HRWebApp/pom.xml,f
+java/HRWebApp/settings-security.xml,f
+java/HRWebApp/settings.xml,f
+java/HRWebApp/src,d
+java/HRWebApp/src/conf,d
+java/HRWebApp/src/conf/MANIFEST.MF,f
+java/HRWebApp/src/main,d
+java/HRWebApp/src/main/java,d
+java/HRWebApp/src/main/java/com,d
+java/HRWebApp/src/main/java/com/oracle,d
+java/HRWebApp/src/main/java/com/oracle/jdbc,d
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples,d
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/bean,d
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/bean/JdbcBean.java,f
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/bean/JdbcBeanImpl.java,f
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/entity,d
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/entity/Employee.java,f
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/web,d
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/web/GetRole.java,f
+java/HRWebApp/src/main/java/com/oracle/jdbc/samples/web/WebController.java,f
+java/HRWebApp/src/main/resources,d
+java/HRWebApp/src/main/resources/SalaryHikeSP.java,f
+java/HRWebApp/src/main/resources/SalaryHikeSP.sql,f
+java/HRWebApp/src/main/webapp,d
+java/HRWebApp/src/main/webapp/WEB-INF,d
+java/HRWebApp/src/main/webapp/WEB-INF/web.xml,f
+java/HRWebApp/src/main/webapp/about.html,f
+java/HRWebApp/src/main/webapp/css,d
+java/HRWebApp/src/main/webapp/css/app.css,f
+java/HRWebApp/src/main/webapp/incrementSalary.html,f
+java/HRWebApp/src/main/webapp/index.html,f
+java/HRWebApp/src/main/webapp/listAll.html,f
+java/HRWebApp/src/main/webapp/listById.html,f
+java/HRWebApp/src/main/webapp/listByName.html,f
+java/HRWebApp/src/main/webapp/login-failed.html,f
+java/HRWebApp/src/main/webapp/login.html,f
+java/HRWebApp/tomcat-users.xml,f
+java/README.md,f
+java/SpringBootApp,d
+java/SpringBootApp/Readme.md,f
+java/SpringBootApp/pom.xml,f
+java/SpringBootApp/src,d
+java/SpringBootApp/src/main,d
+java/SpringBootApp/src/main/java,d
+java/SpringBootApp/src/main/java/com,d
+java/SpringBootApp/src/main/java/com/oracle,d
+java/SpringBootApp/src/main/java/com/oracle/springapp,d
+java/SpringBootApp/src/main/java/com/oracle/springapp/OracleJdbcApplication.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/dao,d
+java/SpringBootApp/src/main/java/com/oracle/springapp/dao/AllTablesDAO.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/dao/EmployeeDAO.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/dao/impl,d
+java/SpringBootApp/src/main/java/com/oracle/springapp/dao/impl/AllTablesDAOImpl.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/dao/impl/EmployeeDAOImpl.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/model,d
+java/SpringBootApp/src/main/java/com/oracle/springapp/model/AllTables.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/model/Employee.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/service,d
+java/SpringBootApp/src/main/java/com/oracle/springapp/service/EmployeeService.java,f
+java/SpringBootApp/src/main/java/com/oracle/springapp/service/impl,d
+java/SpringBootApp/src/main/java/com/oracle/springapp/service/impl/EmployeeServiceImpl.java,f
+java/SpringBootApp/src/main/resources,d
+java/SpringBootApp/src/main/resources/application.properties,f
+java/autonomousdb-wallet-secret-sample,d
+java/autonomousdb-wallet-secret-sample/README.md,f
+java/autonomousdb-wallet-secret-sample/pom.xml,f
+java/autonomousdb-wallet-secret-sample/src,d
+java/autonomousdb-wallet-secret-sample/src/main,d
+java/autonomousdb-wallet-secret-sample/src/main/docker,d
+java/autonomousdb-wallet-secret-sample/src/main/docker/Dockerfile,f
+java/autonomousdb-wallet-secret-sample/src/main/java,d
+java/autonomousdb-wallet-secret-sample/src/main/java/com,d
+java/autonomousdb-wallet-secret-sample/src/main/java/com/oracle,d
+java/autonomousdb-wallet-secret-sample/src/main/java/com/oracle/healthcheck,d
+java/autonomousdb-wallet-secret-sample/src/main/java/com/oracle/healthcheck/Client.java,f
+java/autonomousdb-wallet-secret-sample/src/main/k8s,d
+java/autonomousdb-wallet-secret-sample/src/main/k8s/app.yaml,f
+java/jdbc,d
+java/jdbc/AdvancedSamples,d
+java/jdbc/AdvancedSamples/AssociativeArraysSample1.java,f
+java/jdbc/AdvancedSamples/AssociativeArraysSample2.java,f
+java/jdbc/AdvancedSamples/RefCursorInSample.java,f
+java/jdbc/AdvancedSamples/SharedPoolCodeSample.java,f
+java/jdbc/AdvancedSamples/SharedPoolCodeSample.xml,f
+java/jdbc/AdvancedSamples/SharedPoolReadme.md,f
+java/jdbc/BasicSamples,d
+java/jdbc/BasicSamples/DateTimeStampSample.java,f
+java/jdbc/BasicSamples/JDBCSampleData.sql,f
+java/jdbc/BasicSamples/JDBCUrlSample.java,f
+java/jdbc/BasicSamples/JSONBasicSample.java,f
+java/jdbc/BasicSamples/JavaStoredProcSample.java,f
+java/jdbc/BasicSamples/JavaStoredProcSample.sql,f
+java/jdbc/BasicSamples/LobBasicSample.java,f
+java/jdbc/BasicSamples/PLSQLSample.java,f
+java/jdbc/BasicSamples/PreparedStatementBindingsSample.java,f
+java/jdbc/BasicSamples/PreparedStatementSample.java,f
+java/jdbc/BasicSamples/Readme.md,f
+java/jdbc/BasicSamples/SQLXMLSample.java,f
+java/jdbc/BasicSamples/StatementSample.java,f
+java/jdbc/BasicSamples/UCPBasic.java,f
+java/jdbc/BasicSamples/UCPHarvesting.java,f
+java/jdbc/BasicSamples/UCPLabeling.java,f
+java/jdbc/BasicSamples/UCPManager.java,f
+java/jdbc/BasicSamples/UCPManagerMBean.java,f
+java/jdbc/BasicSamples/UCPMaxConnReuse.java,f
+java/jdbc/BasicSamples/UCPMultiUsers.java,f
+java/jdbc/BasicSamples/UCPSample.java,f
+java/jdbc/BasicSamples/UCPTimeouts.java,f
+java/jdbc/BasicSamples/VARRAYSample.java,f
+java/jdbc/BasicSamples/books.png,f
+java/jdbc/BasicSamples/pom.xml,f
+java/jdbc/ConnectionSamples,d
+java/jdbc/ConnectionSamples/ADBQuickStart.java,f
+java/jdbc/ConnectionSamples/CreateUser.java,f
+java/jdbc/ConnectionSamples/DRCPSample.java,f
+java/jdbc/ConnectionSamples/DataSourceForJKS.java,f
+java/jdbc/ConnectionSamples/DataSourceSample.java,f
+java/jdbc/ConnectionSamples/InternalT2Driver.java,f
+java/jdbc/ConnectionSamples/InternalT2Driver.sql,f
+java/jdbc/ConnectionSamples/InternalT4Driver.java,f
+java/jdbc/ConnectionSamples/InternalT4Driver.sql,f
+java/jdbc/ConnectionSamples/ProxySessionSample.java,f
+java/jdbc/ConnectionSamples/ProxySessionSample.sql,f
+java/jdbc/ConnectionSamples/QuickStart.java,f
+java/jdbc/ConnectionSamples/Readme.md,f
+java/jdbc/ConnectionSamples/UCPSample.java,f
+java/jdbc/ConnectionSamples/UCPWithDRCPSample.java,f
+java/jdbc/ConnectionSamples/build.xml,f
+java/jdbc/Readme.md,f
+java/jdbc/Tomcat_Servlet,d
+java/jdbc/Tomcat_Servlet/META-INF,d
+java/jdbc/Tomcat_Servlet/META-INF/context.xml,f
+java/jdbc/Tomcat_Servlet/Readme.md,f
+java/jdbc/Tomcat_Servlet/build.xml,f
+java/jdbc/Tomcat_Servlet/pom_azure.xml,f
+java/jdbc/Tomcat_Servlet/src,d
+java/jdbc/Tomcat_Servlet/src/JDBCSample_Servlet.java,f
+java/jdbc/Tomcat_Servlet/src/UCPServlet.java,f
+java/jdbc/WebLogicServer_Servlet,d
+java/jdbc/WebLogicServer_Servlet/Readme.md,f
+java/jdbc/WebLogicServer_Servlet/build.xml,f
+java/jdbc/WebLogicServer_Servlet/src,d
+java/jdbc/WebLogicServer_Servlet/src/JDBCSample_Servlet.java,f
+java/jdbc/WebLogicServer_Servlet/src/UCPServlet.java,f
+java/ojvm,d
+java/ojvm/CONTRIBUTING.md,f
+java/ojvm/JSON-Tables.sql,f
+java/ojvm/README.md,f
+java/ojvm/SODA.md,f
+java/ojvm/ServersideConnect.java,f
+java/ojvm/ServersideConnect.sql,f
+java/ojvm/TrimLob-Readme.txt,f
+java/ojvm/TrimLob.java,f
+java/ojvm/TrimLob.sql,f
+java/ojvm/TrimLobSp.sql,f
+java/ojvm/Workers-Readme.txt,f
+java/ojvm/Workers_OJVM.sql,f
+java/ojvm/Workers_jdbc.java,f
+java/ojvm/Workers_table.sql,f
+java/ojvm/memtest.sql,f
+java/ojvm/testSODA.java,f
+java/ojvm/testSODA.sql,f
+javascript,d
+javascript/README.md,f
+javascript/files-up-and-down,d
+javascript/files-up-and-down/README.md,f
+javascript/files-up-and-down/hr_app_buffering,d
+javascript/files-up-and-down/hr_app_buffering/config,d
+javascript/files-up-and-down/hr_app_buffering/config/database.js,f
+javascript/files-up-and-down/hr_app_buffering/config/web-server.js,f
+javascript/files-up-and-down/hr_app_buffering/controllers,d
+javascript/files-up-and-down/hr_app_buffering/controllers/employees.js,f
+javascript/files-up-and-down/hr_app_buffering/controllers/file_details.js,f
+javascript/files-up-and-down/hr_app_buffering/controllers/files.js,f
+javascript/files-up-and-down/hr_app_buffering/db_apis,d
+javascript/files-up-and-down/hr_app_buffering/db_apis/employees.js,f
+javascript/files-up-and-down/hr_app_buffering/db_apis/file_details.js,f
+javascript/files-up-and-down/hr_app_buffering/db_apis/files.js,f
+javascript/files-up-and-down/hr_app_buffering/index.js,f
+javascript/files-up-and-down/hr_app_buffering/package-lock.json,f
+javascript/files-up-and-down/hr_app_buffering/package.json,f
+javascript/files-up-and-down/hr_app_buffering/services,d
+javascript/files-up-and-down/hr_app_buffering/services/database.js,f
+javascript/files-up-and-down/hr_app_buffering/services/router.js,f
+javascript/files-up-and-down/hr_app_buffering/services/web-server.js,f
+javascript/files-up-and-down/hr_app_streaming,d
+javascript/files-up-and-down/hr_app_streaming/config,d
+javascript/files-up-and-down/hr_app_streaming/config/database.js,f
+javascript/files-up-and-down/hr_app_streaming/config/web-server.js,f
+javascript/files-up-and-down/hr_app_streaming/controllers,d
+javascript/files-up-and-down/hr_app_streaming/controllers/employees.js,f
+javascript/files-up-and-down/hr_app_streaming/controllers/file_details.js,f
+javascript/files-up-and-down/hr_app_streaming/controllers/files.js,f
+javascript/files-up-and-down/hr_app_streaming/db_apis,d
+javascript/files-up-and-down/hr_app_streaming/db_apis/employees.js,f
+javascript/files-up-and-down/hr_app_streaming/db_apis/file_details.js,f
+javascript/files-up-and-down/hr_app_streaming/db_apis/files.js,f
+javascript/files-up-and-down/hr_app_streaming/index.js,f
+javascript/files-up-and-down/hr_app_streaming/package-lock.json,f
+javascript/files-up-and-down/hr_app_streaming/package.json,f
+javascript/files-up-and-down/hr_app_streaming/services,d
+javascript/files-up-and-down/hr_app_streaming/services/database.js,f
+javascript/files-up-and-down/hr_app_streaming/services/router.js,f
+javascript/files-up-and-down/hr_app_streaming/services/web-server.js,f
+javascript/files-up-and-down/sql_scripts,d
+javascript/files-up-and-down/sql_scripts/jsao_files.sql,f
+javascript/files-up-and-down/www,d
+javascript/files-up-and-down/www/file-load.js,f
+javascript/files-up-and-down/www/index.html,f
+javascript/idcs-authentication,d
+javascript/idcs-authentication/README.md,f
+javascript/idcs-authentication/hr_app,d
+javascript/idcs-authentication/hr_app/config,d
+javascript/idcs-authentication/hr_app/config/authentication.js,f
+javascript/idcs-authentication/hr_app/config/database.js,f
+javascript/idcs-authentication/hr_app/config/web-server.js,f
+javascript/idcs-authentication/hr_app/controllers,d
+javascript/idcs-authentication/hr_app/controllers/employees.js,f
+javascript/idcs-authentication/hr_app/db_apis,d
+javascript/idcs-authentication/hr_app/db_apis/employees.js,f
+javascript/idcs-authentication/hr_app/index.js,f
+javascript/idcs-authentication/hr_app/package-lock.json,f
+javascript/idcs-authentication/hr_app/package.json,f
+javascript/idcs-authentication/hr_app/services,d
+javascript/idcs-authentication/hr_app/services/authentication.js,f
+javascript/idcs-authentication/hr_app/services/database.js,f
+javascript/idcs-authentication/hr_app/services/router.js,f
+javascript/idcs-authentication/hr_app/services/web-server.js,f
+javascript/idcs-authentication/hr_app/www,d
+javascript/idcs-authentication/hr_app/www/idcs-authentication-demo.js,f
+javascript/idcs-authentication/hr_app/www/index.html,f
+javascript/nashorn,d
+javascript/nashorn/CONTRIBUTING.md,f
+javascript/nashorn/README.md,f
+javascript/nashorn/ReadMe-JavaScript-OJVM.md,f
+javascript/nashorn/SODAjs.md,f
+javascript/nashorn/hello.js,f
+javascript/nashorn/hello.sql,f
+javascript/nashorn/select.js,f
+javascript/nashorn/selectJS-javax-wrapper.sql,f
+javascript/nashorn/selectJS-table.sql,f
+javascript/nashorn/selectJS.sql,f
+javascript/nashorn/testSODA.js,f
+javascript/nashorn/testSODAjs.sql,f
+javascript/node-oracledb,d
+javascript/node-oracledb/README.md,f
+javascript/node-oracledb/aqmulti.js,f
+javascript/node-oracledb/aqobject.js,f
+javascript/node-oracledb/aqoptions.js,f
+javascript/node-oracledb/aqraw.js,f
+javascript/node-oracledb/blobhttp.js,f
+javascript/node-oracledb/calltimeout.js,f
+javascript/node-oracledb/clobexample.txt,f
+javascript/node-oracledb/connect.js,f
+javascript/node-oracledb/connectionpool.js,f
+javascript/node-oracledb/cqn1.js,f
+javascript/node-oracledb/cqn2.js,f
+javascript/node-oracledb/date.js,f
+javascript/node-oracledb/dbconfig.js,f
+javascript/node-oracledb/dbmsoutputgetline.js,f
+javascript/node-oracledb/dbmsoutputpipe.js,f
+javascript/node-oracledb/demodrop.js,f
+javascript/node-oracledb/demosetup.js,f
+javascript/node-oracledb/dmlrupd.js,f
+javascript/node-oracledb/em_batcherrors.js,f
+javascript/node-oracledb/em_dmlreturn1.js,f
+javascript/node-oracledb/em_dmlreturn2.js,f
+javascript/node-oracledb/em_insert1.js,f
+javascript/node-oracledb/em_insert2.js,f
+javascript/node-oracledb/em_plsql.js,f
+javascript/node-oracledb/em_rowcounts.js,f
+javascript/node-oracledb/endtoend.js,f
+javascript/node-oracledb/example.js,f
+javascript/node-oracledb/fetchinfo.js,f
+javascript/node-oracledb/fuzzydinosaur.jpg,f
+javascript/node-oracledb/impres.js,f
+javascript/node-oracledb/insert1.js,f
+javascript/node-oracledb/insert2.js,f
+javascript/node-oracledb/lastinsertid.js,f
+javascript/node-oracledb/lobbinds.js,f
+javascript/node-oracledb/lobinsert1.js,f
+javascript/node-oracledb/lobinsert2.js,f
+javascript/node-oracledb/lobinserttemp.js,f
+javascript/node-oracledb/lobplsqltemp.js,f
+javascript/node-oracledb/lobselect.js,f
+javascript/node-oracledb/lobstream1.js,f
+javascript/node-oracledb/lobstream2.js,f
+javascript/node-oracledb/metadata.js,f
+javascript/node-oracledb/plsqlarray.js,f
+javascript/node-oracledb/plsqlfunc.js,f
+javascript/node-oracledb/plsqlproc.js,f
+javascript/node-oracledb/plsqlrecord.js,f
+javascript/node-oracledb/plsqlvarrayrecord.js,f
+javascript/node-oracledb/raw.js,f
+javascript/node-oracledb/refcursor.js,f
+javascript/node-oracledb/refcursortoquerystream.js,f
+javascript/node-oracledb/resultset1.js,f
+javascript/node-oracledb/resultset2.js,f
+javascript/node-oracledb/resultsettoquerystream.js,f
+javascript/node-oracledb/rowlimit.js,f
+javascript/node-oracledb/select1.js,f
+javascript/node-oracledb/select2.js,f
+javascript/node-oracledb/selectgeometry.js,f
+javascript/node-oracledb/selectjson.js,f
+javascript/node-oracledb/selectjsonblob.js,f
+javascript/node-oracledb/selectnestedcursor.js,f
+javascript/node-oracledb/selectobject.js,f
+javascript/node-oracledb/selectstream.js,f
+javascript/node-oracledb/selectvarray.js,f
+javascript/node-oracledb/sessionfixup.js,f
+javascript/node-oracledb/sessiontagging1.js,f
+javascript/node-oracledb/sessiontagging2.js,f
+javascript/node-oracledb/soda1.js,f
+javascript/node-oracledb/version.js,f
+javascript/node-oracledb/webapp.js,f
+javascript/rest-api,d
+javascript/rest-api/README.md,f
+javascript/rest-api/part-1-web-server-basics,d
+javascript/rest-api/part-1-web-server-basics/hr_app,d
+javascript/rest-api/part-1-web-server-basics/hr_app/config,d
+javascript/rest-api/part-1-web-server-basics/hr_app/config/web-server.js,f
+javascript/rest-api/part-1-web-server-basics/hr_app/index.js,f
+javascript/rest-api/part-1-web-server-basics/hr_app/package-lock.json,f
+javascript/rest-api/part-1-web-server-basics/hr_app/package.json,f
+javascript/rest-api/part-1-web-server-basics/hr_app/services,d
+javascript/rest-api/part-1-web-server-basics/hr_app/services/web-server.js,f
+javascript/rest-api/part-2-database-basics,d
+javascript/rest-api/part-2-database-basics/hr_app,d
+javascript/rest-api/part-2-database-basics/hr_app/config,d
+javascript/rest-api/part-2-database-basics/hr_app/config/database.js,f
+javascript/rest-api/part-2-database-basics/hr_app/config/web-server.js,f
+javascript/rest-api/part-2-database-basics/hr_app/index.js,f
+javascript/rest-api/part-2-database-basics/hr_app/package-lock.json,f
+javascript/rest-api/part-2-database-basics/hr_app/package.json,f
+javascript/rest-api/part-2-database-basics/hr_app/services,d
+javascript/rest-api/part-2-database-basics/hr_app/services/database.js,f
+javascript/rest-api/part-2-database-basics/hr_app/services/web-server.js,f
+javascript/rest-api/part-3-handling-get-requests,d
+javascript/rest-api/part-3-handling-get-requests/hr_app,d
+javascript/rest-api/part-3-handling-get-requests/hr_app/config,d
+javascript/rest-api/part-3-handling-get-requests/hr_app/config/database.js,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/config/web-server.js,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/controllers,d
+javascript/rest-api/part-3-handling-get-requests/hr_app/controllers/employees.js,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/db_apis,d
+javascript/rest-api/part-3-handling-get-requests/hr_app/db_apis/employees.js,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/index.js,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/package-lock.json,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/package.json,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/services,d
+javascript/rest-api/part-3-handling-get-requests/hr_app/services/database.js,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/services/router.js,f
+javascript/rest-api/part-3-handling-get-requests/hr_app/services/web-server.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests,d
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app,d
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/config,d
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/config/database.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/config/web-server.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/controllers,d
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/controllers/employees.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/db_apis,d
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/db_apis/employees.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/index.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/package-lock.json,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/package.json,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/services,d
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/services/database.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/services/router.js,f
+javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app/services/web-server.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering,d
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app,d
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/config,d
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/config/database.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/config/web-server.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/controllers,d
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/controllers/employees.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/db_apis,d
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/db_apis/employees.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/index.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/package-lock.json,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/package.json,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/services,d
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/services/database.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/services/router.js,f
+javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app/services/web-server.js,f
+machine-learning,d
+machine-learning/README.md,f
+machine-learning/datasets,d
+machine-learning/datasets/CENSUS.csv,f
+machine-learning/datasets/CHURNERS01.csv,f
+machine-learning/datasets/CLAIMS.csv,f
+machine-learning/datasets/CREDIT_SCORING_100K_NEW.7z,f
+machine-learning/datasets/CUSTOMER_INSURANCE_LTV.csv,f
+machine-learning/datasets/CUSTOMER_INSURANCE_LTV.txt,f
+machine-learning/datasets/CUST_INSUR_LTV.csv,f
+machine-learning/datasets/CUST_INSUR_LTV_APPLY.csv,f
+machine-learning/datasets/EMPLOYEE_ATTRITION.csv,f
+machine-learning/datasets/INSUR_CUST_LTV_SAMPLE.csv,f
+machine-learning/datasets/MINING_DATA_APPLY_V.csv,f
+machine-learning/datasets/MINING_DATA_BUILD_V.csv,f
+machine-learning/datasets/MINING_DATA_TEST_V.csv,f
+machine-learning/datasets/MINING_DATA_TEXT_APPLY_V.csv,f
+machine-learning/datasets/MINING_DATA_TEXT_BUILD_V.csv,f
+machine-learning/datasets/MINING_DATA_TEXT_TEST_V.csv,f
+machine-learning/datasets/MINING_DATA_VIEW.csv,f
+machine-learning/datasets/ODMR_CARS_DATA.csv,f
+machine-learning/datasets/PAINT_MFG_DEFECTS.csv,f
+machine-learning/datasets/TAX_DATA.csv,f
+machine-learning/labs,d
+machine-learning/labs/oml4py-live-labs,d
+machine-learning/labs/oml4py-live-labs/Lab1_Get_Started_with_OML4Py_on_Autonomous_Database.json,f
+machine-learning/labs/oml4py-live-labs/Lab1a_Run_Me_First_OML4Py_table_creation_and_grants.json,f
+machine-learning/labs/oml4py-live-labs/Lab2_Select_and_manipulate_data_using_the_Transparency_Layer.json,f
+machine-learning/labs/oml4py-live-labs/Lab3_Use_in_database_algorithms_and_models.json,f
+machine-learning/labs/oml4py-live-labs/Lab4_Store_and_manage_Python_objects_and_user_defined_functions.json,f
+machine-learning/labs/oml4py-live-labs/Lab5_Run_user_defined_functions_using_Embedded_Python_Execution.json,f
+machine-learning/labs/oml4py-live-labs/Lab6_Use_AutoML.json,f
+machine-learning/labs/oml4py-live-labs/README.md,f
+machine-learning/notebooks,d
+machine-learning/notebooks/python,d
+machine-learning/notebooks/python/OML4Py_0_Tour.json,f
+machine-learning/notebooks/python/OML4Py_1_Introduction.json,f
+machine-learning/notebooks/python/OML4Py_2_Data_Selection_and_Manipulation.json,f
+machine-learning/notebooks/python/OML4Py_3_Datastore_and_Script_Repository.json,f
+machine-learning/notebooks/python/OML4Py_4_Embedded_Python_Execution.json,f
+machine-learning/notebooks/python/OML4Py_5_AutoML.json,f
+machine-learning/notebooks/python/OML4Py_Anomaly_Detection_SVM.json,f
+machine-learning/notebooks/python/OML4Py_Association_Rules_Apriori.json,f
+machine-learning/notebooks/python/OML4Py_Attribute_Importance_MDL.json,f
+machine-learning/notebooks/python/OML4Py_Classification_ DT.json,f
+machine-learning/notebooks/python/OML4Py_Classification_GLM.json,f
+machine-learning/notebooks/python/OML4Py_Classification_NB.json,f
+machine-learning/notebooks/python/OML4Py_Classification_NN.json,f
+machine-learning/notebooks/python/OML4Py_Classification_RF.json,f
+machine-learning/notebooks/python/OML4Py_Classification_SVM.json,f
+machine-learning/notebooks/python/OML4Py_Clustering_EM.json,f
+machine-learning/notebooks/python/OML4Py_Clustering_KM.json,f
+machine-learning/notebooks/python/OML4Py_Data_Cleaning_Duplicates_Removal.json,f
+machine-learning/notebooks/python/OML4Py_Data_Cleaning_Missing_Data.json,f
+machine-learning/notebooks/python/OML4Py_Data_Cleaning_Outlier_Removal.json,f
+machine-learning/notebooks/python/OML4Py_Data_Cleaning_Recode_Synonymous_Values.json,f
+machine-learning/notebooks/python/OML4Py_Data_Transformation_Binning.json,f
+machine-learning/notebooks/python/OML4Py_Data_Transformation_Categorical.json,f
+machine-learning/notebooks/python/OML4Py_Data_Transformation_Normalization_and_Scaling.json,f
+machine-learning/notebooks/python/OML4Py_Data_Transformation_One_Hot_Encoding.json,f
+machine-learning/notebooks/python/OML4Py_Dataset_Creation.json,f
+machine-learning/notebooks/python/OML4Py_Dimensionality_Reduction_SVD.json,f
+machine-learning/notebooks/python/OML4Py_Feature_Engineering_Aggregation.json,f
+machine-learning/notebooks/python/OML4Py_Feature_Extraction_ESA.json,f
+machine-learning/notebooks/python/OML4Py_Feature_Extraction_ESA_Wiki_Model.json,f
+machine-learning/notebooks/python/OML4Py_Feature_Selection_Algorithm_based.json,f
+machine-learning/notebooks/python/OML4Py_Feature_Selection_Using_Summary_Statistics.json,f
+machine-learning/notebooks/python/OML4Py_Partitioned_Model_SVM.json,f
+machine-learning/notebooks/python/OML4Py_REST_API.json,f
+machine-learning/notebooks/python/OML4Py_Regression_GLM.json,f
+machine-learning/notebooks/python/OML4Py_Regression_NN.json,f
+machine-learning/notebooks/python/OML4Py_Regression_SVM.json,f
+machine-learning/notebooks/python/OML4Py_Statistical_Functions.json,f
+machine-learning/notebooks/python/OML4Py_Text_Mining_SVM.json,f
+machine-learning/notebooks/python/OML_Run_me_first.json,f
+machine-learning/notebooks/python/OfficeHours_OML4Py_Cross_Validation_AUC_ML_101.json,f
+machine-learning/notebooks/python/OfficeHours_OML4Py_Embedded_execution_using_third_party_packages.json,f
+machine-learning/notebooks/python/OfficeHours_OML4Py_Weight_of_Evidence_ML_101.json,f
+machine-learning/notebooks/python/OfficeHours_Python_Deploy_an_XGBoost_model_in_OML_Services.ipynb,f
+machine-learning/notebooks/python/README.md,f
+machine-learning/notebooks/r,d
+machine-learning/notebooks/r/OML4R_Clustering.json,f
+machine-learning/notebooks/r/OML4Spark_Auto_Cross_Validation.json,f
+machine-learning/notebooks/r/OML4Spark_Bike_Demand_Prediction.json,f
+machine-learning/notebooks/r/OML4Spark_Data_Visualization.json,f
+machine-learning/notebooks/r/OML4Spark_HDFS_Tutorial.json,f
+machine-learning/notebooks/r/OML4Spark_HIVE_IMPALA_SparkDF_Tutorial.json,f
+machine-learning/notebooks/r/README.md,f
+machine-learning/notebooks/sql,d
+machine-learning/notebooks/sql/Credit_Scoring_100K_SQL_Create_Table.sql,f
+machine-learning/notebooks/sql/OML4SQL_Anomaly_Detection_SVM.json,f
+machine-learning/notebooks/sql/OML4SQL_Association_Rules_Apriori.json,f
+machine-learning/notebooks/sql/OML4SQL_Attribute_Importance_MDL.json,f
+machine-learning/notebooks/sql/OML4SQL_Automated_Text_Mining_Example.json,f
+machine-learning/notebooks/sql/OML4SQL_Classification.json,f
+machine-learning/notebooks/sql/OML4SQL_Classification_DT.json,f
+machine-learning/notebooks/sql/OML4SQL_Classification_GLM.json,f
+machine-learning/notebooks/sql/OML4SQL_Classification_NB.json,f
+machine-learning/notebooks/sql/OML4SQL_Classification_NN.json,f
+machine-learning/notebooks/sql/OML4SQL_Classification_RF.json,f
+machine-learning/notebooks/sql/OML4SQL_Classification_SVM.json,f
+machine-learning/notebooks/sql/OML4SQL_Clustering_EM.json,f
+machine-learning/notebooks/sql/OML4SQL_Clustering_KM.json,f
+machine-learning/notebooks/sql/OML4SQL_Clustering_OC.json,f
+machine-learning/notebooks/sql/OML4SQL_Credit_Score_Predictions.json,f
+machine-learning/notebooks/sql/OML4SQL_DB21c_Anomaly_Detection_MSET.json,f
+machine-learning/notebooks/sql/OML4SQL_DB21c_Classification_XGBoost.json,f
+machine-learning/notebooks/sql/OML4SQL_DB21c_Regression_XGBoost.json,f
+machine-learning/notebooks/sql/OML4SQL_Data_Cleaning_Duplicates_Removal.json,f
+machine-learning/notebooks/sql/OML4SQL_Data_Cleaning_Missing_Data.json,f
+machine-learning/notebooks/sql/OML4SQL_Data_Cleaning_Outlier_Removal.json,f
+machine-learning/notebooks/sql/OML4SQL_Data_Cleaning_Recode_Synonymous_Values.json,f
+machine-learning/notebooks/sql/OML4SQL_Data_Transformation_Binning.json,f
+machine-learning/notebooks/sql/OML4SQL_Data_Transformation_Categorical.json,f
+machine-learning/notebooks/sql/OML4SQL_Data_Transformation_Normalization_and_Scale.json,f
+machine-learning/notebooks/sql/OML4SQL_Dimensionality_Reduction_NMF.json,f
+machine-learning/notebooks/sql/OML4SQL_Dimensionality_Reduction_SVD.json,f
+machine-learning/notebooks/sql/OML4SQL_Exporting_Serialized_Models.json,f
+machine-learning/notebooks/sql/OML4SQL_Feature_Engineering_Aggregation_and_Time.json,f
+machine-learning/notebooks/sql/OML4SQL_Feature_Extraction_ESA_Wiki_Model.json,f
+machine-learning/notebooks/sql/OML4SQL_Feature_Selection_Algorithm_Based.json,f
+machine-learning/notebooks/sql/OML4SQL_Feature_Selection_Unsupervised_Attribute_Importance.json,f
+machine-learning/notebooks/sql/OML4SQL_Feature_Selection_Using_Summary_Statistics.json,f
+machine-learning/notebooks/sql/OML4SQL_Insurance_Claims_Fraud.json,f
+machine-learning/notebooks/sql/OML4SQL_My_First_Notebook.json,f
+machine-learning/notebooks/sql/OML4SQL_Partitioned_Model_SVM.json,f
+machine-learning/notebooks/sql/OML4SQL_Picking_a_Good_Wine_for_20_dollars_with_ADW_OML.json,f
+machine-learning/notebooks/sql/OML4SQL_Predicting_Customer_Lifetime_Value_LTV.json,f
+machine-learning/notebooks/sql/OML4SQL_Regression_GLM.json,f
+machine-learning/notebooks/sql/OML4SQL_Regression_NN.json,f
+machine-learning/notebooks/sql/OML4SQL_Regression_SVM.json,f
+machine-learning/notebooks/sql/OML4SQL_SQLFORMAT_and_Forms_Examples.json,f
+machine-learning/notebooks/sql/OML4SQL_Statistical_Functions.json,f
+machine-learning/notebooks/sql/OML4SQL_Targeting_Top_Customers.json,f
+machine-learning/notebooks/sql/OML4SQL_Targeting_Top_Customers_10k.json,f
+machine-learning/notebooks/sql/OML4SQL_Targeting_Top_Customers_Desktop_Viz_companion.dva,f
+machine-learning/notebooks/sql/OML4SQL_Text_Mining_SVM.json,f
+machine-learning/notebooks/sql/OML4SQL_Time_Series_ESM.json,f
+machine-learning/notebooks/sql/README.md,f
+machine-learning/odmr,d
+machine-learning/odmr/360_View_Star_Schema_Analytics.xml,f
+machine-learning/odmr/Buy_Insurance.xml,f
+machine-learning/odmr/Claims_Anomaly_Detection.xml,f
+machine-learning/odmr/Customer_Analytics_360_Insight.xml,f
+machine-learning/odmr/Customer_Analytics_including_RFM.xml,f
+machine-learning/odmr/Customer_Segmentation.xml,f
+machine-learning/odmr/Market_Basket_Analysis.xml,f
+machine-learning/odmr/Predicting_LTV.xml,f
+machine-learning/odmr/Predictive_Queries.xml,f
+machine-learning/odmr/Text_Mining_Affinity.xml,f
+machine-learning/odmr/apply_workflow.xml,f
+machine-learning/odmr/build_workflow.xml,f
+machine-learning/odmr/codegen_workflow.xml,f
+machine-learning/oml-services,d
+machine-learning/oml-services/README.md,f
+machine-learning/oml-services/SKLearn kMeans and GMM export to ONNX.ipynb,f
+machine-learning/oml-services/oml-models,d
+machine-learning/oml-services/oml-models/CLASS_MODEL.mod,f
+machine-learning/oml-services/oml-models/GLM_MODEL.mod,f
+machine-learning/oml-services/oml-models/omlModel.mod,f
+machine-learning/oml-services/oml-services-swagger.json,f
+machine-learning/oml-services/oml4sql-notebook-exporting-serialized-models.json,f
+machine-learning/oml-services/postman-collection-examples,d
+machine-learning/oml-services/postman-collection-examples/1.OML User Token Aquisition.postman_collection.json,f
+machine-learning/oml-services/postman-collection-examples/2.OML Services Admin.postman_collection.json,f
+machine-learning/oml-services/postman-collection-examples/3.OML Model Mgt & Deployment.postman_collection.json,f
+machine-learning/oml-services/postman-collection-examples/4.ONNX Classical ML.postman_collection.json,f
+machine-learning/oml-services/postman-collection-examples/5.ONNX Image Classification.postman_collection.json,f
+machine-learning/oml-services/postman-collection-examples/6.OML Cognitive Text.postman_collection.json,f
+machine-learning/oml-services/postman-collection-examples/OMLMOD SJC.postman_environment.json,f
+machine-learning/python,d
+machine-learning/python/README.md,f
+machine-learning/python/oml4py,d
+machine-learning/python/oml4py/README.md,f
+machine-learning/r,d
+machine-learning/r/oml4r,d
+machine-learning/r/oml4r/oml4r-hol-using-r-for-big-data.r,f
+machine-learning/r/oml4r/oml4r-hol-using-r-for-big-data.sql,f
+machine-learning/r/oml4r/oml4r-overview-demonstration-01.r,f
+machine-learning/r/oml4r/oml4r-tour-0-introduction.r,f
+machine-learning/r/oml4r/oml4r-tour-0-introduction.sql,f
+machine-learning/r/oml4r/oml4r-utility-show-extprocs.sql,f
+machine-learning/r/oml4r/oml4r-vignette-02-variable-selection.sql,f
+machine-learning/r/oml4r/oml4r-vignette-04-clustering.r,f
+machine-learning/r/oml4r/oml4r-vignette-04-clustering.sql,f
+machine-learning/r/oml4r/oml4r-vignette-05-using-oredplyr.r,f
+machine-learning/r/oml4r/oml4r-vignette-06-text-analytics-with-esa.r,f
+machine-learning/r/oml4r/oml4r-vignette-08-extensibility-for-r-models.r,f
+machine-learning/r/oml4r/oml4r-vignette-08-extensibility-for-r-models.sql,f
+machine-learning/r/oml4r/oml4r-vignette-09-graph-analytics-anomaly-detection.r,f
+machine-learning/r/oml4r/oml4r-vignette-10-best-practices.r,f
+machine-learning/r/oml4r/oml4r-vignette-10-best-practices.sql,f
+machine-learning/r/oml4spark,d
+machine-learning/r/oml4spark/README.md,f
+machine-learning/r/oml4spark/oml4spark_execute_cross_validation.r,f
+machine-learning/r/oml4spark/oml4spark_function_build_all_classification_models.r,f
+machine-learning/r/oml4spark/oml4spark_function_confusion_matrix_in_spark.r,f
+machine-learning/r/oml4spark/oml4spark_function_create_balanced_input.r,f
+machine-learning/r/oml4spark/oml4spark_function_run_cross_validation.r,f
+machine-learning/r/oml4spark/oml4spark_function_variable_selection_via_glm.r,f
+machine-learning/r/oml4spark/oml4spark_function_variable_selection_via_pca.r,f
+machine-learning/r/oml4spark/oml4spark_function_variable_selection_via_svd.r,f
+machine-learning/r/oml4spark/oml4spark_function_zeppelin_visualization_z_show.r,f
+machine-learning/r/oml4spark/oml4spark_tutorial_getting_started_with_hdfs.r,f
+machine-learning/r/oml4spark/oml4spark_tutorial_getting_started_with_hive_impala_spark.r,f
+machine-learning/sql,d
+machine-learning/sql/19c,d
+machine-learning/sql/19c/dmsh.sql,f
+machine-learning/sql/19c/dmshgrants.sql,f
+machine-learning/sql/19c/oml4sql-anomaly-detection-1class-svm.sql,f
+machine-learning/sql/19c/oml4sql-association-rules.sql,f
+machine-learning/sql/19c/oml4sql-attribute-importance.sql,f
+machine-learning/sql/19c/oml4sql-classification-decision-tree.sql,f
+machine-learning/sql/19c/oml4sql-classification-glm.sql,f
+machine-learning/sql/19c/oml4sql-classification-naive-bayes.sql,f
+machine-learning/sql/19c/oml4sql-classification-neural-networks.sql,f
+machine-learning/sql/19c/oml4sql-classification-random-forest.sql,f
+machine-learning/sql/19c/oml4sql-classification-svm.sql,f
+machine-learning/sql/19c/oml4sql-clustering-expectation-maximization.sql,f
+machine-learning/sql/19c/oml4sql-clustering-kmeans-star-schema.sql,f
+machine-learning/sql/19c/oml4sql-clustering-kmeans.sql,f
+machine-learning/sql/19c/oml4sql-clustering-ocluster.sql,f
+machine-learning/sql/19c/oml4sql-cross-validation-decision-tree.sql,f
+machine-learning/sql/19c/oml4sql-feature-extraction-cur.sql,f
+machine-learning/sql/19c/oml4sql-feature-extraction-nmf.sql,f
+machine-learning/sql/19c/oml4sql-partitioned-models-svm.sql,f
+machine-learning/sql/19c/oml4sql-r-extensible-association-rules.sql,f
+machine-learning/sql/19c/oml4sql-r-extensible-attribute-importance-via-rf.sql,f
+machine-learning/sql/19c/oml4sql-r-extensible-clustering-via-kmeans.sql,f
+machine-learning/sql/19c/oml4sql-r-extensible-feature-extraction-via-pca.sql,f
+machine-learning/sql/19c/oml4sql-r-extensible-regression-and-classification-via-rf.sql,f
+machine-learning/sql/19c/oml4sql-r-extensible-regression-neural-networks.sql,f
+machine-learning/sql/19c/oml4sql-regression-glm.sql,f
+machine-learning/sql/19c/oml4sql-regression-neural-networks.sql,f
+machine-learning/sql/19c/oml4sql-regression-svm.sql,f
+machine-learning/sql/19c/oml4sql-singular-value-decomposition.sql,f
+machine-learning/sql/19c/oml4sql-time-series-exponential-smoothing.sql,f
+machine-learning/sql/20c,d
+machine-learning/sql/20c/README.md,f
+machine-learning/sql/20c/dmsh.sql,f
+machine-learning/sql/20c/dmshgrants.sql,f
+machine-learning/sql/20c/oml4sql-anomaly-detection-1class-svm.sql,f
+machine-learning/sql/20c/oml4sql-association-rules.sql,f
+machine-learning/sql/20c/oml4sql-attribute-importance.sql,f
+machine-learning/sql/20c/oml4sql-classification-decision-tree.sql,f
+machine-learning/sql/20c/oml4sql-classification-glm.sql,f
+machine-learning/sql/20c/oml4sql-classification-naive-bayes.sql,f
+machine-learning/sql/20c/oml4sql-classification-neural-networks.sql,f
+machine-learning/sql/20c/oml4sql-classification-random-forest.sql,f
+machine-learning/sql/20c/oml4sql-classification-regression-xgboost.sql,f
+machine-learning/sql/20c/oml4sql-classification-svm.sql,f
+machine-learning/sql/20c/oml4sql-classification-text-mining-svm.sql,f
+machine-learning/sql/20c/oml4sql-classification-xgboost.sql,f
+machine-learning/sql/20c/oml4sql-clustering-expectation-maximization.sql,f
+machine-learning/sql/20c/oml4sql-clustering-kmeans-star-schema.sql,f
+machine-learning/sql/20c/oml4sql-clustering-kmeans.sql,f
+machine-learning/sql/20c/oml4sql-clustering-ocluster.sql,f
+machine-learning/sql/20c/oml4sql-cross-validation-decision-tree.sql,f
+machine-learning/sql/20c/oml4sql-feature-extraction-cur.sql,f
+machine-learning/sql/20c/oml4sql-feature-extraction-nmf.sql,f
+machine-learning/sql/20c/oml4sql-feature-extraction-svd.sql,f
+machine-learning/sql/20c/oml4sql-feature-extraction-text-mining-esa.sql,f
+machine-learning/sql/20c/oml4sql-feature-extraction-text-mining-nmf.sql,f
+machine-learning/sql/20c/oml4sql-feature-extraction-text-term-extraction.sql,f
+machine-learning/sql/20c/oml4sql-partitioned-models-svm.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-algorithm-registration.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-association-rules.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-attribute-importance-via-rf.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-glm.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-kmeans.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-principal-components.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-regression-neural-networks.sql,f
+machine-learning/sql/20c/oml4sql-r-extensible-regression-tree.sql,f
+machine-learning/sql/20c/oml4sql-regression-glm.sql,f
+machine-learning/sql/20c/oml4sql-regression-neural-networks.sql,f
+machine-learning/sql/20c/oml4sql-regression-random-forest.sql,f
+machine-learning/sql/20c/oml4sql-regression-svm.sql,f
+machine-learning/sql/20c/oml4sql-regression-xgboost.sql,f
+machine-learning/sql/20c/oml4sql-singular-value-decomposition.sql,f
+machine-learning/sql/20c/oml4sql-time-series-exponential-smoothing.sql,f
+machine-learning/sql/20c/oml4sql-time-series-mset.sql,f
+machine-learning/sql/21c,d
+machine-learning/sql/21c/README.md,f
+machine-learning/sql/21c/dmsh.sql,f
+machine-learning/sql/21c/dmshgrants.sql,f
+machine-learning/sql/21c/oml4sql-anomaly-detection-1class-svm.sql,f
+machine-learning/sql/21c/oml4sql-association-rules.sql,f
+machine-learning/sql/21c/oml4sql-attribute-importance.sql,f
+machine-learning/sql/21c/oml4sql-classification-decision-tree.sql,f
+machine-learning/sql/21c/oml4sql-classification-glm.sql,f
+machine-learning/sql/21c/oml4sql-classification-naive-bayes.sql,f
+machine-learning/sql/21c/oml4sql-classification-neural-networks.sql,f
+machine-learning/sql/21c/oml4sql-classification-random-forest.sql,f
+machine-learning/sql/21c/oml4sql-classification-regression-xgboost.sql,f
+machine-learning/sql/21c/oml4sql-classification-svm.sql,f
+machine-learning/sql/21c/oml4sql-classification-text-mining-svm.sql,f
+machine-learning/sql/21c/oml4sql-classification-xgboost.sql,f
+machine-learning/sql/21c/oml4sql-clustering-expectation-maximization.sql,f
+machine-learning/sql/21c/oml4sql-clustering-kmeans-star-schema.sql,f
+machine-learning/sql/21c/oml4sql-clustering-kmeans.sql,f
+machine-learning/sql/21c/oml4sql-clustering-ocluster.sql,f
+machine-learning/sql/21c/oml4sql-cross-validation-decision-tree.sql,f
+machine-learning/sql/21c/oml4sql-feature-extraction-cur.sql,f
+machine-learning/sql/21c/oml4sql-feature-extraction-nmf.sql,f
+machine-learning/sql/21c/oml4sql-feature-extraction-svd.sql,f
+machine-learning/sql/21c/oml4sql-feature-extraction-text-mining-esa.sql,f
+machine-learning/sql/21c/oml4sql-feature-extraction-text-mining-nmf.sql,f
+machine-learning/sql/21c/oml4sql-feature-extraction-text-term-extraction.sql,f
+machine-learning/sql/21c/oml4sql-partitioned-models-svm.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-algorithm-registration.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-association-rules.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-attribute-importance-via-rf.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-glm.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-kmeans.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-principal-components.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-regression-neural-networks.sql,f
+machine-learning/sql/21c/oml4sql-r-extensible-regression-tree.sql,f
+machine-learning/sql/21c/oml4sql-regression-glm.sql,f
+machine-learning/sql/21c/oml4sql-regression-neural-networks.sql,f
+machine-learning/sql/21c/oml4sql-regression-random-forest.sql,f
+machine-learning/sql/21c/oml4sql-regression-svm.sql,f
+machine-learning/sql/21c/oml4sql-regression-xgboost.sql,f
+machine-learning/sql/21c/oml4sql-singular-value-decomposition.sql,f
+machine-learning/sql/21c/oml4sql-time-series-exponential-smoothing.sql,f
+machine-learning/sql/21c/oml4sql-time-series-mset.sql,f
+optimizer,d
+optimizer/LICENCE.md,f
+optimizer/README.md,f
+optimizer/RWPG,d
+optimizer/RWPG/README.md,f
+optimizer/RWPG/awr,d
+optimizer/RWPG/awr/README.md,f
+optimizer/RWPG/awr/awr.sh,f
+optimizer/att_clu_zone_map,d
+optimizer/att_clu_zone_map/01_setup12c.sql,f
+optimizer/att_clu_zone_map/02_table_create.sql,f
+optimizer/att_clu_zone_map/03_dim_fill.sql,f
+optimizer/att_clu_zone_map/04_source_fill.sql,f
+optimizer/att_clu_zone_map/05_create_fact.sql,f
+optimizer/att_clu_zone_map/06_ac_only.sql,f
+optimizer/att_clu_zone_map/07_zm_lin_inter.sql,f
+optimizer/att_clu_zone_map/08_zm_prune.sql,f
+optimizer/att_clu_zone_map/09_part_zm.sql,f
+optimizer/att_clu_zone_map/10_zm_maint.sql,f
+optimizer/att_clu_zone_map/README.md,f
+optimizer/att_clu_zone_map/spooled_output,d
+optimizer/att_clu_zone_map/spooled_output/05_create_fact.lst,f
+optimizer/att_clu_zone_map/spooled_output/06_ac_only.lst,f
+optimizer/att_clu_zone_map/spooled_output/07_zm_lin_inter.lst,f
+optimizer/att_clu_zone_map/spooled_output/08_zm_prune.lst,f
+optimizer/att_clu_zone_map/spooled_output/09_part_zm.lst,f
+optimizer/att_clu_zone_map/spooled_output/10_zm_maint.lst,f
+optimizer/autonomous,d
+optimizer/autonomous/README.md,f
+optimizer/autonomous/hints,d
+optimizer/autonomous/hints/README.md,f
+optimizer/autonomous/hints/plan.sql,f
+optimizer/autonomous/hints/q1.lst,f
+optimizer/autonomous/hints/q1.sql,f
+optimizer/autonomous/hints/q2.lst,f
+optimizer/autonomous/hints/q2.sql,f
+optimizer/autonomous/hints/q3.lst,f
+optimizer/autonomous/hints/q3.sql,f
+optimizer/autonomous/hints/tabs.sql,f
+optimizer/autonomous/hints/user.sql,f
+optimizer/autonomous/stats_answering,d
+optimizer/autonomous/stats_answering/README.md,f
+optimizer/autonomous/stats_answering/example.lst,f
+optimizer/autonomous/stats_answering/example.sql,f
+optimizer/autonomous/stats_answering/make_dim.sql,f
+optimizer/autonomous/stats_answering/make_fact.sql,f
+optimizer/autonomous/stats_answering/plan.sql,f
+optimizer/autonomous/stats_answering/test_stats.sql,f
+optimizer/autonomous/stats_answering/user.sql,f
+optimizer/autonomous/stats_on_load,d
+optimizer/autonomous/stats_on_load/README.md,f
+optimizer/autonomous/stats_on_load/stat.sql,f
+optimizer/autonomous/stats_on_load/test_load.lst,f
+optimizer/autonomous/stats_on_load/test_load.sql,f
+optimizer/autonomous/stats_on_load/user.sql,f
+optimizer/bulk_load,d
+optimizer/bulk_load/01_dirs.sql,f
+optimizer/bulk_load/02_table.sql,f
+optimizer/bulk_load/03_etable.sql,f
+optimizer/bulk_load/04_etablez.sql,f
+optimizer/bulk_load/05_makedat.sh,f
+optimizer/bulk_load/06_ins.lst,f
+optimizer/bulk_load/06_ins.sql,f
+optimizer/bulk_load/07_insz.lst,f
+optimizer/bulk_load/07_insz.sql,f
+optimizer/bulk_load/README.md,f
+optimizer/column_groups,d
+optimizer/column_groups/README.md,f
+optimizer/column_groups/cg_from_plan.sql,f
+optimizer/column_groups/cg_from_sqlid.sql,f
+optimizer/column_groups/cg_from_sts.sql,f
+optimizer/column_groups/cols.sql,f
+optimizer/column_groups/corr_from_plan.sql,f
+optimizer/column_groups/corr_from_sqlid.sql,f
+optimizer/column_groups/corr_from_sts.sql,f
+optimizer/column_groups/corr_from_table.sql,f
+optimizer/column_groups/explain.sql,f
+optimizer/column_groups/ext.sql,f
+optimizer/column_groups/gather_ext.sql,f
+optimizer/column_groups/load_sqlset.lst,f
+optimizer/column_groups/load_sqlset.sql,f
+optimizer/column_groups/plan.sql,f
+optimizer/column_groups/run_test1.sql,f
+optimizer/column_groups/run_test2.sql,f
+optimizer/column_groups/run_test3.sql,f
+optimizer/column_groups/run_test4.sql,f
+optimizer/column_groups/set.sql,f
+optimizer/column_groups/t0.lst,f
+optimizer/column_groups/t0.sql,f
+optimizer/column_groups/t0n.sql,f
+optimizer/column_groups/t1.lst,f
+optimizer/column_groups/t1.sql,f
+optimizer/column_groups/t2.lst,f
+optimizer/column_groups/t2.sql,f
+optimizer/column_groups/t2_2.lst,f
+optimizer/column_groups/t2_2.sql,f
+optimizer/column_groups/t3.lst,f
+optimizer/column_groups/t3.sql,f
+optimizer/column_groups/t4.lst,f
+optimizer/column_groups/t4.sql,f
+optimizer/column_groups/t5.lst,f
+optimizer/column_groups/t5.sql,f
+optimizer/column_groups/t6.lst,f
+optimizer/column_groups/t6.sql,f
+optimizer/compare_ofe,d
+optimizer/compare_ofe/README.md,f
+optimizer/compare_ofe/ofe.sql,f
+optimizer/creative_w_plan,d
+optimizer/creative_w_plan/README.md,f
+optimizer/creative_w_plan/patch,d
+optimizer/creative_w_plan/patch/README.md,f
+optimizer/creative_w_plan/patch/copy.sql,f
+optimizer/creative_w_plan/patch/copy_122.sql,f
+optimizer/creative_w_plan/patch/drop.sql,f
+optimizer/creative_w_plan/patch/example.lst,f
+optimizer/creative_w_plan/patch/example.sql,f
+optimizer/creative_w_plan/patch/example122.sql,f
+optimizer/creative_w_plan/patch/look.sql,f
+optimizer/creative_w_plan/patch/patchq0.sql,f
+optimizer/creative_w_plan/patch/patchq0_122.sql,f
+optimizer/creative_w_plan/patch/patchq1_nl.sql,f
+optimizer/creative_w_plan/patch/patchq1_nohint.sql,f
+optimizer/creative_w_plan/patch/patchq1_nohint_122.sql,f
+optimizer/creative_w_plan/patch/patchq2.sql,f
+optimizer/creative_w_plan/patch/plan.sql,f
+optimizer/creative_w_plan/patch/q0.sql,f
+optimizer/creative_w_plan/patch/q0full.sql,f
+optimizer/creative_w_plan/patch/q1.sql,f
+optimizer/creative_w_plan/patch/q2.sql,f
+optimizer/creative_w_plan/patch/q3.sql,f
+optimizer/creative_w_plan/patch/sql.sql,f
+optimizer/creative_w_plan/patch/tab.sql,f
+optimizer/creative_w_plan/profile,d
+optimizer/creative_w_plan/profile/README.md,f
+optimizer/creative_w_plan/profile/accept.sql,f
+optimizer/creative_w_plan/profile/disable_prof.sql,f
+optimizer/creative_w_plan/profile/drop.sql,f
+optimizer/creative_w_plan/profile/enable_prof.sql,f
+optimizer/creative_w_plan/profile/example.lst,f
+optimizer/creative_w_plan/profile/example.sql,f
+optimizer/creative_w_plan/profile/look.sql,f
+optimizer/creative_w_plan/profile/plan.sql,f
+optimizer/creative_w_plan/profile/q1.sql,f
+optimizer/creative_w_plan/profile/report.sql,f
+optimizer/creative_w_plan/profile/sql.sql,f
+optimizer/creative_w_plan/profile/tab.sql,f
+optimizer/creative_w_plan/profile/tune.sql,f
+optimizer/creative_w_plan/profile/view.sql,f
+optimizer/creative_w_plan/spm_plan,d
+optimizer/creative_w_plan/spm_plan/README.md,f
+optimizer/creative_w_plan/spm_plan/base.sql,f
+optimizer/creative_w_plan/spm_plan/dis.sql,f
+optimizer/creative_w_plan/spm_plan/drop.sql,f
+optimizer/creative_w_plan/spm_plan/ena.sql,f
+optimizer/creative_w_plan/spm_plan/example.lst,f
+optimizer/creative_w_plan/spm_plan/example.sql,f
+optimizer/creative_w_plan/spm_plan/makeb.sql,f
+optimizer/creative_w_plan/spm_plan/map.sql,f
+optimizer/creative_w_plan/spm_plan/plan.sql,f
+optimizer/creative_w_plan/spm_plan/plan1.sql,f
+optimizer/creative_w_plan/spm_plan/q1.sql,f
+optimizer/creative_w_plan/spm_plan/q2.sql,f
+optimizer/creative_w_plan/spm_plan/sql.sql,f
+optimizer/creative_w_plan/spm_plan/tab.sql,f
+optimizer/creative_w_plan/spm_plan/view.sql,f
+optimizer/creative_w_plan/spm_prof,d
+optimizer/creative_w_plan/spm_prof/README.md,f
+optimizer/creative_w_plan/spm_prof/accept.sql,f
+optimizer/creative_w_plan/spm_prof/base.sql,f
+optimizer/creative_w_plan/spm_prof/change.sql,f
+optimizer/creative_w_plan/spm_prof/disablep.sql,f
+optimizer/creative_w_plan/spm_prof/drop.sql,f
+optimizer/creative_w_plan/spm_prof/evo.sql,f
+optimizer/creative_w_plan/spm_prof/example.lst,f
+optimizer/creative_w_plan/spm_prof/example.sql,f
+optimizer/creative_w_plan/spm_prof/look.sql,f
+optimizer/creative_w_plan/spm_prof/makeb.sql,f
+optimizer/creative_w_plan/spm_prof/plan.sql,f
+optimizer/creative_w_plan/spm_prof/plan1.sql,f
+optimizer/creative_w_plan/spm_prof/plant.sql,f
+optimizer/creative_w_plan/spm_prof/q1.sql,f
+optimizer/creative_w_plan/spm_prof/report.sql,f
+optimizer/creative_w_plan/spm_prof/s2.sql,f
+optimizer/creative_w_plan/spm_prof/show.sql,f
+optimizer/creative_w_plan/spm_prof/show2.sql,f
+optimizer/creative_w_plan/spm_prof/sql.sql,f
+optimizer/creative_w_plan/spm_prof/sql2.sql,f
+optimizer/creative_w_plan/spm_prof/tab.sql,f
+optimizer/creative_w_plan/spm_prof/tune.sql,f
+optimizer/creative_w_plan/spm_prof/view.sql,f
+optimizer/db_load,d
+optimizer/db_load/InsertExamples.java,f
+optimizer/db_load/README.md,f
+optimizer/db_load/example_output.txt,f
+optimizer/db_load/insert_example.py,f
+optimizer/db_load/table.sql,f
+optimizer/direct_path,d
+optimizer/direct_path/11g,d
+optimizer/direct_path/11g/README.md,f
+optimizer/direct_path/11g/equi.lst,f
+optimizer/direct_path/11g/equi.sql,f
+optimizer/direct_path/11g/merge.lst,f
+optimizer/direct_path/11g/merge.sql,f
+optimizer/direct_path/11g/orcl_ora_21482_TSM.trc,f
+optimizer/direct_path/11g/orcl_ora_21537_EQUI.trc,f
+optimizer/direct_path/11g/show_type.sh,f
+optimizer/direct_path/11g/tsm.lst,f
+optimizer/direct_path/11g/tsm.sql,f
+optimizer/direct_path/11g/tsm_v_tsmhwmb.lst,f
+optimizer/direct_path/11g/tsm_v_tsmhwmb.sql,f
+optimizer/direct_path/12c,d
+optimizer/direct_path/12c/README.md,f
+optimizer/direct_path/12c/equi.lst,f
+optimizer/direct_path/12c/equi.sql,f
+optimizer/direct_path/12c/hwm.lst,f
+optimizer/direct_path/12c/hwm.sql,f
+optimizer/direct_path/12c/hwmb.lst,f
+optimizer/direct_path/12c/hwmb.sql,f
+optimizer/direct_path/12c/merge.lst,f
+optimizer/direct_path/12c/merge.sql,f
+optimizer/direct_path/12c/tsm_v_tsmhwmb.lst,f
+optimizer/direct_path/12c/tsm_v_tsmhwmb.sql,f
+optimizer/direct_path/README.md,f
+optimizer/execution_plans,d
+optimizer/execution_plans/part0,d
+optimizer/execution_plans/part0/EM_sqlmonitor_output.html,f
+optimizer/execution_plans/part0/README.md,f
+optimizer/execution_plans/part0/ctables.sql,f
+optimizer/execution_plans/part0/eg1.lst,f
+optimizer/execution_plans/part0/eg1.sql,f
+optimizer/execution_plans/part0/eg2.lst,f
+optimizer/execution_plans/part0/eg2.sql,f
+optimizer/execution_plans/part0/eg3.lst,f
+optimizer/execution_plans/part0/eg3.sql,f
+optimizer/execution_plans/part0/eg4.lst,f
+optimizer/execution_plans/part0/eg4.sql,f
+optimizer/execution_plans/part0/eg5.lst,f
+optimizer/execution_plans/part0/eg5.sql,f
+optimizer/execution_plans/part0/eg6.lst,f
+optimizer/execution_plans/part0/eg6.sql,f
+optimizer/execution_plans/part0/last.sql,f
+optimizer/execution_plans/part0/monitor_output.html,f
+optimizer/execution_plans/part0/plan.sql,f
+optimizer/execution_plans/part0/planp.sql,f
+optimizer/execution_plans/part0/stats.sql,f
+optimizer/expression_stats,d
+optimizer/expression_stats/README.md,f
+optimizer/expression_stats/expression.lst,f
+optimizer/expression_stats/expression.sql,f
+optimizer/faster_stats,d
+optimizer/faster_stats/DEFAULT,d
+optimizer/faster_stats/DEFAULT/modify_plan.sql,f
+optimizer/faster_stats/DEFAULT/run_gather.sql,f
+optimizer/faster_stats/README.md,f
+optimizer/faster_stats/auto.sql,f
+optimizer/faster_stats/cadm.sql,f
+optimizer/faster_stats/conc.sql,f
+optimizer/faster_stats/concm.sql,f
+optimizer/faster_stats/cusr.sql,f
+optimizer/faster_stats/drop_plan.sql,f
+optimizer/faster_stats/drop_stats.sql,f
+optimizer/faster_stats/drop_window.sql,f
+optimizer/faster_stats/gather.sql,f
+optimizer/faster_stats/get_status.sql,f
+optimizer/faster_stats/make_plan.sql,f
+optimizer/faster_stats/manual.sql,f
+optimizer/faster_stats/noauto.sql,f
+optimizer/faster_stats/noconc.sql,f
+optimizer/faster_stats/run_gather.sql,f
+optimizer/faster_stats/stats.sql,f
+optimizer/faster_stats/stop.sql,f
+optimizer/faster_stats/tab_count.sql,f
+optimizer/faster_stats/tabs.sql,f
+optimizer/faster_stats/user.sql,f
+optimizer/faster_stats/util.sql,f
+optimizer/fine_grained,d
+optimizer/fine_grained/README.md,f
+optimizer/fine_grained/plan.sql,f
+optimizer/fine_grained/q.sql,f
+optimizer/fine_grained/sql.sql,f
+optimizer/fine_grained/tab.sql,f
+optimizer/fine_grained/tests.lst,f
+optimizer/fine_grained/tests.sql,f
+optimizer/first_rows,d
+optimizer/first_rows/README.md,f
+optimizer/first_rows/after.lst,f
+optimizer/first_rows/after.sql,f
+optimizer/first_rows/before.lst,f
+optimizer/first_rows/before.sql,f
+optimizer/first_rows/fixoff.sql,f
+optimizer/first_rows/fixon.sql,f
+optimizer/first_rows/make_tab.sql,f
+optimizer/first_rows/plan.sql,f
+optimizer/gather_stale,d
+optimizer/gather_stale/README.md,f
+optimizer/gather_stale/nopart.lst,f
+optimizer/gather_stale/nopart.sql,f
+optimizer/gather_stale/part.lst,f
+optimizer/gather_stale/part.sql,f
+optimizer/histogram_history,d
+optimizer/histogram_history/README.md,f
+optimizer/histogram_history/example.lst,f
+optimizer/histogram_history/example.sql,f
+optimizer/histogram_history/h_hist.sql,f
+optimizer/histogram_history/hist.sql,f
+optimizer/histogram_history/partitioned,d
+optimizer/histogram_history/partitioned/README.md,f
+optimizer/histogram_history/partitioned/example.lst,f
+optimizer/histogram_history/partitioned/example.sql,f
+optimizer/histogram_history/partitioned/h_phist.sql,f
+optimizer/histogram_history/partitioned/hist.sql,f
+optimizer/new_synopses,d
+optimizer/new_synopses/01_mixed.lst,f
+optimizer/new_synopses/01_mixed.sql,f
+optimizer/new_synopses/02_default.lst,f
+optimizer/new_synopses/02_default.sql,f
+optimizer/new_synopses/03_hll.lst,f
+optimizer/new_synopses/03_hll.sql,f
+optimizer/new_synopses/04_defaultmx.lst,f
+optimizer/new_synopses/04_defaultmx.sql,f
+optimizer/new_synopses/05_defaultmx.lst,f
+optimizer/new_synopses/05_defaultmx.sql,f
+optimizer/new_synopses/06_defaultmx.lst,f
+optimizer/new_synopses/06_defaultmx.sql,f
+optimizer/new_synopses/07_defaultmx.lst,f
+optimizer/new_synopses/07_defaultmx.sql,f
+optimizer/new_synopses/08_nomix.lst,f
+optimizer/new_synopses/08_nomix.sql,f
+optimizer/new_synopses/README.md,f
+optimizer/new_synopses/check.sql,f
+optimizer/new_synopses/t1check.sql,f
+optimizer/new_synopses/test1.lst,f
+optimizer/new_synopses/test1.sql,f
+optimizer/new_synopses/test2.lst,f
+optimizer/new_synopses/test2.sql,f
+optimizer/new_synopses/test3.lst,f
+optimizer/new_synopses/test3.sql,f
+optimizer/new_synopses/test4.lst,f
+optimizer/new_synopses/test4.sql,f
+optimizer/partition_exchange_load,d
+optimizer/partition_exchange_load/README.md,f
+optimizer/partition_exchange_load/check_hist.sql,f
+optimizer/partition_exchange_load/example.lst,f
+optimizer/partition_exchange_load/example.sql,f
+optimizer/partition_exchange_load/list_s.sql,f
+optimizer/px_wm_wp,d
+optimizer/px_wm_wp/README.md,f
+optimizer/px_wm_wp/dbrm_example.sql,f
+optimizer/px_wm_wp/logon.sql,f
+optimizer/px_wm_wp/px_dbrm_queries.sql,f
+optimizer/spm,d
+optimizer/spm/README.md,f
+optimizer/spm/inmem,d
+optimizer/spm/inmem/README.md,f
+optimizer/spm/inmem/part1,d
+optimizer/spm/inmem/part1/all.lst,f
+optimizer/spm/inmem/part1/all.sql,f
+optimizer/spm/inmem/part1/auto.sql,f
+optimizer/spm/inmem/part1/autoo.sql,f
+optimizer/spm/inmem/part1/base.sql,f
+optimizer/spm/inmem/part1/drop_base.sql,f
+optimizer/spm/inmem/part1/in.sql,f
+optimizer/spm/inmem/part1/noin.sql,f
+optimizer/spm/inmem/part1/plan.sql,f
+optimizer/spm/inmem/part1/query.sql,f
+optimizer/spm/inmem/part1/seg.sql,f
+optimizer/spm/inmem/part1/tab.sql,f
+optimizer/spm/inmem/part2,d
+optimizer/spm/inmem/part2/base.sql,f
+optimizer/spm/inmem/part2/drop_base.sql,f
+optimizer/spm/inmem/part2/example.lst,f
+optimizer/spm/inmem/part2/flush.sql,f
+optimizer/spm/inmem/part2/in.sql,f
+optimizer/spm/inmem/part2/load.sql,f
+optimizer/spm/inmem/part2/noin.sql,f
+optimizer/spm/inmem/part2/plan.sql,f
+optimizer/spm/inmem/part2/seg.sql,f
+optimizer/spm/inmem/part2/show.sql,f
+optimizer/spm/inmem/part2/sql.sql,f
+optimizer/spm/inmem/part2/t1.sql,f
+optimizer/spm/inmem/part2/tab.sql,f
+optimizer/spm/inmem/part3,d
+optimizer/spm/inmem/part3/auto.sql,f
+optimizer/spm/inmem/part3/autoo.sql,f
+optimizer/spm/inmem/part3/base.sql,f
+optimizer/spm/inmem/part3/drop_base.sql,f
+optimizer/spm/inmem/part3/evo2.sql,f
+optimizer/spm/inmem/part3/flush.sql,f
+optimizer/spm/inmem/part3/in.sql,f
+optimizer/spm/inmem/part3/noin.sql,f
+optimizer/spm/inmem/part3/plan.sql,f
+optimizer/spm/inmem/part3/q3.sql,f
+optimizer/spm/inmem/part3/results.lst,f
+optimizer/spm/inmem/part3/seg.sql,f
+optimizer/spm/inmem/part3/show.sql,f
+optimizer/spm/inmem/part3/tab.sql,f
+optimizer/spm_19c_debug,d
+optimizer/spm_19c_debug/README.md,f
+optimizer/spm_19c_debug/in_cache,d
+optimizer/spm_19c_debug/in_cache/README.md,f
+optimizer/spm_19c_debug/in_cache/spb.sql,f
+optimizer/spm_19c_debug/in_cache/spb_noex.sql,f
+optimizer/spm_19c_debug/in_cache/spm_explain.sql,f
+optimizer/spm_19c_debug/in_cache/spm_report.lst,f
+optimizer/spm_19c_debug/in_cache/test_setup.sql,f
+optimizer/spm_19c_debug/spm.lst,f
+optimizer/spm_19c_debug/spm.sql,f
+optimizer/spm_19c_debug/user.sql,f
+optimizer/spm_fix,d
+optimizer/spm_fix/README.md,f
+optimizer/spm_fix/drop.sql,f
+optimizer/spm_fix/droph.sql,f
+optimizer/spm_fix/example.lst,f
+optimizer/spm_fix/example.sql,f
+optimizer/spm_fix/gatherh.sql,f
+optimizer/spm_fix/pawr.sql,f
+optimizer/spm_fix/plan.sql,f
+optimizer/spm_fix/q1.lst,f
+optimizer/spm_fix/q1.sql,f
+optimizer/spm_fix/q1_fixed.lst,f
+optimizer/spm_fix/q1_poor.lst,f
+optimizer/spm_fix/q1a.sql,f
+optimizer/spm_fix/q1many.lst,f
+optimizer/spm_fix/q1many.sql,f
+optimizer/spm_fix/q2.sql,f
+optimizer/spm_fix/snap.sql,f
+optimizer/spm_fix/spm.lst,f
+optimizer/spm_fix/spm.sql,f
+optimizer/spm_fix/sql.sql,f
+optimizer/spm_fix/tab.lst,f
+optimizer/spm_fix/tab.sql,f
+optimizer/spm_fix/user.sql,f
+optimizer/spm_fix/x.sql,f
+optimizer/spm_in_practice,d
+optimizer/spm_in_practice/README.md,f
+optimizer/spm_in_practice/bplan.sql,f
+optimizer/spm_in_practice/example.lst,f
+optimizer/spm_in_practice/example.sql,f
+optimizer/spm_in_practice/load.sql,f
+optimizer/spm_in_practice/q1.sql,f
+optimizer/spm_in_practice/table.sql,f
+optimizer/spm_in_practice/user.sql,f
+optimizer/spm_in_practice/util,d
+optimizer/spm_in_practice/util/README.md,f
+optimizer/spm_in_practice/util/dropu.sql,f
+optimizer/spm_in_practice/util/evo.sql,f
+optimizer/spm_in_practice/util/evou.sql,f
+optimizer/spm_in_practice/util/list.sql,f
+optimizer/spm_in_practice/util/listu.sql,f
+optimizer/spm_in_practice/util/noact.sql,f
+optimizer/spm_in_practice/util/nomatch.sql,f
+optimizer/spm_in_practice/util/nomatchu.sql,f
+optimizer/spm_in_practice/util/plan.sql,f
+optimizer/spm_in_practice/util/spmhint.sql,f
+optimizer/spm_in_practice/util/top.sql,f
+optimizer/spm_on_11g,d
+optimizer/spm_on_11g/README.md,f
+optimizer/spm_on_11g/base.sql,f
+optimizer/spm_on_11g/drop.sql,f
+optimizer/spm_on_11g/evo.sql,f
+optimizer/spm_on_11g/evolve.lst,f
+optimizer/spm_on_11g/flush.sql,f
+optimizer/spm_on_11g/introduction.lst,f
+optimizer/spm_on_11g/loadc.sql,f
+optimizer/spm_on_11g/loads.sql,f
+optimizer/spm_on_11g/make_tab.sql,f
+optimizer/spm_on_11g/makeset.sql,f
+optimizer/spm_on_11g/p.sql,f
+optimizer/spm_on_11g/plan.sql,f
+optimizer/spm_on_11g/q1.sql,f
+optimizer/spm_on_11g/q2.sql,f
+optimizer/spm_on_11g/q3.sql,f
+optimizer/spm_on_11g/show.sql,f
+optimizer/spm_on_11g/sig.sql,f
+optimizer/spm_on_11g/sql.sql,f
+optimizer/spm_on_11g/sts.lst,f
+optimizer/spm_on_11g/tab.sql,f
+optimizer/spm_on_11g/user.sql,f
+optimizer/spm_plan_control,d
+optimizer/spm_plan_control/12_2_to_19c_scripts,d
+optimizer/spm_plan_control/12_2_to_19c_scripts/README.md,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/awr.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/drop.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/fix_all.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/fix_spm.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/look.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/plan_base_setup.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/plana.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/q.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/q2.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/setup.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/sts.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/tar,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/test_all.sql,f
+optimizer/spm_plan_control/12_2_to_19c_scripts/test_spm.sql,f
+optimizer/spm_plan_control/README.md,f
+optimizer/spm_plan_control/SE,d
+optimizer/spm_plan_control/SE/27500184,d
+optimizer/spm_plan_control/SE/27500184/README.md,f
+optimizer/spm_plan_control/SE/27500184/drop.sql,f
+optimizer/spm_plan_control/SE/27500184/make_ee.lst,f
+optimizer/spm_plan_control/SE/27500184/make_se.lst,f
+optimizer/spm_plan_control/SE/27500184/make_tc.sql,f
+optimizer/spm_plan_control/SE/27500184/run.sql,f
+optimizer/spm_plan_control/SE/27500184/run2.sql,f
+optimizer/spm_plan_control/SE/27500184/run2_ee.lst,f
+optimizer/spm_plan_control/SE/27500184/run2_se.lst,f
+optimizer/spm_plan_control/SE/27500184/run_ee.lst,f
+optimizer/spm_plan_control/SE/27500184/run_se.lst,f
+optimizer/spm_plan_control/SE/27500184/user.sql,f
+optimizer/spm_plan_control/SE/README.md,f
+optimizer/spm_plan_control/SE/app_q.sql,f
+optimizer/spm_plan_control/SE/connect_admin.sql,f
+optimizer/spm_plan_control/SE/connect_user.sql,f
+optimizer/spm_plan_control/SE/drop.sql,f
+optimizer/spm_plan_control/SE/example_outln.lst,f
+optimizer/spm_plan_control/SE/example_outln.sql,f
+optimizer/spm_plan_control/SE/example_se.lst,f
+optimizer/spm_plan_control/SE/example_se.sql,f
+optimizer/spm_plan_control/SE/plan.sql,f
+optimizer/spm_plan_control/SE/proc_se.sql,f
+optimizer/spm_plan_control/SE/tab.sql,f
+optimizer/spm_plan_control/SE/test_q.sql,f
+optimizer/spm_plan_control/app_q.sql,f
+optimizer/spm_plan_control/app_q2.sql,f
+optimizer/spm_plan_control/base.sql,f
+optimizer/spm_plan_control/connect_admin.sql,f
+optimizer/spm_plan_control/connect_user.sql,f
+optimizer/spm_plan_control/drop.sql,f
+optimizer/spm_plan_control/example.lst,f
+optimizer/spm_plan_control/example.sql,f
+optimizer/spm_plan_control/example2.lst,f
+optimizer/spm_plan_control/example2.sql,f
+optimizer/spm_plan_control/plan.sql,f
+optimizer/spm_plan_control/proc.sql,f
+optimizer/spm_plan_control/proc2.sql,f
+optimizer/spm_plan_control/tab.sql,f
+optimizer/spm_plan_control/test_q.sql,f
+optimizer/stale_reason,d
+optimizer/stale_reason/README.md,f
+optimizer/stale_reason/stale_reason.sql,f
+optimizer/tcb,d
+optimizer/tcb/README.md,f
+optimizer/tcb/do_exp.sql,f
+optimizer/tcb/do_imp.sql,f
+optimizer/topn,d
+optimizer/topn/README.md,f
+optimizer/topn/eg1.sql,f
+optimizer/topn/eg2.sql,f
+optimizer/topn/eg3.sql,f
+optimizer/tpcds_etabs,d
+optimizer/tpcds_etabs/README.md,f
+optimizer/tpcds_etabs/load_example.sql,f
+optimizer/tpcds_etabs/tpcds_etabs.sql,f
+optimizer/tpcds_etabs/tpcds_makex.sql,f
+optimizer/tpcds_etabs/tpcds_makex_adw.sql,f
+optimizer/upgrading_to_12c,d
+optimizer/upgrading_to_12c/README.md,f
+optimizer/upgrading_to_12c/dpump_copy,d
+optimizer/upgrading_to_12c/dpump_copy/README.md,f
+optimizer/upgrading_to_12c/dpump_copy/after_dpcopy.lst,f
+optimizer/upgrading_to_12c/dpump_copy/after_gather_s2.lst,f
+optimizer/upgrading_to_12c/dpump_copy/before_dpcopy.lst,f
+optimizer/upgrading_to_12c/dpump_copy/dp_copy,f
+optimizer/upgrading_to_12c/dpump_copy/dp_copy.log,f
+optimizer/upgrading_to_12c/dpump_copy/gather_s2.sql,f
+optimizer/upgrading_to_12c/dpump_copy/look.sql,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table,d
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/README.md,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/dp_copy,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/dp_copy.log,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/expimp.sql,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/gather_index.sql,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/gather_t2.sql,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/look.sql,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/look1.lst,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/output.lst,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/unlock.sql,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/user.lst,f
+optimizer/upgrading_to_12c/dpump_copy/table_to_table/user.sql,f
+optimizer/upgrading_to_12c/dpump_copy/users.lst,f
+optimizer/upgrading_to_12c/dpump_copy/users.sql,f
+optimizer/upgrading_to_12c/duplicate,d
+optimizer/upgrading_to_12c/duplicate/README.md,f
+optimizer/upgrading_to_12c/duplicate/copy_ext.sql,f
+optimizer/upgrading_to_12c/duplicate/copy_hist.sql,f
+optimizer/upgrading_to_12c/duplicate/copy_hist_a.sql,f
+optimizer/upgrading_to_12c/show_stats,d
+optimizer/upgrading_to_12c/show_stats/README.md,f
+optimizer/upgrading_to_12c/show_stats/show_ext.sql,f
+optimizer/upgrading_to_12c/show_stats/show_hist.sql,f
+optimizer/upgrading_to_12c/show_stats/show_hist_11g.sql,f
+optimizer/upgrading_to_12c/show_stats/show_spd.sql,f
+optimizer/upgrading_to_12c/show_stats/show_usage.sql,f
+optimizer/xplan,d
+optimizer/xplan/README.md,f
+optimizer/xplan/adv.sql,f
+optimizer/xplan/all.sql,f
+optimizer/xplan/basic.sql,f
+optimizer/xplan/eg_trace.sql,f
+optimizer/xplan/ind.sql,f
+optimizer/xplan/intro.sql,f
+optimizer/xplan/j1.lst,f
+optimizer/xplan/j1.sql,f
+optimizer/xplan/j2.lst,f
+optimizer/xplan/j2.sql,f
+optimizer/xplan/j3.lst,f
+optimizer/xplan/j3.sql,f
+optimizer/xplan/j4.lst,f
+optimizer/xplan/j4.sql,f
+optimizer/xplan/j5.lst,f
+optimizer/xplan/j5.sql,f
+optimizer/xplan/j6.lst,f
+optimizer/xplan/j6.sql,f
+optimizer/xplan/p_ind.sql,f
+optimizer/xplan/p_q2.lst,f
+optimizer/xplan/p_q2.sql,f
+optimizer/xplan/p_q7.lst,f
+optimizer/xplan/p_q7.sql,f
+optimizer/xplan/p_tabs.lst,f
+optimizer/xplan/p_tabs.sql,f
+optimizer/xplan/q0.lst,f
+optimizer/xplan/q0.sql,f
+optimizer/xplan/q1.lst,f
+optimizer/xplan/q1.sql,f
+optimizer/xplan/q2.lst,f
+optimizer/xplan/q2.sql,f
+optimizer/xplan/q3.lst,f
+optimizer/xplan/q3.sql,f
+optimizer/xplan/q4.lst,f
+optimizer/xplan/q4.sql,f
+optimizer/xplan/q5.lst,f
+optimizer/xplan/q5.sql,f
+optimizer/xplan/q6.lst,f
+optimizer/xplan/q6.sql,f
+optimizer/xplan/q7.lst,f
+optimizer/xplan/q7.sql,f
+optimizer/xplan/q8.lst,f
+optimizer/xplan/q8.sql,f
+optimizer/xplan/q9.lst,f
+optimizer/xplan/q9.sql,f
+optimizer/xplan/sa.sql,f
+optimizer/xplan/simple.sql,f
+optimizer/xplan/sta.sql,f
+optimizer/xplan/tabs.lst,f
+optimizer/xplan/tabs.sql,f
+optimizer/xplan/typ.sql,f
+plsql,d
+plsql/README.md,f
+plsql/code-analysis,d
+plsql/code-analysis/README.md,f
+plsql/code-analysis/find-invocations-of-subprogram.sql,f
+plsql/code-analysis/find-sql-with-hints.sql,f
+plsql/code-analysis/find-sql-with-user-defined-functions.sql,f
+plsql/code-analysis/plscope-examples.sql,f
+plsql/code-analysis/plscope-find-duplcate-sql.sql,f
+plsql/code-analysis/plscope-helper-package.sql,f
+plsql/collections,d
+plsql/collections/accessing-collection-index-in-sql.sql,f
+plsql/collections/bulk-collect-characteristics.sql,f
+plsql/collections/collection-methods.sql,f
+plsql/collections/multi-dimension-array-emulation.sql,f
+plsql/collections/multiset-union-examples.sql,f
+plsql/collections/nested-string-indexed-collections-example.sql,f
+plsql/collections/nested-table-equality-check.sql,f
+plsql/collections/qualified-expressions.sql,f
+plsql/collections/sort-assoc-array-with-sql.sql,f
+plsql/collections/varray-examples.sql,f
+plsql/dynamic-sql,d
+plsql/dynamic-sql/README.md,f
+plsql/dynamic-sql/bind-not-concatenate.sql,f
+plsql/dynamic-sql/dbms-assert.sql,f
+plsql/dynamic-sql/dynamic-method-3.sql,f
+plsql/dynamic-sql/dynamic-sql-method-2.sql,f
+plsql/dynamic-sql/dynamic-sql-method-4.sql,f
+plsql/dynamic-sql/multiple-rows-fetched.sql,f
+plsql/dynamic-sql/plsql-type-binding.sql,f
+plsql/dynamic-sql/sql-injection-dangers.sql,f
+plsql/dynamic-sql/to-cursor-number.sql,f
+plsql/dynamic-sql/to-refcursor.sql,f
+plsql/error-management,d
+plsql/error-management/README.md,f
+plsql/error-management/basic-error-logging-package.sql,f
+plsql/error-management/dbms-utility-backtrace.sql,f
+plsql/error-management/emulate-backtrace.sql,f
+plsql/error-management/exception-in-declaration.sql,f
+plsql/error-management/exception-init.sql,f
+plsql/error-management/exceptions-and-rollbacks.sql,f
+plsql/error-management/handle-exception-where.sql,f
+plsql/error-management/log-errors-helper-package.sql,f
+plsql/error-management/log-errors-with-limit.sql,f
+plsql/error-management/log-errors.sql,f
+plsql/error-management/no-reraise-no-exception.sql,f
+plsql/error-management/raise-application-error.sql,f
+plsql/error-management/raising-exceptions.sql,f
+plsql/error-management/save-exc-and-forall.sql,f
+plsql/error-management/sqlerrm-format-error-stack.sql,f
+plsql/error-management/utl-call-stack.sql,f
+plsql/object-oriented-development,d
+plsql/object-oriented-development/README.md,f
+plsql/object-oriented-development/dynamic-polymorphism.sql,f
+plsql/object-oriented-development/generalized-invocation.sql,f
+plsql/object-oriented-development/multiset-and-map.sql,f
+plsql/object-oriented-development/object-type-hierarchies.sql,f
+plsql/object-oriented-development/object-type-inheritance.sql,f
+plsql/object-oriented-development/object-type-methods.sql,f
+plsql/object-oriented-development/object-types-in-relational-tables.sql,f
+plsql/object-oriented-development/treat-is-a-treat.sql,f
+plsql/performance,d
+plsql/performance/README.md,f
+plsql/performance/cursor-for-loop-optimization.sql,f
+plsql/performance/forall-bulk-rowcount.sql,f
+plsql/performance/forall-inserts-comparison.sql,f
+plsql/performance/forall-values-of.sql,f
+plsql/pipelined-table-function-simple.sql,f
+plsql/sql-in-plsql,d
+plsql/sql-in-plsql/README.md,f
+plsql/sql-in-plsql/cursor-for-loop.sql,f
+plsql/sql-in-plsql/cursors-in-plsql.sql,f
+plsql/sql-in-plsql/trigger-predicates.sql,f
+plsql/table-functions,d
+plsql/table-functions/README.md,f
+plsql/table-functions/pipelined-table-function-object-type.sql,f
+plsql/table-functions/streaming-table-function.sql,f
+plsql/table-functions/string-tokenizer-as-table-function.sql,f
+plsql/table-functions/table-function-scalars.sql,f
+plsql/utilities,d
+plsql/utilities/README.md,f
+plsql/utilities/elapsed-time-calculator.sql,f
+plsql/utilities/randomizer-package.sql,f
+plsql/utilities/string-tracker.sql,f
+python,d
+python/CRUD-examples,d
+python/CRUD-examples/README.md,f
+python/CRUD-examples/createDBObjects.sql,f
+python/CRUD-examples/delete,d
+python/CRUD-examples/delete/extra_fun_1.py,f
+python/CRUD-examples/delete/extra_fun_2.py,f
+python/CRUD-examples/delete/foreign_keys.py,f
+python/CRUD-examples/delete/handle_pets.py,f
+python/CRUD-examples/delete/reset_data.py,f
+python/CRUD-examples/delete/simple.py,f
+python/CRUD-examples/delete/template.py,f
+python/CRUD-examples/dropDBObjects.sql,f
+python/CRUD-examples/insert,d
+python/CRUD-examples/insert/extra_fun_1.py,f
+python/CRUD-examples/insert/extra_fun_2.py,f
+python/CRUD-examples/insert/extra_fun_3.py,f
+python/CRUD-examples/insert/multiple.py,f
+python/CRUD-examples/insert/reset_data.py,f
+python/CRUD-examples/insert/return_data.py,f
+python/CRUD-examples/insert/simple.py,f
+python/CRUD-examples/insert/template.py,f
+python/CRUD-examples/reset_data.py,f
+python/CRUD-examples/select,d
+python/CRUD-examples/select/bind_variables.py,f
+python/CRUD-examples/select/extra_fun_1.py,f
+python/CRUD-examples/select/extra_fun_2.py,f
+python/CRUD-examples/select/simple.py,f
+python/CRUD-examples/select/template.py,f
+python/CRUD-examples/update,d
+python/CRUD-examples/update/extra_fun_1.py,f
+python/CRUD-examples/update/extra_fun_2.py,f
+python/CRUD-examples/update/reset_data.py,f
+python/CRUD-examples/update/simple.py,f
+python/CRUD-examples/update/specific_where.py,f
+python/CRUD-examples/update/template.py,f
+python/CRUD-examples/update/verify_number.py,f
+python/README.md,f
+python/app_context.py,f
+python/aq_notification.py,f
+python/array_dml_rowcounts.py,f
+python/batch_errors.py,f
+python/bind_insert.py,f
+python/bind_query.py,f
+python/bulk_aq.py,f
+python/call_timeout.py,f
+python/connection_pool.py,f
+python/cqn.py,f
+python/cqn2.py,f
+python/database_change_notification.py,f
+python/database_shutdown.py,f
+python/database_startup.py,f
+python/dbms_output.py,f
+python/dml_returning_multiple_rows.py,f
+python/drcp.py,f
+python/drop_samples.py,f
+python/editioning.py,f
+python/generic_row_factory.py,f
+python/implicit_results.py,f
+python/insert_geometry.py,f
+python/json_blob.py,f
+python/json_direct.py,f
+python/last_rowid.py,f
+python/multi_consumer_aq.py,f
+python/object_aq.py,f
+python/plsql_collection.py,f
+python/plsql_function.py,f
+python/plsql_procedure.py,f
+python/plsql_record.py,f
+python/query.py,f
+python/query_arraysize.py,f
+python/query_strings_as_bytes.py,f
+python/raw_aq.py,f
+python/ref_cursor.py,f
+python/return_lobs_as_strings.py,f
+python/return_numbers_as_decimals.py,f
+python/rows_as_instance.py,f
+python/sample_env.py,f
+python/scrollable_cursors.py,f
+python/session_callback.py,f
+python/session_callback_plsql.py,f
+python/setup_samples.py,f
+python/sharding_number_key.py,f
+python/soda_basic.py,f
+python/soda_bulk_insert.py,f
+python/spatial_to_geopandas.py,f
+python/sql,d
+python/sql/drop_samples.sql,f
+python/sql/drop_samples_exec.sql,f
+python/sql/setup_samples.sql,f
+python/sql/setup_samples_exec.sql,f
+python/subclassing.py,f
+python/transaction_guard.py,f
+python/type_handlers.py,f
+python/universal_rowids.py,f
+ruby,d
+ruby/CRUD-examples,d
+ruby/CRUD-examples/README.md,f
+ruby/CRUD-examples/createDBObjects.sql,f
+ruby/CRUD-examples/delete,d
+ruby/CRUD-examples/delete/extra_fun_1.rb,f
+ruby/CRUD-examples/delete/extra_fun_2.rb,f
+ruby/CRUD-examples/delete/foreign_keys.rb,f
+ruby/CRUD-examples/delete/handle_pets.rb,f
+ruby/CRUD-examples/delete/reset_data.rb,f
+ruby/CRUD-examples/delete/simple.rb,f
+ruby/CRUD-examples/delete/template.rb,f
+ruby/CRUD-examples/dropDBObjects.sql,f
+ruby/CRUD-examples/insert,d
+ruby/CRUD-examples/insert/extra_fun_1.rb,f
+ruby/CRUD-examples/insert/extra_fun_2.rb,f
+ruby/CRUD-examples/insert/extra_fun_3.rb,f
+ruby/CRUD-examples/insert/multiple.rb,f
+ruby/CRUD-examples/insert/reset_data.rb,f
+ruby/CRUD-examples/insert/return_data.rb,f
+ruby/CRUD-examples/insert/simple.rb,f
+ruby/CRUD-examples/insert/template.rb,f
+ruby/CRUD-examples/reset_data.rb,f
+ruby/CRUD-examples/select,d
+ruby/CRUD-examples/select/bind_variables.rb,f
+ruby/CRUD-examples/select/extra_fun_1.rb,f
+ruby/CRUD-examples/select/extra_fun_2.rb,f
+ruby/CRUD-examples/select/simple.rb,f
+ruby/CRUD-examples/select/template.rb,f
+ruby/CRUD-examples/update,d
+ruby/CRUD-examples/update/extra_fun_1.rb,f
+ruby/CRUD-examples/update/extra_fun_2.rb,f
+ruby/CRUD-examples/update/reset_data.rb,f
+ruby/CRUD-examples/update/simple.rb,f
+ruby/CRUD-examples/update/specific_where.rb,f
+ruby/CRUD-examples/update/template.rb,f
+ruby/CRUD-examples/update/verify_number.rb,f
+ruby/README.md,f
+ruby/autonomous-connection,d
+ruby/autonomous-connection/README.md,f
+ruby/autonomous-connection/ruby-demo.rb,f
+spatial,d
+spatial/README.md,f
+spatial/asktom_drive_time_analysis,d
+spatial/asktom_drive_time_analysis/AskTom_scripts.sql,f
+spatial/asktom_drive_time_analysis/PersistentNetworkBuffer.java,f
+spatial/asktom_drive_time_analysis/README.md,f
+spatial/mvc-map-api,d
+spatial/mvc-map-api/demos,d
+spatial/mvc-map-api/demos/README.md,f
+spatial/mvc-map-api/demos/css,d
+spatial/mvc-map-api/demos/css/a.css,f
+spatial/mvc-map-api/demos/css/docco.css,f
+spatial/mvc-map-api/demos/css/images,d
+spatial/mvc-map-api/demos/css/images/code.png,f
+spatial/mvc-map-api/demos/css/images/code_16.png,f
+spatial/mvc-map-api/demos/css/images/dot.png,f
+spatial/mvc-map-api/demos/css/images/htmlfile.png,f
+spatial/mvc-map-api/demos/css/images/htmlfile_16.png,f
+spatial/mvc-map-api/demos/css/images/oracle.png,f
+spatial/mvc-map-api/demos/css/images/texture.png,f
+spatial/mvc-map-api/demos/geometry_edit.dat,f
+spatial/mvc-map-api/demos/h,d
+spatial/mvc-map-api/demos/h/alta_peak_trail.html,f
+spatial/mvc-map-api/demos/h/change_tilelayers.html,f
+spatial/mvc-map-api/demos/h/datapack.html,f
+spatial/mvc-map-api/demos/h/dtl_jdbc.html,f
+spatial/mvc-map-api/demos/h/geom_edit.html,f
+spatial/mvc-map-api/demos/h/jdbc_states_labels.html,f
+spatial/mvc-map-api/demos/h/shared_links.html,f
+spatial/mvc-map-api/demos/h/state_county_drilldown.html,f
+spatial/mvc-map-api/demos/h/styleBinding2.html,f
+spatial/mvc-map-api/demos/h/tileLayer.html,f
+spatial/mvc-map-api/demos/h/tileLayer_custom.html,f
+spatial/mvc-map-api/demos/h/tileLayer_here.html,f
+spatial/mvc-map-api/demos/h/tileLayer_offline.html,f
+spatial/mvc-map-api/demos/h/tileLayer_osm.html,f
+spatial/mvc-map-api/demos/index.html,f
+spatial/mvc-map-api/demos/u,d
+spatial/mvc-map-api/demos/u/alta_peak_trail.html,f
+spatial/mvc-map-api/demos/u/change_tilelayers.html,f
+spatial/mvc-map-api/demos/u/data,d
+spatial/mvc-map-api/demos/u/data/apexmaps_lines.json,f
+spatial/mvc-map-api/demos/u/data/apexmaps_polygons.json,f
+spatial/mvc-map-api/demos/u/data/ca_counties.json,f
+spatial/mvc-map-api/demos/u/data/customers.json,f
+spatial/mvc-map-api/demos/u/data/sales.js,f
+spatial/mvc-map-api/demos/u/data/usa_states.json,f
+spatial/mvc-map-api/demos/u/datapack.html,f
+spatial/mvc-map-api/demos/u/dtl_jdbc.html,f
+spatial/mvc-map-api/demos/u/geom_edit.html,f
+spatial/mvc-map-api/demos/u/jdbc_states_labels.html,f
+spatial/mvc-map-api/demos/u/js,d
+spatial/mvc-map-api/demos/u/js/alta_peak_trail.js,f
+spatial/mvc-map-api/demos/u/js/change_tilelayers.js,f
+spatial/mvc-map-api/demos/u/js/datapack.js,f
+spatial/mvc-map-api/demos/u/js/dtl_jdbc.js,f
+spatial/mvc-map-api/demos/u/js/geom_edit.js,f
+spatial/mvc-map-api/demos/u/js/jdbc_states_labels.js,f
+spatial/mvc-map-api/demos/u/js/jquery.ddslick.min.js,f
+spatial/mvc-map-api/demos/u/js/state_county_drilldown.js,f
+spatial/mvc-map-api/demos/u/js/styleBinding2.js,f
+spatial/mvc-map-api/demos/u/js/tileLayer.js,f
+spatial/mvc-map-api/demos/u/js/tileLayer_custom.js,f
+spatial/mvc-map-api/demos/u/js/tileLayer_here.js,f
+spatial/mvc-map-api/demos/u/js/tileLayer_offline.js,f
+spatial/mvc-map-api/demos/u/js/tileLayer_osm.js,f
+spatial/mvc-map-api/demos/u/state_county_drilldown.html,f
+spatial/mvc-map-api/demos/u/styleBinding2.html,f
+spatial/mvc-map-api/demos/u/tileLayer.html,f
+spatial/mvc-map-api/demos/u/tileLayer_custom.html,f
+spatial/mvc-map-api/demos/u/tileLayer_here.html,f
+spatial/mvc-map-api/demos/u/tileLayer_offline.html,f
+spatial/mvc-map-api/demos/u/tileLayer_osm.html,f
+spatial/mvc-vector-tile,d
+spatial/mvc-vector-tile/README.md,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/demo.html,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/0-255.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/1024-1279.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/10240-10495.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/10496-10751.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/10752-11007.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/11008-11263.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/11264-11519.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/11520-11775.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/11776-12031.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/12032-12287.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/12288-12543.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/12544-12799.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/1280-1535.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/12800-13055.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/13056-13311.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/13312-13567.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/13568-13823.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/13824-14079.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/14080-14335.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/14336-14591.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/14592-14847.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/14848-15103.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/15104-15359.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/1536-1791.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/15360-15615.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/15616-15871.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/15872-16127.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/16128-16383.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/16384-16639.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/16640-16895.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/16896-17151.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/17152-17407.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/17408-17663.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/17664-17919.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/1792-2047.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/17920-18175.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/18176-18431.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/18432-18687.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/18688-18943.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/18944-19199.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/19200-19455.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/19456-19711.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/19712-19967.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/19968-20223.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/20224-20479.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/2048-2303.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/20480-20735.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/20736-20991.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/20992-21247.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/21248-21503.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/21504-21759.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/21760-22015.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/22016-22271.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/22272-22527.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/22528-22783.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/22784-23039.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/2304-2559.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/23040-23295.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/23296-23551.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/23552-23807.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/23808-24063.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/24064-24319.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/24320-24575.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/24576-24831.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/24832-25087.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/25088-25343.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/25344-25599.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/256-511.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/2560-2815.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/25600-25855.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/25856-26111.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/26112-26367.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/26368-26623.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/26624-26879.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/26880-27135.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/27136-27391.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/27392-27647.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/27648-27903.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/27904-28159.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/2816-3071.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/28160-28415.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/28416-28671.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/28672-28927.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/28928-29183.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/29184-29439.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/29440-29695.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/29696-29951.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/29952-30207.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/30208-30463.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/30464-30719.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/3072-3327.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/30720-30975.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/30976-31231.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/31232-31487.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/31488-31743.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/31744-31999.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/32000-32255.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/32256-32511.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/32512-32767.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/32768-33023.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/33024-33279.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/3328-3583.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/33280-33535.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/33536-33791.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/33792-34047.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/34048-34303.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/34304-34559.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/34560-34815.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/34816-35071.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/35072-35327.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/35328-35583.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/35584-35839.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/3584-3839.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/35840-36095.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/36096-36351.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/36352-36607.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/36608-36863.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/36864-37119.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/37120-37375.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/37376-37631.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/37632-37887.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/37888-38143.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/38144-38399.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/3840-4095.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/38400-38655.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/38656-38911.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/38912-39167.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/39168-39423.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/39424-39679.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/39680-39935.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/39936-40191.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/40192-40447.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/40448-40703.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/40704-40959.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/4096-4351.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/40960-41215.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/41216-41471.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/41472-41727.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/41728-41983.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/41984-42239.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/42240-42495.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/42496-42751.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/42752-43007.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/43008-43263.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/43264-43519.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/4352-4607.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/43520-43775.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/43776-44031.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/44032-44287.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/44288-44543.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/44544-44799.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/44800-45055.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/45056-45311.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/45312-45567.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/45568-45823.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/45824-46079.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/4608-4863.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/46080-46335.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/46336-46591.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/46592-46847.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/46848-47103.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/47104-47359.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/47360-47615.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/47616-47871.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/47872-48127.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/48128-48383.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/48384-48639.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/4864-5119.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/48640-48895.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/48896-49151.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/49152-49407.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/49408-49663.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/49664-49919.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/49920-50175.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/50176-50431.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/50432-50687.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/50688-50943.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/50944-51199.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/512-767.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/5120-5375.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/51200-51455.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/51456-51711.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/51712-51967.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/51968-52223.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/52224-52479.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/52480-52735.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/52736-52991.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/52992-53247.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/53248-53503.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/53504-53759.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/5376-5631.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/53760-54015.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/54016-54271.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/54272-54527.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/54528-54783.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/54784-55039.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/55040-55295.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/55296-55551.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/55552-55807.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/55808-56063.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/56064-56319.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/5632-5887.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/56320-56575.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/56576-56831.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/56832-57087.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/57088-57343.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/57344-57599.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/57600-57855.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/57856-58111.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/58112-58367.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/58368-58623.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/58624-58879.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/5888-6143.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/58880-59135.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/59136-59391.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/59392-59647.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/59648-59903.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/59904-60159.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/60160-60415.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/60416-60671.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/60672-60927.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/60928-61183.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/61184-61439.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/6144-6399.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/61440-61695.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/61696-61951.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/61952-62207.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/62208-62463.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/62464-62719.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/62720-62975.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/62976-63231.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/63232-63487.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/63488-63743.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/63744-63999.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/6400-6655.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/64000-64255.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/64256-64511.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/64512-64767.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/64768-65023.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/65024-65279.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/65280-65535.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/6656-6911.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/6912-7167.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/7168-7423.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/7424-7679.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/768-1023.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/7680-7935.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/7936-8191.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/8192-8447.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/8448-8703.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/8704-8959.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/8960-9215.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/9216-9471.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/9472-9727.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/9728-9983.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/fonts/glyphs/glyphs/ALBANY WT/9984-10239.pbf,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/oracle_world_map.json,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites,d
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-maki.json,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-maki.png,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-maki@2x.json,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-maki@2x.png,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-markers.json,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-markers.png,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-markers@2x.json,f
+spatial/mvc-vector-tile/vectortiles-mapboxgljs/map-styles/world_map/sprites/sgtech-markers@2x.png,f
+sql,d
+sql/README.md,f
+sql/analytical-sql-examples,d
+sql/analytical-sql-examples/README.md,f
+sql/analytical-sql-examples/analytics-18c-approx_count-function.sql,f
+sql/analytical-sql-examples/analytics-18c-character-encoding-validation.sql,f
+sql/analytical-sql-examples/analytics-Deleting-Duplicates.sql,f
+sql/analytical-sql-examples/analytics-Display-columns-as-rows-for-any-SQL-query.sql,f
+sql/analytical-sql-examples/analytics-Dynamically-sized-windows.sql,f
+sql/analytical-sql-examples/analytics-First-look-at-Window-functions.sql,f
+sql/analytical-sql-examples/analytics-Grouping-ranges-of-data.sql,f
+sql/analytical-sql-examples/analytics-How-null-values-are-treated.sql,f
+sql/analytical-sql-examples/analytics-How-to-apply-predicates.sql,f
+sql/analytical-sql-examples/analytics-Hypothetical-ranking-and-RATIO_TO_REPORT.sql,f
+sql/analytical-sql-examples/analytics-In-list-processing.sql,f
+sql/analytical-sql-examples/analytics-LAG-and-LEAD-extensions.sql,f
+sql/analytical-sql-examples/analytics-LAG-and-LEAD-functions.sql,f
+sql/analytical-sql-examples/analytics-LISTAGG-with-the-OVER-clause.sql,f
+sql/analytical-sql-examples/analytics-More-complex-ranking-functions.sql,f
+sql/analytical-sql-examples/analytics-More-ranking-options.sql,f
+sql/analytical-sql-examples/analytics-More-window-clause-examples.sql,f
+sql/analytical-sql-examples/analytics-Optimizer-Improvements-for-ANSI-fetch-first-offset-queries.sql,f
+sql/analytical-sql-examples/analytics-PIVOT-and-UNPIVOT-functions.sql,f
+sql/analytical-sql-examples/analytics-Partition-clause-with-aggregation.sql,f
+sql/analytical-sql-examples/analytics-Partitioned-Outer-Join.sql,f
+sql/analytical-sql-examples/analytics-Ranking-part-3.sql,f
+sql/analytical-sql-examples/analytics-Ranking-rows-across-an-entire-table.sql,f
+sql/analytical-sql-examples/analytics-The-KEEP-clause.sql,f
+sql/analytical-sql-examples/analytics-The-LISTAGG-function.sql,f
+sql/analytical-sql-examples/analytics-The-RANGE-options-for-windows.sql,f
+sql/analytical-sql-examples/analytics-Using-the-PARTITION-clause.sql,f
+sql/analytical-sql-examples/analytics-Window-boundaries.sql,f
+sql/analytical-sql-examples/analytics-Windows-and-null-values.sql,f
+sql/analytical-sql-examples/analytics-Windows-and-the-NTH_VALUE-function.sql,f
+sql/analytical-sql-examples/analytics-the-Tabitosan-method.sql,f
+sql/dw-vldb-samples,commit
+sqldeveloper,d
+sqldeveloper/README.md,f
+sqldeveloper/extension,d
+sqldeveloper/extension/.classpath,f
+sqldeveloper/extension/.gitignore,f
+sqldeveloper/extension/.project,f
+sqldeveloper/extension/LICENSE,f
+sqldeveloper/extension/ManagingExtensions.md,f
+sqldeveloper/extension/README.md,f
+sqldeveloper/extension/build.properties,f
+sqldeveloper/extension/buildtools,d
+sqldeveloper/extension/buildtools/ant,d
+sqldeveloper/extension/buildtools/ant/build.xml,f
+sqldeveloper/extension/buildtools/ant/buildutils.xml,f
+sqldeveloper/extension/buildtools/ant/classpaths.xml,f
+sqldeveloper/extension/buildtools/ant/includes.xml,f
+sqldeveloper/extension/buildtools/ant/properties.xml,f
+sqldeveloper/extension/buildtools/ant/targets.xml,f
+sqldeveloper/extension/buildtools/buildutils,d
+sqldeveloper/extension/buildtools/buildutils/build.xml,f
+sqldeveloper/extension/buildtools/buildutils/buildutils.jar,f
+sqldeveloper/extension/buildtools/buildutils/src,d
+sqldeveloper/extension/buildtools/buildutils/src/oracle,d
+sqldeveloper/extension/buildtools/buildutils/src/oracle/dbtools,d
+sqldeveloper/extension/buildtools/buildutils/src/oracle/dbtools/resgen,d
+sqldeveloper/extension/buildtools/buildutils/src/oracle/dbtools/resgen/ResGenTask.java,f
+sqldeveloper/extension/buildtools/buildutils/src/oracle/dbtools/resgen/Resources.template,f
+sqldeveloper/extension/buildtools/update-bundle.template.xml,f
+sqldeveloper/extension/buildtools/update-center.template.xml,f
+sqldeveloper/extension/buildtools/update.template.xml,f
+sqldeveloper/extension/cfu,d
+sqldeveloper/extension/cfu/README.md,f
+sqldeveloper/extension/images,d
+sqldeveloper/extension/images/ME-CFU-About-Extensions.png,f
+sqldeveloper/extension/images/ME-CFU-Add-0-Dialog.png,f
+sqldeveloper/extension/images/ME-CFU-Add-1.png,f
+sqldeveloper/extension/images/ME-CFU-Add-2.png,f
+sqldeveloper/extension/images/ME-CFU-Add-3+4.png,f
+sqldeveloper/extension/images/ME-CFU-Check-1.png,f
+sqldeveloper/extension/images/ME-CFU-Local-1.png,f
+sqldeveloper/extension/images/ME-CFU-Local-2.png,f
+sqldeveloper/extension/images/ME-CFU-Restart.png,f
+sqldeveloper/extension/images/ME-MFU-Features.png,f
+sqldeveloper/extension/images/ME-MFU-Installed-Updates.png,f
+sqldeveloper/extension/images/cfu-install-local-1.png,f
+sqldeveloper/extension/images/get-examples.png,f
+sqldeveloper/extension/java,d
+sqldeveloper/extension/java/ConnectionHelper,d
+sqldeveloper/extension/java/ConnectionHelper/README.md,f
+sqldeveloper/extension/java/ConnectionHelper/build.properties,f
+sqldeveloper/extension/java/ConnectionHelper/build.xml,f
+sqldeveloper/extension/java/ConnectionHelper/etc,d
+sqldeveloper/extension/java/ConnectionHelper/etc/extension.xml,f
+sqldeveloper/extension/java/ConnectionHelper/images,d
+sqldeveloper/extension/java/ConnectionHelper/images/ConnectionHelperPreferencePanel.png,f
+sqldeveloper/extension/java/ConnectionHelper/resfiles.properties,f
+sqldeveloper/extension/java/ConnectionHelper/src,d
+sqldeveloper/extension/java/ConnectionHelper/src/oracle,d
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db,d
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example,d
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper,d
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension,d
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension/connectionHelper,d
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension/connectionHelper/ConnectionHelper.java,f
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension/connectionHelper/ConnectionHelperAddin.java,f
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension/connectionHelper/ConnectionHelperPreferenceModel.java,f
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension/connectionHelper/ConnectionHelperPreferencePanel.java,f
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension/connectionHelper/ConnectionHelperResources.properties,f
+sqldeveloper/extension/java/ConnectionHelper/src/oracle/db/example/sqldeveloper/extension/connectionHelper/ConnectionHelperServer.java,f
+sqldeveloper/extension/java/ConnectionHelperClient,d
+sqldeveloper/extension/java/ConnectionHelperClient/README.md,f
+sqldeveloper/extension/java/ConnectionHelperClient/build.properties,f
+sqldeveloper/extension/java/ConnectionHelperClient/build.xml,f
+sqldeveloper/extension/java/ConnectionHelperClient/src,d
+sqldeveloper/extension/java/ConnectionHelperClient/src/ConnectionHelperClient.java,f
+sqldeveloper/extension/java/ContextMenuAction,d
+sqldeveloper/extension/java/ContextMenuAction/.gitignore,f
+sqldeveloper/extension/java/ContextMenuAction/README.md,f
+sqldeveloper/extension/java/ContextMenuAction/build.properties,f
+sqldeveloper/extension/java/ContextMenuAction/build.xml,f
+sqldeveloper/extension/java/ContextMenuAction/etc,d
+sqldeveloper/extension/java/ContextMenuAction/etc/extension.xml,f
+sqldeveloper/extension/java/ContextMenuAction/resfiles.properties,f
+sqldeveloper/extension/java/ContextMenuAction/src,d
+sqldeveloper/extension/java/ContextMenuAction/src/oracle,d
+sqldeveloper/extension/java/ContextMenuAction/src/oracle/db,d
+sqldeveloper/extension/java/ContextMenuAction/src/oracle/db/example,d
+sqldeveloper/extension/java/ContextMenuAction/src/oracle/db/example/sqldeveloper,d
+sqldeveloper/extension/java/ContextMenuAction/src/oracle/db/example/sqldeveloper/extension,d
+sqldeveloper/extension/java/ContextMenuAction/src/oracle/db/example/sqldeveloper/extension/contextMenuAction,d
+sqldeveloper/extension/java/ContextMenuAction/src/oracle/db/example/sqldeveloper/extension/contextMenuAction/ActionController.java,f
+sqldeveloper/extension/java/ContextMenuAction/src/oracle/db/example/sqldeveloper/extension/contextMenuAction/ExtensionResources.properties,f
+sqldeveloper/extension/java/DependencyExample,d
+sqldeveloper/extension/java/DependencyExample/.gitignore,f
+sqldeveloper/extension/java/DependencyExample/DependencyExample.userlibraries,f
+sqldeveloper/extension/java/DependencyExample/README.md,f
+sqldeveloper/extension/java/DependencyExample/build.properties,f
+sqldeveloper/extension/java/DependencyExample/build.xml,f
+sqldeveloper/extension/java/DependencyExample/etc,d
+sqldeveloper/extension/java/DependencyExample/etc/extension.xml,f
+sqldeveloper/extension/java/DependencyExample/images,d
+sqldeveloper/extension/java/DependencyExample/images/DependencyExampleAbout.png,f
+sqldeveloper/extension/java/DependencyExample/images/DependencyExampleContextMenu.png,f
+sqldeveloper/extension/java/DependencyExample/images/DependencyExampleViewer.png,f
+sqldeveloper/extension/java/DependencyExample/images/DependencyExampleViewerSavePng.png,f
+sqldeveloper/extension/java/DependencyExample/images/DependencyExampleViewerSaveSvg.svg,f
+sqldeveloper/extension/java/DependencyExample/images/DependencyExampleZoomedIn.png,f
+sqldeveloper/extension/java/DependencyExample/images/DependencyExampleZoomedOut.png,f
+sqldeveloper/extension/java/DependencyExample/resfiles.properties,f
+sqldeveloper/extension/java/DependencyExample/src,d
+sqldeveloper/extension/java/DependencyExample/src/oracle,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/DependencyExampleAddin.java,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/DependencyExampleController.java,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/DependencyExampleResources.properties,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/DependencyExampleUtils.java,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/action,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/action/DependencyExampleAction.xml,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/control,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/control/DependencyExampleFxControl.css,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/control/DependencyExampleFxControl.fxml,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/control/DependencyExampleFxControl.java,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/control/FxDiagram.java,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/model,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/model/DependencyExampleModel.java,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/navigator,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/navigator/DependencyExampleNavigator.xml,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/viewer,d
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/viewer/DependencyExampleGraphViewer.java,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/viewer/DependencyExampleGraphViewer.xml,f
+sqldeveloper/extension/java/DependencyExample/src/oracle/db/example/sqldeveloper/extension/dependency/viewer/DependencyExampleViewer.xml,f
+sqldeveloper/extension/java/DumpObjectTypesAction,d
+sqldeveloper/extension/java/DumpObjectTypesAction/.gitignore,f
+sqldeveloper/extension/java/DumpObjectTypesAction/README.md,f
+sqldeveloper/extension/java/DumpObjectTypesAction/build.properties,f
+sqldeveloper/extension/java/DumpObjectTypesAction/build.xml,f
+sqldeveloper/extension/java/DumpObjectTypesAction/etc,d
+sqldeveloper/extension/java/DumpObjectTypesAction/etc/extension.xml,f
+sqldeveloper/extension/java/DumpObjectTypesAction/resfiles.properties,f
+sqldeveloper/extension/java/DumpObjectTypesAction/src,d
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle,d
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle/db,d
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle/db/example,d
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle/db/example/sqldeveloper,d
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle/db/example/sqldeveloper/extension,d
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle/db/example/sqldeveloper/extension/dumpObjectTypes,d
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle/db/example/sqldeveloper/extension/dumpObjectTypes/DumpObjectTypesController.java,f
+sqldeveloper/extension/java/DumpObjectTypesAction/src/oracle/db/example/sqldeveloper/extension/dumpObjectTypes/DumpObjectTypesResources.properties,f
+sqldeveloper/extension/java/InsertTemplateAction,d
+sqldeveloper/extension/java/InsertTemplateAction/README.md,f
+sqldeveloper/extension/java/InsertTemplateAction/build.properties,f
+sqldeveloper/extension/java/InsertTemplateAction/build.xml,f
+sqldeveloper/extension/java/InsertTemplateAction/etc,d
+sqldeveloper/extension/java/InsertTemplateAction/etc/extension.xml,f
+sqldeveloper/extension/java/InsertTemplateAction/resfiles.properties,f
+sqldeveloper/extension/java/InsertTemplateAction/src,d
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle,d
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle/db,d
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle/db/example,d
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle/db/example/sqldeveloper,d
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle/db/example/sqldeveloper/extension,d
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle/db/example/sqldeveloper/extension/insertTemplateAction,d
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle/db/example/sqldeveloper/extension/insertTemplateAction/ActionController.java,f
+sqldeveloper/extension/java/InsertTemplateAction/src/oracle/db/example/sqldeveloper/extension/insertTemplateAction/ExtensionResources.properties,f
+sqldeveloper/extension/java/README.md,f
+sqldeveloper/extension/java/SQLDeveloper.userlibraries,f
+sqldeveloper/extension/java/SQLDeveloper4.2.userlibraries,f
+sqldeveloper/extension/java/WorksheetAction,d
+sqldeveloper/extension/java/WorksheetAction/README.md,f
+sqldeveloper/extension/java/WorksheetAction/build.properties,f
+sqldeveloper/extension/java/WorksheetAction/build.xml,f
+sqldeveloper/extension/java/WorksheetAction/etc,d
+sqldeveloper/extension/java/WorksheetAction/etc/extension.xml,f
+sqldeveloper/extension/java/WorksheetAction/images,d
+sqldeveloper/extension/java/WorksheetAction/images/WorksheetActionEnable.png,f
+sqldeveloper/extension/java/WorksheetAction/images/WorksheetActionWorking.png,f
+sqldeveloper/extension/java/WorksheetAction/resfiles.properties,f
+sqldeveloper/extension/java/WorksheetAction/src,d
+sqldeveloper/extension/java/WorksheetAction/src/oracle,d
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db,d
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example,d
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper,d
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper/extension,d
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper/extension/worksheetAction,d
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper/extension/worksheetAction/DummyActionController.java,f
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper/extension/worksheetAction/ExampleActionProvider.java,f
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper/extension/worksheetAction/ExampleActionTask.java,f
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper/extension/worksheetAction/ExampleResultPanel.java,f
+sqldeveloper/extension/java/WorksheetAction/src/oracle/db/example/sqldeveloper/extension/worksheetAction/ExtensionResources.properties,f
+sqldeveloper/extension/java/images,d
+sqldeveloper/extension/java/images/DependencyExampleAbout.png,f
+sqldeveloper/extension/java/images/DependencyExampleContextMenu.png,f
+sqldeveloper/extension/java/images/DependencyExampleViewer.png,f
+sqldeveloper/extension/java/images/DependencyExampleZoomedIn.png,f
+sqldeveloper/extension/java/images/DependencyExampleZoomedOut.png,f
+sqldeveloper/extension/setenv.bat,f
+sqldeveloper/extension/setenv.sh,f
+sqldeveloper/extension/setup.md,f
+sqldeveloper/extension/xml,d
+sqldeveloper/extension/xml/README.md,f
+sqldeveloper/extension/xml/favorites,d
+sqldeveloper/extension/xml/favorites/README.md,f
+sqldeveloper/extension/xml/favorites/build.properties,f
+sqldeveloper/extension/xml/favorites/build.xml,f
+sqldeveloper/extension/xml/favorites/built,d
+sqldeveloper/extension/xml/favorites/built/gen-src,d
+sqldeveloper/extension/xml/favorites/built/gen-src/oracle,d
+sqldeveloper/extension/xml/favorites/built/gen-src/oracle/db,d
+sqldeveloper/extension/xml/favorites/built/gen-src/oracle/db/examples,d
+sqldeveloper/extension/xml/favorites/built/gen-src/oracle/db/examples/sqldeveloper,d
+sqldeveloper/extension/xml/favorites/built/gen-src/oracle/db/examples/sqldeveloper/extension,d
+sqldeveloper/extension/xml/favorites/built/gen-src/oracle/db/examples/sqldeveloper/extension/favorites,d
+sqldeveloper/extension/xml/favorites/built/gen-src/oracle/db/examples/sqldeveloper/extension/favorites/FavoritesResources.java,f
+sqldeveloper/extension/xml/favorites/etc,d
+sqldeveloper/extension/xml/favorites/etc/extension.xml,f
+sqldeveloper/extension/xml/favorites/images,d
+sqldeveloper/extension/xml/favorites/images/AddFavoritesFolder.png,f
+sqldeveloper/extension/xml/favorites/images/AddToFavorites.png,f
+sqldeveloper/extension/xml/favorites/images/AddToFavoritesSucceeded.png,f
+sqldeveloper/extension/xml/favorites/images/AfterAddFavoritesFolder.png,f
+sqldeveloper/extension/xml/favorites/images/AfterAddToFavorites.png,f
+sqldeveloper/extension/xml/favorites/images/AfterAddToFavorites2.png,f
+sqldeveloper/extension/xml/favorites/images/CreateFavoritesTable.png,f
+sqldeveloper/extension/xml/favorites/images/FavoritesTableCreated.png,f
+sqldeveloper/extension/xml/favorites/resfiles.properties,f
+sqldeveloper/extension/xml/favorites/src,d
+sqldeveloper/extension/xml/favorites/src/oracle,d
+sqldeveloper/extension/xml/favorites/src/oracle/db,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/FavoritesResources.properties,f
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/action,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/action/xml,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/action/xml/favorites_actions.xml,f
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/navigator,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/navigator/xml,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/navigator/xml/favorites_nav.xml,f
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/viewer,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/viewer/xml,d
+sqldeveloper/extension/xml/favorites/src/oracle/db/examples/sqldeveloper/extension/favorites/viewer/xml/favorites_viewers.xml,f
+sqldeveloper/extension/xml/individual,d
+sqldeveloper/extension/xml/individual/.README.md.html,f
+sqldeveloper/extension/xml/individual/DependencyViewerExample.xml,f
+sqldeveloper/extension/xml/individual/MultiSelectObjectActionExample.xml,f
+sqldeveloper/extension/xml/individual/NestedDisplaysExample.xml,f
+sqldeveloper/extension/xml/individual/README.md,f
+sqldeveloper/extension/xml/individual/SimpleObjectActionExample.xml,f
+sqldeveloper/extension/xml/individual/fourLevel_act.xml,f
+sqldeveloper/extension/xml/individual/fourLevel_nav.xml,f
+sqldeveloper/extension/xml/individual/fourLevel_view.xml,f
+sqldeveloper/extension/xml/individual/images,d
+sqldeveloper/extension/xml/individual/images/Independent.png,f
+sqldeveloper/extension/xml/individual/images/Master-Detail.png,f
+sqldeveloper/extension/xml/individual/images/MultiSelectObjectExample.png,f
+sqldeveloper/extension/xml/individual/images/MultiSelectObjectExampleAuto.png,f
+sqldeveloper/extension/xml/individual/images/Sibling-Tabbed.png,f
+sqldeveloper/extension/xml/individual/images/SimpleObjectActionExample.png,f
+sqldeveloper/extension/xml/individual/images/SimpleObjectActionExampleDialog.png,f
+sqldeveloper/extension/xml/individual/images/UserDefinedExtensions.png,f
+sqldeveloper/extension/xml/individual/images/fourLevel.png,f
+sqldeveloper/extension/xml/packaged,d
+sqldeveloper/extension/xml/packaged/.gitignore,f
+sqldeveloper/extension/xml/packaged/README.md,f
+sqldeveloper/extension/xml/packaged/build.properties,f
+sqldeveloper/extension/xml/packaged/build.xml,f
+sqldeveloper/extension/xml/packaged/etc,d
+sqldeveloper/extension/xml/packaged/etc/extension.xml,f
+sqldeveloper/extension/xml/packaged/images,d
+sqldeveloper/extension/xml/packaged/images/PackagedAbout.png,f
+sqldeveloper/extension/xml/packaged/images/PackagedCategory.png,f
+sqldeveloper/extension/xml/packaged/images/PackagedTaDa.png,f
+sqldeveloper/extension/xml/packaged/resfiles.properties,f
+sqldeveloper/extension/xml/packaged/src,d
+sqldeveloper/extension/xml/packaged/src/oracle,d
+sqldeveloper/extension/xml/packaged/src/oracle/db,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/ExampleResources.properties,f
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/action,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/action/xml,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/action/xml/fourLevel_act.xml,f
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/icons,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/icons/Number-1-icon.png,f
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/icons/Number-2-icon.png,f
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/icons/Number-3-icon.png,f
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/icons/Numbers-icon.png,f
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/navigator,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/navigator/xml,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/navigator/xml/fourLevel_nav.xml,f
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/viewer,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/viewer/xml,d
+sqldeveloper/extension/xml/packaged/src/oracle/db/examples/sqldeveloper/viewer/xml/fourLevel_view.xml,f
+sqldeveloper/extension/xml/schema,d
+sqldeveloper/extension/xml/schema/dialogs.xsd,f
+sqldeveloper/extension/xml/schema/displays.xsd,f
+sqldeveloper/extension/xml/schema/navigator.xsd,f
+sqldeveloper/extension/xml/schema/query.xsd,f

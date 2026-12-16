@@ -1,0 +1,527 @@
+.gitattributes,f
+.gitignore,f
+BTD Mod Helper Core,d
+BTD Mod Helper Core/Api,d
+BTD Mod Helper Core/Api/Bloons,d
+BTD Mod Helper Core/Api/Bloons/ModBloon.cs,f
+BTD Mod Helper Core/Api/Bloons/ModRoundSet.cs,f
+BTD Mod Helper Core/Api/Bloons/ModVanillaBloon.cs,f
+BTD Mod Helper Core/Api/Display,d
+BTD Mod Helper Core/Api/Display/ICustomDisplay.cs,f
+BTD Mod Helper Core/Api/Display/ModBloonDisplay.cs,f
+BTD Mod Helper Core/Api/Display/ModCustomDisplay.cs,f
+BTD Mod Helper Core/Api/Display/ModDisplay.cs,f
+BTD Mod Helper Core/Api/Display/ModTowerCustomDisplay.cs,f
+BTD Mod Helper Core/Api/Display/ModTowerDisplay.cs,f
+BTD Mod Helper Core/Api/Enums,d
+BTD Mod Helper Core/Api/Enums/BloonTag.cs,f
+BTD Mod Helper Core/Api/Enums/BloonType.cs,f
+BTD Mod Helper Core/Api/Enums/GameModeType.cs,f
+BTD Mod Helper Core/Api/Enums/RoundSetType.cs,f
+BTD Mod Helper Core/Api/Enums/ScheduleType.cs,f
+BTD Mod Helper Core/Api/Enums/UpgradeType.cs,f
+BTD Mod Helper Core/Api/Enums/VanillaSprites.cs,f
+BTD Mod Helper Core/Api/Guard.cs,f
+BTD Mod Helper Core/Api/Helpers,d
+BTD Mod Helper Core/Api/Helpers/ActionHelper.cs,f
+BTD Mod Helper Core/Api/Helpers/CostHelper.cs,f
+BTD Mod Helper Core/Api/Helpers/GameModelExporter.cs,f
+BTD Mod Helper Core/Api/Helpers/MatchScale.cs,f
+BTD Mod Helper Core/Api/Helpers/ScaleOverrideZero.cs,f
+BTD Mod Helper Core/Api/Helpers/VanillaSpriteGenerator.cs,f
+BTD Mod Helper Core/Api/Helpers/VanillaTypeGenerator.cs,f
+BTD Mod Helper Core/Api/IModContent.cs,f
+BTD Mod Helper Core/Api/InGameMessage.cs,f
+BTD Mod Helper Core/Api/JsonSerializer.cs,f
+BTD Mod Helper Core/Api/ModByteLoader.cs,f
+BTD Mod Helper Core/Api/ModContent.cs,f
+BTD Mod Helper Core/Api/ModContentInstances.cs,f
+BTD Mod Helper Core/Api/ModLoadTask.cs,f
+BTD Mod Helper Core/Api/ModMap.cs,f
+BTD Mod Helper Core/Api/ModOptions,d
+BTD Mod Helper Core/Api/ModOptions/ButtonOption.cs,f
+BTD Mod Helper Core/Api/ModOptions/CheckboxOption.cs,f
+BTD Mod Helper Core/Api/ModOptions/InputOption.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModOption.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModOptionsMenu.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModSetting.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModSettingBool.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModSettingDouble.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModSettingEnum.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModSettingInt.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModSettingString.cs,f
+BTD Mod Helper Core/Api/ModOptions/ModSettingsHandler.cs,f
+BTD Mod Helper Core/Api/ModOptions/ShowModOptions_Button.cs,f
+BTD Mod Helper Core/Api/ModOptions/SliderOption.cs,f
+BTD Mod Helper Core/Api/NamedModContent.cs,f
+BTD Mod Helper Core/Api/ResourceHandler.cs,f
+BTD Mod Helper Core/Api/Scenarios,d
+BTD Mod Helper Core/Api/Scenarios/ModGameMode.cs,f
+BTD Mod Helper Core/Api/TaskScheduler.cs,f
+BTD Mod Helper Core/Api/Towers,d
+BTD Mod Helper Core/Api/Towers/ModHero.cs,f
+BTD Mod Helper Core/Api/Towers/ModHeroLevel.cs,f
+BTD Mod Helper Core/Api/Towers/ModParagonUpgrade.cs,f
+BTD Mod Helper Core/Api/Towers/ModTower.cs,f
+BTD Mod Helper Core/Api/Towers/ModTowerHelper.cs,f
+BTD Mod Helper Core/Api/Towers/ModTowerSet.cs,f
+BTD Mod Helper Core/Api/Towers/ModUpgrade.cs,f
+BTD Mod Helper Core/Api/Towers/ModVanillaContent.cs,f
+BTD Mod Helper Core/Api/Towers/ModVanillaParagon.cs,f
+BTD Mod Helper Core/Api/Towers/ModVanillaTower.cs,f
+BTD Mod Helper Core/Api/Towers/ModVanillaUpgrade.cs,f
+BTD Mod Helper Core/Api/Updater,d
+BTD Mod Helper Core/Api/Updater/GithubReleaseInfo.cs,f
+BTD Mod Helper Core/Api/Updater/UpdateHandler.cs,f
+BTD Mod Helper Core/Api/Updater/UpdateInfo.cs,f
+BTD Mod Helper Core/Api/Updater/UpdaterHttp.cs,f
+BTD Mod Helper Core/BTD Mod Helper Core.projitems,f
+BTD Mod Helper Core/BTD Mod Helper Core.shproj,f
+BTD Mod Helper Core/BloonsMod.cs,f
+BTD Mod Helper Core/Extensions,d
+BTD Mod Helper Core/Extensions/BehaviorExtensions,d
+BTD Mod Helper Core/Extensions/BehaviorExtensions/AttackModelBehaviorExt.cs,f
+BTD Mod Helper Core/Extensions/BehaviorExtensions/BloonModelBehaviorExt.cs,f
+BTD Mod Helper Core/Extensions/BehaviorExtensions/EntityBehaviorExt.cs,f
+BTD Mod Helper Core/Extensions/BehaviorExtensions/ModelBehaviorExt.cs,f
+BTD Mod Helper Core/Extensions/BehaviorExtensions/ProjectileModelBehaviorExt.cs,f
+BTD Mod Helper Core/Extensions/BehaviorExtensions/TowerModelBehaviorExt.cs,f
+BTD Mod Helper Core/Extensions/BehaviorExtensions/WeaponModelBehaviorExt.cs,f
+BTD Mod Helper Core/Extensions/BloonsModExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions,d
+BTD Mod Helper Core/Extensions/CollectionExtensions/ArrayExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions/IEnumerableExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions/Il2CppGenericIEnumerableExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions/Il2CppGenericsExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions/Il2CppIEnumeratorExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions/Il2CppReferenceArrayExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions/ListExt.cs,f
+BTD Mod Helper Core/Extensions/CollectionExtensions/LockedListExt.cs,f
+BTD Mod Helper Core/Extensions/Function.cs,f
+BTD Mod Helper Core/Extensions/GameExt.cs,f
+BTD Mod Helper Core/Extensions/HarmonyExt.cs,f
+BTD Mod Helper Core/Extensions/Il2CppSystemExtensions,d
+BTD Mod Helper Core/Extensions/Il2CppSystemExtensions/Il2CppSystemDelegateExxt.cs,f
+BTD Mod Helper Core/Extensions/Il2CppSystemExtensions/Il2CppSystemDictionaryExt.cs,f
+BTD Mod Helper Core/Extensions/Il2CppSystemExtensions/Il2CppSystemObjectExt.cs,f
+BTD Mod Helper Core/Extensions/InGameExt.cs,f
+BTD Mod Helper Core/Extensions/LINQExtensions,d
+BTD Mod Helper Core/Extensions/LINQExtensions/ArrayExt.cs,f
+BTD Mod Helper Core/Extensions/LINQExtensions/Il2CppGenericIEnumerable.cs,f
+BTD Mod Helper Core/Extensions/LINQExtensions/Il2CppGenerics.cs,f
+BTD Mod Helper Core/Extensions/LINQExtensions/Il2CppIEnumerator.cs,f
+BTD Mod Helper Core/Extensions/LINQExtensions/Il2CppReferenceArray.cs,f
+BTD Mod Helper Core/Extensions/LINQExtensions/LockedList.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions,d
+BTD Mod Helper Core/Extensions/ModelExtensions/AbilityModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/AttackModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/BloonModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/GameModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/ModModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/ModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/ProjectileModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/RoundModelExt.cs,f
+BTD Mod Helper Core/Extensions/ModelExtensions/TowerModelExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions,d
+BTD Mod Helper Core/Extensions/SimulationExtensions/BloonExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions/BloonToSimulationExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions/EntityExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions/MapExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions/ProjectileExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions/SpawnerExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions/TowerExt.cs,f
+BTD Mod Helper Core/Extensions/SimulationExtensions/TowerToSimulationExt.cs,f
+BTD Mod Helper Core/Extensions/SystemExtensions,d
+BTD Mod Helper Core/Extensions/SystemExtensions/ActionExt.cs,f
+BTD Mod Helper Core/Extensions/SystemExtensions/DictionaryExt.cs,f
+BTD Mod Helper Core/Extensions/SystemExtensions/DirectoryInfoExt.cs,f
+BTD Mod Helper Core/Extensions/SystemExtensions/FileInfoExt.cs,f
+BTD Mod Helper Core/Extensions/SystemExtensions/TypeExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions,d
+BTD Mod Helper Core/Extensions/UnityExtensions/ButtonExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/ComponentExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/Events,d
+BTD Mod Helper Core/Extensions/UnityExtensions/Events/ButtonClickedEventExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/Events/InputFieldOnValueChanged.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/Events/InputFieldSubmitEvent.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/Events/SliderEventExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/Events/ToggleEventExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/GameObjectExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/ImageExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/InputFieldExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/RendererExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/SpriteExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/SpriteReferenceExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/Texture2DExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/ToggleExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/UnityDisplayNodeExt.cs,f
+BTD Mod Helper Core/Extensions/UnityExtensions/Vector3Ext.cs,f
+BTD Mod Helper Core/ModHelper.cs,f
+BTD Mod Helper Core/SessionData.cs,f
+BTD Mod Helper.sln,f
+BloonsAT Mod Helper,d
+BloonsAT Mod Helper/Api,d
+BloonsAT Mod Helper/Api/Builders,d
+BloonsAT Mod Helper/Api/Builders/BloonModelBuilder.cs,f
+BloonsAT Mod Helper/Api/InGameMessage.cs,f
+BloonsAT Mod Helper/Api/SessionData.cs,f
+BloonsAT Mod Helper/BloonsAT Mod Helper.csproj,f
+BloonsAT Mod Helper/BloonsATMod.cs,f
+BloonsAT Mod Helper/Extensions,d
+BloonsAT Mod Helper/Extensions/AdventureTimePlayerExt.cs,f
+BloonsAT Mod Helper/Extensions/BehaviorExtensions,d
+BloonsAT Mod Helper/Extensions/BehaviorExtensions/AbilityModelBehaviorExt.cs,f
+BloonsAT Mod Helper/Extensions/BehaviorExtensions/AddBehaviorToBloonModelExt.cs,f
+BloonsAT Mod Helper/Extensions/CollectionExt.cs,f
+BloonsAT Mod Helper/Extensions/GameExt.cs,f
+BloonsAT Mod Helper/Extensions/InGameExt.cs,f
+BloonsAT Mod Helper/Extensions/ModelExtensions,d
+BloonsAT Mod Helper/Extensions/ModelExtensions/BloonModelExt.cs,f
+BloonsAT Mod Helper/Extensions/ModelExtensions/GameModelExt.cs,f
+BloonsAT Mod Helper/Extensions/ModelExtensions/ModelExt.cs,f
+BloonsAT Mod Helper/Extensions/ModelExtensions/TowerModelExt.cs,f
+BloonsAT Mod Helper/Extensions/SimulationExtensions,d
+BloonsAT Mod Helper/Extensions/SimulationExtensions/BloonToSimulationExt.cs,f
+BloonsAT Mod Helper/Extensions/SimulationExtensions/EntityExt.cs,f
+BloonsAT Mod Helper/Extensions/SimulationExtensions/ProjectileExt.cs,f
+BloonsAT Mod Helper/Extensions/SimulationExtensions/UnityToSimulationExt.cs,f
+BloonsAT Mod Helper/Extensions/UnityExtensions,d
+BloonsAT Mod Helper/Extensions/UnityExtensions/InputFieldExt.cs,f
+BloonsAT Mod Helper/MelonMain.cs,f
+BloonsAT Mod Helper/Patches,d
+BloonsAT Mod Helper/Patches/Bloon,d
+BloonsAT Mod Helper/Patches/Bloon/BloonToSimulation_Ctor.cs,f
+BloonsAT Mod Helper/Patches/Bloon/Bloon_Damage.cs,f
+BloonsAT Mod Helper/Patches/Bloon/Bloon_Initialise.cs,f
+BloonsAT Mod Helper/Patches/Bloon/Bloon_Leaked.cs,f
+BloonsAT Mod Helper/Patches/Bloon/Bloon_OnDestroy_Patch.cs,f
+BloonsAT Mod Helper/Patches/FrontendWorld_Start.cs,f
+BloonsAT Mod Helper/Patches/InGame,d
+BloonsAT Mod Helper/Patches/InGame/InGame_OnPlayerDeath.cs,f
+BloonsAT Mod Helper/Patches/InGame/InGame_Restart.cs,f
+BloonsAT Mod Helper/Patches/InGame/InGame_RoundEnd.cs,f
+BloonsAT Mod Helper/Patches/InGame/InGame_RoundStart.cs,f
+BloonsAT Mod Helper/Patches/InGame/InGame_ShowLevelCompleteScreen.cs,f
+BloonsAT Mod Helper/Patches/InGame/TimeManager_SetFastForward.cs,f
+BloonsAT Mod Helper/Patches/InGame/TitleScreen_Start.cs,f
+BloonsAT Mod Helper/Patches/Projectiles,d
+BloonsAT Mod Helper/Patches/Projectiles/Projectile_Initialise.cs,f
+BloonsAT Mod Helper/Patches/Projectiles/Projectile_UpdatedModel.cs,f
+BloonsAT Mod Helper/Patches/Sim,d
+BloonsAT Mod Helper/Patches/Sim/Simulation_DecreaseCash.cs,f
+BloonsAT Mod Helper/Patches/Sim/Simulation_IncreaseCash.cs,f
+BloonsAT Mod Helper/Patches/Towers,d
+BloonsAT Mod Helper/Patches/Towers/TowerHelper_CreateTowerInGame.cs,f
+BloonsAT Mod Helper/Patches/Towers/TowerManager_UpgradeTower.cs,f
+BloonsAT Mod Helper/Patches/Towers/Tower_Destroy.cs,f
+BloonsAT Mod Helper/Patches/Towers/Tower_Highlight.cs,f
+BloonsAT Mod Helper/Patches/Towers/Tower_Initialise.cs,f
+BloonsAT Mod Helper/Patches/Towers/Tower_OnSold.cs,f
+BloonsAT Mod Helper/Patches/Towers/Tower_ResetHighlight.cs,f
+BloonsAT Mod Helper/Patches/Towers/Tower_UpdatedModel.cs,f
+BloonsAT Mod Helper/Patches/Weapons,d
+BloonsAT Mod Helper/Patches/Weapons/Weapon_Initialise.cs,f
+BloonsAT Mod Helper/Patches/Weapons/Weapon_UpdatedModel.cs,f
+BloonsAT Mod Helper/Properties,d
+BloonsAT Mod Helper/Properties/AssemblyInfo.cs,f
+BloonsAT Mod Helper/Properties/Resources.Designer.cs,f
+BloonsAT Mod Helper/Properties/Resources.resx,f
+BloonsAT Mod Helper/Resources,d
+BloonsAT Mod Helper/Resources/ingame_popup.bundle,f
+BloonsAT Mod Helper/Resources/modoptions.bundle,f
+BloonsTD6 Mod Helper,d
+BloonsTD6 Mod Helper/Api,d
+BloonsTD6 Mod Helper/Api/BackupCreator.cs,f
+BloonsTD6 Mod Helper/Api/ProfileManagement.cs,f
+BloonsTD6 Mod Helper/AutoSave.cs,f
+BloonsTD6 Mod Helper/BTD6 UI,d
+BloonsTD6 Mod Helper/BTD6 UI/MainMenuUI.cs,f
+BloonsTD6 Mod Helper/BTD6 UI/MapSelectUI.cs,f
+BloonsTD6 Mod Helper/BTD6 UI/ModdedModeMenu.cs,f
+BloonsTD6 Mod Helper/BTD6 UI/ModdedMonkeySelectMenu.cs,f
+BloonsTD6 Mod Helper/BTD6 UI/TitleScreenUI.cs,f
+BloonsTD6 Mod Helper/BloonsTD6 Mod Helper.csproj,f
+BloonsTD6 Mod Helper/BloonsTD6 Mod Helper.csproj.DotSettings,f
+BloonsTD6 Mod Helper/BloonsTD6Mod.cs,f
+BloonsTD6 Mod Helper/ByteWaitTask.cs,f
+BloonsTD6 Mod Helper/Extensions,d
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions,d
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/AbilityModelBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/AddBehaviorToBloonModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/AttackBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/BloonBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/EmissionModelBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/PetModelBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/PowerModelBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/ProjectileBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/TowerBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/BehaviorExtensions/WeaponBehaviorExt.cs,f
+BloonsTD6 Mod Helper/Extensions/CollectionExtensions,d
+BloonsTD6 Mod Helper/Extensions/CollectionExtensions/ArrayExt.cs,f
+BloonsTD6 Mod Helper/Extensions/CollectionExtensions/Il2CppGenericsExt.cs,f
+BloonsTD6 Mod Helper/Extensions/CollectionExtensions/Il2CppReferenceArrayExt.cs,f
+BloonsTD6 Mod Helper/Extensions/CollectionExtensions/ListExt.cs,f
+BloonsTD6 Mod Helper/Extensions/CollectionExtensions/LockedListExt.cs,f
+BloonsTD6 Mod Helper/Extensions/CollectionExtensions/SizedListExt.cs,f
+BloonsTD6 Mod Helper/Extensions/GameExt.cs,f
+BloonsTD6 Mod Helper/Extensions/InGameExt.cs,f
+BloonsTD6 Mod Helper/Extensions/LINQExtensions,d
+BloonsTD6 Mod Helper/Extensions/LINQExtensions/SizedListExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions,d
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/DisplayModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/GameModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/KnowledgeModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/KnowledgeSetModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/ProfileModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/ProjectileModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/TowerDetailsModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/TowerModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/ModelExtensions/UpgradeModelExt.cs,f
+BloonsTD6 Mod Helper/Extensions/NkAssetExtensions,d
+BloonsTD6 Mod Helper/Extensions/NkAssetExtensions/NK_TextMeshProUGUIExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions,d
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/BloonExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/BloonToSimulationExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/EntityExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/MapExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/ProjectileExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/SelectableObjectExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/TowerExt.cs,f
+BloonsTD6 Mod Helper/Extensions/SimulationExtensions/UnityToSimulationExty.cs,f
+BloonsTD6 Mod Helper/Extensions/StandardTowerPurchaseButtonExt.cs,f
+BloonsTD6 Mod Helper/Extensions/UnityExtensions,d
+BloonsTD6 Mod Helper/Extensions/UnityExtensions/ImageExt.cs,f
+BloonsTD6 Mod Helper/Extensions/UnityExtensions/PopupScreenExt.cs,f
+BloonsTD6 Mod Helper/Extensions/UnityExtensions/RendererExt.cs,f
+BloonsTD6 Mod Helper/Extensions/UnityExtensions/UnityDisplayNodeExt.cs,f
+BloonsTD6 Mod Helper/MelonMain.cs,f
+BloonsTD6 Mod Helper/ModContentTask.cs,f
+BloonsTD6 Mod Helper/Patches,d
+BloonsTD6 Mod Helper/Patches/Bloons,d
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_Damage - Copy.cs,f
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_Damage.cs,f
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_Damage2.cs,f
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_Degrade.cs,f
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_Initialize.cs,f
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_Leaked.cs,f
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_OnDestroy.cs,f
+BloonsTD6 Mod Helper/Patches/Bloons/Bloon_UpdatedModel.cs,f
+BloonsTD6 Mod Helper/Patches/GameModel_CreateModded.cs,f
+BloonsTD6 Mod Helper/Patches/InGame_GetRoundHint.cs,f
+BloonsTD6 Mod Helper/Patches/InGame_OnVictory.cs,f
+BloonsTD6 Mod Helper/Patches/InGame_Quit.cs,f
+BloonsTD6 Mod Helper/Patches/InGame_Restart.cs,f
+BloonsTD6 Mod Helper/Patches/InGame_StartMatch.cs,f
+BloonsTD6 Mod Helper/Patches/InputManager_PrimeTower.cs,f
+BloonsTD6 Mod Helper/Patches/Main_GetInitialLoadTasks.cs,f
+BloonsTD6 Mod Helper/Patches/MapLoader_Load.cs,f
+BloonsTD6 Mod Helper/Patches/Model_IsEqual.cs,f
+BloonsTD6 Mod Helper/Patches/Player,d
+BloonsTD6 Mod Helper/Patches/Player/Btd6Player_Save.cs,f
+BloonsTD6 Mod Helper/Patches/Player/Btd6Player_SaveNow.cs,f
+BloonsTD6 Mod Helper/Patches/Player/NKMultiConnection_Receive.cs,f
+BloonsTD6 Mod Helper/Patches/Player/NKMultiGameInterface_Update.cs,f
+BloonsTD6 Mod Helper/Patches/Player/ProfileModel_Validate.cs,f
+BloonsTD6 Mod Helper/Patches/Projectiles,d
+BloonsTD6 Mod Helper/Patches/Projectiles/Projectile_Initialise.cs,f
+BloonsTD6 Mod Helper/Patches/Projectiles/Projectile_UpdatedModel.cs,f
+BloonsTD6 Mod Helper/Patches/Resources,d
+BloonsTD6 Mod Helper/Patches/Resources/Factory_CreateAsync.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/Factory_DestroyAllActive.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/Factory_FindAndSetupPrototypeAsync.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/Factory_Flush.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/FileSaveStrategy_Choose.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/LoadGameModelAsync_MoveNext.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/LocalizationManger_LoadTableAsync.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/ResourceLoader_LoadSpriteFromSpriteReferenceAsync.cs,f
+BloonsTD6 Mod Helper/Patches/Resources/Task_EnumerateAction.cs,f
+BloonsTD6 Mod Helper/Patches/Sim,d
+BloonsTD6 Mod Helper/Patches/Sim/Simulation_AddCash.cs,f
+BloonsTD6 Mod Helper/Patches/Sim/Simulation_RemoveCash.cs,f
+BloonsTD6 Mod Helper/Patches/Sim/Simulation_RoundEnd.cs,f
+BloonsTD6 Mod Helper/Patches/Sim/Simulation_RoundStart.cs,f
+BloonsTD6 Mod Helper/Patches/Sim/UnityToSimulation_Lose.cs,f
+BloonsTD6 Mod Helper/Patches/TimeManager_SetFastForward.cs,f
+BloonsTD6 Mod Helper/Patches/Towers,d
+BloonsTD6 Mod Helper/Patches/Towers/ParagonTower_GetDegreeMutator.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/ParagonTower_UpdateDegree.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/TowerManager_UpgradeTower.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_Destroy.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_GetSaveData.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_Highlight.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_Initialise.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_OnSold.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_SetSaveData.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_UnHighlight.cs,f
+BloonsTD6 Mod Helper/Patches/Towers/Tower_UpdatedModel.cs,f
+BloonsTD6 Mod Helper/Patches/UI,d
+BloonsTD6 Mod Helper/Patches/UI/CoopQuickMatchScreen_Open.cs,f
+BloonsTD6 Mod Helper/Patches/UI/HeroButton_Init.cs,f
+BloonsTD6 Mod Helper/Patches/UI/HeroInGameScreen_Open.cs,f
+BloonsTD6 Mod Helper/Patches/UI/HeroUpgradeDetails_SetDetails.cs,f
+BloonsTD6 Mod Helper/Patches/UI/MainMenuEventPanel_OpenRaceEventScreen.cs,f
+BloonsTD6 Mod Helper/Patches/UI/MainMenu_OnEnable.cs,f
+BloonsTD6 Mod Helper/Patches/UI/OdysseyEventScreen_Update.cs,f
+BloonsTD6 Mod Helper/Patches/UI/SelectedUpgrade_UpdateButtonState.cs,f
+BloonsTD6 Mod Helper/Patches/UI/SettingsScreen_Open.cs,f
+BloonsTD6 Mod Helper/Patches/UI/StandardTowerPurchaseButtonPatches.cs,f
+BloonsTD6 Mod Helper/Patches/UI/TSMThemeDefault_TowerInfoChanged.cs,f
+BloonsTD6 Mod Helper/Patches/UI/TitleScreen_Start.cs,f
+BloonsTD6 Mod Helper/Patches/UI/TowerSelectionMenu_IsUpgradePathClosed.cs,f
+BloonsTD6 Mod Helper/Patches/UI/TowerSelectionMenu_UpgradeTower.cs,f
+BloonsTD6 Mod Helper/Patches/UI/TowerSetBgSprites_GetSprite.cs,f
+BloonsTD6 Mod Helper/Patches/UI/UpgradeScreen_Open.cs,f
+BloonsTD6 Mod Helper/Patches/UI/UpgradeScreen_PopulatePath.cs,f
+BloonsTD6 Mod Helper/Patches/UI/UpgradeScreen_UpdateUi.cs,f
+BloonsTD6 Mod Helper/Patches/Weapons,d
+BloonsTD6 Mod Helper/Patches/Weapons/Ability_Cast.cs,f
+BloonsTD6 Mod Helper/Patches/Weapons/Attack_Initialise.cs,f
+BloonsTD6 Mod Helper/Patches/Weapons/Attack_UpdatedModel.cs,f
+BloonsTD6 Mod Helper/Patches/Weapons/Weapon_Fire.cs,f
+BloonsTD6 Mod Helper/Patches/Weapons/Weapon_Initialise.cs,f
+BloonsTD6 Mod Helper/Patches/Weapons/Weapon_UpdatedModel.cs,f
+BloonsTD6 Mod Helper/Properties,d
+BloonsTD6 Mod Helper/Properties/AssemblyInfo.cs,f
+BloonsTD6 Mod Helper/Properties/Resources.Designer.cs,f
+BloonsTD6 Mod Helper/Properties/Resources.resx,f
+BloonsTD6 Mod Helper/Resources,d
+BloonsTD6 Mod Helper/Resources/ingame_popup.bundle,f
+BloonsTD6 Mod Helper/Resources/modoptions - all set active false.bundle,f
+BloonsTD6 Mod Helper/Resources/modoptions - original.bundle,f
+BloonsTD6 Mod Helper/Resources/modoptions-Pre-CheckBoxResize.bundle,f
+BloonsTD6 Mod Helper/Resources/modoptions-Pre-Resize.bundle,f
+BloonsTD6 Mod Helper/Resources/modoptions.bundle,f
+BloonsTD6 Mod Helper/SessionData.cs,f
+BloonsTD6 Mod Helper/bloonstd6.props,f
+Dependencies,d
+Dependencies/BloonsAT,d
+Dependencies/BloonsAT/Assembly-CSharp.dll,f
+Dependencies/BloonsAT/Il2CppSystem.IO.Compression.dll,f
+Dependencies/BloonsAT/Il2CppSystem.dll,f
+Dependencies/BloonsAT/Il2Cppmscorlib.dll,f
+Dependencies/BloonsAT/Newtonsoft.Json.dll,f
+Dependencies/BloonsAT/NinjaKiwi.Common.dll,f
+Dependencies/BloonsAT/Ninjakiwi.LiNK.dll,f
+Dependencies/BloonsAT/System.Data.DataSetExtensions.dll,f
+Dependencies/BloonsAT/System.Data.dll,f
+Dependencies/BloonsAT/System.Drawing.dll,f
+Dependencies/BloonsAT/System.IO.Compression.FileSystem.dll,f
+Dependencies/BloonsAT/System.IO.Compression.dll,f
+Dependencies/BloonsAT/UnhollowerBaseLib.dll,f
+Dependencies/BloonsAT/UnhollowerRuntimeLib.dll,f
+Dependencies/BloonsAT/Unity.TextMeshPro.dll,f
+Dependencies/BloonsAT/UnityEngine.AssetBundleModule.dll,f
+Dependencies/BloonsAT/UnityEngine.CoreModule.dll,f
+Dependencies/BloonsAT/UnityEngine.Il2CppAssetBundleManager.dll,f
+Dependencies/BloonsAT/UnityEngine.Il2CppImageConversionManager.dll,f
+Dependencies/BloonsAT/UnityEngine.ImageConversionModule.dll,f
+Dependencies/BloonsAT/UnityEngine.JSONSerializeModule.dll,f
+Dependencies/BloonsAT/UnityEngine.UI.dll,f
+Dependencies/BloonsAT/UnityEngine.UIElementsModule.dll,f
+Dependencies/BloonsAT/UnityEngine.UIModule.dll,f
+Dependencies/BloonsAT/UnityEngine.dll,f
+Dependencies/BloonsTD6,d
+Dependencies/BloonsTD6/Assembly-CSharp.dll,f
+Dependencies/BloonsTD6/Il2CppSystem.Core.dll,f
+Dependencies/BloonsTD6/Il2CppSystem.dll,f
+Dependencies/BloonsTD6/Il2Cppmscorlib.dll,f
+Dependencies/BloonsTD6/Newtonsoft.Json.dll,f
+Dependencies/BloonsTD6/NinjaKiwi.Common.dll,f
+Dependencies/BloonsTD6/NinjaKiwi.LiNK.dll,f
+Dependencies/BloonsTD6/System.Drawing.dll,f
+Dependencies/BloonsTD6/System.IO.Compression.FileSystem.dll,f
+Dependencies/BloonsTD6/System.IO.Compression.dll,f
+Dependencies/BloonsTD6/UnhollowerBaseLib.dll,f
+Dependencies/BloonsTD6/UnhollowerRuntimeLib.dll,f
+Dependencies/BloonsTD6/Unity.ResourceManager.dll,f
+Dependencies/BloonsTD6/Unity.TextMeshPro.dll,f
+Dependencies/BloonsTD6/UnityEngine.AnimationModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.AssetBundleModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.CoreModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.Il2CppAssetBundleManager.dll,f
+Dependencies/BloonsTD6/UnityEngine.Il2CppImageConversionManager.dll,f
+Dependencies/BloonsTD6/UnityEngine.ImageConversionModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.InputLegacyModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.JSONSerializeModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.TextRenderingModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.UI.dll,f
+Dependencies/BloonsTD6/UnityEngine.UIElementsModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.UIModule.dll,f
+Dependencies/BloonsTD6/UnityEngine.dll,f
+Dependencies/BloonsTD6/mscorlib.dll,f
+Dependencies/Shared,d
+Dependencies/Shared/MelonLoader.dll,f
+LICENSE,f
+README.md,f
+TemplateMod.zip,f
+TemplateMod,d
+TemplateMod/.template.config,d
+TemplateMod/.template.config/template.json,f
+TemplateMod/Main.cs,f
+TemplateMod/Properties,d
+TemplateMod/Properties/AssemblyInfo.cs,f
+TemplateMod/TemplateMod.csproj,f
+Unity Assets,d
+Unity Assets/.gitignore,f
+Unity Assets/.vsconfig,f
+Unity Assets/Assets,d
+Unity Assets/Assets/AssetBundles.meta,f
+Unity Assets/Assets/AssetBundles,d
+Unity Assets/Assets/AssetBundles/AssetBundles,f
+Unity Assets/Assets/AssetBundles/AssetBundles.manifest,f
+Unity Assets/Assets/AssetBundles/AssetBundles.manifest.meta,f
+Unity Assets/Assets/AssetBundles/AssetBundles.meta,f
+Unity Assets/Assets/AssetBundles/modoptions.bundle,f
+Unity Assets/Assets/AssetBundles/modoptions.bundle.manifest,f
+Unity Assets/Assets/AssetBundles/modoptions.bundle.manifest.meta,f
+Unity Assets/Assets/AssetBundles/modoptions.bundle.meta,f
+Unity Assets/Assets/BlueBtnLong.png,f
+Unity Assets/Assets/BlueBtnLong.png.meta,f
+Unity Assets/Assets/InputFieldBackground.png,f
+Unity Assets/Assets/InputFieldBackground.png.meta,f
+Unity Assets/Assets/LuckiestGuy-Regular.ttf,f
+Unity Assets/Assets/LuckiestGuy-Regular.ttf.meta,f
+Unity Assets/Assets/PagePipOff.png,f
+Unity Assets/Assets/PagePipOff.png.meta,f
+Unity Assets/Assets/PagePipOn.png,f
+Unity Assets/Assets/PagePipOn.png.meta,f
+Unity Assets/Assets/Prefabs.meta,f
+Unity Assets/Assets/Prefabs,d
+Unity Assets/Assets/Prefabs/Canvas.prefab,f
+Unity Assets/Assets/Prefabs/Canvas.prefab.meta,f
+Unity Assets/Assets/Prefabs/OptionBase.prefab,f
+Unity Assets/Assets/Prefabs/OptionBase.prefab.meta,f
+Unity Assets/Assets/Prefabs/SampleScene.unity,f
+Unity Assets/Assets/Prefabs/SampleScene.unity.meta,f
+Unity Assets/Assets/Resized_BTD6_InGame Mod Options_ToggleUI_Button.png,f
+Unity Assets/Assets/Resized_BTD6_InGame Mod Options_ToggleUI_Button.png.meta,f
+Unity Assets/Assets/Scripts.meta,f
+Unity Assets/Assets/Scripts,d
+Unity Assets/Assets/Scripts/CreateAssetBundle.cs,f
+Unity Assets/Assets/Scripts/CreateAssetBundle.cs.meta,f
+Unity Assets/Assets/mod options menu.png,f
+Unity Assets/Assets/mod options menu.png.meta,f
+Unity Assets/Assets/mod settings.png,f
+Unity Assets/Assets/mod settings.png.meta,f
+Unity Assets/ProjectSettings,d
+Unity Assets/ProjectSettings/AudioManager.asset,f
+Unity Assets/ProjectSettings/ClusterInputManager.asset,f
+Unity Assets/ProjectSettings/DynamicsManager.asset,f
+Unity Assets/ProjectSettings/EditorBuildSettings.asset,f
+Unity Assets/ProjectSettings/EditorSettings.asset,f
+Unity Assets/ProjectSettings/GraphicsSettings.asset,f
+Unity Assets/ProjectSettings/InputManager.asset,f
+Unity Assets/ProjectSettings/NavMeshAreas.asset,f
+Unity Assets/ProjectSettings/NetworkManager.asset,f
+Unity Assets/ProjectSettings/PackageManagerSettings.asset,f
+Unity Assets/ProjectSettings/Physics2DSettings.asset,f
+Unity Assets/ProjectSettings/PresetManager.asset,f
+Unity Assets/ProjectSettings/ProjectSettings.asset,f
+Unity Assets/ProjectSettings/ProjectVersion.txt,f
+Unity Assets/ProjectSettings/QualitySettings.asset,f
+Unity Assets/ProjectSettings/TagManager.asset,f
+Unity Assets/ProjectSettings/TimeManager.asset,f
+Unity Assets/ProjectSettings/UnityConnectSettings.asset,f
+Unity Assets/ProjectSettings/VFXManager.asset,f
+Unity Assets/ProjectSettings/XRSettings.asset,f
+modoptions.bundle,f

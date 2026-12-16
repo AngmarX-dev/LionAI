@@ -1,0 +1,17 @@
+.flake8,f
+.github,d
+.github/workflows,d
+.github/workflows/test.yml,f
+.gitignore,f
+CHANGELOG.rst,f
+LICENSE.TXT,f
+README.rst,f
+pyproject.toml,f
+qrbill,d
+qrbill/__init__.py,f
+qrbill/bill.py,f
+scripts,d
+scripts/qrbill,f
+tests,d
+tests/__init__.py,f
+tests/test_qrbill.py,f

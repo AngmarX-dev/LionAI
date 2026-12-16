@@ -1,0 +1,103 @@
+.gitignore,f
+.swift-version,f
+.travis.yml,f
+CHANGELOG.md,f
+Documentation,d
+Documentation/Guides,d
+Documentation/Guides/Core Image Integration Guide.md,f
+Documentation/Guides/Installation Guide.md,f
+Documentation/Guides/Performance Guide.md,f
+Documentation/Guides/Tips and Tricks.md,f
+Documentation/Migrations,d
+Documentation/Migrations/Nuke 4 Migration Guide.md,f
+Documentation/README.md,f
+Example,d
+Example/Nuke Demo.xcodeproj,d
+Example/Nuke Demo.xcodeproj/project.pbxproj,f
+Example/Nuke Demo.xcodeproj/project.xcworkspace,d
+Example/Nuke Demo.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Example/Nuke Demo.xcodeproj/xcshareddata,d
+Example/Nuke Demo.xcodeproj/xcshareddata/xcschemes,d
+Example/Nuke Demo.xcodeproj/xcshareddata/xcschemes/Nuke Demo.xcscheme,f
+Example/Nuke Demo.xcworkspace,d
+Example/Nuke Demo.xcworkspace/contents.xcworkspacedata,f
+Example/Nuke,d
+Example/Nuke/AppDelegate.swift,f
+Example/Nuke/Base.lproj,d
+Example/Nuke/Base.lproj/LaunchScreen.xib,f
+Example/Nuke/Base.lproj/Main.storyboard,f
+Example/Nuke/BasicDemoViewController.swift,f
+Example/Nuke/CustomCacheDemoViewController.swift,f
+Example/Nuke/DFCacheExtensions.swift,f
+Example/Nuke/Images.xcassets,d
+Example/Nuke/Images.xcassets/AppIcon.appiconset,d
+Example/Nuke/Images.xcassets/AppIcon.appiconset/Contents.json,f
+Example/Nuke/Info.plist,f
+Example/Nuke/MenuViewController.swift,f
+Example/Nuke/PreheatingDemoViewController.swift,f
+Example/Nuke/RateLimiterDemoViewController.swift,f
+Example/Podfile,f
+LICENSE,f
+Nuke.podspec,f
+Nuke.xcodeproj,d
+Nuke.xcodeproj/project.pbxproj,f
+Nuke.xcodeproj/project.xcworkspace,d
+Nuke.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Nuke.xcodeproj/xcshareddata,d
+Nuke.xcodeproj/xcshareddata/xcschemes,d
+Nuke.xcodeproj/xcshareddata/xcschemes/Nuke iOS.xcscheme,f
+Nuke.xcodeproj/xcshareddata/xcschemes/Nuke macOS.xcscheme,f
+Nuke.xcodeproj/xcshareddata/xcschemes/Nuke tvOS.xcscheme,f
+Nuke.xcodeproj/xcshareddata/xcschemes/Nuke watchOS.xcscheme,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/Cache.swift,f
+Sources/CancellationToken.swift,f
+Sources/DataDecoder.swift,f
+Sources/DataLoader.swift,f
+Sources/Deduplicator.swift,f
+Sources/Loader.swift,f
+Sources/Manager.swift,f
+Sources/Nuke.swift,f
+Sources/Preheater.swift,f
+Sources/Processor.swift,f
+Sources/Promise.swift,f
+Sources/Request.swift,f
+Sources/Scheduler.swift,f
+Supporting Files,d
+Supporting Files/Info.plist,f
+Supporting Files/Nuke.h,f
+Tests,d
+Tests/CacheTests.swift,f
+Tests/CancellationTokenTests.swift,f
+Tests/DeduplicatorTests.swift,f
+Tests/Host,d
+Tests/Host/AppDelegate.swift,f
+Tests/Host/Assets.xcassets,d
+Tests/Host/Assets.xcassets/AppIcon.appiconset,d
+Tests/Host/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Tests/Host/Base.lproj,d
+Tests/Host/Base.lproj/LaunchScreen.storyboard,f
+Tests/Host/Base.lproj/Main.storyboard,f
+Tests/Host/Info.plist,f
+Tests/Host/ViewController.swift,f
+Tests/Image.jpg,f
+Tests/Info.plist,f
+Tests/IntegrationTests.swift,f
+Tests/LoaderTests.swift,f
+Tests/ManagerTests.swift,f
+Tests/MockDataDecoder.swift,f
+Tests/MockDataLoader.swift,f
+Tests/MockImageCache.swift,f
+Tests/MockImageLoader.swift,f
+Tests/MockImageProcessor.swift,f
+Tests/MockTarget.swift,f
+Tests/PerformanceTests.swift,f
+Tests/PreheaterTests.swift,f
+Tests/ProcessingTests.swift,f
+Tests/RateLimiterTests.swift,f
+Tests/RequestTests.swift,f
+Tests/Tests.swift,f
+Tests/ThreadSafetyTests.swift,f
+Tests/XCTestCaseExtensions.swift,f

@@ -1,0 +1,241 @@
+BaronyEditor_Icon256x256.png,f
+Barony_Icon256x256.png,f
+CMakeLists.txt,f
+CONTRIBUTING.md,f
+EDITING.txt,f
+GPL.3.0.txt,f
+INSTALL.txt,f
+LICENSE.SDL2_ttf.txt,f
+LICENSE.freetype.txt,f
+LICENSE.txt,f
+LICENSE.zlib.txt,f
+OSX,d
+OSX/SDLMain.h,f
+OSX/SDLMain.m,f
+README-SDL.txt,f
+README.original.txt,f
+README.txt,f
+VS-includes,d
+VS-includes/Config.hpp,f
+VS.2015,d
+VS.2015/Barony.sdf,f
+VS.2015/Barony.sln,f
+VS.2015/Barony,d
+VS.2015/Barony/Barony.sdf,f
+VS.2015/Barony/Barony.vcxproj,f
+VS.2015/Barony/Barony.vcxproj.filters,f
+VS.2015/editor,d
+VS.2015/editor/editor.vcxproj,f
+VS.2015/editor/editor.vcxproj.filters,f
+VS,d
+VS/Barony.sln,f
+VS/Barony,d
+VS/Barony/Barony.sdf,f
+VS/Barony/Barony.vcxproj,f
+VS/Barony/Barony.vcxproj.filters,f
+barony.icns,f
+barony.ico,f
+cippie-devstuff,d
+cippie-devstuff/DEV,d
+cippie-devstuff/DEV/CURRENT WORK.txt,f
+cippie-devstuff/DEV/consoles,d
+cippie-devstuff/DEV/consoles/generic-porting.txt,f
+cippie-devstuff/Dragon Toast.txt,f
+cippie-devstuff/FIRE.png,f
+cippie-devstuff/Modifications and changes and things to be made eventually.txt,f
+cippie-devstuff/README.txt,f
+cippie-devstuff/TODO-old-master-official.txt,f
+cippie-devstuff/TODO.txt,f
+cippie-devstuff/bobby the troll.txt,f
+cippie-devstuff/extradimensional shops.txt,f
+cippie-devstuff/floating torch.png,f
+cippie-devstuff/kill zone.txt,f
+cippie-devstuff/learning magic.txt,f
+cippie-devstuff/magic ideas.txt,f
+cippie-devstuff/magic shields.txt,f
+cippie-devstuff/magic spells.txt,f
+cippie-devstuff/magic system draft.txt,f
+cippie-devstuff/magic system,d
+cippie-devstuff/magic system/casting mode.txt,f
+cippie-devstuff/magic system/magic_gui,d
+cippie-devstuff/magic system/magic_gui/index.html,f
+cippie-devstuff/magic system/magic_gui/mock 1 - spell editor GUI.png,f
+cippie-devstuff/magic system/magic_gui/mock-2-tree-spell-editor.png,f
+cippie-devstuff/magic system/magic_gui/mock_1.html,f
+cippie-devstuff/magic system/magic_gui/mock_2.html,f
+cippie-devstuff/minotaur.txt,f
+cippie-devstuff/potatomancy.txt,f
+cippie-devstuff/screenshot1.png,f
+cippie-devstuff/secret classes and magic and spells and items.txt,f
+cippie-devstuff/summon nothing.png,f
+cippie-devstuff/summoning,d
+cippie-devstuff/summoning/logs.txt,f
+cippie-devstuff/suplex.txt,f
+cippie-devstuff/types of spell failure.txt,f
+cippie-devstuff/unorthodox weapons.txt,f
+cippie-devstuff/wat.png,f
+cmake,d
+cmake/Modules,d
+cmake/Modules/FindFMOD.cmake,f
+cmake/Modules/FindGLEW.cmake,f
+cmake/Modules/FindGLM.cmake,f
+cmake/Modules/FindPNG.cmake,f
+cmake/Modules/FindPkgMacros.cmake,f
+cmake/Modules/FindSDL.cmake,f
+cmake/Modules/FindSDL2.cmake,f
+cmake/Modules/FindSDL2_image.cmake,f
+cmake/Modules/FindSDL2_net.cmake,f
+cmake/Modules/FindSDL2_ttf.cmake,f
+cmake/Modules/FindSDL_image.cmake,f
+cmake/Modules/FindSDL_mixer.cmake,f
+cmake/Modules/FindSDL_net.cmake,f
+cmake/Modules/FindSDL_sound.cmake,f
+cmake/Modules/FindSDL_ttf.cmake,f
+cmake/Modules/FindSTEAMWORKS.cmake,f
+cmake/Modules/FindSTEAMWORKS_CWRAPPER.cmake,f
+cmake/Modules/FindThreads.cmake,f
+cmake/Modules/PreprocessorUtils.cmake,f
+editor.icns,f
+editor.ico,f
+gamecontrollerdb.txt,f
+lang,d
+lang/en.ttf,f
+lang/en.txt,f
+src,d
+src/CMakeLists.txt,f
+src/Config.hpp.in,f
+src/actarrow.cpp,f
+src/actarrowtrap.cpp,f
+src/actbeartrap.cpp,f
+src/actboulder.cpp,f
+src/actcampfire.cpp,f
+src/actchest.cpp,f
+src/actdoor.cpp,f
+src/actflame.cpp,f
+src/actfountain.cpp,f
+src/actgate.cpp,f
+src/actgeneral.cpp,f
+src/actgib.cpp,f
+src/actgold.cpp,f
+src/actheadstone.cpp,f
+src/acthudweapon.cpp,f
+src/actitem.cpp,f
+src/actladder.cpp,f
+src/actmonster.cpp,f
+src/actplayer.cpp,f
+src/actsink.cpp,f
+src/actspeartrap.cpp,f
+src/actsprite.cpp,f
+src/actthrown.cpp,f
+src/acttorch.cpp,f
+src/actwallbuster.cpp,f
+src/book.cpp,f
+src/book.hpp,f
+src/buttons.cpp,f
+src/charclass.cpp,f
+src/classdescriptions.hpp,f
+src/collision.cpp,f
+src/collision.hpp,f
+src/credits.hpp,f
+src/cursors.cpp,f
+src/draw.cpp,f
+src/editor.cpp,f
+src/editor.hpp,f
+src/editor.ico,f
+src/entity.cpp,f
+src/entity.hpp,f
+src/entity_editor.cpp,f
+src/files.cpp,f
+src/game.cpp,f
+src/game.hpp,f
+src/game.ico,f
+src/hash.cpp,f
+src/hash.hpp,f
+src/init.cpp,f
+src/init_game.cpp,f
+src/interface,d
+src/interface/CMakeLists.txt,f
+src/interface/bookgui.cpp,f
+src/interface/clickdescription.cpp,f
+src/interface/consolecommand.cpp,f
+src/interface/drawminimap.cpp,f
+src/interface/drawstatus.cpp,f
+src/interface/identify_and_appraise.cpp,f
+src/interface/interface.cpp,f
+src/interface/interface.hpp,f
+src/interface/magicgui.cpp,f
+src/interface/playerinventory.cpp,f
+src/interface/removecurse.cpp,f
+src/interface/screenshot.cpp,f
+src/interface/shopgui.cpp,f
+src/interface/updatecharactersheet.cpp,f
+src/interface/updatechestinventory.cpp,f
+src/interface/updaterightsidebar.cpp,f
+src/item_usage_funcs.cpp,f
+src/items.cpp,f
+src/items.hpp,f
+src/light.cpp,f
+src/list.cpp,f
+src/magic,d
+src/magic/CMakeLists.txt,f
+src/magic/act_HandMagic.cpp,f
+src/magic/actmagic.cpp,f
+src/magic/castSpell.cpp,f
+src/magic/magic.cpp,f
+src/magic/magic.hpp,f
+src/magic/setupSpells.cpp,f
+src/magic/spell.cpp,f
+src/main.cpp,f
+src/main.hpp,f
+src/maps.cpp,f
+src/mechanisms.cpp,f
+src/menu.cpp,f
+src/menu.hpp,f
+src/messages.cpp,f
+src/messages.hpp,f
+src/monster.hpp,f
+src/monster_demon.cpp,f
+src/monster_devil.cpp,f
+src/monster_ghoul.cpp,f
+src/monster_gnome.cpp,f
+src/monster_goblin.cpp,f
+src/monster_human.cpp,f
+src/monster_imp.cpp,f
+src/monster_lich.cpp,f
+src/monster_minotaur.cpp,f
+src/monster_rat.cpp,f
+src/monster_scorpion.cpp,f
+src/monster_shopkeeper.cpp,f
+src/monster_skeleton.cpp,f
+src/monster_slime.cpp,f
+src/monster_spider.cpp,f
+src/monster_succubus.cpp,f
+src/monster_troll.cpp,f
+src/net.cpp,f
+src/net.hpp,f
+src/objects.cpp,f
+src/opengl.cpp,f
+src/paths.cpp,f
+src/paths.hpp,f
+src/player.cpp,f
+src/player.hpp,f
+src/prng.cpp,f
+src/prng.hpp,f
+src/savepng.cpp,f
+src/savepng.hpp,f
+src/scores.cpp,f
+src/scores.hpp,f
+src/scrolls.hpp,f
+src/shops.cpp,f
+src/shops.hpp,f
+src/sound.cpp,f
+src/sound.hpp,f
+src/sound_game.cpp,f
+src/stat.cpp,f
+src/stat.hpp,f
+src/steam.cpp,f
+src/steam.hpp,f
+src/wineditoricon.o,f
+src/wineditoricon.rc,f
+src/wingameicon.o,f
+src/wingameicon.rc,f

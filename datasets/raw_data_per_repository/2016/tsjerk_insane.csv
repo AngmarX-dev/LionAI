@@ -1,0 +1,65 @@
+LICENSE,f
+README.md,f
+insane.py,f
+tests,d
+tests/data,d
+tests/data/inputs,d
+tests/data/inputs/1a0s,d
+tests/data/inputs/1a0s/1a0s.pdb,f
+tests/data/inputs/1a0s/CG1a0s.pdb,f
+tests/data/inputs/1a0s/CG1a0s.top,f
+tests/data/inputs/1a0s/Protein_A.itp,f
+tests/data/simple_case,d
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l POPC.err",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l POPC.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l POPC.out",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W -l POPC.err",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W -l POPC.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W -l POPC.out",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W.err",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W.out",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol WF.err",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol WF.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol WF.out",f
+"tests/data/simple_case/-o test.gro -box 10,15,20.err",f
+"tests/data/simple_case/-o test.gro -box 10,15,20.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20.out",f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -hole.err,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -hole.out,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring.err,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring.out,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb.err,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb.out,f
+tests/data/simple_case/-o test.gro -l POPC -l DPPC -d 10.err,f
+tests/data/simple_case/-o test.gro -l POPC -l DPPC -d 10.gro,f
+tests/data/simple_case/-o test.gro -l POPC -l DPPC -d 10.out,f
+"tests/data/simple_case/-o test.gro -l POPC,DPPC -d 10.err",f
+"tests/data/simple_case/-o test.gro -l POPC,DPPC -d 10.out",f
+tests/data/simple_case/-o test.gro -l POPC:2 -l DPPC:1 -d 10.err,f
+tests/data/simple_case/-o test.gro -l POPC:2 -l DPPC:1 -d 10.gro,f
+tests/data/simple_case/-o test.gro -l POPC:2 -l DPPC:1 -d 10.out,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top.err,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top.gro,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top.out,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top.err,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top.gro,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top.out,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -x 10 -y 15 -z 20.err,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -x 10 -y 15 -z 20.gro,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -x 10 -y 15 -z 20.out,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top.err,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top.gro,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top.out,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top.err,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top.gro,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top.out,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top.err,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top.gro,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top.out,f
+tests/data/simple_case/-o test.gro.err,f
+tests/data/simple_case/-o test.gro.gro,f
+tests/data/simple_case/-o test.gro.out,f
+tests/test_regression.py,f

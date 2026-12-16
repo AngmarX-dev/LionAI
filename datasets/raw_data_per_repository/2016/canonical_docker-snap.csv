@@ -1,0 +1,17 @@
+LICENSE,f
+bin,d
+bin/docker-wrapper,f
+bin/dockerd-wrapper,f
+build-static-bins.sh,f
+parts,d
+parts/plugins,d
+parts/plugins/x-shell.py,f
+patches,d
+patches/22047--git-detection.patch,f
+patches/23072--containerd-state-dir.patch,f
+patches/libnetwork--1328--var-lib-docker-network.patch,f
+patches/snappy-apparmor-tweaks.patch,f
+patches/snappy-etc-apparmor-d.patch,f
+patches/snappy-etc-docker.patch,f
+prep-docker-build.sh,f
+snapcraft.yaml,f

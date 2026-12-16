@@ -1,0 +1,194 @@
+.gitignore,f
+LICENSE,f
+README.md,f
+arduino,d
+arduino/Leonardo_type_once_per_second,d
+arduino/Leonardo_type_once_per_second/Leonardo_type_once_per_second.ino,f
+avr,d
+avr/avr_ATmega328_blink--UNTESTED.c,f
+awk,d
+awk/awk_hello_world.sh,f
+awk/awk_hello_world_SAMPLE_OUTPUT.txt,f
+awk/awk_syntax_tests.sh,f
+awk/input_file_1.txt,f
+bash,d
+bash/Link to ElectricRCAircraftGuy--PDF2SearchablePDF [THIS IS A SOLID BASH EXAMPLE!].desktop,f
+bash/Link to PDF2SearchablePDF--pdf2searchablepdf.sh at master · ElectricRCAircraftGuy--PDF2SearchablePDF.desktop,f
+bash/README.md,f
+bash/array_slicing_demo.sh,f
+bash/character_escaping_demo.sh,f
+bash/countdown_timer.sh,f
+bash/get_script_path.sh,f
+bash/ping_until_alive.sh,f
+bash/source_and_export.sh,f
+bash/test_dir_for_symlinks,d
+bash/test_dir_for_symlinks/get_script_path.sh,f
+bash/work_in_progress,d
+bash/work_in_progress/README.md,f
+bash/work_in_progress/read_arrays.sh,f
+c,d
+c/2d_array_practice.c,f
+c/Link to Using the GNU Compiler Collection (GCC): Warning Options%%%%% [always use `-Wall -Werror`!].desktop,f
+c/Link to c - Prototype of printf and implementation - Stack Overflow%%%%%+ [MY OWN ANS!].desktop,f
+c/Link to c - Where do we use .i files and how do we generate them - Stack Overflow%%%%% [MY OWN ANS!].desktop,f
+c/Using the GNU Compiler Collection (GCC): Warning Options-1.desktop,f
+c/array_filter_and_remove_element.c,f
+c/assert_practice.c,f
+c/c - Where do we use .i files and how do we generate them? - Stack Overflow.desktop,f
+c/dynamic_func_call_before_and_after_main.c,f
+c/dynamic_func_call_before_and_after_main_build_and_run.sh,f
+c/gcc_dash_D_macro_define.c,f
+c/hello_world,f
+c/hello_world.c,f
+c/hello_world_basic.c,f
+c/hello_world_sleep,f
+c/hello_world_sleep.c,f
+c/malloc_override_test.c,f
+c/onlinegdb--atomic_block_in_c_WORKS.c,f
+c/onlinegdb--empirically_determine_max_thread_stack_size.md,f
+c/onlinegdb--empirically_determine_max_thread_stack_size_Bruno_Haible.c,f
+c/onlinegdb--empirically_determine_max_thread_stack_size_GS_version.c,f
+c/preincrement_and_postincrement_demo.c,f
+c/pthreads_practice,d
+c/pthreads_practice/pthreads_wikipedia_demo.c,f
+c/pthreads_practice/pthreads_wikipedia_demo2.c,f
+c/rounding_integer_division,d
+c/rounding_integer_division/c - Rounding integer division (instead of truncating) - Stack Overflow.desktop,f
+c/rounding_integer_division/readme.md,f
+c/rounding_integer_division/rounding_integer_division.c,f
+c/rounding_integer_division/rounding_integer_division.cpp,f
+c/rounding_integer_division/rounding_integer_division.md,f
+c/rounding_integer_division/run_tests.sh,f
+c/rounding_integer_division/run_tests_sample_output.txt,f
+c/strncmpci.c,f
+c/struct_to_array_via_bit_shifting.c,f
+c/struct_to_array_via_type_punning_raw_pointer.c,f
+c/struct_to_array_via_type_punning_union.c,f
+c/struct_to_array_via_type_punning_union_more_efficient.c,f
+c/system_call_list_files.c,f
+c/type_punning.c,f
+c/utilities.c,f
+c/utilities.h,f
+cpp,d
+cpp/Link to How to initialize a struct to 0 in C++ - Stack Overflow%%%%%+ [my own Q & A].desktop,f
+cpp/Link to Why doesn't initializing a C++ struct to `= {0}` set all of its members to 0? - Stack Overflow%%%%%++ [my own Q; very good answers here!].desktop,f
+cpp/Link to c - Where do we use .i files and how do we generate them - Stack Overflow%%%%% [MY OWN ANS!].desktop,f
+cpp/bin_hello_world,d
+cpp/bin_hello_world/hello_world,f
+cpp/bin_hello_world/hello_world.ii,f
+cpp/bin_hello_world/hello_world.o,f
+cpp/bin_hello_world/hello_world.s,f
+cpp/check_addr_of_weak_undefined_funcs.cpp,f
+cpp/copy_constructor_and_assignment_operator,d
+cpp/copy_constructor_and_assignment_operator/170_Copy_Constructor_Assignment_Operator_[Stanford.edu].pdf,f
+cpp/copy_constructor_and_assignment_operator/170_Copy_Constructor_Assignment_Operator_[Stanford.edu]_GS_edit.pdf,f
+cpp/copy_constructor_and_assignment_operator/Copy assignment operator - cppreference.com.desktop,f
+cpp/copy_constructor_and_assignment_operator/Copy constructor vs assignment operator in C++ - GeeksforGeeks.desktop,f
+"cpp/copy_constructor_and_assignment_operator/Copy constructors, assignment operators, - C++ Articles-1.desktop",f
+"cpp/copy_constructor_and_assignment_operator/Copy constructors, assignment operators, - C++ Articles.desktop",f
+cpp/copy_constructor_and_assignment_operator/Link to 170_Copy_Constructor_Assignment_Operator_[Stanford.edu].pdf.desktop,f
+"cpp/copy_constructor_and_assignment_operator/Link to Copy constructor vs assignment operator in C++ - GeeksforGeeks%%%%% [see `t2 = t1;  -- calls assignment operator, same as ""t2.operator=(t1);"" `].desktop",f
+cpp/copy_constructor_and_assignment_operator/Link to When should we write our own assignment operator in C++? - GeeksforGeeks%%%%% [use this code here!].desktop,f
+cpp/copy_constructor_and_assignment_operator/Link to c++ - What is The Rule of Three? - Stack Overflow%%%%%.desktop,f
+cpp/copy_constructor_and_assignment_operator/Link to c++ Assignment operator and copy constructor - Google Search%%%%%.desktop,f
+cpp/copy_constructor_and_assignment_operator/c++ - What is The Rule of Three? - Stack Overflow.desktop,f
+cpp/copy_constructor_and_assignment_operator/c++ - What's the difference between assignment operator and copy constructor? - Stack Overflow.desktop,f
+cpp/copy_constructor_and_assignment_operator/copy_constructor_and_assignment_operator [AKA--the ''Rule of Three'' and the ''Rule of Five'' demo!].txt,f
+cpp/copy_constructor_and_assignment_operator/copy_constructor_and_assignment_operator.cpp,f
+cpp/floating_point_resolution,d
+cpp/floating_point_resolution/data,f
+cpp/floating_point_resolution/double_resolution_test_1.cpp,f
+cpp/floating_point_resolution/double_resolution_test_2.cpp,f
+cpp/floating_point_resolution/double_resolution_test_3--Figure_1a.png,f
+cpp/floating_point_resolution/double_resolution_test_3--Figure_1b_zoomed_in.png,f
+cpp/floating_point_resolution/double_resolution_test_3--Figure_1c_zoomed_in_really_small_to_very_beginning.png,f
+cpp/floating_point_resolution/double_resolution_test_3.cpp,f
+cpp/floating_point_resolution/double_resolution_test_4.cpp,f
+cpp/floating_point_resolution/plot_data.py,f
+cpp/floating_point_resolution/readme.md,f
+cpp/floating_point_resolution/todo_(what_to_work_on_next).txt,f
+cpp/hello_world.cpp,f
+cpp/hello_world_basic.cpp,f
+cpp/integer_literals.cpp,f
+cpp/macro_practice,d
+cpp/macro_practice/advanced_macro_usage_pass_in_entire_func.cpp,f
+cpp/macro_practice/bin_adv_macro,d
+cpp/macro_practice/bin_adv_macro/advanced_macro_usage_pass_in_entire_func,f
+cpp/macro_practice/bin_adv_macro/advanced_macro_usage_pass_in_entire_func.ii,f
+cpp/macro_practice/bin_adv_macro/advanced_macro_usage_pass_in_entire_func.o,f
+cpp/macro_practice/bin_adv_macro/advanced_macro_usage_pass_in_entire_func.s,f
+cpp/macro_practice/gcc_dash_D_macro_define.c,f
+cpp/make_path_to_file.cpp,f
+cpp/onlinegdb--atomic_block_in_cpp_1_WORKS.cpp,f
+cpp/onlinegdb--atomic_block_in_cpp_2_FAILS.cpp,f
+cpp/onlinegdb--atomic_block_in_cpp_3_WORKS.cpp,f
+cpp/onlinegdb--const_reference_to_vector__default_func_parameter.cpp,f
+cpp/onlinegdb--cpp_default_args_practice.cpp,f
+cpp/process_10_bit_video_data.cpp,f
+cpp/run_hello_world.sh,f
+cpp/run_struct_initialization.sh,f
+cpp/struct_initialization.c,f
+cpp/struct_initialization.cpp,f
+cpp/template_function_sized_array_param,d
+cpp/template_function_sized_array_param/print_array_calls_by_array_size.ods,f
+cpp/template_function_sized_array_param/readme.md,f
+cpp/template_function_sized_array_param/regular_func,f
+cpp/template_function_sized_array_param/regular_func.cpp,f
+cpp/template_function_sized_array_param/template_func,f
+cpp/template_function_sized_array_param/template_func.cpp,f
+cpp/template_practice,d
+cpp/template_practice/explicit_template_specialization.cpp,f
+cpp/template_practice/research,d
+cpp/template_practice/research/(7) Template Specialization In C++ - YouTube.desktop,f
+cpp/template_practice/research/Buckys C++ Programming Tutorials - 61 - Template Specializations - YouTube.desktop,f
+cpp/template_practice/research/Link to explicit (full) template specialization - cppreference.com%%%%%+.desktop,f
+cpp/template_practice/research/Link to template c++ - Google Search%%%%%.desktop,f
+cpp/template_practice/research/Link to template specialization - Google Search [videos]%%%%%.desktop,f
+cpp/template_practice/research/Link to template specialization - Google Search%%%%%.desktop,f
+cpp/template_practice/research/Template (C++) - Wikipedia.desktop,f
+cpp/template_practice/research/Template (C++) - Wikipedia.pdf,f
+cpp/template_practice/research/Template (C++) - Wikipedia_GS_edit.pdf,f
+cpp/template_practice/research/partial template specialization - cppreference.com.desktop,f
+cpp/template_practice/run_explicit_template_specialization.sh,f
+cpp/unordered_map_practice,d
+"cpp/unordered_map_practice/Link to GDB online Debugger - Code, Compile, Run, Debug online C, C++ [unordered_map practice].desktop",f
+cpp/unordered_map_practice/unordered_map_hash_table_implicit_key_construction_test,f
+cpp/unordered_map_practice/unordered_map_hash_table_implicit_key_construction_test.cpp,f
+eRCaGuy_hello_world--what to work on next--Gabriel.odt,f
+java,d
+java/todo.txt,f
+markdown,d
+markdown/github_readme_center_and_align_images.md,f
+markdown/photos,d
+markdown/photos/LICENSE.txt,f
+markdown/photos/pranksta1.jpg,f
+markdown/photos/pranksta2.jpg,f
+markdown/photos/pranksta3.jpg,f
+markdown/photos/pranksta4.jpg,f
+markdown/photos/pranksta5.jpg,f
+markdown/photos/pranksta6.jpg,f
+markdown/photos/pranksta7.jpg,f
+python,d
+python/auto_white_balance_img.py,f
+python/autogenerate_c_or_cpp_code.py,f
+python/autogenerated,d
+python/autogenerated/myheader.h,f
+python/enum_practice.py,f
+python/raw_bytes_practice.py,f
+python/slots_practice,d
+python/slots_practice/Class and Instance Attributes – Real Python.desktop,f
+python/slots_practice/Link to 10. __slots__ Magic — Python Tips 0.1 documentation%%%%%+.desktop,f
+python/slots_practice/slots_practice.py,f
+python/socket_talk_to_ethernet_device.py,f
+python/textwrap_practice_1.py,f
+python/yaml_import,d
+python/yaml_import/import_yaml_test.py,f
+python/yaml_import/my_config1.yaml,f
+python/yaml_import/my_config2.yaml,f
+stm32,d
+stm32/todo.txt,f
+test_photos,d
+test_photos/.gitignore,f
+test_photos/README.md,f
+test_photos/test1.jpg,f
+tree.txt,f

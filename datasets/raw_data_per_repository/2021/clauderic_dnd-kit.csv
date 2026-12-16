@@ -1,0 +1,473 @@
+.browserslistrc,f
+.changeset,d
+.changeset/README.md,f
+.changeset/config.json,f
+.eslintrc.js,f
+.github,d
+.github/FUNDING.yml,f
+.github/assets,d
+.github/assets/concepts-illustration.svg,f
+.github/assets/dnd-kit-hero.png,f
+.github/assets/documentation.svg,f
+.github/assets/storybook-screenshot.png,f
+.github/assets/use-sortable.png,f
+.github/label.yml,f
+.github/workflows,d
+.github/workflows/chromatic.yml,f
+.github/workflows/integration.yml,f
+.github/workflows/lint.yml,f
+.github/workflows/main.yml,f
+.github/workflows/release.yml,f
+.github/workflows/size.yml,f
+.gitignore,f
+.prettierrc,f
+.storybook,d
+.storybook/assets,d
+.storybook/assets/apple-touch-icon.png,f
+.storybook/assets/dnd-kit-banner.svg,f
+.storybook/assets/favicon-16x16.png,f
+.storybook/assets/favicon-32x32.png,f
+.storybook/assets/favicon.ico,f
+.storybook/main.js,f
+.storybook/manager-head.html,f
+.storybook/manager.js,f
+.storybook/preview.js,f
+.storybook/theme.js,f
+.vscode,d
+.vscode/settings.json,f
+LICENSE,f
+README.md,f
+cypress.json,f
+cypress,d
+cypress/fixtures,d
+cypress/fixtures/example.json,f
+cypress/integration,d
+cypress/integration/draggable_spec.ts,f
+cypress/integration/sortable_spec.ts,f
+cypress/plugins,d
+cypress/plugins/index.ts,f
+cypress/support,d
+cypress/support/commands.ts,f
+cypress/support/index.d.ts,f
+cypress/support/index.ts,f
+cypress/tsconfig.json,f
+lerna.json,f
+package.json,f
+packages,d
+packages/accessibility,d
+packages/accessibility/CHANGELOG.md,f
+packages/accessibility/LICENSE,f
+packages/accessibility/README.md,f
+packages/accessibility/package.json,f
+packages/accessibility/src,d
+packages/accessibility/src/components,d
+packages/accessibility/src/components/HiddenText,d
+packages/accessibility/src/components/HiddenText/HiddenText.tsx,f
+packages/accessibility/src/components/HiddenText/index.ts,f
+packages/accessibility/src/components/LiveRegion,d
+packages/accessibility/src/components/LiveRegion/LiveRegion.tsx,f
+packages/accessibility/src/components/LiveRegion/index.ts,f
+packages/accessibility/src/components/index.ts,f
+packages/accessibility/src/hooks,d
+packages/accessibility/src/hooks/index.ts,f
+packages/accessibility/src/hooks/useAnnouncement.ts,f
+packages/accessibility/src/index.ts,f
+packages/accessibility/test,d
+packages/accessibility/test/accessibility.test.tsx,f
+packages/accessibility/tsconfig.build.json,f
+packages/core,d
+packages/core/CHANGELOG.md,f
+packages/core/LICENSE,f
+packages/core/README.md,f
+packages/core/package.json,f
+packages/core/src,d
+packages/core/src/components,d
+packages/core/src/components/Accessibility,d
+packages/core/src/components/Accessibility/Accessibility.tsx,f
+packages/core/src/components/Accessibility/defaults.ts,f
+packages/core/src/components/Accessibility/index.ts,f
+packages/core/src/components/Accessibility/types.ts,f
+packages/core/src/components/DndContext,d
+packages/core/src/components/DndContext/DndContext.tsx,f
+packages/core/src/components/DndContext/index.ts,f
+packages/core/src/components/DragOverlay,d
+packages/core/src/components/DragOverlay/DragOverlay.tsx,f
+packages/core/src/components/DragOverlay/hooks,d
+packages/core/src/components/DragOverlay/hooks/index.ts,f
+packages/core/src/components/DragOverlay/hooks/useDropAnimation.ts,f
+packages/core/src/components/DragOverlay/index.ts,f
+packages/core/src/components/index.ts,f
+packages/core/src/hooks,d
+packages/core/src/hooks/index.ts,f
+packages/core/src/hooks/monitor,d
+packages/core/src/hooks/monitor/index.ts,f
+packages/core/src/hooks/monitor/useDndMonitor.ts,f
+packages/core/src/hooks/useDndContext.ts,f
+packages/core/src/hooks/useDraggable.ts,f
+packages/core/src/hooks/useDroppable.ts,f
+packages/core/src/hooks/utilities,d
+packages/core/src/hooks/utilities/index.ts,f
+packages/core/src/hooks/utilities/useAutoScroller.ts,f
+packages/core/src/hooks/utilities/useCachedNode.ts,f
+packages/core/src/hooks/utilities/useCombineActivators.ts,f
+packages/core/src/hooks/utilities/useData.ts,f
+packages/core/src/hooks/utilities/useDragOverlayMeasuring.ts,f
+packages/core/src/hooks/utilities/useDroppableMeasuring.ts,f
+packages/core/src/hooks/utilities/useRect.ts,f
+packages/core/src/hooks/utilities/useScrollOffsets.ts,f
+packages/core/src/hooks/utilities/useScrollableAncestors.ts,f
+packages/core/src/hooks/utilities/useSensorSetup.ts,f
+packages/core/src/hooks/utilities/useSyntheticListeners.ts,f
+packages/core/src/index.ts,f
+packages/core/src/modifiers,d
+packages/core/src/modifiers/applyModifiers.ts,f
+packages/core/src/modifiers/index.ts,f
+packages/core/src/modifiers/types.ts,f
+packages/core/src/sensors,d
+packages/core/src/sensors/events.ts,f
+packages/core/src/sensors/index.ts,f
+packages/core/src/sensors/keyboard,d
+packages/core/src/sensors/keyboard/KeyboardSensor.ts,f
+packages/core/src/sensors/keyboard/defaults.ts,f
+packages/core/src/sensors/keyboard/index.ts,f
+packages/core/src/sensors/keyboard/types.ts,f
+packages/core/src/sensors/mouse,d
+packages/core/src/sensors/mouse/MouseSensor.ts,f
+packages/core/src/sensors/mouse/index.ts,f
+packages/core/src/sensors/pointer,d
+packages/core/src/sensors/pointer/AbstractPointerSensor.ts,f
+packages/core/src/sensors/pointer/PointerSensor.ts,f
+packages/core/src/sensors/pointer/index.ts,f
+packages/core/src/sensors/touch,d
+packages/core/src/sensors/touch/TouchSensor.ts,f
+packages/core/src/sensors/touch/index.ts,f
+packages/core/src/sensors/types.ts,f
+packages/core/src/sensors/useSensor.ts,f
+packages/core/src/sensors/useSensors.ts,f
+packages/core/src/sensors/utilities,d
+packages/core/src/sensors/utilities/Listeners.ts,f
+packages/core/src/sensors/utilities/getEventListenerTarget.ts,f
+packages/core/src/sensors/utilities/hasExceededDistance.ts,f
+packages/core/src/sensors/utilities/index.ts,f
+packages/core/src/store,d
+packages/core/src/store/actions.ts,f
+packages/core/src/store/constructors.ts,f
+packages/core/src/store/context.ts,f
+packages/core/src/store/index.ts,f
+packages/core/src/store/reducer.ts,f
+packages/core/src/store/types.ts,f
+packages/core/src/types,d
+packages/core/src/types/coordinates.ts,f
+packages/core/src/types/direction.ts,f
+packages/core/src/types/events.ts,f
+packages/core/src/types/index.ts,f
+packages/core/src/types/other.ts,f
+packages/core/src/types/react.ts,f
+packages/core/src/utilities,d
+packages/core/src/utilities/algorithms,d
+packages/core/src/utilities/algorithms/closestCenter.ts,f
+packages/core/src/utilities/algorithms/closestCorners.ts,f
+packages/core/src/utilities/algorithms/index.ts,f
+packages/core/src/utilities/algorithms/rectIntersection.ts,f
+packages/core/src/utilities/algorithms/types.ts,f
+packages/core/src/utilities/coordinates,d
+packages/core/src/utilities/coordinates/constants.ts,f
+packages/core/src/utilities/coordinates/distanceBetweenPoints.ts,f
+packages/core/src/utilities/coordinates/getRelativeTransformOrigin.ts,f
+packages/core/src/utilities/coordinates/index.ts,f
+packages/core/src/utilities/index.ts,f
+packages/core/src/utilities/nodes,d
+packages/core/src/utilities/nodes/getMeasurableNode.ts,f
+packages/core/src/utilities/nodes/index.ts,f
+packages/core/src/utilities/other,d
+packages/core/src/utilities/other/index.ts,f
+packages/core/src/utilities/other/noop.ts,f
+packages/core/src/utilities/rect,d
+packages/core/src/utilities/rect/adjustScale.ts,f
+packages/core/src/utilities/rect/getRect.ts,f
+packages/core/src/utilities/rect/getRectDelta.ts,f
+packages/core/src/utilities/rect/index.ts,f
+packages/core/src/utilities/rect/isViewRect.ts,f
+packages/core/src/utilities/rect/rectAdjustment.ts,f
+packages/core/src/utilities/scroll,d
+packages/core/src/utilities/scroll/documentScrollingElement.ts,f
+packages/core/src/utilities/scroll/getScrollCoordinates.ts,f
+packages/core/src/utilities/scroll/getScrollDirectionAndSpeed.ts,f
+packages/core/src/utilities/scroll/getScrollElementRect.ts,f
+packages/core/src/utilities/scroll/getScrollOffsets.ts,f
+packages/core/src/utilities/scroll/getScrollPosition.ts,f
+packages/core/src/utilities/scroll/getScrollableAncestors.ts,f
+packages/core/src/utilities/scroll/getScrollableElement.ts,f
+packages/core/src/utilities/scroll/index.ts,f
+packages/core/src/utilities/scroll/isFixed.ts,f
+packages/core/src/utilities/scroll/isScrollable.ts,f
+packages/core/test,d
+packages/core/test/core.test.tsx,f
+packages/core/tsconfig.build.json,f
+packages/modifiers,d
+packages/modifiers/CHANGELOG.md,f
+packages/modifiers/LICENSE,f
+packages/modifiers/README.md,f
+packages/modifiers/package.json,f
+packages/modifiers/src,d
+packages/modifiers/src/createSnapModifier.ts,f
+packages/modifiers/src/index.ts,f
+packages/modifiers/src/restrictToFirstScrollableAncestor.ts,f
+packages/modifiers/src/restrictToHorizontalAxis.ts,f
+packages/modifiers/src/restrictToParentElement.ts,f
+packages/modifiers/src/restrictToVerticalAxis.ts,f
+packages/modifiers/src/restrictToWindowEdges.ts,f
+packages/modifiers/src/snapCenterToCursor.ts,f
+packages/modifiers/src/utilities,d
+packages/modifiers/src/utilities/index.ts,f
+packages/modifiers/src/utilities/restrictToBoundingRect.ts,f
+packages/modifiers/test,d
+packages/modifiers/test/modifiers.test.tsx,f
+packages/modifiers/tsconfig.build.json,f
+packages/sortable,d
+packages/sortable/CHANGELOG.md,f
+packages/sortable/LICENSE,f
+packages/sortable/README.md,f
+packages/sortable/package.json,f
+packages/sortable/src,d
+packages/sortable/src/components,d
+packages/sortable/src/components/SortableContext.tsx,f
+packages/sortable/src/components/index.ts,f
+packages/sortable/src/hooks,d
+packages/sortable/src/hooks/defaults.ts,f
+packages/sortable/src/hooks/index.ts,f
+packages/sortable/src/hooks/types.ts,f
+packages/sortable/src/hooks/useSortable.ts,f
+packages/sortable/src/hooks/utilities,d
+packages/sortable/src/hooks/utilities/index.ts,f
+packages/sortable/src/hooks/utilities/useDerivedTransform.ts,f
+packages/sortable/src/index.ts,f
+packages/sortable/src/sensors,d
+packages/sortable/src/sensors/index.ts,f
+packages/sortable/src/sensors/keyboard,d
+packages/sortable/src/sensors/keyboard/index.ts,f
+packages/sortable/src/sensors/keyboard/sortableKeyboardCoordinates.ts,f
+packages/sortable/src/strategies,d
+packages/sortable/src/strategies/horizontalListSorting.ts,f
+packages/sortable/src/strategies/index.ts,f
+packages/sortable/src/strategies/rectSorting.ts,f
+packages/sortable/src/strategies/rectSwapping.ts,f
+packages/sortable/src/strategies/verticalListSorting.ts,f
+packages/sortable/src/types,d
+packages/sortable/src/types/index.ts,f
+packages/sortable/src/utilities,d
+packages/sortable/src/utilities/arrayMove.ts,f
+packages/sortable/src/utilities/arraySwap.ts,f
+packages/sortable/src/utilities/getSortedRects.ts,f
+packages/sortable/src/utilities/index.ts,f
+packages/sortable/src/utilities/isValidIndex.ts,f
+packages/sortable/test,d
+packages/sortable/test/sortable.test.tsx,f
+packages/sortable/tsconfig.build.json,f
+packages/utilities,d
+packages/utilities/CHANGELOG.md,f
+packages/utilities/LICENSE,f
+packages/utilities/README.md,f
+packages/utilities/package.json,f
+packages/utilities/src,d
+packages/utilities/src/adjustment.ts,f
+packages/utilities/src/coordinates,d
+packages/utilities/src/coordinates/getEventCoordinates.ts,f
+packages/utilities/src/coordinates/index.ts,f
+packages/utilities/src/coordinates/types.ts,f
+packages/utilities/src/css.ts,f
+packages/utilities/src/event,d
+packages/utilities/src/event/hasViewportRelativeCoordinates.ts,f
+packages/utilities/src/event/index.ts,f
+packages/utilities/src/event/isKeyboardEvent.ts,f
+packages/utilities/src/event/isTouchEvent.ts,f
+packages/utilities/src/execution-context,d
+packages/utilities/src/execution-context/canUseDOM.ts,f
+packages/utilities/src/execution-context/getOwnerDocument.ts,f
+packages/utilities/src/execution-context/getWindow.ts,f
+packages/utilities/src/execution-context/index.ts,f
+packages/utilities/src/hooks,d
+packages/utilities/src/hooks/index.ts,f
+packages/utilities/src/hooks/useCombinedRefs.ts,f
+packages/utilities/src/hooks/useInterval.ts,f
+packages/utilities/src/hooks/useIsomorphicLayoutEffect.ts,f
+packages/utilities/src/hooks/useLazyMemo.ts,f
+packages/utilities/src/hooks/useNodeRef.ts,f
+packages/utilities/src/hooks/useUniqueId.ts,f
+packages/utilities/src/index.ts,f
+packages/utilities/src/test,d
+packages/utilities/src/test/utilities.test.ts,f
+packages/utilities/src/type-guards,d
+packages/utilities/src/type-guards/index.ts,f
+packages/utilities/src/type-guards/isDocument.ts,f
+packages/utilities/src/type-guards/isHTMLElement.ts,f
+packages/utilities/src/type-guards/isNode.ts,f
+packages/utilities/src/type-guards/isSVGElement.ts,f
+packages/utilities/src/type-guards/isWindow.ts,f
+packages/utilities/src/types.ts,f
+packages/utilities/tsconfig.build.json,f
+playground,d
+playground/.gitignore,f
+playground/index.html,f
+playground/index.tsx,f
+playground/package.json,f
+playground/tsconfig.json,f
+stories,d
+stories/1 - Core,d
+stories/1 - Core/Draggable,d
+stories/1 - Core/Draggable/1-Draggable.story.tsx,f
+stories/1 - Core/Draggable/2-DragOverlay.story.tsx,f
+stories/1 - Core/Droppable,d
+stories/1 - Core/Droppable/Droppable.story.tsx,f
+stories/2 - Presets,d
+stories/2 - Presets/Sortable,d
+stories/2 - Presets/Sortable/1-Vertical.story.tsx,f
+stories/2 - Presets/Sortable/2-Horizontal.story.tsx,f
+stories/2 - Presets/Sortable/3-Grid.story.tsx,f
+stories/2 - Presets/Sortable/4-MultipleContainers.story.tsx,f
+stories/2 - Presets/Sortable/5-Virtualized.story.tsx,f
+stories/2 - Presets/Sortable/6-Integration.story.tsx,f
+stories/2 - Presets/Sortable/FramerMotion.tsx,f
+stories/2 - Presets/Sortable/MultipleContainers.tsx,f
+stories/2 - Presets/Sortable/Sortable.tsx,f
+stories/2 - Presets/Sortable/Virtualized.module.css,f
+stories/3 - Examples,d
+stories/3 - Examples/Advanced,d
+stories/3 - Examples/Advanced/Pages,d
+stories/3 - Examples/Advanced/Pages/Page.module.css,f
+stories/3 - Examples/Advanced/Pages/Page.tsx,f
+stories/3 - Examples/Advanced/Pages/Pages.module.css,f
+stories/3 - Examples/Advanced/Pages/Pages.story.tsx,f
+stories/3 - Examples/Advanced/Pages/Pages.tsx,f
+stories/3 - Examples/Advanced/Pages/icons,d
+stories/3 - Examples/Advanced/Pages/icons/index.ts,f
+stories/3 - Examples/Advanced/Pages/icons/remove.tsx,f
+stories/3 - Examples/FormElements,d
+stories/3 - Examples/FormElements/Switch,d
+stories/3 - Examples/FormElements/Switch/Switch.module.css,f
+stories/3 - Examples/FormElements/Switch/Switch.story.tsx,f
+stories/3 - Examples/FormElements/Switch/Switch.tsx,f
+stories/3 - Examples/FormElements/Switch/Thumb.tsx,f
+stories/3 - Examples/FormElements/Switch/Track.tsx,f
+stories/3 - Examples/FormElements/Switch/constants.ts,f
+stories/3 - Examples/Games,d
+stories/3 - Examples/Games/Checkers,d
+stories/3 - Examples/Games/Checkers/Checkers.module.css,f
+stories/3 - Examples/Games/Checkers/Checkers.story.tsx,f
+stories/3 - Examples/Games/Checkers/Checkers.tsx,f
+stories/3 - Examples/Games/Checkers/components,d
+stories/3 - Examples/Games/Checkers/components/Board,d
+stories/3 - Examples/Games/Checkers/components/Board/Board.module.css,f
+stories/3 - Examples/Games/Checkers/components/Board/Board.tsx,f
+stories/3 - Examples/Games/Checkers/components/Board/index.ts,f
+stories/3 - Examples/Games/Checkers/components/Cell,d
+stories/3 - Examples/Games/Checkers/components/Cell/Cell.module.css,f
+stories/3 - Examples/Games/Checkers/components/Cell/Cell.tsx,f
+stories/3 - Examples/Games/Checkers/components/Cell/index.ts,f
+stories/3 - Examples/Games/Checkers/components/Endgame,d
+stories/3 - Examples/Games/Checkers/components/Endgame/Endgame.module.css,f
+stories/3 - Examples/Games/Checkers/components/Endgame/Endgame.tsx,f
+stories/3 - Examples/Games/Checkers/components/Endgame/index.ts,f
+stories/3 - Examples/Games/Checkers/components/Piece,d
+stories/3 - Examples/Games/Checkers/components/Piece/Piece.module.css,f
+stories/3 - Examples/Games/Checkers/components/Piece/Piece.tsx,f
+stories/3 - Examples/Games/Checkers/components/Piece/index.ts,f
+stories/3 - Examples/Games/Checkers/components/Score,d
+stories/3 - Examples/Games/Checkers/components/Score/Score.module.css,f
+stories/3 - Examples/Games/Checkers/components/Score/Score.tsx,f
+stories/3 - Examples/Games/Checkers/components/Score/index.ts,f
+stories/3 - Examples/Games/Checkers/components/index.ts,f
+stories/3 - Examples/Games/Checkers/index.ts,f
+stories/3 - Examples/Games/PlayingCards,d
+stories/3 - Examples/Games/PlayingCards/PlayingCard,d
+stories/3 - Examples/Games/PlayingCards/PlayingCard/PlayingCard.module.css,f
+stories/3 - Examples/Games/PlayingCards/PlayingCard/PlayingCard.tsx,f
+stories/3 - Examples/Games/PlayingCards/PlayingCard/index.ts,f
+stories/3 - Examples/Games/PlayingCards/PlayingCard/utilities.ts,f
+stories/3 - Examples/Games/PlayingCards/PlayingCards.story.tsx,f
+stories/3 - Examples/Tree,d
+stories/3 - Examples/Tree/SortableTree.tsx,f
+stories/3 - Examples/Tree/Tree.story.tsx,f
+stories/3 - Examples/Tree/components,d
+stories/3 - Examples/Tree/components/TreeItem,d
+stories/3 - Examples/Tree/components/TreeItem/SortableTreeItem.tsx,f
+stories/3 - Examples/Tree/components/TreeItem/TreeItem.module.css,f
+stories/3 - Examples/Tree/components/TreeItem/TreeItem.tsx,f
+stories/3 - Examples/Tree/components/TreeItem/index.ts,f
+stories/3 - Examples/Tree/components/index.ts,f
+stories/3 - Examples/Tree/keyboardCoordinates.ts,f
+stories/3 - Examples/Tree/types.ts,f
+stories/3 - Examples/Tree/utilities.ts,f
+stories/components,d
+stories/components/Button,d
+stories/components/Button/Button.module.css,f
+stories/components/Button/Button.tsx,f
+stories/components/Button/index.ts,f
+stories/components/ConfirmModal,d
+stories/components/ConfirmModal/ConfirmModal.module.css,f
+stories/components/ConfirmModal/ConfirmModal.tsx,f
+stories/components/ConfirmModal/index.ts,f
+stories/components/Container,d
+stories/components/Container/Container.module.css,f
+stories/components/Container/Container.tsx,f
+stories/components/Container/index.ts,f
+stories/components/Draggable,d
+stories/components/Draggable/Draggable.module.css,f
+stories/components/Draggable/Draggable.tsx,f
+stories/components/Draggable/draggable-svg.tsx,f
+stories/components/Draggable/index.ts,f
+stories/components/Droppable,d
+stories/components/Droppable/Droppable.module.css,f
+stories/components/Droppable/Droppable.tsx,f
+stories/components/Droppable/droppable-svg.tsx,f
+stories/components/Droppable/index.ts,f
+stories/components/FloatingControls,d
+stories/components/FloatingControls/FloatingControls.module.css,f
+stories/components/FloatingControls/FloatingControls.tsx,f
+stories/components/FloatingControls/index.ts,f
+stories/components/Grid,d
+stories/components/Grid/Grid.module.css,f
+stories/components/Grid/Grid.tsx,f
+stories/components/Grid/index.ts,f
+stories/components/GridContainer,d
+stories/components/GridContainer/GridContainer.module.css,f
+stories/components/GridContainer/GridContainer.tsx,f
+stories/components/GridContainer/index.ts,f
+stories/components/Item,d
+stories/components/Item/Item.module.css,f
+stories/components/Item/Item.tsx,f
+stories/components/Item/components,d
+stories/components/Item/components/Action,d
+stories/components/Item/components/Action/Action.module.css,f
+stories/components/Item/components/Action/Action.tsx,f
+stories/components/Item/components/Action/index.ts,f
+stories/components/Item/components/Handle,d
+stories/components/Item/components/Handle/Handle.tsx,f
+stories/components/Item/components/Handle/index.ts,f
+stories/components/Item/components/Remove,d
+stories/components/Item/components/Remove/Remove.tsx,f
+stories/components/Item/components/Remove/index.ts,f
+stories/components/Item/components/index.ts,f
+stories/components/Item/index.ts,f
+stories/components/List,d
+stories/components/List/List.module.css,f
+stories/components/List/List.tsx,f
+stories/components/List/index.ts,f
+stories/components/OverflowWrapper,d
+stories/components/OverflowWrapper/OverflowWrapper.module.css,f
+stories/components/OverflowWrapper/OverflowWrapper.tsx,f
+stories/components/OverflowWrapper/index.ts,f
+stories/components/Wrapper,d
+stories/components/Wrapper/Wrapper.module.css,f
+stories/components/Wrapper/Wrapper.tsx,f
+stories/components/Wrapper/index.ts,f
+stories/components/index.ts,f
+stories/utilities,d
+stories/utilities/createRange.ts,f
+stories/utilities/index.ts,f
+tsconfig.build.json,f
+tsconfig.json,f
+types,d
+types/css.d.ts,f
+types/global.d.ts,f
+yarn.lock,f

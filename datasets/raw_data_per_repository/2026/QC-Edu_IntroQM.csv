@@ -1,0 +1,813 @@
+.devcontainer,d
+.devcontainer/devcontainer.json,f
+.github,d
+.github/workflows,d
+.github/workflows/build.yml,f
+.gitignore,f
+.vscode,d
+.vscode/settings.json,f
+CNAME,f
+Dockerfile,f
+LICENSE,f
+README.md,f
+book,d
+book/ApproximateMethods.ipynb,f
+book/Final.md,f
+book/GradingDemo.html,f
+book/GradingDemo.ipynb,f
+book/HOandMorse.ipynb,f
+book/History.ipynb,f
+book/IntroExercise1.ipynb,f
+book/IntroExercise2.ipynb,f
+book/IntroTestExample.ipynb,f
+book/LICENSE,f
+book/ManyElSystems.ipynb,f
+book/MultiDExercise1.md,f
+book/OneElectronAtoms.ipynb,f
+book/ParticleIn1DBox.ipynb,f
+book/ParticleInMultiD.ipynb,f
+book/Postulates.ipynb,f
+book/SchrodingerEq.ipynb,f
+book/SchrodingerExercise1.ipynb,f
+book/SchrodingerExercise2.ipynb,f
+book/SchrodingerExercise3.md,f
+book/_config.yml,f
+book/_toc.yml,f
+book/abinitio.ipynb,f
+book/code_of_conduct.md,f
+book/contributing.md,f
+book/documents,d
+book/documents/1dimPinBox,d
+book/documents/1dimPinBox/Moments.md,f
+book/documents/2elatom.md,f
+book/documents/2elatom.pdf,f
+book/documents/AbInitio.pdf,f
+book/documents/AlexBainAngularMomentum.pdf,f
+book/documents/Chpt 1.pdf,f
+book/documents/Chpt 2.pdf,f
+book/documents/Chpt 4.pdf,f
+book/documents/Chpt 5.pdf,f
+book/documents/DumontBook.pdf,f
+book/documents/GitHub.md,f
+book/documents/HarmonicOscillator.pdf,f
+book/documents/Hatom.pdf,f
+book/documents/Heisenberg.pdf,f
+book/documents/IntroQM.pdf,f
+book/documents/JupyterNB.md,f
+book/documents/KramersRelation.pdf,f
+book/documents/Kramers__Relation.pdf,f
+book/documents/LaplacianProperties.md,f
+book/documents/LinAlgAnalogy.pdf,f
+book/documents/PES.pdf,f
+book/documents/PinBox.pdf,f
+book/documents/ReferenceConstantsConversionsMath.pdf,f
+book/documents/StudySheetKeyConcepts.pdf,f
+book/documents/atomsshort.pdf,f
+book/documents/laplacianproperties.pdf,f
+book/documents/molecules.pdf,f
+book/documents/objectives.md,f
+book/documents/quantum_summary.pdf,f
+book/documents/refs.md,f
+book/documents/spectroscopy.pdf,f
+book/documents/syllabus.pdf,f
+book/extracredit,d
+book/extracredit/.DS_Store,f
+book/extracredit/DumontProblems.pdf,f
+book/extracredit/assignments,d
+book/extracredit/assignments/A1.pdf,f
+book/extracredit/assignments/A1sol.pdf,f
+book/extracredit/assignments/A3.pdf,f
+book/extracredit/assignments/A3sol.pdf,f
+book/extracredit/assignments/Assignment10_answers.pdf,f
+book/extracredit/assignments/Assignment10_exercises10.pdf,f
+book/extracredit/assignments/Assignment11_answers.pdf,f
+book/extracredit/assignments/Assignment11_exercises11.pdf,f
+book/extracredit/assignments/Assignment12_answers.pdf,f
+book/extracredit/assignments/Assignment12_exercises12.pdf,f
+book/extracredit/assignments/Assignment13_answers.pdf,f
+book/extracredit/assignments/Assignment13_exercises13.pdf,f
+book/extracredit/assignments/Assignment14_answers.pdf,f
+book/extracredit/assignments/Assignment14_exercises14.pdf,f
+book/extracredit/assignments/Assignment15_answers.pdf,f
+book/extracredit/assignments/Assignment15_exercises15.pdf,f
+book/extracredit/assignments/Assignment16_answers.pdf,f
+book/extracredit/assignments/Assignment16_exercises16.pdf,f
+book/extracredit/assignments/Assignment17_answers1.pdf,f
+book/extracredit/assignments/Assignment17_exercises17.pdf,f
+book/extracredit/assignments/Assignment18_answers.pdf,f
+book/extracredit/assignments/Assignment18_exercises18.pdf,f
+book/extracredit/assignments/Assignment19_answers.pdf,f
+book/extracredit/assignments/Assignment19_exercises19.pdf,f
+book/extracredit/assignments/Assignment1_exercises1_answers.pdf,f
+book/extracredit/assignments/Assignment20_answers1.pdf,f
+book/extracredit/assignments/Assignment20_exercises20.pdf,f
+book/extracredit/assignments/Assignment21_answers.pdf,f
+book/extracredit/assignments/Assignment21_exercises21.pdf,f
+book/extracredit/assignments/Assignment22_answers.pdf,f
+book/extracredit/assignments/Assignment22_exercises22.pdf,f
+book/extracredit/assignments/Assignment23_answers.pdf,f
+book/extracredit/assignments/Assignment23_exercises23.pdf,f
+book/extracredit/assignments/Assignment2_answers.pdf,f
+book/extracredit/assignments/Assignment2_exercises2.pdf,f
+book/extracredit/assignments/Assignment3_answers.pdf,f
+book/extracredit/assignments/Assignment3_exercises3.pdf,f
+book/extracredit/assignments/Assignment4_answers.pdf,f
+book/extracredit/assignments/Assignment4_exercises4.pdf,f
+book/extracredit/assignments/Assignment5_answers.pdf,f
+book/extracredit/assignments/Assignment5_exercises5.pdf,f
+book/extracredit/assignments/Assignment6_answers.pdf,f
+book/extracredit/assignments/Assignment6_exercises6.pdf,f
+book/extracredit/assignments/Assignment7_answers.pdf,f
+book/extracredit/assignments/Assignment7_exercises7.pdf,f
+book/extracredit/assignments/Assignment8_answers.pdf,f
+book/extracredit/assignments/Assignment8_exercises8.pdf,f
+book/extracredit/assignments/Assignment9_answers.pdf,f
+book/extracredit/assignments/Assignment9_exercises9.pdf,f
+book/extracredit/assignments/HW1.pdf,f
+book/extracredit/assignments/HW2.pdf,f
+book/extracredit/assignments/HW3.pdf,f
+book/extracredit/assignments/Heisenberg.pdf,f
+book/extracredit/assignments/IntroQM.pdf,f
+book/extracredit/assignments/PinBox.pdf,f
+book/extracredit/assignments/Tutorial 1.pdf,f
+book/extracredit/assignments/Tutorial 1_Ans.pdf,f
+book/extracredit/assignments/Tutorial 2.pdf,f
+book/extracredit/assignments/Tutorial 2_Ans.pdf,f
+book/extracredit/assignments/Tutorial 3.pdf,f
+book/extracredit/assignments/Tutorial 3_Ans.pdf,f
+book/extracredit/assignments/Tutorial 4.pdf,f
+book/extracredit/assignments/Tutorial 4_Ans.pdf,f
+book/extracredit/assignments/Tutorial 5.pdf,f
+book/extracredit/assignments/Tutorial 5_Ans.pdf,f
+book/extracredit/assignments/Tutorial 6.pdf,f
+book/extracredit/assignments/Tutorial 6_Ans.pdf,f
+book/extracredit/assignments/Tutorial 7.pdf,f
+book/extracredit/assignments/Tutorial 7_Ans.pdf,f
+book/extracredit/assignments/Tutorial 8.pdf,f
+book/extracredit/assignments/Tutorial 8_Ans.pdf,f
+book/extracredit/assignments/Worksheet 1 Answer Page 1.jpg,f
+book/extracredit/assignments/Worksheet 1 Answer Page 2.jpg,f
+book/extracredit/assignments/Worksheet 1.pdf,f
+book/extracredit/assignments/Worksheet 2 Answer Page 1.jpg,f
+book/extracredit/assignments/Worksheet 2 Answer Page 2.jpg,f
+book/extracredit/assignments/Worksheet 2 Answer Page 3.jpg,f
+book/extracredit/assignments/Worksheet 2 Answer Page 4.jpg,f
+book/extracredit/assignments/Worksheet 2 Answer Page 5.jpg,f
+book/extracredit/assignments/Worksheet 2 Answer Page 6.jpg,f
+book/extracredit/assignments/Worksheet 2 Answer Page 7.jpg,f
+book/extracredit/assignments/Worksheet 2.pdf,f
+book/extracredit/assignments/Worksheet 3.pdf,f
+book/extracredit/assignments/Worksheet 4.pdf,f
+book/extracredit/assignments/Worksheet 5 Answer Key.pdf,f
+book/extracredit/assignments/Worksheet 5.pdf,f
+book/extracredit/assignments/Worksheet 6 Answer Key.pdf,f
+book/extracredit/assignments/Worksheet 6.pdf,f
+book/extracredit/assignments/Worksheet 7 Answer Key.pdf,f
+book/extracredit/assignments/Worksheet 7.pdf,f
+book/extracredit/assignments/Worksheet 8 Answer Key.pdf,f
+book/extracredit/assignments/Worksheet 8.pdf,f
+book/extracredit/assignments/a2.pdf,f
+book/extracredit/assignments/a2sol.pdf,f
+book/extracredit/assignments/a4.pdf,f
+book/extracredit/assignments/a4sol.pdf,f
+book/extracredit/assignments/a5.pdf,f
+book/extracredit/assignments/a5sol.pdf,f
+book/extracredit/assignments/a6.pdf,f
+book/extracredit/assignments/a6sol.pdf,f
+book/extracredit/assignments/a7.pdf,f
+book/extracredit/assignments/a7sol.pdf,f
+book/extracredit/assignments/a8.pdf,f
+book/extracredit/assignments/a8sol.pdf,f
+book/extracredit/exams,d
+book/extracredit/exams/DeferredFinal.1.pdf,f
+book/extracredit/exams/DeferredFinal.2.pdf,f
+book/extracredit/exams/DeferredFinal.3.pdf,f
+book/extracredit/exams/DeferredFinal.pdf,f
+book/extracredit/exams/DeferredFinal_2009.pdf,f
+book/extracredit/exams/ExamAtomsandMolecules.pdf,f
+book/extracredit/exams/FinalExam.pdf,f
+book/extracredit/exams/FinalExam2.pdf,f
+book/extracredit/exams/FinalExam3.pdf,f
+book/extracredit/exams/FinalExam4.pdf,f
+book/extracredit/exams/Final_2009.pdf,f
+book/extracredit/exams/MidTermexam13bb3.pdf,f
+book/extracredit/exams/MidTermexam2part13bb3.pdf,f
+book/extracredit/exams/MidTermexam2part23bb3.pdf,f
+book/extracredit/exams/Midterm1.pdf,f
+book/extracredit/exams/Midterm1_2009.pdf,f
+book/extracredit/exams/Midterm1b.pdf,f
+book/extracredit/exams/Midterm1c.pdf,f
+book/extracredit/exams/Midterm2.pdf,f
+book/extracredit/exams/Midterm2_2009.pdf,f
+book/extracredit/exams/Midterm2a.pdf,f
+book/extracredit/exams/Midterm2b.pdf,f
+book/extracredit/exams/Midterm3.pdf,f
+book/extracredit/exams/Midterm3a.pdf,f
+book/extracredit/exams/Midterm4.pdf,f
+book/extracredit/exams/Midterm4a.pdf,f
+book/extracredit/exams/RDumonFinalPractice.pdf,f
+book/extracredit/exams/RDumonMidterm1.pdf,f
+book/extracredit/exams/RDumontFinal.pdf,f
+book/extracredit/exams/RDumontFinalPracticeSolutions.pdf,f
+book/extracredit/exams/RDumontMidterm.pdf,f
+book/extracredit/exams/RDumontMidterm2.pdf,f
+book/extracredit/exams/RDumontMidtermB.pdf,f
+book/extracredit/exams/RDumontMidtermC.pdf,f
+book/extracredit/exams/RDumontMidtermPractice.pdf,f
+book/extracredit/exams/Test 1 key_2004.pdf,f
+book/extracredit/exams/Test 2 key_2004.pdf,f
+book/extracredit/exams/exam1.pdf,f
+book/extracredit/exams/exam2003.pdf,f
+book/extracredit/exams/exam2004.pdf,f
+book/extracredit/exams/examkey2_2003b.pdf,f
+book/extracredit/exams/examkey_2003a.pdf,f
+book/extracredit/exams/final exam key_2004.pdf,f
+book/extracredit/exams/final exam_2006.pdf,f
+book/extracredit/exams/final3bb3.pdf,f
+book/extracredit/exams/finalexam1_n_key.pdf,f
+book/extracredit/exams/mid-term 1.pdf,f
+book/extracredit/exams/mid-term 1_2006.pdf,f
+book/extracredit/exams/mid-term 1b_2006.pdf,f
+book/extracredit/exams/mid-term 2 key.pdf,f
+book/extracredit/exams/mid-term 2_2006.pdf,f
+book/extracredit/exams/test2003_12.pdf,f
+book/extracredit/exams/test2003_345.pdf,f
+book/extracredit/exams/test2004_12.pdf,f
+book/extracredit/exams/test2004_34.pdf,f
+book/extracredit/overview.md,f
+book/extracredit/problems,d
+book/extracredit/problems/HW1.pdf,f
+book/extracredit/problems/HW2.pdf,f
+book/extracredit/problems/HW3.pdf,f
+book/extracredit/problems/Problems 1.pdf,f
+book/extracredit/problems/Problems 2.pdf,f
+book/extracredit/problems/Problems 3.pdf,f
+book/extracredit/problems/RDumont Assignment 1 - Solutions.pdf,f
+book/extracredit/problems/RDumont Assignment 1.pdf,f
+book/extracredit/problems/RDumont Assignment 2 - Solutions.pdf,f
+book/extracredit/problems/RDumont Assignment 2.pdf,f
+book/extracredit/problems/Set 1.pdf,f
+book/extracredit/problems/Set 2.pdf,f
+book/extracredit/problems/Set 2A.pdf,f
+book/extracredit/problems/Set 2B.pdf,f
+book/extracredit/problems/Set 3.pdf,f
+book/extracredit/problems/Set 4.pdf,f
+book/extracredit/problems/Solutions 1.pdf,f
+book/extracredit/problems/Solutions 2.pdf,f
+book/extracredit/problems/Solutions 3.pdf,f
+book/extracredit/problems/Spectroscopy Problems.pdf,f
+book/extracredit/programming.md,f
+book/extracredit/quizzes,d
+book/extracredit/quizzes/AdvancedPinBox.pdf,f
+book/extracredit/quizzes/AngularMomentum.pdf,f
+book/extracredit/quizzes/AngularMomentumTermSymbols.pdf,f
+book/extracredit/quizzes/BornOppenheimerReview.pdf,f
+book/extracredit/quizzes/BornOppenheimerand1elAtom.pdf,f
+book/extracredit/quizzes/BornOppenheimerandAtoms.pdf,f
+book/extracredit/quizzes/HarmonicOscillator.pdf,f
+book/extracredit/quizzes/HarmonicOscillatorandParticleinRing.pdf,f
+book/extracredit/quizzes/Heisenberg.pdf,f
+book/extracredit/quizzes/IntroQM2.pdf,f
+book/extracredit/quizzes/IntroQM3.pdf,f
+book/extracredit/quizzes/IntroQMHarmonicOscillator.pdf,f
+book/extracredit/quizzes/IntroQMandPinBox.pdf,f
+book/extracredit/quizzes/IntroQMandPinBox2.pdf,f
+book/extracredit/quizzes/IntroQMandPinBox3.pdf,f
+book/extracredit/quizzes/IntroQMx.pdf,f
+book/extracredit/quizzes/LinearAlgebraPractice.pdf,f
+book/extracredit/quizzes/MOtheory.pdf,f
+book/extracredit/quizzes/MolecularOrbitals.pdf,f
+book/extracredit/quizzes/PinBox.pdf,f
+book/extracredit/quizzes/Q1_2005.pdf,f
+book/extracredit/quizzes/Q2_2005.pdf,f
+book/extracredit/quizzes/Q3_2005.pdf,f
+book/extracredit/quizzes/Q4_2005.pdf,f
+book/extracredit/quizzes/Q5_2005.pdf,f
+book/extracredit/quizzes/Q6_2005.pdf,f
+book/extracredit/quizzes/Q7_2005.pdf,f
+book/extracredit/quizzes/Quiz 1.pdf,f
+book/extracredit/quizzes/Quiz 10.pdf,f
+book/extracredit/quizzes/Quiz 10_2004.pdf,f
+book/extracredit/quizzes/Quiz 10_2006.pdf,f
+book/extracredit/quizzes/Quiz 11.pdf,f
+book/extracredit/quizzes/Quiz 11_2004.pdf,f
+book/extracredit/quizzes/Quiz 12.pdf,f
+book/extracredit/quizzes/Quiz 13.pdf,f
+book/extracredit/quizzes/Quiz 1_2004.pdf,f
+book/extracredit/quizzes/Quiz 1_2006.pdf,f
+book/extracredit/quizzes/Quiz 1a.pdf,f
+book/extracredit/quizzes/Quiz 1b.pdf,f
+book/extracredit/quizzes/Quiz 2 3bb3.pdf,f
+book/extracredit/quizzes/Quiz 2.pdf,f
+book/extracredit/quizzes/Quiz 2_2004.pdf,f
+book/extracredit/quizzes/Quiz 2_2006.pdf,f
+book/extracredit/quizzes/Quiz 2a.pdf,f
+book/extracredit/quizzes/Quiz 2b.pdf,f
+book/extracredit/quizzes/Quiz 2c.pdf,f
+book/extracredit/quizzes/Quiz 2d.pdf,f
+book/extracredit/quizzes/Quiz 2e.pdf,f
+book/extracredit/quizzes/Quiz 2f.pdf,f
+book/extracredit/quizzes/Quiz 3 3bb3.pdf,f
+book/extracredit/quizzes/Quiz 3.pdf,f
+book/extracredit/quizzes/Quiz 3_2004.pdf,f
+book/extracredit/quizzes/Quiz 3_2006.pdf,f
+book/extracredit/quizzes/Quiz 3a.pdf,f
+book/extracredit/quizzes/Quiz 3b.pdf,f
+book/extracredit/quizzes/Quiz 3c.pdf,f
+book/extracredit/quizzes/Quiz 3d.pdf,f
+book/extracredit/quizzes/Quiz 4.pdf,f
+book/extracredit/quizzes/Quiz 4_2004.pdf,f
+book/extracredit/quizzes/Quiz 4_2006.pdf,f
+book/extracredit/quizzes/Quiz 4a.pdf,f
+book/extracredit/quizzes/Quiz 4b.pdf,f
+book/extracredit/quizzes/Quiz 4c.pdf,f
+book/extracredit/quizzes/Quiz 4d.pdf,f
+book/extracredit/quizzes/Quiz 5 3bb3.pdf,f
+book/extracredit/quizzes/Quiz 5.pdf,f
+book/extracredit/quizzes/Quiz 5_2004.pdf,f
+book/extracredit/quizzes/Quiz 5_2006.pdf,f
+book/extracredit/quizzes/Quiz 5a.pdf,f
+book/extracredit/quizzes/Quiz 6 3bb3.pdf,f
+book/extracredit/quizzes/Quiz 6.pdf,f
+book/extracredit/quizzes/Quiz 6_2004.pdf,f
+book/extracredit/quizzes/Quiz 6_2006.pdf,f
+book/extracredit/quizzes/Quiz 7 3bb3.pdf,f
+book/extracredit/quizzes/Quiz 7.pdf,f
+book/extracredit/quizzes/Quiz 7_2004.pdf,f
+book/extracredit/quizzes/Quiz 7_2006.pdf,f
+book/extracredit/quizzes/Quiz 8.pdf,f
+book/extracredit/quizzes/Quiz 8_2004.pdf,f
+book/extracredit/quizzes/Quiz 8_2006.pdf,f
+book/extracredit/quizzes/Quiz 9.pdf,f
+book/extracredit/quizzes/Quiz 9_2004.pdf,f
+book/extracredit/quizzes/Quiz1.pdf,f
+book/extracredit/quizzes/Quiz10+11.pdf,f
+book/extracredit/quizzes/Quiz1_2003 (1).pdf,f
+book/extracredit/quizzes/Quiz1_2003 (2).pdf,f
+book/extracredit/quizzes/Quiz1_2003 (3).pdf,f
+book/extracredit/quizzes/Quiz1_2003 (4).pdf,f
+book/extracredit/quizzes/Quiz1_2003 (5).pdf,f
+book/extracredit/quizzes/Quiz1_2003 (6).pdf,f
+book/extracredit/quizzes/Quiz2.pdf,f
+book/extracredit/quizzes/Quiz3.pdf,f
+book/extracredit/quizzes/Quiz4.pdf,f
+book/extracredit/quizzes/Quiz5.pdf,f
+book/extracredit/quizzes/Quiz6.pdf,f
+book/extracredit/quizzes/Quiz7.pdf,f
+book/extracredit/quizzes/Quiz8+9.pdf,f
+book/extracredit/quizzes/SPECTRUM1.jpg,f
+book/extracredit/quizzes/SPECTRUM2.jpg,f
+book/extracredit/quizzes/Test 1_2003 (1).pdf,f
+book/extracredit/quizzes/Test 1_2003 (2).pdf,f
+book/extracredit/quizzes/VariationalPrincipleandBornOppenheimer.pdf,f
+book/extracredit/quizzes/WS1x.pdf,f
+book/extracredit/quizzes/WS2.pdf,f
+book/extracredit/quizzes/WS3.pdf,f
+book/extracredit/quizzes/quiz1done.txt,f
+book/extracredit/quizzes/quiz2done.txt,f
+book/extracredit/quizzes/quiz3.txt,f
+book/extracredit/quizzes/quiz4.txt,f
+book/extracredit/quizzes/quiz5.txt,f
+book/extracredit/quizzes/quiz6+7.txt,f
+book/extracredit/quizzes/quiz8.txt,f
+book/favicon.png,f
+book/grading.ipynb,f
+book/jupyter.ipynb,f
+book/last_tht_provoke.html,f
+book/last_tht_provoke.md,f
+book/last_tht_provoke_files,d
+book/last_tht_provoke_files/libs,d
+book/last_tht_provoke_files/libs/bootstrap,d
+book/last_tht_provoke_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css,f
+book/last_tht_provoke_files/libs/bootstrap/bootstrap-icons.css,f
+book/last_tht_provoke_files/libs/bootstrap/bootstrap-icons.woff,f
+book/last_tht_provoke_files/libs/bootstrap/bootstrap.min.js,f
+book/last_tht_provoke_files/libs/clipboard,d
+book/last_tht_provoke_files/libs/clipboard/clipboard.min.js,f
+book/last_tht_provoke_files/libs/quarto-html,d
+book/last_tht_provoke_files/libs/quarto-html/anchor.min.js,f
+book/last_tht_provoke_files/libs/quarto-html/axe,d
+book/last_tht_provoke_files/libs/quarto-html/axe/axe-check.js,f
+book/last_tht_provoke_files/libs/quarto-html/popper.min.js,f
+book/last_tht_provoke_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css,f
+book/last_tht_provoke_files/libs/quarto-html/quarto.js,f
+book/last_tht_provoke_files/libs/quarto-html/tabsets,d
+book/last_tht_provoke_files/libs/quarto-html/tabsets/tabsets.js,f
+book/last_tht_provoke_files/libs/quarto-html/tippy.css,f
+book/last_tht_provoke_files/libs/quarto-html/tippy.umd.min.js,f
+book/license.md,f
+book/linkedFiles,d
+book/linkedFiles/.DS_Store,f
+book/linkedFiles/.quarto,d
+book/linkedFiles/.quarto/xref,d
+book/linkedFiles/.quarto/xref/3959be3e,f
+book/linkedFiles/.quarto/xref/INDEX,f
+book/linkedFiles/1024px-Particle2D.svg.png,f
+book/linkedFiles/AlaviHuckel.pdf,f
+book/linkedFiles/CyanineDyes.png,f
+book/linkedFiles/CyanineDyes.svg,f
+book/linkedFiles/GraveSchrodinger.png,f
+book/linkedFiles/H2OrbitalsAnimation.gif,f
+book/linkedFiles/HpsiEpsiCarlos.jpg,f
+book/linkedFiles/Jupyter.png,f
+book/linkedFiles/JupyterPythonNumpy.png,f
+book/linkedFiles/MVZL4.jpg,f
+book/linkedFiles/Orbital_3p1-3px_animation.gif,f
+book/linkedFiles/Orbital_p1-px_animation.gif,f
+book/linkedFiles/Particle3Dbox.png,f
+book/linkedFiles/Perturbation.jpg,f
+book/linkedFiles/PinBoxDivided.png,f
+book/linkedFiles/QuantumHarmonicOscillatorAnimation.gif,f
+book/linkedFiles/Questions.html,f
+book/linkedFiles/Questions.ipynb,f
+book/linkedFiles/Questions_files,d
+book/linkedFiles/Questions_files/libs,d
+book/linkedFiles/Questions_files/libs/bootstrap,d
+book/linkedFiles/Questions_files/libs/bootstrap/bootstrap-icons.css,f
+book/linkedFiles/Questions_files/libs/bootstrap/bootstrap-icons.woff,f
+book/linkedFiles/Questions_files/libs/bootstrap/bootstrap.min.css,f
+book/linkedFiles/Questions_files/libs/bootstrap/bootstrap.min.js,f
+book/linkedFiles/Questions_files/libs/clipboard,d
+book/linkedFiles/Questions_files/libs/clipboard/clipboard.min.js,f
+book/linkedFiles/Questions_files/libs/quarto-html,d
+book/linkedFiles/Questions_files/libs/quarto-html/anchor.min.js,f
+book/linkedFiles/Questions_files/libs/quarto-html/popper.min.js,f
+book/linkedFiles/Questions_files/libs/quarto-html/quarto-syntax-highlighting.css,f
+book/linkedFiles/Questions_files/libs/quarto-html/quarto.js,f
+book/linkedFiles/Questions_files/libs/quarto-html/tippy.css,f
+book/linkedFiles/Questions_files/libs/quarto-html/tippy.umd.min.js,f
+book/linkedFiles/Remdesivir.png,f
+book/linkedFiles/SchrodingerHJeq.pdf,f
+book/linkedFiles/Slides,d
+book/linkedFiles/Slides/Slides,d
+book/linkedFiles/Slides/Slides/Lect-00.pdf,f
+book/linkedFiles/Slides/Slides/Lect-01.pdf,f
+book/linkedFiles/Slides/Slides/Lect-02.pdf,f
+book/linkedFiles/Slides/Slides/Lect-03.pdf,f
+book/linkedFiles/Slides/Slides/Lect-04.pdf,f
+book/linkedFiles/Slides/Slides/Lect-05.pdf,f
+book/linkedFiles/Slides/Slides/Lect-06.pdf,f
+book/linkedFiles/Slides/Slides/Lect-07.pdf,f
+book/linkedFiles/Slides/Slides/Lect-09.pdf,f
+book/linkedFiles/Slides/Slides/Lect-10.pdf,f
+book/linkedFiles/Slides/Slides/Lect-11.pdf,f
+book/linkedFiles/Slides/Slides/Lect-12.pdf,f
+book/linkedFiles/Slides/Slides/Lect-13.pdf,f
+book/linkedFiles/Slides/Slides/Lect-14.pdf,f
+book/linkedFiles/Slides/Slides/Lect-15.pdf,f
+book/linkedFiles/Slides/Slides/Lect-16.pdf,f
+book/linkedFiles/Slides/Slides/Lect-17.pdf,f
+book/linkedFiles/Slides/Slides/Lect-18.pdf,f
+book/linkedFiles/Slides/Slides/Lect-19.pdf,f
+book/linkedFiles/Slides/Slides/Lect-20.pdf,f
+book/linkedFiles/Slides/Slides/Lect-21.pdf,f
+book/linkedFiles/Slides/Slides/Lect-22.pdf,f
+book/linkedFiles/Slides/Slides/Lect-23.pdf,f
+book/linkedFiles/Slides/Slides/Lect-24.pdf,f
+book/linkedFiles/Slides/Slides/Lect-25.pdf,f
+book/linkedFiles/Slides/Slides/Lect-26.pdf,f
+book/linkedFiles/Slides/Slides/Lect-27.pdf,f
+book/linkedFiles/Slides/Slides/Lect-28.pdf,f
+book/linkedFiles/Slides/Slides/Lect-29.pdf,f
+book/linkedFiles/Slides/Slides/Lect-30.pdf,f
+book/linkedFiles/Slides/Slides/Lect-31.pdf,f
+book/linkedFiles/Slides/__MACOSX,d
+book/linkedFiles/Slides/__MACOSX/Slides,d
+book/linkedFiles/Slides/__MACOSX/Slides/._.DS_Store,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-07.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-13.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-14.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-15.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-18.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-19.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-20.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-21.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-22.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-23.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-24.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-26.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-30.pdf,f
+book/linkedFiles/Slides/__MACOSX/Slides/._Lect-31.pdf,f
+book/linkedFiles/SolvayBerny.jfif,f
+book/linkedFiles/Spectroscopy.jpg,f
+book/linkedFiles/SternGerlach3.jpg,f
+book/linkedFiles/The_Well_(Quantum_Corral).jpg,f
+book/linkedFiles/TrainWreck.jpg,f
+book/linkedFiles/TrigIdentities.md,f
+book/linkedFiles/Vibrating_drum_Bessel_function.gif,f
+book/linkedFiles/butadiene.bmp,f
+book/linkedFiles/butadiene.png,f
+book/linkedFiles/codecademy.png,f
+book/linkedFiles/colortemp.jpg,f
+book/linkedFiles/cyanine.jfif,f
+book/linkedFiles/formula.md,f
+book/linkedFiles/gradesdemo.mp4,f
+book/linkedFiles/hydrogenic_wfn_sympy.ipynb,f
+book/linkedFiles/noun-schrodingers-cat-2602706.jpg,f
+book/linkedFiles/numpy.png,f
+book/linkedFiles/photoelectric.png,f
+book/linkedFiles/pinbox2d.png,f
+book/linkedFiles/planewave1D.gif,f
+book/linkedFiles/python.png,f
+book/linkedFiles/utility files,d
+book/linkedFiles/utility files/CyanineDyes.cdxml,f
+book/linkedFiles/utility files/CyanineMOs.cdxml,f
+book/linkedFiles/utility files/logoLastQCEdularge.cdxml,f
+book/linkedFiles/versioncontrol.gif,f
+book/linkedFiles/versioncontrol.png,f
+book/linkedFiles/yinyangcat.png,f
+book/logo.png,f
+book/main_content.md,f
+book/notes,d
+book/notes/.DS_Store,f
+book/notes/html,d
+book/notes/html/.DS_Store,f
+book/notes/html/ApproximateMethods.html,f
+book/notes/html/Final Exam Part 3.html,f
+book/notes/html/History.html,f
+book/notes/html/ManyElSystems.html,f
+book/notes/html/OneElectronAtoms.html,f
+book/notes/html/ParticleIn1DBox.html,f
+book/notes/html/ParticleIn1DBox_files,d
+book/notes/html/ParticleIn1DBox_files/CyanineDyes.svg,f
+book/notes/html/ParticleIn1DBox_files/InfiniteSquareWellAnimation.gif,f
+book/notes/html/ParticleIn1DBox_files/Infinite_potential_well-en.svg.png,f
+book/notes/html/ParticleIn1DBox_files/MathJax.js.download,f
+book/notes/html/ParticleIn1DBox_files/cyanine.jfif,f
+book/notes/html/ParticleIn1DBox_files/require.min.js.download,f
+book/notes/html/ParticleInMultiD.html,f
+book/notes/html/Postulates.html,f
+book/notes/html/SchrodingerEq.html,f
+book/notes/html/jupyter.html,f
+book/notes/html/test.html,f
+book/pics,d
+book/pics/1.png,f
+book/pics/10.png,f
+book/pics/11.png,f
+book/pics/12.png,f
+book/pics/13.png,f
+book/pics/14.png,f
+book/pics/15.png,f
+book/pics/16.png,f
+book/pics/17.png,f
+book/pics/18.png,f
+book/pics/2.png,f
+book/pics/3.png,f
+book/pics/4.png,f
+book/pics/5.png,f
+book/pics/6.png,f
+book/pics/7.png,f
+book/pics/8.png,f
+book/pics/9.png,f
+book/problems,d
+book/problems/.quarto,d
+book/problems/.quarto/xref,d
+book/problems/.quarto/xref/INDEX,f
+book/problems/.quarto/xref/efb90d80,f
+book/problems/Assignment_1_2026.md,f
+book/problems/Assignment_2_2026.md,f
+book/problems/Assignment_3_2026.md,f
+book/problems/Assignment_4_2026.md,f
+book/problems/EEM.html,f
+book/problems/EEM.ipynb,f
+book/problems/EEM_files,d
+book/problems/EEM_files/libs,d
+book/problems/EEM_files/libs/bootstrap,d
+book/problems/EEM_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css,f
+book/problems/EEM_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/EEM_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/EEM_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/EEM_files/libs/clipboard,d
+book/problems/EEM_files/libs/clipboard/clipboard.min.js,f
+book/problems/EEM_files/libs/quarto-html,d
+book/problems/EEM_files/libs/quarto-html/anchor.min.js,f
+book/problems/EEM_files/libs/quarto-html/axe,d
+book/problems/EEM_files/libs/quarto-html/axe/axe-check.js,f
+book/problems/EEM_files/libs/quarto-html/popper.min.js,f
+book/problems/EEM_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css,f
+book/problems/EEM_files/libs/quarto-html/quarto.js,f
+book/problems/EEM_files/libs/quarto-html/tabsets,d
+book/problems/EEM_files/libs/quarto-html/tabsets/tabsets.js,f
+book/problems/EEM_files/libs/quarto-html/tippy.css,f
+book/problems/EEM_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/ExamInstructions.md,f
+book/problems/ExamPart1.md,f
+book/problems/Final Exam Part 1.ipynb,f
+book/problems/Final_Project_Ideas.md,f
+book/problems/HF_dft.html,f
+book/problems/HF_dft.ipynb,f
+book/problems/HF_dft_files,d
+book/problems/HF_dft_files/libs,d
+book/problems/HF_dft_files/libs/bootstrap,d
+book/problems/HF_dft_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css,f
+book/problems/HF_dft_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/HF_dft_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/HF_dft_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/HF_dft_files/libs/clipboard,d
+book/problems/HF_dft_files/libs/clipboard/clipboard.min.js,f
+book/problems/HF_dft_files/libs/quarto-html,d
+book/problems/HF_dft_files/libs/quarto-html/anchor.min.js,f
+book/problems/HF_dft_files/libs/quarto-html/axe,d
+book/problems/HF_dft_files/libs/quarto-html/axe/axe-check.js,f
+book/problems/HF_dft_files/libs/quarto-html/popper.min.js,f
+book/problems/HF_dft_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css,f
+book/problems/HF_dft_files/libs/quarto-html/quarto.js,f
+book/problems/HF_dft_files/libs/quarto-html/tabsets,d
+book/problems/HF_dft_files/libs/quarto-html/tabsets/tabsets.js,f
+book/problems/HF_dft_files/libs/quarto-html/tippy.css,f
+book/problems/HF_dft_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/Hirshfeld_conventional.ipynb,f
+book/problems/IntroQM.md,f
+book/problems/Jupyter.md,f
+book/problems/JupyterPythonNumpy.md,f
+book/problems/Jupyter_demo.ipynb,f
+book/problems/KratzerFues.md,f
+book/problems/Midterm1_2026.html,f
+book/problems/Midterm1_2026.md,f
+book/problems/Midterm1_2026_files,d
+book/problems/Midterm1_2026_files/libs,d
+book/problems/Midterm1_2026_files/libs/bootstrap,d
+book/problems/Midterm1_2026_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css,f
+book/problems/Midterm1_2026_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/Midterm1_2026_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/Midterm1_2026_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/Midterm1_2026_files/libs/clipboard,d
+book/problems/Midterm1_2026_files/libs/clipboard/clipboard.min.js,f
+book/problems/Midterm1_2026_files/libs/quarto-html,d
+book/problems/Midterm1_2026_files/libs/quarto-html/anchor.min.js,f
+book/problems/Midterm1_2026_files/libs/quarto-html/axe,d
+book/problems/Midterm1_2026_files/libs/quarto-html/axe/axe-check.js,f
+book/problems/Midterm1_2026_files/libs/quarto-html/popper.min.js,f
+book/problems/Midterm1_2026_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css,f
+book/problems/Midterm1_2026_files/libs/quarto-html/quarto.js,f
+book/problems/Midterm1_2026_files/libs/quarto-html/tabsets,d
+book/problems/Midterm1_2026_files/libs/quarto-html/tabsets/tabsets.js,f
+book/problems/Midterm1_2026_files/libs/quarto-html/tippy.css,f
+book/problems/Midterm1_2026_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/Midterm2_2026.html,f
+book/problems/Midterm2_2026.md,f
+book/problems/Midterm2_2026_files,d
+book/problems/Midterm2_2026_files/libs,d
+book/problems/Midterm2_2026_files/libs/bootstrap,d
+book/problems/Midterm2_2026_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css,f
+book/problems/Midterm2_2026_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/Midterm2_2026_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/Midterm2_2026_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/Midterm2_2026_files/libs/clipboard,d
+book/problems/Midterm2_2026_files/libs/clipboard/clipboard.min.js,f
+book/problems/Midterm2_2026_files/libs/quarto-html,d
+book/problems/Midterm2_2026_files/libs/quarto-html/anchor.min.js,f
+book/problems/Midterm2_2026_files/libs/quarto-html/axe,d
+book/problems/Midterm2_2026_files/libs/quarto-html/axe/axe-check.js,f
+book/problems/Midterm2_2026_files/libs/quarto-html/popper.min.js,f
+book/problems/Midterm2_2026_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css,f
+book/problems/Midterm2_2026_files/libs/quarto-html/quarto.js,f
+book/problems/Midterm2_2026_files/libs/quarto-html/tabsets,d
+book/problems/Midterm2_2026_files/libs/quarto-html/tabsets/tabsets.js,f
+book/problems/Midterm2_2026_files/libs/quarto-html/tippy.css,f
+book/problems/Midterm2_2026_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/Midterm3_2026.html,f
+book/problems/Midterm3_2026.md,f
+book/problems/Midterm3_2026_files,d
+book/problems/Midterm3_2026_files/libs,d
+book/problems/Midterm3_2026_files/libs/bootstrap,d
+book/problems/Midterm3_2026_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css,f
+book/problems/Midterm3_2026_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/Midterm3_2026_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/Midterm3_2026_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/Midterm3_2026_files/libs/clipboard,d
+book/problems/Midterm3_2026_files/libs/clipboard/clipboard.min.js,f
+book/problems/Midterm3_2026_files/libs/quarto-html,d
+book/problems/Midterm3_2026_files/libs/quarto-html/anchor.min.js,f
+book/problems/Midterm3_2026_files/libs/quarto-html/axe,d
+book/problems/Midterm3_2026_files/libs/quarto-html/axe/axe-check.js,f
+book/problems/Midterm3_2026_files/libs/quarto-html/popper.min.js,f
+book/problems/Midterm3_2026_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css,f
+book/problems/Midterm3_2026_files/libs/quarto-html/quarto.js,f
+book/problems/Midterm3_2026_files/libs/quarto-html/tabsets,d
+book/problems/Midterm3_2026_files/libs/quarto-html/tabsets/tabsets.js,f
+book/problems/Midterm3_2026_files/libs/quarto-html/tippy.css,f
+book/problems/Midterm3_2026_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/Midterm4_2026.md,f
+book/problems/Midterm6_2026.md,f
+book/problems/Tutorial_0.ipynb,f
+book/problems/ch2o_q+0.fchk,f
+book/problems/dichloropyridine26_q0.fchk,f
+book/problems/energy_wavefunction_approx.md,f
+book/problems/final.html,f
+book/problems/final.md,f
+book/problems/final.qmd,f
+book/problems/final_files,d
+book/problems/final_files/libs,d
+book/problems/final_files/libs/bootstrap,d
+book/problems/final_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/final_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/final_files/libs/bootstrap/bootstrap.min.css,f
+book/problems/final_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/final_files/libs/clipboard,d
+book/problems/final_files/libs/clipboard/clipboard.min.js,f
+book/problems/final_files/libs/quarto-html,d
+book/problems/final_files/libs/quarto-html/anchor.min.js,f
+book/problems/final_files/libs/quarto-html/popper.min.js,f
+book/problems/final_files/libs/quarto-html/quarto-syntax-highlighting.css,f
+book/problems/final_files/libs/quarto-html/quarto.js,f
+book/problems/final_files/libs/quarto-html/tippy.css,f
+book/problems/final_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/ghclassroom.md,f
+book/problems/ghfundamentals.ipynb,f
+book/problems/huckel_theory.ipynb,f
+book/problems/huckel_theory_demo.ipynb,f
+book/problems/kl_slsqp_results.json,f
+book/problems/midterm1.html,f
+book/problems/midterm1.qmd,f
+book/problems/midterm1_files,d
+book/problems/midterm1_files/libs,d
+book/problems/midterm1_files/libs/bootstrap,d
+book/problems/midterm1_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/midterm1_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/midterm1_files/libs/bootstrap/bootstrap.min.css,f
+book/problems/midterm1_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/midterm1_files/libs/clipboard,d
+book/problems/midterm1_files/libs/clipboard/clipboard.min.js,f
+book/problems/midterm1_files/libs/quarto-html,d
+book/problems/midterm1_files/libs/quarto-html/anchor.min.js,f
+book/problems/midterm1_files/libs/quarto-html/popper.min.js,f
+book/problems/midterm1_files/libs/quarto-html/quarto-syntax-highlighting.css,f
+book/problems/midterm1_files/libs/quarto-html/quarto.js,f
+book/problems/midterm1_files/libs/quarto-html/tippy.css,f
+book/problems/midterm1_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/midterm2.html,f
+book/problems/midterm2.qmd,f
+book/problems/midterm2_files,d
+book/problems/midterm2_files/libs,d
+book/problems/midterm2_files/libs/bootstrap,d
+book/problems/midterm2_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/midterm2_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/midterm2_files/libs/bootstrap/bootstrap.min.css,f
+book/problems/midterm2_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/midterm2_files/libs/clipboard,d
+book/problems/midterm2_files/libs/clipboard/clipboard.min.js,f
+book/problems/midterm2_files/libs/quarto-html,d
+book/problems/midterm2_files/libs/quarto-html/anchor.min.js,f
+book/problems/midterm2_files/libs/quarto-html/popper.min.js,f
+book/problems/midterm2_files/libs/quarto-html/quarto-syntax-highlighting.css,f
+book/problems/midterm2_files/libs/quarto-html/quarto.js,f
+book/problems/midterm2_files/libs/quarto-html/tippy.css,f
+book/problems/midterm2_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/midterm3.md,f
+book/problems/midterms_2025.html,f
+book/problems/midterms_2025.md,f
+book/problems/midterms_2025_files,d
+book/problems/midterms_2025_files/libs,d
+book/problems/midterms_2025_files/libs/bootstrap,d
+book/problems/midterms_2025_files/libs/bootstrap/bootstrap-933a14f46f0e4d1503cecf416b5e09b4.min.css,f
+book/problems/midterms_2025_files/libs/bootstrap/bootstrap-icons.css,f
+book/problems/midterms_2025_files/libs/bootstrap/bootstrap-icons.woff,f
+book/problems/midterms_2025_files/libs/bootstrap/bootstrap.min.js,f
+book/problems/midterms_2025_files/libs/clipboard,d
+book/problems/midterms_2025_files/libs/clipboard/clipboard.min.js,f
+book/problems/midterms_2025_files/libs/quarto-html,d
+book/problems/midterms_2025_files/libs/quarto-html/anchor.min.js,f
+book/problems/midterms_2025_files/libs/quarto-html/popper.min.js,f
+book/problems/midterms_2025_files/libs/quarto-html/quarto-syntax-highlighting-29e2c20b02301cfff04dc8050bf30c7e.css,f
+book/problems/midterms_2025_files/libs/quarto-html/quarto.js,f
+book/problems/midterms_2025_files/libs/quarto-html/tippy.css,f
+book/problems/midterms_2025_files/libs/quarto-html/tippy.umd.min.js,f
+book/problems/numpy.md,f
+book/problems/pics_ghf,d
+book/problems/pics_ghf/1.png,f
+book/problems/pics_ghf/2.png,f
+book/problems/pics_ghf/3.png,f
+book/problems/pics_ghf/4.png,f
+book/problems/pics_t0,d
+book/problems/pics_t0/1.png,f
+book/problems/pics_t0/10.png,f
+book/problems/pics_t0/11.png,f
+book/problems/pics_t0/12.png,f
+book/problems/pics_t0/13.png,f
+book/problems/pics_t0/14.png,f
+book/problems/pics_t0/15.png,f
+book/problems/pics_t0/16.png,f
+book/problems/pics_t0/2.png,f
+book/problems/pics_t0/3.png,f
+book/problems/pics_t0/4.png,f
+book/problems/pics_t0/5.png,f
+book/problems/pics_t0/6.png,f
+book/problems/pics_t0/7.png,f
+book/problems/pics_t0/9.png,f
+book/problems/python.md,f
+book/problems/question11.md,f
+book/problems/tutorial_1.ipynb,f
+book/problems/water.xyz,f
+book/x4_mocked.ipynb,f
+code_of_conduct.md,f
+contributing.md,f
+delete_repos.ipynb,f
+get-pip.py,f
+license.md,f
+presentations,d
+presentations/0_IntroVideo.mp4,f
+presentations/0_IntroVideo.pdf,f
+presentations/1_IntroQM.mp4,f
+presentations/1_IntroQM.pdf,f
+requirements.txt,f

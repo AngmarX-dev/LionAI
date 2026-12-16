@@ -1,0 +1,197 @@
+.env.example,f
+.github,d
+.github/assets,d
+.github/assets/Banner-light.png,f
+.github/assets/banner.png,f
+.github/assets/icon.png,f
+.github/assets/peargent.png,f
+.github/copilot-instructions.md,f
+.github/workflows,d
+.github/workflows/pr-label-test.yml,f
+.github/workflows/pr-publish-test.yml,f
+.github/workflows/pr-test.yml,f
+.github/workflows/publish-test.yml,f
+.github/workflows/publish.yml,f
+.gitignore,f
+CHANGELOG.md,f
+CONTRIBUTING.md,f
+LICENSE,f
+MANIFEST.in,f
+README.md,f
+examples,d
+examples/01-getting-started,d
+examples/01-getting-started/anthropic_example.py,f
+examples/01-getting-started/basic_agent.py,f
+examples/01-getting-started/quickstart.py,f
+examples/02-tools,d
+examples/02-tools/TOOL_DECORATOR_GUIDE.md,f
+examples/02-tools/basic_tools.py,f
+examples/02-tools/datetime_advanced.py,f
+examples/02-tools/datetime_basic.py,f
+examples/02-tools/discord_advanced.py,f
+examples/02-tools/discord_basic.py,f
+examples/02-tools/email_advanced.py,f
+examples/02-tools/email_basic.py,f
+examples/02-tools/parallel_tools.py,f
+examples/02-tools/text_extraction.py,f
+examples/02-tools/text_extraction_advanced.py,f
+examples/02-tools/tool_decorator.py,f
+examples/02-tools/tool_error_handling.py,f
+examples/02-tools/tool_retry.py,f
+examples/02-tools/tool_timeout.py,f
+examples/02-tools/tool_validation.py,f
+examples/02-tools/websearch_advanced.py,f
+examples/02-tools/websearch_basic.py,f
+examples/02-tools/wikipedia_advanced.py,f
+examples/02-tools/wikipedia_basic.py,f
+examples/03-agent-pools,d
+examples/03-agent-pools/README.md,f
+examples/03-agent-pools/basic_pool.py,f
+examples/04-history,d
+examples/04-history/basic_history.py,f
+examples/04-history/history_all_methods.py,f
+examples/04-history/postgresql_history.py,f
+examples/04-history/redis_history.py,f
+examples/04-history/sqlite_history.py,f
+examples/05-tracing,d
+examples/05-tracing/advanced_tracing.py,f
+examples/05-tracing/cost_tracking.py,f
+examples/05-tracing/custom_tables.py,f
+examples/05-tracing/metrics.py,f
+examples/05-tracing/postgres_tracing.py,f
+examples/05-tracing/sqlite_tracing.py,f
+examples/06-streaming,d
+examples/06-streaming/async_streaming.py,f
+examples/06-streaming/basic_streaming.py,f
+examples/06-streaming/streaming_with_tracing.py,f
+examples/07-structured-output,d
+examples/07-structured-output/advanced_structured.py,f
+examples/07-structured-output/basic_structured.py,f
+examples/07-structured-output/comparison.py,f
+examples/07-structured-output/nested_structured.py,f
+examples/08-advanced,d
+examples/08-advanced/research_expert.py,f
+examples/08-advanced/routing_agent.py,f
+examples/08-advanced/story_generator.py,f
+examples/09-routing,d
+examples/09-routing/README.md,f
+examples/09-routing/custom_router_basic.py,f
+examples/09-routing/custom_router_conditional.py,f
+examples/09-routing/custom_router_statebased.py,f
+examples/09-routing/router_comparison.py,f
+examples/09-routing/router_with_agent_access.py,f
+examples/Practical Examples,d
+examples/Practical Examples/README.md,f
+examples/Practical Examples/code-generator,d
+examples/Practical Examples/code-generator/README.md,f
+examples/Practical Examples/code-generator/code_generator.py,f
+examples/Practical Examples/code-generator/main.py,f
+examples/Practical Examples/code-reviewer,d
+examples/Practical Examples/code-reviewer/README.md,f
+examples/Practical Examples/code-reviewer/code_reviewer.py,f
+examples/Practical Examples/code-reviewer/main.py,f
+examples/Practical Examples/code-reviewer/sample_code_to_review.py,f
+examples/Practical Examples/fiction-writer,d
+examples/Practical Examples/fiction-writer/README.md,f
+examples/Practical Examples/fiction-writer/fiction_writer.py,f
+examples/Practical Examples/fiction-writer/main.py,f
+examples/Practical Examples/knowledge-extractor,d
+examples/Practical Examples/knowledge-extractor/README.md,f
+examples/Practical Examples/knowledge-extractor/knowledge_extractor.py,f
+examples/Practical Examples/knowledge-extractor/main.py,f
+examples/Practical Examples/knowledge-extractor/sample_docs,d
+examples/Practical Examples/knowledge-extractor/sample_docs/agents.py,f
+examples/Practical Examples/knowledge-extractor/sample_docs/architecture.md,f
+examples/Practical Examples/knowledge-extractor/sample_docs/intro.md,f
+examples/Practical Examples/knowledge-extractor/sample_docs/setup.txt,f
+examples/README.md,f
+examples/generate_complex_atlas.py,f
+examples/verify_atlas.py,f
+peargent,d
+peargent/__init__.py,f
+peargent/_config,d
+peargent/_config/__init__.py,f
+peargent/_config/history.py,f
+peargent/_core,d
+peargent/_core/__init__.py,f
+peargent/_core/agent.py,f
+peargent/_core/pool.py,f
+peargent/_core/router.py,f
+peargent/_core/state.py,f
+peargent/_core/stopping.py,f
+peargent/_core/streaming.py,f
+peargent/_core/tool.py,f
+peargent/_templates,d
+peargent/_templates/follow_up_prompt.j2,f
+peargent/_templates/no_tools_prompt.j2,f
+peargent/_templates/routing_prompt.j2,f
+peargent/_templates/structured_output_prompt.j2,f
+peargent/_templates/summarization_prompt.j2,f
+peargent/_templates/tools_prompt.j2,f
+peargent/atlas,d
+peargent/atlas/__init__.py,f
+peargent/atlas/loader.py,f
+peargent/atlas/serializer.py,f
+peargent/cli.py,f
+peargent/history,d
+peargent/history/__init__.py,f
+peargent/history/history.py,f
+peargent/models,d
+peargent/models/__init__.py,f
+peargent/models/anthropic.py,f
+peargent/models/azure_openai.py,f
+peargent/models/base.py,f
+peargent/models/gemini.py,f
+peargent/models/groq.py,f
+peargent/models/openai.py,f
+peargent/observability,d
+peargent/observability/__init__.py,f
+peargent/observability/async_database_store.py,f
+peargent/observability/context.py,f
+peargent/observability/cost_tracker.py,f
+peargent/observability/database_store.py,f
+peargent/observability/formatters.py,f
+peargent/observability/migrations,d
+peargent/observability/migrations/postgres,d
+peargent/observability/migrations/postgres/001_initial_schema.sql,f
+peargent/observability/migrations/sqlite,d
+peargent/observability/migrations/sqlite/001_initial_schema.sql,f
+peargent/observability/redis_store.py,f
+peargent/observability/span.py,f
+peargent/observability/store.py,f
+peargent/observability/trace.py,f
+peargent/observability/tracer.py,f
+peargent/storage,d
+peargent/storage/__init__.py,f
+peargent/storage/base.py,f
+peargent/storage/file.py,f
+peargent/storage/postgresql.py,f
+peargent/storage/redis.py,f
+peargent/storage/session_buffer.py,f
+peargent/storage/sqlite.py,f
+peargent/storage/storage_types.py,f
+peargent/tools,d
+peargent/tools/__init__.py,f
+peargent/tools/datetime_tool.py,f
+peargent/tools/discord_tool.py,f
+peargent/tools/email_tool.py,f
+peargent/tools/math_tool.py,f
+peargent/tools/text_extraction_tool.py,f
+peargent/tools/websearch_tool.py,f
+peargent/tools/wikipedia_tool.py,f
+pyproject.toml,f
+requirements.txt,f
+tests,d
+tests/test_agent.py,f
+tests/test_anthropic.py,f
+tests/test_datetime.py,f
+tests/test_discord.py,f
+tests/test_email.py,f
+tests/test_pear_serialization.py,f
+tests/test_persona.py,f
+tests/test_pool.py,f
+tests/test_smoke.py,f
+tests/test_text_extraction.py,f
+tests/test_tool.py,f
+tests/test_websearch.py,f
+tests/test_wikipedia.py,f

@@ -1,0 +1,917 @@
+.gitattributes,f
+.gitignore,f
+.gitmodules,f
+.prettierignore,f
+.vscode,d
+.vscode/settings.json,f
+AGENTS.md,f
+Art,d
+Art/AppleTalk Twitter Image.acorn,f
+Art/Aqua 10.0 to 10.4 evolution.acorn,f
+Art/Aqua Button.acorn,f
+Art/Aqua Checkbox.acorn,f
+Art/Aqua Custom Instance.acorn,f
+Art/Aqua Dialog Frame.acorn,f
+Art/Aqua Round Button.tga,f
+Art/Aqua Select.acorn,f
+Art/Checkbox.acorn,f
+Art/Classic and Platinum Buttons.acorn,f
+Art/Dialog Frame.acorn,f
+Art/Finder 16x16.psd,f
+Art/Finder 32x32.psd,f
+Art/Footer.acorn,f
+Art/Header (2024).acorn,f
+Art/Header.acorn,f
+Art/Icon 192 (2024).acorn,f
+Art/Icon 192.psd,f
+Art/Icon 512 (2024).acorn,f
+Art/Icon 512.psd,f
+Art/Infinite HD Icon.acorn,f
+Art/Infinite Mac Browser Grid.png,f
+Art/Infinite Mac Browser.acorn,f
+Art/Infinite Macs.acorn,f
+Art/Launch.acorn,f
+Art/Mac OS 9 with Pinstripe Bezel.acorn,f
+Art/Mac OS X with Pinstripe Bezel.acorn,f
+Art/Saved HD Icon.acorn,f
+Art/Saved HD.acorn,f
+Art/Screencast.screenflow,d
+Art/Screencast.screenflow/Media,d
+Art/Screencast.screenflow/Media/Recording-2022-03-31-205823_{7E05A5F7-1811-4FBC-B0EE-A66AEC8B07AF}.scc,f
+Art/Screencast.screenflow/ScreenFlowDocument.dat,f
+Art/Screencast.screenflow/thumbnail.jpg,f
+Art/Screencast.screenflow/version.plist,f
+Art/Select.acorn,f
+Art/System 6.acorn,f
+Art/The Outside World.acorn,f
+Art/infinite-mac-ethernet.excalidraw,f
+Art/infinite-mac-ethernet.png,f
+CD-ROMs,d
+CD-ROMs/Compilations,d
+CD-ROMs/Compilations/Apple Color Graphics Sampler.json,f
+CD-ROMs/Compilations/BMUG PD-ROM (1988 - Volume 1).json,f
+CD-ROMs/Compilations/BMUG PD-ROM (1990 - Volume 2).json,f
+CD-ROMs/Compilations/BMUG PD-ROM (1992).json,f
+CD-ROMs/Compilations/BMUG PD-ROM (1993).json,f
+CD-ROMs/Compilations/BMUG PD-ROM (1995).json,f
+CD-ROMs/Compilations/BMUG PD-ROM (1996).json,f
+CD-ROMs/Compilations/Big Green CD.json,f
+CD-ROMs/Compilations/Jobstep.json,f
+CD-ROMs/Compilations/MacMania 1 (1995).json,f
+CD-ROMs/Compilations/MacMania 2 (1995).json,f
+CD-ROMs/Compilations/MacMania 3 (1996).json,f
+CD-ROMs/Compilations/MacMania 4 (1996).json,f
+CD-ROMs/Compilations/MacMania 5 (1997).json,f
+CD-ROMs/Compilations/MacMania 6 (1997).json,f
+CD-ROMs/Compilations/Macworld Gaming Megapac.json,f
+CD-ROMs/Compilations/NeXT Education Sampler.json,f
+CD-ROMs/Compilations/NeXT Third-Party Products.json,f
+CD-ROMs/Compilations/Nebula One.json,f
+CD-ROMs/Compilations/Nebula Two.json,f
+CD-ROMs/Compilations/PANICDISC.json,f
+CD-ROMs/Compilations/Peanuts-1.json,f
+CD-ROMs/Compilations/Peanuts-2.json,f
+CD-ROMs/Compilations/Peanuts-3.json,f
+CD-ROMs/Compilations/Peanuts-4.json,f
+CD-ROMs/Compilations/Peanuts-Update.json,f
+CD-ROMs/Compilations/Power Computing﹕ The Disc II.json,f
+CD-ROMs/Compilations/Power Computing﹕ The Disc.json,f
+CD-ROMs/Compilations/The Macintosh Demo Applications CD (1992).json,f
+CD-ROMs/Compilations/The Macintosh Demo Applications CD (1993).json,f
+CD-ROMs/Compilations/The Macintosh Demo Games CD (1992).json,f
+CD-ROMs/Compilations/The Whacked Mac Archives.json,f
+CD-ROMs/Developer,d
+CD-ROMs/Developer/Apple Developer CDs,d
+CD-ROMs/Developer/Apple Developer CDs/1990-07 - Discy Business.json,f
+CD-ROMs/Developer/Apple Developer CDs/1991-05 - WWDC Presentations.json,f
+CD-ROMs/Developer/Apple Developer CDs/1993-01 - The Postman Always Clicks Twice.json,f
+CD-ROMs/Developer/Apple Developer CDs/1993-02 - New Hack City.json,f
+CD-ROMs/Developer/Apple Developer CDs/1993-03 - Other People's Memory.json,f
+CD-ROMs/Developer/Apple Developer CDs/1993-04 - System Software Edition.json,f
+CD-ROMs/Developer/Apple Developer CDs/1996-02 - Tool Chest.json,f
+CD-ROMs/Developer/Apple Developer CDs/1996-12 - develop Bookmark CD.json,f
+CD-ROMs/Developer/Apple Developer CDs/1999-05 - WWDC Presentations.json,f
+CD-ROMs/Developer/Apple Developer CDs/Inside Macintosh.json,f
+CD-ROMs/Developer/CodeWarrior Professional 1 - Reference.json,f
+CD-ROMs/Developer/CodeWarrior Professional 1 - Tools.json,f
+CD-ROMs/Developer/CodeWarrior Professional 4 - Reference.json,f
+CD-ROMs/Developer/CodeWarrior Professional 4 - Tools.json,f
+CD-ROMs/Developer/Cub'X-Window.json,f
+CD-ROMs/Developer/Executor.json,f
+CD-ROMs/Developer/MacHack 1993.json,f
+CD-ROMs/Developer/MacHack 1994.json,f
+CD-ROMs/Developer/MacHack 1995.json,f
+CD-ROMs/Developer/MacHack 1996.json,f
+CD-ROMs/Developer/MacHack 1997.json,f
+CD-ROMs/Developer/MacHack 1998.json,f
+CD-ROMs/Developer/MacHack 1999.json,f
+CD-ROMs/Developer/MacHack 2000.json,f
+CD-ROMs/Developer/MacHack 2001.json,f
+CD-ROMs/Developer/MacHack 2003.json,f
+CD-ROMs/Developer/MacHack Historical Archives (1818-1999).json,f
+CD-ROMs/Developer/MacTech CD-ROM Volumes 1-17.json,f
+CD-ROMs/Games,d
+CD-ROMs/Games/DOOM II.json,f
+CD-ROMs/Games/Dark Forces.json,f
+CD-ROMs/Games/Iron Helix.json,f
+CD-ROMs/Games/Lode Runner.json,f
+CD-ROMs/Games/Myst.json,f
+CD-ROMs/Games/Myth﹕ The Fallen Lords.json,f
+CD-ROMs/Games/Quake.json,f
+CD-ROMs/Games/Riven (Disc 1).json,f
+CD-ROMs/Games/Riven (Disc 2).json,f
+CD-ROMs/Games/Riven (Disc 3).json,f
+CD-ROMs/Games/Riven (Disc 4).json,f
+CD-ROMs/Games/Riven (Disc 5).json,f
+CD-ROMs/Games/Riven (Making Of).json,f
+CD-ROMs/Games/SimTower.json,f
+CD-ROMs/Games/Star Wars﹕ TIE Fighter.json,f
+CD-ROMs/Games/Star Wars﹕ X-Wing.json,f
+CD-ROMs/Games/The 7th Guest.json,f
+CD-ROMs/Games/The Daedalus Encounter (Disc 1).json,f
+CD-ROMs/Games/The Daedalus Encounter (Disc 2).json,f
+CD-ROMs/Games/The Daedalus Encounter (Disc 3).json,f
+CD-ROMs/Games/The Journeyman Project.json,f
+CD-ROMs/Games/The Manhole.json,f
+CD-ROMs/Games/Warcraft III﹕ Reign of Chaos.json,f
+CD-ROMs/Games/You Don't Know Jack XL.json,f
+CD-ROMs/Games/You Don't Know Jack.json,f
+CD-ROMs/Magazines,d
+"CD-ROMs/Magazines/Inside Mac Games - Volume 3, Issue 3 (1995).json",f
+"CD-ROMs/Magazines/Inside Mac Games - Volume 4, Issue 8 (1996).json",f
+"CD-ROMs/Magazines/Inside Mac Games - Volume 5, Issue 1 (1997).json",f
+"CD-ROMs/Magazines/Inside Mac Games - Volume 6, Issue 3 (1998).json",f
+"CD-ROMs/Magazines/Inside Mac Games - Volume 7, Issue 7 (1999).json",f
+CD-ROMs/Magazines/MacAddict 001 (1996).json,f
+CD-ROMs/Magazines/MacAddict 006 (1997).json,f
+CD-ROMs/Magazines/MacAddict 016 (1997).json,f
+CD-ROMs/Multimedia,d
+CD-ROMs/Multimedia/For All Mankind.json,f
+CD-ROMs/Multimedia/Just Grandma and Me.json,f
+CD-ROMs/Multimedia/Laurie Anderson's Puppet Motel.json,f
+CD-ROMs/Multimedia/NEXTIME.json,f
+CD-ROMs/Multimedia/Peter Gabriel﹕ EVE.json,f
+CD-ROMs/Multimedia/The Residents﹕ Freak Show.json,f
+CD-ROMs/Multimedia/Understanding McLuhan.json,f
+CD-ROMs/Multimedia/Voyager Presents.json,f
+CD-ROMs/Multimedia/Xplora1﹕ Peter Gabriel's Secret World.json,f
+CD-ROMs/Publishing,d
+CD-ROMs/Publishing/Adobe InDesign 2.json,f
+CD-ROMs/Publishing/Adobe PageMaker 6.5.json,f
+CD-ROMs/Publishing/FrameMaker 3.2.json,f
+CD-ROMs/Publishing/OneVision.json,f
+CD-ROMs/Reference,d
+CD-ROMs/Reference/Apple Media Toolkit.json,f
+CD-ROMs/Reference/Grolier Multimedia Encyclopedia (1995).json,f
+CD-ROMs/Reference/Microsoft Bookshelf 98.json,f
+CD-ROMs/Reference/Microsoft Encarta 98 (Disk 1).json,f
+CD-ROMs/Reference/Microsoft Encarta 98 (Disk 2).json,f
+CD-ROMs/System Software,d
+CD-ROMs/System Software/Compilations,d
+CD-ROMs/System Software/Compilations/Apple Legacy Recovery CD.json,f
+CD-ROMs/System Software/Compilations/Apple System Recovery CD.json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 1).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 10).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 2).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 3).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 4).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 5).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 6).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 7).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 8).json,f
+CD-ROMs/System Software/Compilations/Mac OS Anthology (Disc 9).json,f
+CD-ROMs/System Software/Mac OS 7.6.1.json,f
+CD-ROMs/System Software/Mac OS 7.6.json,f
+CD-ROMs/System Software/Mac OS 8.0.json,f
+CD-ROMs/System Software/Mac OS 8.1.json,f
+CD-ROMs/System Software/Mac OS 8.5.json,f
+CD-ROMs/System Software/Mac OS 9.0.json,f
+CD-ROMs/System Software/Mac OS 9.1.json,f
+CD-ROMs/System Software/Mac OS 9.2.2.json,f
+CD-ROMs/System Software/Mac OS X (Public Beta).json,f
+CD-ROMs/System Software/Mac OS X 10.0.json,f
+CD-ROMs/System Software/Mac OS X 10.1.json,f
+CD-ROMs/System Software/Mac OS X 10.2 (Disk 1).json,f
+CD-ROMs/System Software/Mac OS X 10.2 (Disk 2).json,f
+CD-ROMs/System Software/Mac OS X 10.3 (Disk 1).json,f
+CD-ROMs/System Software/Mac OS X 10.3 (Disk 2).json,f
+CD-ROMs/System Software/Mac OS X 10.3 (Disk 3).json,f
+CD-ROMs/System Software/Mac OS X 10.4.json,f
+CD-ROMs/System Software/Mac OS X Server 1.0 (Developer).json,f
+CD-ROMs/System Software/Mac OS X Server 1.0.json,f
+CD-ROMs/System Software/Mac OS X Server 1.2.json,f
+CD-ROMs/System Software/NeXTSTEP 3.0.json,f
+CD-ROMs/System Software/NeXTSTEP 3.1 (Developer).json,f
+CD-ROMs/System Software/NeXTSTEP 3.2 (Developer).json,f
+CD-ROMs/System Software/NeXTSTEP 3.3 (Developer).json,f
+CD-ROMs/System Software/NeXTSTEP 3.3.json,f
+CD-ROMs/System Software/OpenDarwin 6.6.2.json,f
+CD-ROMs/System Software/Rhapsody DR1.json,f
+CD-ROMs/System Software/Rhapsody DR2.json,f
+CD-ROMs/System Software/System 7.1.2.json,f
+CD-ROMs/System Software/System 7.5.2.json,f
+CD-ROMs/System Software/System 7.5.3.json,f
+CHANGELOG.md,f
+Dockerfile,f
+Images,d
+Images/Infinite HD (MFS).dsk,f
+Images/Infinite HD (NeXT).dsk.zip,f
+Images/Infinite HD.dsk,f
+Images/KanjiTalk 7.5.3 HD.dsk,f
+Images/Mac OS 8.1 Disk Tools 68K FD.dsk,f
+Images/Mac OS 8.1 Disk Tools PPC FD.dsk,f
+Images/Saved HD.dsk.zip,f
+Images/Speed Disk 3.1.3.dsk,f
+Images/System 1.0 (Original).dsk,f
+Images/System 1.0.dsk,f
+Images/System 1.1.dsk,f
+Images/System 2.0.dsk,f
+Images/System 2.1.dsk,f
+Images/System 3.0.dsk,f
+Images/System 3.2.dsk,f
+Images/System 3.3.dsk,f
+Images/System 4.0.dsk,f
+Images/System 4.1.dsk,f
+Images/System 5.0 HD.dsk,f
+Images/System 5.1 HD.dsk,f
+Images/System 6.0 HD.dsk,f
+Images/System 6.0.2 HD.dsk,f
+Images/System 6.0.3 HD.dsk,f
+Images/System 6.0.4 HD.dsk,f
+Images/System 6.0.5 HD.dsk,f
+Images/System 6.0.7 HD.dsk,f
+Images/System 6.0.8 - System Startup.img,f
+Images/System 6.0.8 HD.dsk,f
+Images/System 7.0 HD.dsk,f
+Images/System 7.0.1 HD.dsk,f
+Images/System 7.1 HD.dsk,f
+Images/System 7.1.1 HD.dsk,f
+Images/System 7.1.2 Disk Tools FD.dsk,f
+Images/System 7.1.2 HD.dsk,f
+Images/System 7.5 Disk Tools FD.dsk,f
+Images/System 7.5 HD.dsk,f
+Images/System 7.5.1 HD.dsk,f
+Images/System 7.5.2 HD.dsk,f
+Images/System 7.5.3 (PPC) HD.dsk,f
+Images/System 7.5.3 HD.dsk,f
+Images/System 7.5.5 HD.dsk,f
+Images/The Outside World.dsk.zip,f
+LICENSE,f
+Library,d
+Library/Control Panels & Extensions,d
+Library/Control Panels & Extensions/Aaron.json,f
+Library/Control Panels & Extensions/After Dark.zip,f
+Library/Control Panels & Extensions/Application Enhancer 1.3.json,f
+Library/Control Panels & Extensions/Application Enhancer 1.5.1.json,f
+Library/Control Panels & Extensions/Application Enhancer 2.0.3.json,f
+Library/Control Panels & Extensions/Application Enhancer 2.5.2.json,f
+Library/Control Panels & Extensions/BeView.json,f
+Library/Control Panels & Extensions/BigFoot.json,f
+Library/Control Panels & Extensions/ClearDock 1.4.1.json,f
+Library/Control Panels & Extensions/Connectix Maxima.json,f
+Library/Control Panels & Extensions/Connectix Optima.json,f
+Library/Control Panels & Extensions/Connectix RAM Doubler 1.0.2.json,f
+Library/Control Panels & Extensions/Connectix RAM Doubler 1.6.2.json,f
+Library/Control Panels & Extensions/Connectix RAM Doubler 8.0.1.json,f
+Library/Control Panels & Extensions/Connectix RAM Doubler 9.0.json,f
+Library/Control Panels & Extensions/Connectix Speed Doubler 1.3.2.json,f
+Library/Control Panels & Extensions/Connectix Speed Doubler 2.0.json,f
+Library/Control Panels & Extensions/Connectix Speed Doubler 8.1.1.json,f
+Library/Control Panels & Extensions/Connectix Virtual '030.json,f
+Library/Control Panels & Extensions/Default Folder 3.1.5.json,f
+Library/Control Panels & Extensions/Default Folder X 1.8.json,f
+Library/Control Panels & Extensions/Default Folder X 2.0.4.json,f
+Library/Control Panels & Extensions/Default Folder X 3.0.json,f
+Library/Control Panels & Extensions/DeskPicture.json,f
+Library/Control Panels & Extensions/Eyeballs.json,f
+Library/Control Panels & Extensions/FruitMenu 3.3.1.json,f
+Library/Control Panels & Extensions/Gravité.json,f
+Library/Control Panels & Extensions/Greg's Buttons.json,f
+Library/Control Panels & Extensions/Kaleidoscope.zip,f
+Library/Control Panels & Extensions/Labels X 1.5.json,f
+Library/Control Panels & Extensions/Labels X 1.8.1.json,f
+Library/Control Panels & Extensions/MODE32.json,f
+Library/Control Panels & Extensions/Menu Master 1.2.json,f
+Library/Control Panels & Extensions/Mighty Mouse 1.2.json,f
+Library/Control Panels & Extensions/Power Windows.json,f
+Library/Control Panels & Extensions/ShapeShifter 1.2.json,f
+Library/Control Panels & Extensions/ShapeShifter 2.1.json,f
+Library/Control Panels & Extensions/ShapeShifter 2.3.1.json,f
+Library/Control Panels & Extensions/SmoothType.json,f
+Library/Control Panels & Extensions/The Grouch.json,f
+Library/Control Panels & Extensions/WindowShade X 1.1.json,f
+Library/Control Panels & Extensions/WindowShade X 2.1.2.json,f
+Library/Developer,d
+Library/Developer/ADB Parser.json,f
+Library/Developer/Amend.json,f
+Library/Developer/Appearance SDK.json,f
+Library/Developer/BBEdit 2.1.3.json,f
+Library/Developer/BBEdit 5.1.zip,f
+Library/Developer/BBEdit 6.5.3.json,f
+Library/Developer/BBEdit 7.1.4.json,f
+Library/Developer/Black & Bleu.json,f
+Library/Developer/BlueSCSI Toolbox.json,f
+Library/Developer/CSSEdit 1.7.1.json,f
+Library/Developer/CSSEdit 2.5.2.json,f
+Library/Developer/Coda 1.0.5.json,f
+Library/Developer/CodeWarrior 4.json,f
+Library/Developer/Debugger!.json,f
+Library/Developer/DropDMG 2.2.json,f
+Library/Developer/Gestalt!.json,f
+Library/Developer/KeyCodes 1.0.1.json,f
+Library/Developer/Macintosh Common Lisp 4.2.json,f
+Library/Developer/MacsBug 6.6.3.json,f
+Library/Developer/Memory Mapper.json,f
+Library/Developer/Microsoft QuickBASIC.json,f
+Library/Developer/Mini vMac Extras,d
+Library/Developer/Mini vMac Extras/ExportFl.json,f
+Library/Developer/Mini vMac Extras/GetPRAM.json,f
+Library/Developer/Mini vMac Extras/ImportFl.json,f
+Library/Developer/Mini vMac Extras/TestMnvM.json,f
+Library/Developer/Mini vMac Extras/TestSync.json,f
+Library/Developer/Multiprocessing SDK.json,f
+Library/Developer/Programmer's Key.json,f
+Library/Developer/ResEdit.zip,f
+Library/Developer/Resorcerer 1.2.5.json,f
+Library/Developer/Resorcerer 2.4.1.json,f
+Library/Developer/SubEthaEdit 1.1.3.json,f
+Library/Developer/Swatch.json,f
+Library/Developer/THINK C.json,f
+Library/Developer/THINK Pascal.zip,f
+Library/Developer/TextMate 1.5.json,f
+Library/Developer/ZoneRanger.json,f
+Library/Developer/machid.json,f
+Library/Developer/scuzEMU.json,f
+Library/Games,d
+Library/Games/3Wiz!.json,f
+Library/Games/A-10 Attack!.json,f
+Library/Games/Ambrosia Software,d
+Library/Games/Ambrosia Software/Apeiron 1.0.2.zip,f
+Library/Games/Ambrosia Software/Apeiron 1.0.3.zip,f
+Library/Games/Ambrosia Software/Avara.zip,f
+Library/Games/Ambrosia Software/Barrack.zip,f
+Library/Games/Ambrosia Software/Bubble Trouble.zip,f
+Library/Games/Ambrosia Software/Chiral.zip,f
+Library/Games/Ambrosia Software/Escape Velocity.zip,f
+Library/Games/Ambrosia Software/Maelstrom.zip,f
+Library/Games/Ambrosia Software/Swoop.json,f
+Library/Games/Another World.json,f
+Library/Games/BOOM.json,f
+Library/Games/Battle Chess.json,f
+Library/Games/Blobbo Lite.zip,f
+Library/Games/Bolo.json,f
+Library/Games/Bungie,d
+Library/Games/Bungie/Marathon 2.json,f
+Library/Games/Bungie/Marathon Infinity.zip,f
+Library/Games/Bungie/Marathon.json,f
+Library/Games/Bungie/Minotaur.json,f
+Library/Games/Bungie/Pathways Into Darkness (Extras).json,f
+Library/Games/Bungie/Pathways Into Darkness.json,f
+Library/Games/ChainShot!.zip,f
+Library/Games/Civilization.json,f
+Library/Games/Continuum.json,f
+Library/Games/Cosmic Osmo.json,f
+Library/Games/Dark Castle.json,f
+Library/Games/F-A-18 Hornet.json,f
+Library/Games/Glider.zip,f
+Library/Games/Hellcats Over the Pacific.json,f
+Library/Games/Indy and The Last Crusade.json,f
+Library/Games/Lemmings.json,f
+Library/Games/Missile Command.json,f
+Library/Games/NS-SHAFT.zip,f
+Library/Games/Pararena.json,f
+Library/Games/Pipe Dream.json,f
+Library/Games/PongSaver 1.1.1.json,f
+Library/Games/Prince of Persia.json,f
+Library/Games/Quinn 1.3.1.json,f
+Library/Games/Risk.json,f
+Library/Games/Scarab of Ra.json,f
+Library/Games/Shufflepuck Café.json,f
+Library/Games/SimCity 2000.json,f
+Library/Games/SimCity.json,f
+Library/Games/Snood 3.0.json,f
+Library/Games/Snood.json,f
+Library/Games/Sokoban.json,f
+Library/Games/Solarian II.json,f
+Library/Games/Spectre.json,f
+Library/Games/Starbound.json,f
+Library/Games/Strategic Conquest 3.0.json,f
+Library/Games/Strategic Conquest 4.0.1.zip,f
+Library/Games/Strategic Conquest Plus.json,f
+Library/Games/StuntCopter.json,f
+Library/Games/Tetris.json,f
+Library/Games/The Oregon Trail.json,f
+Library/Games/The Secret of Monkey Island.json,f
+Library/Games/Troubled Souls.json,f
+Library/Games/Ultimate Doom.json,f
+Library/Games/Warcraft - Orcs & Humans.json,f
+Library/Games/Warcraft II - Tides of Darkness.json,f
+Library/Games/ok - A sheep game.json,f
+Library/Graphics,d
+Library/Graphics/Acorn 1.0.json,f
+Library/Graphics/Adobe Photoshop 1.0.json,f
+Library/Graphics/Adobe Photoshop 3.0.zip,f
+Library/Graphics/Blueprint 5.0.2.zip,f
+Library/Graphics/Canvas 3.5.zip,f
+Library/Graphics/Claris CAD.zip,f
+Library/Graphics/Comic Life 1.0.1.json,f
+Library/Graphics/GraphicConverter 5.9.5 X.json,f
+Library/Graphics/GraphicConverter.zip,f
+Library/Graphics/Infini-D.zip,f
+Library/Graphics/KPT Bryce.json,f
+Library/Graphics/Kai's Power Tips.json,f
+Library/Graphics/Kid Pix.json,f
+Library/Graphics/MacDraft 1.21.json,f
+Library/Graphics/MacDraft 2.1.json,f
+Library/Graphics/MacDraw 1.9.json,f
+Library/Graphics/MacPaint 1.5.zip,f
+Library/Graphics/MacPaint 2.0.zip,f
+Library/Graphics/MacPaint Intro Graphics.zip,f
+Library/Graphics/Pixel 1.0.524.json,f
+Library/Graphics/Pixelmator 1.0.json,f
+Library/Graphics/Stone Studio.json,f
+Library/Graphics/UltraPaint.zip,f
+Library/Multimedia,d
+Library/Multimedia/Audion 1.0.json,f
+Library/Multimedia/Audion 2.6.1.json,f
+Library/Multimedia/Audion 3.0.2 X.json,f
+Library/Multimedia/Audion 3.0.2.json,f
+Library/Multimedia/Fission 1.6.8.json,f
+Library/Multimedia/Gerbils!.json,f
+Library/Multimedia/HyperCard.zip,f
+Library/Multimedia/Jurassic Park.zip,f
+Library/Multimedia/MoviePlayer 1.1.json,f
+Library/Multimedia/MoviePlayer 2.0.zip,f
+Library/Multimedia/QuickTime Movies.zip,f
+Library/Multimedia/SoundApp (68K).json,f
+Library/Multimedia/SoundApp (PPC).json,f
+Library/Networking,d
+Library/Networking/AGNetTools.zip,f
+Library/Networking/Adium X 0.87.json,f
+Library/Networking/Black Night.json,f
+Library/Networking/Camino 0.8.2.json,f
+Library/Networking/Colloquy 1.0.2.json,f
+Library/Networking/Colloquy 2.2.json,f
+Library/Networking/EZChat.json,f
+Library/Networking/EtherPeek.json,f
+Library/Networking/Fetch 3.0.json,f
+Library/Networking/Fetch 4.0.3.json,f
+Library/Networking/Fetch 5.0.5.json,f
+Library/Networking/Hotline.json,f
+Library/Networking/LinkPad.json,f
+Library/Networking/LittleSnitch 1.1.1.json,f
+Library/Networking/MarsEdit 1.0.json,f
+Library/Networking/NetNewsWire 1.0.2.json,f
+Library/Networking/NetNewsWire Lite 2.1.1.json,f
+Library/Networking/Netscape Navigator.zip,f
+Library/Networking/OmniWeb 4.0.6.json,f
+Library/Networking/OmniWeb 5.1.3.json,f
+Library/Networking/SpamSieve 2.6.4.json,f
+Library/Networking/Transit 1.0.json,f
+Library/Networking/Transmit 1.7.json,f
+Library/Networking/Transmit 2.6.2.json,f
+Library/Networking/Transmit 3.7.json,f
+Library/Networking/Unison 1.7.9.json,f
+Library/Networking/Wallops.json,f
+Library/Networking/Watch.json,f
+Library/Networking/Watson 1.7.5.json,f
+Library/Networking/Wikipedia.json,f
+Library/Networking/ZTerm.json,f
+Library/Networking/ssheven.json,f
+Library/Productivity,d
+Library/Productivity/Adobe Acrobat Reader.zip,f
+Library/Productivity/ClarisWorks.zip,f
+Library/Productivity/Delicious Library 1.1.json,f
+Library/Productivity/EagleFiler 1.5.10.json,f
+Library/Productivity/FileMaker II.json,f
+Library/Productivity/MacWrite 1.0.json,f
+Library/Productivity/MacWrite 2.2.json,f
+Library/Productivity/Microsoft Excel 1.0.json,f
+Library/Productivity/Microsoft Excel 2.2.json,f
+Library/Productivity/Microsoft Excel 4.0.json,f
+Library/Productivity/Microsoft Word.zip,f
+Library/Productivity/Nisus Writer.json,f
+Library/Productivity/Notational Velocity 1.1.1.json,f
+Library/Productivity/OmniGraffle 2.1.1.json,f
+Library/Productivity/OmniGraffle Pro 3.2.4.json,f
+Library/Productivity/OmniOutliner 2.2.6.json,f
+Library/Productivity/PrintToPDF.json,f
+Library/Productivity/Reflex.json,f
+Library/Productivity/Things 1.2.10.json,f
+Library/Productivity/VoodooPad 1.1.4.json,f
+Library/Productivity/VoodooPad 2.5.1.json,f
+Library/Productivity/xPad 1.2.6.json,f
+Library/Publishing,d
+Library/Publishing/Aldus PageMaker 1.2.json,f
+Library/Publishing/Aldus PageMaker 2.0.json,f
+Library/Publishing/Aldus PageMaker 3.0.json,f
+Library/Publishing/QuarkXPress 1.1.json,f
+Library/Publishing/QuarkXPress 2.11.zip,f
+Library/Publishing/QuarkXPress 3.1.json,f
+Library/Utilities,d
+Library/Utilities/About.json,f
+Library/Utilities/Audio Hijack 2.2.json,f
+Library/Utilities/Audio Hijack Pro 1.3.2.json,f
+Library/Utilities/Audio Hijack Pro 2.1.1.json,f
+Library/Utilities/BinHex 4.0.json,f
+Library/Utilities/CandyBar 1.6.6.json,f
+Library/Utilities/CandyBar 2.5.1.json,f
+Library/Utilities/CandyBar 3.1.2.json,f
+Library/Utilities/Compact Pro.json,f
+Library/Utilities/DeskShade 2.0.2.json,f
+Library/Utilities/Desktastic 3.0.json,f
+Library/Utilities/Disco 1.0.3.json,f
+Library/Utilities/Disk Copy.zip,f
+Library/Utilities/Disk First Aid.json,f
+Library/Utilities/DragThing 2.9.json,f
+Library/Utilities/DragThing 4.6.1.json,f
+Library/Utilities/DragThing 5.6.1.json,f
+Library/Utilities/Drop Drawers X 1.6.6.json,f
+Library/Utilities/Glypher.json,f
+Library/Utilities/Graphing Calculator.json,f
+Library/Utilities/Greg's Browser.json,f
+Library/Utilities/Iconographer X.json,f
+Library/Utilities/Iconographer.json,f
+Library/Utilities/Konfabulator 1.7.1.json,f
+Library/Utilities/LaunchBar 3.3.json,f
+Library/Utilities/LaunchBar 4.0.2.json,f
+Library/Utilities/MacBench 4.0.json,f
+Library/Utilities/MenuMeters 1.1.1.json,f
+Library/Utilities/More About This Macintosh.json,f
+Library/Utilities/OmniDiskSweeper 1.0.json,f
+Library/Utilities/OmniDiskSweeper 1.4.json,f
+Library/Utilities/PCalc 1.0.2.json,f
+Library/Utilities/PCalc 2.2.2.json,f
+Library/Utilities/PCalc 3.7.json,f
+Library/Utilities/Path Finder 3.0.1.json,f
+Library/Utilities/Quicksilver B36.json,f
+Library/Utilities/Quicksilver B54.json,f
+Library/Utilities/ShadowKiller 1.3.json,f
+Library/Utilities/SmartLaunch.json,f
+Library/Utilities/Snapz Pro X 1.0.9.json,f
+Library/Utilities/Snapz Pro.json,f
+Library/Utilities/SoundSource 1.0.5.json,f
+Library/Utilities/Speedometer.zip,f
+Library/Utilities/StuffIt Expander 5.5.zip,f
+Library/Utilities/TattleTech.json,f
+Library/Utilities/TechTool 1.0.4.json,f
+Library/Utilities/TechTool Lite 3.0.4.json,f
+Library/Utilities/TinkerTool 3.95.json,f
+Library/Utilities/clip2cicn.json,f
+Library/Utilities/clip2icns.json,f
+Library/Utilities/iPulse 2.0.2.json,f
+README.md,f
+UniversalDetector,commit
+XADMaster,commit
+dingusppc,commit
+eslint.config.mjs,f
+funding.yml,f
+index.html,f
+macemu,commit
+minivmac,commit
+monkey,d
+monkey/index.html,f
+package-lock.json,f
+package.json,f
+pearpc,commit
+previous,commit
+public,d
+public/embed-testbed.html,f
+public/favicon.ico,f
+public/favicon16.png,f
+public/favicon32.png,f
+public/logo192.png,f
+public/logo512.png,f
+public/manifest.json,f
+public/robots.txt,f
+pyproject.toml,f
+scripts,d
+scripts/HexFiend Templates,d
+scripts/HexFiend Templates/Apple Device Image.tcl,f
+scripts/HexFiend Templates/NeXT.tcl,f
+scripts/basilisk.py,f
+scripts/build-infinite-hd.py,f
+scripts/build-tools.sh,f
+scripts/disks.py,f
+scripts/docker-shell.sh,f
+scripts/generate-local-ca-bundle.mjs,f
+scripts/import-cd-roms.py,f
+scripts/import-disks.py,f
+scripts/import-emulator.sh,f
+scripts/import-library.py,f
+scripts/library.py,f
+scripts/load-placeholder-stickies-file.py,f
+scripts/make-device-image.py,f
+scripts/minivmac.py,f
+scripts/nextstep.py,f
+scripts/paths.py,f
+scripts/rclone.conf.example,f
+scripts/rebuild-all-emulators.sh,f
+scripts/rebuild-and-import-emulators.sh,f
+scripts/rewrite-emulator-source-map.py,f
+scripts/start-dev.sh,f
+scripts/stickies.py,f
+scripts/strings,d
+scripts/strings/intro.txt,f
+scripts/strings/networking.txt,f
+scripts/strings/saved-hd.txt,f
+scripts/strings/the-outside-world.txt,f
+scripts/strings/tips-no-outside-world.txt,f
+scripts/strings/tips.txt,f
+scripts/sync-disks.sh,f
+scripts/urls.py,f
+scripts/worker-deploy.sh,f
+snow,commit
+src,d
+src/Data,d
+src/Data/ATI-Mach64.rom,f
+src/Data/BasiliskIIPrefs.txt,f
+src/Data/Device Image Header (All Drivers).hda,f
+src/Data/Device Image Header (Apple SCSI 4.3 Driver).hda,f
+src/Data/EmptyPrefs.txt,f
+src/Data/Mac-128K.rom,f
+src/Data/Mac-512K.rom,f
+src/Data/Mac-Classic.rom,f
+src/Data/Mac-II.rom,f
+src/Data/Mac-IIfx.rom,f
+src/Data/Mac-IIx.rom,f
+src/Data/Mac-Plus.rom,f
+src/Data/Mac-SE.rom,f
+src/Data/NeXT-Rev_1.0_v41.rom,f
+src/Data/NeXT-Rev_2.5_v66.rom,f
+src/Data/NeXT-Rev_3.3_v74.rom,f
+src/Data/New-World.rom,f
+src/Data/PearPC-video-x.rom,f
+src/Data/PearPCConfig.txt,f
+src/Data/Power-Macintosh-6100.rom,f
+src/Data/Power-Macintosh-7500.rom,f
+src/Data/Power-Macintosh-9500.rom,f
+src/Data/Power-Macintosh-G3-BW-Boot.rom,f
+src/Data/Power-Macintosh-G3-BW-nvram.bin,f
+src/Data/Power-Macintosh-G3-BW-pram.bin,f
+src/Data/Power-Macintosh-G3-nvram.bin,f
+src/Data/Power-Macintosh-G3-pram.bin,f
+src/Data/Power-Macintosh-G3.rom,f
+src/Data/PreviousConfig.txt,f
+src/Data/Quadra-650.rom,f
+src/Data/SheepShaverPrefs.txt,f
+src/Data/iMac-G3-233-Boot.rom,f
+src/Data/iMac-G3-233-nvram.bin,f
+src/Data/iMac-G3-233-pram.bin,f
+src/Data/mac-ii-display-card-8-24.rom,f
+src/Data/se30-video.rom,f
+src/Fonts,d
+src/Fonts/AppleGaramond.woff2,f
+src/Fonts/Charcoal.woff2,f
+src/Fonts/ChicagoFLF.woff2,f
+src/Fonts/LucidaGrande.woff2,f
+src/Images,d
+src/Images/AppleLogoColor.svg,f
+src/Images/AppleLogoGrey.svg,f
+src/Images/AquaButton-Active.png,f
+src/Images/AquaButton.png,f
+src/Images/AquaCheckbox-Active.png,f
+src/Images/AquaCheckbox-Checked.png,f
+src/Images/AquaCheckbox-CheckedActive.png,f
+src/Images/AquaCheckbox.png,f
+src/Images/AquaDialogFrame.png,f
+src/Images/AquaInput.png,f
+src/Images/AquaPinstripes.png,f
+src/Images/AquaRoundButton-Active.png,f
+src/Images/AquaRoundButton.png,f
+src/Images/AquaSelect-Active.png,f
+src/Images/AquaSelect.png,f
+src/Images/CD-ROM.png,f
+src/Images/ClassicButton-Active.png,f
+src/Images/ClassicButton.png,f
+src/Images/ClassicCheckbox-Active.png,f
+src/Images/ClassicCheckbox-Checked.png,f
+src/Images/ClassicCheckbox-CheckedActive.png,f
+src/Images/ClassicCheckbox.png,f
+src/Images/ClassicDialogFrame.png,f
+src/Images/ClassicInput.png,f
+src/Images/ClassicSelect-Active.png,f
+src/Images/ClassicSelect.png,f
+src/Images/DefaultCDROM-NeXT.png,f
+src/Images/DefaultCDROM.png,f
+src/Images/Footer-About.png,f
+src/Images/Footer-Donate.png,f
+src/Images/Footer-Fullscreen.png,f
+src/Images/Footer-Logo.png,f
+src/Images/HeaderLogo.png,f
+src/Images/Macintosh-Garden.png,f
+src/Images/NeXTButton-Active.png,f
+src/Images/NeXTButton.png,f
+src/Images/NeXTCheckbox-Active.png,f
+src/Images/NeXTCheckbox-Checked.png,f
+src/Images/NeXTCheckbox-CheckedActive.png,f
+src/Images/NeXTCheckbox.png,f
+src/Images/NeXTDialogFrame.png,f
+src/Images/NeXTInput.png,f
+src/Images/NeXTLogo.svg,f
+src/Images/NeXTSelect-Active.png,f
+src/Images/NeXTSelect.png,f
+src/Images/PlatinumBevelButton-Active.png,f
+src/Images/PlatinumBevelButton.png,f
+src/Images/PlatinumButton-Active.png,f
+src/Images/PlatinumButton.png,f
+src/Images/PlatinumCheckbox-Active.png,f
+src/Images/PlatinumCheckbox-Checked.png,f
+src/Images/PlatinumCheckbox-CheckedActive.png,f
+src/Images/PlatinumCheckbox.png,f
+src/Images/PlatinumDialogFrame.png,f
+src/Images/PlatinumDrawerFrame.png,f
+src/Images/PlatinumInput.png,f
+src/Images/PlatinumSelect-Active.png,f
+src/Images/PlatinumSelect.png,f
+src/Images/System7DialogFrame.png,f
+src/app,d
+src/app/About.tsx,f
+src/app/App.css,f
+src/app/App.tsx,f
+src/app/Browser.css,f
+src/app/Browser.tsx,f
+src/app/Changelog.tsx,f
+src/app/Custom.tsx,f
+src/app/CustomFields.css,f
+src/app/CustomFields.tsx,f
+src/app/Donate.tsx,f
+src/app/Embed.css,f
+src/app/Embed.tsx,f
+src/app/EmbedDocs.css,f
+src/app/EmbedDocs.tsx,f
+src/app/Footer.css,f
+src/app/Footer.tsx,f
+src/app/Mac.css,f
+src/app/Mac.tsx,f
+src/app/MacCDROMs.css,f
+src/app/MacCDROMs.tsx,f
+src/app/MacEmulatorStats.css,f
+src/app/MacEmulatorStats.tsx,f
+src/app/MacEthernetStatus.css,f
+src/app/MacEthernetStatus.tsx,f
+src/app/MacKeyboard.css,f
+src/app/MacKeyboard.tsx,f
+src/app/MacLibrary.tsx,f
+src/app/MacLibraryContents.css,f
+src/app/MacLibraryContents.tsx,f
+src/app/MacLibraryScreenshots.css,f
+src/app/MacLibraryScreenshots.tsx,f
+src/app/MacLoader.tsx,f
+src/app/MacSettings.css,f
+src/app/MacSettings.tsx,f
+src/controls,d
+src/controls/Appearance.css,f
+src/controls/Appearance.tsx,f
+src/controls/BevelButton.css,f
+src/controls/BevelButton.tsx,f
+src/controls/Button.css,f
+src/controls/Button.tsx,f
+src/controls/Checkbox.css,f
+src/controls/Checkbox.tsx,f
+src/controls/Dialog.css,f
+src/controls/Dialog.tsx,f
+src/controls/Drawer.css,f
+src/controls/Drawer.tsx,f
+src/controls/Group.css,f
+src/controls/Group.tsx,f
+src/controls/Input.css,f
+src/controls/Input.tsx,f
+src/controls/ScreenFrame.css,f
+src/controls/ScreenFrame.tsx,f
+src/controls/Select.css,f
+src/controls/Select.tsx,f
+src/controls/TextArea.tsx,f
+src/defs,d
+src/defs/cdrom-sites.json,f
+src/defs/cdroms.ts,f
+src/defs/disks.ts,f
+src/defs/library-urls.ts,f
+src/defs/library.ts,f
+src/defs/machines.ts,f
+src/defs/run-def.ts,f
+src/embed-types.ts,f
+src/emulator,d
+src/emulator/common,d
+src/emulator/common/common.ts,f
+src/emulator/common/device-image.ts,f
+src/emulator/common/disk-saver.ts,f
+src/emulator/common/emulators.ts,f
+src/emulator/common/finder.ts,f
+src/emulator/common/key-codes.ts,f
+src/emulator/emulator-audio-worklet.ts,f
+src/emulator/emulator-service-worker.ts,f
+src/emulator/ui,d
+src/emulator/ui/appledouble.ts,f
+src/emulator/ui/audio.ts,f
+src/emulator/ui/cdrom.ts,f
+src/emulator/ui/clipboard.ts,f
+src/emulator/ui/config.ts,f
+src/emulator/ui/disk-saver.ts,f
+src/emulator/ui/emulators.ts,f
+src/emulator/ui/ethernet.ts,f
+src/emulator/ui/extractor.ts,f
+src/emulator/ui/files.ts,f
+src/emulator/ui/input.ts,f
+src/emulator/ui/settings.ts,f
+src/emulator/ui/trackpad.ts,f
+src/emulator/ui/ui.ts,f
+src/emulator/ui/video.ts,f
+src/emulator/worker,d
+src/emulator/worker/audio.ts,f
+src/emulator/worker/cdrom-disk.ts,f
+src/emulator/worker/chunked-disk.ts,f
+src/emulator/worker/clipboard.ts,f
+src/emulator/worker/device-image-disk.ts,f
+src/emulator/worker/disk-saver.ts,f
+src/emulator/worker/disks.ts,f
+src/emulator/worker/emscripten,d
+src/emulator/worker/emscripten/BasiliskII.js,f
+src/emulator/worker/emscripten/BasiliskII.wasm,f
+src/emulator/worker/emscripten/SheepShaver.js,f
+src/emulator/worker/emscripten/SheepShaver.wasm,f
+src/emulator/worker/emscripten/dingusppc.js,f
+src/emulator/worker/emscripten/dingusppc.wasm,f
+src/emulator/worker/emscripten/minivmac-128K.js,f
+src/emulator/worker/emscripten/minivmac-128K.wasm,f
+src/emulator/worker/emscripten/minivmac-512Ke.js,f
+src/emulator/worker/emscripten/minivmac-512Ke.wasm,f
+src/emulator/worker/emscripten/minivmac-II.js,f
+src/emulator/worker/emscripten/minivmac-II.wasm,f
+src/emulator/worker/emscripten/minivmac-IIx.js,f
+src/emulator/worker/emscripten/minivmac-IIx.wasm,f
+src/emulator/worker/emscripten/minivmac-Plus.js,f
+src/emulator/worker/emscripten/minivmac-Plus.wasm,f
+src/emulator/worker/emscripten/minivmac-SE.js,f
+src/emulator/worker/emscripten/minivmac-SE.wasm,f
+src/emulator/worker/emscripten/ppc.js,f
+src/emulator/worker/emscripten/ppc.wasm,f
+src/emulator/worker/emscripten/previous.js,f
+src/emulator/worker/emscripten/previous.wasm,f
+src/emulator/worker/emscripten/snow.js,f
+src/emulator/worker/emscripten/snow.wasm,f
+src/emulator/worker/emulators.ts,f
+src/emulator/worker/ethernet.ts,f
+src/emulator/worker/extractor.ts,f
+src/emulator/worker/files.ts,f
+src/emulator/worker/input.ts,f
+src/emulator/worker/speed-governor.ts,f
+src/emulator/worker/upload-disk.ts,f
+src/emulator/worker/video.ts,f
+src/emulator/worker/worker.ts,f
+src/index.css,f
+src/index.tsx,f
+src/lib,d
+src/lib/canSaveDisks-worker.ts,f
+src/lib/canSaveDisks.ts,f
+src/lib/dates.ts,f
+src/lib/fetch.ts,f
+src/lib/iso.ts,f
+src/lib/strings.ts,f
+src/lib/useDevicePixelRatio.ts,f
+src/lib/useIsoPersistentState.ts,f
+src/lib/usePersistentState.ts,f
+src/lib/varz.ts,f
+src/lib/view-transitions.ts,f
+src/monkey,d
+src/monkey/AnthropicProvider.tsx,f
+src/monkey/Computer.ts,f
+src/monkey/Images,d
+src/monkey/Images/Icon.png,f
+src/monkey/Images/Reset.png,f
+src/monkey/Images/Stop.png,f
+src/monkey/Monkey.css,f
+src/monkey/Monkey.tsx,f
+src/monkey/MonkeyChat.css,f
+src/monkey/MonkeyChat.tsx,f
+src/monkey/OpenAIProvider.tsx,f
+src/monkey/Provider.ts,f
+src/monkey/disks.ts,f
+src/monkey/index.css,f
+src/monkey/index.tsx,f
+src/monkey/useChat.ts,f
+src/monkey/useComputer.ts,f
+src/monkey/useProviderAPIKey.css,f
+src/monkey/useProviderAPIKey.tsx,f
+src/monkey/util.ts,f
+src/net,d
+src/net/BroadcastChannelEthernetProvider.ts,f
+src/net/CloudflareWorkerEthernetProvider.ts,f
+src/vite-env.d.ts,f
+tsconfig.json,f
+uv.lock,f
+vite.config.ts,f
+worker,d
+worker/.cargo-ok,f
+worker/.gitignore,f
+worker/cd-rom.ts,f
+worker/disk.ts,f
+worker/ethernet-zone.ts,f
+worker/index.ts,f
+worker/library.ts,f
+worker/package-lock.json,f
+worker/package.json,f
+worker/ssr.ts,f
+worker/tsconfig.json,f
+worker/varz.ts,f
+wrangler.jsonc,f

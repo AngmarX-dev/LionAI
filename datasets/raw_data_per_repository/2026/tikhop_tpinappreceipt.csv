@@ -1,0 +1,125 @@
+.github,d
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/PULL_REQUEST_TEMPLATE.md,f
+.github/workflows,d
+.github/workflows/pull_request.yml,f
+.gitignore,f
+.spi.yml,f
+.swift-format,f
+CHANGELOG.md,f
+CONTRIBUTING.md,f
+LICENSE,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/AppReceipt.swift,f
+Sources/Blocking,d
+Sources/Blocking/AppReceipt+Blocking.swift,f
+Sources/Core,d
+Sources/Core/AppReceiptField.swift,f
+Sources/Core/InAppPurchase.swift,f
+Sources/Core/PCKS7,d
+Sources/Core/PCKS7/AlgorithmIdentifier.swift,f
+Sources/Core/PCKS7/Attribute.swift,f
+Sources/Core/PCKS7/ContentInfo.swift,f
+Sources/Core/PCKS7/EncapsulatedContentInfo.swift,f
+Sources/Core/PCKS7/IssuerAndSerialNumber.swift,f
+Sources/Core/PCKS7/SignedData.swift,f
+Sources/Core/PCKS7/SignerIdentifier.swift,f
+Sources/Core/PCKS7/SignerInfo.swift,f
+Sources/Core/PCKS7/Time.swift,f
+Sources/Core/PCKS7/Version.swift,f
+Sources/Core/ReceiptPayload.swift,f
+Sources/Decoder,d
+Sources/Decoder/AppReceiptDecoder.swift,f
+Sources/Decoder/Engine,d
+Sources/Decoder/Engine/PCKS7+SwiftASN1,d
+Sources/Decoder/Engine/PCKS7+SwiftASN1/AlgorithmIdentifier+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/Attribute+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/ContentInfo+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/EncapsulatedContentInfo+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/InAppPurchase+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/InAppReceiptPayload+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/IssuerAndSerialNumber+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/SignedData+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/SignerIdentifier+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/SignerInfo+SwiftASN1.swift,f
+Sources/Decoder/Engine/PCKS7+SwiftASN1/Time+SwiftASN1.swift,f
+Sources/Decoder/Engine/SwiftASN1ReceiptDecoder.swift,f
+Sources/Decoding.swift,f
+Sources/Docs.docc,d
+Sources/Docs.docc/Architecture.md,f
+Sources/Docs.docc/Blocking Mode.md,f
+Sources/Docs.docc/Receipt Fields.md,f
+Sources/Docs.docc/TPInAppReceipt 4.0 Migration Guide.md,f
+Sources/Docs.docc/Validating Receipt.md,f
+Sources/Docs.docc/Working with Receipt.md,f
+Sources/Error.swift,f
+Sources/Extensions,d
+Sources/Extensions/Bundle+Extension.swift,f
+Sources/Extensions/Data+Extension.swift,f
+Sources/Extensions/Date+Extension.swift,f
+Sources/Extensions/UUID+Extension.swift,f
+Sources/Extras.swift,f
+Sources/Resources,d
+Sources/Resources/AppleIncRootCertificate.cer,f
+Sources/Resources/PrivacyInfo.xcprivacy,f
+Sources/Resources/StoreKitTestCertificate.cer,f
+Sources/Validation.swift,f
+Sources/Validator,d
+Sources/Validator/Default Verifiers,d
+Sources/Validator/Default Verifiers/Chain,d
+Sources/Validator/Default Verifiers/Chain/ReceiptChainVerifier.swift,f
+Sources/Validator/Default Verifiers/Chain/Sec_ChainVerifier.swift,f
+Sources/Validator/Default Verifiers/Chain/X509_ChainVerifier.swift,f
+Sources/Validator/Default Verifiers/Hash,d
+Sources/Validator/Default Verifiers/Hash/DeviceIdentifier.swift,f
+Sources/Validator/Default Verifiers/Hash/HashVerifier.swift,f
+Sources/Validator/Default Verifiers/Hash/ReceiptHashVerifier.swift,f
+Sources/Validator/Default Verifiers/Meta,d
+Sources/Validator/Default Verifiers/Meta/MetaVerifier.swift,f
+Sources/Validator/Default Verifiers/Meta/ReceiptMetaVerifier.swift,f
+Sources/Validator/Default Verifiers/Signature,d
+Sources/Validator/Default Verifiers/Signature/ReceiptSignatureVerifier.swift,f
+Sources/Validator/Default Verifiers/Signature/Sec_SignatureVerifier.swift,f
+Sources/Validator/Default Verifiers/Signature/X509_SignatureVerifier.swift,f
+Sources/Validator/ReceiptValidatable.swift,f
+Sources/Validator/ReceiptVerifier.swift,f
+Sources/Validator/Validator.swift,f
+Sources/Validator/VerifierBuilder.swift,f
+Tests,d
+Tests/AppReceiptTests.swift,f
+Tests/Assets,d
+Tests/Assets/AppleIncRootCertificate.cer,f
+Tests/Assets/StoreKitTestCertificate.cer,f
+Tests/Assets/receipt-production,f
+Tests/Assets/receipt-sandbox-g5,f
+Tests/Assets/receipt-sandbox-legacy,f
+Tests/Assets/receipt-xcode,f
+Tests/Assets/receipt-xcode-with-purchases,f
+Tests/Blocking,d
+Tests/Blocking/AppReceiptBlockingTests.swift,f
+Tests/Core,d
+Tests/Core/InAppPurchaseTests.swift,f
+Tests/Decoding,d
+Tests/Decoding/AppReceiptDecoderTests.swift,f
+Tests/Decoding/SwiftASN1DecoderTests.swift,f
+Tests/Extras,d
+Tests/Extras/IntroOfferEligibilityTests.swift,f
+Tests/Extras/PurchaseQueryTests.swift,f
+Tests/Mocks.swift,f
+Tests/TestingUtility.swift,f
+Tests/Validation,d
+Tests/Validation/ReceiptValidatorTests.swift,f
+Tests/Validation/VerifierBuilderTests.swift,f
+Tests/Validation/Verifiers,d
+Tests/Validation/Verifiers/ChainVerifierTests.swift,f
+Tests/Validation/Verifiers/ErrorPathTests.swift,f
+Tests/Validation/Verifiers/HashVerifierTests.swift,f
+Tests/Validation/Verifiers/MetaVerifierTests.swift,f
+Tests/Validation/Verifiers/SignatureVerifierTests.swift,f
+www,d
+www/logo.png,f

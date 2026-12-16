@@ -1,0 +1,1081 @@
+.github,d
+.github/workflows,d
+.github/workflows/build.yml,f
+.gitignore,f
+CHANGELOG.md,f
+LICENSE.md,f
+README.md,f
+lerna.json,f
+package.json,f
+packages,d
+packages/build,d
+packages/build/package.json,f
+packages/build/src,d
+packages/build/src/build-async.ts,f
+packages/build/src/cli.ts,f
+packages/build/src/figma-plugin.json,f
+packages/build/src/types,d
+packages/build/src/types/build.ts,f
+packages/build/src/types/manifest.ts,f
+packages/build/src/types/untyped-dependencies.d.ts,f
+packages/build/src/utilities,d
+packages/build/src/utilities/build-bundles-async,d
+packages/build/src/utilities/build-bundles-async/build-bundles-async.ts,f
+packages/build/src/utilities/build-bundles-async/esbuild-css-modules-plugin.ts,f
+packages/build/src/utilities/build-bundles-async/esbuild-preact-compat-plugin.ts,f
+packages/build/src/utilities/build-css-modules-typings-async.ts,f
+packages/build/src/utilities/build-manifest-async.ts,f
+packages/build/src/utilities/track-elapsed-time.ts,f
+packages/build/src/utilities/type-check,d
+packages/build/src/utilities/type-check/filter-typescript-diagnostics.ts,f
+packages/build/src/utilities/type-check/format-typescript-error-message.ts,f
+packages/build/src/utilities/type-check/read-tsconfig.ts,f
+packages/build/src/utilities/type-check/type-check-build.ts,f
+packages/build/src/utilities/type-check/type-check-watch.ts,f
+packages/build/src/watch-async,d
+packages/build/src/watch-async/watch-async.ts,f
+packages/build/src/watch-async/watch-ignore-regex.ts,f
+packages/build/test,d
+packages/build/test/build-async,d
+packages/build/test/build-async/build-async.ts,f
+packages/build/test/build-async/fixtures,d
+packages/build/test/build-async/fixtures/01-no-config,d
+packages/build/test/build-async/fixtures/01-no-config/src,d
+packages/build/test/build-async/fixtures/01-no-config/src/main.ts,f
+packages/build/test/build-async/fixtures/01-no-config/tsconfig.json,f
+packages/build/test/build-async/fixtures/02-basic-command,d
+packages/build/test/build-async/fixtures/02-basic-command/package.json,f
+packages/build/test/build-async/fixtures/02-basic-command/src,d
+packages/build/test/build-async/fixtures/02-basic-command/src/main.ts,f
+packages/build/test/build-async/fixtures/02-basic-command/tsconfig.json,f
+packages/build/test/build-async/fixtures/03-basic-command-with-ui,d
+packages/build/test/build-async/fixtures/03-basic-command-with-ui/package.json,f
+packages/build/test/build-async/fixtures/03-basic-command-with-ui/src,d
+packages/build/test/build-async/fixtures/03-basic-command-with-ui/src/main.ts,f
+packages/build/test/build-async/fixtures/03-basic-command-with-ui/src/ui.ts,f
+packages/build/test/build-async/fixtures/03-basic-command-with-ui/tsconfig.json,f
+packages/build/test/build-async/fixtures/04-basic-command-with-parameters,d
+packages/build/test/build-async/fixtures/04-basic-command-with-parameters/package.json,f
+packages/build/test/build-async/fixtures/04-basic-command-with-parameters/src,d
+packages/build/test/build-async/fixtures/04-basic-command-with-parameters/src/main.ts,f
+packages/build/test/build-async/fixtures/04-basic-command-with-parameters/tsconfig.json,f
+packages/build/test/build-async/fixtures/05-menu-command,d
+packages/build/test/build-async/fixtures/05-menu-command/package.json,f
+packages/build/test/build-async/fixtures/05-menu-command/src,d
+packages/build/test/build-async/fixtures/05-menu-command/src/main.ts,f
+packages/build/test/build-async/fixtures/05-menu-command/tsconfig.json,f
+packages/build/test/build-async/fixtures/06-menu-command-with-ui,d
+packages/build/test/build-async/fixtures/06-menu-command-with-ui/package.json,f
+packages/build/test/build-async/fixtures/06-menu-command-with-ui/src,d
+packages/build/test/build-async/fixtures/06-menu-command-with-ui/src/main.ts,f
+packages/build/test/build-async/fixtures/06-menu-command-with-ui/src/ui.ts,f
+packages/build/test/build-async/fixtures/06-menu-command-with-ui/tsconfig.json,f
+packages/build/test/build-async/fixtures/07-menu-command-with-parameters,d
+packages/build/test/build-async/fixtures/07-menu-command-with-parameters/package.json,f
+packages/build/test/build-async/fixtures/07-menu-command-with-parameters/src,d
+packages/build/test/build-async/fixtures/07-menu-command-with-parameters/src/main.ts,f
+packages/build/test/build-async/fixtures/07-menu-command-with-parameters/tsconfig.json,f
+packages/build/test/build-async/fixtures/08-multiple-menu-commands,d
+packages/build/test/build-async/fixtures/08-multiple-menu-commands/package.json,f
+packages/build/test/build-async/fixtures/08-multiple-menu-commands/src,d
+packages/build/test/build-async/fixtures/08-multiple-menu-commands/src/bar,d
+packages/build/test/build-async/fixtures/08-multiple-menu-commands/src/bar/main.ts,f
+packages/build/test/build-async/fixtures/08-multiple-menu-commands/src/bar/ui.ts,f
+packages/build/test/build-async/fixtures/08-multiple-menu-commands/src/foo.ts,f
+packages/build/test/build-async/fixtures/08-multiple-menu-commands/tsconfig.json,f
+packages/build/test/build-async/fixtures/09-additional-fields,d
+packages/build/test/build-async/fixtures/09-additional-fields/package.json,f
+packages/build/test/build-async/fixtures/09-additional-fields/src,d
+packages/build/test/build-async/fixtures/09-additional-fields/src/main.ts,f
+packages/build/test/build-async/fixtures/09-additional-fields/tsconfig.json,f
+packages/build/test/build-async/fixtures/10-relaunch-button,d
+packages/build/test/build-async/fixtures/10-relaunch-button/package.json,f
+packages/build/test/build-async/fixtures/10-relaunch-button/src,d
+packages/build/test/build-async/fixtures/10-relaunch-button/src/bar,d
+packages/build/test/build-async/fixtures/10-relaunch-button/src/bar/main.ts,f
+packages/build/test/build-async/fixtures/10-relaunch-button/src/bar/ui.ts,f
+packages/build/test/build-async/fixtures/10-relaunch-button/src/foo.ts,f
+packages/build/test/build-async/fixtures/10-relaunch-button/tsconfig.json,f
+packages/build/test/build-async/fixtures/11-ui-with-image-asset,d
+packages/build/test/build-async/fixtures/11-ui-with-image-asset/package.json,f
+packages/build/test/build-async/fixtures/11-ui-with-image-asset/src,d
+packages/build/test/build-async/fixtures/11-ui-with-image-asset/src/image.svg,f
+packages/build/test/build-async/fixtures/11-ui-with-image-asset/src/main.ts,f
+packages/build/test/build-async/fixtures/11-ui-with-image-asset/src/types.d.ts,f
+packages/build/test/build-async/fixtures/11-ui-with-image-asset/src/ui.ts,f
+packages/build/test/build-async/fixtures/11-ui-with-image-asset/tsconfig.json,f
+packages/build/test/build-async/fixtures/12-css-modules,d
+packages/build/test/build-async/fixtures/12-css-modules/package.json,f
+packages/build/test/build-async/fixtures/12-css-modules/src,d
+packages/build/test/build-async/fixtures/12-css-modules/src/main.ts,f
+packages/build/test/build-async/fixtures/12-css-modules/src/styles.css,f
+packages/build/test/build-async/fixtures/12-css-modules/src/ui.ts,f
+packages/build/test/build-async/fixtures/12-css-modules/tsconfig.json,f
+packages/build/test/build-async/fixtures/13-global-css,d
+packages/build/test/build-async/fixtures/13-global-css/package.json,f
+packages/build/test/build-async/fixtures/13-global-css/src,d
+packages/build/test/build-async/fixtures/13-global-css/src/main.ts,f
+packages/build/test/build-async/fixtures/13-global-css/src/styles.css,f
+packages/build/test/build-async/fixtures/13-global-css/src/ui.ts,f
+packages/build/test/build-async/fixtures/13-global-css/tsconfig.json,f
+packages/build/test/build-async/fixtures/14-preact,d
+packages/build/test/build-async/fixtures/14-preact/package.json,f
+packages/build/test/build-async/fixtures/14-preact/src,d
+packages/build/test/build-async/fixtures/14-preact/src/main.ts,f
+packages/build/test/build-async/fixtures/14-preact/src/ui.tsx,f
+packages/build/test/build-async/fixtures/14-preact/tsconfig.json,f
+packages/build/test/build-async/fixtures/15-react,d
+packages/build/test/build-async/fixtures/15-react/package.json,f
+packages/build/test/build-async/fixtures/15-react/src,d
+packages/build/test/build-async/fixtures/15-react/src/main.ts,f
+packages/build/test/build-async/fixtures/15-react/src/react-component.tsx,f
+packages/build/test/build-async/fixtures/15-react/src/ui.tsx,f
+packages/build/test/build-async/fixtures/15-react/tsconfig.json,f
+packages/build/test/build-async/fixtures/16-esbuild-main-config,d
+packages/build/test/build-async/fixtures/16-esbuild-main-config/build-figma-plugin.main.js,f
+packages/build/test/build-async/fixtures/16-esbuild-main-config/package.json,f
+packages/build/test/build-async/fixtures/16-esbuild-main-config/src,d
+packages/build/test/build-async/fixtures/16-esbuild-main-config/src/main.ts,f
+packages/build/test/build-async/fixtures/16-esbuild-main-config/tsconfig.json,f
+packages/build/test/build-async/fixtures/17-esbuild-ui-config,d
+packages/build/test/build-async/fixtures/17-esbuild-ui-config/build-figma-plugin.ui.js,f
+packages/build/test/build-async/fixtures/17-esbuild-ui-config/package.json,f
+packages/build/test/build-async/fixtures/17-esbuild-ui-config/src,d
+packages/build/test/build-async/fixtures/17-esbuild-ui-config/src/main.ts,f
+packages/build/test/build-async/fixtures/17-esbuild-ui-config/src/ui.ts,f
+packages/build/test/build-async/fixtures/17-esbuild-ui-config/tsconfig.json,f
+packages/build/test/build-async/fixtures/18-override-manifest,d
+packages/build/test/build-async/fixtures/18-override-manifest/build-figma-plugin.manifest.js,f
+packages/build/test/build-async/fixtures/18-override-manifest/package.json,f
+packages/build/test/build-async/fixtures/18-override-manifest/src,d
+packages/build/test/build-async/fixtures/18-override-manifest/src/main.ts,f
+packages/build/test/build-async/fixtures/18-override-manifest/tsconfig.json,f
+packages/build/test/watch-async,d
+packages/build/test/watch-async/watch-ignore-regex.ts,f
+packages/build/tsconfig.json,f
+packages/common,d
+packages/common/package.json,f
+packages/common/src,d
+packages/common/src/constants.ts,f
+packages/common/src/index.ts,f
+packages/common/src/log.ts,f
+packages/common/src/read-config-async.ts,f
+packages/common/src/types,d
+packages/common/src/types/config.ts,f
+packages/common/src/types/raw-config.ts,f
+packages/common/test,d
+packages/common/test/additional-fields,d
+packages/common/test/additional-fields/additional-fields.ts,f
+packages/common/test/additional-fields/fixtures,d
+packages/common/test/additional-fields/fixtures/01-api,d
+packages/common/test/additional-fields/fixtures/01-api/package.json,f
+packages/common/test/additional-fields/fixtures/02-widget-api,d
+packages/common/test/additional-fields/fixtures/02-widget-api/package.json,f
+packages/common/test/additional-fields/fixtures/03-editor-type,d
+packages/common/test/additional-fields/fixtures/03-editor-type/package.json,f
+packages/common/test/additional-fields/fixtures/04-contains-widget,d
+packages/common/test/additional-fields/fixtures/04-contains-widget/package.json,f
+packages/common/test/additional-fields/fixtures/05-enable-private-plugin-api,d
+packages/common/test/additional-fields/fixtures/05-enable-private-plugin-api/package.json,f
+packages/common/test/additional-fields/fixtures/06-enable-proposed-api,d
+packages/common/test/additional-fields/fixtures/06-enable-proposed-api/package.json,f
+packages/common/test/additional-fields/fixtures/07-build,d
+packages/common/test/additional-fields/fixtures/07-build/package.json,f
+packages/common/test/basic-command-with-parameters,d
+packages/common/test/basic-command-with-parameters/basic-command-with-parameters.ts,f
+packages/common/test/basic-command-with-parameters/fixtures,d
+packages/common/test/basic-command-with-parameters/fixtures/01-single-parameter,d
+packages/common/test/basic-command-with-parameters/fixtures/01-single-parameter/package.json,f
+packages/common/test/basic-command-with-parameters/fixtures/02-name,d
+packages/common/test/basic-command-with-parameters/fixtures/02-name/package.json,f
+packages/common/test/basic-command-with-parameters/fixtures/03-description,d
+packages/common/test/basic-command-with-parameters/fixtures/03-description/package.json,f
+packages/common/test/basic-command-with-parameters/fixtures/04-allow-freeform,d
+packages/common/test/basic-command-with-parameters/fixtures/04-allow-freeform/package.json,f
+packages/common/test/basic-command-with-parameters/fixtures/05-optional,d
+packages/common/test/basic-command-with-parameters/fixtures/05-optional/package.json,f
+packages/common/test/basic-command-with-parameters/fixtures/06-multiple-parameters,d
+packages/common/test/basic-command-with-parameters/fixtures/06-multiple-parameters/package.json,f
+packages/common/test/basic-command-with-parameters/fixtures/07-not-parameter-only,d
+packages/common/test/basic-command-with-parameters/fixtures/07-not-parameter-only/package.json,f
+packages/common/test/basic-command,d
+packages/common/test/basic-command/basic-command.ts,f
+packages/common/test/basic-command/fixtures,d
+packages/common/test/basic-command/fixtures/01-main,d
+packages/common/test/basic-command/fixtures/01-main/package.json,f
+packages/common/test/basic-command/fixtures/02-main-named-export,d
+packages/common/test/basic-command/fixtures/02-main-named-export/package.json,f
+packages/common/test/basic-command/fixtures/03-ui,d
+packages/common/test/basic-command/fixtures/03-ui/package.json,f
+packages/common/test/basic-command/fixtures/04-ui-named-export,d
+packages/common/test/basic-command/fixtures/04-ui-named-export/package.json,f
+packages/common/test/basic-command/fixtures/05-id,d
+packages/common/test/basic-command/fixtures/05-id/package.json,f
+packages/common/test/empty,d
+packages/common/test/empty/empty.ts,f
+packages/common/test/empty/fixtures,d
+packages/common/test/empty/fixtures/01-no-package-json,d
+packages/common/test/empty/fixtures/01-no-package-json/.gitkeep,f
+packages/common/test/empty/fixtures/02-undefined,d
+packages/common/test/empty/fixtures/02-undefined/package.json,f
+packages/common/test/empty/fixtures/03-empty,d
+packages/common/test/empty/fixtures/03-empty/package.json,f
+packages/common/test/multiple-menu-commands,d
+packages/common/test/multiple-menu-commands/fixtures,d
+packages/common/test/multiple-menu-commands/fixtures/01-multiple-commands,d
+packages/common/test/multiple-menu-commands/fixtures/01-multiple-commands/package.json,f
+packages/common/test/multiple-menu-commands/fixtures/02-separator,d
+packages/common/test/multiple-menu-commands/fixtures/02-separator/package.json,f
+packages/common/test/multiple-menu-commands/fixtures/03-nested,d
+packages/common/test/multiple-menu-commands/fixtures/03-nested/package.json,f
+packages/common/test/multiple-menu-commands/fixtures/04-parameters,d
+packages/common/test/multiple-menu-commands/fixtures/04-parameters/package.json,f
+packages/common/test/multiple-menu-commands/multiple-menu-commands.ts,f
+packages/common/test/relaunch-buttons,d
+packages/common/test/relaunch-buttons/fixtures,d
+packages/common/test/relaunch-buttons/fixtures/01-main,d
+packages/common/test/relaunch-buttons/fixtures/01-main/package.json,f
+packages/common/test/relaunch-buttons/fixtures/02-main-named-export,d
+packages/common/test/relaunch-buttons/fixtures/02-main-named-export/package.json,f
+packages/common/test/relaunch-buttons/fixtures/03-ui,d
+packages/common/test/relaunch-buttons/fixtures/03-ui/package.json,f
+packages/common/test/relaunch-buttons/fixtures/04-ui-named-export,d
+packages/common/test/relaunch-buttons/fixtures/04-ui-named-export/package.json,f
+packages/common/test/relaunch-buttons/fixtures/05-multiple-selection,d
+packages/common/test/relaunch-buttons/fixtures/05-multiple-selection/package.json,f
+packages/common/test/relaunch-buttons/fixtures/06-multiple-relaunch-buttons,d
+packages/common/test/relaunch-buttons/fixtures/06-multiple-relaunch-buttons/package.json,f
+packages/common/test/relaunch-buttons/relaunch-buttons.ts,f
+packages/common/test/single-menu-command-with-parameters,d
+packages/common/test/single-menu-command-with-parameters/fixtures,d
+packages/common/test/single-menu-command-with-parameters/fixtures/01-single-parameter,d
+packages/common/test/single-menu-command-with-parameters/fixtures/01-single-parameter/package.json,f
+packages/common/test/single-menu-command-with-parameters/fixtures/02-name,d
+packages/common/test/single-menu-command-with-parameters/fixtures/02-name/package.json,f
+packages/common/test/single-menu-command-with-parameters/fixtures/03-description,d
+packages/common/test/single-menu-command-with-parameters/fixtures/03-description/package.json,f
+packages/common/test/single-menu-command-with-parameters/fixtures/04-allow-freeform,d
+packages/common/test/single-menu-command-with-parameters/fixtures/04-allow-freeform/package.json,f
+packages/common/test/single-menu-command-with-parameters/fixtures/05-optional,d
+packages/common/test/single-menu-command-with-parameters/fixtures/05-optional/package.json,f
+packages/common/test/single-menu-command-with-parameters/fixtures/06-multiple-parameters,d
+packages/common/test/single-menu-command-with-parameters/fixtures/06-multiple-parameters/package.json,f
+packages/common/test/single-menu-command-with-parameters/fixtures/07-not-parameter-only,d
+packages/common/test/single-menu-command-with-parameters/fixtures/07-not-parameter-only/package.json,f
+packages/common/test/single-menu-command-with-parameters/single-menu-command-with-parameters.ts,f
+packages/common/test/single-menu-command,d
+packages/common/test/single-menu-command/fixtures,d
+packages/common/test/single-menu-command/fixtures/01-main,d
+packages/common/test/single-menu-command/fixtures/01-main/package.json,f
+packages/common/test/single-menu-command/fixtures/02-main-named-export,d
+packages/common/test/single-menu-command/fixtures/02-main-named-export/package.json,f
+packages/common/test/single-menu-command/fixtures/03-ui,d
+packages/common/test/single-menu-command/fixtures/03-ui/package.json,f
+packages/common/test/single-menu-command/fixtures/04-ui-named-export,d
+packages/common/test/single-menu-command/fixtures/04-ui-named-export/package.json,f
+packages/common/test/single-menu-command/single-menu-command.ts,f
+packages/common/tsconfig.json,f
+packages/create-figma-plugin,d
+packages/create-figma-plugin/README.md,f
+packages/create-figma-plugin/package.json,f
+packages/create-figma-plugin/src,d
+packages/create-figma-plugin/src/cli.ts,f
+packages/create-figma-plugin/src/create-figma-plugin-async.ts,f
+packages/create-figma-plugin/src/types,d
+packages/create-figma-plugin/src/types/untyped-dependencies.d.ts,f
+packages/create-figma-plugin/src/utilities,d
+packages/create-figma-plugin/src/utilities/copy-template-async.ts,f
+packages/create-figma-plugin/src/utilities/create-plugin-name.ts,f
+packages/create-figma-plugin/src/utilities/install-dependencies-async.ts,f
+packages/create-figma-plugin/src/utilities/interpolate-values-into-files-async.ts,f
+packages/create-figma-plugin/src/utilities/resolve-create-figma-plugin-latest-stable-versions.ts,f
+packages/create-figma-plugin/src/utilities/resolve-directory-path-async.ts,f
+packages/create-figma-plugin/src/utilities/resolve-template-name-async.ts,f
+packages/create-figma-plugin/templates,d
+packages/create-figma-plugin/templates/plugin,d
+packages/create-figma-plugin/templates/plugin/hello-world,d
+packages/create-figma-plugin/templates/plugin/hello-world/.gitignore,f
+packages/create-figma-plugin/templates/plugin/hello-world/.vscode,d
+packages/create-figma-plugin/templates/plugin/hello-world/.vscode/settings.json,f
+packages/create-figma-plugin/templates/plugin/hello-world/README.md,f
+packages/create-figma-plugin/templates/plugin/hello-world/package.json,f
+packages/create-figma-plugin/templates/plugin/hello-world/src,d
+packages/create-figma-plugin/templates/plugin/hello-world/src/main.ts,f
+packages/create-figma-plugin/templates/plugin/hello-world/tsconfig.json,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles,d
+packages/create-figma-plugin/templates/plugin/preact-rectangles/.gitignore,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles/.vscode,d
+packages/create-figma-plugin/templates/plugin/preact-rectangles/.vscode/settings.json,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles/README.md,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles/package.json,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles/src,d
+packages/create-figma-plugin/templates/plugin/preact-rectangles/src/main.ts,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles/src/types.ts,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles/src/ui.tsx,f
+packages/create-figma-plugin/templates/plugin/preact-rectangles/tsconfig.json,f
+packages/create-figma-plugin/templates/plugin/preact-resizable,d
+packages/create-figma-plugin/templates/plugin/preact-resizable/.gitignore,f
+packages/create-figma-plugin/templates/plugin/preact-resizable/.vscode,d
+packages/create-figma-plugin/templates/plugin/preact-resizable/.vscode/settings.json,f
+packages/create-figma-plugin/templates/plugin/preact-resizable/README.md,f
+packages/create-figma-plugin/templates/plugin/preact-resizable/package.json,f
+packages/create-figma-plugin/templates/plugin/preact-resizable/src,d
+packages/create-figma-plugin/templates/plugin/preact-resizable/src/main.ts,f
+packages/create-figma-plugin/templates/plugin/preact-resizable/src/types.ts,f
+packages/create-figma-plugin/templates/plugin/preact-resizable/src/ui.tsx,f
+packages/create-figma-plugin/templates/plugin/preact-resizable/tsconfig.json,f
+packages/create-figma-plugin/templates/plugin/react-editor,d
+packages/create-figma-plugin/templates/plugin/react-editor/.gitignore,f
+packages/create-figma-plugin/templates/plugin/react-editor/.vscode,d
+packages/create-figma-plugin/templates/plugin/react-editor/.vscode/settings.json,f
+packages/create-figma-plugin/templates/plugin/react-editor/README.md,f
+packages/create-figma-plugin/templates/plugin/react-editor/build-figma-plugin.ui.js,f
+packages/create-figma-plugin/templates/plugin/react-editor/package.json,f
+packages/create-figma-plugin/templates/plugin/react-editor/src,d
+packages/create-figma-plugin/templates/plugin/react-editor/src/main.ts,f
+packages/create-figma-plugin/templates/plugin/react-editor/src/styles.css,f
+packages/create-figma-plugin/templates/plugin/react-editor/src/types.ts,f
+packages/create-figma-plugin/templates/plugin/react-editor/src/ui.tsx,f
+packages/create-figma-plugin/templates/plugin/react-editor/tsconfig.json,f
+packages/create-figma-plugin/templates/widget,d
+packages/create-figma-plugin/templates/widget/notepad,d
+packages/create-figma-plugin/templates/widget/notepad/.gitignore,f
+packages/create-figma-plugin/templates/widget/notepad/.vscode,d
+packages/create-figma-plugin/templates/widget/notepad/.vscode/settings.json,f
+packages/create-figma-plugin/templates/widget/notepad/README.md,f
+packages/create-figma-plugin/templates/widget/notepad/package.json,f
+packages/create-figma-plugin/templates/widget/notepad/src,d
+packages/create-figma-plugin/templates/widget/notepad/src/main.tsx,f
+packages/create-figma-plugin/templates/widget/notepad/src/ui.tsx,f
+packages/create-figma-plugin/templates/widget/notepad/tsconfig.json,f
+packages/create-figma-plugin/test,d
+packages/create-figma-plugin/test/create-figma-plugin.ts,f
+packages/create-figma-plugin/tsconfig.json,f
+packages/tsconfig,d
+packages/tsconfig/package.json,f
+packages/tsconfig/tsconfig.json,f
+packages/ui,d
+packages/ui/.storybook,d
+packages/ui/.storybook/main.cjs,f
+packages/ui/.storybook/preview.js,f
+packages/ui/icons,d
+packages/ui/icons/Size 12,d
+packages/ui/icons/Size 12/Control Checkbox Checked.svg,f
+packages/ui/icons/Size 12/Control Checkbox Mixed.svg,f
+packages/ui/icons/Size 16,d
+packages/ui/icons/Size 16/Align Bottom.svg,f
+packages/ui/icons/Size 16/Align Middle.svg,f
+packages/ui/icons/Size 16/Align Top.svg,f
+packages/ui/icons/Size 16/Anchor Horizontal.svg,f
+packages/ui/icons/Size 16/Anchor Vertical.svg,f
+packages/ui/icons/Size 16/Arrow Down.svg,f
+packages/ui/icons/Size 16/Arrow Left Right.svg,f
+packages/ui/icons/Size 16/Arrow Left.svg,f
+packages/ui/icons/Size 16/Arrow Right.svg,f
+packages/ui/icons/Size 16/Arrow Up Down.svg,f
+packages/ui/icons/Size 16/Arrow Up.svg,f
+packages/ui/icons/Size 16/Auto Layout Horizontal Bottom.svg,f
+packages/ui/icons/Size 16/Auto Layout Horizontal Center.svg,f
+packages/ui/icons/Size 16/Auto Layout Horizontal Top.svg,f
+packages/ui/icons/Size 16/Auto Layout Vertical Center.svg,f
+packages/ui/icons/Size 16/Auto Layout Vertical Left.svg,f
+packages/ui/icons/Size 16/Auto Layout Vertical Right.svg,f
+packages/ui/icons/Size 16/Caret Down.svg,f
+packages/ui/icons/Size 16/Caret Left.svg,f
+packages/ui/icons/Size 16/Caret Right.svg,f
+packages/ui/icons/Size 16/Caret Up.svg,f
+packages/ui/icons/Size 16/Chevron Down.svg,f
+packages/ui/icons/Size 16/Chevron Up.svg,f
+packages/ui/icons/Size 16/Circle Help.svg,f
+packages/ui/icons/Size 16/Circle Info.svg,f
+packages/ui/icons/Size 16/Code.svg,f
+packages/ui/icons/Size 16/Connector.svg,f
+packages/ui/icons/Size 16/Hyperlink.svg,f
+packages/ui/icons/Size 16/Layer Animated.svg,f
+packages/ui/icons/Size 16/Layer Component.svg,f
+packages/ui/icons/Size 16/Layer Ellipse.svg,f
+packages/ui/icons/Size 16/Layer Frame Cover Art.svg,f
+packages/ui/icons/Size 16/Layer Frame Scrolling Horizontal.svg,f
+packages/ui/icons/Size 16/Layer Frame Scrolling Vertical.svg,f
+packages/ui/icons/Size 16/Layer Frame Scrolling.svg,f
+packages/ui/icons/Size 16/Layer Frame.svg,f
+packages/ui/icons/Size 16/Layer Group.svg,f
+packages/ui/icons/Size 16/Layer Image.svg,f
+packages/ui/icons/Size 16/Layer Instance.svg,f
+packages/ui/icons/Size 16/Layer Line.svg,f
+packages/ui/icons/Size 16/Layer Mask.svg,f
+packages/ui/icons/Size 16/Layer Rectangle.svg,f
+packages/ui/icons/Size 16/Layer Slice.svg,f
+packages/ui/icons/Size 16/Layer Text.svg,f
+packages/ui/icons/Size 16/Layer Vector.svg,f
+packages/ui/icons/Size 16/Lock Locked.svg,f
+packages/ui/icons/Size 16/Lock Unlocked.svg,f
+packages/ui/icons/Size 16/Menu Checkmark Breadcrumb.svg,f
+packages/ui/icons/Size 16/Menu Checkmark Checked.svg,f
+packages/ui/icons/Size 16/Menu Checkmark Mixed.svg,f
+packages/ui/icons/Size 16/Move Down.svg,f
+packages/ui/icons/Size 16/Move Right.svg,f
+packages/ui/icons/Size 16/Option Check.svg,f
+packages/ui/icons/Size 16/Option Disabled.svg,f
+packages/ui/icons/Size 16/Orientation Landscape.svg,f
+packages/ui/icons/Size 16/Orientation Portrait.svg,f
+packages/ui/icons/Size 16/Padding Horizontal.svg,f
+packages/ui/icons/Size 16/Padding Vertical.svg,f
+packages/ui/icons/Size 16/Space Horizontal.svg,f
+packages/ui/icons/Size 16/Space Vertical.svg,f
+packages/ui/icons/Size 16/Star Filled.svg,f
+packages/ui/icons/Size 16/Star.svg,f
+packages/ui/icons/Size 16/Swap.svg,f
+packages/ui/icons/Size 16/Target.svg,f
+packages/ui/icons/Size 16/Text Align Center.svg,f
+packages/ui/icons/Size 16/Text Align Justified.svg,f
+packages/ui/icons/Size 16/Text Align Left.svg,f
+packages/ui/icons/Size 16/Text Align Right.svg,f
+packages/ui/icons/Size 16/Text Decoration Strikethrough.svg,f
+packages/ui/icons/Size 16/Text Decoration Underline.svg,f
+packages/ui/icons/Size 16/Upload.svg,f
+packages/ui/icons/Size 16/Visibility Hidden.svg,f
+packages/ui/icons/Size 16/Visibility Visible.svg,f
+packages/ui/icons/Size 16/Warning.svg,f
+packages/ui/icons/Size 16/World.svg,f
+packages/ui/icons/Size 32,d
+packages/ui/icons/Size 32/Adjust.svg,f
+packages/ui/icons/Size 32/Angle.svg,f
+packages/ui/icons/Size 32/Animation.svg,f
+packages/ui/icons/Size 32/Arrow Down Circle.svg,f
+packages/ui/icons/Size 32/Arrow Left Circle.svg,f
+packages/ui/icons/Size 32/Arrow Left Right.svg,f
+packages/ui/icons/Size 32/Arrow Right Circle.svg,f
+packages/ui/icons/Size 32/Arrow Up Circle.svg,f
+packages/ui/icons/Size 32/Arrow Up Down.svg,f
+packages/ui/icons/Size 32/Bell.svg,f
+packages/ui/icons/Size 32/Blend Empty.svg,f
+packages/ui/icons/Size 32/Blend.svg,f
+packages/ui/icons/Size 32/Check Circle Filled.svg,f
+packages/ui/icons/Size 32/Check Circle.svg,f
+packages/ui/icons/Size 32/Chevron Down.svg,f
+packages/ui/icons/Size 32/Chevron Left.svg,f
+packages/ui/icons/Size 32/Chevron Right.svg,f
+packages/ui/icons/Size 32/Chevron Up.svg,f
+packages/ui/icons/Size 32/Code.svg,f
+packages/ui/icons/Size 32/Component.svg,f
+packages/ui/icons/Size 32/Connection Connect.svg,f
+packages/ui/icons/Size 32/Connection Delete.svg,f
+packages/ui/icons/Size 32/Corner Radius.svg,f
+packages/ui/icons/Size 32/Corners.svg,f
+packages/ui/icons/Size 32/Cross.svg,f
+packages/ui/icons/Size 32/Distribute Horizontal Spacing.svg,f
+packages/ui/icons/Size 32/Distribute Vertical Spacing.svg,f
+packages/ui/icons/Size 32/Draft.svg,f
+packages/ui/icons/Size 32/Effects.svg,f
+packages/ui/icons/Size 32/Ellipsis.svg,f
+packages/ui/icons/Size 32/Eyedropper.svg,f
+packages/ui/icons/Size 32/Folder.svg,f
+packages/ui/icons/Size 32/Frame.svg,f
+packages/ui/icons/Size 32/Grid.svg,f
+packages/ui/icons/Size 32/Hyperlink Break.svg,f
+packages/ui/icons/Size 32/Hyperlink Linked.svg,f
+packages/ui/icons/Size 32/Info.svg,f
+packages/ui/icons/Size 32/Layout Align Bottom.svg,f
+packages/ui/icons/Size 32/Layout Align Horizontal Centers.svg,f
+packages/ui/icons/Size 32/Layout Align Left.svg,f
+packages/ui/icons/Size 32/Layout Align Right.svg,f
+packages/ui/icons/Size 32/Layout Align Top.svg,f
+packages/ui/icons/Size 32/Layout Align Vertical Centers.svg,f
+packages/ui/icons/Size 32/Layout Grid Columns.svg,f
+packages/ui/icons/Size 32/Layout Grid Rows.svg,f
+packages/ui/icons/Size 32/Layout Grid Uniform.svg,f
+packages/ui/icons/Size 32/Layout Horizontal.svg,f
+packages/ui/icons/Size 32/Layout Vertical.svg,f
+packages/ui/icons/Size 32/Letter Spacing.svg,f
+packages/ui/icons/Size 32/Library.svg,f
+packages/ui/icons/Size 32/Line Height.svg,f
+packages/ui/icons/Size 32/Link Break.svg,f
+packages/ui/icons/Size 32/Link Linked.svg,f
+packages/ui/icons/Size 32/List Detailed.svg,f
+packages/ui/icons/Size 32/List.svg,f
+packages/ui/icons/Size 32/Lock Locked.svg,f
+packages/ui/icons/Size 32/Lock Unlocked.svg,f
+packages/ui/icons/Size 32/Megaphone.svg,f
+packages/ui/icons/Size 32/Minus.svg,f
+packages/ui/icons/Size 32/Missing Fonts.svg,f
+packages/ui/icons/Size 32/Navigate Back.svg,f
+packages/ui/icons/Size 32/Navigate To.svg,f
+packages/ui/icons/Size 32/Notice.svg,f
+packages/ui/icons/Size 32/Padding Horizontal.svg,f
+packages/ui/icons/Size 32/Padding Vertical.svg,f
+packages/ui/icons/Size 32/Paragraph Indent.svg,f
+packages/ui/icons/Size 32/Paragraph Spacing.svg,f
+packages/ui/icons/Size 32/Pencil.svg,f
+packages/ui/icons/Size 32/Play.svg,f
+packages/ui/icons/Size 32/Plugin.svg,f
+packages/ui/icons/Size 32/Plus.svg,f
+packages/ui/icons/Size 32/Recent.svg,f
+packages/ui/icons/Size 32/Reset Instance.svg,f
+packages/ui/icons/Size 32/Resize To Fit.svg,f
+packages/ui/icons/Size 32/Return.svg,f
+packages/ui/icons/Size 32/Rotate.svg,f
+packages/ui/icons/Size 32/Scale.svg,f
+packages/ui/icons/Size 32/Search Large.svg,f
+packages/ui/icons/Size 32/Search.svg,f
+packages/ui/icons/Size 32/Share.svg,f
+packages/ui/icons/Size 32/Smiley.svg,f
+packages/ui/icons/Size 32/Spacing Horizontal.svg,f
+packages/ui/icons/Size 32/Spacing Vertical.svg,f
+packages/ui/icons/Size 32/Star Filled.svg,f
+packages/ui/icons/Size 32/Star.svg,f
+packages/ui/icons/Size 32/Stroke Weight.svg,f
+packages/ui/icons/Size 32/Styles.svg,f
+packages/ui/icons/Size 32/Swap.svg,f
+packages/ui/icons/Size 32/Target.svg,f
+packages/ui/icons/Size 32/Tidy Grid.svg,f
+packages/ui/icons/Size 32/Tidy List Horizontal.svg,f
+packages/ui/icons/Size 32/Tidy List Vertical.svg,f
+packages/ui/icons/Size 32/Timer.svg,f
+packages/ui/icons/Size 32/Trash.svg,f
+packages/ui/icons/Size 32/Vector Handles.svg,f
+packages/ui/icons/Size 32/Visibility Hidden.svg,f
+packages/ui/icons/Size 32/Visibility Visible.svg,f
+packages/ui/icons/Size 32/Warning Filled.svg,f
+packages/ui/icons/Size 32/Warning.svg,f
+packages/ui/icons/Size 32/World.svg,f
+packages/ui/icons/Size 8,d
+packages/ui/icons/Size 8/Control Chevron Down.svg,f
+packages/ui/icons/Size 8/Control Chevron Up.svg,f
+packages/ui/package.json,f
+packages/ui/scripts,d
+packages/ui/scripts/add-js-extension-to-relative-module-paths.ts,f
+packages/ui/scripts/copy-non-ts-files.ts,f
+packages/ui/scripts/generate-icons-ts.ts,f
+packages/ui/src,d
+packages/ui/src/components,d
+packages/ui/src/components/banner,d
+packages/ui/src/components/banner/banner.css,f
+packages/ui/src/components/banner/banner.stories.tsx,f
+packages/ui/src/components/banner/banner.tsx,f
+packages/ui/src/components/button,d
+packages/ui/src/components/button/button.css,f
+packages/ui/src/components/button/button.stories.tsx,f
+packages/ui/src/components/button/button.tsx,f
+packages/ui/src/components/checkbox,d
+packages/ui/src/components/checkbox/checkbox.css,f
+packages/ui/src/components/checkbox/checkbox.stories.tsx,f
+packages/ui/src/components/checkbox/checkbox.tsx,f
+packages/ui/src/components/disclosure,d
+packages/ui/src/components/disclosure/disclosure.css,f
+packages/ui/src/components/disclosure/disclosure.stories.tsx,f
+packages/ui/src/components/disclosure/disclosure.tsx,f
+packages/ui/src/components/divider,d
+packages/ui/src/components/divider/divider.css,f
+packages/ui/src/components/divider/divider.stories.tsx,f
+packages/ui/src/components/divider/divider.tsx,f
+packages/ui/src/components/dropdown,d
+packages/ui/src/components/dropdown/dropdown.css,f
+packages/ui/src/components/dropdown/dropdown.stories.tsx,f
+packages/ui/src/components/dropdown/dropdown.tsx,f
+packages/ui/src/components/file-upload,d
+packages/ui/src/components/file-upload/file-upload-button,d
+packages/ui/src/components/file-upload/file-upload-button/file-upload-button.css,f
+packages/ui/src/components/file-upload/file-upload-button/file-upload-button.stories.tsx,f
+packages/ui/src/components/file-upload/file-upload-button/file-upload-button.tsx,f
+packages/ui/src/components/file-upload/file-upload-dropzone,d
+packages/ui/src/components/file-upload/file-upload-dropzone/file-upload-dropzone.css,f
+packages/ui/src/components/file-upload/file-upload-dropzone/file-upload-dropzone.stories.tsx,f
+packages/ui/src/components/file-upload/file-upload-dropzone/file-upload-dropzone.tsx,f
+packages/ui/src/components/file-upload/private,d
+packages/ui/src/components/file-upload/private/file-comparator.ts,f
+packages/ui/src/components/icon-button,d
+packages/ui/src/components/icon-button/icon-button.css,f
+packages/ui/src/components/icon-button/icon-button.stories.tsx,f
+packages/ui/src/components/icon-button/icon-button.tsx,f
+packages/ui/src/components/icon,d
+packages/ui/src/components/icon/create-icon.tsx,f
+packages/ui/src/components/icon/icon-12,d
+packages/ui/src/components/icon/icon-12/icon-12.stories.tsx,f
+packages/ui/src/components/icon/icon-12/icon-control-checkbox-checked-12.ts,f
+packages/ui/src/components/icon/icon-12/icon-control-checkbox-mixed-12.ts,f
+packages/ui/src/components/icon/icon-16,d
+packages/ui/src/components/icon/icon-16/icon-16.stories.tsx,f
+packages/ui/src/components/icon/icon-16/icon-align-bottom-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-align-middle-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-align-top-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-anchor-horizontal-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-anchor-vertical-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-arrow-down-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-arrow-left-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-arrow-left-right-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-arrow-right-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-arrow-up-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-arrow-up-down-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-auto-layout-horizontal-bottom-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-auto-layout-horizontal-center-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-auto-layout-horizontal-top-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-auto-layout-vertical-center-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-auto-layout-vertical-left-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-auto-layout-vertical-right-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-caret-down-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-caret-left-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-caret-right-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-caret-up-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-chevron-down-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-chevron-up-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-circle-help-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-circle-info-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-code-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-connector-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-hyperlink-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-animated-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-component-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-ellipse-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-frame-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-frame-cover-art-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-frame-scrolling-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-frame-scrolling-horizontal-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-frame-scrolling-vertical-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-group-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-image-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-instance-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-line-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-mask-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-rectangle-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-slice-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-text-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-layer-vector-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-lock-locked-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-lock-unlocked-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-menu-checkmark-breadcrumb-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-menu-checkmark-checked-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-menu-checkmark-mixed-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-move-down-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-move-right-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-option-check-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-option-disabled-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-orientation-landscape-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-orientation-portrait-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-padding-horizontal-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-padding-vertical-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-space-horizontal-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-space-vertical-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-star-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-star-filled-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-swap-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-target-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-text-align-center-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-text-align-justified-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-text-align-left-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-text-align-right-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-text-decoration-strikethrough-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-text-decoration-underline-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-upload-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-visibility-hidden-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-visibility-visible-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-warning-16.ts,f
+packages/ui/src/components/icon/icon-16/icon-world-16.ts,f
+packages/ui/src/components/icon/icon-32,d
+packages/ui/src/components/icon/icon-32/icon-32.stories.tsx,f
+packages/ui/src/components/icon/icon-32/icon-adjust-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-angle-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-animation-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-arrow-down-circle-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-arrow-left-circle-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-arrow-left-right-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-arrow-right-circle-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-arrow-up-circle-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-arrow-up-down-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-bell-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-blend-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-blend-empty-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-check-circle-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-check-circle-filled-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-chevron-down-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-chevron-left-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-chevron-right-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-chevron-up-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-code-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-component-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-connection-connect-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-connection-delete-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-corner-radius-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-corners-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-cross-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-distribute-horizontal-spacing-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-distribute-vertical-spacing-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-draft-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-effects-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-ellipsis-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-eyedropper-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-folder-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-frame-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-grid-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-hyperlink-break-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-hyperlink-linked-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-info-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-align-bottom-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-align-horizontal-centers-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-align-left-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-align-right-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-align-top-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-align-vertical-centers-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-grid-columns-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-grid-rows-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-grid-uniform-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-horizontal-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-layout-vertical-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-letter-spacing-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-library-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-line-height-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-link-break-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-link-linked-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-list-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-list-detailed-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-lock-locked-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-lock-unlocked-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-megaphone-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-minus-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-missing-fonts-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-navigate-back-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-navigate-to-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-notice-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-padding-horizontal-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-padding-vertical-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-paragraph-indent-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-paragraph-spacing-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-pencil-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-play-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-plugin-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-plus-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-recent-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-reset-instance-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-resize-to-fit-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-return-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-rotate-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-scale-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-search-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-search-large-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-share-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-smiley-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-spacing-horizontal-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-spacing-vertical-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-star-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-star-filled-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-stroke-weight-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-styles-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-swap-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-target-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-tidy-grid-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-tidy-list-horizontal-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-tidy-list-vertical-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-timer-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-trash-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-vector-handles-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-visibility-hidden-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-visibility-visible-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-warning-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-warning-filled-32.ts,f
+packages/ui/src/components/icon/icon-32/icon-world-32.ts,f
+packages/ui/src/components/icon/icon-8,d
+packages/ui/src/components/icon/icon-8/icon-8.stories.tsx,f
+packages/ui/src/components/icon/icon-8/icon-control-chevron-down-8.ts,f
+packages/ui/src/components/icon/icon-8/icon-control-chevron-up-8.ts,f
+packages/ui/src/components/icon/icon.css,f
+packages/ui/src/components/layer,d
+packages/ui/src/components/layer/layer.css,f
+packages/ui/src/components/layer/layer.stories.tsx,f
+packages/ui/src/components/layer/layer.tsx,f
+packages/ui/src/components/layout,d
+packages/ui/src/components/layout/columns,d
+packages/ui/src/components/layout/columns/columns.css,f
+packages/ui/src/components/layout/columns/columns.stories.tsx,f
+packages/ui/src/components/layout/columns/columns.tsx,f
+packages/ui/src/components/layout/container,d
+packages/ui/src/components/layout/container/container.css,f
+packages/ui/src/components/layout/container/container.stories.tsx,f
+packages/ui/src/components/layout/container/container.tsx,f
+packages/ui/src/components/layout/inline,d
+packages/ui/src/components/layout/inline/inline.css,f
+packages/ui/src/components/layout/inline/inline.stories.tsx,f
+packages/ui/src/components/layout/inline/inline.tsx,f
+packages/ui/src/components/layout/middle-align,d
+packages/ui/src/components/layout/middle-align/middle-align.css,f
+packages/ui/src/components/layout/middle-align/middle-align.stories.tsx,f
+packages/ui/src/components/layout/middle-align/middle-align.tsx,f
+packages/ui/src/components/layout/stack,d
+packages/ui/src/components/layout/stack/stack.css,f
+packages/ui/src/components/layout/stack/stack.stories.tsx,f
+packages/ui/src/components/layout/stack/stack.tsx,f
+packages/ui/src/components/layout/vertical-space,d
+packages/ui/src/components/layout/vertical-space/vertical-space.css,f
+packages/ui/src/components/layout/vertical-space/vertical-space.stories.tsx,f
+packages/ui/src/components/layout/vertical-space/vertical-space.tsx,f
+packages/ui/src/components/loading-indicator,d
+packages/ui/src/components/loading-indicator/loading-indicator.css,f
+packages/ui/src/components/loading-indicator/loading-indicator.stories.tsx,f
+packages/ui/src/components/loading-indicator/loading-indicator.tsx,f
+packages/ui/src/components/modal,d
+packages/ui/src/components/modal/modal.css,f
+packages/ui/src/components/modal/modal.stories.tsx,f
+packages/ui/src/components/modal/modal.tsx,f
+packages/ui/src/components/preview,d
+packages/ui/src/components/preview/preview.css,f
+packages/ui/src/components/preview/preview.stories.tsx,f
+packages/ui/src/components/preview/preview.tsx,f
+packages/ui/src/components/radio-buttons,d
+packages/ui/src/components/radio-buttons/radio-buttons.css,f
+packages/ui/src/components/radio-buttons/radio-buttons.stories.tsx,f
+packages/ui/src/components/radio-buttons/radio-buttons.tsx,f
+packages/ui/src/components/search-textbox,d
+packages/ui/src/components/search-textbox/search-textbox.css,f
+packages/ui/src/components/search-textbox/search-textbox.stories.tsx,f
+packages/ui/src/components/search-textbox/search-textbox.tsx,f
+packages/ui/src/components/segmented-control,d
+packages/ui/src/components/segmented-control/segmented-control.css,f
+packages/ui/src/components/segmented-control/segmented-control.stories.tsx,f
+packages/ui/src/components/segmented-control/segmented-control.tsx,f
+packages/ui/src/components/selectable-item,d
+packages/ui/src/components/selectable-item/selectable-item.css,f
+packages/ui/src/components/selectable-item/selectable-item.stories.tsx,f
+packages/ui/src/components/selectable-item/selectable-item.tsx,f
+packages/ui/src/components/tabs,d
+packages/ui/src/components/tabs/tabs.css,f
+packages/ui/src/components/tabs/tabs.stories.tsx,f
+packages/ui/src/components/tabs/tabs.tsx,f
+packages/ui/src/components/text,d
+packages/ui/src/components/text/text.css,f
+packages/ui/src/components/text/text.stories.tsx,f
+packages/ui/src/components/text/text.tsx,f
+packages/ui/src/components/textbox,d
+packages/ui/src/components/textbox/private,d
+packages/ui/src/components/textbox/private/compute-next-value.ts,f
+packages/ui/src/components/textbox/private/is-keycode-character-generating.ts,f
+packages/ui/src/components/textbox/textbox-autocomplete,d
+packages/ui/src/components/textbox/textbox-autocomplete/textbox-autocomplete.css,f
+packages/ui/src/components/textbox/textbox-autocomplete/textbox-autocomplete.stories.tsx,f
+packages/ui/src/components/textbox/textbox-autocomplete/textbox-autocomplete.tsx,f
+packages/ui/src/components/textbox/textbox-color,d
+packages/ui/src/components/textbox/textbox-color/private,d
+packages/ui/src/components/textbox/textbox-color/private/create-rgba-color.ts,f
+packages/ui/src/components/textbox/textbox-color/private/normalize-hex-color.ts,f
+packages/ui/src/components/textbox/textbox-color/private/update-hex-color.ts,f
+packages/ui/src/components/textbox/textbox-color/textbox-color.css,f
+packages/ui/src/components/textbox/textbox-color/textbox-color.stories.tsx,f
+packages/ui/src/components/textbox/textbox-color/textbox-color.tsx,f
+packages/ui/src/components/textbox/textbox-multiline,d
+packages/ui/src/components/textbox/textbox-multiline/textbox-multiline.css,f
+packages/ui/src/components/textbox/textbox-multiline/textbox-multiline.stories.tsx,f
+packages/ui/src/components/textbox/textbox-multiline/textbox-multiline.tsx,f
+packages/ui/src/components/textbox/textbox-numeric,d
+packages/ui/src/components/textbox/textbox-numeric/private,d
+packages/ui/src/components/textbox/textbox-numeric/private/format-evaluated-value.ts,f
+packages/ui/src/components/textbox/textbox-numeric/private/raw-textbox-numeric.tsx,f
+packages/ui/src/components/textbox/textbox-numeric/textbox-numeric.stories.tsx,f
+packages/ui/src/components/textbox/textbox-numeric/textbox-numeric.tsx,f
+packages/ui/src/components/textbox/textbox,d
+packages/ui/src/components/textbox/textbox/private,d
+packages/ui/src/components/textbox/textbox/private/raw-textbox.tsx,f
+packages/ui/src/components/textbox/textbox/textbox.css,f
+packages/ui/src/components/textbox/textbox/textbox.stories.tsx,f
+packages/ui/src/components/textbox/textbox/textbox.tsx,f
+packages/ui/src/components/toggle,d
+packages/ui/src/components/toggle/toggle.css,f
+packages/ui/src/components/toggle/toggle.stories.tsx,f
+packages/ui/src/components/toggle/toggle.tsx,f
+packages/ui/src/css,d
+packages/ui/src/css/base.css,f
+packages/ui/src/css/menu.css,f
+packages/ui/src/hooks,d
+packages/ui/src/hooks/use-focus-trap,d
+packages/ui/src/hooks/use-focus-trap/use-focus-trap.stories.tsx,f
+packages/ui/src/hooks/use-focus-trap/use-focus-trap.ts,f
+packages/ui/src/hooks/use-form,d
+packages/ui/src/hooks/use-form/use-form.stories.tsx,f
+packages/ui/src/hooks/use-form/use-form.ts,f
+packages/ui/src/hooks/use-initial-focus,d
+packages/ui/src/hooks/use-initial-focus/use-initial-focus.stories.tsx,f
+packages/ui/src/hooks/use-initial-focus/use-initial-focus.ts,f
+packages/ui/src/hooks/use-mouse-down-outside.ts,f
+packages/ui/src/hooks/use-scrollable-menu.ts,f
+packages/ui/src/hooks/use-window-key-down.ts,f
+packages/ui/src/hooks/use-window-resize.ts,f
+packages/ui/src/index.ts,f
+packages/ui/src/types,d
+packages/ui/src/types/css-modules.d.ts,f
+packages/ui/src/types/types.ts,f
+packages/ui/src/types/untyped-dependencies.d.ts,f
+packages/ui/src/utilities,d
+packages/ui/src/utilities/create-class-name.ts,f
+packages/ui/src/utilities/get-current-from-ref.ts,f
+packages/ui/src/utilities/map-textbox-numeric-value-to-string.ts,f
+packages/ui/src/utilities/private,d
+packages/ui/src/utilities/private/create-focus-trap-key-down-handler.ts,f
+packages/ui/src/utilities/private/get-focusable-elements.ts,f
+packages/ui/src/utilities/render.tsx,f
+packages/ui/tsconfig.json,f
+packages/utilities,d
+packages/utilities/package.json,f
+packages/utilities/scripts,d
+packages/utilities/scripts/generate-docs.ts,f
+packages/utilities/scripts/interpolate-gumroad-script.ts,f
+packages/utilities/scripts/render-function-data-to-markdown.ts,f
+packages/utilities/src,d
+packages/utilities/src/color,d
+packages/utilities/src/color/convert-hex-color-to-rgb-color.ts,f
+packages/utilities/src/color/convert-named-color-to-hex-color.ts,f
+packages/utilities/src/color/convert-rgb-color-to-hex-color.ts,f
+packages/utilities/src/color/is-valid-hex-color.ts,f
+packages/utilities/src/color/private,d
+packages/utilities/src/color/private/named-colors.ts,f
+packages/utilities/src/events.ts,f
+packages/utilities/src/index.ts,f
+packages/utilities/src/mixed-values.ts,f
+packages/utilities/src/monetization,d
+packages/utilities/src/monetization/document-use-count.ts,f
+packages/utilities/src/monetization/gumroad,d
+packages/utilities/src/monetization/gumroad/private,d
+packages/utilities/src/monetization/gumroad/private/empty-license.ts,f
+packages/utilities/src/monetization/gumroad/private/script.js,f
+packages/utilities/src/monetization/gumroad/validate-gumroad-license-key-main-async.ts,f
+packages/utilities/src/monetization/gumroad/validate-gumroad-license-key-ui-async.ts,f
+packages/utilities/src/monetization/total-use-count.ts,f
+packages/utilities/src/monetization/types.ts,f
+packages/utilities/src/node,d
+packages/utilities/src/node/absolute-position,d
+packages/utilities/src/node/absolute-position/get-absolute-position.ts,f
+packages/utilities/src/node/absolute-position/set-absolute-position.ts,f
+packages/utilities/src/node/collapse-layer.ts,f
+packages/utilities/src/node/compute-bounding-box.ts,f
+packages/utilities/src/node/compute-maximum-bounds.ts,f
+packages/utilities/src/node/create-image-paint.ts,f
+packages/utilities/src/node/deduplicate-nodes.ts,f
+packages/utilities/src/node/get-nodes,d
+packages/utilities/src/node/get-nodes/get-document-components.ts,f
+packages/utilities/src/node/get-nodes/get-parent-node.ts,f
+packages/utilities/src/node/get-nodes/get-scene-node-by-id.ts,f
+packages/utilities/src/node/get-nodes/get-selected-nodes-or-all-nodes.ts,f
+packages/utilities/src/node/insert-node,d
+packages/utilities/src/node/insert-node/insert-after-node.ts,f
+packages/utilities/src/node/insert-node/insert-before-node.ts,f
+packages/utilities/src/node/is-locked.ts,f
+packages/utilities/src/node/is-visible.ts,f
+packages/utilities/src/node/is-within-instance-node.ts,f
+packages/utilities/src/node/load-fonts-async.ts,f
+packages/utilities/src/node/relaunch-button,d
+packages/utilities/src/node/relaunch-button/private,d
+packages/utilities/src/node/relaunch-button/private/update-relaunch-buttons-data.ts,f
+packages/utilities/src/node/relaunch-button/set-relaunch-button.ts,f
+packages/utilities/src/node/relaunch-button/unset-relaunch-button.ts,f
+packages/utilities/src/node/sibling-nodes,d
+packages/utilities/src/node/sibling-nodes/are-sibling-nodes.ts,f
+packages/utilities/src/node/sibling-nodes/compute-sibling-nodes.ts,f
+packages/utilities/src/node/sort-nodes,d
+packages/utilities/src/node/sort-nodes/sort-nodes-by-canonical-order.ts,f
+packages/utilities/src/node/sort-nodes/sort-nodes-by-name.ts,f
+packages/utilities/src/node/sort-nodes/update-nodes-sort-order.ts,f
+packages/utilities/src/node/traverse-node-async.ts,f
+packages/utilities/src/node/traverse-node.ts,f
+packages/utilities/src/number,d
+packages/utilities/src/number/evaluate-numeric-expression.ts,f
+packages/utilities/src/number/is-valid-numeric-input.ts,f
+packages/utilities/src/number/private,d
+packages/utilities/src/number/private/regex.ts,f
+packages/utilities/src/object,d
+packages/utilities/src/object/clone-object.ts,f
+packages/utilities/src/object/compare-objects.ts,f
+packages/utilities/src/object/compare-string-arrays.ts,f
+packages/utilities/src/object/deduplicate-array.ts,f
+packages/utilities/src/object/extract-attributes.ts,f
+packages/utilities/src/settings.ts,f
+packages/utilities/src/string,d
+packages/utilities/src/string/format-message.ts,f
+packages/utilities/src/string/pluralize.ts,f
+packages/utilities/src/ui.ts,f
+packages/utilities/test,d
+packages/utilities/test/color,d
+packages/utilities/test/color/convert-hex-color-to-rgb-color.ts,f
+packages/utilities/test/color/convert-named-color-to-hex-color.ts,f
+packages/utilities/test/color/convert-rgb-color-to-hex-color.ts,f
+packages/utilities/test/number,d
+packages/utilities/test/number/evaluate-numeric-expression.ts,f
+packages/utilities/test/number/is-valid-numeric-input,d
+packages/utilities/test/number/is-valid-numeric-input/float.ts,f
+packages/utilities/test/number/is-valid-numeric-input/integer.ts,f
+packages/utilities/test/object,d
+packages/utilities/test/object/extract-attributes.ts,f
+packages/utilities/tsconfig.json,f
+packages/website,d
+packages/website/data,d
+packages/website/data/external-links.json,f
+packages/website/data/globals.json,f
+packages/website/data/links.json,f
+packages/website/data/plugins.json,f
+packages/website/data/tweets.json,f
+packages/website/data/widgets.json,f
+packages/website/docs,d
+packages/website/docs/configuration.md,f
+packages/website/docs/introduction.md,f
+packages/website/docs/quick-start.md,f
+packages/website/docs/recipes.md,f
+packages/website/docs/reference-plugins-and-widgets.md,f
+packages/website/docs/ui.md,f
+packages/website/docs/utilities.md,f
+packages/website/media,d
+packages/website/media/multiple-commands.png,f
+packages/website/media/relaunch-button.png,f
+packages/website/media/share.png,f
+packages/website/media/ui-figma-components.png,f
+packages/website/media/ui-hello-world-figma.png,f
+packages/website/media/ui-themes.png,f
+packages/website/package.json,f
+packages/website/scripts,d
+packages/website/scripts/build-html,d
+packages/website/scripts/build-html/build-html.ts,f
+packages/website/scripts/build-html/utilities,d
+packages/website/scripts/build-html/utilities/read-data-async.ts,f
+packages/website/scripts/build-html/utilities/read-pages-async.ts,f
+packages/website/scripts/build-html/utilities/types.ts,f
+packages/website/scripts/build-html/utilities/write-html-async.ts,f
+packages/website/scripts/prettify-data.ts,f
+packages/website/scripts/scrape,d
+packages/website/scripts/scrape/invalid-ids.json,f
+packages/website/scripts/scrape/scrape.ts,f
+packages/website/scripts/scrape/utilities,d
+packages/website/scripts/scrape/utilities/fetch-data-async.ts,f
+packages/website/src,d
+packages/website/src/css,d
+packages/website/src/css/base.css,f
+packages/website/src/css/reset.css,f
+packages/website/src/css/style.css,f
+packages/website/src/css/utilities,d
+packages/website/src/css/utilities/button.css,f
+packages/website/src/css/utilities/columns.css,f
+packages/website/src/css/utilities/content.css,f
+packages/website/src/css/utilities/emoji-list-item.css,f
+packages/website/src/css/utilities/featured-plugin.css,f
+packages/website/src/css/utilities/highlightjs.css,f
+packages/website/src/css/utilities/image.css,f
+packages/website/src/css/utilities/links.css,f
+packages/website/src/css/utilities/menu-toggle-button.css,f
+packages/website/src/css/utilities/menu.css,f
+packages/website/src/css/utilities/muted.css,f
+packages/website/src/css/utilities/page.css,f
+packages/website/src/css/utilities/pagination.css,f
+packages/website/src/css/utilities/plugin.css,f
+packages/website/src/css/utilities/title.css,f
+packages/website/src/css/utilities/tweet.css,f
+packages/website/src/css/variables.css,f
+packages/website/src/html,d
+packages/website/src/html/template.html,f
+packages/website/src/js,d
+packages/website/src/js/script.js,f
+packages/website/src/js/utilities,d
+packages/website/src/js/utilities/parse-internal-link-href.js,f
+packages/website/src/js/utilities/set-up-menu.js,f
+packages/website/src/js/utilities/set-up-toc.js,f
+packages/website/tsconfig.json,f
+scripts,d
+scripts/bump-dependencies.ts,f
+scripts/generate-index-ts.ts,f
+scripts/patch-figma-plugin-typings.ts,f
+scripts/release.sh,f
+scripts/symlink.sh,f
+tsconfig.shared.json,f
+yarn.lock,f

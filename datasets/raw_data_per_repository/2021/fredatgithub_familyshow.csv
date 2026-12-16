@@ -1,0 +1,186 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/workflows,d
+.github/workflows/codeql-analysis.yml,f
+.gitignore,f
+FamilyShow.sln,f
+FamilyShow,d
+FamilyShow/App.xaml,f
+FamilyShow/App.xaml.cs,f
+FamilyShow/BindableExtender.cs,f
+FamilyShow/BoolToVisibilityConverter.cs,f
+FamilyShow/CommonDialog.cs,f
+FamilyShow/ComposingConverter.cs,f
+FamilyShow/Controls,d
+FamilyShow/Controls/Details.xaml,f
+FamilyShow/Controls/Details.xaml.cs,f
+FamilyShow/Controls/Diagram,d
+FamilyShow/Controls/Diagram/Diagram.cs,f
+FamilyShow/Controls/Diagram/DiagramConnector.cs,f
+FamilyShow/Controls/Diagram/DiagramGroup.cs,f
+FamilyShow/Controls/Diagram/DiagramLogic.cs,f
+FamilyShow/Controls/Diagram/DiagramNode.cs,f
+FamilyShow/Controls/Diagram/DiagramRow.cs,f
+FamilyShow/Controls/Diagram/DiagramViewer.xaml,f
+FamilyShow/Controls/Diagram/DiagramViewer.xaml.cs,f
+FamilyShow/Controls/FamilyData,d
+FamilyShow/Controls/FamilyData/FamilyData.xaml,f
+FamilyShow/Controls/FamilyData/FamilyData.xaml.cs,f
+FamilyShow/Controls/FamilyData/FamilyDisplayListView.cs,f
+FamilyShow/Controls/FamilyData/FamilyEditListView.cs,f
+FamilyShow/Controls/FamilyData/FilterSortListView.cs,f
+FamilyShow/Controls/FamilyData/FilterText.xaml,f
+FamilyShow/Controls/FamilyData/FilterText.xaml.cs,f
+FamilyShow/Controls/FamilyData/Histogram.xaml,f
+FamilyShow/Controls/FamilyData/Histogram.xaml.cs,f
+FamilyShow/Controls/FamilyData/SharedBirthdays.xaml,f
+FamilyShow/Controls/FamilyData/SharedBirthdays.xaml.cs,f
+FamilyShow/Controls/FamilyData/SortListView.cs,f
+FamilyShow/Controls/FamilyData/TagCloud.xaml,f
+FamilyShow/Controls/FamilyData/TagCloud.xaml.cs,f
+FamilyShow/Controls/NewUserControl.xaml,f
+FamilyShow/Controls/NewUserControl.xaml.cs,f
+FamilyShow/Controls/OldVersionMessage.xaml,f
+FamilyShow/Controls/OldVersionMessage.xaml.cs,f
+FamilyShow/Controls/PersonInfo.xaml,f
+FamilyShow/Controls/PersonInfo.xaml.cs,f
+FamilyShow/Controls/Welcome.xaml,f
+FamilyShow/Controls/Welcome.xaml.cs,f
+FamilyShow/EULA.txt,f
+FamilyShow/FamilyShow.cd,f
+FamilyShow/FamilyShow.csproj,f
+FamilyShow/FamilyShow.ico,f
+FamilyShow/FamilyShow.snk,f
+FamilyShow/FirstNamePossessiveFormConverter.cs,f
+FamilyShow/ImageConverter.cs,f
+FamilyShow/Images,d
+FamilyShow/Images/..svnbridge,d
+FamilyShow/Images/..svnbridge/CharacterGrowFont.png,f
+FamilyShow/Images/..svnbridge/CharacterShrinkFont.png,f
+FamilyShow/Images/..svnbridge/EditCopy.png,f
+FamilyShow/Images/..svnbridge/EditCut.png,f
+FamilyShow/Images/..svnbridge/EditPaste.png,f
+FamilyShow/Images/..svnbridge/EditRedo.png,f
+FamilyShow/Images/..svnbridge/EditUndo.png,f
+FamilyShow/Images/..svnbridge/ListBullets.png,f
+FamilyShow/Images/..svnbridge/ListNumbering.png,f
+FamilyShow/Images/..svnbridge/ParagraphCenterJustify.png,f
+FamilyShow/Images/..svnbridge/ParagraphDecreaseIndentation.png,f
+FamilyShow/Images/..svnbridge/ParagraphFullJustify.png,f
+FamilyShow/Images/..svnbridge/ParagraphIncreaseIndentation.png,f
+FamilyShow/Images/..svnbridge/ParagraphLeftJustify.png,f
+FamilyShow/Images/..svnbridge/ParagraphRightJustify.png,f
+FamilyShow/Images/CharacterGrowFont.png,f
+FamilyShow/Images/CharacterShrinkFont.png,f
+FamilyShow/Images/EditCopy.png,f
+FamilyShow/Images/EditCut.png,f
+FamilyShow/Images/EditPaste.png,f
+FamilyShow/Images/EditRedo.png,f
+FamilyShow/Images/EditUndo.png,f
+FamilyShow/Images/ListBullets.png,f
+FamilyShow/Images/ListNumbering.png,f
+FamilyShow/Images/ParagraphCenterJustify.png,f
+FamilyShow/Images/ParagraphDecreaseIndentation.png,f
+FamilyShow/Images/ParagraphFullJustify.png,f
+FamilyShow/Images/ParagraphIncreaseIndentation.png,f
+FamilyShow/Images/ParagraphLeftJustify.png,f
+FamilyShow/Images/ParagraphRightJustify.png,f
+FamilyShow/MainWindow.xaml,f
+FamilyShow/MainWindow.xaml.cs,f
+FamilyShow/NotConverter.cs,f
+FamilyShow/PrimaryAvatarConverter.cs,f
+FamilyShow/Properties,d
+FamilyShow/Properties/AssemblyInfo.cs,f
+FamilyShow/Properties/Resources.Designer.cs,f
+FamilyShow/Properties/Resources.resx,f
+FamilyShow/Properties/Settings.Designer.cs,f
+FamilyShow/Properties/Settings.settings,f
+FamilyShow/Properties/app.manifest,f
+FamilyShow/Release Notes.txt,f
+FamilyShow/Sample Files,d
+FamilyShow/Sample Files/Images,d
+FamilyShow/Sample Files/Images/..svnbridge,d
+FamilyShow/Sample Files/Images/..svnbridge/Edward VII.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/Edward VIII.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/Elizabeth II.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/George V.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/George VI.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/Margaret Rose.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/Prince Charles.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/Prince Henry.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/Prince William.jpg,f
+FamilyShow/Sample Files/Images/..svnbridge/Princess Diana.jpg,f
+FamilyShow/Sample Files/Images/Edward VII.jpg,f
+FamilyShow/Sample Files/Images/Edward VIII.jpg,f
+FamilyShow/Sample Files/Images/Elizabeth II.jpg,f
+FamilyShow/Sample Files/Images/George V.jpg,f
+FamilyShow/Sample Files/Images/George VI.jpg,f
+FamilyShow/Sample Files/Images/Margaret Rose.jpg,f
+FamilyShow/Sample Files/Images/Prince Charles.jpg,f
+FamilyShow/Sample Files/Images/Prince Henry.jpg,f
+FamilyShow/Sample Files/Images/Prince William.jpg,f
+FamilyShow/Sample Files/Images/Princess Diana.jpg,f
+FamilyShow/Sample Files/Kennedy.ged,f
+FamilyShow/Sample Files/Stories,d
+FamilyShow/Sample Files/Stories/Camilla Shand {cb2c1f69-5311-403a-948f-eaf74dd8e72d}.rtf,f
+FamilyShow/Sample Files/Stories/Charles Philip Arthur Windsor {I11}.rtf,f
+FamilyShow/Sample Files/Stories/Diana Frances Spencer {I12}.rtf,f
+FamilyShow/Sample Files/Stories/Edward VII Wettin {I1}.rtf,f
+FamilyShow/Sample Files/Stories/Edward VIII Windsor {I5}.rtf,f
+FamilyShow/Sample Files/Stories/Elizabeth II Alexandra Mary Windsor {I9}.rtf,f
+FamilyShow/Sample Files/Stories/George V Windsor {I3}.rtf,f
+FamilyShow/Sample Files/Stories/George VI Windsor {I7}.rtf,f
+FamilyShow/Sample Files/Stories/Margaret Rose Windsor {I24}.rtf,f
+FamilyShow/Sample Files/Windsor.family,f
+FamilyShow/Settings.cs,f
+FamilyShow/Skins,d
+FamilyShow/Skins/Black,d
+FamilyShow/Skins/Black/BlackResources.xaml,f
+FamilyShow/Skins/Red,d
+FamilyShow/Skins/Red/RedResources.xaml,f
+FamilyShow/Skins/Silver,d
+FamilyShow/Skins/Silver/SilverResources.xaml,f
+FamilyShow/ValueConverters.cs,f
+FamilyShow/app.config,f
+FamilyShowLib,d
+FamilyShowLib/Address.cs,f
+FamilyShowLib/AgeGroup.cs,f
+FamilyShowLib/App.cs,f
+FamilyShowLib/Contact.cs,f
+FamilyShowLib/EventBaptism.cs,f
+FamilyShowLib/ExportTag.cs,f
+FamilyShowLib/Family.cs,f
+FamilyShowLib/FamilyMap.cs,f
+FamilyShowLib/FamilyShowLib.cd,f
+FamilyShowLib/FamilyShowLib.csproj,f
+FamilyShowLib/FamilyShowLib.snk,f
+FamilyShowLib/GedcomConverter.cs,f
+FamilyShowLib/GedcomExport.cs,f
+FamilyShowLib/GedcomIdMap.cs,f
+FamilyShowLib/GedcomImport.cs,f
+FamilyShowLib/GedcomLine.cs,f
+FamilyShowLib/Gender.cs,f
+FamilyShowLib/OPCUtility.cs,f
+FamilyShowLib/ParentSet.cs,f
+FamilyShowLib/ParentSetCollection.cs,f
+FamilyShowLib/People.cs,f
+FamilyShowLib/Person.cs,f
+FamilyShowLib/Photo.cs,f
+FamilyShowLib/Properties,d
+FamilyShowLib/Properties/AssemblyInfo.cs,f
+FamilyShowLib/Relationship.cs,f
+FamilyShowLib/RelationshipHelper.cs,f
+FamilyShowLib/Story.cs,f
+LICENSE,f
+README.md,f
+SECURITY.md,f
+UnitTestFamilyShow,d
+UnitTestFamilyShow/Properties,d
+UnitTestFamilyShow/Properties/AssemblyInfo.cs,f
+UnitTestFamilyShow/UnitTestBirthDay.cs,f
+UnitTestFamilyShow/UnitTestFamilyShow.csproj,f
+UnitTestFamilyShow/packages.config,f
+appveyor.yml,f
+family.jpg,f

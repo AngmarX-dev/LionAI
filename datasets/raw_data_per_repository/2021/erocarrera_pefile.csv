@@ -1,0 +1,17 @@
+.gitignore,f
+.travis.yml,f
+LICENSE,f
+MANIFEST.in,f
+README,f
+README.md,f
+ordlookup,d
+ordlookup/__init__.py,f
+ordlookup/oleaut32.py,f
+ordlookup/ws2_32.py,f
+pefile.py,f
+peutils.py,f
+run_tests.py,f
+setup.py,f
+tests,d
+tests/pefile_test.py,f
+tests/test_data.tar.bz2.enc,f

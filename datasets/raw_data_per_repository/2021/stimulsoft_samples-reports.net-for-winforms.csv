@@ -1,0 +1,1387 @@
+.gitignore,f
+Adding a Custom Component to the Designer,d
+Adding a Custom Component to the Designer/Adding a Custom Component to the Designer.csproj,f
+Adding a Custom Component to the Designer/App.ico,f
+Adding a Custom Component to the Designer/AssemblyInfo.cs,f
+Adding a Custom Component to the Designer/Builders,d
+Adding a Custom Component to the Designer/Builders/MyCustomComponentV1Builder.cs,f
+Adding a Custom Component to the Designer/Builders/MyCustomComponentV2Builder.cs,f
+Adding a Custom Component to the Designer/Builders/MyCustomComponentWithDataSourceV1Builder.cs,f
+Adding a Custom Component to the Designer/Builders/MyCustomComponentWithDataSourceV2Builder.cs,f
+Adding a Custom Component to the Designer/Builders/MyCustomComponentWithExpressionV1Builder.cs,f
+Adding a Custom Component to the Designer/Builders/MyCustomComponentWithExpressionV2Builder.cs,f
+Adding a Custom Component to the Designer/Designers,d
+Adding a Custom Component to the Designer/Designers/MyCustomComponentDesigner.cs,f
+Adding a Custom Component to the Designer/Designers/MyCustomComponentDesignerForm.cs,f
+Adding a Custom Component to the Designer/Designers/MyCustomComponentDesignerForm.resx,f
+Adding a Custom Component to the Designer/Events,d
+Adding a Custom Component to the Designer/Events/StiGetCustomCodeEvent.cs,f
+Adding a Custom Component to the Designer/Events/StiGetCustomCodeEventConverter.cs,f
+Adding a Custom Component to the Designer/Expressions,d
+Adding a Custom Component to the Designer/Expressions/StiCustomCodeExpression.cs,f
+Adding a Custom Component to the Designer/Expressions/StiCustomCodeExpressionConverter.cs,f
+Adding a Custom Component to the Designer/Form1.cs,f
+Adding a Custom Component to the Designer/Form1.resx,f
+Adding a Custom Component to the Designer/Localization,d
+Adding a Custom Component to the Designer/Localization/ar.xml,f
+Adding a Custom Component to the Designer/Localization/be.xml,f
+Adding a Custom Component to the Designer/Localization/bg.xml,f
+Adding a Custom Component to the Designer/Localization/bh.xml,f
+Adding a Custom Component to the Designer/Localization/ca-ES.xml,f
+Adding a Custom Component to the Designer/Localization/cs.xml,f
+Adding a Custom Component to the Designer/Localization/de.xml,f
+Adding a Custom Component to the Designer/Localization/el-GR.xml,f
+Adding a Custom Component to the Designer/Localization/en-GB.xml,f
+Adding a Custom Component to the Designer/Localization/en.xml,f
+Adding a Custom Component to the Designer/Localization/es.xml,f
+Adding a Custom Component to the Designer/Localization/eu-ES.xml,f
+Adding a Custom Component to the Designer/Localization/fa.xml,f
+Adding a Custom Component to the Designer/Localization/fr.xml,f
+Adding a Custom Component to the Designer/Localization/gl-ES.xml,f
+Adding a Custom Component to the Designer/Localization/hr.xml,f
+Adding a Custom Component to the Designer/Localization/hu.xml,f
+Adding a Custom Component to the Designer/Localization/id.xml,f
+Adding a Custom Component to the Designer/Localization/it.xml,f
+Adding a Custom Component to the Designer/Localization/ja.xml,f
+Adding a Custom Component to the Designer/Localization/ka.xml,f
+Adding a Custom Component to the Designer/Localization/ko.xml,f
+Adding a Custom Component to the Designer/Localization/lt.xml,f
+Adding a Custom Component to the Designer/Localization/nb-NO.xml,f
+Adding a Custom Component to the Designer/Localization/nl.xml,f
+Adding a Custom Component to the Designer/Localization/pl.xml,f
+Adding a Custom Component to the Designer/Localization/pt-BR.xml,f
+Adding a Custom Component to the Designer/Localization/pt.xml,f
+Adding a Custom Component to the Designer/Localization/ro.xml,f
+Adding a Custom Component to the Designer/Localization/ru.xml,f
+Adding a Custom Component to the Designer/Localization/sk.xml,f
+Adding a Custom Component to the Designer/Localization/sr.xml,f
+Adding a Custom Component to the Designer/Localization/sv.xml,f
+Adding a Custom Component to the Designer/Localization/tr.xml,f
+Adding a Custom Component to the Designer/Localization/uk.xml,f
+Adding a Custom Component to the Designer/Localization/vi.xml,f
+Adding a Custom Component to the Designer/Localization/zh-CHS.xml,f
+Adding a Custom Component to the Designer/Localization/zh-CHT.xml,f
+Adding a Custom Component to the Designer/MyCustomComponent.cs,f
+Adding a Custom Component to the Designer/MyCustomComponent1.gif,f
+Adding a Custom Component to the Designer/MyCustomComponent2.cs,f
+Adding a Custom Component to the Designer/MyCustomComponent2.gif,f
+Adding a Custom Component to the Designer/MyCustomComponent2Designer.cs,f
+Adding a Custom Component to the Designer/MyCustomComponent2DesignerForm.cs,f
+Adding a Custom Component to the Designer/MyCustomComponent2DesignerForm.resx,f
+Adding a Custom Component to the Designer/MyCustomComponent2WithDataSource.cs,f
+Adding a Custom Component to the Designer/MyCustomComponent3.gif,f
+Adding a Custom Component to the Designer/MyCustomComponent4.gif,f
+Adding a Custom Component to the Designer/MyCustomComponent5.gif,f
+Adding a Custom Component to the Designer/MyCustomComponentDesigner.cs,f
+Adding a Custom Component to the Designer/MyCustomComponentDesignerForm.cs,f
+Adding a Custom Component to the Designer/MyCustomComponentDesignerForm.resx,f
+Adding a Custom Component to the Designer/MyCustomComponentWithDataSource.cs,f
+Adding a Custom Component to the Designer/MyCustomComponentWithExpression.cs,f
+Adding a Custom Component to the Designer/Painters,d
+Adding a Custom Component to the Designer/Painters/MyCustomComponentGdiPainter.cs,f
+Adding a Custom Component to the Designer/Painters/MyCustomComponentWithExpressionGdiPainter.cs,f
+Adding a Custom Component to the Designer/app.config,f
+Adding a Custom Component to the Designer/packages.config,f
+Creating Report at Runtime,d
+Creating Report at Runtime/App.ico,f
+Creating Report at Runtime/AssemblyInfo.cs,f
+Creating Report at Runtime/Creating Report at Runtime.csproj,f
+Creating Report at Runtime/Data,d
+Creating Report at Runtime/Data/Demo.Designer.cs,f
+Creating Report at Runtime/Data/Demo.xml,f
+Creating Report at Runtime/Data/Demo.xsc,f
+Creating Report at Runtime/Data/Demo.xsd,f
+Creating Report at Runtime/Data/Demo.xss,f
+Creating Report at Runtime/Form1.cs,f
+Creating Report at Runtime/Form1.resx,f
+Creating Report at Runtime/FormBusiness.cs,f
+Creating Report at Runtime/FormBusiness.resx,f
+Creating Report at Runtime/FormTable.cs,f
+Creating Report at Runtime/FormTable.resx,f
+Creating Report at Runtime/Localization,d
+Creating Report at Runtime/Localization/ar.xml,f
+Creating Report at Runtime/Localization/be.xml,f
+Creating Report at Runtime/Localization/bg.xml,f
+Creating Report at Runtime/Localization/bh.xml,f
+Creating Report at Runtime/Localization/ca-ES.xml,f
+Creating Report at Runtime/Localization/cs.xml,f
+Creating Report at Runtime/Localization/de.xml,f
+Creating Report at Runtime/Localization/el-GR.xml,f
+Creating Report at Runtime/Localization/en-GB.xml,f
+Creating Report at Runtime/Localization/en.xml,f
+Creating Report at Runtime/Localization/es.xml,f
+Creating Report at Runtime/Localization/eu-ES.xml,f
+Creating Report at Runtime/Localization/fa.xml,f
+Creating Report at Runtime/Localization/fr.xml,f
+Creating Report at Runtime/Localization/gl-ES.xml,f
+Creating Report at Runtime/Localization/hr.xml,f
+Creating Report at Runtime/Localization/hu.xml,f
+Creating Report at Runtime/Localization/id.xml,f
+Creating Report at Runtime/Localization/it.xml,f
+Creating Report at Runtime/Localization/ja.xml,f
+Creating Report at Runtime/Localization/ka.xml,f
+Creating Report at Runtime/Localization/ko.xml,f
+Creating Report at Runtime/Localization/lt.xml,f
+Creating Report at Runtime/Localization/nb-NO.xml,f
+Creating Report at Runtime/Localization/nl.xml,f
+Creating Report at Runtime/Localization/pl.xml,f
+Creating Report at Runtime/Localization/pt-BR.xml,f
+Creating Report at Runtime/Localization/pt.xml,f
+Creating Report at Runtime/Localization/ro.xml,f
+Creating Report at Runtime/Localization/ru.xml,f
+Creating Report at Runtime/Localization/sk.xml,f
+Creating Report at Runtime/Localization/sr.xml,f
+Creating Report at Runtime/Localization/sv.xml,f
+Creating Report at Runtime/Localization/tr.xml,f
+Creating Report at Runtime/Localization/uk.xml,f
+Creating Report at Runtime/Localization/vi.xml,f
+Creating Report at Runtime/Localization/zh-CHS.xml,f
+Creating Report at Runtime/Localization/zh-CHT.xml,f
+Creating Report at Runtime/app.config,f
+Creating Report at Runtime/packages.config,f
+Customizing the Viewer,d
+Customizing the Viewer/App.ico,f
+Customizing the Viewer/AssemblyInfo.cs,f
+Customizing the Viewer/CustomPreview.mrt,f
+Customizing the Viewer/Customizing the Viewer.csproj,f
+Customizing the Viewer/Form1.cs,f
+Customizing the Viewer/Form1.resx,f
+Customizing the Viewer/Localization,d
+Customizing the Viewer/Localization/ar.xml,f
+Customizing the Viewer/Localization/be.xml,f
+Customizing the Viewer/Localization/bg.xml,f
+Customizing the Viewer/Localization/bh.xml,f
+Customizing the Viewer/Localization/ca-ES.xml,f
+Customizing the Viewer/Localization/cs.xml,f
+Customizing the Viewer/Localization/de.xml,f
+Customizing the Viewer/Localization/el-GR.xml,f
+Customizing the Viewer/Localization/en-GB.xml,f
+Customizing the Viewer/Localization/en.xml,f
+Customizing the Viewer/Localization/es.xml,f
+Customizing the Viewer/Localization/eu-ES.xml,f
+Customizing the Viewer/Localization/fa.xml,f
+Customizing the Viewer/Localization/fr.xml,f
+Customizing the Viewer/Localization/gl-ES.xml,f
+Customizing the Viewer/Localization/hr.xml,f
+Customizing the Viewer/Localization/hu.xml,f
+Customizing the Viewer/Localization/id.xml,f
+Customizing the Viewer/Localization/it.xml,f
+Customizing the Viewer/Localization/ja.xml,f
+Customizing the Viewer/Localization/ka.xml,f
+Customizing the Viewer/Localization/ko.xml,f
+Customizing the Viewer/Localization/lt.xml,f
+Customizing the Viewer/Localization/nb-NO.xml,f
+Customizing the Viewer/Localization/nl.xml,f
+Customizing the Viewer/Localization/pl.xml,f
+Customizing the Viewer/Localization/pt-BR.xml,f
+Customizing the Viewer/Localization/pt.xml,f
+Customizing the Viewer/Localization/ro.xml,f
+Customizing the Viewer/Localization/ru.xml,f
+Customizing the Viewer/Localization/sk.xml,f
+Customizing the Viewer/Localization/sr.xml,f
+Customizing the Viewer/Localization/sv.xml,f
+Customizing the Viewer/Localization/tr.xml,f
+Customizing the Viewer/Localization/uk.xml,f
+Customizing the Viewer/Localization/vi.xml,f
+Customizing the Viewer/Localization/zh-CHS.xml,f
+Customizing the Viewer/Localization/zh-CHT.xml,f
+Customizing the Viewer/app.config,f
+Customizing the Viewer/packages.config,f
+Demo,d
+Demo/App.ico,f
+Demo/BusinessObjects.cs,f
+Demo/Controls,d
+Demo/Controls/StiDemoButton.cs,f
+Demo/Controls/StiWelcomeScreenControl.Designer.cs,f
+Demo/Controls/StiWelcomeScreenControl.cs,f
+Demo/Controls/StiWelcomeScreenControl.resx,f
+Demo/Data,d
+Demo/Data/Demo.Designer.cs,f
+Demo/Data/Demo.xml,f
+Demo/Data/Demo.xsc,f
+Demo/Data/Demo.xsd,f
+Demo/Data/Demo.xss,f
+Demo/Data/Nwind.mdb,f
+Demo/Demo.csproj,f
+Demo/Localization,d
+Demo/Localization/ar.xml,f
+Demo/Localization/be.xml,f
+Demo/Localization/bg.xml,f
+Demo/Localization/bh.xml,f
+Demo/Localization/ca-ES.xml,f
+Demo/Localization/cs.xml,f
+Demo/Localization/de.xml,f
+Demo/Localization/el-GR.xml,f
+Demo/Localization/en-GB.xml,f
+Demo/Localization/en.xml,f
+Demo/Localization/es.xml,f
+Demo/Localization/eu-ES.xml,f
+Demo/Localization/fa.xml,f
+Demo/Localization/fr.xml,f
+Demo/Localization/gl-ES.xml,f
+Demo/Localization/hr.xml,f
+Demo/Localization/hu.xml,f
+Demo/Localization/id.xml,f
+Demo/Localization/it.xml,f
+Demo/Localization/ja.xml,f
+Demo/Localization/ka.xml,f
+Demo/Localization/ko.xml,f
+Demo/Localization/lt.xml,f
+Demo/Localization/nb-NO.xml,f
+Demo/Localization/nl.xml,f
+Demo/Localization/pl.xml,f
+Demo/Localization/pt-BR.xml,f
+Demo/Localization/pt.xml,f
+Demo/Localization/ro.xml,f
+Demo/Localization/ru.xml,f
+Demo/Localization/sk.xml,f
+Demo/Localization/sr.xml,f
+Demo/Localization/sv.xml,f
+Demo/Localization/tr.xml,f
+Demo/Localization/uk.xml,f
+Demo/Localization/vi.xml,f
+Demo/Localization/zh-CHS.xml,f
+Demo/Localization/zh-CHT.xml,f
+Demo/Program.cs,f
+Demo/Properties,d
+Demo/Properties/AssemblyInfo.cs,f
+Demo/Properties/Resources.Designer.cs,f
+Demo/Properties/Resources.resx,f
+Demo/Reports,d
+Demo/Reports/AllGroupFootersAtEnd.mrt,f
+Demo/Reports/Anchors.mrt,f
+Demo/Reports/BandsSetting.mrt,f
+Demo/Reports/BarCodes.mrt,f
+Demo/Reports/BookmarksHyperlinks.mrt,f
+Demo/Reports/ChartInteraction.mrt,f
+Demo/Reports/ChartOnDataband.mrt,f
+Demo/Reports/Chart_Gantt.mrt,f
+Demo/Reports/Chart_Styles.mrt,f
+Demo/Reports/Chart_of_Foreign_official_reserves_in_Euro.mrt,f
+Demo/Reports/Chart_of_Foreign_official_reserves_in_France_Italy_Germany.mrt,f
+Demo/Reports/Chart_of_GDP_Growth_2005-2010.mrt,f
+Demo/Reports/Chart_of_Global_Growth_2006_and_2008.mrt,f
+Demo/Reports/Chart_of_Global_Growth_2008.mrt,f
+Demo/Reports/Chart_of_Migration_by_Decade_in_USA.mrt,f
+Demo/Reports/Chart_of_Oil_Extraction_by_Countries.mrt,f
+Demo/Reports/Chart_of_Population.mrt,f
+Demo/Reports/Chart_of_Produced_Cars.mrt,f
+Demo/Reports/CollectionOfBusinessObjects.mrt,f
+Demo/Reports/CrossTabImages.mrt,f
+Demo/Reports/CrossTabOnDataBand.mrt,f
+Demo/Reports/CrossTabSalesByCountry.mrt,f
+Demo/Reports/CrossTabWithCollapsing.mrt,f
+Demo/Reports/CrossTabWithHighlightCondition.mrt,f
+Demo/Reports/CrossTabWithHighlightCondition2.mrt,f
+Demo/Reports/CrossTabWithTwoSummaries.mrt,f
+Demo/Reports/CrossTabWithoutColumns.mrt,f
+Demo/Reports/CrossTabWithoutRows.mrt,f
+Demo/Reports/DrillDownCrossTab.mrt,f
+Demo/Reports/DrillDownGroupWithCollapsing.mrt,f
+Demo/Reports/DrillDownGroupWithCollapsingWithoutFooter.mrt,f
+Demo/Reports/DrillDownListOfProducts.mrt,f
+Demo/Reports/DrillDownMasterDetailWithCollapsing.mrt,f
+Demo/Reports/DrillDownMultiSelection.mrt,f
+Demo/Reports/DrillDownSelection.mrt,f
+Demo/Reports/DrillDownSorting.mrt,f
+Demo/Reports/DuplicatedInformation.mrt,f
+Demo/Reports/EditableReport.mrt,f
+Demo/Reports/Gauge_Linear_Scale.mrt,f
+Demo/Reports/Gauge_Radial_Scale.mrt,f
+Demo/Reports/Grid.mrt,f
+Demo/Reports/GroupAndList.mrt,f
+Demo/Reports/GroupsTopSales.mrt,f
+Demo/Reports/GroupsWithRanges.mrt,f
+Demo/Reports/HelloWorld.mrt,f
+Demo/Reports/HighlightCondition.mrt,f
+Demo/Reports/HtmlTags.mrt,f
+Demo/Reports/HtmlTagsFx.mrt,f
+Demo/Reports/IEnumerableData.mrt,f
+Demo/Reports/Images.mrt,f
+Demo/Reports/Indicators.mrt,f
+Demo/Reports/Invoice.mrt,f
+Demo/Reports/InvoiceWithEmptyBand.mrt,f
+Demo/Reports/InvoiceWithGroups.mrt,f
+Demo/Reports/Labels.mrt,f
+Demo/Reports/LargeCrossTab.mrt,f
+Demo/Reports/Master-Detail on DataBand.mrt,f
+Demo/Reports/Master-Detail-Subdetail.mrt,f
+Demo/Reports/Master-Detail-SubdetailBusinessObjects.mrt,f
+Demo/Reports/Master-Detail.mrt,f
+Demo/Reports/Master-DetailBusinessObjects.mrt,f
+Demo/Reports/Master-DetailCards.mrt,f
+Demo/Reports/Master-DetailWithColumns.mrt,f
+Demo/Reports/Master-DetailWithEmptyLines.mrt,f
+Demo/Reports/Master-DetailWithGroups.mrt,f
+Demo/Reports/Master-DetailWithSubReports.mrt,f
+Demo/Reports/Master-DetailWithZeroHeight.mrt,f
+Demo/Reports/MasterDetail.mrt,f
+Demo/Reports/MasterDetailCards.mrt,f
+Demo/Reports/MasterDetailOnDataBand.mrt,f
+Demo/Reports/MasterDetailSubdetail.mrt,f
+Demo/Reports/MasterDetailWithColumns.mrt,f
+Demo/Reports/MasterDetailWithEmptyLines.mrt,f
+Demo/Reports/MasterDetailWithGroups.mrt,f
+Demo/Reports/MasterDetailWithZeroHeight.mrt,f
+Demo/Reports/MultiColumnBandsAcrossThenDown.mrt,f
+Demo/Reports/MultiColumnBandsDownThenAcross.mrt,f
+Demo/Reports/MultiColumnGroup.mrt,f
+Demo/Reports/MultiColumnList.mrt,f
+Demo/Reports/MultiColumnListContainers.mrt,f
+Demo/Reports/MultiContainers.mrt,f
+Demo/Reports/NestedGroups.mrt,f
+Demo/Reports/ParametersDateRange.mrt,f
+Demo/Reports/ParametersDependentParameter.mrt,f
+Demo/Reports/ParametersDetailedCategories.mrt,f
+Demo/Reports/ParametersDetailedOrders.mrt,f
+Demo/Reports/ParametersHighlightCondition.mrt,f
+Demo/Reports/ParametersInvoice.mrt,f
+Demo/Reports/ParametersSelectingCountry.mrt,f
+Demo/Reports/ParametersTwoDependentParameters.mrt,f
+Demo/Reports/ReportArguments.mrt,f
+Demo/Reports/RichText.mrt,f
+Demo/Reports/SQLMasterDetail.mrt,f
+Demo/Reports/SQLParameters.mrt,f
+Demo/Reports/SQLSimpleQuery.mrt,f
+Demo/Reports/SQLSubReportWithParameters.mrt,f
+Demo/Reports/SalesInvoice.mrt,f
+Demo/Reports/SelectingColumns.mrt,f
+Demo/Reports/SelectingRows.mrt,f
+Demo/Reports/SelectingSorting.mrt,f
+Demo/Reports/Shapes.mrt,f
+Demo/Reports/SideBySideGroupWithContainers.mrt,f
+Demo/Reports/SideBySideGroupWithSubReports.mrt,f
+Demo/Reports/SideBySideListWithContainers.mrt,f
+Demo/Reports/SideBySideListWithSubReports.mrt,f
+Demo/Reports/SideBySideListWithSubReportsOnDataBand.mrt,f
+Demo/Reports/SimpleGroup.mrt,f
+Demo/Reports/SimpleGroupWithColumns.mrt,f
+Demo/Reports/SimpleList.mrt,f
+Demo/Reports/SimpleListBusinessObjects.mrt,f
+Demo/Reports/SimpleListWithEmptyLines.mrt,f
+Demo/Reports/SingleRowBusinessObject.mrt,f
+Demo/Reports/StandardCrossTab.mrt,f
+Demo/Reports/TableDrillDownSorting.mrt,f
+Demo/Reports/TableFixedColumns.mrt,f
+Demo/Reports/TableImages.mrt,f
+Demo/Reports/TableInvoiceWithGroups.mrt,f
+Demo/Reports/TableMaster-Detail-Subdetail.mrt,f
+Demo/Reports/TableSimpleGroup.mrt,f
+Demo/Reports/TableSimpleList.mrt,f
+Demo/Reports/Tree.mrt,f
+Demo/Reports/TreeWithCollapsing.mrt,f
+Demo/Reports/TreeWithHeadersFooters.mrt,f
+Demo/Reports/TreeWithLockedComponents.mrt,f
+Demo/Reports/TreeWithTotals.mrt,f
+Demo/Reports/TreeWithTotalsAllLevels.mrt,f
+Demo/Reports/TwoCrossTabs.mrt,f
+Demo/Reports/TwoMastersOnOneDetail.mrt,f
+Demo/Reports/TwoSegmentsOnWidth.mrt,f
+Demo/Reports/TwoSimpleLists.mrt,f
+Demo/Reports/UnlimitedHeight.mrt,f
+Demo/Reports/UnlimitedWidth.mrt,f
+Demo/Reports/UserData.mrt,f
+Demo/Reports/WPFCollectionOfBusinessObjects.mrt,f
+Demo/Reports/WPFIEnumerableData.mrt,f
+Demo/Reports/WPFMaster-Detail-SubdetailBusinessObjects.mrt,f
+Demo/Reports/WPFMaster-DetailBusinessObjects.mrt,f
+Demo/Reports/WPFSimpleListBusinessObjects.mrt,f
+Demo/Reports/WPFSingleRowBusinessObject.mrt,f
+Demo/Reports/Watermark.mrt,f
+Demo/Reports/WrappedCrossTab.mrt,f
+Demo/ReportsEn.xml,f
+Demo/ReportsRu.xml,f
+Demo/Resources,d
+Demo/Resources/CSharpProject.png,f
+Demo/Resources/Documentation.png,f
+Demo/Resources/Forum.png,f
+Demo/Resources/Help.png,f
+Demo/Resources/Hyperlink.png,f
+Demo/Resources/Knowledgebase.png,f
+Demo/Resources/Purchase.png,f
+Demo/Resources/Support.png,f
+Demo/Resources/VBProject.png,f
+Demo/Resources/Video.png,f
+Demo/Resources/buttonDemo.png,f
+Demo/Resources/buttonDocumentation.png,f
+Demo/Resources/buttonForum.png,f
+Demo/Resources/buttonSampleProject.png,f
+Demo/Resources/buttonSupport.png,f
+Demo/Resources/buttonVideo.png,f
+Demo/Resources/logo.png,f
+Demo/StiDemoForm.Designer.cs,f
+Demo/StiDemoForm.cs,f
+Demo/StiDemoForm.resx,f
+Demo/Stimulsoft.snk,f
+Demo/app.config,f
+Demo/app.net.demo.ico,f
+Demo/packages.config,f
+Drilling Down Report in Live,d
+Drilling Down Report in Live/App.ico,f
+Drilling Down Report in Live/AssemblyInfo.cs,f
+Drilling Down Report in Live/Data,d
+Drilling Down Report in Live/Data/Demo.Designer.cs,f
+Drilling Down Report in Live/Data/Demo.xml,f
+Drilling Down Report in Live/Data/Demo.xsc,f
+Drilling Down Report in Live/Data/Demo.xsd,f
+Drilling Down Report in Live/Data/Demo.xss,f
+Drilling Down Report in Live/Details.mrt,f
+Drilling Down Report in Live/Drilling Down Report in Live.csproj,f
+Drilling Down Report in Live/Form1.cs,f
+Drilling Down Report in Live/Form1.resx,f
+Drilling Down Report in Live/LiveReports.mrt,f
+Drilling Down Report in Live/Localization,d
+Drilling Down Report in Live/Localization/ar.xml,f
+Drilling Down Report in Live/Localization/be.xml,f
+Drilling Down Report in Live/Localization/bg.xml,f
+Drilling Down Report in Live/Localization/bh.xml,f
+Drilling Down Report in Live/Localization/ca-ES.xml,f
+Drilling Down Report in Live/Localization/cs.xml,f
+Drilling Down Report in Live/Localization/de.xml,f
+Drilling Down Report in Live/Localization/el-GR.xml,f
+Drilling Down Report in Live/Localization/en-GB.xml,f
+Drilling Down Report in Live/Localization/en.xml,f
+Drilling Down Report in Live/Localization/es.xml,f
+Drilling Down Report in Live/Localization/eu-ES.xml,f
+Drilling Down Report in Live/Localization/fa.xml,f
+Drilling Down Report in Live/Localization/fr.xml,f
+Drilling Down Report in Live/Localization/gl-ES.xml,f
+Drilling Down Report in Live/Localization/hr.xml,f
+Drilling Down Report in Live/Localization/hu.xml,f
+Drilling Down Report in Live/Localization/id.xml,f
+Drilling Down Report in Live/Localization/it.xml,f
+Drilling Down Report in Live/Localization/ja.xml,f
+Drilling Down Report in Live/Localization/ka.xml,f
+Drilling Down Report in Live/Localization/ko.xml,f
+Drilling Down Report in Live/Localization/lt.xml,f
+Drilling Down Report in Live/Localization/nb-NO.xml,f
+Drilling Down Report in Live/Localization/nl.xml,f
+Drilling Down Report in Live/Localization/pl.xml,f
+Drilling Down Report in Live/Localization/pt-BR.xml,f
+Drilling Down Report in Live/Localization/pt.xml,f
+Drilling Down Report in Live/Localization/ro.xml,f
+Drilling Down Report in Live/Localization/ru.xml,f
+Drilling Down Report in Live/Localization/sk.xml,f
+Drilling Down Report in Live/Localization/sr.xml,f
+Drilling Down Report in Live/Localization/sv.xml,f
+Drilling Down Report in Live/Localization/tr.xml,f
+Drilling Down Report in Live/Localization/uk.xml,f
+Drilling Down Report in Live/Localization/vi.xml,f
+Drilling Down Report in Live/Localization/zh-CHS.xml,f
+Drilling Down Report in Live/Localization/zh-CHT.xml,f
+Drilling Down Report in Live/app.config,f
+Drilling Down Report in Live/packages.config,f
+Exporting Many Files to Single PDF,d
+Exporting Many Files to Single PDF/App.ico,f
+Exporting Many Files to Single PDF/Exporting Many Files to Single PDF.csproj,f
+Exporting Many Files to Single PDF/Form1.Designer.cs,f
+Exporting Many Files to Single PDF/Form1.cs,f
+Exporting Many Files to Single PDF/Form1.resx,f
+Exporting Many Files to Single PDF/Localization,d
+Exporting Many Files to Single PDF/Localization/ar.xml,f
+Exporting Many Files to Single PDF/Localization/be.xml,f
+Exporting Many Files to Single PDF/Localization/bg.xml,f
+Exporting Many Files to Single PDF/Localization/bh.xml,f
+Exporting Many Files to Single PDF/Localization/ca-ES.xml,f
+Exporting Many Files to Single PDF/Localization/cs.xml,f
+Exporting Many Files to Single PDF/Localization/de.xml,f
+Exporting Many Files to Single PDF/Localization/el-GR.xml,f
+Exporting Many Files to Single PDF/Localization/en-GB.xml,f
+Exporting Many Files to Single PDF/Localization/en.xml,f
+Exporting Many Files to Single PDF/Localization/es.xml,f
+Exporting Many Files to Single PDF/Localization/eu-ES.xml,f
+Exporting Many Files to Single PDF/Localization/fa.xml,f
+Exporting Many Files to Single PDF/Localization/fr.xml,f
+Exporting Many Files to Single PDF/Localization/gl-ES.xml,f
+Exporting Many Files to Single PDF/Localization/hr.xml,f
+Exporting Many Files to Single PDF/Localization/hu.xml,f
+Exporting Many Files to Single PDF/Localization/id.xml,f
+Exporting Many Files to Single PDF/Localization/it.xml,f
+Exporting Many Files to Single PDF/Localization/ja.xml,f
+Exporting Many Files to Single PDF/Localization/ka.xml,f
+Exporting Many Files to Single PDF/Localization/ko.xml,f
+Exporting Many Files to Single PDF/Localization/lt.xml,f
+Exporting Many Files to Single PDF/Localization/nb-NO.xml,f
+Exporting Many Files to Single PDF/Localization/nl.xml,f
+Exporting Many Files to Single PDF/Localization/pl.xml,f
+Exporting Many Files to Single PDF/Localization/pt-BR.xml,f
+Exporting Many Files to Single PDF/Localization/pt.xml,f
+Exporting Many Files to Single PDF/Localization/ro.xml,f
+Exporting Many Files to Single PDF/Localization/ru.xml,f
+Exporting Many Files to Single PDF/Localization/sk.xml,f
+Exporting Many Files to Single PDF/Localization/sr.xml,f
+Exporting Many Files to Single PDF/Localization/sv.xml,f
+Exporting Many Files to Single PDF/Localization/tr.xml,f
+Exporting Many Files to Single PDF/Localization/uk.xml,f
+Exporting Many Files to Single PDF/Localization/vi.xml,f
+Exporting Many Files to Single PDF/Localization/zh-CHS.xml,f
+Exporting Many Files to Single PDF/Localization/zh-CHT.xml,f
+Exporting Many Files to Single PDF/MasterDetailSubdetail.mdc,f
+Exporting Many Files to Single PDF/Program.cs,f
+Exporting Many Files to Single PDF/Properties,d
+Exporting Many Files to Single PDF/Properties/AssemblyInfo.cs,f
+Exporting Many Files to Single PDF/Properties/Resources.Designer.cs,f
+Exporting Many Files to Single PDF/Properties/Resources.resx,f
+Exporting Many Files to Single PDF/Properties/Settings.Designer.cs,f
+Exporting Many Files to Single PDF/Properties/Settings.settings,f
+Exporting Many Files to Single PDF/app.config,f
+Exporting Many Files to Single PDF/packages.config,f
+Exporting a Report from Code,d
+Exporting a Report from Code/App.ico,f
+Exporting a Report from Code/AssemblyInfo.cs,f
+Exporting a Report from Code/Exporting a Report from Code.csproj,f
+Exporting a Report from Code/Form1.cs,f
+Exporting a Report from Code/Form1.resx,f
+Exporting a Report from Code/Localization,d
+Exporting a Report from Code/Localization/ar.xml,f
+Exporting a Report from Code/Localization/be.xml,f
+Exporting a Report from Code/Localization/bg.xml,f
+Exporting a Report from Code/Localization/bh.xml,f
+Exporting a Report from Code/Localization/ca-ES.xml,f
+Exporting a Report from Code/Localization/cs.xml,f
+Exporting a Report from Code/Localization/de.xml,f
+Exporting a Report from Code/Localization/el-GR.xml,f
+Exporting a Report from Code/Localization/en-GB.xml,f
+Exporting a Report from Code/Localization/en.xml,f
+Exporting a Report from Code/Localization/es.xml,f
+Exporting a Report from Code/Localization/eu-ES.xml,f
+Exporting a Report from Code/Localization/fa.xml,f
+Exporting a Report from Code/Localization/fr.xml,f
+Exporting a Report from Code/Localization/gl-ES.xml,f
+Exporting a Report from Code/Localization/hr.xml,f
+Exporting a Report from Code/Localization/hu.xml,f
+Exporting a Report from Code/Localization/id.xml,f
+Exporting a Report from Code/Localization/it.xml,f
+Exporting a Report from Code/Localization/ja.xml,f
+Exporting a Report from Code/Localization/ka.xml,f
+Exporting a Report from Code/Localization/ko.xml,f
+Exporting a Report from Code/Localization/lt.xml,f
+Exporting a Report from Code/Localization/nb-NO.xml,f
+Exporting a Report from Code/Localization/nl.xml,f
+Exporting a Report from Code/Localization/pl.xml,f
+Exporting a Report from Code/Localization/pt-BR.xml,f
+Exporting a Report from Code/Localization/pt.xml,f
+Exporting a Report from Code/Localization/ro.xml,f
+Exporting a Report from Code/Localization/ru.xml,f
+Exporting a Report from Code/Localization/sk.xml,f
+Exporting a Report from Code/Localization/sr.xml,f
+Exporting a Report from Code/Localization/sv.xml,f
+Exporting a Report from Code/Localization/tr.xml,f
+Exporting a Report from Code/Localization/uk.xml,f
+Exporting a Report from Code/Localization/vi.xml,f
+Exporting a Report from Code/Localization/zh-CHS.xml,f
+Exporting a Report from Code/Localization/zh-CHT.xml,f
+Exporting a Report from Code/Reports,d
+Exporting a Report from Code/Reports/Anchors.mrt,f
+Exporting a Report from Code/Reports/MasterDetail.mrt,f
+Exporting a Report from Code/Reports/MultiColumnList.mrt,f
+Exporting a Report from Code/Reports/SimpleGroup.mrt,f
+Exporting a Report from Code/Reports/SimpleList.mrt,f
+Exporting a Report from Code/app.config,f
+Exporting a Report from Code/packages.config,f
+Globalizing Reports,d
+Globalizing Reports/App.ico,f
+Globalizing Reports/AssemblyInfo.cs,f
+Globalizing Reports/Data,d
+Globalizing Reports/Data/Demo.Designer.cs,f
+Globalizing Reports/Data/Demo.xml,f
+Globalizing Reports/Data/Demo.xsc,f
+Globalizing Reports/Data/Demo.xsd,f
+Globalizing Reports/Data/Demo.xss,f
+Globalizing Reports/Form1.cs,f
+Globalizing Reports/Form1.resx,f
+Globalizing Reports/GlobalizationManager.cs,f
+Globalizing Reports/GlobalizedSimpleList.mrt,f
+Globalizing Reports/Globalizing Reports.csproj,f
+Globalizing Reports/Localization,d
+Globalizing Reports/Localization/ar.xml,f
+Globalizing Reports/Localization/be.xml,f
+Globalizing Reports/Localization/bg.xml,f
+Globalizing Reports/Localization/bh.xml,f
+Globalizing Reports/Localization/ca-ES.xml,f
+Globalizing Reports/Localization/cs.xml,f
+Globalizing Reports/Localization/de.xml,f
+Globalizing Reports/Localization/el-GR.xml,f
+Globalizing Reports/Localization/en-GB.xml,f
+Globalizing Reports/Localization/en.xml,f
+Globalizing Reports/Localization/es.xml,f
+Globalizing Reports/Localization/eu-ES.xml,f
+Globalizing Reports/Localization/fa.xml,f
+Globalizing Reports/Localization/fr.xml,f
+Globalizing Reports/Localization/gl-ES.xml,f
+Globalizing Reports/Localization/hr.xml,f
+Globalizing Reports/Localization/hu.xml,f
+Globalizing Reports/Localization/id.xml,f
+Globalizing Reports/Localization/it.xml,f
+Globalizing Reports/Localization/ja.xml,f
+Globalizing Reports/Localization/ka.xml,f
+Globalizing Reports/Localization/ko.xml,f
+Globalizing Reports/Localization/lt.xml,f
+Globalizing Reports/Localization/nb-NO.xml,f
+Globalizing Reports/Localization/nl.xml,f
+Globalizing Reports/Localization/pl.xml,f
+Globalizing Reports/Localization/pt-BR.xml,f
+Globalizing Reports/Localization/pt.xml,f
+Globalizing Reports/Localization/ro.xml,f
+Globalizing Reports/Localization/ru.xml,f
+Globalizing Reports/Localization/sk.xml,f
+Globalizing Reports/Localization/sr.xml,f
+Globalizing Reports/Localization/sv.xml,f
+Globalizing Reports/Localization/tr.xml,f
+Globalizing Reports/Localization/uk.xml,f
+Globalizing Reports/Localization/vi.xml,f
+Globalizing Reports/Localization/zh-CHS.xml,f
+Globalizing Reports/Localization/zh-CHT.xml,f
+Globalizing Reports/MyResources.de-DE.resx,f
+Globalizing Reports/MyResources.en-GB.resx,f
+Globalizing Reports/MyResources.en-US.resx,f
+Globalizing Reports/MyResources.es-ES.resx,f
+Globalizing Reports/MyResources.fr-FR.resx,f
+Globalizing Reports/MyResources.it-IT.resx,f
+Globalizing Reports/MyResources.ru-RU.resx,f
+Globalizing Reports/app.config,f
+Globalizing Reports/packages.config,f
+LICENSE.md,f
+Managing Reports with Sub-Reports,d
+Managing Reports with Sub-Reports/App.ico,f
+Managing Reports with Sub-Reports/AssemblyInfo.cs,f
+Managing Reports with Sub-Reports/Form1.cs,f
+Managing Reports with Sub-Reports/Form1.resx,f
+Managing Reports with Sub-Reports/Localization,d
+Managing Reports with Sub-Reports/Localization/ar.xml,f
+Managing Reports with Sub-Reports/Localization/be.xml,f
+Managing Reports with Sub-Reports/Localization/bg.xml,f
+Managing Reports with Sub-Reports/Localization/bh.xml,f
+Managing Reports with Sub-Reports/Localization/ca-ES.xml,f
+Managing Reports with Sub-Reports/Localization/cs.xml,f
+Managing Reports with Sub-Reports/Localization/de.xml,f
+Managing Reports with Sub-Reports/Localization/el-GR.xml,f
+Managing Reports with Sub-Reports/Localization/en-GB.xml,f
+Managing Reports with Sub-Reports/Localization/en.xml,f
+Managing Reports with Sub-Reports/Localization/es.xml,f
+Managing Reports with Sub-Reports/Localization/eu-ES.xml,f
+Managing Reports with Sub-Reports/Localization/fa.xml,f
+Managing Reports with Sub-Reports/Localization/fr.xml,f
+Managing Reports with Sub-Reports/Localization/gl-ES.xml,f
+Managing Reports with Sub-Reports/Localization/hr.xml,f
+Managing Reports with Sub-Reports/Localization/hu.xml,f
+Managing Reports with Sub-Reports/Localization/id.xml,f
+Managing Reports with Sub-Reports/Localization/it.xml,f
+Managing Reports with Sub-Reports/Localization/ja.xml,f
+Managing Reports with Sub-Reports/Localization/ka.xml,f
+Managing Reports with Sub-Reports/Localization/ko.xml,f
+Managing Reports with Sub-Reports/Localization/lt.xml,f
+Managing Reports with Sub-Reports/Localization/nb-NO.xml,f
+Managing Reports with Sub-Reports/Localization/nl.xml,f
+Managing Reports with Sub-Reports/Localization/pl.xml,f
+Managing Reports with Sub-Reports/Localization/pt-BR.xml,f
+Managing Reports with Sub-Reports/Localization/pt.xml,f
+Managing Reports with Sub-Reports/Localization/ro.xml,f
+Managing Reports with Sub-Reports/Localization/ru.xml,f
+Managing Reports with Sub-Reports/Localization/sk.xml,f
+Managing Reports with Sub-Reports/Localization/sr.xml,f
+Managing Reports with Sub-Reports/Localization/sv.xml,f
+Managing Reports with Sub-Reports/Localization/tr.xml,f
+Managing Reports with Sub-Reports/Localization/uk.xml,f
+Managing Reports with Sub-Reports/Localization/vi.xml,f
+Managing Reports with Sub-Reports/Localization/zh-CHS.xml,f
+Managing Reports with Sub-Reports/Localization/zh-CHT.xml,f
+Managing Reports with Sub-Reports/Managing Reports with Sub-Reports.csproj,f
+Managing Reports with Sub-Reports/MasterDetail.mrt,f
+Managing Reports with Sub-Reports/SimpleGroup.mrt,f
+Managing Reports with Sub-Reports/SimpleList.mrt,f
+Managing Reports with Sub-Reports/app.config,f
+Managing Reports with Sub-Reports/packages.config,f
+Previewing a Report with AutoUpdate in Realtime,d
+Previewing a Report with AutoUpdate in Realtime/App.ico,f
+Previewing a Report with AutoUpdate in Realtime/AssemblyInfo.cs,f
+Previewing a Report with AutoUpdate in Realtime/Form1.cs,f
+Previewing a Report with AutoUpdate in Realtime/Form1.resx,f
+Previewing a Report with AutoUpdate in Realtime/Localization,d
+Previewing a Report with AutoUpdate in Realtime/Localization/ar.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/be.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/bg.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/bh.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/ca-ES.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/cs.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/de.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/el-GR.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/en-GB.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/en.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/es.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/eu-ES.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/fa.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/fr.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/gl-ES.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/hr.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/hu.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/id.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/it.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/ja.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/ka.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/ko.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/lt.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/nb-NO.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/nl.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/pl.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/pt-BR.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/pt.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/ro.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/ru.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/sk.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/sr.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/sv.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/tr.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/uk.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/vi.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/zh-CHS.xml,f
+Previewing a Report with AutoUpdate in Realtime/Localization/zh-CHT.xml,f
+Previewing a Report with AutoUpdate in Realtime/Previewing a Report with AutoUpdate in Realtime.csproj,f
+Previewing a Report with AutoUpdate in Realtime/app.config,f
+Previewing a Report with AutoUpdate in Realtime/packages.config,f
+README.md,f
+Rendering a Report in the Thread,d
+Rendering a Report in the Thread/App.ico,f
+Rendering a Report in the Thread/Form1.Designer.cs,f
+Rendering a Report in the Thread/Form1.cs,f
+Rendering a Report in the Thread/Form1.resx,f
+Rendering a Report in the Thread/Localization,d
+Rendering a Report in the Thread/Localization/ar.xml,f
+Rendering a Report in the Thread/Localization/be.xml,f
+Rendering a Report in the Thread/Localization/bg.xml,f
+Rendering a Report in the Thread/Localization/bh.xml,f
+Rendering a Report in the Thread/Localization/ca-ES.xml,f
+Rendering a Report in the Thread/Localization/cs.xml,f
+Rendering a Report in the Thread/Localization/de.xml,f
+Rendering a Report in the Thread/Localization/el-GR.xml,f
+Rendering a Report in the Thread/Localization/en-GB.xml,f
+Rendering a Report in the Thread/Localization/en.xml,f
+Rendering a Report in the Thread/Localization/es.xml,f
+Rendering a Report in the Thread/Localization/eu-ES.xml,f
+Rendering a Report in the Thread/Localization/fa.xml,f
+Rendering a Report in the Thread/Localization/fr.xml,f
+Rendering a Report in the Thread/Localization/gl-ES.xml,f
+Rendering a Report in the Thread/Localization/hr.xml,f
+Rendering a Report in the Thread/Localization/hu.xml,f
+Rendering a Report in the Thread/Localization/id.xml,f
+Rendering a Report in the Thread/Localization/it.xml,f
+Rendering a Report in the Thread/Localization/ja.xml,f
+Rendering a Report in the Thread/Localization/ka.xml,f
+Rendering a Report in the Thread/Localization/ko.xml,f
+Rendering a Report in the Thread/Localization/lt.xml,f
+Rendering a Report in the Thread/Localization/nb-NO.xml,f
+Rendering a Report in the Thread/Localization/nl.xml,f
+Rendering a Report in the Thread/Localization/pl.xml,f
+Rendering a Report in the Thread/Localization/pt-BR.xml,f
+Rendering a Report in the Thread/Localization/pt.xml,f
+Rendering a Report in the Thread/Localization/ro.xml,f
+Rendering a Report in the Thread/Localization/ru.xml,f
+Rendering a Report in the Thread/Localization/sk.xml,f
+Rendering a Report in the Thread/Localization/sr.xml,f
+Rendering a Report in the Thread/Localization/sv.xml,f
+Rendering a Report in the Thread/Localization/tr.xml,f
+Rendering a Report in the Thread/Localization/uk.xml,f
+Rendering a Report in the Thread/Localization/vi.xml,f
+Rendering a Report in the Thread/Localization/zh-CHS.xml,f
+Rendering a Report in the Thread/Localization/zh-CHT.xml,f
+Rendering a Report in the Thread/MasterDetailSubdetail.mrt,f
+Rendering a Report in the Thread/Program.cs,f
+Rendering a Report in the Thread/Properties,d
+Rendering a Report in the Thread/Properties/AssemblyInfo.cs,f
+Rendering a Report in the Thread/Properties/Resources.Designer.cs,f
+Rendering a Report in the Thread/Properties/Resources.resx,f
+Rendering a Report in the Thread/Properties/Settings.Designer.cs,f
+Rendering a Report in the Thread/Properties/Settings.settings,f
+Rendering a Report in the Thread/Rendering a Report in the Thread.csproj,f
+Rendering a Report in the Thread/app.config,f
+Rendering a Report in the Thread/packages.config,f
+Rendering and Exporting a Report Asynchronously,d
+Rendering and Exporting a Report Asynchronously/App.config,f
+Rendering and Exporting a Report Asynchronously/App.ico,f
+Rendering and Exporting a Report Asynchronously/FormMain.Designer.cs,f
+Rendering and Exporting a Report Asynchronously/FormMain.cs,f
+Rendering and Exporting a Report Asynchronously/FormMain.resx,f
+Rendering and Exporting a Report Asynchronously/Localization,d
+Rendering and Exporting a Report Asynchronously/Localization/ar.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/be.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/bg.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/bh.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/ca-ES.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/cs.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/de.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/el-GR.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/en-GB.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/en.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/es.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/eu-ES.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/fa.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/fr.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/gl-ES.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/hr.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/hu.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/id.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/it.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/ja.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/ka.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/ko.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/lt.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/nb-NO.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/nl.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/pl.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/pt-BR.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/pt.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/ro.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/ru.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/sk.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/sr.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/sv.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/tr.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/uk.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/vi.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/zh-CHS.xml,f
+Rendering and Exporting a Report Asynchronously/Localization/zh-CHT.xml,f
+Rendering and Exporting a Report Asynchronously/MasterDetail.mrt,f
+Rendering and Exporting a Report Asynchronously/Program.cs,f
+Rendering and Exporting a Report Asynchronously/Properties,d
+Rendering and Exporting a Report Asynchronously/Properties/AssemblyInfo.cs,f
+Rendering and Exporting a Report Asynchronously/Properties/Resources.Designer.cs,f
+Rendering and Exporting a Report Asynchronously/Properties/Resources.resx,f
+Rendering and Exporting a Report Asynchronously/Properties/Settings.Designer.cs,f
+Rendering and Exporting a Report Asynchronously/Properties/Settings.settings,f
+Rendering and Exporting a Report Asynchronously/Rendering and Exporting a Report Asynchronously.csproj,f
+Rendering and Exporting a Report Asynchronously/packages.config,f
+Saving and Loading a Report in the Designer,d
+Saving and Loading a Report in the Designer/App.ico,f
+Saving and Loading a Report in the Designer/Form1.Designer.cs,f
+Saving and Loading a Report in the Designer/Form1.cs,f
+Saving and Loading a Report in the Designer/Form1.resx,f
+Saving and Loading a Report in the Designer/Localization,d
+Saving and Loading a Report in the Designer/Localization/ar.xml,f
+Saving and Loading a Report in the Designer/Localization/be.xml,f
+Saving and Loading a Report in the Designer/Localization/bg.xml,f
+Saving and Loading a Report in the Designer/Localization/bh.xml,f
+Saving and Loading a Report in the Designer/Localization/ca-ES.xml,f
+Saving and Loading a Report in the Designer/Localization/cs.xml,f
+Saving and Loading a Report in the Designer/Localization/de.xml,f
+Saving and Loading a Report in the Designer/Localization/el-GR.xml,f
+Saving and Loading a Report in the Designer/Localization/en-GB.xml,f
+Saving and Loading a Report in the Designer/Localization/en.xml,f
+Saving and Loading a Report in the Designer/Localization/es.xml,f
+Saving and Loading a Report in the Designer/Localization/eu-ES.xml,f
+Saving and Loading a Report in the Designer/Localization/fa.xml,f
+Saving and Loading a Report in the Designer/Localization/fr.xml,f
+Saving and Loading a Report in the Designer/Localization/gl-ES.xml,f
+Saving and Loading a Report in the Designer/Localization/hr.xml,f
+Saving and Loading a Report in the Designer/Localization/hu.xml,f
+Saving and Loading a Report in the Designer/Localization/id.xml,f
+Saving and Loading a Report in the Designer/Localization/it.xml,f
+Saving and Loading a Report in the Designer/Localization/ja.xml,f
+Saving and Loading a Report in the Designer/Localization/ka.xml,f
+Saving and Loading a Report in the Designer/Localization/ko.xml,f
+Saving and Loading a Report in the Designer/Localization/lt.xml,f
+Saving and Loading a Report in the Designer/Localization/nb-NO.xml,f
+Saving and Loading a Report in the Designer/Localization/nl.xml,f
+Saving and Loading a Report in the Designer/Localization/pl.xml,f
+Saving and Loading a Report in the Designer/Localization/pt-BR.xml,f
+Saving and Loading a Report in the Designer/Localization/pt.xml,f
+Saving and Loading a Report in the Designer/Localization/ro.xml,f
+Saving and Loading a Report in the Designer/Localization/ru.xml,f
+Saving and Loading a Report in the Designer/Localization/sk.xml,f
+Saving and Loading a Report in the Designer/Localization/sr.xml,f
+Saving and Loading a Report in the Designer/Localization/sv.xml,f
+Saving and Loading a Report in the Designer/Localization/tr.xml,f
+Saving and Loading a Report in the Designer/Localization/uk.xml,f
+Saving and Loading a Report in the Designer/Localization/vi.xml,f
+Saving and Loading a Report in the Designer/Localization/zh-CHS.xml,f
+Saving and Loading a Report in the Designer/Localization/zh-CHT.xml,f
+Saving and Loading a Report in the Designer/Program.cs,f
+Saving and Loading a Report in the Designer/Properties,d
+Saving and Loading a Report in the Designer/Properties/AssemblyInfo.cs,f
+Saving and Loading a Report in the Designer/Properties/Resources.Designer.cs,f
+Saving and Loading a Report in the Designer/Properties/Resources.resx,f
+Saving and Loading a Report in the Designer/Properties/Settings.Designer.cs,f
+Saving and Loading a Report in the Designer/Properties/Settings.settings,f
+Saving and Loading a Report in the Designer/Saving and Loading a Report in the Designer.csproj,f
+Saving and Loading a Report in the Designer/app.config,f
+Saving and Loading a Report in the Designer/packages.config,f
+Showing a Progress while Rendering a Report,d
+Showing a Progress while Rendering a Report/App.ico,f
+Showing a Progress while Rendering a Report/Form1.Designer.cs,f
+Showing a Progress while Rendering a Report/Form1.cs,f
+Showing a Progress while Rendering a Report/Form1.resx,f
+Showing a Progress while Rendering a Report/Localization,d
+Showing a Progress while Rendering a Report/Localization/ar.xml,f
+Showing a Progress while Rendering a Report/Localization/be.xml,f
+Showing a Progress while Rendering a Report/Localization/bg.xml,f
+Showing a Progress while Rendering a Report/Localization/bh.xml,f
+Showing a Progress while Rendering a Report/Localization/ca-ES.xml,f
+Showing a Progress while Rendering a Report/Localization/cs.xml,f
+Showing a Progress while Rendering a Report/Localization/de.xml,f
+Showing a Progress while Rendering a Report/Localization/el-GR.xml,f
+Showing a Progress while Rendering a Report/Localization/en-GB.xml,f
+Showing a Progress while Rendering a Report/Localization/en.xml,f
+Showing a Progress while Rendering a Report/Localization/es.xml,f
+Showing a Progress while Rendering a Report/Localization/eu-ES.xml,f
+Showing a Progress while Rendering a Report/Localization/fa.xml,f
+Showing a Progress while Rendering a Report/Localization/fr.xml,f
+Showing a Progress while Rendering a Report/Localization/gl-ES.xml,f
+Showing a Progress while Rendering a Report/Localization/hr.xml,f
+Showing a Progress while Rendering a Report/Localization/hu.xml,f
+Showing a Progress while Rendering a Report/Localization/id.xml,f
+Showing a Progress while Rendering a Report/Localization/it.xml,f
+Showing a Progress while Rendering a Report/Localization/ja.xml,f
+Showing a Progress while Rendering a Report/Localization/ka.xml,f
+Showing a Progress while Rendering a Report/Localization/ko.xml,f
+Showing a Progress while Rendering a Report/Localization/lt.xml,f
+Showing a Progress while Rendering a Report/Localization/nb-NO.xml,f
+Showing a Progress while Rendering a Report/Localization/nl.xml,f
+Showing a Progress while Rendering a Report/Localization/pl.xml,f
+Showing a Progress while Rendering a Report/Localization/pt-BR.xml,f
+Showing a Progress while Rendering a Report/Localization/pt.xml,f
+Showing a Progress while Rendering a Report/Localization/ro.xml,f
+Showing a Progress while Rendering a Report/Localization/ru.xml,f
+Showing a Progress while Rendering a Report/Localization/sk.xml,f
+Showing a Progress while Rendering a Report/Localization/sr.xml,f
+Showing a Progress while Rendering a Report/Localization/sv.xml,f
+Showing a Progress while Rendering a Report/Localization/tr.xml,f
+Showing a Progress while Rendering a Report/Localization/uk.xml,f
+Showing a Progress while Rendering a Report/Localization/vi.xml,f
+Showing a Progress while Rendering a Report/Localization/zh-CHS.xml,f
+Showing a Progress while Rendering a Report/Localization/zh-CHT.xml,f
+Showing a Progress while Rendering a Report/MasterDetailSubdetail.mrt,f
+Showing a Progress while Rendering a Report/Program.cs,f
+Showing a Progress while Rendering a Report/Properties,d
+Showing a Progress while Rendering a Report/Properties/AssemblyInfo.cs,f
+Showing a Progress while Rendering a Report/Properties/Resources.Designer.cs,f
+Showing a Progress while Rendering a Report/Properties/Resources.resx,f
+Showing a Progress while Rendering a Report/Properties/Settings.Designer.cs,f
+Showing a Progress while Rendering a Report/Properties/Settings.settings,f
+Showing a Progress while Rendering a Report/Showing a Progress while Rendering a Report.csproj,f
+Showing a Progress while Rendering a Report/app.config,f
+Showing a Progress while Rendering a Report/packages.config,f
+THIRD-PARTY.md,f
+Testing Memory Usage in EngineV1 and EngineV2,d
+Testing Memory Usage in EngineV1 and EngineV2/App.ico,f
+Testing Memory Usage in EngineV1 and EngineV2/Form1.Designer.cs,f
+Testing Memory Usage in EngineV1 and EngineV2/Form1.cs,f
+Testing Memory Usage in EngineV1 and EngineV2/Form1.resx,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization,d
+Testing Memory Usage in EngineV1 and EngineV2/Localization/ar.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/be.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/bg.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/bh.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/ca-ES.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/cs.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/de.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/el-GR.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/en-GB.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/en.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/es.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/eu-ES.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/fa.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/fr.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/gl-ES.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/hr.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/hu.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/id.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/it.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/ja.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/ka.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/ko.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/lt.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/nb-NO.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/nl.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/pl.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/pt-BR.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/pt.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/ro.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/ru.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/sk.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/sr.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/sv.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/tr.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/uk.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/vi.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/zh-CHS.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/Localization/zh-CHT.xml,f
+Testing Memory Usage in EngineV1 and EngineV2/MasterDetailSubdetail.mrt,f
+Testing Memory Usage in EngineV1 and EngineV2/Program.cs,f
+Testing Memory Usage in EngineV1 and EngineV2/Properties,d
+Testing Memory Usage in EngineV1 and EngineV2/Properties/AssemblyInfo.cs,f
+Testing Memory Usage in EngineV1 and EngineV2/Properties/Resources.Designer.cs,f
+Testing Memory Usage in EngineV1 and EngineV2/Properties/Resources.resx,f
+Testing Memory Usage in EngineV1 and EngineV2/Properties/Settings.Designer.cs,f
+Testing Memory Usage in EngineV1 and EngineV2/Properties/Settings.settings,f
+Testing Memory Usage in EngineV1 and EngineV2/Testing Memory Usage in EngineV1 and EngineV2.csproj,f
+Testing Memory Usage in EngineV1 and EngineV2/app.config,f
+Testing Memory Usage in EngineV1 and EngineV2/packages.config,f
+Using Business Objects in the Report,d
+Using Business Objects in the Report/App.ico,f
+Using Business Objects in the Report/AssemblyInfo.cs,f
+Using Business Objects in the Report/BusinessObjects.cs,f
+Using Business Objects in the Report/BusinessObjects_IEnumerable.cs,f
+Using Business Objects in the Report/BusinessObjects_IEnumerable.mrt,f
+Using Business Objects in the Report/BusinessObjects_ITypedList.cs,f
+Using Business Objects in the Report/BusinessObjects_ITypedList.mrt,f
+Using Business Objects in the Report/Form1.cs,f
+Using Business Objects in the Report/Form1.resx,f
+Using Business Objects in the Report/Localization,d
+Using Business Objects in the Report/Localization/ar.xml,f
+Using Business Objects in the Report/Localization/be.xml,f
+Using Business Objects in the Report/Localization/bg.xml,f
+Using Business Objects in the Report/Localization/bh.xml,f
+Using Business Objects in the Report/Localization/ca-ES.xml,f
+Using Business Objects in the Report/Localization/cs.xml,f
+Using Business Objects in the Report/Localization/de.xml,f
+Using Business Objects in the Report/Localization/el-GR.xml,f
+Using Business Objects in the Report/Localization/en-GB.xml,f
+Using Business Objects in the Report/Localization/en.xml,f
+Using Business Objects in the Report/Localization/es.xml,f
+Using Business Objects in the Report/Localization/eu-ES.xml,f
+Using Business Objects in the Report/Localization/fa.xml,f
+Using Business Objects in the Report/Localization/fr.xml,f
+Using Business Objects in the Report/Localization/gl-ES.xml,f
+Using Business Objects in the Report/Localization/hr.xml,f
+Using Business Objects in the Report/Localization/hu.xml,f
+Using Business Objects in the Report/Localization/id.xml,f
+Using Business Objects in the Report/Localization/it.xml,f
+Using Business Objects in the Report/Localization/ja.xml,f
+Using Business Objects in the Report/Localization/ka.xml,f
+Using Business Objects in the Report/Localization/ko.xml,f
+Using Business Objects in the Report/Localization/lt.xml,f
+Using Business Objects in the Report/Localization/nb-NO.xml,f
+Using Business Objects in the Report/Localization/nl.xml,f
+Using Business Objects in the Report/Localization/pl.xml,f
+Using Business Objects in the Report/Localization/pt-BR.xml,f
+Using Business Objects in the Report/Localization/pt.xml,f
+Using Business Objects in the Report/Localization/ro.xml,f
+Using Business Objects in the Report/Localization/ru.xml,f
+Using Business Objects in the Report/Localization/sk.xml,f
+Using Business Objects in the Report/Localization/sr.xml,f
+Using Business Objects in the Report/Localization/sv.xml,f
+Using Business Objects in the Report/Localization/tr.xml,f
+Using Business Objects in the Report/Localization/uk.xml,f
+Using Business Objects in the Report/Localization/vi.xml,f
+Using Business Objects in the Report/Localization/zh-CHS.xml,f
+Using Business Objects in the Report/Localization/zh-CHT.xml,f
+Using Business Objects in the Report/Using Business Objects in the Report.csproj,f
+Using Business Objects in the Report/app.config,f
+Using Business Objects in the Report/packages.config,f
+Using Linq in Reports,d
+Using Linq in Reports/App.ico,f
+Using Linq in Reports/Book.cs,f
+Using Linq in Reports/Form1.Designer.cs,f
+Using Linq in Reports/Form1.cs,f
+Using Linq in Reports/Form1.resx,f
+Using Linq in Reports/Item.cs,f
+Using Linq in Reports/Localization,d
+Using Linq in Reports/Localization/ar.xml,f
+Using Linq in Reports/Localization/be.xml,f
+Using Linq in Reports/Localization/bg.xml,f
+Using Linq in Reports/Localization/bh.xml,f
+Using Linq in Reports/Localization/ca-ES.xml,f
+Using Linq in Reports/Localization/cs.xml,f
+Using Linq in Reports/Localization/de.xml,f
+Using Linq in Reports/Localization/el-GR.xml,f
+Using Linq in Reports/Localization/en-GB.xml,f
+Using Linq in Reports/Localization/en.xml,f
+Using Linq in Reports/Localization/es.xml,f
+Using Linq in Reports/Localization/eu-ES.xml,f
+Using Linq in Reports/Localization/fa.xml,f
+Using Linq in Reports/Localization/fr.xml,f
+Using Linq in Reports/Localization/gl-ES.xml,f
+Using Linq in Reports/Localization/hr.xml,f
+Using Linq in Reports/Localization/hu.xml,f
+Using Linq in Reports/Localization/id.xml,f
+Using Linq in Reports/Localization/it.xml,f
+Using Linq in Reports/Localization/ja.xml,f
+Using Linq in Reports/Localization/ka.xml,f
+Using Linq in Reports/Localization/ko.xml,f
+Using Linq in Reports/Localization/lt.xml,f
+Using Linq in Reports/Localization/nb-NO.xml,f
+Using Linq in Reports/Localization/nl.xml,f
+Using Linq in Reports/Localization/pl.xml,f
+Using Linq in Reports/Localization/pt-BR.xml,f
+Using Linq in Reports/Localization/pt.xml,f
+Using Linq in Reports/Localization/ro.xml,f
+Using Linq in Reports/Localization/ru.xml,f
+Using Linq in Reports/Localization/sk.xml,f
+Using Linq in Reports/Localization/sr.xml,f
+Using Linq in Reports/Localization/sv.xml,f
+Using Linq in Reports/Localization/tr.xml,f
+Using Linq in Reports/Localization/uk.xml,f
+Using Linq in Reports/Localization/vi.xml,f
+Using Linq in Reports/Localization/zh-CHS.xml,f
+Using Linq in Reports/Localization/zh-CHT.xml,f
+Using Linq in Reports/Movie.cs,f
+Using Linq in Reports/Program.cs,f
+Using Linq in Reports/Properties,d
+Using Linq in Reports/Properties/AssemblyInfo.cs,f
+Using Linq in Reports/Properties/Resources.Designer.cs,f
+Using Linq in Reports/Properties/Resources.resx,f
+Using Linq in Reports/Properties/Settings.Designer.cs,f
+Using Linq in Reports/Properties/Settings.settings,f
+Using Linq in Reports/Report.mrt,f
+Using Linq in Reports/Using Linq in Reports.csproj,f
+Using Linq in Reports/app.config,f
+Using Linq in Reports/packages.config,f
+Using Report Variables in Code,d
+Using Report Variables in Code/App.ico,f
+Using Report Variables in Code/AssemblyInfo.cs,f
+Using Report Variables in Code/Form1.cs,f
+Using Report Variables in Code/Form1.resx,f
+Using Report Variables in Code/Localization,d
+Using Report Variables in Code/Localization/ar.xml,f
+Using Report Variables in Code/Localization/be.xml,f
+Using Report Variables in Code/Localization/bg.xml,f
+Using Report Variables in Code/Localization/bh.xml,f
+Using Report Variables in Code/Localization/ca-ES.xml,f
+Using Report Variables in Code/Localization/cs.xml,f
+Using Report Variables in Code/Localization/de.xml,f
+Using Report Variables in Code/Localization/el-GR.xml,f
+Using Report Variables in Code/Localization/en-GB.xml,f
+Using Report Variables in Code/Localization/en.xml,f
+Using Report Variables in Code/Localization/es.xml,f
+Using Report Variables in Code/Localization/eu-ES.xml,f
+Using Report Variables in Code/Localization/fa.xml,f
+Using Report Variables in Code/Localization/fr.xml,f
+Using Report Variables in Code/Localization/gl-ES.xml,f
+Using Report Variables in Code/Localization/hr.xml,f
+Using Report Variables in Code/Localization/hu.xml,f
+Using Report Variables in Code/Localization/id.xml,f
+Using Report Variables in Code/Localization/it.xml,f
+Using Report Variables in Code/Localization/ja.xml,f
+Using Report Variables in Code/Localization/ka.xml,f
+Using Report Variables in Code/Localization/ko.xml,f
+Using Report Variables in Code/Localization/lt.xml,f
+Using Report Variables in Code/Localization/nb-NO.xml,f
+Using Report Variables in Code/Localization/nl.xml,f
+Using Report Variables in Code/Localization/pl.xml,f
+Using Report Variables in Code/Localization/pt-BR.xml,f
+Using Report Variables in Code/Localization/pt.xml,f
+Using Report Variables in Code/Localization/ro.xml,f
+Using Report Variables in Code/Localization/ru.xml,f
+Using Report Variables in Code/Localization/sk.xml,f
+Using Report Variables in Code/Localization/sr.xml,f
+Using Report Variables in Code/Localization/sv.xml,f
+Using Report Variables in Code/Localization/tr.xml,f
+Using Report Variables in Code/Localization/uk.xml,f
+Using Report Variables in Code/Localization/vi.xml,f
+Using Report Variables in Code/Localization/zh-CHS.xml,f
+Using Report Variables in Code/Localization/zh-CHT.xml,f
+Using Report Variables in Code/Using Report Variables in Code.csproj,f
+Using Report Variables in Code/Variables.mrt,f
+Using Report Variables in Code/app.config,f
+Using Report Variables in Code/packages.config,f
+Using User Data in Reports,d
+Using User Data in Reports/App.ico,f
+Using User Data in Reports/AssemblyInfo.cs,f
+Using User Data in Reports/Form1.cs,f
+Using User Data in Reports/Form1.resx,f
+Using User Data in Reports/Localization,d
+Using User Data in Reports/Localization/ar.xml,f
+Using User Data in Reports/Localization/be.xml,f
+Using User Data in Reports/Localization/bg.xml,f
+Using User Data in Reports/Localization/bh.xml,f
+Using User Data in Reports/Localization/ca-ES.xml,f
+Using User Data in Reports/Localization/cs.xml,f
+Using User Data in Reports/Localization/de.xml,f
+Using User Data in Reports/Localization/el-GR.xml,f
+Using User Data in Reports/Localization/en-GB.xml,f
+Using User Data in Reports/Localization/en.xml,f
+Using User Data in Reports/Localization/es.xml,f
+Using User Data in Reports/Localization/eu-ES.xml,f
+Using User Data in Reports/Localization/fa.xml,f
+Using User Data in Reports/Localization/fr.xml,f
+Using User Data in Reports/Localization/gl-ES.xml,f
+Using User Data in Reports/Localization/hr.xml,f
+Using User Data in Reports/Localization/hu.xml,f
+Using User Data in Reports/Localization/id.xml,f
+Using User Data in Reports/Localization/it.xml,f
+Using User Data in Reports/Localization/ja.xml,f
+Using User Data in Reports/Localization/ka.xml,f
+Using User Data in Reports/Localization/ko.xml,f
+Using User Data in Reports/Localization/lt.xml,f
+Using User Data in Reports/Localization/nb-NO.xml,f
+Using User Data in Reports/Localization/nl.xml,f
+Using User Data in Reports/Localization/pl.xml,f
+Using User Data in Reports/Localization/pt-BR.xml,f
+Using User Data in Reports/Localization/pt.xml,f
+Using User Data in Reports/Localization/ro.xml,f
+Using User Data in Reports/Localization/ru.xml,f
+Using User Data in Reports/Localization/sk.xml,f
+Using User Data in Reports/Localization/sr.xml,f
+Using User Data in Reports/Localization/sv.xml,f
+Using User Data in Reports/Localization/tr.xml,f
+Using User Data in Reports/Localization/uk.xml,f
+Using User Data in Reports/Localization/vi.xml,f
+Using User Data in Reports/Localization/zh-CHS.xml,f
+Using User Data in Reports/Localization/zh-CHT.xml,f
+Using User Data in Reports/UserData.mrt,f
+Using User Data in Reports/Using User Data in Reports.csproj,f
+Using User Data in Reports/app.config,f
+Using User Data in Reports/packages.config,f
+Using the Form to Select Columns,d
+Using the Form to Select Columns/App.ico,f
+Using the Form to Select Columns/Data,d
+Using the Form to Select Columns/Data/Demo.Designer.cs,f
+Using the Form to Select Columns/Data/Demo.xml,f
+Using the Form to Select Columns/Data/Demo.xsc,f
+Using the Form to Select Columns/Data/Demo.xsd,f
+Using the Form to Select Columns/Data/Demo.xss,f
+Using the Form to Select Columns/Form1.Designer.cs,f
+Using the Form to Select Columns/Form1.cs,f
+Using the Form to Select Columns/Form1.resx,f
+Using the Form to Select Columns/Localization,d
+Using the Form to Select Columns/Localization/ar.xml,f
+Using the Form to Select Columns/Localization/be.xml,f
+Using the Form to Select Columns/Localization/bg.xml,f
+Using the Form to Select Columns/Localization/bh.xml,f
+Using the Form to Select Columns/Localization/ca-ES.xml,f
+Using the Form to Select Columns/Localization/cs.xml,f
+Using the Form to Select Columns/Localization/de.xml,f
+Using the Form to Select Columns/Localization/el-GR.xml,f
+Using the Form to Select Columns/Localization/en-GB.xml,f
+Using the Form to Select Columns/Localization/en.xml,f
+Using the Form to Select Columns/Localization/es.xml,f
+Using the Form to Select Columns/Localization/eu-ES.xml,f
+Using the Form to Select Columns/Localization/fa.xml,f
+Using the Form to Select Columns/Localization/fr.xml,f
+Using the Form to Select Columns/Localization/gl-ES.xml,f
+Using the Form to Select Columns/Localization/hr.xml,f
+Using the Form to Select Columns/Localization/hu.xml,f
+Using the Form to Select Columns/Localization/id.xml,f
+Using the Form to Select Columns/Localization/it.xml,f
+Using the Form to Select Columns/Localization/ja.xml,f
+Using the Form to Select Columns/Localization/ka.xml,f
+Using the Form to Select Columns/Localization/ko.xml,f
+Using the Form to Select Columns/Localization/lt.xml,f
+Using the Form to Select Columns/Localization/nb-NO.xml,f
+Using the Form to Select Columns/Localization/nl.xml,f
+Using the Form to Select Columns/Localization/pl.xml,f
+Using the Form to Select Columns/Localization/pt-BR.xml,f
+Using the Form to Select Columns/Localization/pt.xml,f
+Using the Form to Select Columns/Localization/ro.xml,f
+Using the Form to Select Columns/Localization/ru.xml,f
+Using the Form to Select Columns/Localization/sk.xml,f
+Using the Form to Select Columns/Localization/sr.xml,f
+Using the Form to Select Columns/Localization/sv.xml,f
+Using the Form to Select Columns/Localization/tr.xml,f
+Using the Form to Select Columns/Localization/uk.xml,f
+Using the Form to Select Columns/Localization/vi.xml,f
+Using the Form to Select Columns/Localization/zh-CHS.xml,f
+Using the Form to Select Columns/Localization/zh-CHT.xml,f
+Using the Form to Select Columns/Program.cs,f
+Using the Form to Select Columns/Properties,d
+Using the Form to Select Columns/Properties/AssemblyInfo.cs,f
+Using the Form to Select Columns/Properties/Resources.Designer.cs,f
+Using the Form to Select Columns/Properties/Resources.resx,f
+Using the Form to Select Columns/Properties/Settings.Designer.cs,f
+Using the Form to Select Columns/Properties/Settings.settings,f
+Using the Form to Select Columns/SelectingColumns.mrt,f
+Using the Form to Select Columns/Using the Form to Select Columns.csproj,f
+Using the Form to Select Columns/app.config,f
+Using the Form to Select Columns/packages.config,f
+Using the Report Page Canvas for the Copyrights,d
+Using the Report Page Canvas for the Copyrights/App.ico,f
+Using the Report Page Canvas for the Copyrights/AssemblyInfo.cs,f
+Using the Report Page Canvas for the Copyrights/Copyrights.mrt,f
+Using the Report Page Canvas for the Copyrights/Data,d
+Using the Report Page Canvas for the Copyrights/Data/Demo.Designer.cs,f
+Using the Report Page Canvas for the Copyrights/Data/Demo.xml,f
+Using the Report Page Canvas for the Copyrights/Data/Demo.xsc,f
+Using the Report Page Canvas for the Copyrights/Data/Demo.xsd,f
+Using the Report Page Canvas for the Copyrights/Data/Demo.xss,f
+Using the Report Page Canvas for the Copyrights/Form1.cs,f
+Using the Report Page Canvas for the Copyrights/Form1.resx,f
+Using the Report Page Canvas for the Copyrights/Localization,d
+Using the Report Page Canvas for the Copyrights/Localization/ar.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/be.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/bg.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/bh.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/ca-ES.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/cs.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/de.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/el-GR.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/en-GB.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/en.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/es.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/eu-ES.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/fa.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/fr.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/gl-ES.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/hr.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/hu.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/id.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/it.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/ja.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/ka.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/ko.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/lt.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/nb-NO.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/nl.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/pl.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/pt-BR.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/pt.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/ro.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/ru.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/sk.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/sr.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/sv.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/tr.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/uk.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/vi.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/zh-CHS.xml,f
+Using the Report Page Canvas for the Copyrights/Localization/zh-CHT.xml,f
+Using the Report Page Canvas for the Copyrights/Using the Report Page Canvas for the Copyrights.csproj,f
+Using the Report Page Canvas for the Copyrights/app.config,f
+Using the Report Page Canvas for the Copyrights/packages.config,f
+Using the Right-To-Left Mode in the Viewer,d
+Using the Right-To-Left Mode in the Viewer/App.ico,f
+Using the Right-To-Left Mode in the Viewer/AssemblyInfo.cs,f
+Using the Right-To-Left Mode in the Viewer/BookmarksAndHyperlinks.mrt,f
+Using the Right-To-Left Mode in the Viewer/Form1.cs,f
+Using the Right-To-Left Mode in the Viewer/Form1.resx,f
+Using the Right-To-Left Mode in the Viewer/Localization,d
+Using the Right-To-Left Mode in the Viewer/Localization/ar.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/be.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/bg.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/bh.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/ca-ES.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/cs.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/de.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/el-GR.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/en-GB.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/en.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/es.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/eu-ES.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/fa.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/fr.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/gl-ES.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/hr.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/hu.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/id.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/it.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/ja.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/ka.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/ko.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/lt.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/nb-NO.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/nl.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/pl.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/pt-BR.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/pt.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/ro.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/ru.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/sk.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/sr.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/sv.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/tr.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/uk.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/vi.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/zh-CHS.xml,f
+Using the Right-To-Left Mode in the Viewer/Localization/zh-CHT.xml,f
+Using the Right-To-Left Mode in the Viewer/Using the Right-To-Left Mode in the Viewer.csproj,f
+Using the Right-To-Left Mode in the Viewer/app.config,f
+Using the Right-To-Left Mode in the Viewer/packages.config,f
+WinForms Samples.sln,f

@@ -1,0 +1,723 @@
+.github,d
+.github/scripts,d
+.github/scripts/build_hex.py,f
+.github/versions-to-build.txt,f
+.github/workflows,d
+.github/workflows/build-hex.yml,f
+FFB_misc_programs,d
+FFB_misc_programs/DIView.exe,f
+FFB_misc_programs/DXTweak2.exe,f
+FFB_misc_programs/WheelCheck.exe,f
+FFB_misc_programs/fedit.exe,f
+README.md,f
+XLoader,d
+XLoader/XLoader.exe,f
+XLoader/avrdude.conf,f
+XLoader/avrdude.exe,f
+XLoader/devices.txt,f
+XLoader/libusb0.dll,f
+XLoader/license.txt,f
+arduino-1.8.5,d
+arduino-1.8.5/hardware,d
+arduino-1.8.5/hardware/arduino,d
+arduino-1.8.5/hardware/arduino/cores,d
+arduino-1.8.5/hardware/arduino/cores/add_to_boards.txt,f
+arduino-1.8.5/hardware/arduino/cores/arduino,d
+arduino-1.8.5/hardware/arduino/cores/arduino/Arduino.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/CDC.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Client.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Config.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/ConfigHID.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HID.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HID.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HardwareSerial.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HardwareSerial.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HardwareSerial0.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HardwareSerial1.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HardwareSerial2.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HardwareSerial3.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/HardwareSerial_private.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/IPAddress.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/IPAddress.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Platform.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/PluggableUSB.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/PluggableUSB.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Print.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Print.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Printable.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/QuadEncoder.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Server.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Stream.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Stream.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Tone.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/USBAPI.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/USBCore.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/USBCore.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/USBDesc.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/Udp.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/WCharacter.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/WInterrupts.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/WMath.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/WString.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/WString.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/abi.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/avr-libc,d
+arduino-1.8.5/hardware/arduino/cores/arduino/avr-libc/malloc.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/avr-libc/realloc.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/avr-libc/sectionname.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/avr-libc/stdlib_private.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/binary.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/debug.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/ffb.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/ffb_pro.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/hooks.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/main.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/new.cpp,f
+arduino-1.8.5/hardware/arduino/cores/arduino/new.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/wiring.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/wiring_analog.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/wiring_digital.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/wiring_private.h,f
+arduino-1.8.5/hardware/arduino/cores/arduino/wiring_pulse.S,f
+arduino-1.8.5/hardware/arduino/cores/arduino/wiring_pulse.c,f
+arduino-1.8.5/hardware/arduino/cores/arduino/wiring_shift.c,f
+arduino-1.8.5/hardware/arduino/cores/boards_1_6_21_org_bckp.txt,f
+arduino-1.8.5/hardware/arduino/cores/boards_bckp.txt,f
+arduino-1.8.5/hardware/arduino/cores/boards_my_1_6_21.txt,f
+arduino-1.8.5/hardware/arduino/cores/boards_org_1_6_21.txt,f
+arduino-1.8.5/libraries,d
+arduino-1.8.5/libraries/AS5600,d
+arduino-1.8.5/libraries/AS5600/AS5600.cpp,f
+arduino-1.8.5/libraries/AS5600/AS5600.h,f
+arduino-1.8.5/libraries/AS5600/CHANGELOG.md,f
+arduino-1.8.5/libraries/AS5600/LICENSE,f
+arduino-1.8.5/libraries/AS5600/README.md,f
+arduino-1.8.5/libraries/AS5600/examples,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600L_set_address,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600L_set_address/AS5600L_set_address.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_I2C_frequency,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_I2C_frequency/AS5600_I2C_frequency.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_angular_speed,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_angular_speed/AS5600_angular_speed.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_angular_speed_RPM,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_angular_speed_RPM/AS5600_angular_speed_RPM.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_burn_conf_mang,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_burn_conf_mang/AS5600_burn_conf_mang.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_burn_zpos,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_burn_zpos/AS5600_burn_zpos.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo/AS5600_demo.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_ESP32,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_ESP32/AS5600_demo_ESP32.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_RP2040,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_RP2040/AS5600_demo_RP2040.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_STM32,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_STM32/AS5600_demo_STM32.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_offset,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_offset/AS5600_demo_offset.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_radians,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_radians/AS5600_demo_radians.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_software_direction,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_software_direction/AS5600_demo_software_direction.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_status,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_status/AS5600_demo_status.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_two_I2C,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_demo_two_I2C/AS5600_demo_two_I2C.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_analog_100,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_analog_100/AS5600_outmode_analog_100.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_analog_90,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_analog_90/AS5600_outmode_analog_90.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_analog_pwm,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_analog_pwm/AS5600_outmode_analog_pwm.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_pwm_interrupt,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_outmode_pwm_interrupt/AS5600_outmode_pwm_interrupt.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_plus_AS5600L,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_plus_AS5600L/AS5600_plus_AS5600L.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_position,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_position/AS5600_position.ino,f
+arduino-1.8.5/libraries/AS5600/examples/AS5600_resetCumulativeCounter,d
+arduino-1.8.5/libraries/AS5600/examples/AS5600_resetCumulativeCounter/AS5600_resetCumulativeCounter.ino,f
+arduino-1.8.5/libraries/AS5600/keywords.txt,f
+arduino-1.8.5/libraries/AS5600/library.json,f
+arduino-1.8.5/libraries/AS5600/library.properties,f
+arduino-1.8.5/libraries/AS5600/test,d
+arduino-1.8.5/libraries/AS5600/test/unit_test_001.cpp,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15,d
+arduino-1.8.5/libraries/Adafruit_ADS1X15/Adafruit_ADS1015.cpp,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15/Adafruit_ADS1015.h,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15/README.md,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15/examples,d
+arduino-1.8.5/libraries/Adafruit_ADS1X15/examples/comparator,d
+arduino-1.8.5/libraries/Adafruit_ADS1X15/examples/comparator/comparator.pde,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15/examples/differential,d
+arduino-1.8.5/libraries/Adafruit_ADS1X15/examples/differential/differential.pde,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15/examples/singleended,d
+arduino-1.8.5/libraries/Adafruit_ADS1X15/examples/singleended/singleended.pde,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15/library.properties,f
+arduino-1.8.5/libraries/Adafruit_ADS1X15/license.txt,f
+arduino-1.8.5/libraries/Adafruit_MCP4725,d
+arduino-1.8.5/libraries/Adafruit_MCP4725/Adafruit_MCP4725.cpp,f
+arduino-1.8.5/libraries/Adafruit_MCP4725/Adafruit_MCP4725.h,f
+arduino-1.8.5/libraries/Adafruit_MCP4725/README.md,f
+arduino-1.8.5/libraries/Adafruit_MCP4725/examples,d
+arduino-1.8.5/libraries/Adafruit_MCP4725/examples/sinewave,d
+arduino-1.8.5/libraries/Adafruit_MCP4725/examples/sinewave/sinewave.ino,f
+arduino-1.8.5/libraries/Adafruit_MCP4725/examples/trianglewave,d
+arduino-1.8.5/libraries/Adafruit_MCP4725/examples/trianglewave/trianglewave.ino,f
+arduino-1.8.5/libraries/Adafruit_MCP4725/library.properties,f
+arduino-1.8.5/libraries/Adafruit_MCP4725/license.txt,f
+arduino-1.8.5/libraries/Adafruit_MCP4725/trianglewave.png,f
+arduino-1.8.5/libraries/DualVNH5019MotorShield,d
+arduino-1.8.5/libraries/DualVNH5019MotorShield/DualVNH5019MotorShield.cpp,f
+arduino-1.8.5/libraries/DualVNH5019MotorShield/DualVNH5019MotorShield.h,f
+arduino-1.8.5/libraries/DualVNH5019MotorShield/examples,d
+arduino-1.8.5/libraries/DualVNH5019MotorShield/examples/Demo,d
+arduino-1.8.5/libraries/DualVNH5019MotorShield/examples/Demo/Demo.pde,f
+arduino-1.8.5/libraries/DualVNH5019MotorShield/keywords.txt,f
+arduino-1.8.5/libraries/HX711_ADC,d
+arduino-1.8.5/libraries/HX711_ADC/.gitattributes,f
+arduino-1.8.5/libraries/HX711_ADC/LICENSE,f
+arduino-1.8.5/libraries/HX711_ADC/README.md,f
+arduino-1.8.5/libraries/HX711_ADC/examples,d
+arduino-1.8.5/libraries/HX711_ADC/examples/Calibration,d
+arduino-1.8.5/libraries/HX711_ADC/examples/Calibration/Calibration.ino,f
+arduino-1.8.5/libraries/HX711_ADC/examples/Persistent_zero_offset,d
+arduino-1.8.5/libraries/HX711_ADC/examples/Persistent_zero_offset/Persistent_zero_offset.ino,f
+arduino-1.8.5/libraries/HX711_ADC/examples/Read_1x_load_cell,d
+arduino-1.8.5/libraries/HX711_ADC/examples/Read_1x_load_cell/Read_1x_load_cell.ino,f
+arduino-1.8.5/libraries/HX711_ADC/examples/Read_1x_load_cell_interrupt_driven,d
+arduino-1.8.5/libraries/HX711_ADC/examples/Read_1x_load_cell_interrupt_driven/Read_1x_load_cell_interrupt_driven.ino,f
+arduino-1.8.5/libraries/HX711_ADC/examples/Read_2x_load_cell,d
+arduino-1.8.5/libraries/HX711_ADC/examples/Read_2x_load_cell/Read_2x_load_cell.ino,f
+arduino-1.8.5/libraries/HX711_ADC/examples/Testing,d
+arduino-1.8.5/libraries/HX711_ADC/examples/Testing/Testing.ino,f
+arduino-1.8.5/libraries/HX711_ADC/keywords.txt,f
+arduino-1.8.5/libraries/HX711_ADC/library.properties,f
+arduino-1.8.5/libraries/HX711_ADC/src,d
+arduino-1.8.5/libraries/HX711_ADC/src/HX711_ADC.cpp,f
+arduino-1.8.5/libraries/HX711_ADC/src/HX711_ADC.h,f
+arduino-1.8.5/libraries/HX711_ADC/src/config.h,f
+arduino-1.8.5/libraries/SimpleMotion,d
+arduino-1.8.5/libraries/SimpleMotion/busdevice.cpp,f
+arduino-1.8.5/libraries/SimpleMotion/busdevice.h,f
+arduino-1.8.5/libraries/SimpleMotion/examples,d
+arduino-1.8.5/libraries/SimpleMotion/examples/Bugs.txt,f
+arduino-1.8.5/libraries/SimpleMotion/examples/smtest.c,f
+arduino-1.8.5/libraries/SimpleMotion/keywords.txt,f
+arduino-1.8.5/libraries/SimpleMotion/rs232.cpp,f
+arduino-1.8.5/libraries/SimpleMotion/rs232.h,f
+arduino-1.8.5/libraries/SimpleMotion/simplemotion.cpp,f
+arduino-1.8.5/libraries/SimpleMotion/simplemotion.h,f
+arduino-1.8.5/libraries/SimpleMotion/simplemotion_defs.h,f
+arduino-1.8.5/libraries/SimpleMotion/simplemotion_private.h,f
+arduino-1.8.5/libraries/SimpleMotion/sm485.h,f
+arduino-1.8.5/libraries/SimpleMotion/sm_consts.cpp,f
+arduino-1.8.5/libraries/digitalWriteFast,d
+arduino-1.8.5/libraries/digitalWriteFast/Readme.pdf,f
+arduino-1.8.5/libraries/digitalWriteFast/bonus,d
+arduino-1.8.5/libraries/digitalWriteFast/bonus/digitalWrite,d
+arduino-1.8.5/libraries/digitalWriteFast/bonus/digitalWrite/digital_write_macros.h,f
+arduino-1.8.5/libraries/digitalWriteFast/bonus/digitalWrite/keywords.txt,f
+arduino-1.8.5/libraries/digitalWriteFast/bonus/digitalWrite/readMe for digitalWrite.pdf,f
+arduino-1.8.5/libraries/digitalWriteFast/bonus/digitalWrite/wiring.h,f
+arduino-1.8.5/libraries/digitalWriteFast/bonus/digitalWrite/wiring_digital.c,f
+arduino-1.8.5/libraries/digitalWriteFast/digitalWriteFast.h,f
+arduino-1.8.5/libraries/digitalWriteFast/keywords.txt,f
+arduino-1.8.5/libraries/old_HX711_ADC,d
+arduino-1.8.5/libraries/old_HX711_ADC/.gitattributes,f
+arduino-1.8.5/libraries/old_HX711_ADC/LICENSE,f
+arduino-1.8.5/libraries/old_HX711_ADC/README.md,f
+arduino-1.8.5/libraries/old_HX711_ADC/examples,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Calibrate,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Calibrate/Calibrate.ino,f
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Calibration,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Calibration/Calibration.ino,f
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Persistent_zero_offset,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Persistent_zero_offset/Persistent_zero_offset.ino,f
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Read_1x_load_cell,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Read_1x_load_cell/Read_1x_load_cell.ino,f
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Read_1x_load_cell_interrupt_driven,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Read_1x_load_cell_interrupt_driven/Read_1x_load_cell_interrupt_driven.ino,f
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Read_2x_load_cell,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Read_2x_load_cell/Read_2x_load_cell.ino,f
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Testing,d
+arduino-1.8.5/libraries/old_HX711_ADC/examples/Testing/Testing.ino,f
+arduino-1.8.5/libraries/old_HX711_ADC/keywords.txt,f
+arduino-1.8.5/libraries/old_HX711_ADC/library.properties,f
+arduino-1.8.5/libraries/old_HX711_ADC/src,d
+arduino-1.8.5/libraries/old_HX711_ADC/src/old_HX711_ADC.cpp,f
+arduino-1.8.5/libraries/old_HX711_ADC/src/old_HX711_ADC.h,f
+arduino-1.8.5/libraries/old_HX711_ADC/src/old_config.h,f
+brWheel_my,d
+brWheel_my/Config.h,f
+brWheel_my/Config.ino,f
+brWheel_my/ConfigHID.h,f
+brWheel_my/ConfigHID.ino,f
+brWheel_my/HID.cpp,f
+brWheel_my/HID.h,f
+brWheel_my/Inputs.ino,f
+brWheel_my/QuadEncoder.h,f
+brWheel_my/QuadEncoder.ino,f
+brWheel_my/SerialInterface.ino,f
+brWheel_my/USBAPI.h,f
+brWheel_my/USBCore.cpp,f
+brWheel_my/USBCore.h,f
+brWheel_my/USBDesc.h,f
+brWheel_my/brWheel_my.ino,f
+brWheel_my/debug.h,f
+brWheel_my/debug.ino,f
+brWheel_my/docs,d
+brWheel_my/docs/RCM_mode.xlsx,f
+brWheel_my/docs/RS232 commands info.txt,f
+brWheel_my/docs/adafruit boards.txt,f
+brWheel_my/docs/button box pinout.txt,f
+brWheel_my/docs/firmware_info.txt,f
+brWheel_my/docs/fwChangeLog.txt,f
+brWheel_my/docs/preferences.txt,f
+brWheel_my/ffb.h,f
+brWheel_my/ffb.ino,f
+brWheel_my/ffb_pro.h,f
+brWheel_my/ffb_pro.ino,f
+brWheel_my/leonardo hex,d
+brWheel_my/leonardo hex/fw_v11X,d
+brWheel_my/leonardo hex/fw_v11X/brWheel_my.ino.leonardo_v111.hex,f
+brWheel_my/leonardo hex/fw_v11X/brWheel_my.ino.leonardo_v112.hex,f
+brWheel_my/leonardo hex/fw_v12X,d
+brWheel_my/leonardo hex/fw_v12X/brWheel_my.ino.leonardo_v121.hex,f
+brWheel_my/leonardo hex/fw_v12X/brWheel_my.ino.leonardo_v122.hex,f
+brWheel_my/leonardo hex/fw_v13X,d
+brWheel_my/leonardo hex/fw_v13X/brWheel_my.ino.leonardo_v130.hex,f
+brWheel_my/leonardo hex/fw_v13X/brWheel_my.ino.leonardo_v131.hex,f
+brWheel_my/leonardo hex/fw_v13X/brWheel_my.ino.leonardo_v133.hex,f
+brWheel_my/leonardo hex/fw_v14X,d
+brWheel_my/leonardo hex/fw_v14X/brWheel_my.ino.leonardo_v140.hex,f
+brWheel_my/leonardo hex/fw_v14X/brWheel_my.ino.leonardo_v141.hex,f
+brWheel_my/leonardo hex/fw_v14X/brWheel_my.ino.leonardo_v141a.hex,f
+brWheel_my/leonardo hex/fw_v14X/brWheel_my.ino.leonardo_v141b.hex,f
+brWheel_my/leonardo hex/fw_v14X/brWheel_my.ino.leonardo_v142.hex,f
+brWheel_my/leonardo hex/fw_v15X,d
+brWheel_my/leonardo hex/fw_v15X/brWheel_my.ino.leonardo_v150.hex,f
+brWheel_my/leonardo hex/fw_v15X/brWheel_my.ino.leonardo_v150z.hex,f
+brWheel_my/leonardo hex/fw_v15X/brWheel_my.ino.leonardo_v151.hex,f
+brWheel_my/leonardo hex/fw_v15X/brWheel_my.ino.leonardo_v151a.hex,f
+brWheel_my/leonardo hex/fw_v15X/brWheel_my.ino.leonardo_v152.hex,f
+brWheel_my/leonardo hex/fw_v15X/brWheel_my.ino.leonardo_v153.hex,f
+brWheel_my/leonardo hex/fw_v16X,d
+brWheel_my/leonardo hex/fw_v16X/brWheel_my.ino.leonardo_v160.hex,f
+brWheel_my/leonardo hex/fw_v16X/brWheel_my.ino.leonardo_v160a.hex,f
+brWheel_my/leonardo hex/fw_v16X/brWheel_my.ino.leonardo_v160z.hex,f
+brWheel_my/leonardo hex/fw_v16X/brWheel_my.ino.leonardo_v161.hex,f
+brWheel_my/leonardo hex/fw_v16X/brWheel_my.ino.leonardo_v162a.hex,f
+brWheel_my/leonardo hex/fw_v16X/brWheel_my.ino.leonardo_v163.hex,f
+brWheel_my/leonardo hex/fw_v17X,d
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v170.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v170a.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v170z.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v171ah.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v171ahm.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v172ah.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v172azh.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v172h.hex,f
+brWheel_my/leonardo hex/fw_v17X/brWheel_my.ino.leonardo_v173azh.hex,f
+brWheel_my/leonardo hex/fw_v18X,d
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v180.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v180as.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v180az.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v180azht.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v180azt.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v180z.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v181ahs.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v181azh.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v181zh.hex,f
+brWheel_my/leonardo hex/fw_v18X/brWheel_my.ino.leonardo_v183ah.hex,f
+brWheel_my/leonardo hex/fw_v19X,d
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v190.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v190af.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v190as.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v190azf.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v190azht.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v191azh.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v192af.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v192azf.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v192azh.hex,f
+brWheel_my/leonardo hex/fw_v19X/brWheel_my.ino.leonardo_v193ah.hex,f
+brWheel_my/leonardo hex/fw_v1X,d
+brWheel_my/leonardo hex/fw_v1X/brWheel_my.ino.leonardo_v11.hex,f
+brWheel_my/leonardo hex/fw_v1X/brWheel_my.ino.leonardo_v12.hex,f
+brWheel_my/leonardo hex/fw_v1X/brWheel_my.ino.leonardo_v13.hex,f
+brWheel_my/leonardo hex/fw_v1X/brWheel_my.ino.leonardo_v14.hex,f
+brWheel_my/leonardo hex/fw_v20X,d
+brWheel_my/leonardo hex/fw_v20X/brWheel_my.ino.leonardo_200a.hex,f
+brWheel_my/leonardo hex/fw_v20X/brWheel_my.ino.leonardo_200azf.hex,f
+brWheel_my/leonardo hex/fw_v20X/brWheel_my.ino.leonardo_200f.hex,f
+brWheel_my/leonardo hex/fw_v20X/brWheel_my.ino.leonardo_v200.hex,f
+brWheel_my/leonardo hex/fw_v20X/brWheel_my.ino.leonardo_v200c.hex,f
+brWheel_my/leonardo hex/fw_v20X/brWheel_my.ino.leonardo_v200z.hex,f
+brWheel_my/leonardo hex/fw_v20X/brWheel_my.ino.leonardo_v200zf.hex,f
+brWheel_my/leonardo hex/fw_v21X,d
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210a.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210acf.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210azf.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210c.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210cf.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210f.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210ht.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210z.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v210zf.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v211ah.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v211chf.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v211s.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v212ah.hex,f
+brWheel_my/leonardo hex/fw_v21X/brWheel_my.ino.leonardo_v213ah.hex,f
+brWheel_my/leonardo hex/fw_v22X,d
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220a.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220acf.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220acht.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220azf.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220azht.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220c.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220cf.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220ct.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220f.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220ht.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220z.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v220zf.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v221ah.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v221chf.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v221s.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v222ah.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v222h.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v222zh.hex,f
+brWheel_my/leonardo hex/fw_v22X/brWheel_my.ino.leonardo_v223ah.hex,f
+brWheel_my/leonardo hex/fw_v23X,d
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230acfx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230achtx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230ax.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230azfx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230azhtx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230cfx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230ctx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230cx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230fx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230htx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230ix.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230sx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230x.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230zfx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v230zx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v231ahx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v231chfx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v231sx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v232ahx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v232hx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v232zhx.hex,f
+brWheel_my/leonardo hex/fw_v23X/brWheel_my.ino.leonardo_v233ahx.hex,f
+brWheel_my/leonardo hex/fw_v24X,d
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240acfx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240achtx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240ax.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240azfx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240azhtx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240cfx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240chtx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240cx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240fx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240htx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240ix.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240sx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240wx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240x.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240zfx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v240zx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v241ahx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v241chfx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v241shx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v241whx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v242ahx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v242awhx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v242chx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v242hx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v242zhx.hex,f
+brWheel_my/leonardo hex/fw_v24X/brWheel_my.ino.leonardo_v243ahx.hex,f
+brWheel_my/leonardo hex/fw_v250,d
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250abx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250acdwhx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250achexn.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250achx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250achxn.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250acx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250ahxnl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250ax.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250azhxn.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bcdwux.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bcdwx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bcdwxg.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bdwux.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bdwuxg.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bdxg.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250bxg.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250cdwhx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250chfxn.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250chfxnr.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250chtx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250cx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250dkx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250dwfx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250dwxn.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250dx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250fx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250fxl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250hfxnl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250htx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250hxl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250hxng.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250hxnl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250hxnr.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250ix.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250kx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250sx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250x.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250xg.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250xl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250xnr.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250zfx.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250zhfxnl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250zhxn.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250zhxnl.hex,f
+brWheel_my/leonardo hex/fw_v250/brWheel_my.ino.leonardo_v250zx.hex,f
+brWheel_my/leonardo hex/ver_info_leonardo_micro.txt,f
+brWheel_my/promicro hex,d
+brWheel_my/promicro hex/fw_v14X,d
+brWheel_my/promicro hex/fw_v14X/brWheel_my.ino.micro_v140.hex,f
+brWheel_my/promicro hex/fw_v14X/brWheel_my.ino.micro_v141.hex,f
+brWheel_my/promicro hex/fw_v14X/brWheel_my.ino.micro_v141a.hex,f
+brWheel_my/promicro hex/fw_v14X/brWheel_my.ino.micro_v141b.hex,f
+brWheel_my/promicro hex/fw_v14X/brWheel_my.ino.micro_v142.hex,f
+brWheel_my/promicro hex/fw_v17X,d
+brWheel_my/promicro hex/fw_v17X/brWheel_my.ino.micro_v171ahm.hex,f
+brWheel_my/promicro hex/fw_v18X,d
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v180asm.hex,f
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v180azhtm.hex,f
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v180azm.hex,f
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v180aztm.hex,f
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v180m.hex,f
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v180zm.hex,f
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v181azhm.hex,f
+brWheel_my/promicro hex/fw_v18X/brWheel_my.ino.micro_v183ahm.hex,f
+brWheel_my/promicro hex/fw_v19X,d
+brWheel_my/promicro hex/fw_v19X/brWheel_my.ino.micro_v190asm.hex,f
+brWheel_my/promicro hex/fw_v19X/brWheel_my.ino.micro_v190azhtm.hex,f
+brWheel_my/promicro hex/fw_v19X/brWheel_my.ino.micro_v190m.hex,f
+brWheel_my/promicro hex/fw_v19X/brWheel_my.ino.micro_v191azhm.hex,f
+brWheel_my/promicro hex/fw_v19X/brWheel_my.ino.micro_v192azhm.hex,f
+brWheel_my/promicro hex/fw_v19X/brWheel_my.ino.micro_v193ahm.hex,f
+brWheel_my/promicro hex/fw_v20X,d
+brWheel_my/promicro hex/fw_v20X/brWheel_my.ino.micro_v200am.hex,f
+brWheel_my/promicro hex/fw_v20X/brWheel_my.ino.micro_v200azm.hex,f
+brWheel_my/promicro hex/fw_v20X/brWheel_my.ino.micro_v200cm.hex,f
+brWheel_my/promicro hex/fw_v20X/brWheel_my.ino.micro_v200m.hex,f
+brWheel_my/promicro hex/fw_v20X/brWheel_my.ino.micro_v200zm.hex,f
+brWheel_my/promicro hex/fw_v21X,d
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210acfm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210am.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210azm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210cfm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210cm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210htm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210m.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v210zm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v211ahm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v211chfm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v211sm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v212ahm.hex,f
+brWheel_my/promicro hex/fw_v21X/brWheel_my.ino.micro_v213ahm.hex,f
+brWheel_my/promicro hex/fw_v22X,d
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220acfm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220achtm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220am.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220azhtm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220azm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220cfm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220chem.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220chm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220cm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220htm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220m.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v220zm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v221ahm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v221chfm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v221sm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v222ahm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v222zm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v223ahm.hex,f
+brWheel_my/promicro hex/fw_v22X/brWheel_my.ino.micro_v223hm.hex,f
+brWheel_my/promicro hex/fw_v23X,d
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230acfxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230achtxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230axm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230azhtxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230azxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230cfxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230chexm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230chxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230cxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230htxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230ixm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230sxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v230xm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v231ahxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v231chfxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v231sxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v232ahxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v232chxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v232zxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v233ahxm.hex,f
+brWheel_my/promicro hex/fw_v23X/brWheel_my.ino.micro_v233axm.hex,f
+brWheel_my/promicro hex/fw_v24X,d
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240acfxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240achtxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240axm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240azhtxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240azxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240cfxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240chexm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240chxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240cxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240htxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240ixm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240sxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240wxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240xm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v240zxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v241ahxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v241chfxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v241shxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v242ahxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v242chxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v242zhxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v243ahxm.hex,f
+brWheel_my/promicro hex/fw_v24X/brWheel_my.ino.micro_v243wahxm.hex,f
+brWheel_my/promicro hex/fw_v250,d
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_V250htxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250abxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250acdwhxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250achexnm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250achxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250achxnm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250acxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250ahxnlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250axm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250azhxnm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bcdwuxgm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bcdwuxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bcdwxgm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bcdwxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bdwuxgm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bdwuxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bdxgm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bxgm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250bxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250cdwhxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250chfxnm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250chfxnrm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250chtxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250cxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250dkxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250dwfxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250dwxnm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250dxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250fxlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250fxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250hfxnlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250hxlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250hxngm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250hxnlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250hxnrm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250ixm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250kxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250m.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250sxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250xgm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250xlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250xm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250xnrm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250zfxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250zhfxnlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250zhtxm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250zhxnlm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250zhxnm.hex,f
+brWheel_my/promicro hex/fw_v250/brWheel_my.ino.micro_v250zxm.hex,f
+brWheel_my/promicro hex/ver_info_promicro.txt,f
+brWheel_my/pwm.ino,f
+brWheel_my/resources,d
+brWheel_my/resources/FEdit1.ffe,f
+brWheel_my/resources/FEdit2.ffe,f
+brWheel_my/resources/FEdit3.ffe,f
+brWheel_my/resources/HX711_module_pcb.jpg,f
+brWheel_my/resources/as5600_pcb.jpg,f
+brWheel_my/resources/bts7960.jpg,f
+brWheel_my/resources/button_matrix.bmp,f
+brWheel_my/resources/button_matrix_PCB.jpg,f
+brWheel_my/resources/pot_pic.jpg,f
+brWheel_my/resources/sine_01.ffe,f
+brWheel_my/resources/sine_square_01.ffe,f
+brWheel_my/resources/sn74als166n_shift_register.png,f
+brWheel_my/resources/sn74hc165_shift_register.png,f
+brWheel_my/resources/tca9548a.jpg,f
+brWheel_my/wirings,d
+brWheel_my/wirings/Firmware-v15x pinout.png,f
+brWheel_my/wirings/Firmware-v15x pinout.pptx,f
+brWheel_my/wirings/Firmware-v16x pinout.png,f
+brWheel_my/wirings/Firmware-v16x pinout.pptx,f
+brWheel_my/wirings/Firmware-v17x pinout.png,f
+brWheel_my/wirings/Firmware-v17x pinout.pptx,f
+brWheel_my/wirings/Firmware-v18x pinout.png,f
+brWheel_my/wirings/Firmware-v18x pinout.pptx,f
+brWheel_my/wirings/Firmware-v19x pinout.png,f
+brWheel_my/wirings/Firmware-v21x pinout.png,f
+brWheel_my/wirings/Firmware-v21x pinout.pptx,f
+brWheel_my/wirings/Firmware-v22x pinout.png,f
+brWheel_my/wirings/Firmware-v22x pinout.pptx,f
+brWheel_my/wirings/Firmware-v24X button mappings.xlsx,f
+brWheel_my/wirings/Firmware-v24x pinout.png,f
+brWheel_my/wirings/Firmware-v24x pinout.pptx,f
+brWheel_my/wirings/Firmware-v250 pinout.png,f
+brWheel_my/wirings/Firmware-v250 pinout.pptx,f
+brWheel_my/wirings/Firmware-vXX1 button box pinout.png,f
+brWheel_my/wirings/Firmware-vXX1 button box pinout.pptx,f
+brWheel_my/wirings/HX711_load_cell_wiring_diagram.png,f
+brWheel_my/wirings/HX711_load_cell_wiring_diagram.pptx,f
+brWheel_my/wirings/XY_shifter_wiring_diagram.png,f
+brWheel_my/wirings/XY_shifter_wiring_diagram.pptx,f
+brWheel_my/wirings/ads1015_wiring_diagram.png,f
+brWheel_my/wirings/ads1015_wiring_diagram.pptx,f
+brWheel_my/wirings/as5600_wiring_diagram.png,f
+brWheel_my/wirings/as5600_wiring_diagram.pptx,f
+brWheel_my/wirings/bts7960_wiring_diagram.png,f
+brWheel_my/wirings/bts7960_wiring_diagram.pptx,f
+brWheel_my/wirings/button_matrix.CKT,f
+brWheel_my/wirings/button_matrix_wiring_diagram.png,f
+brWheel_my/wirings/button_matrix_wiring_diagram.pptx,f
+brWheel_my/wirings/double_as5600_wiring_diagram.png,f
+brWheel_my/wirings/double_as5600_wiring_diagram.pptx,f
+brWheel_my/wirings/double_bts7960_wiring_diagram.png,f
+brWheel_my/wirings/double_bts7960_wiring_diagram.pptx,f
+brWheel_my/wirings/double_mcp4725_wiring_diagram.png,f
+brWheel_my/wirings/double_mcp4725_wiring_diagram.pptx,f
+brWheel_my/wirings/encoder_ffb_clip_led_wiring_diagram.png,f
+brWheel_my/wirings/encoder_ffb_clip_led_wiring_diagram.pptx,f
+brWheel_my/wirings/input_report_bytes_ver1.png,f
+brWheel_my/wirings/input_report_bytes_ver2.png,f
+brWheel_my/wirings/input_report_bytes_ver3.png,f
+brWheel_my/wirings/input_report_bytes_ver4.png,f
+brWheel_my/wirings/input_report_bytes_ver5.png,f
+brWheel_my/wirings/mcp4725_wiring_diagram.png,f
+brWheel_my/wirings/mcp4725_wiring_diagram.pptx,f
+brWheel_my/wirings/shift_register_wiring_diagram.png,f
+brWheel_my/wirings/shift_register_wiring_diagram.pptx,f
+tx_rw_ferrari_458_wheel_emu_16buttons,d
+tx_rw_ferrari_458_wheel_emu_16buttons/tx_rw_ferrari_458_wheel_emu_16buttons.ino,f

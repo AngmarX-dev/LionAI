@@ -1,0 +1,708 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/test.yml,f
+.gitignore,f
+.npmignore,f
+.prettierignore,f
+.solidarity,f
+LICENSE,f
+README.md,f
+_editorconfig,f
+android,d
+android/app,d
+android/app/BUCK,f
+android/app/build.gradle,f
+android/app/build_defs.bzl,f
+android/app/debug.keystore,f
+android/app/proguard-rules.pro,f
+android/app/src,d
+android/app/src/debug,d
+android/app/src/debug/AndroidManifest.xml,f
+android/app/src/debug/java,d
+android/app/src/debug/java/com,d
+android/app/src/debug/java/com/betterrail,d
+android/app/src/debug/java/com/betterrail/ReactNativeFlipper.java,f
+android/app/src/main,d
+android/app/src/main/AndroidManifest.xml,f
+android/app/src/main/assets,d
+android/app/src/main/assets/fonts,d
+android/app/src/main/assets/fonts/Heebo-Black.otf,f
+android/app/src/main/assets/fonts/Heebo-Bold.otf,f
+android/app/src/main/assets/fonts/Heebo-ExtraBold.otf,f
+android/app/src/main/assets/fonts/Heebo-Light.otf,f
+android/app/src/main/assets/fonts/Heebo-Medium.otf,f
+android/app/src/main/assets/fonts/Heebo-Regular.otf,f
+android/app/src/main/assets/fonts/Heebo-Thin.otf,f
+android/app/src/main/java,d
+android/app/src/main/java/com,d
+android/app/src/main/java/com/betterrail,d
+android/app/src/main/java/com/betterrail/.npmignore,f
+android/app/src/main/java/com/betterrail/MainActivity.java,f
+android/app/src/main/java/com/betterrail/MainApplication.java,f
+android/app/src/main/java/com/betterrail/generated,d
+android/app/src/main/java/com/betterrail/generated/BasePackageList.java,f
+android/app/src/main/res,d
+android/app/src/main/res/mipmap-hdpi,d
+android/app/src/main/res/mipmap-hdpi/ic_launcher.png,f
+android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png,f
+android/app/src/main/res/mipmap-mdpi,d
+android/app/src/main/res/mipmap-mdpi/ic_launcher.png,f
+android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png,f
+android/app/src/main/res/mipmap-xhdpi,d
+android/app/src/main/res/mipmap-xhdpi/ic_launcher.png,f
+android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,f
+android/app/src/main/res/mipmap-xxhdpi,d
+android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png,f
+android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,f
+android/app/src/main/res/mipmap-xxxhdpi,d
+android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,f
+android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,f
+android/app/src/main/res/values-night,d
+android/app/src/main/res/values-night/colors.xml,f
+android/app/src/main/res/values-night/styles.xml,f
+android/app/src/main/res/values,d
+android/app/src/main/res/values/colors.xml,f
+android/app/src/main/res/values/strings.xml,f
+android/app/src/main/res/values/styles.xml,f
+android/build.gradle,f
+android/gradle.properties,f
+android/gradle,d
+android/gradle/wrapper,d
+android/gradle/wrapper/gradle-wrapper.jar,f
+android/gradle/wrapper/gradle-wrapper.properties,f
+android/gradlew,f
+android/gradlew.bat,f
+android/settings.gradle,f
+app.json,f
+app,d
+app/app.tsx,f
+app/components,d
+app/components/button,d
+app/components/button/button.presets.ts,f
+app/components/button/button.props.ts,f
+app/components/button/button.story.tsx,f
+app/components/button/button.tsx,f
+app/components/change-direction-button,d
+app/components/change-direction-button/change-direction-button.story.tsx,f
+app/components/change-direction-button/change-direction-button.tsx,f
+app/components/close-button,d
+app/components/close-button/close-button.tsx,f
+app/components/date-picker-modal,d
+app/components/date-picker-modal/date-picker-modal.android.tsx,f
+app/components/date-picker-modal/date-picker-modal.ios.tsx,f
+app/components/date-picker-modal/index.tsx,f
+app/components/dummy-input,d
+app/components/dummy-input/dummy-input.story.tsx,f
+app/components/dummy-input/dummy-input.tsx,f
+app/components/favorite-routes,d
+app/components/favorite-routes/favorite-route-box.tsx,f
+app/components/favorite-routes/favorite-routes.tsx,f
+app/components/icon,d
+app/components/icon/icon.props.ts,f
+app/components/icon/icon.story.tsx,f
+app/components/icon/icon.tsx,f
+app/components/icon/icons,d
+app/components/icon/icons/arrow-left.png,f
+app/components/icon/icons/arrow-left@2x.png,f
+app/components/icon/icons/bullet.png,f
+app/components/icon/icons/bullet@2x.png,f
+app/components/icon/icons/index.ts,f
+app/components/index.ts,f
+app/components/list-item,d
+app/components/list-item/list-item.tsx,f
+app/components/route-card,d
+app/components/route-card/delay-badge.tsx,f
+app/components/route-card/route-card.story.tsx,f
+app/components/route-card/route-card.tsx,f
+app/components/route-details-header,d
+app/components/route-details-header/route-details-header.story.tsx,f
+app/components/route-details-header/route-details-header.tsx,f
+app/components/route-details,d
+app/components/route-details/route-details.tsx,f
+app/components/screen,d
+app/components/screen/screen.presets.ts,f
+app/components/screen/screen.props.ts,f
+app/components/screen/screen.tsx,f
+app/components/star-icon,d
+app/components/star-icon/star-icon.story.tsx,f
+app/components/star-icon/star-icon.tsx,f
+app/components/station-card,d
+app/components/station-card/station-card.story.tsx,f
+app/components/station-card/station-card.tsx,f
+app/components/text-input,d
+app/components/text-input/text-input.story.tsx,f
+app/components/text-input/text-input.tsx,f
+app/components/text,d
+app/components/text/text.presets.ts,f
+app/components/text/text.props.ts,f
+app/components/text/text.story.tsx,f
+app/components/text/text.tsx,f
+app/components/ticket-fares-bottom-sheet,d
+app/components/ticket-fares-bottom-sheet/index.ts,f
+app/components/ticket-fares-bottom-sheet/profile-code-bottom-sheet.tsx,f
+app/components/ticket-fares-bottom-sheet/ticket-fares-bottom-sheet.tsx,f
+app/config,d
+app/config/env.js,f
+app/data,d
+app/data/stations.ts,f
+app/i18n,d
+app/i18n/ar.json,f
+app/i18n/en.json,f
+app/i18n/formatted-date.ts,f
+app/i18n/he.json,f
+app/i18n/i18n.ts,f
+app/i18n/index.ts,f
+app/i18n/translate.ts,f
+app/models,d
+app/models/environment.ts,f
+app/models/extensions,d
+app/models/extensions/with-environment.ts,f
+app/models/extensions/with-root-store.ts,f
+app/models/extensions/with-status.test.ts,f
+app/models/extensions/with-status.ts,f
+app/models/favorites,d
+app/models/favorites/favorites.ts,f
+app/models/index.ts,f
+app/models/recent-searches,d
+app/models/recent-searches/recent-searches.test.ts,f
+app/models/recent-searches/recent-searches.ts,f
+app/models/root-store,d
+app/models/root-store/root-store-context.ts,f
+app/models/root-store/root-store.ts,f
+app/models/root-store/setup-root-store.ts,f
+app/models/route-plan,d
+app/models/route-plan/__snapshots__,d
+app/models/route-plan/__snapshots__/route-plan.test.ts.snap,f
+app/models/route-plan/route-plan.test.ts,f
+app/models/route-plan/route-plan.ts,f
+app/models/settings,d
+app/models/settings/settings.test.ts,f
+app/models/settings/settings.ts,f
+app/models/train-routes,d
+app/models/train-routes/train-routes.ts,f
+app/navigators,d
+app/navigators/index.ts,f
+app/navigators/main-navigator.tsx,f
+app/navigators/navigation-utilities.tsx,f
+app/navigators/new-features,d
+app/navigators/new-features/new-features-navigator.tsx,f
+app/navigators/root-navigator.tsx,f
+app/navigators/settings,d
+app/navigators/settings/settings-navigator.tsx,f
+app/screens,d
+app/screens/favorites,d
+app/screens/favorites/favorites-screen.tsx,f
+app/screens/index.ts,f
+app/screens/new-features,d
+app/screens/new-features/index.ts,f
+app/screens/new-features/new-features-background.tsx,f
+app/screens/new-features/widget-announce-screen.tsx,f
+app/screens/new-features/widget-setup-1.tsx,f
+app/screens/new-features/widget-setup-2.tsx,f
+app/screens/new-features/widget-setup-3.tsx,f
+app/screens/new-features/widget-setup-4.tsx,f
+app/screens/planner,d
+app/screens/planner/planner-screen.tsx,f
+app/screens/route-details,d
+app/screens/route-details/components,d
+app/screens/route-details/components/index.ts,f
+app/screens/route-details/components/route-exchange-details.tsx,f
+app/screens/route-details/components/route-station-card.tsx,f
+app/screens/route-details/components/route-stop-card.tsx,f
+app/screens/route-details/route-details-screen.tsx,f
+app/screens/route-list,d
+app/screens/route-list/components,d
+app/screens/route-list/components/route-list-modal.tsx,f
+app/screens/route-list/route-list-screen.tsx,f
+app/screens/select-station,d
+app/screens/select-station/recent-searches-box,d
+app/screens/select-station/recent-searches-box/recent-searches-box.tsx,f
+app/screens/select-station/recent-searches-box/station-search-entry.tsx,f
+app/screens/select-station/search-input.tsx,f
+app/screens/select-station/select-station-screen.tsx,f
+app/screens/settings,d
+app/screens/settings/components,d
+app/screens/settings/components/settings-box.tsx,f
+app/screens/settings/index.ts,f
+app/screens/settings/settings-about-screen.tsx,f
+app/screens/settings/settings-language-screen.tsx,f
+app/screens/settings/settings-screen.tsx,f
+app/screens/settings/settings-styles.tsx,f
+app/services,d
+app/services/api,d
+app/services/api/api-config.ts,f
+app/services/api/api-problem.test.ts,f
+app/services/api/api-problem.ts,f
+app/services/api/api.ts,f
+app/services/api/api.types.ts,f
+app/services/api/character-api.ts,f
+app/services/api/fares-api.ts,f
+app/services/api/index.ts,f
+app/services/api/query-hooks.ts,f
+app/services/api/route-api.ts,f
+app/services/reactotron,d
+app/services/reactotron/index.ts,f
+app/services/reactotron/reactotron-config.ts,f
+app/services/reactotron/reactotron.ts,f
+app/theme,d
+app/theme/color.ts,f
+app/theme/fonts,d
+app/theme/fonts/index.ts,f
+app/theme/index.ts,f
+app/theme/palette.ts,f
+app/theme/spacing.ts,f
+app/theme/timing.ts,f
+app/theme/typography.ts,f
+app/utils,d
+app/utils/helpers,d
+app/utils/helpers/date-helpers.test.ts,f
+app/utils/helpers/date-helpers.ts,f
+app/utils/helpers/open-link.ts,f
+app/utils/helpers/supported-versions.ts,f
+app/utils/helpers/url.tsx,f
+app/utils/ignore-warnings.ts,f
+app/utils/ios-helpers.tsx,f
+app/utils/storage,d
+app/utils/storage/async-storage.ts,f
+app/utils/storage/index.ts,f
+app/utils/storage/storage.test.ts,f
+app/utils/storage/storage.ts,f
+assets,d
+assets/add-widget-english.png,f
+assets/add-widget-hebrew.png,f
+assets/app-icon.png,f
+assets/arrow-left.png,f
+assets/checkmark.png,f
+assets/chevron.png,f
+assets/clock.png,f
+assets/close.png,f
+assets/dismiss.png,f
+assets/external-link.png,f
+assets/fonts,d
+assets/fonts/Heebo-Black.otf,f
+assets/fonts/Heebo-Bold.otf,f
+assets/fonts/Heebo-ExtraBold.otf,f
+assets/fonts/Heebo-Light.otf,f
+assets/fonts/Heebo-Medium.otf,f
+assets/fonts/Heebo-Regular.otf,f
+assets/fonts/Heebo-Thin.otf,f
+assets/fonts/custom-fonts.md,f
+assets/guymoji.png,f
+assets/icon.png,f
+assets/important.png,f
+assets/railway-station.png,f
+assets/search.png,f
+assets/settings.android.png,f
+assets/settings.ios.png,f
+assets/settings.png,f
+assets/shekel.android.png,f
+assets/shekel.ios.png,f
+assets/shekel.png,f
+assets/sparkles@2x.png,f
+assets/splash.png,f
+assets/star-fill.android.png,f
+assets/star-fill.ios.png,f
+assets/star-fill.png,f
+assets/star.android.png,f
+assets/star.ios.png,f
+assets/star.png,f
+assets/station-images,d
+assets/station-images/ahihud.jpeg,f
+assets/station-images/ako.jpeg,f
+assets/station-images/ashdod.jpg,f
+assets/station-images/atlit.jpeg,f
+assets/station-images/bat-galim.jpg,f
+assets/station-images/bat-yam-yoseftal.jpg,f
+assets/station-images/beer-sheva-center.jpg,f
+assets/station-images/beer-sheva-university.jpg,f
+assets/station-images/beer-yaakov.jpg,f
+assets/station-images/beit-shemesh.jpg,f
+assets/station-images/ben-gurion.jpg,f
+assets/station-images/bet-yehoshua.jpeg,f
+assets/station-images/bnei-brak.jpg,f
+assets/station-images/caesarea.jpg,f
+assets/station-images/herzeliya.jpeg,f
+assets/station-images/hod-hasharon-sokolov.jpg,f
+assets/station-images/hof-hakarmel.jpg,f
+assets/station-images/holon-wolfson.jpg,f
+assets/station-images/hotzot-hamifratz.jpeg,f
+assets/station-images/jerusalem-itzhak-navon.jpg,f
+assets/station-images/karmiel.jpg,f
+assets/station-images/kfar-saba.jpg,f
+assets/station-images/kiryat-malachi.jpg,f
+assets/station-images/kiryat-motzkin.jpeg,f
+assets/station-images/lod-gane-aviv.jpg,f
+assets/station-images/lod.jpg,f
+assets/station-images/malha.jpg,f
+assets/station-images/mazkeret-batya.jpg,f
+assets/station-images/migdal-haeemek.jpg,f
+assets/station-images/modiin-center.jpg,f
+assets/station-images/netanya-sapir.jpeg,f
+assets/station-images/netanya.jpg,f
+assets/station-images/netivot.jpg,f
+assets/station-images/ofakim.jpg,f
+assets/station-images/raanana-south.jpeg,f
+assets/station-images/raanana-west.jpeg,f
+assets/station-images/rishon-moshe-dayan.jpg,f
+assets/station-images/rosh-haayin.jpg,f
+assets/station-images/sderot.jpg,f
+assets/station-images/tlv-center.jpg,f
+assets/station-images/tlv-hagana.jpg,f
+assets/station-images/tlv-hashalom.jpg,f
+assets/station-images/tlv-university.jpg,f
+assets/station-images/yavne-west.jpg,f
+assets/station-ticket.png,f
+assets/tickets.png,f
+assets/up-down-arrow.png,f
+assets/updates.android.png,f
+assets/updates.ios.png,f
+assets/updates.png,f
+assets/widget-config-english.png,f
+assets/widget-config-hebrew.png,f
+assets/widget-english-2.png,f
+assets/widget-english.png,f
+assets/widget-hebrew-2.png,f
+assets/widget-hebrew.png,f
+assets/widget-stack-hebrew.gif,f
+babel.config.js,f
+bin,d
+bin/postInstall,f
+bin/setup,f
+e2e,d
+e2e/README.md,f
+e2e/config.json,f
+e2e/firstTest.spec.js,f
+e2e/init.js,f
+e2e/reload.js,f
+ignite,d
+ignite/templates,d
+ignite/templates/component,d
+ignite/templates/component/NAME.story.tsx.ejs,f
+ignite/templates/component/NAME.tsx.ejs,f
+ignite/templates/model,d
+ignite/templates/model/NAME.test.ts.ejs,f
+ignite/templates/model/NAME.ts.ejs,f
+ignite/templates/navigator,d
+ignite/templates/navigator/NAME-navigator.tsx.ejs,f
+ignite/templates/screen,d
+ignite/templates/screen/NAME-screen.tsx.ejs,f
+index.js,f
+ios,d
+ios/BetterRail-Bridging-Header.h,f
+ios/BetterRail.xcodeproj,d
+ios/BetterRail.xcodeproj/project.pbxproj,f
+ios/BetterRail.xcodeproj/project.xcworkspace,d
+ios/BetterRail.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+ios/BetterRail.xcodeproj/project.xcworkspace/xcshareddata,d
+ios/BetterRail.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+ios/BetterRail.xcodeproj/xcshareddata,d
+ios/BetterRail.xcodeproj/xcshareddata/xcschemes,d
+ios/BetterRail.xcodeproj/xcshareddata/xcschemes/BetterRail.xcscheme,f
+ios/BetterRail.xcodeproj/xcshareddata/xcschemes/BetterRailWidgetExtension.xcscheme,f
+ios/BetterRail.xcodeproj/xcshareddata/xcschemes/StationIntent.xcscheme,f
+ios/BetterRail.xcodeproj/xcshareddata/xcschemes/WatchBetterRail (Complication).xcscheme,f
+ios/BetterRail.xcodeproj/xcshareddata/xcschemes/WatchBetterRail.xcscheme,f
+ios/BetterRail.xcworkspace,d
+ios/BetterRail.xcworkspace/contents.xcworkspacedata,f
+ios/BetterRail.xcworkspace/xcshareddata,d
+ios/BetterRail.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+ios/BetterRail,d
+ios/BetterRail/AppDelegate.h,f
+ios/BetterRail/AppDelegate.m,f
+ios/BetterRail/BetterRailDebug.entitlements,f
+ios/BetterRail/BetterRailRelease.entitlements,f
+ios/BetterRail/Images.xcassets,d
+ios/BetterRail/Images.xcassets/AppIcon.appiconset,d
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Contents.json,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-1024.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-20.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-20@2x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-20@3x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-29.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-29@2x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-29@3x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-40.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-40@2x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-40@3x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-60@2x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-60@3x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-76.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-76@2x.png,f
+ios/BetterRail/Images.xcassets/AppIcon.appiconset/Icon-83.5@2x.png,f
+ios/BetterRail/Images.xcassets/Contents.json,f
+ios/BetterRail/Info.plist,f
+ios/BetterRail/LaunchScreen.storyboard,f
+ios/BetterRail/RNBetterRail.swift,f
+ios/BetterRail/main.m,f
+ios/BetterRailTests,d
+ios/BetterRailTests/BetterRailTests.m,f
+ios/BetterRailTests/Info.plist,f
+ios/BetterRailWidget,d
+ios/BetterRailWidget/Assets.xcassets,d
+ios/BetterRailWidget/Assets.xcassets/AccentColor.colorset,d
+ios/BetterRailWidget/Assets.xcassets/AccentColor.colorset/Contents.json,f
+ios/BetterRailWidget/Assets.xcassets/AppIcon.appiconset,d
+ios/BetterRailWidget/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+ios/BetterRailWidget/Assets.xcassets/Contents.json,f
+ios/BetterRailWidget/Assets.xcassets/WidgetBackground.colorset,d
+ios/BetterRailWidget/Assets.xcassets/WidgetBackground.colorset/Contents.json,f
+ios/BetterRailWidget/Assets.xcassets/pinky.colorset,d
+ios/BetterRailWidget/Assets.xcassets/pinky.colorset/Contents.json,f
+ios/BetterRailWidget/Assets.xcassets/purply.colorset,d
+ios/BetterRailWidget/Assets.xcassets/purply.colorset/Contents.json,f
+ios/BetterRailWidget/Base.lproj,d
+ios/BetterRailWidget/Base.lproj/Route.intentdefinition,f
+ios/BetterRailWidget/BetterRailWidget.swift,f
+ios/BetterRailWidget/EntriesGenerator.swift,f
+ios/BetterRailWidget/Extensions.swift,f
+ios/BetterRailWidget/Info.plist,f
+ios/BetterRailWidget/Models,d
+ios/BetterRailWidget/Models/TrainDetail.swift,f
+ios/BetterRailWidget/SnapshotData.swift,f
+ios/BetterRailWidget/Views,d
+ios/BetterRailWidget/Views/WidgetBackground.swift,f
+ios/BetterRailWidget/Views/WidgetEntryView.swift,f
+ios/BetterRailWidget/Views/WidgetLargeSchedualeView.swift,f
+ios/BetterRailWidget/Views/WidgetRouteView.swift,f
+ios/BetterRailWidget/ar.lproj,d
+ios/BetterRailWidget/ar.lproj/Route.strings,f
+ios/BetterRailWidget/he.lproj,d
+ios/BetterRailWidget/he.lproj/Route.strings,f
+ios/BetterRailWidgetExtension.entitlements,f
+ios/Podfile,f
+ios/Podfile.lock,f
+ios/RNBetterRail.m,f
+ios/StationIntent,d
+ios/StationIntent/Info.plist,f
+ios/StationIntent/IntentHandler.swift,f
+ios/StationIntent/StationIntentDebug.entitlements,f
+ios/StationIntent/StationIntentRelease.entitlements,f
+ios/Swifty.swift,f
+ios/Utilities.swift,f
+ios/WatchBetterRail Extension,d
+ios/WatchBetterRail Extension/Assets.xcassets,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Circular.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Extra Large.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Extra Large.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Modular.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ahihud.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ahihud.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ahihud.imageset/ahihud.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ako.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ako.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ako.imageset/ako.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ashdod.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ashdod.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ashdod.imageset/ashdod.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/atlit.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/atlit.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/atlit.imageset/atlit.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bat-galim.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bat-galim.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bat-galim.imageset/bat-galim.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bat-yam-yoseftal.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bat-yam-yoseftal.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bat-yam-yoseftal.imageset/bat-yam-yoseftal.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-sheva-center.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-sheva-center.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-sheva-center.imageset/beer-sheva-center.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-sheva-university.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-sheva-university.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-sheva-university.imageset/beer-sheva-university.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-yaakov.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-yaakov.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beer-yaakov.imageset/beer-yaakov.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beit-shemesh.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beit-shemesh.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/beit-shemesh.imageset/beit-shemesh.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ben-gurion.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ben-gurion.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ben-gurion.imageset/ben-gurion.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bet-yehoshua.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bet-yehoshua.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bet-yehoshua.imageset/bet-yehoshua.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bnei-brak.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bnei-brak.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/bnei-brak.imageset/bnei-brak.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/caesarea.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/caesarea.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/caesarea.imageset/caesarea.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/herzeliya.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/herzeliya.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/herzeliya.imageset/herzeliya.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hod-hasharon-sokolov.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hod-hasharon-sokolov.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hod-hasharon-sokolov.imageset/hod-hasharon-sokolov.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hof-hakarmel.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hof-hakarmel.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hof-hakarmel.imageset/hof-hakarmel.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/holon-wolfson.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/holon-wolfson.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/holon-wolfson.imageset/holon-wolfson.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hotzot-hamifratz.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hotzot-hamifratz.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/hotzot-hamifratz.imageset/hotzot-hamifratz.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/jerusalem-itzhak-navon.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/jerusalem-itzhak-navon.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/jerusalem-itzhak-navon.imageset/jerusalem-itzhak-navon.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/karmiel.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/karmiel.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/karmiel.imageset/karmiel.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kfar-saba.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kfar-saba.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kfar-saba.imageset/kfar-saba.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kiryat-malachi.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kiryat-malachi.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kiryat-malachi.imageset/kiryat-malachi.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kiryat-motzkin.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kiryat-motzkin.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/kiryat-motzkin.imageset/kiryat-motzkin.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/lod-gane-aviv.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/lod-gane-aviv.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/lod-gane-aviv.imageset/lod-gane-aviv.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/lod.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/lod.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/lod.imageset/lod.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/malha.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/malha.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/malha.imageset/malha.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/mazkeret-batya.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/mazkeret-batya.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/mazkeret-batya.imageset/mazkeret-batya.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/migdal-haeemek.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/migdal-haeemek.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/migdal-haeemek.imageset/migdal-haeemek.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/modiin-center.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/modiin-center.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/modiin-center.imageset/modiin-center.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netanya-sapir.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netanya-sapir.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netanya-sapir.imageset/netanya-sapir.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netanya.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netanya.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netanya.imageset/netanya.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netivot.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netivot.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/netivot.imageset/netivot.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ofakim.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ofakim.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/ofakim.imageset/ofakim.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/raanana-south.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/raanana-south.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/raanana-south.imageset/raanana-south.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/raanana-west.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/raanana-west.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/raanana-west.imageset/raanana-west.jpeg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/rishon-moshe-dayan.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/rishon-moshe-dayan.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/rishon-moshe-dayan.imageset/rishon-moshe-dayan.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/rosh-haayin.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/rosh-haayin.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/rosh-haayin.imageset/rosh-haayin.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/sderot.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/sderot.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/sderot.imageset/sderot.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-center.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-center.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-center.imageset/tlv-center.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-hagana.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-hagana.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-hagana.imageset/tlv-hagana.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-hashalom.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-hashalom.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-hashalom.imageset/tlv-hashalom.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-university.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-university.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/tlv-university.imageset/tlv-university.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/yavne-west.imageset,d
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/yavne-west.imageset/Contents.json,f
+ios/WatchBetterRail Extension/Assets.xcassets/Stations/yavne-west.imageset/yavne-west.jpg,f
+ios/WatchBetterRail Extension/Assets.xcassets/midnightBlue.colorset,d
+ios/WatchBetterRail Extension/Assets.xcassets/midnightBlue.colorset/Contents.json,f
+ios/WatchBetterRail Extension/Info.plist,f
+ios/WatchBetterRail Extension/Models,d
+ios/WatchBetterRail Extension/Models/FavoritesModel.swift,f
+ios/WatchBetterRail Extension/Models/RouteModel.swift,f
+ios/WatchBetterRail Extension/Models/StationModel.swift,f
+ios/WatchBetterRail Extension/ViewModels,d
+ios/WatchBetterRail Extension/ViewModels/FavoritesViewModel.swift,f
+ios/WatchBetterRail Extension/ViewModels/RouteViewModel.swift,f
+ios/WatchBetterRail Extension/Views,d
+ios/WatchBetterRail Extension/Views/FavoriteItemView.swift,f
+ios/WatchBetterRail Extension/Views/FavoritesView.swift,f
+ios/WatchBetterRail Extension/Views/RoutesView.swift,f
+ios/WatchBetterRail Extension/Views/Shared,d
+ios/WatchBetterRail Extension/Views/Shared/StationImageBackground.swift,f
+ios/WatchBetterRail Extension/Views/TrainDetailsViews,d
+ios/WatchBetterRail Extension/Views/TrainDetailsViews/StationListItem.swift,f
+ios/WatchBetterRail Extension/Views/TrainDetailsViews/TrainDetailsView.swift,f
+ios/WatchBetterRail Extension/Views/TrainDetailsViews/TrainExchangeListItem.swift,f
+ios/WatchBetterRail Extension/Views/TrainDetailsViews/TrainStopListItem.swift,f
+ios/WatchBetterRail Extension/WatchBetterRail.swift,f
+ios/WatchBetterRail Extension/stationsData.json,f
+ios/WatchBetterRail,d
+ios/WatchBetterRail/Assets.xcassets,d
+ios/WatchBetterRail/Assets.xcassets/AccentColor.colorset,d
+ios/WatchBetterRail/Assets.xcassets/AccentColor.colorset/Contents.json,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset,d
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-1024@1x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-108@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-24@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-27-5@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-29@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-29@3x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-40@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-44@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-50@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-86@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/AppIcon.appiconset/Icon-1024-98@2x.png,f
+ios/WatchBetterRail/Assets.xcassets/Contents.json,f
+ios/WatchBetterRail/Info.plist,f
+ios/ar.lproj,d
+ios/ar.lproj/Localizable.strings,f
+ios/en.lproj,d
+ios/en.lproj/Localizable.strings,f
+ios/he.lproj,d
+ios/he.lproj/Localizable.strings,f
+package.expo.json,f
+package.json,f
+react-native.config.js,f
+storybook,d
+storybook/index.ts,f
+storybook/storybook-registry.ts,f
+storybook/storybook.tsx,f
+storybook/toggle-storybook.tsx,f
+storybook/views,d
+storybook/views/index.ts,f
+storybook/views/story-screen.tsx,f
+storybook/views/story.tsx,f
+storybook/views/use-case.tsx,f
+test,d
+test/i18n.test.ts,f
+test/mock-async-storage.ts,f
+test/mock-i18n.ts,f
+test/mock-reactotron.ts,f
+test/setup.ts,f
+tsconfig.json,f
+yarn.lock,f

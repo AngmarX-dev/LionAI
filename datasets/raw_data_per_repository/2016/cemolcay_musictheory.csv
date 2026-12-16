@@ -1,0 +1,196 @@
+.gitignore,f
+AudioKitHelper,d
+AudioKitHelper/AudioKitHelper.h,f
+AudioKitHelper/AudioKitHelper.swift,f
+AudioKitHelper/Info.plist,f
+LICENSE,f
+MusicTheory.xcodeproj,d
+MusicTheory.xcodeproj/project.pbxproj,f
+MusicTheory.xcodeproj/project.xcworkspace,d
+MusicTheory.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+MusicTheory.xcodeproj/xcuserdata,d
+MusicTheory.xcodeproj/xcuserdata/Cem.xcuserdatad,d
+MusicTheory.xcodeproj/xcuserdata/Cem.xcuserdatad/xcschemes,d
+MusicTheory.xcodeproj/xcuserdata/Cem.xcuserdatad/xcschemes/MusicTheory.xcscheme,f
+MusicTheory.xcodeproj/xcuserdata/Cem.xcuserdatad/xcschemes/xcschememanagement.plist,f
+MusicTheory.xcworkspace,d
+MusicTheory.xcworkspace/contents.xcworkspacedata,f
+MusicTheory,d
+MusicTheory/Info.plist,f
+MusicTheory/MusicTheory.h,f
+MusicTheory/MusicTheory.swift,f
+MusicTheoryPlayground.playground,d
+MusicTheoryPlayground.playground/Pages,d
+MusicTheoryPlayground.playground/Pages/Chord.xcplaygroundpage,d
+MusicTheoryPlayground.playground/Pages/Chord.xcplaygroundpage/Contents.swift,f
+MusicTheoryPlayground.playground/Pages/Scale.xcplaygroundpage,d
+MusicTheoryPlayground.playground/Pages/Scale.xcplaygroundpage/Contents.swift,f
+MusicTheoryPlayground.playground/contents.xcplayground,f
+MusicTheoryTests,d
+MusicTheoryTests/Info.plist,f
+MusicTheoryTests/MusicTheoryTests.swift,f
+Podfile,f
+Podfile.lock,f
+Pods,d
+Pods/AudioKit,d
+Pods/AudioKit/LICENSE,f
+Pods/AudioKit/iOS,d
+Pods/AudioKit/iOS/AudioKit.framework,d
+Pods/AudioKit/iOS/AudioKit.framework/AudioKit,f
+Pods/AudioKit/iOS/AudioKit.framework/BCSymbolMaps,d
+Pods/AudioKit/iOS/AudioKit.framework/BCSymbolMaps/7BDA7E71-4823-3D6F-B9DF-40794E959010.bcsymbolmap,f
+Pods/AudioKit/iOS/AudioKit.framework/BCSymbolMaps/BE6F1FED-F25D-33F8-8866-DDE18E586CB4.bcsymbolmap,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers,d
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKAmplitudeEnvelopeAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKAmplitudeTrackerAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKAudioUnitType.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKAutoWahAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKBalancerAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKBandPassButterworthFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKBandRejectButterworthFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKBitCrusherAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKBoosterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKChowningReverbAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKClarinetAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKClipperAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKCombFilterReverbAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKConvolutionAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKCostelloReverbAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKDCBlockAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKDripAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKEqualizerFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKFMOscillatorAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKFMOscillatorBankAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKFlatFrequencyResponseReverbAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKFluteAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKFormantFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKFrequencyTrackerAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKHighPassButterworthFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKHighShelfParametricEqualizerFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKKorgLowPassFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKLowPassButterworthFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKLowShelfParametricEqualizerFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKMandolinAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKMetalBarAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKModalResonanceFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKMoogLadderAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKMorphingOscillatorAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKMorphingOscillatorBankAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKOfflineRenderer.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKOperationEffectAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKOperationGeneratorAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKOscillatorAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKOscillatorBankAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPWMOscillatorAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPWMOscillatorBankAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPannerAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPeakingParametricEqualizerFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPhaseDistortionOscillatorAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPhaseDistortionOscillatorBankAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPhaseLockedVocoderAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPinkNoiseAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPitchShifterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKPluckedStringAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKResonantFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKRolandTB303FilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKStringResonatorAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKTanhDistortionAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKTesterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKThreePoleLowpassFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKToneComplementFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKToneFilterAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKTremoloAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKVariableDelayAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AKWhiteNoiseAudioUnit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AudioKit-Swift.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/AudioKit.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudio.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioDevice.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioDisplayLink.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioFFT.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioFile.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioFloatConverter.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioFloatData.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioPlayer.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioPlot.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioPlotGL.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZAudioUtilities.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZMicrophone.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZOutput.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZPlot.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/EZRecorder.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Headers/TPCircularBuffer.h,f
+Pods/AudioKit/iOS/AudioKit.framework/Info.plist,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules,d
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule,d
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/arm.swiftdoc,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/arm.swiftmodule,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/arm64.swiftdoc,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/arm64.swiftmodule,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/i386.swiftdoc,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/i386.swiftmodule,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/x86_64.swiftdoc,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/AudioKit.swiftmodule/x86_64.swiftmodule,f
+Pods/AudioKit/iOS/AudioKit.framework/Modules/module.modulemap,f
+Pods/AudioKit/iOS/AudioKit.framework/_CodeSignature,d
+Pods/AudioKit/iOS/AudioKit.framework/_CodeSignature/CodeResources,f
+Pods/AudioKit/iOS/AudioKit.framework/fix-framework.sh,f
+Pods/AudioKit/iOS/AudioKit.framework/mand1.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand10.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand11.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand12.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand2.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand3.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand4.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand5.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand6.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand7.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand8.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mand9.raw,f
+Pods/AudioKit/iOS/AudioKit.framework/mandpluk.raw,f
+Pods/Manifest.lock,f
+Pods/Pods.xcodeproj,d
+Pods/Pods.xcodeproj/project.pbxproj,f
+Pods/Target Support Files,d
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper,d
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Info.plist,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper-acknowledgements.markdown,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper-acknowledgements.plist,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper-dummy.m,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper-resources.sh,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper-umbrella.h,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper.debug.xcconfig,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper.modulemap,f
+Pods/Target Support Files/Pods-MusicTheory-AudioKitHelper/Pods-MusicTheory-AudioKitHelper.release.xcconfig,f
+Pods/Target Support Files/Pods-MusicTheory,d
+Pods/Target Support Files/Pods-MusicTheory/Info.plist,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory-acknowledgements.markdown,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory-acknowledgements.plist,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory-dummy.m,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory-resources.sh,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory-umbrella.h,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory.debug.xcconfig,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory.modulemap,f
+Pods/Target Support Files/Pods-MusicTheory/Pods-MusicTheory.release.xcconfig,f
+Pods/Target Support Files/Pods-MusicTheoryTests,d
+Pods/Target Support Files/Pods-MusicTheoryTests/Info.plist,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests-acknowledgements.markdown,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests-acknowledgements.plist,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests-dummy.m,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests-frameworks.sh,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests-resources.sh,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests-umbrella.h,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests.debug.xcconfig,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests.modulemap,f
+Pods/Target Support Files/Pods-MusicTheoryTests/Pods-MusicTheoryTests.release.xcconfig,f
+README.md,f
+Vendor,d
+Vendor/Swift-AI,d
+Vendor/Swift-AI/FFNN+Storage.swift,f
+Vendor/Swift-AI/FFNN.swift,f
+Vendor/Swift-AI/Matrix.swift,f
+Vendor/Swift-AI/Operations.swift,f
+Vendor/Swift-AI/README.md,f
+Vendor/Swift-AI/Random.swift,f
+Vendor/Swift-AI/Storage.swift,f
+Vendor/Swift-AI/Vector.swift,f

@@ -1,0 +1,148 @@
+.gitignore,f
+Hardware,d
+Hardware/3d Files,d
+Hardware/3d Files/README.md,f
+Hardware/3d Files/button_lens_bracket-v2.3mf,f
+Hardware/3d Files/button_lens_bracket-v2.stl,f
+Hardware/3d Files/button_lens_bracket.stl,f
+Hardware/3d Files/cura_keypad_bezel-v2.3mf,f
+Hardware/3d Files/cura_keypad_body-v2.3mf,f
+Hardware/3d Files/display_faceplate.3mf,f
+Hardware/3d Files/display_faceplate.stl,f
+Hardware/3d Files/enclosure_left.stl,f
+Hardware/3d Files/enclosure_one_piece-v2.3mf,f
+Hardware/3d Files/enclosure_one_piece-v2.stl,f
+Hardware/3d Files/enclosure_one_piece.stl,f
+Hardware/3d Files/enclosure_right.stl,f
+Hardware/3d Files/enter_button_spacer.stl,f
+Hardware/3d Files/keypad_bezel-v2.3mf,f
+Hardware/3d Files/keypad_bezel-v2.stl,f
+Hardware/3d Files/keypad_bezel.3mf,f
+Hardware/3d Files/keypad_bezel.stl,f
+Hardware/3d Files/keypad_body-v2.3mf,f
+Hardware/3d Files/keypad_body-v2.stl,f
+Hardware/3d Files/keypad_body.3mf,f
+Hardware/3d Files/keypad_body.stl,f
+Hardware/3d Files/last_time_bottom.3mf,f
+Hardware/3d Files/last_time_bottom.stl,f
+Hardware/3d Files/present_dest_enclosure.3mf,f
+Hardware/3d Files/present_dest_enclosure.stl,f
+Hardware/README.md,f
+Hardware/TCD_STICKERS.pdf,f
+Hardware/TCD_STICKERS_v2.pdf,f
+Hardware/time_circuit_controller_1.1.brd,f
+Hardware/time_circuit_controller_1.1.sch,f
+Hardware/time_circuit_controller_1.1_gerbers.zip,f
+Hardware/time_circuit_controller_1.2.brd,f
+Hardware/time_circuit_controller_1.2.pdf,f
+Hardware/time_circuit_controller_1.2.sch,f
+Hardware/time_circuit_controller_1.2_gerbers.zip,f
+Hardware/time_circuits1.3.brd,f
+Hardware/time_circuits1.3.pdf,f
+Hardware/time_circuits1.3.sch,f
+Hardware/time_circuits1.3_gerbers.zip,f
+Images,d
+Images/enclosure_sanding.jpg,f
+Images/enclosure_sanding2.jpg,f
+Images/keypad_back.jpg,f
+Images/keypad_enter_button.jpg,f
+Images/keypad_lenses.jpg,f
+Images/keypad_print.jpg,f
+Images/resize,d
+Images/resize/enclosure_sanding.jpg,f
+Images/resize/enclosure_sanding2.jpg,f
+Images/resize/keypad_back.jpg,f
+Images/resize/keypad_enter_button.jpg,f
+Images/resize/keypad_lenses.jpg,f
+Images/resize/keypad_print.jpg,f
+Images/resize/tcd_back.jpg,f
+Images/resize/tcd_back2.jpg,f
+Images/resize/tcd_bare.jpg,f
+Images/resize/tcd_bare_back.jpg,f
+Images/resize/tcd_controller1.jpg,f
+Images/resize/tcd_controller2.jpg,f
+Images/resize/tcd_controller_back.jpg,f
+Images/resize/tcd_faceplates.jpg,f
+Images/resize/tcd_front.jpg,f
+Images/resize/tcd_front2.jpg,f
+Images/resize/tcd_front3.jpg,f
+Images/resize/tcd_front4.jpg,f
+Images/resize/tcd_keypad.jpg,f
+Images/resize/tcd_keypad_disassemble.jpg,f
+Images/resize/tcd_keypad_mount.jpg,f
+Images/resize/tcd_keypad_numbers.jpg,f
+Images/resize/tcd_keypad_numbers_back.jpg,f
+Images/resize/tcd_keypad_stock.jpg,f
+Images/resize/tcd_left.jpg,f
+Images/resize/tcd_right.jpg,f
+Images/resize/tcd_speaker.jpg,f
+Images/resize/tcd_top.jpg,f
+Images/resize/time_circuits_v1.3.jpg,f
+Images/tcd_arduino.PNG,f
+Images/tcd_back.jpg,f
+Images/tcd_back2.jpg,f
+Images/tcd_bare.jpg,f
+Images/tcd_bare_back.jpg,f
+Images/tcd_controller1.jpg,f
+Images/tcd_controller2.jpg,f
+Images/tcd_controller_back.jpg,f
+Images/tcd_faceplates.jpg,f
+Images/tcd_front.jpg,f
+Images/tcd_front2.jpg,f
+Images/tcd_front3.jpg,f
+Images/tcd_front4.jpg,f
+Images/tcd_keypad.jpg,f
+Images/tcd_keypad_disassemble.jpg,f
+Images/tcd_keypad_mount.jpg,f
+Images/tcd_keypad_numbers.jpg,f
+Images/tcd_keypad_numbers_back.jpg,f
+Images/tcd_keypad_stock.jpg,f
+Images/tcd_left.jpg,f
+Images/tcd_right.jpg,f
+Images/tcd_speaker.jpg,f
+Images/tcd_top.jpg,f
+Images/time_circuits_v1.3.png,f
+README.md,f
+Software,d
+Software/.gitignore,f
+Software/display_test.ino,f
+Software/include,d
+Software/include/README,f
+Software/lib,d
+Software/lib/README,f
+Software/platformio.ini,f
+Software/src,d
+Software/src/clockdisplay.cpp,f
+Software/src/clockdisplay.h,f
+Software/src/data,d
+Software/src/data/Dtmf-0.mp3,f
+Software/src/data/Dtmf-1.mp3,f
+Software/src/data/Dtmf-2.mp3,f
+Software/src/data/Dtmf-3.mp3,f
+Software/src/data/Dtmf-4.mp3,f
+Software/src/data/Dtmf-5.mp3,f
+Software/src/data/Dtmf-6.mp3,f
+Software/src/data/Dtmf-7.mp3,f
+Software/src/data/Dtmf-8.mp3,f
+Software/src/data/Dtmf-9.mp3,f
+Software/src/data/beep.mp3,f
+Software/src/data/enter.mp3,f
+Software/src/data/startup.mp3,f
+Software/src/data/timetravel.mp3,f
+Software/src/tc_audio.cpp,f
+Software/src/tc_audio.h,f
+Software/src/tc_keypad.cpp,f
+Software/src/tc_keypad.h,f
+Software/src/tc_menus.cpp,f
+Software/src/tc_menus.h,f
+Software/src/tc_settings.cpp,f
+Software/src/tc_settings.h,f
+Software/src/tc_time.cpp,f
+Software/src/tc_time.h,f
+Software/src/tc_wifi.cpp,f
+Software/src/tc_wifi.h,f
+Software/src/time_circuits.code-workspace,f
+Software/src/timecircuits.ino,f
+Software/test,d
+Software/test/README,f
+Software/time_circuits.code-workspace,f

@@ -1,0 +1,510 @@
+.gitignore,f
+.vsconfig,f
+Assets,d
+Assets/AudioLink.meta,f
+Assets/Demos.meta,f
+Assets/Demos,d
+Assets/Demos/ACLHandlerTest.asset,f
+Assets/Demos/ACLHandlerTest.asset.meta,f
+Assets/Demos/ACLHandlerTest.cs,f
+Assets/Demos/ACLHandlerTest.cs.meta,f
+Assets/Demos/Album.meta,f
+Assets/Demos/Album,d
+Assets/Demos/Album/Album.asset,f
+Assets/Demos/Album/Album.asset.meta,f
+Assets/Demos/Album/Album.cs,f
+Assets/Demos/Album/Album.cs.meta,f
+Assets/Demos/Album/Album.prefab,f
+Assets/Demos/Album/Album.prefab.meta,f
+Assets/Demos/Album/AlbumArt.meta,f
+Assets/Demos/Album/AlbumArt,d
+Assets/Demos/Album/AlbumArt/atlas_512_4096.png,f
+Assets/Demos/Album/AlbumArt/atlas_512_4096.png.meta,f
+Assets/Demos/Album/AlbumArt/group1.png,f
+Assets/Demos/Album/AlbumArt/group1.png.meta,f
+Assets/Demos/Album/AlbumLoader.asset,f
+Assets/Demos/Album/AlbumLoader.asset.meta,f
+Assets/Demos/Album/AlbumLoader.cs,f
+Assets/Demos/Album/AlbumLoader.cs.meta,f
+Assets/Demos/Album/AlbumMat.meta,f
+Assets/Demos/Album/AlbumMat,d
+Assets/Demos/Album/AlbumMat/group1.mat,f
+Assets/Demos/Album/AlbumMat/group1.mat.meta,f
+Assets/Demos/Album/AlbumMat/group1raw.mat,f
+Assets/Demos/Album/AlbumMat/group1raw.mat.meta,f
+Assets/Demos/Album/AlbumSystem.prefab,f
+Assets/Demos/Album/AlbumSystem.prefab.meta,f
+Assets/Demos/Album/Audio.meta,f
+Assets/Demos/Album/Audio,d
+Assets/Demos/Album/Audio/Needle_Drop_No.1.mp3,f
+Assets/Demos/Album/Audio/Needle_Drop_No.1.mp3.meta,f
+Assets/Demos/Album/Audio/Record_scratch_Stop.mp3,f
+Assets/Demos/Album/Audio/Record_scratch_Stop.mp3.meta,f
+Assets/Demos/Album/Models.meta,f
+Assets/Demos/Album/Models,d
+Assets/Demos/Album/Models/album_lp.fbx,f
+Assets/Demos/Album/Models/album_lp.fbx.meta,f
+Assets/Demos/Album/Shaders.meta,f
+Assets/Demos/Album/Shaders,d
+Assets/Demos/Album/Shaders/AlbumShader.shader,f
+Assets/Demos/Album/Shaders/AlbumShader.shader.meta,f
+Assets/Demos/FresnelScreen.meta,f
+Assets/Demos/FresnelScreen,d
+Assets/Demos/FresnelScreen/New Amplify Shader.shader,f
+Assets/Demos/FresnelScreen/New Amplify Shader.shader.meta,f
+Assets/Demos/FresnelScreen/radial_normalmap.jpg,f
+Assets/Demos/FresnelScreen/radial_normalmap.jpg.meta,f
+Assets/Demos/Screens.meta,f
+Assets/Demos/Screens,d
+Assets/Demos/Screens/ScreenREG.mat,f
+Assets/Demos/Screens/ScreenREG.mat.meta,f
+Assets/Demos/Screens/ScreenRTSrc.mat,f
+Assets/Demos/Screens/ScreenRTSrc.mat.meta,f
+Assets/Demos/Screens/ScreenUnlit.mat,f
+Assets/Demos/Screens/ScreenUnlit.mat.meta,f
+Assets/Demos/Screens/StreamCaptureLocal.mat,f
+Assets/Demos/Screens/StreamCaptureLocal.mat.meta,f
+Assets/Demos/Screens/VideoScreenTXLLocal Zone3.mat,f
+Assets/Demos/Screens/VideoScreenTXLLocal Zone3.mat.meta,f
+Assets/Demos/Screens/VideoScreenTXLLocal.mat,f
+Assets/Demos/Screens/VideoScreenTXLLocal.mat.meta,f
+Assets/Demos/Screens/VideoTXLRTLocal.renderTexture,f
+Assets/Demos/Screens/VideoTXLRTLocal.renderTexture.meta,f
+Assets/Gizmos.meta,f
+Assets/Resources.meta,f
+Assets/Resources,d
+Assets/Resources/BillingMode.json,f
+Assets/Resources/BillingMode.json.meta,f
+Assets/Resources/Wireframe.meta,f
+Assets/Resources/Wireframe,d
+Assets/Resources/Wireframe/Wireframe.cginc,f
+Assets/Resources/Wireframe/Wireframe.cginc.meta,f
+Assets/Resources/Wireframe/Wireframe.mat,f
+Assets/Resources/Wireframe/Wireframe.mat.meta,f
+Assets/Resources/Wireframe/WireframeTransparent.shader,f
+Assets/Resources/Wireframe/WireframeTransparent.shader.meta,f
+Assets/Scenes.meta,f
+Assets/Scenes,d
+Assets/Scenes/DemoScene.unity,f
+Assets/Scenes/DemoScene.unity.meta,f
+Assets/Temp.unity,f
+Assets/Temp.unity.meta,f
+Assets/Texel.meta,f
+Assets/Texel,d
+Assets/Texel/ACL.meta,f
+Assets/Texel/ACL,d
+Assets/Texel/ACL/AccessControl.asset,f
+Assets/Texel/ACL/AccessControl.asset.meta,f
+Assets/Texel/ACL/AccessControl.cs,f
+Assets/Texel/ACL/AccessControl.cs.meta,f
+Assets/Texel/ACL/AccessControl.prefab,f
+Assets/Texel/ACL/AccessControl.prefab.meta,f
+Assets/Texel/ACL/VideoLockAclHandler.asset,f
+Assets/Texel/ACL/VideoLockAclHandler.asset.meta,f
+Assets/Texel/ACL/VideoLockAclHandler.cs,f
+Assets/Texel/ACL/VideoLockAclHandler.cs.meta,f
+Assets/Texel/Audio.meta,f
+Assets/Texel/Audio,d
+Assets/Texel/Audio/Audio Fade Zone.prefab,f
+Assets/Texel/Audio/Audio Fade Zone.prefab.meta,f
+Assets/Texel/Audio/Audio Manager 1Ch.prefab,f
+Assets/Texel/Audio/Audio Manager 1Ch.prefab.meta,f
+Assets/Texel/Audio/Audio Manager 3Ch.prefab,f
+Assets/Texel/Audio/Audio Manager 3Ch.prefab.meta,f
+Assets/Texel/Audio/Audio Mixer 3Ch.prefab,f
+Assets/Texel/Audio/Audio Mixer 3Ch.prefab.meta,f
+Assets/Texel/Audio/Audio Override.meta,f
+Assets/Texel/Audio/Audio Override,d
+Assets/Texel/Audio/Audio Override/AudioOverrideManager.asset,f
+Assets/Texel/Audio/Audio Override/AudioOverrideManager.asset.meta,f
+Assets/Texel/Audio/Audio Override/AudioOverrideManager.cs,f
+Assets/Texel/Audio/Audio Override/AudioOverrideManager.cs.meta,f
+Assets/Texel/Audio/Audio Override/AudioOverrideSettings.asset,f
+Assets/Texel/Audio/Audio Override/AudioOverrideSettings.asset.meta,f
+Assets/Texel/Audio/Audio Override/AudioOverrideSettings.cs,f
+Assets/Texel/Audio/Audio Override/AudioOverrideSettings.cs.meta,f
+Assets/Texel/Audio/Audio Override/AudioOverrideZone.asset,f
+Assets/Texel/Audio/Audio Override/AudioOverrideZone.asset.meta,f
+Assets/Texel/Audio/Audio Override/AudioOverrideZone.cs,f
+Assets/Texel/Audio/Audio Override/AudioOverrideZone.cs.meta,f
+Assets/Texel/Audio/AudioConfigCard.prefab,f
+Assets/Texel/Audio/AudioConfigCard.prefab.meta,f
+Assets/Texel/Audio/AudioDebugPanel.asset,f
+Assets/Texel/Audio/AudioDebugPanel.asset.meta,f
+Assets/Texel/Audio/AudioDebugPanel.cs,f
+Assets/Texel/Audio/AudioDebugPanel.cs.meta,f
+Assets/Texel/Audio/AudioFadeZone.asset,f
+Assets/Texel/Audio/AudioFadeZone.asset.meta,f
+Assets/Texel/Audio/AudioFadeZone.cs,f
+Assets/Texel/Audio/AudioFadeZone.cs.meta,f
+Assets/Texel/Audio/AudioManager.asset,f
+Assets/Texel/Audio/AudioManager.asset.meta,f
+Assets/Texel/Audio/AudioManager.cs,f
+Assets/Texel/Audio/AudioManager.cs.meta,f
+Assets/Texel/Audio/AudioSourceGrip.mat,f
+Assets/Texel/Audio/AudioSourceGrip.mat.meta,f
+Assets/Texel/Audio/Source.meta,f
+Assets/Texel/Audio/Source,d
+Assets/Texel/Audio/Source/BaseAudioSource.prefab,f
+Assets/Texel/Audio/Source/BaseAudioSource.prefab.meta,f
+Assets/Texel/Audio/Source/BlendAudioSource.prefab,f
+Assets/Texel/Audio/Source/BlendAudioSource.prefab.meta,f
+Assets/Texel/Audio/Source/OverlayAudioSource.prefab,f
+Assets/Texel/Audio/Source/OverlayAudioSource.prefab.meta,f
+Assets/Texel/Audio/SyncAudioControls.asset,f
+Assets/Texel/Audio/SyncAudioControls.asset.meta,f
+Assets/Texel/Audio/SyncAudioControls.cs,f
+Assets/Texel/Audio/SyncAudioControls.cs.meta,f
+Assets/Texel/Audio/SyncAudioManager.asset,f
+Assets/Texel/Audio/SyncAudioManager.asset.meta,f
+Assets/Texel/Audio/SyncAudioManager.cs,f
+Assets/Texel/Audio/SyncAudioManager.cs.meta,f
+Assets/Texel/Audio/VolumeSlider.asset,f
+Assets/Texel/Audio/VolumeSlider.asset.meta,f
+Assets/Texel/Audio/VolumeSlider.cs,f
+Assets/Texel/Audio/VolumeSlider.cs.meta,f
+Assets/Texel/Audio/VolumeSlider.prefab,f
+Assets/Texel/Audio/VolumeSlider.prefab.meta,f
+Assets/Texel/Debug.meta,f
+Assets/Texel/Debug,d
+Assets/Texel/Debug/DebugLog.asset,f
+Assets/Texel/Debug/DebugLog.asset.meta,f
+Assets/Texel/Debug/DebugLog.cs,f
+Assets/Texel/Debug/DebugLog.cs.meta,f
+Assets/Texel/Debug/DebugLog.prefab,f
+Assets/Texel/Debug/DebugLog.prefab.meta,f
+Assets/Texel/Example.meta,f
+Assets/Texel/Example,d
+Assets/Texel/Example/Materials.meta,f
+Assets/Texel/Example/Materials,d
+Assets/Texel/Example/Materials/LocalSharedScreen.mat,f
+Assets/Texel/Example/Materials/LocalSharedScreen.mat.meta,f
+Assets/Texel/Example/Materials/New Material.mat,f
+Assets/Texel/Example/Materials/New Material.mat.meta,f
+Assets/Texel/Example/Materials/ScreenTitle.mat,f
+Assets/Texel/Example/Materials/ScreenTitle.mat.meta,f
+Assets/Texel/Example/Materials/VideoScreenTXL.1.mat,f
+Assets/Texel/Example/Materials/VideoScreenTXL.1.mat.meta,f
+Assets/Texel/Example/Materials/VideoScreenUnlit.mat,f
+Assets/Texel/Example/Materials/VideoScreenUnlit.mat.meta,f
+Assets/Texel/Example/Materials/VideoScreenUnlitTXL.mat,f
+Assets/Texel/Example/Materials/VideoScreenUnlitTXL.mat.meta,f
+Assets/Texel/Example/Materials/VideoTXLRT.1.renderTexture,f
+Assets/Texel/Example/Materials/VideoTXLRT.1.renderTexture.meta,f
+Assets/Texel/Example/Models.meta,f
+Assets/Texel/Example/Models,d
+Assets/Texel/Example/Models/box_speaker.fbx,f
+Assets/Texel/Example/Models/box_speaker.fbx.meta,f
+Assets/Texel/Example/Models/plush_loveseat.fbx,f
+Assets/Texel/Example/Models/plush_loveseat.fbx.meta,f
+Assets/Texel/Example/Models/room.fbx,f
+Assets/Texel/Example/Models/room.fbx.meta,f
+Assets/Texel/Example/Models/room_ext.fbx,f
+Assets/Texel/Example/Models/room_ext.fbx.meta,f
+Assets/Texel/Example/Models/wall_tv.fbx,f
+Assets/Texel/Example/Models/wall_tv.fbx.meta,f
+Assets/Texel/Example/Scenes.meta,f
+Assets/Texel/Example/Scenes,d
+Assets/Texel/Example/Scenes/ConfigCardExampleScene.unity,f
+Assets/Texel/Example/Scenes/ConfigCardExampleScene.unity.meta,f
+Assets/Texel/Example/Scenes/VideoExampleScene.unity,f
+Assets/Texel/Example/Scenes/VideoExampleScene.unity.meta,f
+Assets/Texel/Example/Textures.meta,f
+Assets/Texel/Example/Textures,d
+Assets/Texel/Example/Textures/poes_logo.jpg,f
+Assets/Texel/Example/Textures/poes_logo.jpg.meta,f
+Assets/Texel/General.meta,f
+Assets/Texel/General,d
+Assets/Texel/General/ColliderRender.asset,f
+Assets/Texel/General/ColliderRender.asset.meta,f
+Assets/Texel/General/ColliderRender.cs,f
+Assets/Texel/General/ColliderRender.cs.meta,f
+Assets/Texel/General/CompoundZoneTrigger.asset,f
+Assets/Texel/General/CompoundZoneTrigger.asset.meta,f
+Assets/Texel/General/CompoundZoneTrigger.cs,f
+Assets/Texel/General/CompoundZoneTrigger.cs.meta,f
+Assets/Texel/General/InteractTrigger.asset,f
+Assets/Texel/General/InteractTrigger.asset.meta,f
+Assets/Texel/General/InteractTrigger.cs,f
+Assets/Texel/General/InteractTrigger.cs.meta,f
+Assets/Texel/General/StationTrigger.asset,f
+Assets/Texel/General/StationTrigger.asset.meta,f
+Assets/Texel/General/StationTrigger.cs,f
+Assets/Texel/General/StationTrigger.cs.meta,f
+Assets/Texel/General/ZoneMembership.asset,f
+Assets/Texel/General/ZoneMembership.asset.meta,f
+Assets/Texel/General/ZoneMembership.cs,f
+Assets/Texel/General/ZoneMembership.cs.meta,f
+Assets/Texel/General/ZoneTrigger.asset,f
+Assets/Texel/General/ZoneTrigger.asset.meta,f
+Assets/Texel/General/ZoneTrigger.cs,f
+Assets/Texel/General/ZoneTrigger.cs.meta,f
+Assets/Texel/General/ZoneTriggerProxy.asset,f
+Assets/Texel/General/ZoneTriggerProxy.asset.meta,f
+Assets/Texel/General/ZoneTriggerProxy.cs,f
+Assets/Texel/General/ZoneTriggerProxy.cs.meta,f
+Assets/Texel/Resources.meta,f
+Assets/Texel/Resources,d
+Assets/Texel/Resources/UI64.png,f
+Assets/Texel/Resources/UI64.png.meta,f
+Assets/Texel/State.meta,f
+Assets/Texel/State,d
+Assets/Texel/State/GroupToggle.asset,f
+Assets/Texel/State/GroupToggle.asset.meta,f
+Assets/Texel/State/GroupToggle.cs,f
+Assets/Texel/State/GroupToggle.cs.meta,f
+Assets/Texel/State/MaterialSwapper.asset,f
+Assets/Texel/State/MaterialSwapper.asset.meta,f
+Assets/Texel/State/MaterialSwapper.cs,f
+Assets/Texel/State/MaterialSwapper.cs.meta,f
+Assets/Texel/State/ObjectSwapper.asset,f
+Assets/Texel/State/ObjectSwapper.asset.meta,f
+Assets/Texel/State/ObjectSwapper.cs,f
+Assets/Texel/State/ObjectSwapper.cs.meta,f
+Assets/Texel/SyncPlayer.prefab,f
+Assets/Texel/SyncPlayer.prefab.meta,f
+Assets/Texel/Video.meta,f
+Assets/Texel/Video,d
+Assets/Texel/Video/BasicSyncPlayer.prefab,f
+Assets/Texel/Video/BasicSyncPlayer.prefab.meta,f
+Assets/Texel/Video/Component.meta,f
+Assets/Texel/Video/Component,d
+Assets/Texel/Video/Component/DataProxy.prefab,f
+Assets/Texel/Video/Component/DataProxy.prefab.meta,f
+Assets/Texel/Video/Component/RTBlank.prefab,f
+Assets/Texel/Video/Component/RTBlank.prefab.meta,f
+Assets/Texel/Video/Component/ScreenManager.prefab,f
+Assets/Texel/Video/Component/ScreenManager.prefab.meta,f
+Assets/Texel/Video/Component/Scripts.meta,f
+Assets/Texel/Video/Component/Scripts,d
+Assets/Texel/Video/Component/Scripts/LocalVideoWrapper.asset,f
+Assets/Texel/Video/Component/Scripts/LocalVideoWrapper.asset.meta,f
+Assets/Texel/Video/Component/Scripts/LocalVideoWrapper.cs,f
+Assets/Texel/Video/Component/Scripts/LocalVideoWrapper.cs.meta,f
+Assets/Texel/Video/Component/Scripts/Playlist.asset,f
+Assets/Texel/Video/Component/Scripts/Playlist.asset.meta,f
+Assets/Texel/Video/Component/Scripts/Playlist.cs,f
+Assets/Texel/Video/Component/Scripts/Playlist.cs.meta,f
+Assets/Texel/Video/Component/Scripts/RTBlank.asset,f
+Assets/Texel/Video/Component/Scripts/RTBlank.asset.meta,f
+Assets/Texel/Video/Component/Scripts/RTBlank.cs,f
+Assets/Texel/Video/Component/Scripts/RTBlank.cs.meta,f
+Assets/Texel/Video/Component/Scripts/ScreenManager.asset,f
+Assets/Texel/Video/Component/Scripts/ScreenManager.asset.meta,f
+Assets/Texel/Video/Component/Scripts/ScreenManager.cs,f
+Assets/Texel/Video/Component/Scripts/ScreenManager.cs.meta,f
+Assets/Texel/Video/Component/Scripts/StaticUrlSource.asset,f
+Assets/Texel/Video/Component/Scripts/StaticUrlSource.asset.meta,f
+Assets/Texel/Video/Component/Scripts/StaticUrlSource.cs,f
+Assets/Texel/Video/Component/Scripts/StaticUrlSource.cs.meta,f
+Assets/Texel/Video/Component/Scripts/UrlRemapper.asset,f
+Assets/Texel/Video/Component/Scripts/UrlRemapper.asset.meta,f
+Assets/Texel/Video/Component/Scripts/UrlRemapper.cs,f
+Assets/Texel/Video/Component/Scripts/UrlRemapper.cs.meta,f
+Assets/Texel/Video/Component/Scripts/VideoPlayerProxy.asset,f
+Assets/Texel/Video/Component/Scripts/VideoPlayerProxy.asset.meta,f
+Assets/Texel/Video/Component/Scripts/VideoPlayerProxy.cs,f
+Assets/Texel/Video/Component/Scripts/VideoPlayerProxy.cs.meta,f
+Assets/Texel/Video/Component/Scripts/VideoWrapper.asset,f
+Assets/Texel/Video/Component/Scripts/VideoWrapper.asset.meta,f
+Assets/Texel/Video/Component/Scripts/VideoWrapper.cs,f
+Assets/Texel/Video/Component/Scripts/VideoWrapper.cs.meta,f
+Assets/Texel/Video/Component/VideoScreenManager.prefab,f
+Assets/Texel/Video/Component/VideoScreenManager.prefab.meta,f
+Assets/Texel/Video/Materials.meta,f
+Assets/Texel/Video/Materials,d
+Assets/Texel/Video/Materials/MiniPlayerScreen.mat,f
+Assets/Texel/Video/Materials/MiniPlayerScreen.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens,d
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenAudio.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenAudio.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenBlack.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenBlack.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenError.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenError.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenErrorBlocked.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenErrorBlocked.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenErrorInvalid.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenErrorInvalid.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenErrorRateLimited.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenErrorRateLimited.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenLoading.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenLoading.mat.meta,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenSync.mat,f
+Assets/Texel/Video/Materials/Placeholder Screens/ScreenSync.mat.meta,f
+Assets/Texel/Video/Materials/StreamCapture.mat,f
+Assets/Texel/Video/Materials/StreamCapture.mat.meta,f
+Assets/Texel/Video/Materials/VideoScreenTXL.mat,f
+Assets/Texel/Video/Materials/VideoScreenTXL.mat.meta,f
+Assets/Texel/Video/Prefabs.meta,f
+Assets/Texel/Video/Prefabs,d
+Assets/Texel/Video/Prefabs/LocalStreamPlayer.prefab,f
+Assets/Texel/Video/Prefabs/LocalStreamPlayer.prefab.meta,f
+Assets/Texel/Video/RenderTextures.meta,f
+Assets/Texel/Video/RenderTextures,d
+Assets/Texel/Video/RenderTextures/VideoTXLRT.renderTexture,f
+Assets/Texel/Video/RenderTextures/VideoTXLRT.renderTexture.meta,f
+Assets/Texel/Video/Scripts.meta,f
+Assets/Texel/Video/Scripts,d
+Assets/Texel/Video/Scripts/BasicSyncPlayer.asset,f
+Assets/Texel/Video/Scripts/BasicSyncPlayer.asset.meta,f
+Assets/Texel/Video/Scripts/BasicSyncPlayer.cs,f
+Assets/Texel/Video/Scripts/BasicSyncPlayer.cs.meta,f
+Assets/Texel/Video/Scripts/LocalPlayer.asset,f
+Assets/Texel/Video/Scripts/LocalPlayer.asset.meta,f
+Assets/Texel/Video/Scripts/LocalPlayer.cs,f
+Assets/Texel/Video/Scripts/LocalPlayer.cs.meta,f
+Assets/Texel/Video/Scripts/SyncPlayer.asset,f
+Assets/Texel/Video/Scripts/SyncPlayer.asset.meta,f
+Assets/Texel/Video/Scripts/SyncPlayer.cs,f
+Assets/Texel/Video/Scripts/SyncPlayer.cs.meta,f
+Assets/Texel/Video/Shaders.meta,f
+Assets/Texel/Video/Shaders,d
+Assets/Texel/Video/Shaders/RealtimeEmissiveGamma.shader,f
+Assets/Texel/Video/Shaders/RealtimeEmissiveGamma.shader.meta,f
+Assets/Texel/Video/Shaders/UnlitTexture.shader,f
+Assets/Texel/Video/Shaders/UnlitTexture.shader.meta,f
+Assets/Texel/Video/Textures.meta,f
+Assets/Texel/Video/Textures,d
+Assets/Texel/Video/Textures/Black8px.jpg,f
+Assets/Texel/Video/Textures/Black8px.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens,d
+Assets/Texel/Video/Textures/Placeholder Screens/Error.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/Error.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens/ErrorBlocked.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/ErrorBlocked.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens/ErrorInvalid.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/ErrorInvalid.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens/ErrorRateLimited.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/ErrorRateLimited.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenAudio.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenAudio.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenBlack.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenBlack.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenLoading.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenLoading.jpg.meta,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenSynchronizing.jpg,f
+Assets/Texel/Video/Textures/Placeholder Screens/ScreenSynchronizing.jpg.meta,f
+Assets/Texel/Video/Textures/UI.meta,f
+Assets/Texel/Video/Textures/UI,d
+Assets/Texel/Video/Textures/UI/1080PIcon.png,f
+Assets/Texel/Video/Textures/UI/1080PIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/2DAudioIcon.png,f
+Assets/Texel/Video/Textures/UI/2DAudioIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/720PIcon.png,f
+Assets/Texel/Video/Textures/UI/720PIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/AudioIcon.png,f
+Assets/Texel/Video/Textures/UI/AudioIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/BackwardIcon.png,f
+Assets/Texel/Video/Textures/UI/BackwardIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/CrownIcon.png,f
+Assets/Texel/Video/Textures/UI/CrownIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/ForwardIcon.png,f
+Assets/Texel/Video/Textures/UI/ForwardIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/InfoIcon.png,f
+Assets/Texel/Video/Textures/UI/InfoIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/LockedIcon.png,f
+Assets/Texel/Video/Textures/UI/LockedIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/PauseIcon.png,f
+Assets/Texel/Video/Textures/UI/PauseIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/PlayIcon.png,f
+Assets/Texel/Video/Textures/UI/PlayIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/PlaylistIcon.png,f
+Assets/Texel/Video/Textures/UI/PlaylistIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/PlusBoxIcon.png,f
+Assets/Texel/Video/Textures/UI/PlusBoxIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/RandomIcon.png,f
+Assets/Texel/Video/Textures/UI/RandomIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/RepeatIcon.png,f
+Assets/Texel/Video/Textures/UI/RepeatIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/ResyncIcon.png,f
+Assets/Texel/Video/Textures/UI/ResyncIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/SettingsIcon.png,f
+Assets/Texel/Video/Textures/UI/SettingsIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/StopIcon.png,f
+Assets/Texel/Video/Textures/UI/StopIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/SyncIcon.png,f
+Assets/Texel/Video/Textures/UI/SyncIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/UIAtlas.spriteatlas,f
+Assets/Texel/Video/Textures/UI/UIAtlas.spriteatlas.meta,f
+Assets/Texel/Video/Textures/UI/UIBackground.psd,f
+Assets/Texel/Video/Textures/UI/UIBackground.psd.meta,f
+Assets/Texel/Video/Textures/UI/UIInput.psd,f
+Assets/Texel/Video/Textures/UI/UIInput.psd.meta,f
+Assets/Texel/Video/Textures/UI/UISprite.psd,f
+Assets/Texel/Video/Textures/UI/UISprite.psd.meta,f
+Assets/Texel/Video/Textures/UI/UIWhite.psd,f
+Assets/Texel/Video/Textures/UI/UIWhite.psd.meta,f
+Assets/Texel/Video/Textures/UI/UnlockedIcon.png,f
+Assets/Texel/Video/Textures/UI/UnlockedIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/VolumeIcon.png,f
+Assets/Texel/Video/Textures/UI/VolumeIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/VolumeMuteIcon.png,f
+Assets/Texel/Video/Textures/UI/VolumeMuteIcon.png.meta,f
+Assets/Texel/Video/Textures/UI/WhitelistIcon.png,f
+Assets/Texel/Video/Textures/UI/WhitelistIcon.png.meta,f
+Assets/Texel/Video/UI.meta,f
+Assets/Texel/Video/UI,d
+Assets/Texel/Video/UI/LocalControls.prefab,f
+Assets/Texel/Video/UI/LocalControls.prefab.meta,f
+Assets/Texel/Video/UI/LocalControlsSlim.prefab,f
+Assets/Texel/Video/UI/LocalControlsSlim.prefab.meta,f
+Assets/Texel/Video/UI/PlayerControls.prefab,f
+Assets/Texel/Video/UI/PlayerControls.prefab.meta,f
+Assets/Texel/Video/UI/Scripts.meta,f
+Assets/Texel/Video/UI/Scripts,d
+Assets/Texel/Video/UI/Scripts/BasicPlayerControls.asset,f
+Assets/Texel/Video/UI/Scripts/BasicPlayerControls.asset.meta,f
+Assets/Texel/Video/UI/Scripts/BasicPlayerControls.cs,f
+Assets/Texel/Video/UI/Scripts/BasicPlayerControls.cs.meta,f
+Assets/Texel/Video/UI/Scripts/ControlColorProfile.asset,f
+Assets/Texel/Video/UI/Scripts/ControlColorProfile.asset.meta,f
+Assets/Texel/Video/UI/Scripts/ControlColorProfile.cs,f
+Assets/Texel/Video/UI/Scripts/ControlColorProfile.cs.meta,f
+Assets/Texel/Video/UI/Scripts/LocalControls.asset,f
+Assets/Texel/Video/UI/Scripts/LocalControls.asset.meta,f
+Assets/Texel/Video/UI/Scripts/LocalControls.cs,f
+Assets/Texel/Video/UI/Scripts/LocalControls.cs.meta,f
+Assets/Texel/Video/UI/Scripts/LocalControlsSlim.asset,f
+Assets/Texel/Video/UI/Scripts/LocalControlsSlim.asset.meta,f
+Assets/Texel/Video/UI/Scripts/LocalControlsSlim.cs,f
+Assets/Texel/Video/UI/Scripts/LocalControlsSlim.cs.meta,f
+Assets/Texel/Video/UI/Scripts/PlayerControls.asset,f
+Assets/Texel/Video/UI/Scripts/PlayerControls.asset.meta,f
+Assets/Texel/Video/UI/Scripts/PlayerControls.cs,f
+Assets/Texel/Video/UI/Scripts/PlayerControls.cs.meta,f
+Assets/Texel/Video/UI/TealColors.prefab,f
+Assets/Texel/Video/UI/TealColors.prefab.meta,f
+Assets/Texel/readme.txt,f
+Assets/Texel/readme.txt.meta,f
+Assets/TextMesh Pro.meta,f
+Assets/VRWorldToolkit.meta,f
+Assets/cnlohr.meta,f
+LICENSE,f
+Packages,d
+Packages/manifest.json,f
+Packages/packages-lock.json,f
+ProjectSettings,d
+ProjectSettings/AudioManager.asset,f
+ProjectSettings/ClusterInputManager.asset,f
+ProjectSettings/DynamicsManager.asset,f
+ProjectSettings/EditorBuildSettings.asset,f
+ProjectSettings/EditorSettings.asset,f
+ProjectSettings/GraphicsSettings.asset,f
+ProjectSettings/InputManager.asset,f
+ProjectSettings/NavMeshAreas.asset,f
+ProjectSettings/NetworkManager.asset,f
+ProjectSettings/PackageManagerSettings.asset,f
+ProjectSettings/Physics2DSettings.asset,f
+ProjectSettings/PresetManager.asset,f
+ProjectSettings/ProjectSettings.asset,f
+ProjectSettings/ProjectVersion.txt,f
+ProjectSettings/QualitySettings.asset,f
+ProjectSettings/TagManager.asset,f
+ProjectSettings/TimeManager.asset,f
+ProjectSettings/UnityConnectSettings.asset,f
+ProjectSettings/VFXManager.asset,f
+ProjectSettings/XRSettings.asset,f
+README.md,f

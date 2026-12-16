@@ -1,0 +1,601 @@
+.dockerignore,f
+.gitattributes,f
+.github,d
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug.md,f
+.github/ISSUE_TEMPLATE/other.md,f
+.github/assets,d
+.github/assets/frachtwerk_logo.png,f
+.github/assets/screenshot_browser_plugin.png,f
+.github/assets/screenshot_gnome.png,f
+.github/assets/servercamp_logo.png,f
+.github/assets/tuta_logo.svg,f
+.github/workflows,d
+.github/workflows/ci.yml,f
+.github/workflows/docker.yml,f
+.github/workflows/release.yml,f
+.gitignore,f
+.gitpod.yml,f
+CONTRIBUTING.md,f
+Dockerfile,f
+LICENSE,f
+README.md,f
+bruno,d
+bruno/Heartbeats,d
+bruno/Heartbeats/Create heartbeat.bru,f
+bruno/Heartbeats/folder.bru,f
+bruno/Misc,d
+bruno/Misc/Get health.bru,f
+bruno/Misc/Get metrics.bru,f
+bruno/Misc/Send diagnostics.bru,f
+bruno/Misc/folder.bru,f
+bruno/Shields,d
+bruno/Shields/Get Shields data.bru,f
+bruno/Shields/folder.bru,f
+bruno/Summary,d
+bruno/Summary/Get summary.bru,f
+bruno/Summary/folder.bru,f
+bruno/WakaTime,d
+bruno/WakaTime/Get all time.bru,f
+bruno/WakaTime/Get heartbeats.bru,f
+bruno/WakaTime/Get stats with range.bru,f
+bruno/WakaTime/Get stats.bru,f
+bruno/WakaTime/Get statusbar.bru,f
+bruno/WakaTime/Get summaries.bru,f
+bruno/WakaTime/folder.bru,f
+bruno/bruno.json,f
+bruno/collection.bru,f
+bruno/environments,d
+bruno/environments/dev.bru,f
+compose.yml,f
+config.default.yml,f
+config,d
+config/config.go,f
+config/config_test.go,f
+config/db.go,f
+config/db_opts.go,f
+config/eventbus.go,f
+config/fs.go,f
+config/jobqueue.go,f
+config/key_utils.go,f
+config/logging.go,f
+config/oidc.go,f
+config/oidc_test.go,f
+config/sentry.go,f
+config/session.go,f
+config/shared_data.go,f
+config/templates.go,f
+config/testutils.go,f
+coverage,d
+coverage/coverage.out,f
+data,d
+data/colors.json,f
+data/data.go,f
+doap.rdf,f
+entrypoint.sh,f
+etc,d
+etc/Caddyfile,f
+etc/wakapi.service,f
+funding.json,f
+go.mod,f
+go.sum,f
+helpers,d
+helpers/date.go,f
+helpers/helpers.go,f
+helpers/http.go,f
+helpers/interval.go,f
+helpers/interval_test.go,f
+helpers/summary.go,f
+lib,d
+lib/concurrent_map.go,f
+main.go,f
+middlewares,d
+middlewares/authenticate.go,f
+middlewares/authenticate_test.go,f
+middlewares/custom,d
+middlewares/custom/wakatime.go,f
+middlewares/custom/wakatime_test.go,f
+middlewares/filetype.go,f
+middlewares/logging.go,f
+middlewares/principal.go,f
+middlewares/security.go,f
+middlewares/sentry.go,f
+middlewares/shared_data.go,f
+migrations,d
+migrations/20201103_rename_language_mappings_table.go,f
+migrations/20201106_migration_cascade_constraints.go,f
+migrations/20210202_fix_cascade_for_alias_user_constraint.go,f
+migrations/20210206_drop_badges_column_add_sharing_flags.go,f
+migrations/20210213_add_has_data_field.go,f
+migrations/20210221_add_created_date_column.go,f
+migrations/20210411_add_imprint_content.go,f
+migrations/20210411_drop_migrations_table.go,f
+migrations/20210806_remove_persisted_project_labels.go,f
+migrations/20211215_migrate_id_to_bigint.go,f
+migrations/20212212_total_summary_heartbeats.go,f
+migrations/20220317_align_num_heartbeats.go,f
+migrations/20220318_mysql_timestamp_precision.go,f
+migrations/202203191_drop_diagnostics_user.go,f
+migrations/20220403_drop_user_project_idx.go,f
+migrations/20220930_drop_heartbeats_entity_idx.go,f
+migrations/20221002_fix_summary_id_types.go,f
+migrations/20221016_drop_rank_column.go,f
+migrations/20221028_fix_heartbeats_time_user_idx.go,f
+migrations/20230219_add_astro_language.go,f
+migrations/20230219_add_subscription_renewal.go,f
+migrations/20231023_fill_last_branch.go,f
+migrations/20241220_share_activity_chart_flag.go,f
+migrations/20250219_update_heartbeats_timeout.go,f
+migrations/20250313_fix_browsing_category.go,f
+migrations/20250425_add_durations_primary_key.go,f
+migrations/20250802_fix_default_coding_category.go,f
+migrations/20250802_fix_wsl_os.go,f
+migrations/20250907_add_user_heartbeats_range_view.go,f
+migrations/20251005-drop_duplicate_emails.go,f
+migrations/20260103_add_webauthn_fields.go,f
+migrations/20260111_sqlite_real_valued_time_column_durations.go,f
+migrations/20260111_sqlite_real_valued_time_column_heartbeats.go,f
+migrations/20260116_sqlite_fix_heartbeats_view_concat.go,f
+migrations/20260214_nullify_empty_email.go,f
+migrations/20260214_nullify_empty_sub.go,f
+migrations/20260214_sqlite_recreate_views.go,f
+migrations/migrations.go,f
+migrations/shared.go,f
+mocks,d
+mocks/alias_repository.go,f
+mocks/alias_service.go,f
+mocks/api_key_service.go,f
+mocks/base_repository.go,f
+mocks/duration_repository.go,f
+mocks/duration_service.go,f
+mocks/heartbeat_service.go,f
+mocks/key_value_service.go,f
+mocks/language_mapping_service.go,f
+mocks/mail_service.go,f
+mocks/project_label_service.go,f
+mocks/summary_repository.go,f
+mocks/summary_service.go,f
+mocks/user_repository.go,f
+mocks/user_service.go,f
+mocks/webauthn_service.go,f
+models,d
+models/alias.go,f
+models/api_key.go,f
+models/canonical_names.go,f
+models/compat,d
+models/compat/shields,d
+models/compat/shields/v1,d
+models/compat/shields/v1/badge.go,f
+models/compat/wakatime,d
+models/compat/wakatime/v1,d
+models/compat/wakatime/v1/all_time.go,f
+models/compat/wakatime/v1/data_dump.go,f
+models/compat/wakatime/v1/heartbeat.go,f
+models/compat/wakatime/v1/json_export.go,f
+models/compat/wakatime/v1/leaders.go,f
+models/compat/wakatime/v1/machine.go,f
+models/compat/wakatime/v1/project.go,f
+models/compat/wakatime/v1/stats.go,f
+models/compat/wakatime/v1/summaries.go,f
+models/compat/wakatime/v1/user.go,f
+models/compat/wakatime/v1/user_agent.go,f
+models/diagnostics.go,f
+models/duration.go,f
+models/durations.go,f
+models/filters.go,f
+models/filters_test.go,f
+models/heartbeat.go,f
+models/heartbeat_test.go,f
+models/heartbeats.go,f
+models/init_test.go,f
+models/interval.go,f
+models/language_mapping.go,f
+models/leaderboard.go,f
+models/lib,d
+models/lib/extensions.go,f
+models/mail.go,f
+models/mail_address.go,f
+models/mail_address_test.go,f
+models/metrics,d
+models/metrics/counter_metric.go,f
+models/metrics/gauge_metric.go,f
+models/metrics/label.go,f
+models/metrics/metric.go,f
+models/models.go,f
+models/project_label.go,f
+models/project_stats.go,f
+models/report.go,f
+models/shared.go,f
+models/summary.go,f
+models/summary_test.go,f
+models/types,d
+models/types/types.go,f
+models/user.go,f
+models/user_agent.go,f
+models/user_test.go,f
+models/view,d
+models/view/common.go,f
+models/view/home.go,f
+models/view/imprint.go,f
+models/view/leaderboard.go,f
+models/view/login.go,f
+models/view/projects.go,f
+models/view/settings.go,f
+models/view/setup.go,f
+models/view/summary.go,f
+models/view/utils.go,f
+models/webauthn.go,f
+package.json,f
+repositories,d
+repositories/alias.go,f
+repositories/api_key.go,f
+repositories/base.go,f
+repositories/diagnostics.go,f
+repositories/duration.go,f
+repositories/heartbeat.go,f
+repositories/key_value.go,f
+repositories/language_mapping.go,f
+repositories/leaderboard.go,f
+repositories/metrics.go,f
+repositories/project_label.go,f
+repositories/repositories.go,f
+repositories/summary.go,f
+repositories/user.go,f
+repositories/webauthn.go,f
+routes,d
+routes/api,d
+routes/api/activity.go,f
+routes/api/avatar.go,f
+routes/api/badge.go,f
+routes/api/badge_test.go,f
+routes/api/captcha.go,f
+routes/api/diagnostics.go,f
+routes/api/health.go,f
+routes/api/heartbeat.go,f
+routes/api/heartbeat_test.go,f
+routes/api/metrics.go,f
+routes/api/root.go,f
+routes/api/root_test.go,f
+routes/api/summary.go,f
+routes/compat,d
+routes/compat/shields,d
+routes/compat/shields/v1,d
+routes/compat/shields/v1/badge.go,f
+routes/compat/wakatime,d
+routes/compat/wakatime/v1,d
+routes/compat/wakatime/v1/all_time.go,f
+routes/compat/wakatime/v1/heartbeat.go,f
+routes/compat/wakatime/v1/leaders.go,f
+routes/compat/wakatime/v1/projects.go,f
+routes/compat/wakatime/v1/stats.go,f
+routes/compat/wakatime/v1/statusbar.go,f
+routes/compat/wakatime/v1/summaries.go,f
+routes/compat/wakatime/v1/test_utils_test.go,f
+routes/compat/wakatime/v1/user_agents.go,f
+routes/compat/wakatime/v1/users.go,f
+routes/compat/wakatime/v1/users_test.go,f
+routes/handler.go,f
+routes/home.go,f
+routes/home_test.go,f
+routes/imprint.go,f
+routes/leaderboard.go,f
+routes/login.go,f
+routes/login_test.go,f
+routes/misc.go,f
+routes/projects.go,f
+routes/routes.go,f
+routes/settings.go,f
+routes/settings_test.go,f
+routes/setup.go,f
+routes/subscription.go,f
+routes/summary.go,f
+routes/test_utils.go,f
+routes/utils,d
+routes/utils/badge_utils.go,f
+routes/utils/heartbeat_utils.go,f
+routes/utils/json.go,f
+routes/utils/messages.go,f
+routes/utils/oidc.go,f
+routes/utils/principal.go,f
+routes/utils/project_utils.go,f
+routes/utils/session.go,f
+routes/utils/summary_utils.go,f
+routes/utils/user_utils.go,f
+routes/utils/user_utils_test.go,f
+routes/utils/wakatime_utils.go,f
+routes/utils/wakatime_utils_test.go,f
+routes/utils/webauthn.go,f
+routes/webauthn_test.go,f
+scripts,d
+scripts/aggregate_durations_mysql.sql,f
+scripts/aggregate_durations_postgres.sql,f
+scripts/build.sh,f
+scripts/bundle_icons.js,f
+scripts/clean_duplicates.sql,f
+scripts/convert_colors.py,f
+scripts/count_duplicates_by_user.sql,f
+scripts/create_user.sh,f
+scripts/database_size_mysql.sql,f
+scripts/dbmigrate.go,f
+scripts/docker_mariadb.sh,f
+scripts/docker_mysql.sh,f
+scripts/docker_postgres.sh,f
+scripts/download_heartbeats.py,f
+scripts/email_checker.go,f
+scripts/get.sh,f
+scripts/go.mod,f
+scripts/go.sum,f
+scripts/healthcheck.go,f
+scripts/loadtest.sh,f
+scripts/mysql_highmem_watcher.sh,f
+scripts/mysql_tsv_export.sh,f
+scripts/mysql_tsv_import.sh,f
+scripts/sample_data.py,f
+scripts/send_mail.py,f
+scripts/upload_heartbeats.py,f
+services,d
+services/activity.go,f
+services/aggregation.go,f
+services/alias.go,f
+services/alias_test.go,f
+services/api_key.go,f
+services/diagnostics.go,f
+services/duration.go,f
+services/duration_test.go,f
+services/heartbeat.go,f
+services/housekeeping.go,f
+services/housekeeping_test.go,f
+services/imports,d
+services/imports/importers.go,f
+services/imports/wakatime.go,f
+services/imports/wakatime_dump.go,f
+services/imports/wakatime_heartbeats.go,f
+services/imports/wakatime_test.go,f
+services/imports/wakatime_utils.go,f
+services/key_value.go,f
+services/language_mapping.go,f
+services/leaderboard.go,f
+services/mail,d
+services/mail/mail.go,f
+services/mail/noop.go,f
+services/mail/smtp.go,f
+services/mail/smtp_test.go,f
+services/mail/types.go,f
+services/mail/utils.go,f
+services/misc.go,f
+services/project_label.go,f
+services/report.go,f
+services/services.go,f
+services/summary.go,f
+services/summary_test.go,f
+services/user.go,f
+services/user_test.go,f
+services/webauthn.go,f
+sonar-project.properties,f
+static,d
+static/assets,d
+static/assets/css,d
+static/assets/css/app.css,f
+static/assets/css/app.dist.css,f
+static/assets/css/app.dist.css.br,f
+static/assets/images,d
+static/assets/images/badge_go.svg,f
+static/assets/images/badge_license.svg,f
+static/assets/images/icon-192x192.png,f
+static/assets/images/icon-512x512.png,f
+static/assets/images/icon-512x512.webp,f
+static/assets/images/icon.svg,f
+static/assets/images/logo-gh.svg,f
+static/assets/images/logo-marketing.svg,f
+static/assets/images/logo.svg,f
+static/assets/images/no_data.svg,f
+static/assets/images/screenshot.webp,f
+static/assets/images/unknown.svg,f
+static/assets/images/welcome.svg,f
+static/assets/js,d
+static/assets/js/base.js,f
+static/assets/js/components,d
+static/assets/js/components/entity-filter.js,f
+static/assets/js/components/menu-main.js,f
+static/assets/js/components/settings.js,f
+static/assets/js/components/signup.js,f
+static/assets/js/components/summary.js,f
+static/assets/js/components/time-picker.js,f
+static/assets/js/icons.dist.js,f
+static/assets/js/icons.dist.js.br,f
+static/assets/js/login.js,f
+static/assets/js/summary.js,f
+static/assets/js/summaryColors.js,f
+static/assets/js/timezones.js,f
+static/assets/site.webmanifest,f
+static/assets/vendor,d
+static/assets/vendor/chart.min.js,f
+static/assets/vendor/chart.min.js.br,f
+static/assets/vendor/chartjs-plugin-zoom.min.js,f
+static/assets/vendor/chartjs-plugin-zoom.min.js.br,f
+static/assets/vendor/hammer.min.js,f
+static/assets/vendor/hammer.min.js.br,f
+static/assets/vendor/iconify.basic.min.js,f
+static/assets/vendor/petite-vue.min.js,f
+static/assets/vendor/petite-vue.min.js.br,f
+static/assets/vendor/seedrandom.min.js,f
+static/assets/vendor/seedrandom.min.js.br,f
+static/assets/vendor/simplewebauthn.umd.min.js,f
+static/assets/vendor/simplewebauthn.umd.min.js.br,f
+static/assets/vendor/source-sans-3.css,f
+static/assets/vendor/source-sans-3_latin-ext_400.woff2,f
+static/assets/vendor/source-sans-3_latin-ext_600.woff2,f
+static/assets/vendor/source-sans-3_latin_400.woff2,f
+static/assets/vendor/source-sans-3_latin_600.woff2,f
+static/contribute.json,f
+static/docs,d
+static/docs/docs.go,f
+static/docs/swagger.json,f
+static/docs/swagger.yaml,f
+tailwind.config.js,f
+testing,d
+testing/compose.yml,f
+testing/config.mysql.yml,f
+testing/config.postgres.yml,f
+testing/config.sqlite.yml,f
+testing/data.sql,f
+testing/run_api_tests.sh,f
+testing/run_mail_tests.sh,f
+testing/schema.sql,f
+testing/wakapi_api_tests,d
+testing/wakapi_api_tests/Auth,d
+testing/wakapi_api_tests/Auth/Authenticate (header).bru,f
+"testing/wakapi_api_tests/Auth/Authenticate (header, full access key).bru",f
+"testing/wakapi_api_tests/Auth/Authenticate (header, readonly key).bru",f
+testing/wakapi_api_tests/Auth/Authenticate (query param).bru,f
+testing/wakapi_api_tests/Auth/Login (by email).bru,f
+testing/wakapi_api_tests/Auth/Login (wrong password).bru,f
+testing/wakapi_api_tests/Auth/Login.bru,f
+testing/wakapi_api_tests/Auth/Sign up existing user (conflict).bru,f
+testing/wakapi_api_tests/Auth/Sign up user.bru,f
+testing/wakapi_api_tests/Auth/folder.bru,f
+testing/wakapi_api_tests/Heartbeats,d
+testing/wakapi_api_tests/Heartbeats/Create heartbeats (all invalid).bru,f
+testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 1).bru,f
+testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 2).bru,f
+testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 3).bru,f
+"testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 4, single).bru",f
+"testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 5, single).bru",f
+"testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 6, single).bru",f
+"testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 7, single).bru",f
+"testing/wakapi_api_tests/Heartbeats/Create heartbeats (alt 8, single, additional full access key).bru",f
+testing/wakapi_api_tests/Heartbeats/Create heartbeats (get heartbeats test).bru,f
+testing/wakapi_api_tests/Heartbeats/Create heartbeats (non-matching).bru,f
+testing/wakapi_api_tests/Heartbeats/Create heartbeats (unauthorized).bru,f
+"testing/wakapi_api_tests/Heartbeats/Create heartbeats (unauthorized, readonly key).bru",f
+testing/wakapi_api_tests/Heartbeats/Create heartbeats.bru,f
+testing/wakapi_api_tests/Heartbeats/Get heartbeats (full access key).bru,f
+testing/wakapi_api_tests/Heartbeats/Get heartbeats (readonly key).bru,f
+testing/wakapi_api_tests/Heartbeats/Get heartbeats.bru,f
+testing/wakapi_api_tests/Heartbeats/folder.bru,f
+testing/wakapi_api_tests/Metrics,d
+testing/wakapi_api_tests/Metrics/Get admin metrics.bru,f
+testing/wakapi_api_tests/Metrics/Get metrics (unauthorized).bru,f
+testing/wakapi_api_tests/Metrics/Get user metrics.bru,f
+testing/wakapi_api_tests/Metrics/folder.bru,f
+testing/wakapi_api_tests/Settings,d
+testing/wakapi_api_tests/Settings/Use Case- Change E-Mail,d
+testing/wakapi_api_tests/Settings/Use Case- Change E-Mail/1. Login.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Change E-Mail/2. Set e-mail.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Change E-Mail/3. Check e-mail.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Change E-Mail/folder.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Custom Mappings,d
+testing/wakapi_api_tests/Settings/Use Case- Custom Mappings/1. Login.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Custom Mappings/2. Add custom mapping.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Custom Mappings/3. Check summary.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Custom Mappings/4. Remove custom mapping.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Custom Mappings/5. Check summary again.bru,f
+testing/wakapi_api_tests/Settings/Use Case- Custom Mappings/folder.bru,f
+testing/wakapi_api_tests/Settings/folder.bru,f
+testing/wakapi_api_tests/Shields,d
+testing/wakapi_api_tests/Shields/Get shields (filter).bru,f
+testing/wakapi_api_tests/Shields/Get shields (invalid range).bru,f
+testing/wakapi_api_tests/Shields/Get shields (non-shared entity type).bru,f
+testing/wakapi_api_tests/Shields/Get shields (not sharing).bru,f
+testing/wakapi_api_tests/Shields/Get shields.bru,f
+testing/wakapi_api_tests/Shields/folder.bru,f
+testing/wakapi_api_tests/Summary,d
+testing/wakapi_api_tests/Summary/Get summary (default tz).bru,f
+testing/wakapi_api_tests/Summary/Get summary (last 7 days).bru,f
+testing/wakapi_api_tests/Summary/Get summary (parse tz).bru,f
+testing/wakapi_api_tests/Summary/Get summary (range).bru,f
+testing/wakapi_api_tests/Summary/Get summary (today).bru,f
+"testing/wakapi_api_tests/Summary/Get summary (today, filtered non-matching).bru",f
+"testing/wakapi_api_tests/Summary/Get summary (today, filtered).bru",f
+testing/wakapi_api_tests/Summary/Get summary (unauthenticated).bru,f
+testing/wakapi_api_tests/Summary/Get summary (week).bru,f
+testing/wakapi_api_tests/Summary/folder.bru,f
+testing/wakapi_api_tests/WakaTime,d
+testing/wakapi_api_tests/WakaTime/Get all time (unauthenticated).bru,f
+testing/wakapi_api_tests/WakaTime/Get all time.bru,f
+testing/wakapi_api_tests/WakaTime/Get projects (unauthenticated).bru,f
+testing/wakapi_api_tests/WakaTime/Get projects.bru,f
+testing/wakapi_api_tests/WakaTime/Get stats (by user).bru,f
+testing/wakapi_api_tests/WakaTime/Get stats (current).bru,f
+"testing/wakapi_api_tests/WakaTime/Get stats (current, alt 1).bru",f
+testing/wakapi_api_tests/WakaTime/Get stats (filtered non-matching).bru,f
+testing/wakapi_api_tests/WakaTime/Get stats (filtered).bru,f
+testing/wakapi_api_tests/WakaTime/Get stats (not sharing).bru,f
+testing/wakapi_api_tests/WakaTime/Get stats (out of range).bru,f
+testing/wakapi_api_tests/WakaTime/Get stats (range).bru,f
+testing/wakapi_api_tests/WakaTime/Get statusbar (current).bru,f
+testing/wakapi_api_tests/WakaTime/Get user (current).bru,f
+testing/wakapi_api_tests/WakaTime/Get user (forbidden user).bru,f
+testing/wakapi_api_tests/WakaTime/Get user (unauthenticated).bru,f
+testing/wakapi_api_tests/WakaTime/folder.bru,f
+testing/wakapi_api_tests/Web Views,d
+testing/wakapi_api_tests/Web Views/Head.bru,f
+testing/wakapi_api_tests/Web Views/Imprint.bru,f
+testing/wakapi_api_tests/Web Views/Leaderboard (public).bru,f
+testing/wakapi_api_tests/Web Views/Leaderboard.bru,f
+testing/wakapi_api_tests/Web Views/Login.bru,f
+testing/wakapi_api_tests/Web Views/Logout.bru,f
+testing/wakapi_api_tests/Web Views/Projects.bru,f
+testing/wakapi_api_tests/Web Views/Settings.bru,f
+testing/wakapi_api_tests/Web Views/Summary.bru,f
+testing/wakapi_api_tests/Web Views/folder.bru,f
+testing/wakapi_api_tests/bruno.json,f
+testing/wakapi_api_tests/collection.bru,f
+utils,d
+utils/auth.go,f
+utils/collection.go,f
+utils/color.go,f
+utils/cron.go,f
+utils/date.go,f
+utils/date_test.go,f
+utils/db.go,f
+utils/dns.go,f
+utils/fs,d
+utils/fs/exists.go,f
+utils/fs/neutered.go,f
+utils/func.go,f
+utils/http.go,f
+utils/http_test.go,f
+utils/json.go,f
+utils/net.go,f
+utils/random.go,f
+utils/strings.go,f
+utils/sync.go,f
+utils/system.go,f
+utils/template.go,f
+version.txt,f
+views,d
+views/alerts.tpl.html,f
+views/entity-filter.tpl.html,f
+views/foot.tpl.html,f
+views/footer.tpl.html,f
+views/head.tpl.html,f
+views/header.tpl.html,f
+views/imprint.tpl.html,f
+views/index.tpl.html,f
+views/leaderboard.tpl.html,f
+views/login-btn.tpl.html,f
+views/login.tpl.html,f
+views/logo.tpl.html,f
+views/mail,d
+views/mail/head.tpl.html,f
+views/mail/import_finished.tpl.html,f
+views/mail/mail.go,f
+views/mail/report.tpl.html,f
+views/mail/reset_password.tpl.html,f
+views/mail/subscription_expiring.tpl.html,f
+views/mail/tfooter.tpl.html,f
+views/mail/theader.tpl.html,f
+views/mail/wakatime_connection_failure.tpl.html,f
+views/menu-main.tpl.html,f
+views/projects.tpl.html,f
+views/reset-password.tpl.html,f
+views/set-password.tpl.html,f
+views/settings.tpl.html,f
+views/setup.tpl.html,f
+views/signup.tpl.html,f
+views/summary.tpl.html,f
+views/time-picker.tpl.html,f
+views/views.go,f
+yarn.lock,f

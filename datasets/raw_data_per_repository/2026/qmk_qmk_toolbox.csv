@@ -1,0 +1,215 @@
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/blank.md,f
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/PULL_REQUEST_TEMPLATE.md,f
+.github/dependabot.yml,f
+.github/labeler.yml,f
+.github/workflows,d
+.github/workflows/build.yml,f
+.github/workflows/labeler.yml,f
+.gitignore,f
+LICENSE.md,f
+common,d
+common/avrdude.conf,f
+common/mcu-list.txt,f
+common/reset.eep,f
+common/reset_left.eep,f
+common/reset_right.eep,f
+macos,d
+macos/QMK Toolbox.pkgproj,f
+macos/QMK Toolbox.xcodeproj,d
+macos/QMK Toolbox.xcodeproj/project.pbxproj,f
+macos/QMK Toolbox.xcodeproj/project.xcworkspace,d
+macos/QMK Toolbox.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+macos/QMK Toolbox.xcodeproj/project.xcworkspace/xcshareddata,d
+macos/QMK Toolbox.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+macos/QMK Toolbox.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings,f
+macos/QMK Toolbox.xcodeproj/xcshareddata,d
+macos/QMK Toolbox.xcodeproj/xcshareddata/xcschemes,d
+macos/QMK Toolbox.xcodeproj/xcshareddata/xcschemes/QMK Toolbox.xcscheme,f
+macos/QMK Toolbox.xcworkspace,d
+macos/QMK Toolbox.xcworkspace/contents.xcworkspacedata,f
+macos/QMK Toolbox.xcworkspace/xcshareddata,d
+macos/QMK Toolbox.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+macos/QMK Toolbox,d
+macos/QMK Toolbox/AppDelegate.swift,f
+macos/QMK Toolbox/Assets.xcassets,d
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset,d
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-128x128.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-128x128@2x.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-16x16.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-16x16@2x.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-256x256.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-256x256@2x.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-32x32.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-32x32@2x.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-512x512.png,f
+macos/QMK Toolbox/Assets.xcassets/AppIcon.appiconset/icon-512x512@2x.png,f
+macos/QMK Toolbox/Assets.xcassets/Contents.json,f
+macos/QMK Toolbox/Base.lproj,d
+macos/QMK Toolbox/Base.lproj/Main.storyboard,f
+macos/QMK Toolbox/Colors.xcassets,d
+macos/QMK Toolbox/Colors.xcassets/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogBoxBackground.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogBoxBackground.colorset/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogBoxSelection.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogBoxSelection.colorset/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogMessageBootloader.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogMessageBootloader.colorset/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogMessageDefault.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogMessageDefault.colorset/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogMessageError.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogMessageError.colorset/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogMessageHID.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogMessageHID.colorset/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogMessageHIDOutput.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogMessageHIDOutput.colorset/Contents.json,f
+macos/QMK Toolbox/Colors.xcassets/LogMessageInfo.colorset,d
+macos/QMK Toolbox/Colors.xcassets/LogMessageInfo.colorset/Contents.json,f
+macos/QMK Toolbox/HID,d
+macos/QMK Toolbox/HID/HIDConsoleDevice.swift,f
+macos/QMK Toolbox/HID/HIDConsoleViewController.swift,f
+macos/QMK Toolbox/HID/HIDDevice.swift,f
+macos/QMK Toolbox/HID/HIDListener.swift,f
+macos/QMK Toolbox/HID/RawDevice.swift,f
+macos/QMK Toolbox/Info.plist,f
+macos/QMK Toolbox/KeyTester,d
+macos/QMK Toolbox/KeyTester/Base.lproj,d
+macos/QMK Toolbox/KeyTester/Base.lproj/KeyView.xib,f
+macos/QMK Toolbox/KeyTester/KeyTesterViewController.swift,f
+macos/QMK Toolbox/KeyTester/KeyView.swift,f
+macos/QMK Toolbox/LogTextView.swift,f
+macos/QMK Toolbox/MainViewController.swift,f
+macos/QMK Toolbox/MainWindow.swift,f
+macos/QMK Toolbox/MessageType.swift,f
+macos/QMK Toolbox/MicrocontrollerSelector.swift,f
+macos/QMK Toolbox/Resources,d
+macos/QMK Toolbox/Resources/avrdude,f
+macos/QMK Toolbox/Resources/bootloadHID,f
+macos/QMK Toolbox/Resources/dfu-programmer,f
+macos/QMK Toolbox/Resources/dfu-util,f
+macos/QMK Toolbox/Resources/hid_bootloader_cli,f
+macos/QMK Toolbox/Resources/libftdi1.2.5.0.dylib,f
+macos/QMK Toolbox/Resources/libhidapi.0.14.0.dylib,f
+macos/QMK Toolbox/Resources/libusb-0.1.4.dylib,f
+macos/QMK Toolbox/Resources/libusb-1.0.0.dylib,f
+macos/QMK Toolbox/Resources/mdloader,f
+macos/QMK Toolbox/Resources/teensy_loader_cli,f
+macos/QMK Toolbox/Resources/wb32-dfu-updater_cli,f
+macos/QMK Toolbox/USB,d
+macos/QMK Toolbox/USB/Bootloader,d
+macos/QMK Toolbox/USB/Bootloader/APM32DFUDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/AVRISPDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/AtmelDFUDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/AtmelSAMBADevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/BootloadHIDDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/BootloaderDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/BootloaderType.swift,f
+macos/QMK Toolbox/USB/Bootloader/CaterinaDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/GD32VDFUDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/HalfKayDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/KiibohdDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/LUFAHIDDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/LUFAMSDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/STM32DFUDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/STM32DuinoDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/USBAspDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/USBTinyISPDevice.swift,f
+macos/QMK Toolbox/USB/Bootloader/WB32DFUDevice.swift,f
+macos/QMK Toolbox/USB/USBDevice.swift,f
+macos/QMK Toolbox/USB/USBListener.swift,f
+macos/QMK Toolbox/WindowState.swift,f
+readme.md,f
+windows,d
+windows/.gitattributes,f
+windows/QMK Toolbox.sln,f
+windows/QMK Toolbox,d
+windows/QMK Toolbox/AboutBox.Designer.cs,f
+windows/QMK Toolbox/AboutBox.cs,f
+windows/QMK Toolbox/AboutBox.resx,f
+windows/QMK Toolbox/App.config,f
+windows/QMK Toolbox/BetterComboBox.cs,f
+windows/QMK Toolbox/BindableToolStripMenuItem.cs,f
+windows/QMK Toolbox/ComboBoxPlaceholder.cs,f
+windows/QMK Toolbox/FodyWeavers.xml,f
+windows/QMK Toolbox/FodyWeavers.xsd,f
+windows/QMK Toolbox/Helpers,d
+windows/QMK Toolbox/Helpers/DriverInstaller.cs,f
+windows/QMK Toolbox/Helpers/EmbeddedResourceHelper.cs,f
+windows/QMK Toolbox/Hid,d
+windows/QMK Toolbox/Hid/BaseHidDevice.cs,f
+windows/QMK Toolbox/Hid/HidConsoleDevice.cs,f
+windows/QMK Toolbox/Hid/HidConsoleWindow.Designer.cs,f
+windows/QMK Toolbox/Hid/HidConsoleWindow.cs,f
+windows/QMK Toolbox/Hid/HidConsoleWindow.resx,f
+windows/QMK Toolbox/Hid/HidListener.cs,f
+windows/QMK Toolbox/Hid/RawDevice.cs,f
+windows/QMK Toolbox/KeyTester,d
+windows/QMK Toolbox/KeyTester/KeyControl.Designer.cs,f
+windows/QMK Toolbox/KeyTester/KeyControl.cs,f
+windows/QMK Toolbox/KeyTester/KeyControl.resx,f
+windows/QMK Toolbox/KeyTester/KeyTesterWindow.Designer.cs,f
+windows/QMK Toolbox/KeyTester/KeyTesterWindow.cs,f
+windows/QMK Toolbox/KeyTester/KeyTesterWindow.resx,f
+windows/QMK Toolbox/LogTextBox.cs,f
+windows/QMK Toolbox/MainWindow.Designer.cs,f
+windows/QMK Toolbox/MainWindow.cs,f
+windows/QMK Toolbox/MainWindow.resx,f
+windows/QMK Toolbox/MessageType.cs,f
+windows/QMK Toolbox/MicrocontrollerSelector.cs,f
+windows/QMK Toolbox/Program.cs,f
+windows/QMK Toolbox/Properties,d
+windows/QMK Toolbox/Properties/DataSources,d
+windows/QMK Toolbox/Properties/DataSources/WindowState.datasource,f
+windows/QMK Toolbox/Properties/Resources.Designer.cs,f
+windows/QMK Toolbox/Properties/Resources.resx,f
+windows/QMK Toolbox/Properties/Settings.Designer.cs,f
+windows/QMK Toolbox/Properties/Settings.settings,f
+windows/QMK Toolbox/Properties/app.manifest,f
+windows/QMK Toolbox/QMK Toolbox.csproj,f
+windows/QMK Toolbox/Resources,d
+windows/QMK Toolbox/Resources/avrdude.exe,f
+windows/QMK Toolbox/Resources/bootloadHID.exe,f
+windows/QMK Toolbox/Resources/dfu-programmer.exe,f
+windows/QMK Toolbox/Resources/dfu-util.exe,f
+windows/QMK Toolbox/Resources/drivers.txt,f
+windows/QMK Toolbox/Resources/hid_bootloader_cli.exe,f
+windows/QMK Toolbox/Resources/libftdi1.dll,f
+windows/QMK Toolbox/Resources/libhidapi-0.dll,f
+windows/QMK Toolbox/Resources/libusb-0-1-4.dll,f
+windows/QMK Toolbox/Resources/libusb-1.0.dll,f
+windows/QMK Toolbox/Resources/libwinpthread-1.dll,f
+windows/QMK Toolbox/Resources/mdloader.exe,f
+windows/QMK Toolbox/Resources/output.ico,f
+windows/QMK Toolbox/Resources/qmk_driver_installer.exe,f
+windows/QMK Toolbox/Resources/teensy_loader_cli.exe,f
+windows/QMK Toolbox/Resources/wb32-dfu-updater_cli.exe,f
+windows/QMK Toolbox/Usb,d
+windows/QMK Toolbox/Usb/Bootloader,d
+windows/QMK Toolbox/Usb/Bootloader/Apm32DfuDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/AtmelDfuDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/AtmelSamBaDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/AvrIspDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/BootloadHidDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/BootloaderDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/BootloaderType.cs,f
+windows/QMK Toolbox/Usb/Bootloader/CaterinaDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/Gd32VDfuDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/HalfKayDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/KiibohdDfuDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/LufaHidDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/LufaMsDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/Stm32DfuDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/Stm32DuinoDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/UsbAspDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/UsbTinyIspDevice.cs,f
+windows/QMK Toolbox/Usb/Bootloader/Wb32DfuDevice.cs,f
+windows/QMK Toolbox/Usb/IUsbDevice.cs,f
+windows/QMK Toolbox/Usb/UsbDevice.cs,f
+windows/QMK Toolbox/Usb/UsbListener.cs,f
+windows/QMK Toolbox/WindowState.cs,f
+windows/install_compiler.iss,f

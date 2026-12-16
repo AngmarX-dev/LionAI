@@ -1,0 +1,16 @@
+.gitignore,f
+LICENSE,f
+README.md,f
+composer.json,f
+phpunit.php,f
+phpunit.xml,f
+src,d
+src/Yandex,d
+src/Yandex/Allure,d
+src/Yandex/Allure/Adapter,d
+src/Yandex/Allure/Adapter/AllureAdapter.php,f
+test,d
+test/Yandex,d
+test/Yandex/Allure,d
+test/Yandex/Allure/Adapter,d
+test/Yandex/Allure/Adapter/AllureAdapterTest.php,f

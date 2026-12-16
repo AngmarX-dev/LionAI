@@ -1,0 +1,128 @@
+.gitattributes,f
+.github,d
+.github/dependabot.yml,f
+.gitignore,f
+.whitesource,f
+LICENSE,f
+README.md,f
+ReactiveETL.MongoDb,d
+ReactiveETL.MongoDb/Helpers,d
+ReactiveETL.MongoDb/Helpers/MongoDbExtensions.cs,f
+ReactiveETL.MongoDb/MongoDbOperation.cs,f
+ReactiveETL.MongoDb/ReactiveETL.MongoDb.csproj,f
+ReactiveETL.MongoDb/SuppressWarnings.cs,f
+ReactiveETL.Tests,d
+ReactiveETL.Tests/AdventureWorks,d
+ReactiveETL.Tests/AdventureWorks/AdworksTests.cs,f
+ReactiveETL.Tests/App.config,f
+ReactiveETL.Tests/Errors,d
+ReactiveETL.Tests/Errors/ErrorsFixture.cs,f
+ReactiveETL.Tests/Files,d
+ReactiveETL.Tests/Files/FileReadTest.txt,f
+ReactiveETL.Tests/Files/FileTest.cs,f
+ReactiveETL.Tests/Files/MySimpleDal.cs,f
+ReactiveETL.Tests/Files/UsingDALFixture.cs,f
+ReactiveETL.Tests/Helper.cs,f
+ReactiveETL.Tests/Joins,d
+ReactiveETL.Tests/Joins/BaseJoinFixture.cs,f
+ReactiveETL.Tests/Joins/JoinFixture.cs,f
+ReactiveETL.Tests/ReactiveETL.Tests.csproj,f
+ReactiveETL.Tests/UsersToPeople,d
+ReactiveETL.Tests/UsersToPeople/BaseUserToPeopleTest.cs,f
+ReactiveETL.Tests/UsersToPeople/User.cs,f
+ReactiveETL.Tests/UsersToPeople/UserRecord.cs,f
+ReactiveETL.Tests/UsersToPeople/UsersToPeopleActions.cs,f
+ReactiveETL.Tests/UsersToPeople/UsersToPeopleTest.cs,f
+ReactiveETL.sln,f
+ReactiveETL,d
+ReactiveETL/AbstractObservableOperation.cs,f
+ReactiveETL/AbstractOperation.cs,f
+ReactiveETL/Activators,d
+ReactiveETL/Activators/CommandActivator.cs,f
+ReactiveETL/Activators/FileWriteActivator.cs,f
+ReactiveETL/Activators/JoinActivator.cs,f
+ReactiveETL/Activators/OperationJoinActivator.cs,f
+ReactiveETL/AnonymousDisposable.cs,f
+ReactiveETL/Constants.cs,f
+ReactiveETL/EtlFullResult.cs,f
+ReactiveETL/EtlResult.cs,f
+ReactiveETL/Exceptions,d
+ReactiveETL/Exceptions/EtlResultException.cs,f
+ReactiveETL/Exceptions/MissingKeyException.cs,f
+ReactiveETL/Exceptions/ParameterCountException.cs,f
+ReactiveETL/Exceptions/ReactiveETLException.cs,f
+ReactiveETL/Files,d
+ReactiveETL/Files/FileEngine.cs,f
+ReactiveETL/Files/FluentFile.cs,f
+ReactiveETL/Helpers,d
+ReactiveETL/Helpers/DbExtensions.cs,f
+ReactiveETL/Helpers/DbHelpers.cs,f
+ReactiveETL/Helpers/FileExtensions.cs,f
+ReactiveETL/Helpers/Helpers.cs,f
+ReactiveETL/Helpers/JoinExtensions.cs,f
+ReactiveETL/Helpers/OperationsExtensions.cs,f
+ReactiveETL/Helpers/RowJoinHelper.cs,f
+ReactiveETL/Helpers/StringExtensions.cs,f
+ReactiveETL/IObservableOperation.cs,f
+ReactiveETL/IOperation.cs,f
+ReactiveETL/Infrastructure,d
+ReactiveETL/Infrastructure/DatabaseSettings.cs,f
+ReactiveETL/Infrastructure/SqlCommandSet.cs,f
+ReactiveETL/Infrastructure/Use.cs,f
+ReactiveETL/Input.cs,f
+ReactiveETL/LogProvider.cs,f
+ReactiveETL/ObjectArrayKeys.cs,f
+ReactiveETL/Operations,d
+ReactiveETL/Operations/ApplyOperation.cs,f
+ReactiveETL/Operations/ConsoleCountOperation.cs,f
+ReactiveETL/Operations/Database,d
+ReactiveETL/Operations/Database/CommandOperation.cs,f
+ReactiveETL/Operations/Database/InputCommandOperation.cs,f
+ReactiveETL/Operations/DispatchGroupOperation.cs,f
+ReactiveETL/Operations/File,d
+ReactiveETL/Operations/File/FileWriteOperation.cs,f
+ReactiveETL/Operations/File/InputFileOperation.cs,f
+ReactiveETL/Operations/FilterOperation.cs,f
+ReactiveETL/Operations/GroupByOperation.cs,f
+ReactiveETL/Operations/InputEnumerableOperation.cs,f
+ReactiveETL/Operations/JoinOperation.cs,f
+ReactiveETL/Operations/RecordOperation.cs,f
+ReactiveETL/Operations/StartOperation.cs,f
+ReactiveETL/Operations/TransformOperation.cs,f
+ReactiveETL/QuackingDictionary.cs,f
+ReactiveETL/ReactiveETL.csproj,f
+ReactiveETL/ReactiveETL.nuspec,f
+ReactiveETL/Row.cs,f
+ReactiveETL/TODO.txt,f
+TestDatabase,d
+TestDatabase/Permissions.sql,f
+TestDatabase/Properties,d
+TestDatabase/Properties/Database.sqlcmdvars,f
+TestDatabase/Properties/Database.sqldeployment,f
+TestDatabase/Properties/Database.sqlpermissions,f
+TestDatabase/Properties/Database.sqlsettings,f
+TestDatabase/Schema Objects,d
+TestDatabase/Schema Objects/Database Level Objects,d
+TestDatabase/Schema Objects/Database Level Objects/Service Broker,d
+TestDatabase/Schema Objects/Database Level Objects/Service Broker/Routes,d
+TestDatabase/Schema Objects/Database Level Objects/Service Broker/Routes/AutoCreatedLocal.route.sql,f
+TestDatabase/Schema Objects/Database Level Objects/Storage,d
+TestDatabase/Schema Objects/Database Level Objects/Storage/Files,d
+TestDatabase/Schema Objects/Database Level Objects/Storage/Files/test.sqlfile.sql,f
+TestDatabase/Schema Objects/Database Level Objects/Storage/Files/test_log.sqlfile.sql,f
+TestDatabase/Schema Objects/Schemas,d
+TestDatabase/Schema Objects/Schemas/dbo,d
+TestDatabase/Schema Objects/Schemas/dbo/Tables,d
+TestDatabase/Schema Objects/Schemas/dbo/Tables/Fibonacci.table.sql,f
+TestDatabase/Schema Objects/Schemas/dbo/Tables/People.table.sql,f
+TestDatabase/Schema Objects/Schemas/dbo/Tables/Roles.table.sql,f
+TestDatabase/Schema Objects/Schemas/dbo/Tables/User2Role.table.sql,f
+TestDatabase/Schema Objects/Schemas/dbo/Tables/Users.table.sql,f
+TestDatabase/Scripts,d
+TestDatabase/Scripts/Post-Deployment,d
+TestDatabase/Scripts/Post-Deployment/Script.PostDeployment.sql,f
+TestDatabase/Scripts/Pre-Deployment,d
+TestDatabase/Scripts/Pre-Deployment/Script.PreDeployment.sql,f
+TestDatabase/TestDatabase.dbproj,f
+TestDatabase/TestDatabase.sqlproj,f
+TestDatabase/TestDatabase_20150513100432.sqlproj,f

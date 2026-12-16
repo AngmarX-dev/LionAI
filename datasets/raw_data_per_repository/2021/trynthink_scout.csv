@@ -1,0 +1,452 @@
+.github,d
+.github/workflows,d
+.github/workflows/tests.yml,f
+.gitignore,f
+1999 Commercial heating and cooling loads component analysis.pdf,f
+1999 Residential heating and cooling loads component analysis.pdf,f
+Com_TLoads_Base.csv,f
+Com_TLoads_Final.txt,f
+LICENSE.md,f
+README.md,f
+Res_TLoads_Base.csv,f
+Res_TLoads_Final.txt,f
+com_mseg.py,f
+com_mseg_tech.py,f
+com_mseg_tech_test.py,f
+com_mseg_test.py,f
+converter.py,f
+cpl_envelope_mels.json,f
+docs,d
+docs/Makefile,f
+docs/_static,d
+docs/_static/css,d
+docs/_static/css/custom.css,f
+docs/analysis_approach.rst,f
+docs/conf.py,f
+docs/ecm_reference.rst,f
+docs/examples,d
+docs/examples/AFDD (Prospective).json,f
+docs/examples/Commercial AC (Multiple TSV).json,f
+docs/examples/Commercial AC (Shape - 8760 Savings).json,f
+docs/examples/Commercial AC (Shape - Daily Savings).json,f
+docs/examples/Commercial AC (Shed).json,f
+docs/examples/Commercial AC (Shift).json,f
+docs/examples/ENERGY STAR LED Bulbs v. 1.2 c. 2012.json,f
+docs/examples/ENERGY STAR Windows v. 6.0.json,f
+docs/examples/Occupant-Centered Controls (Prospective).json,f
+docs/examples/Plug-and-Play Sensors (Prospective).json,f
+docs/examples/Residential Thermoelectric HPWH (Prospective).json,f
+docs/examples/Thermoelastic HP (Prospective).json,f
+docs/examples/Whole Building Submetering (Prospective).json,f
+docs/examples/blank_ecm.json,f
+docs/examples/blank_package_ecms.json,f
+docs/examples/led_troffers.json,f
+docs/examples/led_troffers_high_retrofit.json,f
+docs/examples/sample_8760.csv,f
+docs/images,d
+docs/images/Cost_Effective_Energy_Savings-MAP.png,f
+docs/images/Scout_Diffusion_Example.jpg,f
+docs/images/Scout_OverviewSteps_r1.jpg,f
+docs/images/Shed_Shift_Shape_Diag.jpg,f
+docs/images/TSV_Approach.png,f
+docs/images/Total_Energy-MAP-byECM.png,f
+docs/images/Total_Energy-TP-byECM.png,f
+docs/images/Total_Energy_Savings-MAP-Aggregate.png,f
+docs/images/climatezone-lg.jpeg,f
+docs/images/climatezone-lg.jpg,f
+docs/images/download_image_sm.png,f
+docs/images/eia_emm.jpg,f
+docs/images/state_map.jpg,f
+docs/images/ui_bar_plot_example.jpeg,f
+docs/images/ui_line_plot_example.jpeg,f
+docs/images/ui_radar_plot_example.jpeg,f
+docs/images/ui_scatter_plot_example.jpeg,f
+docs/index.rst,f
+docs/installation_guide.rst,f
+docs/maintenance.rst,f
+docs/make.bat,f
+docs/overview.rst,f
+docs/quick_start_guide.rst,f
+docs/thermal_load_components.rst,f
+docs/tutorials.rst,f
+docs/tutorials_web.rst,f
+ecm_definitions,d
+ecm_definitions/Best Com. Air Sealing (Exist).json,f
+ecm_definitions/Best Com. Air Sealing (New).json,f
+ecm_definitions/Best Commercial Chillers.json,f
+ecm_definitions/Best Commercial Electric HPWH (FS).json,f
+ecm_definitions/Best Commercial Electric HPWH.json,f
+ecm_definitions/Best Commercial Fenestration.json,f
+ecm_definitions/Best Commercial Floors.json,f
+ecm_definitions/Best Commercial Gas Boiler.json,f
+ecm_definitions/Best Commercial Gas Furnace.json,f
+ecm_definitions/Best Commercial Gas Storage WH.json,f
+ecm_definitions/Best Commercial LED Lighting.json,f
+ecm_definitions/Best Commercial Oil Boiler.json,f
+ecm_definitions/Best Commercial Oil Furnace.json,f
+ecm_definitions/Best Commercial Oil WH.json,f
+ecm_definitions/Best Commercial Refrigeration.json,f
+ecm_definitions/Best Commercial Roofs.json,f
+ecm_definitions/Best Commercial Rooftop AC.json,f
+ecm_definitions/Best Commercial Rooftop HP (FS).json,f
+ecm_definitions/Best Commercial Rooftop HP.json,f
+ecm_definitions/Best Commercial Walls.json,f
+ecm_definitions/Best Res. Air Sealing (Exist).json,f
+ecm_definitions/Best Res. Air Sealing (New).json,f
+ecm_definitions/Best Residential Air Source HP (FS).json,f
+ecm_definitions/Best Residential Air Source HP.json,f
+ecm_definitions/Best Residential Central AC.json,f
+ecm_definitions/Best Residential Clothes Washer.json,f
+ecm_definitions/Best Residential Electric Dryer (FS).json,f
+ecm_definitions/Best Residential Electric Dryer.json,f
+ecm_definitions/Best Residential Electric HPWH (FS).json,f
+ecm_definitions/Best Residential Electric HPWH.json,f
+ecm_definitions/Best Residential Electric Resist. WH.json,f
+ecm_definitions/Best Residential Floors.json,f
+ecm_definitions/Best Residential Gas Boiler.json,f
+ecm_definitions/Best Residential Gas Dryer.json,f
+ecm_definitions/Best Residential Gas Furnace.json,f
+ecm_definitions/Best Residential Gas Inst. WH.json,f
+ecm_definitions/Best Residential Gas Storage WH.json,f
+ecm_definitions/Best Residential LED Lighting.json,f
+ecm_definitions/Best Residential Oil Boiler.json,f
+ecm_definitions/Best Residential Oil Furnace.json,f
+ecm_definitions/Best Residential Oil WH.json,f
+ecm_definitions/Best Residential Refrigerator.json,f
+ecm_definitions/Best Residential Resist. WH (FS).json,f
+ecm_definitions/Best Residential Roof.json,f
+ecm_definitions/Best Residential Room AC.json,f
+ecm_definitions/Best Residential Walls.json,f
+ecm_definitions/Best Residential Windows.json,f
+"ecm_definitions/Com. Air Sealing (Exist), 90.1 c. 2019.json",f
+"ecm_definitions/Com. Air Sealing (New), 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Chillers, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Elec. WH, 90.1 c. 2019 (FS).json",f
+"ecm_definitions/Commercial Electric WH, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Fenestration, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Floors, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Gas Boiler, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Gas Furnace, 90.1 c. 2019 S2.json",f
+"ecm_definitions/Commercial Gas Furnace, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Oil Boiler, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Oil Furnace, 90.1 c. 2019 S2.json",f
+"ecm_definitions/Commercial Oil Furnace, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Oil WH, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Roofs, 90.1 c. 2019.json",f
+"ecm_definitions/Commercial Walls, 90.1 c. 2019.json",f
+ecm_definitions/ENERGY STAR Air Source HP CC v. 6.0 (FS).json,f
+ecm_definitions/ENERGY STAR Air Source HP CC v. 6.0.json,f
+ecm_definitions/ENERGY STAR Air Source HP v. 6.0 (FS).json,f
+ecm_definitions/ENERGY STAR Air Source HP v. 6.0.json,f
+ecm_definitions/ENERGY STAR Central AC v. 6.0.json,f
+ecm_definitions/ENERGY STAR Clothes Washer v. 8.0.json,f
+ecm_definitions/ENERGY STAR Commercial Gas WH v. 2.0.json,f
+ecm_definitions/ENERGY STAR Commercial LED Lighting.json,f
+ecm_definitions/ENERGY STAR Electric Dryers v. 1.1 (FS).json,f
+ecm_definitions/ENERGY STAR Electric Dryers v. 1.1.json,f
+ecm_definitions/ENERGY STAR Electric HPWH v. 2.0 (Com.).json,f
+ecm_definitions/ENERGY STAR Electric HPWH v. 4.0 (Res.).json,f
+ecm_definitions/ENERGY STAR Fluorescent Bulbs v. 2.2.json,f
+ecm_definitions/ENERGY STAR Gas Boiler v. 3.0.json,f
+ecm_definitions/ENERGY STAR Gas Dryers v. 1.1.json,f
+ecm_definitions/ENERGY STAR Gas Furnace v. 4.1.json,f
+ecm_definitions/ENERGY STAR Gas Inst. WH v. 3.2.json,f
+ecm_definitions/ENERGY STAR Gas Storage WH v. 3.2.json,f
+ecm_definitions/ENERGY STAR HPWH v. 2.0 (Com.) (FS).json,f
+ecm_definitions/ENERGY STAR HPWH v. 4.0 (Res.) (FS).json,f
+ecm_definitions/ENERGY STAR LED Bulbs v. 2.2.json,f
+ecm_definitions/ENERGY STAR Oil Boiler v. 3.0.json,f
+ecm_definitions/ENERGY STAR Oil Furnace v. 4.1.json,f
+ecm_definitions/ENERGY STAR RTU v. 2.2.json,f
+ecm_definitions/ENERGY STAR Refrigerator v. 5.0.json,f
+ecm_definitions/ENERGY STAR Rooftop HP v. 3.1 (FS).json,f
+ecm_definitions/ENERGY STAR Rooftop HP v. 3.1.json,f
+ecm_definitions/ENERGY STAR Room AC v. 4.2.json,f
+ecm_definitions/ENERGY STAR Solar WH v. 3.2 (FS).json,f
+ecm_definitions/ENERGY STAR Solar WH v. 3.2.json,f
+ecm_definitions/ENERGY STAR Windows v. 6.0.json,f
+ecm_definitions/Prospective AFDD + Submetering 2030.json,f
+ecm_definitions/Prospective Com. Comfort Ctl. 2030.json,f
+ecm_definitions/Prospective Com. Occupancy Ctl. 2030.json,f
+ecm_definitions/Prospective Commercial AVCT HVAC (FS).json,f
+ecm_definitions/Prospective Commercial AVCT HVAC.json,f
+ecm_definitions/Prospective Commercial Adv Refrigerator.json,f
+ecm_definitions/Prospective Commercial Air Seal (Exist).json,f
+ecm_definitions/Prospective Commercial Air Seal (New).json,f
+ecm_definitions/Prospective Commercial CCHP (FS).json,f
+ecm_definitions/Prospective Commercial CCHP.json,f
+ecm_definitions/Prospective Commercial CI Walls.json,f
+ecm_definitions/Prospective Commercial CO2 HPWH (FS).json,f
+ecm_definitions/Prospective Commercial CO2 HPWH.json,f
+ecm_definitions/Prospective Commercial Comfort Ctl..json,f
+ecm_definitions/Prospective Commercial Daylighting.json,f
+ecm_definitions/Prospective Commercial Integrated NGHP.json,f
+ecm_definitions/Prospective Commercial NG Sorption HPWH.json,f
+ecm_definitions/Prospective Commercial NGHP.json,f
+ecm_definitions/Prospective Commercial NVC HPWH (FS).json,f
+ecm_definitions/Prospective Commercial NVC HPWH.json,f
+ecm_definitions/Prospective Commercial NVC HVAC (FS).json,f
+ecm_definitions/Prospective Commercial NVC HVAC.json,f
+ecm_definitions/Prospective Commercial NVC Refrigerator.json,f
+ecm_definitions/Prospective Commercial Non-CO2 HPWH (FS).json,f
+ecm_definitions/Prospective Commercial Non-CO2 HPWH.json,f
+ecm_definitions/Prospective Commercial Occupancy Ctl..json,f
+ecm_definitions/Prospective Commercial Roofs.json,f
+ecm_definitions/Prospective Commercial SSL.json,f
+ecm_definitions/Prospective Commercial Windows (Dynamic).json,f
+ecm_definitions/Prospective Commercial Windows (High-R).json,f
+ecm_definitions/Prospective Res. Comfort Ctl. 2030.json,f
+ecm_definitions/Prospective Res. Non-CO2 HPWH (FS).json,f
+ecm_definitions/Prospective Res. Occupancy Ctl. 2030.json,f
+ecm_definitions/Prospective Residential AVCT HVAC (FS).json,f
+ecm_definitions/Prospective Residential AVCT HVAC.json,f
+ecm_definitions/Prospective Residential Adv Refrigerator.json,f
+ecm_definitions/Prospective Residential Air Seal (Exist).json,f
+ecm_definitions/Prospective Residential Air Seal (New).json,f
+ecm_definitions/Prospective Residential CCHP (FS).json,f
+ecm_definitions/Prospective Residential CCHP.json,f
+ecm_definitions/Prospective Residential CI Walls.json,f
+ecm_definitions/Prospective Residential CO2 HPWH (FS).json,f
+ecm_definitions/Prospective Residential CO2 HPWH.json,f
+ecm_definitions/Prospective Residential Comfort Ctl..json,f
+ecm_definitions/Prospective Residential Foundations.json,f
+ecm_definitions/Prospective Residential HP Dryer (FS).json,f
+ecm_definitions/Prospective Residential HP Dryer.json,f
+ecm_definitions/Prospective Residential Integrated ASHP (FS).json,f
+ecm_definitions/Prospective Residential Integrated ASHP.json,f
+ecm_definitions/Prospective Residential Integrated NGHP.json,f
+ecm_definitions/Prospective Residential NG Sorption HPWH.json,f
+ecm_definitions/Prospective Residential NGHP.json,f
+ecm_definitions/Prospective Residential NVC HPWH (FS).json,f
+ecm_definitions/Prospective Residential NVC HPWH.json,f
+ecm_definitions/Prospective Residential NVC HVAC (FS).json,f
+ecm_definitions/Prospective Residential NVC HVAC.json,f
+ecm_definitions/Prospective Residential NVC Refrigerator.json,f
+ecm_definitions/Prospective Residential Non-CO2 HPWH (FS).json,f
+ecm_definitions/Prospective Residential Non-CO2 HPWH.json,f
+ecm_definitions/Prospective Residential Occupancy Ctl..json,f
+ecm_definitions/Prospective Residential SSL.json,f
+ecm_definitions/Prospective Residential Windows (Dynamic).json,f
+ecm_definitions/Prospective Residential Windows (High-R).json,f
+"ecm_definitions/Res. Air Sealing (Exist), IECC c. 2021.json",f
+"ecm_definitions/Res. Air Sealing (New), IECC c. 2021.json",f
+"ecm_definitions/Residential Floors, IECC c. 2021.json",f
+"ecm_definitions/Residential Oil WH, 90.1 c. 2019.json",f
+"ecm_definitions/Residential Roof, IECC c. 2021.json",f
+"ecm_definitions/Residential Walls, IECC c. 2021.json",f
+ecm_definitions/energyplus_data,d
+ecm_definitions/energyplus_data/energyplus_test_fail,d
+ecm_definitions/energyplus_data/energyplus_test_fail/fullservicerestaurant_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok,d
+ecm_definitions/energyplus_data/energyplus_test_ok/fullservicerestaurant_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/hospital_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/primaryschool_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/savings_shapes,d
+ecm_definitions/energyplus_data/energyplus_test_ok/savings_shapes/sample full 8760.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/secondaryschool_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/energyplus_test_ok/smallhotel_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/fullservicerestaurant_scout_2016-07-23-16-03-52.csv,f
+ecm_definitions/energyplus_data/midriseapartment_scout_2016-07-23-16-40-25.csv,f
+ecm_definitions/energyplus_data/primaryschool_scout_2016-07-23-16-25-59.csv,f
+ecm_definitions/energyplus_data/quickservicerestaurant_scout_2016-07-23-15-59-34.csv,f
+ecm_definitions/energyplus_data/retailstandalone_scout_2016-07-23-17-35-07.csv,f
+ecm_definitions/energyplus_data/retailstripmall_scout_2016-07-23-18-03-54.csv,f
+ecm_definitions/energyplus_data/savings_shapes,d
+ecm_definitions/energyplus_data/savings_shapes/.gitignore,f
+ecm_definitions/energyplus_data/warehouse_scout_2016-07-23-15-54-27.csv,f
+ecm_definitions/package_ecms.json,f
+ecm_prep.py,f
+ecm_prep_test.py,f
+eia_file.py,f
+final_mseg_converter.py,f
+final_mseg_converter_test.py,f
+glob_run_vars_test.json,f
+gruntfile.js,f
+htcl_totals.py,f
+htcl_totals_test.py,f
+metadata.json,f
+microsegments.json,f
+mseg.py,f
+mseg_meta.py,f
+mseg_meta_test.py,f
+mseg_techdata.py,f
+mseg_techdata_test.py,f
+mseg_test.py,f
+package.json,f
+plots.R,f
+plots_shell.R,f
+results,d
+results/plots,d
+results/plots/max_adopt_potential,d
+results/plots/max_adopt_potential/co2,d
+results/plots/max_adopt_potential/co2/.gitignore,f
+results/plots/max_adopt_potential/cost,d
+results/plots/max_adopt_potential/cost/.gitignore,f
+results/plots/max_adopt_potential/energy,d
+results/plots/max_adopt_potential/energy/.gitignore,f
+results/plots/tech_potential,d
+results/plots/tech_potential/co2,d
+results/plots/tech_potential/co2/.gitignore,f
+results/plots/tech_potential/cost,d
+results/plots/tech_potential/cost/.gitignore,f
+results/plots/tech_potential/energy,d
+results/plots/tech_potential/energy/.gitignore,f
+run.py,f
+run_setup.py,f
+run_setup_test.py,f
+run_test.py,f
+supporting_data,d
+supporting_data/convert_data,d
+supporting_data/convert_data/EIA_State_Price_Emissions_Baselines_2019.csv,f
+supporting_data/convert_data/cbecs_sf_byvintage.json,f
+supporting_data/convert_data/cpi.csv,f
+supporting_data/convert_data/ecm_cost_convert.json,f
+supporting_data/convert_data/emm_region_emissions_prices-decarb.json,f
+supporting_data/convert_data/emm_region_emissions_prices-updated.json,f
+supporting_data/convert_data/emm_region_emissions_prices.json,f
+supporting_data/convert_data/epa_costs.csv,f
+supporting_data/convert_data/geo_map,d
+supporting_data/convert_data/geo_map/AIA_Cdiv_ColSums.txt,f
+supporting_data/convert_data/geo_map/AIA_EMM_ColSums.txt,f
+supporting_data/convert_data/geo_map/AIA_State_ColSums.txt,f
+supporting_data/convert_data/geo_map/ASH_EMM_ColSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_Czone_ColSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_Czone_RowSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Dist_RowSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Elec_ColSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Elec_RowSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_EMM_NG_RowSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_State_AllFuels_RowSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_State_Dist_RowSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_State_Elec_RowSums.txt,f
+supporting_data/convert_data/geo_map/Com_Cdiv_State_NG_RowSums.txt,f
+supporting_data/convert_data/geo_map/EMM_State_ColSums.txt,f
+supporting_data/convert_data/geo_map/IECC_AIA_ColSums.txt,f
+supporting_data/convert_data/geo_map/IECC_EMM_ColSums.txt,f
+supporting_data/convert_data/geo_map/IECC_State_ColSums.txt,f
+supporting_data/convert_data/geo_map/NElec_Cdiv_EMM_ColSums.txt,f
+supporting_data/convert_data/geo_map/NElec_Cdiv_EMM_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_Czone_ColSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_Czone_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Dist_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Elec_ColSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Elec_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_EMM_NG_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Other_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_State_AllFuels_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_State_Dist_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_State_Elec_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_State_NG_RowSums.txt,f
+supporting_data/convert_data/geo_map/Res_Cdiv_State_Other_RowSums.txt,f
+supporting_data/convert_data/hp_convert_rates.json,f
+supporting_data/convert_data/pop_map.csv,f
+supporting_data/convert_data/site_source_co2_conversions-ce.json,f
+supporting_data/convert_data/site_source_co2_conversions-decarb.json,f
+supporting_data/convert_data/site_source_co2_conversions.json,f
+supporting_data/convert_data/state_emissions_prices-updated.json,f
+supporting_data/convert_data/test,d
+supporting_data/convert_data/test/ASH_EMM_Mapping_USAMainland.txt,f
+supporting_data/ecm_competition_data,d
+supporting_data/ecm_competition_data/.gitignore,f
+supporting_data/eff_fs_splt_data,d
+supporting_data/eff_fs_splt_data/.gitignore,f
+supporting_data/stock_energy_tech_data,d
+supporting_data/stock_energy_tech_data/cpl_res_com_cdiv.gz,f
+supporting_data/stock_energy_tech_data/cpl_res_com_cz.json,f
+supporting_data/stock_energy_tech_data/cpl_res_com_emm.gz,f
+supporting_data/stock_energy_tech_data/htcl_totals-ce.json,f
+supporting_data/stock_energy_tech_data/htcl_totals-ce_emm.json,f
+supporting_data/stock_energy_tech_data/htcl_totals-ce_state.json,f
+supporting_data/stock_energy_tech_data/htcl_totals-site.json,f
+supporting_data/stock_energy_tech_data/htcl_totals-site_emm.json,f
+supporting_data/stock_energy_tech_data/htcl_totals-site_state.json,f
+supporting_data/stock_energy_tech_data/htcl_totals.json,f
+supporting_data/stock_energy_tech_data/htcl_totals_decarb.json,f
+supporting_data/stock_energy_tech_data/htcl_totals_emm.json,f
+supporting_data/stock_energy_tech_data/htcl_totals_emm_decarb.json,f
+supporting_data/stock_energy_tech_data/htcl_totals_state.json,f
+supporting_data/stock_energy_tech_data/mseg_res_com_cz.json,f
+supporting_data/stock_energy_tech_data/mseg_res_com_emm.json,f
+supporting_data/stock_energy_tech_data/mseg_res_com_state.gz,f
+supporting_data/tsv_data,d
+supporting_data/tsv_data/test,d
+supporting_data/tsv_data/test/tsv_hrs.csv,f
+supporting_data/tsv_data/tsv_carbon-decarb.gz,f
+supporting_data/tsv_data/tsv_carbon.gz,f
+supporting_data/tsv_data/tsv_cost-decarb.gz,f
+supporting_data/tsv_data/tsv_cost.gz,f
+supporting_data/tsv_data/tsv_hrs_net_hr.csv,f
+supporting_data/tsv_data/tsv_hrs_net_ref.csv,f
+supporting_data/tsv_data/tsv_hrs_tot_hr.csv,f
+supporting_data/tsv_data/tsv_hrs_tot_ref.csv,f
+supporting_data/tsv_data/tsv_load.gz,f
+web,d
+web/ecm_definitions,d
+web/ecm_definitions/Prospective AFDD + Submetering 2030.json,f
+web/ecm_definitions/Prospective Com. Comfort Ctl. 2030.json,f
+web/ecm_definitions/Prospective Com. Occupancy Ctl. 2030.json,f
+web/ecm_definitions/Prospective Commercial AVCT HVAC (FS).json,f
+web/ecm_definitions/Prospective Commercial AVCT HVAC.json,f
+web/ecm_definitions/Prospective Commercial Adv Refrigerator.json,f
+web/ecm_definitions/Prospective Commercial Air Seal (Exist).json,f
+web/ecm_definitions/Prospective Commercial Air Seal (New).json,f
+web/ecm_definitions/Prospective Commercial CCHP (FS).json,f
+web/ecm_definitions/Prospective Commercial CCHP.json,f
+web/ecm_definitions/Prospective Commercial CI Walls.json,f
+web/ecm_definitions/Prospective Commercial CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Commercial CO2 HPWH.json,f
+web/ecm_definitions/Prospective Commercial Comfort Ctl..json,f
+web/ecm_definitions/Prospective Commercial Daylighting.json,f
+web/ecm_definitions/Prospective Commercial Integrated NGHP.json,f
+web/ecm_definitions/Prospective Commercial NG Sorption HPWH.json,f
+web/ecm_definitions/Prospective Commercial NGHP.json,f
+web/ecm_definitions/Prospective Commercial NVC HPWH (FS).json,f
+web/ecm_definitions/Prospective Commercial NVC HPWH.json,f
+web/ecm_definitions/Prospective Commercial NVC HVAC (FS).json,f
+web/ecm_definitions/Prospective Commercial NVC HVAC.json,f
+web/ecm_definitions/Prospective Commercial NVC Refrigerator.json,f
+web/ecm_definitions/Prospective Commercial Non-CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Commercial Non-CO2 HPWH.json,f
+web/ecm_definitions/Prospective Commercial Occupancy Ctl..json,f
+web/ecm_definitions/Prospective Commercial Roofs.json,f
+web/ecm_definitions/Prospective Commercial SSL.json,f
+web/ecm_definitions/Prospective Commercial Windows (Dynamic).json,f
+web/ecm_definitions/Prospective Commercial Windows (High-R).json,f
+web/ecm_definitions/Prospective Res. Comfort Ctl. 2030.json,f
+web/ecm_definitions/Prospective Res. Non-CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Res. Occupancy Ctl. 2030.json,f
+web/ecm_definitions/Prospective Residential AVCT HVAC (FS).json,f
+web/ecm_definitions/Prospective Residential AVCT HVAC.json,f
+web/ecm_definitions/Prospective Residential Adv Refrigerator.json,f
+web/ecm_definitions/Prospective Residential Air Seal (Exist).json,f
+web/ecm_definitions/Prospective Residential Air Seal (New).json,f
+web/ecm_definitions/Prospective Residential CCHP (FS).json,f
+web/ecm_definitions/Prospective Residential CCHP.json,f
+web/ecm_definitions/Prospective Residential CI Walls.json,f
+web/ecm_definitions/Prospective Residential CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Residential CO2 HPWH.json,f
+web/ecm_definitions/Prospective Residential Comfort Ctl..json,f
+web/ecm_definitions/Prospective Residential Foundations.json,f
+web/ecm_definitions/Prospective Residential HP Dryer (FS).json,f
+web/ecm_definitions/Prospective Residential HP Dryer.json,f
+web/ecm_definitions/Prospective Residential Integrated ASHP (FS).json,f
+web/ecm_definitions/Prospective Residential Integrated ASHP.json,f
+web/ecm_definitions/Prospective Residential Integrated NGHP.json,f
+web/ecm_definitions/Prospective Residential NG Sorption HPWH.json,f
+web/ecm_definitions/Prospective Residential NGHP.json,f
+web/ecm_definitions/Prospective Residential NVC HPWH (FS).json,f
+web/ecm_definitions/Prospective Residential NVC HPWH.json,f
+web/ecm_definitions/Prospective Residential NVC HVAC (FS).json,f
+web/ecm_definitions/Prospective Residential NVC HVAC.json,f
+web/ecm_definitions/Prospective Residential NVC Refrigerator.json,f
+web/ecm_definitions/Prospective Residential Non-CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Residential Non-CO2 HPWH.json,f
+web/ecm_definitions/Prospective Residential Occupancy Ctl..json,f
+web/ecm_definitions/Prospective Residential SSL.json,f
+web/ecm_definitions/Prospective Residential Windows (Dynamic).json,f
+web/ecm_definitions/Prospective Residential Windows (High-R).json,f
+web/ecm_definitions/package_ecms.json,f
+web/ecm_prep_web.json,f
+web/ecm_results_web.json,f
+web/mseg_res_com_cz_web.json,f
+web/site_source_co2_conversions_web.json,f

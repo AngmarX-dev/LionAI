@@ -1,0 +1,841 @@
+.github,d
+.github/workflows,d
+.github/workflows/add_identifiers.yml,f
+.github/workflows/auto_version_dev.yml,f
+.github/workflows/build_LoopFollow.yml,f
+.github/workflows/create_certs.yml,f
+.github/workflows/lint.yml,f
+.github/workflows/validate_secrets.yml,f
+.github/workflows/warn_main_pr.yml,f
+.gitignore,f
+BuildDetails.plist,f
+BuildTools,d
+BuildTools/Package.swift,f
+Config.xcconfig,f
+Gemfile,f
+Gemfile.lock,f
+LICENSE,f
+LoopFollow.xcodeproj,d
+LoopFollow.xcodeproj/project.pbxproj,f
+LoopFollow.xcodeproj/project.xcworkspace,d
+LoopFollow.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+LoopFollow.xcodeproj/project.xcworkspace/xcshareddata,d
+LoopFollow.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+LoopFollow.xcodeproj/xcuserdata,d
+LoopFollow.xcodeproj/xcuserdata/jon.xcuserdatad,d
+LoopFollow.xcodeproj/xcuserdata/jon.xcuserdatad/xcdebugger,d
+LoopFollow.xcodeproj/xcuserdata/jon.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+LoopFollow.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes,d
+LoopFollow.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes/xcschememanagement.plist,f
+LoopFollow.xcworkspace,d
+LoopFollow.xcworkspace/contents.xcworkspacedata,f
+LoopFollow.xcworkspace/xcshareddata,d
+LoopFollow.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+LoopFollow.xcworkspace/xcshareddata/xcschemes,d
+LoopFollow.xcworkspace/xcshareddata/xcschemes/LoopFollow.xcscheme,f
+LoopFollow.xcworkspace/xcuserdata,d
+LoopFollow.xcworkspace/xcuserdata/jon.xcuserdatad,d
+LoopFollow.xcworkspace/xcuserdata/jon.xcuserdatad/UserInterfaceState.xcuserstate,f
+LoopFollow.xcworkspace/xcuserdata/jon.xcuserdatad/xcdebugger,d
+LoopFollow.xcworkspace/xcuserdata/jon.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+LoopFollow,d
+LoopFollow/Alarm,d
+LoopFollow/Alarm/AddAlarm,d
+LoopFollow/Alarm/AddAlarm/AddAlarmSheet.swift,f
+LoopFollow/Alarm/AddAlarm/AlarmTile.swift,f
+LoopFollow/Alarm/Alarm+byPriorityThenSpec.swift,f
+LoopFollow/Alarm/Alarm.swift,f
+LoopFollow/Alarm/AlarmCondition,d
+LoopFollow/Alarm/AlarmCondition/AlarmCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/BatteryCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/BatteryDropCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/BuildExpireCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/COBCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/FastDropCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/FastRiseCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/FutureCarbsCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/HighBGCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/IOBCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/LowBGCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/MissedBolusCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/MissedReadingCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/NotLoopingCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/OverrideEndCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/OverrideStartCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/PumpBatteryCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/PumpChangeCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/PumpVolumeCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/RecBolusCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/SensorAgeCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/TempTargetEndCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/TempTargetStartCondition.swift,f
+LoopFollow/Alarm/AlarmCondition/TemporaryCondition.swift,f
+LoopFollow/Alarm/AlarmConfiguration.swift,f
+LoopFollow/Alarm/AlarmData.swift,f
+LoopFollow/Alarm/AlarmEditing,d
+LoopFollow/Alarm/AlarmEditing/AlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Components,d
+LoopFollow/Alarm/AlarmEditing/Components/AlarmActiveSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/AlarmAudioSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/AlarmBGLimitSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/AlarmBGSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/AlarmGeneralSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/AlarmSnoozeSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/AlarmStepperSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/DeleteAlarmSection.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/InfoBanner.swift,f
+LoopFollow/Alarm/AlarmEditing/Components/SoundFile.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors,d
+LoopFollow/Alarm/AlarmEditing/Editors/BatteryDropAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/BuildExpireAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/COBAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/FastDropAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/FastRiseAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/FutureCarbsAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/HighBgAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/IOBAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/LowBgAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/MissedBolusAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/MissedReadingEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/NotLoopingAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/OverrideEndAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/OverrideStartAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/PhoneBatteryAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/PumpBatteryAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/PumpChangeAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/PumpVolumeAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/RecBolusAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/SensorAgeAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/TempTargetEndAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/TempTargetStartAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmEditing/Editors/TemporaryAlarmEditor.swift,f
+LoopFollow/Alarm/AlarmListView.swift,f
+LoopFollow/Alarm/AlarmManager.swift,f
+LoopFollow/Alarm/AlarmSettingsView.swift,f
+LoopFollow/Alarm/AlarmType,d
+LoopFollow/Alarm/AlarmType/AlarmType+Snooze.swift,f
+LoopFollow/Alarm/AlarmType/AlarmType+SortDirection.swift,f
+LoopFollow/Alarm/AlarmType/AlarmType+canAcknowledge.swift,f
+LoopFollow/Alarm/AlarmType/AlarmType+timeUnit.swift,f
+LoopFollow/Alarm/AlarmType/AlarmType.swift,f
+LoopFollow/Alarm/AlarmsContainerView.swift,f
+LoopFollow/Alarm/DataStructs,d
+LoopFollow/Alarm/DataStructs/BolusEntry.swift,f
+LoopFollow/Alarm/DataStructs/CarbSample.swift,f
+LoopFollow/Alarm/DataStructs/GlucoseValue.swift,f
+LoopFollow/Alarm/DataStructs/PendingFutureCarb.swift,f
+LoopFollow/Alarm/SnoozeState.swift,f
+LoopFollow/Application,d
+LoopFollow/Application/AppDelegate.swift,f
+LoopFollow/Application/Base.lproj,d
+LoopFollow/Application/Base.lproj/LaunchScreen.storyboard,f
+LoopFollow/Application/Base.lproj/Main.storyboard,f
+LoopFollow/Application/SceneDelegate.swift,f
+LoopFollow/BackgroundRefresh,d
+LoopFollow/BackgroundRefresh/BT,d
+LoopFollow/BackgroundRefresh/BT/BLEDevice.swift,f
+LoopFollow/BackgroundRefresh/BT/BLEDeviceSelectionView.swift,f
+LoopFollow/BackgroundRefresh/BT/BLEManager.swift,f
+LoopFollow/BackgroundRefresh/BT/BluetoothDevice.swift,f
+LoopFollow/BackgroundRefresh/BT/BluetoothDeviceDelegate.swift,f
+LoopFollow/BackgroundRefresh/BT/Devices,d
+LoopFollow/BackgroundRefresh/BT/Devices/DexcomHeartbeatBluetoothDevice.swift,f
+LoopFollow/BackgroundRefresh/BT/Devices/OmnipodDashHeartbeatBluetoothTransmitter.swift,f
+LoopFollow/BackgroundRefresh/BT/Devices/RileyLinkHeartbeatBluetoothDevice.swift,f
+LoopFollow/BackgroundRefresh/BT/DexcomG7HeartBeat.swift,f
+LoopFollow/BackgroundRefresh/BackgroundRefreshSettingsView.swift,f
+LoopFollow/BackgroundRefresh/BackgroundRefreshSettingsViewModel.swift,f
+LoopFollow/BackgroundRefresh/BackgroundRefreshType.swift,f
+LoopFollow/Contact,d
+LoopFollow/Contact/ContactColorMode.swift,f
+LoopFollow/Contact/ContactColorOption.swift,f
+LoopFollow/Contact/ContactImageUpdater.swift,f
+LoopFollow/Contact/ContactIncludeOption.swift,f
+LoopFollow/Contact/ContactType.swift,f
+LoopFollow/Controllers,d
+LoopFollow/Controllers/AlarmSound.swift,f
+LoopFollow/Controllers/BackgroundAlertManager.swift,f
+LoopFollow/Controllers/Graphs.swift,f
+LoopFollow/Controllers/MainViewController+updateStats.swift,f
+LoopFollow/Controllers/NightScout.swift,f
+LoopFollow/Controllers/Nightscout,d
+LoopFollow/Controllers/Nightscout/BGData.swift,f
+LoopFollow/Controllers/Nightscout/CAge.swift,f
+LoopFollow/Controllers/Nightscout/DeviceStatus.swift,f
+LoopFollow/Controllers/Nightscout/DeviceStatusLoop.swift,f
+LoopFollow/Controllers/Nightscout/DeviceStatusOpenAPS.swift,f
+LoopFollow/Controllers/Nightscout/IAge.swift,f
+LoopFollow/Controllers/Nightscout/NSProfile.swift,f
+LoopFollow/Controllers/Nightscout/Profile.swift,f
+LoopFollow/Controllers/Nightscout/ProfileManager.swift,f
+LoopFollow/Controllers/Nightscout/SAge.swift,f
+LoopFollow/Controllers/Nightscout/Treatments.swift,f
+LoopFollow/Controllers/Nightscout/Treatments,d
+LoopFollow/Controllers/Nightscout/Treatments/BGCheck.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/Basals.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/Bolus.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/Carbs.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/InsulinCartridgeChange.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/Notes.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/Overrides.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/ResumePump.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/SMB.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/SensorStart.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/SiteChange.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/SuspendPump.swift,f
+LoopFollow/Controllers/Nightscout/Treatments/TemporaryTarget.swift,f
+LoopFollow/Controllers/SpeakBG.swift,f
+LoopFollow/Controllers/Stats.swift,f
+LoopFollow/Controllers/Timers.swift,f
+LoopFollow/Controllers/VolumeButtonHandler.swift,f
+LoopFollow/Extensions,d
+LoopFollow/Extensions/Binding+Optional.swift,f
+LoopFollow/Extensions/EKEventStore+Extensions.swift,f
+LoopFollow/Extensions/HKQuantity+AnyConvertible.swift,f
+LoopFollow/Extensions/HKUnit+Extensions.swift,f
+LoopFollow/Extensions/ShareClientExtension.swift,f
+LoopFollow/Extensions/UIViewExtension.swift,f
+LoopFollow/Extensions/UUID+Identifiable.swift,f
+LoopFollow/Helpers,d
+LoopFollow/Helpers/APNsCredentialValidator.swift,f
+LoopFollow/Helpers/AnyConvertible.swift,f
+LoopFollow/Helpers/AppConstants.swift,f
+LoopFollow/Helpers/AppVersionManager.swift,f
+LoopFollow/Helpers/AppearanceMode.swift,f
+LoopFollow/Helpers/AuthService.swift,f
+LoopFollow/Helpers/BackgroundRefreshManager.swift,f
+LoopFollow/Helpers/BackgroundTaskAudio.swift,f
+LoopFollow/Helpers/BinaryFloatingPoint+localized.swift,f
+LoopFollow/Helpers/BuildDetails.swift,f
+LoopFollow/Helpers/Chart.swift,f
+LoopFollow/Helpers/CycleHelper.swift,f
+LoopFollow/Helpers/DataStructs.swift,f
+LoopFollow/Helpers/DateExtensions.swift,f
+LoopFollow/Helpers/DateTime.swift,f
+LoopFollow/Helpers/DictionaryKeyPath.swift,f
+LoopFollow/Helpers/GitHubService.swift,f
+LoopFollow/Helpers/Globals.swift,f
+LoopFollow/Helpers/GlucoseConversion.swift,f
+LoopFollow/Helpers/InsulinFormatter.swift,f
+LoopFollow/Helpers/InsulinPrecisionManager.swift,f
+LoopFollow/Helpers/JWTManager.swift,f
+LoopFollow/Helpers/Localizer.swift,f
+LoopFollow/Helpers/LogRedactor.swift,f
+LoopFollow/Helpers/Mobileprovision.swift,f
+LoopFollow/Helpers/NightscoutUtils.swift,f
+LoopFollow/Helpers/ObservationToken.swift,f
+LoopFollow/Helpers/PredictionDisplayType.swift,f
+LoopFollow/Helpers/QRCodeGenerator.swift,f
+LoopFollow/Helpers/TOTPGenerator.swift,f
+LoopFollow/Helpers/TabPosition.swift,f
+LoopFollow/Helpers/Telemetry.swift,f
+LoopFollow/Helpers/TextFieldWithToolBar.swift,f
+LoopFollow/Helpers/TimeOfDay.swift,f
+LoopFollow/Helpers/Views,d
+LoopFollow/Helpers/Views/ActionRow.swift,f
+LoopFollow/Helpers/Views/BGPicker.swift,f
+LoopFollow/Helpers/Views/ErrorMessageView.swift,f
+LoopFollow/Helpers/Views/Glyph.swift,f
+LoopFollow/Helpers/Views/HKQuantityInputView.swift,f
+LoopFollow/Helpers/Views/LinkRow.swift,f
+LoopFollow/Helpers/Views/LoadingButtonView.swift,f
+LoopFollow/Helpers/Views/NavigationRow.swift,f
+LoopFollow/Helpers/Views/QRCodeDisplayView.swift,f
+LoopFollow/Helpers/Views/SettingsStepperRow.swift,f
+LoopFollow/Helpers/Views/SimpleQRCodeScannerView.swift,f
+LoopFollow/Helpers/Views/TogglableSecureInput.swift,f
+LoopFollow/Helpers/carbBolusArrays.swift,f
+LoopFollow/Helpers/isOnPhoneCall.swift,f
+LoopFollow/Info.plist,f
+LoopFollow/InfoDisplaySettings,d
+LoopFollow/InfoDisplaySettings/InfoDisplaySettingsView.swift,f
+LoopFollow/InfoDisplaySettings/InfoDisplaySettingsViewModel.swift,f
+LoopFollow/InfoTable,d
+LoopFollow/InfoTable/InfoData.swift,f
+LoopFollow/InfoTable/InfoDataSeparator.swift,f
+LoopFollow/InfoTable/InfoManager.swift,f
+LoopFollow/InfoTable/InfoType.swift,f
+LoopFollow/LiveActivity,d
+LoopFollow/LiveActivity/APNSClient.swift,f
+LoopFollow/LiveActivity/AppGroupID.swift,f
+LoopFollow/LiveActivity/GlucoseLiveActivityAttributes.swift,f
+LoopFollow/LiveActivity/GlucoseSnapshot.swift,f
+LoopFollow/LiveActivity/GlucoseSnapshotBuilder.swift,f
+LoopFollow/LiveActivity/GlucoseSnapshotStore.swift,f
+LoopFollow/LiveActivity/LAAppGroupSettings.swift,f
+LoopFollow/LiveActivity/LALivenessMarker.swift,f
+LoopFollow/LiveActivity/LALivenessStore.swift,f
+LoopFollow/LiveActivity/LiveActivityManager.swift,f
+LoopFollow/LiveActivity/PreferredGlucoseUnit.swift,f
+LoopFollow/LiveActivity/RestartLiveActivityIntent.swift,f
+LoopFollow/LiveActivity/StorageCurrentGlucoseStateProvider.swift,f
+LoopFollow/LiveActivitySettingsView.swift,f
+LoopFollow/Log,d
+LoopFollow/Log/LogEntry.swift,f
+LoopFollow/Log/LogManager.swift,f
+LoopFollow/Log/LogView.swift,f
+LoopFollow/Log/LogViewModel.swift,f
+LoopFollow/Log/SearchBar.swift,f
+LoopFollow/Loop Follow.entitlements,f
+LoopFollow/LoopFollow.xcdatamodeld,d
+LoopFollow/LoopFollow.xcdatamodeld/.xccurrentversion,f
+LoopFollow/LoopFollow.xcdatamodeld/LoopFollow.xcdatamodel,d
+LoopFollow/LoopFollow.xcdatamodeld/LoopFollow.xcdatamodel/contents,f
+LoopFollow/Metric,d
+LoopFollow/Metric/CarbMetric.swift,f
+LoopFollow/Metric/InsulinMetric.swift,f
+LoopFollow/Metric/Metric.swift,f
+LoopFollow/Nightscout,d
+LoopFollow/Nightscout/NightscoutSettingsView.swift,f
+LoopFollow/Nightscout/NightscoutSettingsViewModel.swift,f
+LoopFollow/Remote,d
+LoopFollow/Remote/LoopAPNS,d
+LoopFollow/Remote/LoopAPNS/LoopAPNSBolusView.swift,f
+LoopFollow/Remote/LoopAPNS/LoopAPNSCarbsView.swift,f
+LoopFollow/Remote/LoopAPNS/LoopAPNSRemoteView.swift,f
+LoopFollow/Remote/LoopAPNS/LoopAPNSService.swift,f
+LoopFollow/Remote/LoopAPNS/OTPSecureMessenger.swift,f
+LoopFollow/Remote/LoopAPNS/OverridePresetData.swift,f
+LoopFollow/Remote/LoopAPNS/OverridePresetsView.swift,f
+LoopFollow/Remote/LoopAPNS/TOTPService.swift,f
+LoopFollow/Remote/Nightscout,d
+LoopFollow/Remote/Nightscout/TrioNightscoutRemoteView.swift,f
+LoopFollow/Remote/NoRemoteView.swift,f
+LoopFollow/Remote/RemoteType.swift,f
+LoopFollow/Remote/RemoteViewController.swift,f
+LoopFollow/Remote/Settings,d
+LoopFollow/Remote/Settings/RemoteCommandSettings.swift,f
+LoopFollow/Remote/Settings/RemoteSettingsView.swift,f
+LoopFollow/Remote/Settings/RemoteSettingsViewModel.swift,f
+LoopFollow/Remote/Settings/URLTokenValidationView.swift,f
+LoopFollow/Remote/TRC,d
+LoopFollow/Remote/TRC/BolusView.swift,f
+LoopFollow/Remote/TRC/MealView.swift,f
+LoopFollow/Remote/TRC/OverrideView.swift,f
+LoopFollow/Remote/TRC/PushMessage.swift,f
+LoopFollow/Remote/TRC/PushNotificationManager.swift,f
+LoopFollow/Remote/TRC/SecureMessenger.swift,f
+LoopFollow/Remote/TRC/TRCCommandType.swift,f
+LoopFollow/Remote/TRC/TempTargetView.swift,f
+LoopFollow/Remote/TRC/TreatmentResponse.swift,f
+LoopFollow/Remote/TRC/TrioNightscoutRemoteController.swift,f
+LoopFollow/Remote/TRC/TrioRemoteControlView.swift,f
+LoopFollow/Remote/TRC/TrioRemoteControlViewModel.swift,f
+LoopFollow/Remote/TempTargetPreset,d
+LoopFollow/Remote/TempTargetPreset/TempTargetPreset.swift,f
+LoopFollow/Remote/TempTargetPreset/TempTargetPresetManager.swift,f
+LoopFollow/Resources,d
+LoopFollow/Resources/Alarm Sounds,d
+LoopFollow/Resources/Alarm Sounds/1-millisecond-of-silence.mp3,f
+LoopFollow/Resources/Alarm Sounds/20ms-of-silence.caf,f
+LoopFollow/Resources/Alarm Sounds/500ms-of-silence.mp3,f
+LoopFollow/Resources/Alarm Sounds/Alarm_Buzzer.caf,f
+LoopFollow/Resources/Alarm Sounds/Alarm_Clock.caf,f
+LoopFollow/Resources/Alarm Sounds/Alert_Tone_Busy.caf,f
+LoopFollow/Resources/Alarm Sounds/Alert_Tone_Ringtone_1.caf,f
+LoopFollow/Resources/Alarm Sounds/Alert_Tone_Ringtone_2.caf,f
+LoopFollow/Resources/Alarm Sounds/Alien_Siren.caf,f
+LoopFollow/Resources/Alarm Sounds/Ambulance.caf,f
+LoopFollow/Resources/Alarm Sounds/Analog_Watch_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Big_Clock_Ticking.caf,f
+LoopFollow/Resources/Alarm Sounds/Burglar_Alarm_Siren_1.caf,f
+LoopFollow/Resources/Alarm Sounds/Burglar_Alarm_Siren_2.caf,f
+LoopFollow/Resources/Alarm Sounds/CSFX-2_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Ascend_Climb_Sneaky.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Ascend_Then_Descend.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Bounce_To_Ceiling.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Dreamy_Glissando_Harp.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Fail_Strings_Trumpet.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Machine_Clumsy_Loop.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Siren.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Tip_Toe_Sneaky_Walk.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Uh_Oh.caf,f
+LoopFollow/Resources/Alarm Sounds/Cartoon_Villain_Horns.caf,f
+LoopFollow/Resources/Alarm Sounds/Cell_Phone_Ring_Tone.caf,f
+LoopFollow/Resources/Alarm Sounds/Chimes_Glassy.caf,f
+LoopFollow/Resources/Alarm Sounds/Computer_Magic.caf,f
+LoopFollow/Resources/Alarm Sounds/Cuckoo_Clock.caf,f
+LoopFollow/Resources/Alarm Sounds/Dhol_Shuffleloop.caf,f
+LoopFollow/Resources/Alarm Sounds/Discreet.caf,f
+LoopFollow/Resources/Alarm Sounds/Early_Sunrise.caf,f
+LoopFollow/Resources/Alarm Sounds/Emergency_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Emergency_Alarm_Carbon_Monoxide.caf,f
+LoopFollow/Resources/Alarm Sounds/Emergency_Alarm_Siren.caf,f
+LoopFollow/Resources/Alarm Sounds/Ending_Reached.caf,f
+LoopFollow/Resources/Alarm Sounds/Fly.caf,f
+LoopFollow/Resources/Alarm Sounds/Ghost_Hover.caf,f
+LoopFollow/Resources/Alarm Sounds/Good_Morning.caf,f
+LoopFollow/Resources/Alarm Sounds/Hell_Yeah_Somewhat_Calmer.caf,f
+LoopFollow/Resources/Alarm Sounds/In_A_Hurry.caf,f
+LoopFollow/Resources/Alarm Sounds/Indeed.caf,f
+LoopFollow/Resources/Alarm Sounds/Insistently.caf,f
+LoopFollow/Resources/Alarm Sounds/Jingle_All_The_Way.caf,f
+LoopFollow/Resources/Alarm Sounds/Laser_Shoot.caf,f
+LoopFollow/Resources/Alarm Sounds/Machine_Charge.caf,f
+LoopFollow/Resources/Alarm Sounds/Magical_Twinkle.caf,f
+LoopFollow/Resources/Alarm Sounds/Marching_Heavy_Footed_Fat_Elephants.caf,f
+LoopFollow/Resources/Alarm Sounds/Marimba_Descend.caf,f
+LoopFollow/Resources/Alarm Sounds/Marimba_Flutter_or_Shake.caf,f
+LoopFollow/Resources/Alarm Sounds/Martian_Gun.caf,f
+LoopFollow/Resources/Alarm Sounds/Martian_Scanner.caf,f
+LoopFollow/Resources/Alarm Sounds/Metallic.caf,f
+LoopFollow/Resources/Alarm Sounds/Nightguard.caf,f
+LoopFollow/Resources/Alarm Sounds/Not_Kiddin.caf,f
+LoopFollow/Resources/Alarm Sounds/Open_Your_Eyes_And_See.caf,f
+LoopFollow/Resources/Alarm Sounds/Orchestral_Horns.caf,f
+LoopFollow/Resources/Alarm Sounds/Oringz.caf,f
+LoopFollow/Resources/Alarm Sounds/Pager_Beeps.caf,f
+LoopFollow/Resources/Alarm Sounds/Remembers_Me_Of_Asia.caf,f
+LoopFollow/Resources/Alarm Sounds/Rise_And_Shine.caf,f
+LoopFollow/Resources/Alarm Sounds/Rush.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Air_Raid_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Alarm_Loop_1.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Alarm_Loop_2.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Alarm_Loop_3.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Alarm_Loop_4.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Computer_Console_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Console_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Eerie_Alarm.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Engine_Shut_Down.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Incoming_Message_Alert.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Spaceship_Message.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Spaceship_Warm_Up.caf,f
+LoopFollow/Resources/Alarm Sounds/Sci-Fi_Warning.caf,f
+LoopFollow/Resources/Alarm Sounds/Signature_Corporate.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Calibration_Needed.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Device_Muted.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Glucose_Dropping_Fast.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Glucose_Rising_Fast.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_High_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Low_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Missed_Readings.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Transmitter_Battery_Low.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Urgent_High_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Alert_Urgent_Low_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Calibration_Needed.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Device_Muted.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Glucose_Dropping_Fast.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Glucose_Rising_Fast.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_High_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Low_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Missed_Readings.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Transmitter_Battery_Low.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Urgent_High_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Siri_Urgent_Low_Glucose.caf,f
+LoopFollow/Resources/Alarm Sounds/Soft_Marimba_Pad_Positive.caf,f
+LoopFollow/Resources/Alarm Sounds/Soft_Warm_Airy_Optimistic.caf,f
+LoopFollow/Resources/Alarm Sounds/Soft_Warm_Airy_Reassuring.caf,f
+LoopFollow/Resources/Alarm Sounds/Store_Door_Chime.caf,f
+LoopFollow/Resources/Alarm Sounds/Sunny.caf,f
+LoopFollow/Resources/Alarm Sounds/Thunder_Sound_FX.caf,f
+LoopFollow/Resources/Alarm Sounds/Time_Has_Come.caf,f
+LoopFollow/Resources/Alarm Sounds/Tornado_Siren.caf,f
+LoopFollow/Resources/Alarm Sounds/Two_Turtle_Doves.caf,f
+LoopFollow/Resources/Alarm Sounds/Unpaved.caf,f
+LoopFollow/Resources/Alarm Sounds/Wake_Up_Will_You.caf,f
+LoopFollow/Resources/Alarm Sounds/Win_Gain.caf,f
+LoopFollow/Resources/Alarm Sounds/Wrong_Answer.caf,f
+LoopFollow/Resources/Alarm Sounds/alarm-notification.m4a,f
+LoopFollow/Resources/Alarm Sounds/alarm.mp3,f
+LoopFollow/Resources/Alarm Sounds/silence-1sec.mp3,f
+LoopFollow/Resources/Assets.xcassets,d
+LoopFollow/Resources/Assets.xcassets/AppIcon.appiconset,d
+LoopFollow/Resources/Assets.xcassets/AppIcon.appiconset/1024-dark.png,f
+LoopFollow/Resources/Assets.xcassets/AppIcon.appiconset/1024-tinted.png,f
+LoopFollow/Resources/Assets.xcassets/AppIcon.appiconset/1024.png,f
+LoopFollow/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/AppIcon.appiconset/loopfollow-icon.svg,f
+LoopFollow/Resources/Assets.xcassets/Colors,d
+LoopFollow/Resources/Assets.xcassets/Colors/Basal.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/Basal.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/Insulin.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/Insulin.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/LoopYellow.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/LoopYellow.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/SMB.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/SMB.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/TempBasal.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/TempBasal.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/UAM.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/UAM.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/ZT.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/ZT.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Colors/warning.colorset,d
+LoopFollow/Resources/Assets.xcassets/Colors/warning.colorset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/first.imageset,d
+LoopFollow/Resources/Assets.xcassets/first.imageset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/first.imageset/first.pdf,f
+LoopFollow/Resources/Assets.xcassets/second.imageset,d
+LoopFollow/Resources/Assets.xcassets/second.imageset/Contents.json,f
+LoopFollow/Resources/Assets.xcassets/second.imageset/second.pdf,f
+LoopFollow/Resources/blank.wav,f
+LoopFollow/Resources/dragbar.png,f
+LoopFollow/Resources/silence.mp3,f
+LoopFollow/Settings,d
+LoopFollow/Settings/APNSettingsView.swift,f
+LoopFollow/Settings/AdvancedSettingsView.swift,f
+LoopFollow/Settings/AdvancedSettingsViewModel.swift,f
+LoopFollow/Settings/CalendarSettingsView.swift,f
+LoopFollow/Settings/ContactSettingsView.swift,f
+LoopFollow/Settings/ContactSettingsViewModel.swift,f
+LoopFollow/Settings/DexcomSettingsView.swift,f
+LoopFollow/Settings/DexcomSettingsViewModel.swift,f
+LoopFollow/Settings/GeneralSettingsView.swift,f
+LoopFollow/Settings/GraphSettingsView.swift,f
+LoopFollow/Settings/HomeContentView.swift,f
+LoopFollow/Settings/ImportExport,d
+LoopFollow/Settings/ImportExport/AlarmSelectionView.swift,f
+LoopFollow/Settings/ImportExport/ExportableSettings.swift,f
+LoopFollow/Settings/ImportExport/ImportExportSettingsView.swift,f
+LoopFollow/Settings/ImportExport/ImportExportSettingsViewModel.swift,f
+LoopFollow/Settings/ImportExport/SettingsMigrationManager.swift,f
+LoopFollow/Settings/SettingsMenuView.swift,f
+LoopFollow/Settings/TabCustomizationModal.swift,f
+LoopFollow/Settings/UnitsConfigurationView.swift,f
+LoopFollow/Settings/UnitsSettingsView.swift,f
+LoopFollow/Snoozer,d
+LoopFollow/Snoozer/SnoozerView.swift,f
+LoopFollow/Snoozer/SnoozerViewController.swift,f
+LoopFollow/Snoozer/SnoozerViewModel.swift,f
+LoopFollow/Stats,d
+LoopFollow/Stats/AGP,d
+LoopFollow/Stats/AGP/AGPCalculator.swift,f
+LoopFollow/Stats/AGP/AGPDataPoint.swift,f
+LoopFollow/Stats/AGP/AGPGraphView.swift,f
+LoopFollow/Stats/AGP/AGPView.swift,f
+LoopFollow/Stats/AGP/AGPViewModel.swift,f
+LoopFollow/Stats/AggregatedStatsView.swift,f
+LoopFollow/Stats/AggregatedStatsViewModel.swift,f
+LoopFollow/Stats/ChartContainerView.swift,f
+LoopFollow/Stats/DataAvailabilityCalculator.swift,f
+LoopFollow/Stats/DataAvailabilityView.swift,f
+LoopFollow/Stats/DateRangePicker.swift,f
+LoopFollow/Stats/GRI,d
+LoopFollow/Stats/GRI/GRICalculator.swift,f
+LoopFollow/Stats/GRI/GRIRiskGridView.swift,f
+LoopFollow/Stats/GRI/GRIView.swift,f
+LoopFollow/Stats/GRI/GRIViewModel.swift,f
+LoopFollow/Stats/SimpleStatsViewModel.swift,f
+LoopFollow/Stats/StatsDataFetcher.swift,f
+LoopFollow/Stats/StatsDataService.swift,f
+LoopFollow/Stats/StatsDateRange.swift,f
+LoopFollow/Stats/TIR,d
+LoopFollow/Stats/TIR/TIRCalculator.swift,f
+LoopFollow/Stats/TIR/TIRDataPoint.swift,f
+LoopFollow/Stats/TIR/TIRGraphView.swift,f
+LoopFollow/Stats/TIR/TIRView.swift,f
+LoopFollow/Stats/TIR/TIRViewModel.swift,f
+LoopFollow/Storage,d
+LoopFollow/Storage/Framework,d
+LoopFollow/Storage/Framework/ObservableUserDefaultsValue.swift,f
+LoopFollow/Storage/Framework/ObservableValue.swift,f
+LoopFollow/Storage/Framework/SecureStorageValue.swift,f
+LoopFollow/Storage/Framework/StorageValue.swift,f
+LoopFollow/Storage/Framework/UserData.xcdatamodeld,d
+LoopFollow/Storage/Framework/UserData.xcdatamodeld/UserData.xcdatamodel,d
+LoopFollow/Storage/Framework/UserData.xcdatamodeld/UserData.xcdatamodel/contents,f
+LoopFollow/Storage/Framework/UserDefaultsValue.swift,f
+LoopFollow/Storage/Framework/UserDefaultsValueGroups.swift,f
+LoopFollow/Storage/Observable.swift,f
+LoopFollow/Storage/ObservableUserDefaults.swift,f
+LoopFollow/Storage/Storage+Migrate.swift,f
+LoopFollow/Storage/Storage.swift,f
+LoopFollow/Task,d
+LoopFollow/Task/AlarmTask.swift,f
+LoopFollow/Task/BGTask.swift,f
+LoopFollow/Task/CalendarTask.swift,f
+LoopFollow/Task/DeviceStatusTask.swift,f
+LoopFollow/Task/MinAgoTask.swift,f
+LoopFollow/Task/ProfileTask.swift,f
+LoopFollow/Task/Task.swift,f
+LoopFollow/Task/TaskScheduler.swift,f
+LoopFollow/Task/TreatmentsTask.swift,f
+LoopFollow/Treatments,d
+LoopFollow/Treatments/TreatmentsView.swift,f
+LoopFollow/ViewControllers,d
+LoopFollow/ViewControllers/AlarmViewController.swift,f
+LoopFollow/ViewControllers/AppStateViewController.swift,f
+LoopFollow/ViewControllers/MainViewController.swift,f
+LoopFollow/ViewControllers/MoreMenuViewController.swift,f
+LoopFollow/ViewControllers/NightScoutViewController.swift,f
+LoopFollow/ViewControllers/SettingsViewController.swift,f
+LoopFollowDisplayNameConfig.xcconfig,f
+LoopFollowLAExtension,d
+LoopFollowLAExtension/ExtensionInfo.plist,f
+LoopFollowLAExtension/LoopFollowLABundle.swift,f
+LoopFollowLAExtension/LoopFollowLiveActivity.swift,f
+LoopFollowLAExtensionExtension.entitlements,f
+Podfile,f
+Podfile.lock,f
+Pods,d
+Pods/Charts,d
+Pods/Charts/LICENSE,f
+Pods/Charts/README.md,f
+Pods/Charts/Source,d
+Pods/Charts/Source/Charts,d
+Pods/Charts/Source/Charts/Animation,d
+Pods/Charts/Source/Charts/Animation/Animator.swift,f
+Pods/Charts/Source/Charts/Animation/ChartAnimationEasing.swift,f
+Pods/Charts/Source/Charts/Charts,d
+Pods/Charts/Source/Charts/Charts/BarChartView.swift,f
+Pods/Charts/Source/Charts/Charts/BarLineChartViewBase.swift,f
+Pods/Charts/Source/Charts/Charts/BubbleChartView.swift,f
+Pods/Charts/Source/Charts/Charts/CandleStickChartView.swift,f
+Pods/Charts/Source/Charts/Charts/ChartViewBase.swift,f
+Pods/Charts/Source/Charts/Charts/CombinedChartView.swift,f
+Pods/Charts/Source/Charts/Charts/HorizontalBarChartView.swift,f
+Pods/Charts/Source/Charts/Charts/LineChartView.swift,f
+Pods/Charts/Source/Charts/Charts/PieChartView.swift,f
+Pods/Charts/Source/Charts/Charts/PieRadarChartViewBase.swift,f
+Pods/Charts/Source/Charts/Charts/RadarChartView.swift,f
+Pods/Charts/Source/Charts/Charts/ScatterChartView.swift,f
+Pods/Charts/Source/Charts/Components,d
+Pods/Charts/Source/Charts/Components/AxisBase.swift,f
+Pods/Charts/Source/Charts/Components/ChartLimitLine.swift,f
+Pods/Charts/Source/Charts/Components/ComponentBase.swift,f
+Pods/Charts/Source/Charts/Components/Description.swift,f
+Pods/Charts/Source/Charts/Components/Legend.swift,f
+Pods/Charts/Source/Charts/Components/LegendEntry.swift,f
+Pods/Charts/Source/Charts/Components/Marker.swift,f
+Pods/Charts/Source/Charts/Components/MarkerImage.swift,f
+Pods/Charts/Source/Charts/Components/MarkerView.swift,f
+Pods/Charts/Source/Charts/Components/XAxis.swift,f
+Pods/Charts/Source/Charts/Components/YAxis.swift,f
+Pods/Charts/Source/Charts/Data,d
+Pods/Charts/Source/Charts/Data/Implementations,d
+Pods/Charts/Source/Charts/Data/Implementations/ChartBaseDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard,d
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BarChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BarChartDataEntry.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BarChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BarLineScatterCandleBubbleChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BarLineScatterCandleBubbleChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BubbleChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BubbleChartDataEntry.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/BubbleChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/CandleChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/CandleChartDataEntry.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/CandleChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/ChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/ChartDataEntry.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/ChartDataEntryBase.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/ChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/CombinedChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/LineChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/LineChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/LineRadarChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/LineScatterCandleRadarChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/PieChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/PieChartDataEntry.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/PieChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/RadarChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/RadarChartDataEntry.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/RadarChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/ScatterChartData.swift,f
+Pods/Charts/Source/Charts/Data/Implementations/Standard/ScatterChartDataSet.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces,d
+Pods/Charts/Source/Charts/Data/Interfaces/BarChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/BarLineScatterCandleBubbleChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/BubbleChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/CandleChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/ChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/LineChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/LineRadarChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/LineScatterCandleRadarChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/PieChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/RadarChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Data/Interfaces/ScatterChartDataSetProtocol.swift,f
+Pods/Charts/Source/Charts/Filters,d
+Pods/Charts/Source/Charts/Filters/DataApproximator+N.swift,f
+Pods/Charts/Source/Charts/Filters/DataApproximator.swift,f
+Pods/Charts/Source/Charts/Formatters,d
+Pods/Charts/Source/Charts/Formatters/AxisValueFormatter.swift,f
+Pods/Charts/Source/Charts/Formatters/DefaultAxisValueFormatter.swift,f
+Pods/Charts/Source/Charts/Formatters/DefaultFillFormatter.swift,f
+Pods/Charts/Source/Charts/Formatters/DefaultValueFormatter.swift,f
+Pods/Charts/Source/Charts/Formatters/FillFormatter.swift,f
+Pods/Charts/Source/Charts/Formatters/IndexAxisValueFormatter.swift,f
+Pods/Charts/Source/Charts/Formatters/ValueFormatter.swift,f
+Pods/Charts/Source/Charts/Highlight,d
+Pods/Charts/Source/Charts/Highlight/BarHighlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/ChartHighlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/CombinedHighlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/Highlight.swift,f
+Pods/Charts/Source/Charts/Highlight/Highlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/HorizontalBarHighlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/PieHighlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/PieRadarHighlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/RadarHighlighter.swift,f
+Pods/Charts/Source/Charts/Highlight/Range.swift,f
+Pods/Charts/Source/Charts/Interfaces,d
+Pods/Charts/Source/Charts/Interfaces/BarChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Interfaces/BarLineScatterCandleBubbleChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Interfaces/BubbleChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Interfaces/CandleChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Interfaces/ChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Interfaces/CombinedChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Interfaces/LineChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Interfaces/ScatterChartDataProvider.swift,f
+Pods/Charts/Source/Charts/Jobs,d
+Pods/Charts/Source/Charts/Jobs/AnimatedMoveViewJob.swift,f
+Pods/Charts/Source/Charts/Jobs/AnimatedViewPortJob.swift,f
+Pods/Charts/Source/Charts/Jobs/AnimatedZoomViewJob.swift,f
+Pods/Charts/Source/Charts/Jobs/MoveViewJob.swift,f
+Pods/Charts/Source/Charts/Jobs/ViewPortJob.swift,f
+Pods/Charts/Source/Charts/Jobs/ZoomViewJob.swift,f
+Pods/Charts/Source/Charts/Renderers,d
+Pods/Charts/Source/Charts/Renderers/AxisRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/BarChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/BarLineScatterCandleBubbleRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/BubbleChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/CandleStickChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/CombinedChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/DataRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/HorizontalBarChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/LegendRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/LineChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/LineRadarRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/LineScatterCandleRadarRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/PieChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/RadarChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Renderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter,d
+Pods/Charts/Source/Charts/Renderers/Scatter/ChevronDownShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter/ChevronUpShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter/CircleShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter/CrossShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter/ShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter/SquareShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter/TriangleShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/Scatter/XShapeRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/ScatterChartRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/XAxisRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/XAxisRendererHorizontalBarChart.swift,f
+Pods/Charts/Source/Charts/Renderers/XAxisRendererRadarChart.swift,f
+Pods/Charts/Source/Charts/Renderers/YAxisRenderer.swift,f
+Pods/Charts/Source/Charts/Renderers/YAxisRendererHorizontalBarChart.swift,f
+Pods/Charts/Source/Charts/Renderers/YAxisRendererRadarChart.swift,f
+Pods/Charts/Source/Charts/Utils,d
+Pods/Charts/Source/Charts/Utils/ChartColorTemplates.swift,f
+Pods/Charts/Source/Charts/Utils/ChartUtils.swift,f
+Pods/Charts/Source/Charts/Utils/Fill.swift,f
+Pods/Charts/Source/Charts/Utils/Platform+Accessibility.swift,f
+Pods/Charts/Source/Charts/Utils/Platform+Color.swift,f
+Pods/Charts/Source/Charts/Utils/Platform+Gestures.swift,f
+Pods/Charts/Source/Charts/Utils/Platform+Graphics.swift,f
+Pods/Charts/Source/Charts/Utils/Platform+Touch Handling.swift,f
+Pods/Charts/Source/Charts/Utils/Platform.swift,f
+Pods/Charts/Source/Charts/Utils/Sequence+KeyPath.swift,f
+Pods/Charts/Source/Charts/Utils/Transformer.swift,f
+Pods/Charts/Source/Charts/Utils/TransformerHorizontalBarChart.swift,f
+Pods/Charts/Source/Charts/Utils/ViewPortHandler.swift,f
+Pods/Local Podspecs,d
+Pods/Local Podspecs/ShareClient.podspec.json,f
+Pods/Manifest.lock,f
+Pods/Pods.xcodeproj,d
+Pods/Pods.xcodeproj/project.pbxproj,f
+Pods/Pods.xcodeproj/xcuserdata,d
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad,d
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes,d
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes/Charts.xcscheme,f
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes/Eureka.xcscheme,f
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes/Pods-LoopFollow.xcscheme,f
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes/ShareClient.xcscheme,f
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes/SwiftAlgorithms.xcscheme,f
+Pods/Pods.xcodeproj/xcuserdata/jon.xcuserdatad/xcschemes/xcschememanagement.plist,f
+Pods/ShareClient,d
+Pods/ShareClient/LICENSE,f
+Pods/ShareClient/ShareClient,d
+Pods/ShareClient/ShareClient/ShareClient.h,f
+Pods/ShareClient/ShareClient/ShareClient.swift,f
+Pods/SwiftAlgorithms,d
+Pods/SwiftAlgorithms/LICENSE.txt,f
+Pods/SwiftAlgorithms/README.md,f
+Pods/SwiftAlgorithms/Sources,d
+Pods/SwiftAlgorithms/Sources/Algorithms,d
+Pods/SwiftAlgorithms/Sources/Algorithms/AdjacentPairs.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Chain.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Chunked.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Combinations.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Compacted.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Cycle.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/EitherSequence.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/FirstNonNil.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/FlattenCollection.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Indexed.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Intersperse.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Joined.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/MinMax.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Partition.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Permutations.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Product.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Reductions.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Rotate.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Split.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Stride.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Suffix.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Trim.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Unique.swift,f
+Pods/SwiftAlgorithms/Sources/Algorithms/Windows.swift,f
+Pods/Target Support Files,d
+Pods/Target Support Files/Charts,d
+Pods/Target Support Files/Charts/Charts-Info.plist,f
+Pods/Target Support Files/Charts/Charts-dummy.m,f
+Pods/Target Support Files/Charts/Charts-prefix.pch,f
+Pods/Target Support Files/Charts/Charts-umbrella.h,f
+Pods/Target Support Files/Charts/Charts.debug.xcconfig,f
+Pods/Target Support Files/Charts/Charts.modulemap,f
+Pods/Target Support Files/Charts/Charts.release.xcconfig,f
+Pods/Target Support Files/Pods-LoopFollow,d
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-Info.plist,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-acknowledgements.markdown,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-acknowledgements.plist,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-dummy.m,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-frameworks-Debug-input-files.xcfilelist,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-frameworks-Debug-output-files.xcfilelist,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-frameworks-Release-input-files.xcfilelist,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-frameworks-Release-output-files.xcfilelist,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-frameworks.sh,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow-umbrella.h,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow.debug.xcconfig,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow.modulemap,f
+Pods/Target Support Files/Pods-LoopFollow/Pods-LoopFollow.release.xcconfig,f
+Pods/Target Support Files/ShareClient,d
+Pods/Target Support Files/ShareClient/ShareClient-Info.plist,f
+Pods/Target Support Files/ShareClient/ShareClient-dummy.m,f
+Pods/Target Support Files/ShareClient/ShareClient-prefix.pch,f
+Pods/Target Support Files/ShareClient/ShareClient-umbrella.h,f
+Pods/Target Support Files/ShareClient/ShareClient.debug.xcconfig,f
+Pods/Target Support Files/ShareClient/ShareClient.modulemap,f
+Pods/Target Support Files/ShareClient/ShareClient.release.xcconfig,f
+Pods/Target Support Files/SwiftAlgorithms,d
+Pods/Target Support Files/SwiftAlgorithms/SwiftAlgorithms-Info.plist,f
+Pods/Target Support Files/SwiftAlgorithms/SwiftAlgorithms-dummy.m,f
+Pods/Target Support Files/SwiftAlgorithms/SwiftAlgorithms-prefix.pch,f
+Pods/Target Support Files/SwiftAlgorithms/SwiftAlgorithms-umbrella.h,f
+Pods/Target Support Files/SwiftAlgorithms/SwiftAlgorithms.debug.xcconfig,f
+Pods/Target Support Files/SwiftAlgorithms/SwiftAlgorithms.modulemap,f
+Pods/Target Support Files/SwiftAlgorithms/SwiftAlgorithms.release.xcconfig,f
+README.md,f
+RestartLiveActivityIntent.swift,f
+Scripts,d
+Scripts/capture-build-details.sh,f
+Scripts/swiftformat.sh,f
+Tests,d
+Tests/AlarmConditions,d
+Tests/AlarmConditions/BatteryConditionTests.swift,f
+Tests/AlarmConditions/FutureCarbsConditionTests.swift,f
+Tests/AlarmConditions/Helpers.swift,f
+Tests/AlarmConditions/SensorAgeConditionTests.swift,f
+Tests/Tests.swift,f
+blacklisted-versions.json,f
+fastlane,d
+fastlane/Fastfile,f
+fastlane/Matchfile,f
+fastlane/testflight.md,f
+img,d
+img/loopfollow-main-screen.png,f
+release.sh,f

@@ -1,0 +1,17 @@
+.gitignore,f
+Makefile,f
+README.md,f
+docs,d
+docs/how_to_tell_if_well_tested_code.txt,f
+src,d
+src/primary,d
+src/primary/Main.java,f
+src/primary/Web.java,f
+test,d
+test/primary,d
+test/primary/Tests.java,f
+utils,d
+utils/jacoco,d
+utils/jacoco/README.txt,f
+utils/jacoco/jacocoagent.jar,f
+utils/jacoco/jacococli.jar,f

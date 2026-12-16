@@ -1,0 +1,671 @@
+.github,d
+.github/workflows,d
+.github/workflows/android.yml,f
+.gitignore,f
+LICENSE,f
+README.md,f
+app,d
+app/.gitignore,f
+app/build.gradle.kts,f
+app/proguard-rules.pro,f
+app/src,d
+app/src/androidTest,d
+app/src/androidTest/java,d
+app/src/androidTest/java/com,d
+app/src/androidTest/java/com/surrus,d
+app/src/androidTest/java/com/surrus/peopleinspace,d
+app/src/androidTest/java/com/surrus/peopleinspace/PeopleInSpaceRepositoryFake.kt,f
+app/src/androidTest/java/com/surrus/peopleinspace/PeopleInSpaceTest.kt,f
+app/src/main,d
+app/src/main/AndroidManifest.xml,f
+app/src/main/java,d
+app/src/main/java/com,d
+app/src/main/java/com/surrus,d
+app/src/main/java/com/surrus/peopleinspace,d
+app/src/main/java/com/surrus/peopleinspace/PeopleInSpaceApplication.kt,f
+app/src/main/java/com/surrus/peopleinspace/di,d
+app/src/main/java/com/surrus/peopleinspace/di/AppModule.kt,f
+app/src/main/java/com/surrus/peopleinspace/glance,d
+app/src/main/java/com/surrus/peopleinspace/glance/ISSMapWidget.kt,f
+app/src/main/java/com/surrus/peopleinspace/glance/ISSMapWidgetReceiver.kt,f
+app/src/main/java/com/surrus/peopleinspace/glance/PeopleInSpaceWidget.kt,f
+app/src/main/java/com/surrus/peopleinspace/glance/PeopleInSpaceWidgetReceiver.kt,f
+app/src/main/java/com/surrus/peopleinspace/glance/util,d
+app/src/main/java/com/surrus/peopleinspace/glance/util/BaseGlanceAppWidget.kt,f
+app/src/main/java/com/surrus/peopleinspace/glance/util/BaseGlanceAppWidgetReceiver.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui,d
+app/src/main/java/com/surrus/peopleinspace/ui/Color.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui/ISSPositionScreen.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui/MainActivity.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui/PeopleInSpaceViewModel.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui/PersonData.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui/PersonDetailsScreen.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui/PersonListScreen.kt,f
+app/src/main/java/com/surrus/peopleinspace/ui/Theme.kt,f
+app/src/main/java/com/surrus/peopleinspace/util,d
+app/src/main/java/com/surrus/peopleinspace/util/FlowExtensions.kt,f
+app/src/main/res,d
+app/src/main/res/drawable-v24,d
+app/src/main/res/drawable-v24/ic_launcher_foreground.xml,f
+app/src/main/res/drawable,d
+app/src/main/res/drawable/ic_american_astronaut.xml,f
+app/src/main/res/drawable/ic_iss.xml,f
+app/src/main/res/drawable/ic_launcher_background.xml,f
+app/src/main/res/mipmap-anydpi-v26,d
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,f
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,f
+app/src/main/res/mipmap-hdpi,d
+app/src/main/res/mipmap-hdpi/ic_launcher.png,f
+app/src/main/res/mipmap-hdpi/ic_launcher_round.png,f
+app/src/main/res/mipmap-mdpi,d
+app/src/main/res/mipmap-mdpi/ic_launcher.png,f
+app/src/main/res/mipmap-mdpi/ic_launcher_round.png,f
+app/src/main/res/mipmap-xhdpi,d
+app/src/main/res/mipmap-xhdpi/ic_launcher.png,f
+app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,f
+app/src/main/res/mipmap-xxhdpi,d
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png,f
+app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,f
+app/src/main/res/mipmap-xxxhdpi,d
+app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,f
+app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,f
+app/src/main/res/values,d
+app/src/main/res/values/colors.xml,f
+app/src/main/res/values/dimens.xml,f
+app/src/main/res/values/strings.xml,f
+app/src/main/res/values/styles.xml,f
+app/src/main/res/values/themes.xml,f
+app/src/main/res/xml,d
+app/src/main/res/xml/iss_widget_info.xml,f
+app/src/main/res/xml/widget_info.xml,f
+app/src/test,d
+app/src/test/java,d
+app/src/test/java/com,d
+app/src/test/java/com/surrus,d
+app/src/test/java/com/surrus/peopleinspace,d
+app/src/test/java/com/surrus/peopleinspace/TestKoinGraph.kt,f
+backend,d
+backend/.gitignore,f
+backend/build.gradle.kts,f
+backend/src,d
+backend/src/main,d
+backend/src/main/appengine,d
+backend/src/main/appengine/app.yaml,f
+backend/src/main/kotlin,d
+backend/src/main/kotlin/PeopleData.kt,f
+backend/src/main/kotlin/Server.kt,f
+build.gradle.kts,f
+buildSrc,d
+buildSrc/.gitignore,f
+buildSrc/build.gradle.kts,f
+buildSrc/src,d
+buildSrc/src/main,d
+buildSrc/src/main/java,d
+buildSrc/src/main/java/Dependencies.kt,f
+common,d
+common/.gitignore,f
+common/build.gradle.kts,f
+common/common.podspec,f
+common/consumer-rules.pro,f
+common/proguard-rules.pro,f
+common/src,d
+common/src/androidMain,d
+common/src/androidMain/AndroidManifest.xml,f
+common/src/androidMain/kotlin,d
+common/src/androidMain/kotlin/com,d
+common/src/androidMain/kotlin/com/surrus,d
+common/src/androidMain/kotlin/com/surrus/common,d
+common/src/androidMain/kotlin/com/surrus/common/repository,d
+common/src/androidMain/kotlin/com/surrus/common/repository/actual.kt,f
+common/src/androidTest,d
+common/src/androidTest/kotlin,d
+common/src/androidTest/kotlin/com,d
+common/src/androidTest/kotlin/com/surrus,d
+common/src/androidTest/kotlin/com/surrus/peopleinspace,d
+common/src/androidTest/kotlin/com/surrus/peopleinspace/PeopleInSpaceTest.kt,f
+common/src/commonMain,d
+common/src/commonMain/kotlin,d
+common/src/commonMain/kotlin/com,d
+common/src/commonMain/kotlin/com/surrus,d
+common/src/commonMain/kotlin/com/surrus/common,d
+common/src/commonMain/kotlin/com/surrus/common/di,d
+common/src/commonMain/kotlin/com/surrus/common/di/Koin.kt,f
+common/src/commonMain/kotlin/com/surrus/common/di/PeopleInSpaceDatabaseWrapper.kt,f
+common/src/commonMain/kotlin/com/surrus/common/remote,d
+common/src/commonMain/kotlin/com/surrus/common/remote/PeopleInSpaceApi.kt,f
+common/src/commonMain/kotlin/com/surrus/common/repository,d
+common/src/commonMain/kotlin/com/surrus/common/repository/Expect.kt,f
+common/src/commonMain/kotlin/com/surrus/common/repository/PeopleInSpaceRepository.kt,f
+common/src/commonMain/sqldelight,d
+common/src/commonMain/sqldelight/com,d
+common/src/commonMain/sqldelight/com/surrus,d
+common/src/commonMain/sqldelight/com/surrus/peopleinspace,d
+common/src/commonMain/sqldelight/com/surrus/peopleinspace/db,d
+common/src/commonMain/sqldelight/com/surrus/peopleinspace/db/1.sqm,f
+common/src/commonMain/sqldelight/com/surrus/peopleinspace/db/PeopleInSpace.sq,f
+common/src/iOSMain,d
+common/src/iOSMain/kotlin,d
+common/src/iOSMain/kotlin/com,d
+common/src/iOSMain/kotlin/com/surrus,d
+common/src/iOSMain/kotlin/com/surrus/common,d
+common/src/iOSMain/kotlin/com/surrus/common/repository,d
+common/src/iOSMain/kotlin/com/surrus/common/repository/actual.kt,f
+common/src/iOSTest,d
+common/src/iOSTest/kotlin,d
+common/src/iOSTest/kotlin/com.surrus,d
+common/src/iOSTest/kotlin/com.surrus/peopleinspace,d
+common/src/iOSTest/kotlin/com.surrus/peopleinspace/PeopleInSpaceTest.kt,f
+common/src/jsMain,d
+common/src/jsMain/kotlin,d
+common/src/jsMain/kotlin/com,d
+common/src/jsMain/kotlin/com/surrus,d
+common/src/jsMain/kotlin/com/surrus/common,d
+common/src/jsMain/kotlin/com/surrus/common/repository,d
+common/src/jsMain/kotlin/com/surrus/common/repository/actual.kt,f
+common/src/jvmMain,d
+common/src/jvmMain/kotlin,d
+common/src/jvmMain/kotlin/com,d
+common/src/jvmMain/kotlin/com/surrus,d
+common/src/jvmMain/kotlin/com/surrus/Main.kt,f
+common/src/jvmMain/kotlin/com/surrus/common,d
+common/src/jvmMain/kotlin/com/surrus/common/repository,d
+common/src/jvmMain/kotlin/com/surrus/common/repository/actual.kt,f
+common/src/macOSMain,d
+common/src/macOSMain/kotlin,d
+common/src/macOSMain/kotlin/com,d
+common/src/macOSMain/kotlin/com/surrus,d
+common/src/macOSMain/kotlin/com/surrus/common,d
+common/src/macOSMain/kotlin/com/surrus/common/repository,d
+common/src/macOSMain/kotlin/com/surrus/common/repository/actual.kt,f
+common/src/watchMain,d
+common/src/watchMain/kotlin,d
+common/src/watchMain/kotlin/com,d
+common/src/watchMain/kotlin/com/surrus,d
+common/src/watchMain/kotlin/com/surrus/common,d
+common/src/watchMain/kotlin/com/surrus/common/repository,d
+common/src/watchMain/kotlin/com/surrus/common/repository/actual.kt,f
+compose-desktop,d
+compose-desktop/.gitignore,f
+compose-desktop/build.gradle.kts,f
+compose-desktop/src,d
+compose-desktop/src/main,d
+compose-desktop/src/main/kotlin,d
+compose-desktop/src/main/kotlin/main.kt,f
+compose-web,d
+compose-web/.gitignore,f
+compose-web/build.gradle.kts,f
+compose-web/src,d
+compose-web/src/jsMain,d
+compose-web/src/jsMain/kotlin,d
+compose-web/src/jsMain/kotlin/Main.kt,f
+compose-web/src/jsMain/resources,d
+compose-web/src/jsMain/resources/index.html,f
+gradle.properties,f
+gradle,d
+gradle/wrapper,d
+gradle/wrapper/gradle-wrapper.jar,f
+gradle/wrapper/gradle-wrapper.properties,f
+gradlew,f
+gradlew.bat,f
+ios,d
+ios/PeopleInSpaceSwiftUI,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.pbxproj,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.xcworkspace,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.xcworkspace/xcshareddata,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.xcworkspace/xcuserdata,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.xcworkspace/xcuserdata/joreilly.xcuserdatad,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/project.xcworkspace/xcuserdata/joreilly.xcuserdatad/UserInterfaceState.xcuserstate,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/xcuserdata,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/xcuserdata/joreilly.xcuserdatad,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/xcschememanagement.plist,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/xcuserdata/nealsanche.xcuserdatad,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/xcschememanagement.plist,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcworkspace,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcworkspace/contents.xcworkspacedata,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcworkspace/xcshareddata,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcworkspace/xcuserdata,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcworkspace/xcuserdata/nealsanche.xcuserdatad,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI.xcworkspace/xcuserdata/nealsanche.xcuserdatad/UserInterfaceState.xcuserstate,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/AppDelegate.swift,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Assets.xcassets,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Assets.xcassets/AppIcon.appiconset,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Assets.xcassets/Contents.json,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Base.lproj,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Base.lproj/LaunchScreen.storyboard,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/ContentView.swift,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/ISSMapView.swift,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/ImageView.swift,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Info.plist,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Preview Content,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Preview Content/Preview Assets.xcassets,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/Preview Content/Preview Assets.xcassets/Contents.json,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/SceneDelegate.swift,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceSwiftUI/ViewModel.swift,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets/AccentColor.colorset,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets/AccentColor.colorset/Contents.json,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets/AppIcon.appiconset,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets/Contents.json,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets/WidgetBackground.colorset,d
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Assets.xcassets/WidgetBackground.colorset/Contents.json,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/Info.plist,f
+ios/PeopleInSpaceSwiftUI/PeopleInSpaceWidget/PeopleInSpaceWidget.swift,f
+ios/PeopleInSpaceSwiftUI/Podfile,f
+ios/PeopleInSpaceSwiftUI/Podfile.lock,f
+ios/PeopleInSpaceSwiftUI/Pods,d
+ios/PeopleInSpaceSwiftUI/Pods/Headers,d
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public,d
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesAsync,d
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesCombine,d
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesCore,d
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Headers/Public/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesAsync,d
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync,d
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync/AsyncFunction.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync/AsyncResult.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync/AsyncStream.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesAsync/LICENSE.txt,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesAsync/README.md,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCombine,d
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine,d
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/Future.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/FuturePublisher.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/Publisher.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCombine/LICENSE.txt,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCombine/README.md,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore,d
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore,d
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeCallback.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeCancellable.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeFlow.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeSuspend.swift,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore/LICENSE.txt,f
+ios/PeopleInSpaceSwiftUI/Pods/KMPNativeCoroutinesCore/README.md,f
+ios/PeopleInSpaceSwiftUI/Pods/Local Podspecs,d
+ios/PeopleInSpaceSwiftUI/Pods/Local Podspecs/common.podspec.json,f
+ios/PeopleInSpaceSwiftUI/Pods/Manifest.lock,f
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj,d
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/project.pbxproj,f
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata,d
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad,d
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes,d
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/Pods-PeopleInSpaceSwiftUI.xcscheme,f
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/common.xcscheme,f
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/xcschememanagement.plist,f
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad,d
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes,d
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/Pods-PeopleInSpaceSwiftUI.xcscheme,f
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/common.xcscheme,f
+ios/PeopleInSpaceSwiftUI/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/xcschememanagement.plist,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files,d
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesAsync,d
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync-dummy.m,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync-prefix.pch,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync.debug.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesAsync/KMPNativeCoroutinesAsync.release.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCombine,d
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-dummy.m,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-prefix.pch,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.debug.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.release.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCore,d
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-dummy.m,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-prefix.pch,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.debug.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.release.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI,d
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI/Pods-PeopleInSpaceSwiftUI-acknowledgements.markdown,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI/Pods-PeopleInSpaceSwiftUI-acknowledgements.plist,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI/Pods-PeopleInSpaceSwiftUI-dummy.m,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI/Pods-PeopleInSpaceSwiftUI-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI/Pods-PeopleInSpaceSwiftUI.debug.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI/Pods-PeopleInSpaceSwiftUI.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceSwiftUI/Pods-PeopleInSpaceSwiftUI.release.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension,d
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension/Pods-PeopleInSpaceWidgetExtension-acknowledgements.markdown,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension/Pods-PeopleInSpaceWidgetExtension-acknowledgements.plist,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension/Pods-PeopleInSpaceWidgetExtension-dummy.m,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension/Pods-PeopleInSpaceWidgetExtension-umbrella.h,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension/Pods-PeopleInSpaceWidgetExtension.debug.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension/Pods-PeopleInSpaceWidgetExtension.modulemap,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/Pods-PeopleInSpaceWidgetExtension/Pods-PeopleInSpaceWidgetExtension.release.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/common,d
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/common/common.debug.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/common/common.release.xcconfig,f
+ios/PeopleInSpaceSwiftUI/Pods/Target Support Files/common/common.xcconfig,f
+macOS,d
+macOS/PeopleInSpace,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.pbxproj,f
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.xcworkspace,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.xcworkspace/xcshareddata,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.xcworkspace/xcuserdata,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.xcworkspace/xcuserdata/joreilly.xcuserdatad,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/project.xcworkspace/xcuserdata/joreilly.xcuserdatad/UserInterfaceState.xcuserstate,f
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/xcshareddata,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/xcshareddata/xcschemes,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/xcshareddata/xcschemes/PeopleInSpace.xcscheme,f
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/xcuserdata,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/xcuserdata/joreilly.xcuserdatad,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes,d
+macOS/PeopleInSpace/PeopleInSpace.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/xcschememanagement.plist,f
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace,d
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace/contents.xcworkspacedata,f
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace/xcshareddata,d
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace/xcuserdata,d
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace/xcuserdata/joreilly.xcuserdatad,d
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace/xcuserdata/joreilly.xcuserdatad/xcdebugger,d
+macOS/PeopleInSpace/PeopleInSpace.xcworkspace/xcuserdata/joreilly.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+macOS/PeopleInSpace/PeopleInSpace,d
+macOS/PeopleInSpace/PeopleInSpace/AppDelegate.swift,f
+macOS/PeopleInSpace/PeopleInSpace/Assets.xcassets,d
+macOS/PeopleInSpace/PeopleInSpace/Assets.xcassets/AppIcon.appiconset,d
+macOS/PeopleInSpace/PeopleInSpace/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+macOS/PeopleInSpace/PeopleInSpace/Assets.xcassets/Contents.json,f
+macOS/PeopleInSpace/PeopleInSpace/Base.lproj,d
+macOS/PeopleInSpace/PeopleInSpace/Base.lproj/Main.storyboard,f
+macOS/PeopleInSpace/PeopleInSpace/ContentView.swift,f
+macOS/PeopleInSpace/PeopleInSpace/Info.plist,f
+macOS/PeopleInSpace/PeopleInSpace/MapView.swift,f
+macOS/PeopleInSpace/PeopleInSpace/PeopleInSpace.entitlements,f
+macOS/PeopleInSpace/PeopleInSpace/Preview Content,d
+macOS/PeopleInSpace/PeopleInSpace/Preview Content/Preview Assets.xcassets,d
+macOS/PeopleInSpace/PeopleInSpace/Preview Content/Preview Assets.xcassets/Contents.json,f
+macOS/PeopleInSpace/PeopleInSpace/ViewModel.swift,f
+macOS/PeopleInSpace/Podfile,f
+macOS/PeopleInSpace/Podfile.lock,f
+macOS/PeopleInSpace/Pods,d
+macOS/PeopleInSpace/Pods/Headers,d
+macOS/PeopleInSpace/Pods/Headers/Public,d
+macOS/PeopleInSpace/Pods/Headers/Public/KMPNativeCoroutinesCombine,d
+macOS/PeopleInSpace/Pods/Headers/Public/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-umbrella.h,f
+macOS/PeopleInSpace/Pods/Headers/Public/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.modulemap,f
+macOS/PeopleInSpace/Pods/Headers/Public/KMPNativeCoroutinesCore,d
+macOS/PeopleInSpace/Pods/Headers/Public/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-umbrella.h,f
+macOS/PeopleInSpace/Pods/Headers/Public/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.modulemap,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCombine,d
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine,d
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/Future.swift,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/FuturePublisher.swift,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/Publisher.swift,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCombine/LICENSE.txt,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCombine/README.md,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore,d
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore,d
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeCallback.swift,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeCancellable.swift,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeFlow.swift,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeSuspend.swift,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore/LICENSE.txt,f
+macOS/PeopleInSpace/Pods/KMPNativeCoroutinesCore/README.md,f
+macOS/PeopleInSpace/Pods/Local Podspecs,d
+macOS/PeopleInSpace/Pods/Local Podspecs/common.podspec.json,f
+macOS/PeopleInSpace/Pods/Manifest.lock,f
+macOS/PeopleInSpace/Pods/Pods.xcodeproj,d
+macOS/PeopleInSpace/Pods/Pods.xcodeproj/project.pbxproj,f
+macOS/PeopleInSpace/Pods/Pods.xcodeproj/xcuserdata,d
+macOS/PeopleInSpace/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad,d
+macOS/PeopleInSpace/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes,d
+macOS/PeopleInSpace/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/Pods-PeopleInSpace.xcscheme,f
+macOS/PeopleInSpace/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/common.xcscheme,f
+macOS/PeopleInSpace/Pods/Pods.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/xcschememanagement.plist,f
+macOS/PeopleInSpace/Pods/Target Support Files,d
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCombine,d
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-dummy.m,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-prefix.pch,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-umbrella.h,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.debug.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.modulemap,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.release.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCore,d
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-dummy.m,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-prefix.pch,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-umbrella.h,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.debug.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.modulemap,f
+macOS/PeopleInSpace/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.release.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace,d
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace/Pods-PeopleInSpace-acknowledgements.markdown,f
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace/Pods-PeopleInSpace-acknowledgements.plist,f
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace/Pods-PeopleInSpace-dummy.m,f
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace/Pods-PeopleInSpace-umbrella.h,f
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace/Pods-PeopleInSpace.debug.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace/Pods-PeopleInSpace.modulemap,f
+macOS/PeopleInSpace/Pods/Target Support Files/Pods-PeopleInSpace/Pods-PeopleInSpace.release.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/common,d
+macOS/PeopleInSpace/Pods/Target Support Files/common/common.debug.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/common/common.release.xcconfig,f
+macOS/PeopleInSpace/Pods/Target Support Files/common/common.xcconfig,f
+settings.gradle.kts,f
+watchos,d
+watchos/PeopleInSpaceWatch,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App/Assets.xcassets,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App/Assets.xcassets/AppIcon.appiconset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App/Assets.xcassets/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App/Base.lproj,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App/Base.lproj/Interface.storyboard,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit App/Info.plist,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Circular.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Bezel.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Circular.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Corner.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Graphic Large Rectangular.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Modular.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Assets.xcassets/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/ContentView.swift,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/ExtensionDelegate.swift,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/HostingController.swift,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/ImageView.swift,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Info.plist,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/PersonDetailsView.swift,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Preview Content,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Preview Content/Preview Assets.xcassets,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/Preview Content/Preview Assets.xcassets/Contents.json,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/PushNotificationPayload.apns,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch WatchKit Extension/ViewModel.swift,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.pbxproj,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.xcworkspace,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.xcworkspace/xcshareddata,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.xcworkspace/xcuserdata,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.xcworkspace/xcuserdata/nealsanche.xcuserdatad,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/project.xcworkspace/xcuserdata/nealsanche.xcuserdatad/UserInterfaceState.xcuserstate,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcshareddata,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcshareddata/xcschemes,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcshareddata/xcschemes/PeopleInSpaceWatch WatchKit App (Notification).xcscheme,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcshareddata/xcschemes/PeopleInSpaceWatch WatchKit App.xcscheme,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcuserdata,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcuserdata/joreilly.xcuserdatad,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcuserdata/joreilly.xcuserdatad/xcschemes/xcschememanagement.plist,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcuserdata/nealsanche.xcuserdatad,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/xcschememanagement.plist,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcworkspace,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcworkspace/contents.xcworkspacedata,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcworkspace/xcshareddata,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcworkspace/xcuserdata,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcworkspace/xcuserdata/nealsanche.xcuserdatad,d
+watchos/PeopleInSpaceWatch/PeopleInSpaceWatch.xcworkspace/xcuserdata/nealsanche.xcuserdatad/UserInterfaceState.xcuserstate,f
+watchos/PeopleInSpaceWatch/Podfile,f
+watchos/PeopleInSpaceWatch/Podfile.lock,f
+watchos/PeopleInSpaceWatch/Pods,d
+watchos/PeopleInSpaceWatch/Pods/Headers,d
+watchos/PeopleInSpaceWatch/Pods/Headers/Public,d
+watchos/PeopleInSpaceWatch/Pods/Headers/Public/KMPNativeCoroutinesCombine,d
+watchos/PeopleInSpaceWatch/Pods/Headers/Public/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-umbrella.h,f
+watchos/PeopleInSpaceWatch/Pods/Headers/Public/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.modulemap,f
+watchos/PeopleInSpaceWatch/Pods/Headers/Public/KMPNativeCoroutinesCore,d
+watchos/PeopleInSpaceWatch/Pods/Headers/Public/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-umbrella.h,f
+watchos/PeopleInSpaceWatch/Pods/Headers/Public/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.modulemap,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCombine,d
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine,d
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/Future.swift,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/FuturePublisher.swift,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine/Publisher.swift,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCombine/LICENSE.txt,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCombine/README.md,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore,d
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore,d
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeCallback.swift,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeCancellable.swift,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeFlow.swift,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore/NativeSuspend.swift,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore/LICENSE.txt,f
+watchos/PeopleInSpaceWatch/Pods/KMPNativeCoroutinesCore/README.md,f
+watchos/PeopleInSpaceWatch/Pods/Local Podspecs,d
+watchos/PeopleInSpaceWatch/Pods/Local Podspecs/common.podspec.json,f
+watchos/PeopleInSpaceWatch/Pods/Manifest.lock,f
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj,d
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj/project.pbxproj,f
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj/xcuserdata,d
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad,d
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes,d
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/Pods-PeopleInSpaceWatch WatchKit Extension.xcscheme,f
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/common.xcscheme,f
+watchos/PeopleInSpaceWatch/Pods/Pods.xcodeproj/xcuserdata/nealsanche.xcuserdatad/xcschemes/xcschememanagement.plist,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files,d
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCombine,d
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-dummy.m,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-prefix.pch,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine-umbrella.h,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.debug.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.modulemap,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCombine/KMPNativeCoroutinesCombine.release.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCore,d
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-dummy.m,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-prefix.pch,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore-umbrella.h,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.debug.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.modulemap,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/KMPNativeCoroutinesCore/KMPNativeCoroutinesCore.release.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension,d
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension/Pods-PeopleInSpaceWatch WatchKit Extension-acknowledgements.markdown,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension/Pods-PeopleInSpaceWatch WatchKit Extension-acknowledgements.plist,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension/Pods-PeopleInSpaceWatch WatchKit Extension-dummy.m,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension/Pods-PeopleInSpaceWatch WatchKit Extension-umbrella.h,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension/Pods-PeopleInSpaceWatch WatchKit Extension.debug.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension/Pods-PeopleInSpaceWatch WatchKit Extension.modulemap,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/Pods-PeopleInSpaceWatch WatchKit Extension/Pods-PeopleInSpaceWatch WatchKit Extension.release.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/common,d
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/common/common.debug.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/common/common.release.xcconfig,f
+watchos/PeopleInSpaceWatch/Pods/Target Support Files/common/common.xcconfig,f
+wearApp,d
+wearApp/.gitignore,f
+wearApp/build.gradle.kts,f
+wearApp/proguard-rules.pro,f
+wearApp/src,d
+wearApp/src/androidTest,d
+wearApp/src/androidTest/java,d
+wearApp/src/androidTest/java/com,d
+wearApp/src/androidTest/java/com/surrus,d
+wearApp/src/androidTest/java/com/surrus/peopleinspace,d
+wearApp/src/androidTest/java/com/surrus/peopleinspace/wear,d
+wearApp/src/androidTest/java/com/surrus/peopleinspace/wear/PeopleInSpaceTest.kt,f
+wearApp/src/main,d
+wearApp/src/main/AndroidManifest.xml,f
+wearApp/src/main/java,d
+wearApp/src/main/java/com,d
+wearApp/src/main/java/com/surrus,d
+wearApp/src/main/java/com/surrus/peopleinspace,d
+wearApp/src/main/java/com/surrus/peopleinspace/IssMap.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/MainActivity.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/PeopleInSpaceApplication.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/PeopleInSpaceViewModel.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/PersonDetailsScreen.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/PersonListScreen.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/RotaryEventHandler.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/di,d
+wearApp/src/main/java/com/surrus/peopleinspace/di/AppModule.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/tile,d
+wearApp/src/main/java/com/surrus/peopleinspace/tile/PeopleInSpaceTile.kt,f
+wearApp/src/main/java/com/surrus/peopleinspace/tile/util,d
+wearApp/src/main/java/com/surrus/peopleinspace/tile/util/BaseGlanceTileService.kt,f
+wearApp/src/main/res,d
+wearApp/src/main/res/drawable,d
+wearApp/src/main/res/drawable/ic_american_astronaut.xml,f
+wearApp/src/main/res/drawable/ic_iss.xml,f
+wearApp/src/main/res/mipmap-hdpi,d
+wearApp/src/main/res/mipmap-hdpi/ic_launcher.webp,f
+wearApp/src/main/res/mipmap-mdpi,d
+wearApp/src/main/res/mipmap-mdpi/ic_launcher.webp,f
+wearApp/src/main/res/mipmap-xhdpi,d
+wearApp/src/main/res/mipmap-xhdpi/ic_launcher.webp,f
+wearApp/src/main/res/mipmap-xxhdpi,d
+wearApp/src/main/res/mipmap-xxhdpi/ic_launcher.webp,f
+wearApp/src/main/res/mipmap-xxxhdpi,d
+wearApp/src/main/res/mipmap-xxxhdpi/ic_launcher.webp,f
+wearApp/src/main/res/values-round,d
+wearApp/src/main/res/values-round/strings.xml,f
+wearApp/src/main/res/values,d
+wearApp/src/main/res/values/strings.xml,f
+web,d
+web/.gitignore,f
+web/build.gradle.kts,f
+web/src,d
+web/src/main,d
+web/src/main/kotlin,d
+web/src/main/kotlin/App.kt,f
+web/src/main/kotlin/Main.kt,f
+web/src/main/kotlin/components,d
+web/src/main/kotlin/components/IssLocationMap.kt,f
+web/src/main/kotlin/components/PeopleList.kt,f
+web/src/main/kotlin/components/PersonDetails.kt,f
+web/src/main/kotlin/components/Space.kt,f
+web/src/main/kotlin/components/Typography.kt,f
+web/src/main/kotlin/components/materialui,d
+web/src/main/kotlin/components/materialui/AppBar.kt,f
+web/src/main/kotlin/components/materialui/Avatar.kt,f
+web/src/main/kotlin/components/materialui/Card.kt,f
+web/src/main/kotlin/components/materialui/Grid.kt,f
+web/src/main/kotlin/components/materialui/List.kt,f
+web/src/main/kotlin/components/materialui/Toolbar.kt,f
+web/src/main/kotlin/components/materialui/Typography.kt,f
+web/src/main/kotlin/components/pigeonmaps,d
+web/src/main/kotlin/components/pigeonmaps/PigeonMaps.kt,f
+web/src/main/resources,d
+web/src/main/resources/index.html,f

@@ -1,0 +1,127 @@
+LICENSE,f
+README.md,f
+examples,d
+examples/101_GettingStarted,d
+examples/101_GettingStarted/101_GettingStarted.ino,f
+examples/Basic,d
+examples/Basic/adc_read,d
+examples/Basic/adc_read/adc_read.ino,f
+examples/Basic/digital_read_write,d
+examples/Basic/digital_read_write/digital_read_write.ino,f
+examples/Basic/eep_write,d
+examples/Basic/eep_write/eep_write.ino,f
+examples/Basic/i2c_example,d
+examples/Basic/i2c_example/i2c_example.ino,f
+examples/Basic/i2c_scanner,d
+examples/Basic/i2c_scanner/i2c_scanner.ino,f
+examples/Basic/onboard_led,d
+examples/Basic/onboard_led/onboard_led.ino,f
+examples/Basic/pwm_write,d
+examples/Basic/pwm_write/pwm_write.ino,f
+examples/Drive,d
+examples/Drive/c6_drive_demo,d
+examples/Drive/c6_drive_demo/c6_drive_demo.ino,f
+examples/Drive/servo_control,d
+examples/Drive/servo_control/servo_control.ino,f
+examples/LightSensing,d
+examples/LightSensing/brightness_autodimming,d
+examples/LightSensing/brightness_autodimming/brightness_autodimming.ino,f
+examples/LightSensing/proximity_depth_gesture,d
+examples/LightSensing/proximity_depth_gesture/proximity_depth_gesture.ino,f
+examples/LightSensing/proximity_detector,d
+examples/LightSensing/proximity_detector/proximity_detector.ino,f
+examples/MotionSensing,d
+examples/MotionSensing/acceleration_sensing,d
+examples/MotionSensing/acceleration_sensing/acceleration_sensing.ino,f
+examples/MotionSensing/activity_tracking,d
+examples/MotionSensing/activity_tracking/activity_tracking.ino,f
+examples/MotionSensing/angle_wrapping,d
+examples/MotionSensing/angle_wrapping/angle_wrapping.ino,f
+examples/MotionSensing/compass_sensing,d
+examples/MotionSensing/compass_sensing/compass_sensing.ino,f
+examples/MotionSensing/gyro_sensing,d
+examples/MotionSensing/gyro_sensing/gyro_sensing.ino,f
+examples/MotionSensing/roll_pitch_yaw_sensing,d
+examples/MotionSensing/roll_pitch_yaw_sensing/roll_pitch_yaw_sensing.ino,f
+examples/MotionSensing/shake_detector,d
+examples/MotionSensing/shake_detector/shake_detector.ino,f
+examples/MotionSensing/state_sensing,d
+examples/MotionSensing/state_sensing/state_sensing.ino,f
+examples/MotionSensing/step_counter,d
+examples/MotionSensing/step_counter/step_counter.ino,f
+examples/MotionSensing/tap_detect,d
+examples/MotionSensing/tap_detect/tap_detect.ino,f
+examples/Sleep,d
+examples/Sleep/brightness_interrupt_wakeup,d
+examples/Sleep/brightness_interrupt_wakeup/brightness_interrupt_wakeup.ino,f
+examples/Sleep/darkness_interrupt_wakeup,d
+examples/Sleep/darkness_interrupt_wakeup/darkness_interrupt_wakeup.ino,f
+examples/Sleep/motion_timer_wakeup,d
+examples/Sleep/motion_timer_wakeup/motion_timer_wakeup.ino,f
+examples/Sleep/proximity_interrupt_wakeup,d
+examples/Sleep/proximity_interrupt_wakeup/proximity_interrupt_wakeup.ino,f
+examples/Sleep/proximity_timer_eep_wakeup,d
+examples/Sleep/proximity_timer_eep_wakeup/proximity_timer_eep_wakeup.ino,f
+examples/Sleep/tap_interrupt_wakeup,d
+examples/Sleep/tap_interrupt_wakeup/tap_interrupt_wakeup.ino,f
+examples/Wireless,d
+examples/Wireless/arduino_ota,d
+examples/Wireless/arduino_ota/arduino_ota.ino,f
+examples/Wireless/ble_example,d
+examples/Wireless/ble_example/ble_example.ino,f
+examples/Wireless/espnow_proximity_remote,d
+examples/Wireless/espnow_proximity_remote/espnow_proximity_remote.ino,f
+examples/Wireless/espnow_tilt_remote,d
+examples/Wireless/espnow_tilt_remote/espnow_tilt_remote.ino,f
+examples/Wireless/microlink_demo,d
+examples/Wireless/microlink_demo/microlink_demo.ino,f
+examples/Wireless/web_server,d
+examples/Wireless/web_server/web_server.ino,f
+examples/Wireless/zigbee_colorwheel,d
+examples/Wireless/zigbee_colorwheel/zigbee_colorwheel.ino,f
+examples/Wireless/zigbee_lamp_control,d
+examples/Wireless/zigbee_lamp_control/zigbee_lamp_control.ino,f
+examples/Wireless/zigbee_lightswitch,d
+examples/Wireless/zigbee_lightswitch/zigbee_lightswitch.ino,f
+examples/Wireless/zigbee_motiondetector,d
+examples/Wireless/zigbee_motiondetector/zigbee_motiondetector.ino,f
+examples/Wireless/zigbee_proximitydetector,d
+examples/Wireless/zigbee_proximitydetector/zigbee_proximitydetector.ino,f
+hardware,d
+hardware/CodeCell C3 Light,d
+hardware/CodeCell C3 Light/CodeCell C3 Light 3D-File.step,f
+hardware/CodeCell C3 Light/CodeCell C3 Light Pin Map.png,f
+hardware/CodeCell C3 Light/CodeCell C3 Light Schematics.pdf,f
+hardware/CodeCell C3 Light/codecell drawing.png,f
+hardware/CodeCell C3,d
+hardware/CodeCell C3/CodeCell C3 Pin Map.png,f
+hardware/CodeCell C3/CodeCell Schematics.pdf,f
+hardware/CodeCell C3/CodeCell.step,f
+hardware/CodeCell C3/codecell drawing.png,f
+hardware/CodeCell C6 Drive,d
+hardware/CodeCell C6 Drive/CodeCell C6 Drive 3D-File.step,f
+hardware/CodeCell C6 Drive/CodeCell C6 Drive Drawing.png,f
+hardware/CodeCell C6 Drive/CodeCell C6 Drive Pin Map.png,f
+hardware/CodeCell C6 Drive/CodeCell C6 Drive Schematics.pdf,f
+hardware/CodeCell C6,d
+hardware/CodeCell C6/CodeCell C6 3D-File.step,f
+hardware/CodeCell C6/CodeCell C6 Drawing.png,f
+hardware/CodeCell C6/CodeCell C6 Pin Map.png,f
+hardware/CodeCell C6/CodeCell C6 Schematics.pdf,f
+library.properties,f
+src,d
+src/BNO085.cpp,f
+src/BNO085.h,f
+src/CodeCell.cpp,f
+src/CodeCell.h,f
+src/NOTICE.txt,f
+src/sh2.c,f
+src/sh2.h,f
+src/sh2_SensorValue.c,f
+src/sh2_SensorValue.h,f
+src/sh2_err.h,f
+src/sh2_hal.h,f
+src/sh2_util.c,f
+src/sh2_util.h,f
+src/shtp.c,f
+src/shtp.h,f

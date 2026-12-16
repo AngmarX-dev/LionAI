@@ -1,0 +1,57 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/Publish_to_Github_Pages.yml,f
+.gitignore,f
+.gitmodules,f
+.prettierignore,f
+.prettierrc,f
+.vscode,d
+.vscode/extensions.json,f
+CODE_OF_CONDUCT.md,f
+LICENSE.md,f
+LICENSE_BANNER.txt,f
+README.md,f
+THIRDPARTY.md,f
+assets,d
+assets/figures,d
+assets/figures/component_diagram.svg,f
+assets/figures/goggletestsArchitecture.jpg,f
+assets/figures/sample_viewer_ui.jpg,f
+assets/figures/state_diagram.svg,f
+assets/images,d
+assets/images/BoomBox.jpg,f
+assets/images/ToyCar.jpg,f
+assets/images/gltf.png,f
+assets/ui,d
+assets/ui/Animation 30X30.svg,f
+assets/ui/Animation 50X50.svg,f
+assets/ui/Capture 30X30.svg,f
+assets/ui/Capture 50X50.svg,f
+assets/ui/Developer 30X30.svg,f
+assets/ui/Developer 50X50.svg,f
+assets/ui/Display 30X30.svg,f
+assets/ui/Display 50X50.svg,f
+assets/ui/GitHub-Mark-Light-32px.png,f
+assets/ui/Icon_Collapse.svg,f
+assets/ui/Icon_Expand.svg,f
+assets/ui/Model 30X30.svg,f
+assets/ui/Model 50X50.svg,f
+assets/ui/Navigation_right_20px.svg,f
+assets/ui/XMP 30X30.svg,f
+assets/ui/XMP 50X50.svg,f
+eslint.config.js,f
+glTF-Sample-Renderer,commit
+index.html,f
+main.js,f
+package-lock.json,f
+package.json,f
+rollup.config.js,f
+src,d
+src/logic,d
+src/logic/uimodel.js,f
+src/main.js,f
+src/model_path_provider.js,f
+src/ui,d
+src/ui/sass.scss,f
+src/ui/ui.js,f

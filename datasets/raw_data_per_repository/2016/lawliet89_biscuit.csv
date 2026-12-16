@@ -1,0 +1,14 @@
+.editorconfig,f
+.gitignore,f
+.travis.yml,f
+Cargo.toml,f
+LICENSE,f
+README.md,f
+benches,d
+benches/jwt.rs,f
+examples,d
+examples/claims.rs,f
+examples/custom_header.rs,f
+src,d
+src/errors.rs,f
+src/lib.rs,f

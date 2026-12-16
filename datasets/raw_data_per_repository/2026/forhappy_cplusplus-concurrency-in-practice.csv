@@ -1,0 +1,93 @@
+LICENSE,f
+README.md,f
+Table-of-contents.md,f
+code,d
+code/chapter1,d
+code/chapter1/hello-world,d
+code/chapter1/hello-world/Makefile,f
+code/chapter1/hello-world/hello-world.cc,f
+images,d
+images/chapter1,d
+images/chapter1/concurrent-vs-parallel.png,f
+images/chapter1/intel-blog-concurrency.png,f
+images/chapter1/intel-blog-parallel.png,f
+images/chapter1/process-memory-layout.png,f
+images/chapter1/program-memory-layout.png,f
+images/chapter8,d
+images/chapter8/its-lock-free.png,f
+images/chapter8/lock-free-intro.png,f
+images/chapter9,d
+images/chapter9/object-layout.png,f
+zh,d
+zh/appendix C++11 standards,d
+zh/appendix C++11 standards/C++11 C++ standard library changes.md,f
+zh/appendix C++11 standards/C++11 Core language build time performance enhancements.md,f
+zh/appendix C++11 standards/C++11 Core language functionality improvements.md,f
+zh/appendix C++11 standards/C++11 Core language runtime performance enhancements.md,f
+zh/appendix C++11 standards/C++11 Core language usability enhancements.md,f
+zh/appendix C++11 standards/README.md,f
+zh/appendix C++11 standards/web-resources.md,f
+zh/chapter1-Introduction,d
+zh/chapter1-Introduction/1.1 What is concurrency.md,f
+zh/chapter1-Introduction/Cplusplus-Concurrency-Introduction.md,f
+zh/chapter1-Introduction/README.md,f
+zh/chapter1-Introduction/web-resources.md,f
+zh/chapter10-Concurrent-Data-Structure,d
+zh/chapter10-Concurrent-Data-Structure/README.md,f
+zh/chapter10-Concurrent-Data-Structure/web-resources.md,f
+zh/chapter11-Application,d
+zh/chapter11-Application/11.1 Producer-Consumer-solution.md,f
+zh/chapter11-Application/web-resources.md,f
+zh/chapter2-Thread-Libraries,d
+zh/chapter2-Thread-Libraries/2.1 Pthread.md,f
+zh/chapter2-Thread-Libraries/2.2 Windows multithreading.md,f
+zh/chapter2-Thread-Libraries/2.3 Multithreading-libraries-comparison.md,f
+zh/chapter2-Thread-Libraries/web-resources.md,f
+zh/chapter3-Thread,d
+zh/chapter3-Thread/Introduction-to-Thread.md,f
+zh/chapter3-Thread/README.md,f
+zh/chapter3-Thread/web-resources.md,f
+zh/chapter4-Mutex,d
+zh/chapter4-Mutex/4.1 Mutex-header-synopsis.md,f
+zh/chapter4-Mutex/4.2 Mutex-tutorial.md,f
+zh/chapter4-Mutex/4.3 Lock-tutorial.md,f
+zh/chapter4-Mutex/4.4 Auxiliary-function.md,f
+zh/chapter4-Mutex/4.5 Mutex vs pthread.md,f
+zh/chapter4-Mutex/README.md,f
+zh/chapter4-Mutex/web-resources.md,f
+zh/chapter5-Condition-Variable,d
+zh/chapter5-Condition-Variable/5.1 Condition-variable header synopsis.md,f
+zh/chapter5-Condition-Variable/5.2 Condition-variable-tutorial.md,f
+zh/chapter5-Condition-Variable/5.3 Auxiliary-function.md,f
+zh/chapter5-Condition-Variable/5.4 Thread-synchronization-with-condition-variable.md,f
+zh/chapter5-Condition-Variable/5.5 Condition-variable vs pthread.md,f
+zh/chapter5-Condition-Variable/README.md,f
+zh/chapter5-Condition-Variable/web-resources.md,f
+zh/chapter6-Future,d
+zh/chapter6-Future/6.1 Future-header-synopsis.md,f
+zh/chapter6-Future/6.2 Providers-tutorial.md,f
+zh/chapter6-Future/6.3 Providers-tutorial-2.md,f
+zh/chapter6-Future/6.4 Future-tutorial.md,f
+zh/chapter6-Future/6.5 Auxiliary-types.md,f
+zh/chapter6-Future/6.6 Auxiliary-function.md,f
+zh/chapter6-Future/6.7 Future-multithreading-application.md,f
+zh/chapter6-Future/README.md,f
+zh/chapter6-Future/web-resources.md,f
+zh/chapter7-Atomic,d
+zh/chapter7-Atomic/7.1 Atomic-header-synopsis.md,f
+zh/chapter7-Atomic/7.2 Atomic-flag-tutorial.md,f
+zh/chapter7-Atomic/7.3 Atomic-tutorial.md,f
+zh/chapter7-Atomic/7.4 Atomic-tutorial2.md,f
+zh/chapter7-Atomic/7.5 C-style-atomic.md,f
+zh/chapter7-Atomic/README.md,f
+zh/chapter7-Atomic/web-resources.md,f
+zh/chapter8-Memory-Model,d
+zh/chapter8-Memory-Model/8.1 C++-program-layout.md,f
+zh/chapter8-Memory-Model/8.2 C++11 memory-model-explained.md,f
+zh/chapter8-Memory-Model/8.3 Synchronization-and-ordering.md,f
+zh/chapter8-Memory-Model/Memory-ordering-in-C++11.md,f
+zh/chapter8-Memory-Model/README.md,f
+zh/chapter8-Memory-Model/web-resources.md,f
+zh/chapter9-Advanced-Thread-Management,d
+zh/chapter9-Advanced-Thread-Management/README.md,f
+zh/chapter9-Advanced-Thread-Management/web-resources.md,f

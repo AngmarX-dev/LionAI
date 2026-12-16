@@ -1,0 +1,17 @@
+.gitignore,f
+.scrutinizer.yml,f
+.travis.yml,f
+LICENSE,f
+README.md,f
+composer.json,f
+phpunit.xml.dist,f
+src,d
+src/Exceptions,d
+src/Exceptions/InvalidParameterException.php,f
+src/Exceptions/NoValidCountryFoundException.php,f
+src/LaravelPhoneFacade.php,f
+src/LaravelPhoneServiceProvider.php,f
+src/PhoneValidator.php,f
+src/helpers.php,f
+tests,d
+tests/PhoneValidatorTest.php,f

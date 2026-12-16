@@ -1,0 +1,192 @@
+.gitattributes,f
+.github,d
+.github/FUNDING.yml,f
+.gitignore,f
+Docs,d
+Docs/HeaderDark.png,f
+Docs/HeaderDarkMobile.png,f
+Docs/HeaderDarkOptimized.webp,f
+Docs/HeaderDarkUWP.png,f
+Docs/HeaderLight.png,f
+Docs/HeaderLightMobile.png,f
+Docs/Marketing2.webp,f
+Docs/NotificationDark.png,f
+Docs/NotificationLight.png,f
+Docs/RenderDark.blend,f
+Docs/RenderLight.blend,f
+Docs/Screenshot1.pdn,f
+Docs/Screenshot1.png,f
+Docs/Screenshot2.pdn,f
+Docs/Screenshot2.png,f
+Docs/Screenshot3.pdn,f
+Docs/Screenshot3.png,f
+LICENSE,f
+README.md,f
+TopNotify.Native,d
+TopNotify.Native/TopNotify.Native.vcxproj,f
+TopNotify.Native/TopNotify.Native.vcxproj.filters,f
+TopNotify.Native/WindowFinder.cpp,f
+TopNotify.Native/dllmain.cpp,f
+TopNotify.Native/packages.config,f
+TopNotify,d
+TopNotify/Common,d
+TopNotify/Common/AppDiscovery.cs,f
+TopNotify/Common/AppReference.cs,f
+TopNotify/Common/BugReport.cs,f
+TopNotify/Common/FirstLaunch.cs,f
+TopNotify/Common/Logging.cs,f
+TopNotify/Common/MonitorData.cs,f
+TopNotify/Common/NotificationTester.cs,f
+TopNotify/Common/ProcessCommandLine.cs,f
+TopNotify/Common/Settings.cs,f
+TopNotify/Common/Util.cs,f
+TopNotify/Daemon,d
+TopNotify/Daemon/Daemon.cs,f
+TopNotify/Daemon/DaemonError.cs,f
+TopNotify/Daemon/DaemonErrorHandler.cs,f
+TopNotify/Daemon/ExtendedStyleManager.cs,f
+TopNotify/Daemon/Interceptor.cs,f
+TopNotify/Daemon/InterceptorManager.cs,f
+TopNotify/Daemon/Interceptors,d
+TopNotify/Daemon/Interceptors/DiscoveryInterceptor.cs,f
+TopNotify/Daemon/Interceptors/NativeInterceptor.cs,f
+TopNotify/Daemon/Interceptors/ReadAloudInterceptor.cs,f
+TopNotify/Daemon/Interceptors/SoundInterceptor.cs,f
+TopNotify/Daemon/Language.cs,f
+TopNotify/Daemon/ResolutionFinder.cs,f
+TopNotify/Finish Build ARM64.bat,f
+TopNotify/Finish Build Beta.bat,f
+TopNotify/Finish Build.bat,f
+TopNotify/GUI,d
+TopNotify/GUI/DragMode.cs,f
+TopNotify/GUI/MainCommands.cs,f
+TopNotify/GUI/SoundFinder.cs,f
+TopNotify/GUI/TrayIcon.cs,f
+TopNotify/GUI/WallpaperFinder.cs,f
+TopNotify/GUI/WindowExtensions.cs,f
+TopNotify/Install MSIX For Testing.bat,f
+TopNotify/MSIX ARM64,d
+TopNotify/MSIX ARM64/AppxManifest.xml,f
+TopNotify/MSIX ARM64/AppxMetadata,d
+TopNotify/MSIX ARM64/AppxMetadata/CodeIntegrity.cat,f
+TopNotify/MSIX ARM64/Assets,d
+TopNotify/MSIX ARM64/Assets/Logo150.png,f
+TopNotify/MSIX ARM64/Assets/Logo44.png,f
+TopNotify/MSIX ARM64/Assets/StoreLogo.png,f
+TopNotify/MSIX ARM64/Assets/StoreLogo1080.png,f
+TopNotify/MSIX ARM64/Assets/StoreLogo300.png,f
+TopNotify/MSIX ARM64/[Content_Types].xml,f
+TopNotify/MSIX Beta,d
+TopNotify/MSIX Beta/AppxManifest.xml,f
+TopNotify/MSIX Beta/AppxMetadata,d
+TopNotify/MSIX Beta/AppxMetadata/CodeIntegrity.cat,f
+TopNotify/MSIX Beta/Assets,d
+TopNotify/MSIX Beta/Assets/Logo150.png,f
+TopNotify/MSIX Beta/Assets/Logo44.png,f
+TopNotify/MSIX Beta/Assets/StoreLogo.png,f
+TopNotify/MSIX Beta/[Content_Types].xml,f
+TopNotify/MSIX,d
+TopNotify/MSIX/AppxManifest.xml,f
+TopNotify/MSIX/AppxMetadata,d
+TopNotify/MSIX/AppxMetadata/CodeIntegrity.cat,f
+TopNotify/MSIX/Assets,d
+TopNotify/MSIX/Assets/Logo150.png,f
+TopNotify/MSIX/Assets/Logo44.png,f
+TopNotify/MSIX/Assets/StoreLogo.png,f
+TopNotify/MSIX/Assets/StoreLogo1080.png,f
+TopNotify/MSIX/Assets/StoreLogo300.png,f
+TopNotify/MSIX/[Content_Types].xml,f
+TopNotify/Program.cs,f
+TopNotify/Properties,d
+TopNotify/Properties/launchSettings.json,f
+TopNotify/TopNotify.csproj,f
+TopNotify/TopNotify.sln,f
+TopNotify/iv2runtime,d
+TopNotify/iv2runtime/Icon.ico,f
+TopNotify/iv2runtime/TopNotify.igniteview,f
+TopNotify/iv2runtime/audio,d
+TopNotify/iv2runtime/audio/internal,d
+TopNotify/iv2runtime/audio/internal/silent.wav,f
+TopNotify/iv2runtime/audio/windows,d
+TopNotify/iv2runtime/audio/windows/win10.wav,f
+TopNotify/iv2runtime/audio/windows/win10alt.wav,f
+TopNotify/iv2runtime/audio/windows/win11.wav,f
+TopNotify/iv2runtime/audio/windows/win7.wav,f
+TopNotify/iv2runtime/audio/windows/winxp.wav,f
+TopNotify/iv2runtime/audio/windows/winxp_error.wav,f
+TopNotify/iv2runtime/manifest.xml,f
+TopNotify/iv2runtime/win-arm64,d
+TopNotify/iv2runtime/win-arm64/native,d
+TopNotify/iv2runtime/win-arm64/native/TopNotify.Native.dll,f
+TopNotify/iv2runtime/win-arm64/native/TopNotify.Native.exp,f
+TopNotify/iv2runtime/win-arm64/native/TopNotify.Native.lib,f
+TopNotify/iv2runtime/win-x64,d
+TopNotify/iv2runtime/win-x64/native,d
+TopNotify/iv2runtime/win-x64/native/TopNotify.Native.dll,f
+TopNotify/iv2runtime/win-x64/native/TopNotify.Native.exp,f
+TopNotify/iv2runtime/win-x64/native/TopNotify.Native.lib,f
+TopNotify/src-vite,d
+TopNotify/src-vite/.gitignore,f
+TopNotify/src-vite/eslint.config.js,f
+TopNotify/src-vite/index.html,f
+TopNotify/src-vite/jsconfig.node.json,f
+TopNotify/src-vite/package-lock.json,f
+TopNotify/src-vite/package.json,f
+TopNotify/src-vite/public,d
+TopNotify/src-vite/public/Font,d
+TopNotify/src-vite/public/Font/Sora.ttf,f
+TopNotify/src-vite/public/Image,d
+TopNotify/src-vite/public/Image/BackgroundDark.png,f
+TopNotify/src-vite/public/Image/BackgroundDecoration.jpg,f
+TopNotify/src-vite/public/Image/BackgroundLight.png,f
+TopNotify/src-vite/public/Image/Blank.png,f
+TopNotify/src-vite/public/Image/DefaultAppReferenceIcon.svg,f
+TopNotify/src-vite/public/Image/Icon.ico,f
+TopNotify/src-vite/public/Image/Icon.png,f
+TopNotify/src-vite/public/Image/IconSimple.png,f
+TopNotify/src-vite/public/Image/IconSmall.png,f
+TopNotify/src-vite/public/Image/IconTiny.png,f
+TopNotify/src-vite/public/Image/IconVector.svg,f
+TopNotify/src-vite/public/Image/LeftClick.png,f
+TopNotify/src-vite/public/Image/NoSound.svg,f
+TopNotify/src-vite/public/Image/NotificationPreview.png,f
+TopNotify/src-vite/public/Image/PartyWordmarkIconMono.png,f
+TopNotify/src-vite/public/Image/Sound.svg,f
+TopNotify/src-vite/public/Image/Taskbar.png,f
+TopNotify/src-vite/public/Image/ThirdParty,d
+TopNotify/src-vite/public/Image/ThirdParty/Discord.svg,f
+TopNotify/src-vite/public/Image/ThirdParty/Outlook.svg,f
+TopNotify/src-vite/public/Image/ThirdParty/WhatsApp.svg,f
+TopNotify/src-vite/public/Image/ThirdParty/Windows10.svg,f
+TopNotify/src-vite/public/Image/ThirdParty/Windows11.svg,f
+TopNotify/src-vite/public/Image/ThirdParty/Windows7.svg,f
+TopNotify/src-vite/public/Image/ThirdParty/WindowsXP.png,f
+TopNotify/src-vite/public/Meta,d
+TopNotify/src-vite/public/Meta/NotificationNames.csv,f
+TopNotify/src-vite/public/Meta/SoundPacks.json,f
+TopNotify/src-vite/public/Meta/WinGet,d
+TopNotify/src-vite/public/Meta/WinGet/SamsidParty.TopNotifyWG.installer.yaml,f
+TopNotify/src-vite/public/Meta/WinGet/SamsidParty.TopNotifyWG.locale.en-US.yaml,f
+TopNotify/src-vite/public/Meta/WinGet/SamsidParty.TopNotifyWG.yaml,f
+TopNotify/src-vite/public/drag.html,f
+TopNotify/src-vite/src,d
+TopNotify/src-vite/src/About.jsx,f
+TopNotify/src-vite/src/App.jsx,f
+TopNotify/src-vite/src/CSS,d
+TopNotify/src-vite/src/CSS/About.css,f
+TopNotify/src-vite/src/CSS/App.css,f
+TopNotify/src-vite/src/CSS/ChakraOverrides.css,f
+TopNotify/src-vite/src/CSS/NotificationSounds.css,f
+TopNotify/src-vite/src/CSS/Preview.css,f
+TopNotify/src-vite/src/ClickThrough.jsx,f
+TopNotify/src-vite/src/DebugMenu.jsx,f
+TopNotify/src-vite/src/Helper.jsx,f
+TopNotify/src-vite/src/MonitorSelect.jsx,f
+TopNotify/src-vite/src/NotificationSounds.jsx,f
+TopNotify/src-vite/src/Preview.jsx,f
+TopNotify/src-vite/src/ReadAloud.jsx,f
+TopNotify/src-vite/src/SoundInterceptionToggle.jsx,f
+TopNotify/src-vite/src/TestNotification.jsx,f
+TopNotify/src-vite/src/Transparency.jsx,f
+TopNotify/src-vite/src/main.jsx,f
+TopNotify/src-vite/vite.config.js,f

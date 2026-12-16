@@ -1,0 +1,1220 @@
+.gitattributes,f
+.gitignore,f
+FinModelUtility,d
+FinModelUtility/BinarySchema,d
+FinModelUtility/BinarySchema/BinarySchema.csproj,f
+FinModelUtility/BinarySchema/src,d
+FinModelUtility/BinarySchema/src/SchemaAnalyzer.cs,f
+FinModelUtility/BinarySchema/src/SchemaInterfaces.cs,f
+FinModelUtility/BinarySchema/src/util,d
+FinModelUtility/BinarySchema/src/util/SourceUtil.cs,f
+FinModelUtility/Bmd2Fbx,d
+FinModelUtility/Bmd2Fbx/.editorconfig,f
+FinModelUtility/Bmd2Fbx/Bmd2Fbx.csproj,f
+FinModelUtility/Bmd2Fbx/GlobalSuppressions.cs,f
+FinModelUtility/Bmd2Fbx/Properties,d
+FinModelUtility/Bmd2Fbx/Properties/launchSettings.json,f
+FinModelUtility/Bmd2Fbx/dotnet,f
+FinModelUtility/Bmd2Fbx/lib,d
+FinModelUtility/Bmd2Fbx/lib/OpenTK.dll,f
+FinModelUtility/Bmd2Fbx/lib/Tao.OpenGl.dll,f
+FinModelUtility/Bmd2Fbx/src,d
+FinModelUtility/Bmd2Fbx/src/Exporter,d
+FinModelUtility/Bmd2Fbx/src/Exporter/BmdDebugHelper.cs,f
+FinModelUtility/Bmd2Fbx/src/Exporter/BmdFixedFunctionMaterial.cs,f
+FinModelUtility/Bmd2Fbx/src/Exporter/BmdLayerMaterial.cs,f
+FinModelUtility/Bmd2Fbx/src/Exporter/BmdMaterialManager.cs,f
+FinModelUtility/Bmd2Fbx/src/Exporter/BmdTexture.cs,f
+FinModelUtility/Bmd2Fbx/src/Exporter/JointUtil.cs,f
+FinModelUtility/Bmd2Fbx/src/Exporter/ModelConverter.cs,f
+FinModelUtility/Bmd2Fbx/src/api,d
+FinModelUtility/Bmd2Fbx/src/api/ManualBmd2FbxApi.cs,f
+FinModelUtility/Bmd2Fbx/src/cli,d
+FinModelUtility/Bmd2Fbx/src/cli/Args.cs,f
+FinModelUtility/Bmd2Fbx/src/cli/Cli.cs,f
+FinModelUtility/Bmd2Fbx/src/cli/ModelGatherer.cs,f
+FinModelUtility/Bmd2Fbx/src/cli/Options.cs,f
+FinModelUtility/Bmd2Fbx/src/misc,d
+FinModelUtility/Bmd2Fbx/src/misc/Chadsoft,d
+FinModelUtility/Bmd2Fbx/src/misc/Chadsoft/CTools,d
+FinModelUtility/Bmd2Fbx/src/misc/Chadsoft/CTools/Image,d
+FinModelUtility/Bmd2Fbx/src/misc/Chadsoft/CTools/Image/ConvertBlockDelegate.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Chadsoft/CTools/Image/ImageDataFormat.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters,d
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Bytes.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission,d
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/Cube.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/Helpers.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/Obj2Kcl.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/Obj2Zcb.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/OctreeNode.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/Triangle.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/kclType.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/kclType.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/zcbType.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Colission/zcbType.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Compression.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Graphic.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/Sound.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/_3D,d
+FinModelUtility/Bmd2Fbx/src/misc/Converters/_3D/NSBMDSettings.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/_3D/NSBMDSettings.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Converters/_3D/Obj2Nsbmd.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G2D_Binary_File_Format,d
+FinModelUtility/Bmd2Fbx/src/misc/G2D_Binary_File_Format/NCER.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G2D_Binary_File_Format/NCGR.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G2D_Binary_File_Format/NCLR.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G2D_Binary_File_Format/NSCR.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format,d
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/AnmHeader.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/DataBlockHeader.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/DictionaryData.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/Dictionary`1.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/FileHeader.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/MTX44.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/NSBCA.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/NSBMA.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/NSBMD.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/NSBTA.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/NSBTP.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/NSBTX.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/NSBVA.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/G3D_Binary_File_Format/Shaders.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN,d
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BCA.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BCK.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BCO.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BLO.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BLOShader.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BMD.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BMDShader.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/BTI.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/IBcx.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/JAudio,d
+FinModelUtility/Bmd2Fbx/src/misc/GCN/JAudio/BMS.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/MAP.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/bmd,d
+FinModelUtility/Bmd2Fbx/src/misc/GCN/bmd/BlendFactor.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/bmd/Blending.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/GCN/bmd/LogicOp.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language,d
+FinModelUtility/Bmd2Fbx/src/misc/Language/LanguageHandler.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages,d
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/af-ZA.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/af_ZA.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/en.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/en.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/es-419.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/es.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/es.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/es_419.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/fr.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/fr.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/it-CH.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/it.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/it.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/it_CH.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/mk.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/mk.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/nl.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/nl.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/pl-PL.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/pl_PL.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/tr-TR.resx,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/Languages/tr_TR.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/MLCategoryAttribute.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/MLDescriptionAttribute.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Language/MLDisplayNameAttribute.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc,d
+FinModelUtility/Bmd2Fbx/src/misc/Misc/BMG.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/BNCL.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/DevIl.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/FMV.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/IMD.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/MODS.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/NNSMCS.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/PAL.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/PAZ.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/Riff,d
+FinModelUtility/Bmd2Fbx/src/misc/Misc/Riff/RIFFChunkData.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/Riff/RIFFChunk`1.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/Riff/RIFFData.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/Riff/RIFFLISTData.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/Riff/RIFFLIST`1.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/Riff/RIFF`1.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/TEX.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/VX.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Misc/sfxbin.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/System,d
+FinModelUtility/Bmd2Fbx/src/misc/System/ControlHelper.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/System/Extensions.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/System/ObjectIDTypeConverter.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/System/ObjectSelector.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/System/UInt16HexTypeConverter.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/System/UInt32HexTypeConverter.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/Tao,d
+FinModelUtility/Bmd2Fbx/src/misc/Tao/OpenGl,d
+FinModelUtility/Bmd2Fbx/src/misc/Tao/OpenGl/GlNitro.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/_3D_Formats,d
+FinModelUtility/Bmd2Fbx/src/misc/_3D_Formats/Group.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/_3D_Formats/MA.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/_3D_Formats/MLT.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/_3D_Formats/OBJ.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/_3D_Formats/Polygon.cs,f
+FinModelUtility/Bmd2Fbx/src/misc/_3D_Formats/PolygonType.cs,f
+FinModelUtility/F3dzex2ToFbx,d
+FinModelUtility/F3dzex2ToFbx/F3dzex2ToFbx.csproj,f
+FinModelUtility/F3dzex2ToFbx/cli,d
+FinModelUtility/F3dzex2ToFbx/cli/Cli.cs,f
+FinModelUtility/F3dzex2ToFbx/displaylist,d
+FinModelUtility/F3dzex2ToFbx/displaylist/DisplayListInterfaces.cs,f
+FinModelUtility/F3dzex2ToFbx/displaylist/DisplayListReader.cs,f
+FinModelUtility/F3dzex2ToFbx/displaylist/F3dzexOpcode.cs,f
+FinModelUtility/F3dzex2ToFbx/io,d
+FinModelUtility/F3dzex2ToFbx/io/IBankManager.cs,f
+FinModelUtility/F3dzex2ToFbx/io/IoUtil.cs,f
+FinModelUtility/Fin Tests,d
+FinModelUtility/Fin Tests/Fin Tests.csproj,f
+FinModelUtility/Fin Tests/Properties,d
+FinModelUtility/Fin Tests/Properties/AssemblyInfo.cs,f
+FinModelUtility/Fin Tests/data,d
+FinModelUtility/Fin Tests/data/AsyncCollectorTest.cs,f
+FinModelUtility/Fin Tests/language,d
+FinModelUtility/Fin Tests/language/equations,d
+FinModelUtility/Fin Tests/language/equations/fixedFunction,d
+FinModelUtility/Fin Tests/language/equations/fixedFunction/FixedFunctionEquationsTest.cs,f
+FinModelUtility/Fin Tests/language/equations/fixedFunctionOld,d
+FinModelUtility/Fin Tests/language/equations/fixedFunctionOld/FixedFunctionEquationsTest.cs,f
+FinModelUtility/Fin Tests/language/equations/scalar,d
+FinModelUtility/Fin Tests/language/equations/scalar/ScalarEquationsTest.cs,f
+FinModelUtility/Fin Tests/language/writer,d
+FinModelUtility/Fin Tests/language/writer/AsyncNestedLanguageWriterImplTest.cs,f
+FinModelUtility/Fin Tests/language/writer/NestedLanguageWriterImplTest.cs,f
+FinModelUtility/Fin Tests/math,d
+FinModelUtility/Fin Tests/math/BitLogicTest.cs,f
+FinModelUtility/Fin Tests/math/ModelViewMatrixTransformerTest.cs,f
+FinModelUtility/Fin Tests/packages.config,f
+FinModelUtility/Fin Tests/proto,d
+FinModelUtility/Fin Tests/proto/SerializableUtilTest.cs,f
+FinModelUtility/Fin Tests/util,d
+FinModelUtility/Fin Tests/util/reflection,d
+FinModelUtility/Fin Tests/util/reflection/CallbackUtilTest.cs,f
+FinModelUtility/Fin,d
+FinModelUtility/Fin/Fin.csproj,f
+FinModelUtility/Fin/FodyWeavers.xml,f
+FinModelUtility/Fin/GlobalSuppressions.cs,f
+FinModelUtility/Fin/Properties,d
+FinModelUtility/Fin/Properties/launchSettings.json,f
+FinModelUtility/Fin/lib,d
+FinModelUtility/Fin/lib/system,d
+FinModelUtility/Fin/lib/system/io,d
+FinModelUtility/Fin/lib/system/io/EndianBinaryReader.cs,f
+FinModelUtility/Fin/lib/system/io/EndianBinaryWriter.cs,f
+FinModelUtility/Fin/lib/system/io/Endianness.cs,f
+FinModelUtility/Fin/lib/system/io/FileSize.cs,f
+FinModelUtility/Fin/src,d
+FinModelUtility/Fin/src/data,d
+FinModelUtility/Fin/src/data/AsyncCollector.cs,f
+FinModelUtility/Fin/src/data/ListDictionary.cs,f
+FinModelUtility/Fin/src/data/ReadOnlyListDictionary.cs,f
+FinModelUtility/Fin/src/data/fuzzy,d
+FinModelUtility/Fin/src/data/fuzzy/BkTreeFuzzySearchDictionary.cs,f
+FinModelUtility/Fin/src/data/fuzzy/FuzzyFilterTree.cs,f
+FinModelUtility/Fin/src/data/fuzzy/FuzzyInterfaces.cs,f
+FinModelUtility/Fin/src/data/fuzzy/FuzzySearchResultComparer.cs,f
+FinModelUtility/Fin/src/data/fuzzy/SymSpellFuzzySearchDictionary.cs,f
+FinModelUtility/Fin/src/exporter,d
+FinModelUtility/Fin/src/exporter/ExporterInterfaces.cs,f
+FinModelUtility/Fin/src/exporter/assimp,d
+FinModelUtility/Fin/src/exporter/assimp/AssimpConverter.cs,f
+FinModelUtility/Fin/src/exporter/assimp/AssimpDirectExporter.cs,f
+FinModelUtility/Fin/src/exporter/assimp/AssimpMeshBuilder.cs,f
+FinModelUtility/Fin/src/exporter/assimp/AssimpSkeletonBuilder.cs,f
+FinModelUtility/Fin/src/exporter/assimp/indirect,d
+FinModelUtility/Fin/src/exporter/assimp/indirect/AssimpIndirectAnimationFixer.cs,f
+FinModelUtility/Fin/src/exporter/assimp/indirect/AssimpIndirectExporter.cs,f
+FinModelUtility/Fin/src/exporter/assimp/indirect/AssimpIndirectTextureFixer.cs,f
+FinModelUtility/Fin/src/exporter/assimp/indirect/AssimpIndirectUvFixer.cs,f
+FinModelUtility/Fin/src/exporter/gltf,d
+FinModelUtility/Fin/src/exporter/gltf/GltfAnimationBuilder.cs,f
+FinModelUtility/Fin/src/exporter/gltf/GltfExporter.cs,f
+FinModelUtility/Fin/src/exporter/gltf/GltfMeshBuilder.cs,f
+FinModelUtility/Fin/src/exporter/gltf/GltfSkeletonBuilder.cs,f
+FinModelUtility/Fin/src/io,d
+FinModelUtility/Fin/src/io/Files.cs,f
+FinModelUtility/Fin/src/io/FinDirectory.cs,f
+FinModelUtility/Fin/src/io/FinFile.cs,f
+FinModelUtility/Fin/src/io/IoInterfaces.cs,f
+FinModelUtility/Fin/src/io/Serializable.cs,f
+FinModelUtility/Fin/src/language,d
+FinModelUtility/Fin/src/language/equations,d
+FinModelUtility/Fin/src/language/equations/fixedFunction,d
+FinModelUtility/Fin/src/language/equations/fixedFunction/ColorInterfaces.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunction/FixedFunctionEquationsInterfaces.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunction/FixedFunctionEquationsPrettyPrinter.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunction/ScalarInterfaces.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunction/impl,d
+FinModelUtility/Fin/src/language/equations/fixedFunction/impl/ColorValues.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunction/impl/FixedFunctionEquations.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunction/impl/ScalarValues.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld,d
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/ColorInterfaces.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/FixedFunctionEquationsInterfaces.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/FixedFunctionEquationsPrettyPrinter.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/ScalarInterfaces.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/impl,d
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/impl/ColorValues.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/impl/FixedFunctionEquations.cs,f
+FinModelUtility/Fin/src/language/equations/fixedFunctionOld/impl/ScalarValues.cs,f
+FinModelUtility/Fin/src/language/equations/scalar,d
+FinModelUtility/Fin/src/language/equations/scalar/ScalarEquationPrettyPrinter.cs,f
+FinModelUtility/Fin/src/language/equations/scalar/ScalarEquations.cs,f
+FinModelUtility/Fin/src/language/equations/scalar/ScalarEquationsInterfaces.cs,f
+FinModelUtility/Fin/src/language/writer,d
+FinModelUtility/Fin/src/language/writer/AsyncNestedStringBuilderImpl.cs,f
+FinModelUtility/Fin/src/language/writer/AsyncStringBuilderInterfaces.cs,f
+FinModelUtility/Fin/src/language/writer/NestedStringBuilderImpl.cs,f
+FinModelUtility/Fin/src/language/writer/StringBuilderInterfaces.cs,f
+FinModelUtility/Fin/src/log,d
+FinModelUtility/Fin/src/log/CleanConsoleLogger.cs,f
+FinModelUtility/Fin/src/log/Logging.cs,f
+FinModelUtility/Fin/src/math,d
+FinModelUtility/Fin/src/math/BitLogic.cs,f
+FinModelUtility/Fin/src/math/BoneTransformManager.cs,f
+FinModelUtility/Fin/src/math/ModelViewMatrixTransformer.cs,f
+FinModelUtility/Fin/src/math/ModelViewMatrixTransformer2.cs,f
+FinModelUtility/Fin/src/math/QuaternionUtil.cs,f
+FinModelUtility/Fin/src/math/RadiansUtil.cs,f
+FinModelUtility/Fin/src/math/equations,d
+FinModelUtility/Fin/src/math/equations/graph,d
+FinModelUtility/Fin/src/math/equations/graph/EquationGraphBuilderImpl.cs,f
+FinModelUtility/Fin/src/math/equations/graph/EquationGraphImpl.cs,f
+FinModelUtility/Fin/src/math/equations/graph/EquationsGraphInterfaces.cs,f
+FinModelUtility/Fin/src/math/interpolation,d
+FinModelUtility/Fin/src/math/interpolation/Interpolator.cs,f
+FinModelUtility/Fin/src/math/interpolation/InterpolatorWithTangents.cs,f
+FinModelUtility/Fin/src/math/matrix,d
+FinModelUtility/Fin/src/math/matrix/FinMatrix4x4.cs,f
+FinModelUtility/Fin/src/math/matrix/FinVector4.cs,f
+FinModelUtility/Fin/src/math/matrix/MatrixConversionUtil.cs,f
+FinModelUtility/Fin/src/math/matrix/MatrixInterfaces.cs,f
+FinModelUtility/Fin/src/math/matrix/MatrixTransformUtil.cs,f
+FinModelUtility/Fin/src/model,d
+FinModelUtility/Fin/src/model/AnimationInterfaces.cs,f
+FinModelUtility/Fin/src/model/MaterialInterfaces.cs,f
+FinModelUtility/Fin/src/model/ModelInterfaces.cs,f
+FinModelUtility/Fin/src/model/OrientationInterfaces.cs,f
+FinModelUtility/Fin/src/model/SkeletonInterfaces.cs,f
+FinModelUtility/Fin/src/model/SkinInterfaces.cs,f
+FinModelUtility/Fin/src/model/impl,d
+FinModelUtility/Fin/src/model/impl/AnimationImpl.cs,f
+FinModelUtility/Fin/src/model/impl/MaterialImpl.cs,f
+FinModelUtility/Fin/src/model/impl/ModelImpl.cs,f
+FinModelUtility/Fin/src/model/impl/OrientationImpl.cs,f
+FinModelUtility/Fin/src/model/impl/SkeletonImpl.cs,f
+FinModelUtility/Fin/src/model/impl/SkinImpl.cs,f
+FinModelUtility/Fin/src/model/impl/animation,d
+FinModelUtility/Fin/src/model/impl/animation/RotationTrackImpls.cs,f
+FinModelUtility/Fin/src/model/impl/animation/ScalarTrackImpls.cs,f
+FinModelUtility/Fin/src/model/util,d
+FinModelUtility/Fin/src/model/util/PrimaryTextureFinder.cs,f
+FinModelUtility/Fin/src/proto,d
+FinModelUtility/Fin/src/proto/EndianBytes.cs,f
+FinModelUtility/Fin/src/proto/FinMarshal.cs,f
+FinModelUtility/Fin/src/proto/SerializableUtil.cs,f
+FinModelUtility/Fin/src/shader,d
+FinModelUtility/Fin/src/shader/GlslMethodInterfaces.cs,f
+FinModelUtility/Fin/src/shader/GlslShaderInterfaces.cs,f
+FinModelUtility/Fin/src/shader/GlslWriter.cs,f
+FinModelUtility/Fin/src/testing,d
+FinModelUtility/Fin/src/testing/FakeFilesystem.cs,f
+FinModelUtility/Fin/src/util,d
+FinModelUtility/Fin/src/util/arrays,d
+FinModelUtility/Fin/src/util/arrays/Arrays.cs,f
+FinModelUtility/Fin/src/util/asserts,d
+FinModelUtility/Fin/src/util/asserts/Asserts.cs,f
+FinModelUtility/Fin/src/util/asserts/Expect.cs,f
+FinModelUtility/Fin/src/util/color,d
+FinModelUtility/Fin/src/util/color/ColorUtil.cs,f
+FinModelUtility/Fin/src/util/data,d
+FinModelUtility/Fin/src/util/data/ListUtil.cs,f
+FinModelUtility/Fin/src/util/image,d
+FinModelUtility/Fin/src/util/image/BitmapUtil.cs,f
+FinModelUtility/Fin/src/util/optional,d
+FinModelUtility/Fin/src/util/optional/Optional.cs,f
+FinModelUtility/Fin/src/util/reflection,d
+FinModelUtility/Fin/src/util/reflection/CallbackUtil.cs,f
+FinModelUtility/Fin/src/util/strings,d
+FinModelUtility/Fin/src/util/strings/AsciiUtil.cs,f
+FinModelUtility/Fin/src/util/strings/StringUtil.cs,f
+FinModelUtility/FinGenerated,d
+FinModelUtility/FinGenerated/FinGenerated.csproj,f
+FinModelUtility/FinGenerated/src,d
+FinModelUtility/FinGenerated/src/io,d
+FinModelUtility/FinGenerated/src/io/EndianBinaryReaderMultiGenerator.cs,f
+FinModelUtility/FinModelUtility.sln,f
+FinModelUtility/MKDS Course Modifier Tests,d
+FinModelUtility/MKDS Course Modifier Tests/MKDS Course Modifier Tests.csproj,f
+FinModelUtility/MKDS Course Modifier Tests/MKDS Course Modifier Tests.csproj.old,f
+FinModelUtility/MKDS Course Modifier Tests/Properties,d
+FinModelUtility/MKDS Course Modifier Tests/Properties/AssemblyInfo.cs,f
+FinModelUtility/MKDS Course Modifier Tests/packages.config,f
+FinModelUtility/MKDS Course Modifier,d
+FinModelUtility/MKDS Course Modifier/.editorconfig,f
+FinModelUtility/MKDS Course Modifier/AssemblyInfo.cs,f
+FinModelUtility/MKDS Course Modifier/DevIL.dll,f
+FinModelUtility/MKDS Course Modifier/DirectMidiNet.dll,f
+FinModelUtility/MKDS Course Modifier/FastColoredTextBox.dll,f
+FinModelUtility/MKDS Course Modifier/FodyWeavers.xml,f
+FinModelUtility/MKDS Course Modifier/GlobalSuppressions.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS Course Modifier.csproj,f
+FinModelUtility/MKDS Course Modifier/MKDS Course Modifier.exe,f
+FinModelUtility/MKDS Course Modifier/MKDS Course Modifier.exe.config,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/AngleAltitudeControls,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/AngleAltitudeControls/AngleAltitudeSelector.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/AngleAltitudeControls/AngleAltitudeSelector.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/AngleAltitudeControls/AngleSelector.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/AngleAltitudeControls/AngleSelector.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Archive_Format,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Archive_Format/NARC.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Archive_Format/NARCFileSystem.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Archive_Format/NARC_new.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Bytes.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/Cube.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/Helpers.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/Obj2Kcl.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/Obj2Zcb.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/OctreeNode.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/Triangle.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/kclType.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/kclType.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/zcbType.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Colission/zcbType.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Compression.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Graphic.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Converters/Sound.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Exceptions,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Exceptions/SignatureNotCorrectException.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Form1.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Form1.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/GCN,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/GCN/BOL.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/ARM9.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/ByteFileInfo.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/FileHandler.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/FileProperties.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/FileSystem.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NDS.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NDS_new.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NitroFS,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NitroFS/DirectoryTableEntry.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NitroFS/EntryNameTableDirectoryEntry.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NitroFS/EntryNameTableEndOfDirectoryEntry.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NitroFS/EntryNameTableEntry.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NitroFS/EntryNameTableFileEntry.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/IO/NitroFS/FileAllocationEntry.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MKDS,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MKDS/Grpconf.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MKDS/KCL.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MKDS/MKDS_Const.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MKDS/MR.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MKDS/NKM.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MKDS/ObjectDb.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MPDS,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MPDS/BMAP.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MPDS/BoardLayout.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/MPDS/HBDF.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/N64,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/N64/MK64,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/N64/MK64/MK64.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/NITRO_CHARACTER_Binary_File_Format,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/NITRO_CHARACTER_Binary_File_Format/NCL.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Particles,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Particles/SPA.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Program.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Properties,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Properties/Resources.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Properties/Resources.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Properties/Settings.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/SM64DS,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/SM64DS/BCA.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/SM64DS/BMD.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/MusicPlayer.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SBNK.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SDAT.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSAR.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQ.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQDecoder.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEncoder.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQAddVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQAllocTrackEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQAttackRateEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQBankChangeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQCallEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQCmpEqEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQCmpGeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQCmpGtEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQCmpLeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQCmpLtEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQCmpNeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQDecayRateEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQDelayEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQDivVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQEndOfTrackEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQExpressionEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQIfEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQJumpEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQLoopEndMarkerEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQLoopStartMarkerEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQMasterVolumeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQModulationDelayEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQModulationDepthEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQModulationRangeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQModulationSpeedEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQModulationTypeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQMulVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQNoteEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQNoteWaitModeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQPanEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQPitchEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQPitchRangeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQPortamentoEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQPortamentoOnOffEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQPortamentoTimeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQPrintVariableEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQRandVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQRandomEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQReleaseRateEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQReturnEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQSetVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQShiftVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQSubVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQSustainRateEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQSweepPitchEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQTempoEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQTieEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQTrackEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQTrackPriorityEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQTransposeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQVarEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQEvents/SSEQVolumeEvent.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQMidiResult.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SSEQTrack.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/STRM.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SWAR.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/SWAV.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Sound/WAV.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/System,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/System/ObjectSettingsEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/System/RotationSelector.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Tao,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Tao/OpenGl,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Tao/OpenGl/GlNitro2.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/ASMEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/ASMEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BLO.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BLO.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BMD.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BMD.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BMG.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BMG.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BNCL.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BNCL.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BaseForm.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/BaseForm.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/CGFX.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/CGFX.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/Controls,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/Controls/TimeLine.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/Controls/TimeLine.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/Controls/dataGridViewNF.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/FMV.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/FMV.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/FragmentShaderApplier.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/FragmentShaderApplier.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/G3DCVTR.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/G3DCVTR.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor/GraphicEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor/GraphicEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor/IGraphicEditorMDIWindow.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor/PaletteEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor/PaletteEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor/TileEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/GraphicEditor/TileEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/J3D1.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/J3D1.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MDLF.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MDLF.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ARM9Editor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ARM9Editor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/CoursePictureGenerator.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/CoursePictureGenerator.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/CourseSelector.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/CourseSelector.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/GlobalMapGenerator.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/GlobalMapGenerator.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/MKDSEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/MKDSEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/MR.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/MR.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/MRProperties.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/NKM.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/NKM.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/NKMCheck.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/NKMCheck.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/NKMProperties.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/OBJI.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/OBJI.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectDbEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectDbEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectDbObjectSettingsEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectDbObjectSettingsEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectDbWikiTextGenerator.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectDbWikiTextGenerator.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectSelector.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MKDS/ObjectSelector.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MPDS,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MPDS/BoardSelector.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MPDS/BoardSelector.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MPDS/MPDSEditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MPDS/MPDSEditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/MainMenu.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NCER.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NCER.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NCLR.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NCLR.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NCLREditor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NCLREditor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSBMD.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSBMD.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSBTA.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSBTA.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSBTX.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSBTX.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSCR.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/NSCR.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/OBJ.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/OBJ.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/OBJVertexColor.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/OBJVertexColor.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/SPA.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/SPA.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/SSEQ.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/SSEQ.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/ScaleDialog.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/ScaleDialog.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/Test.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/Test.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/WAV.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/WAV.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/WaveViewer.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/WaveViewer.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/_3DExportSettings.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/UI/_3DExportSettings.resx,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Wii,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/Wii/SZS.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/_3DS,d
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/_3DS/CGFX.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/_3DS/CGFXShader.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/_3DS/SHBIN.cs,f
+FinModelUtility/MKDS Course Modifier/MKDS_Course_Modifier/_3DS/Textures.cs,f
+FinModelUtility/MKDS Course Modifier/Microsoft.VisualBasic.PowerPacks.Vs.dll,f
+FinModelUtility/MKDS Course Modifier/Microsoft.VisualBasic.dll,f
+FinModelUtility/MKDS Course Modifier/Microsoft.Xna.Framework.dll,f
+FinModelUtility/MKDS Course Modifier/NAudio.dll,f
+FinModelUtility/MKDS Course Modifier/ObjectDb.xml,f
+FinModelUtility/MKDS Course Modifier/ObjectDb.xsd,f
+FinModelUtility/MKDS Course Modifier/OpenTK.dll,f
+FinModelUtility/MKDS Course Modifier/Properties,d
+FinModelUtility/MKDS Course Modifier/Properties/launchSettings.json,f
+FinModelUtility/MKDS Course Modifier/SevenZip,d
+FinModelUtility/MKDS Course Modifier/SevenZip/Buffer,d
+FinModelUtility/MKDS Course Modifier/SevenZip/Buffer/InBuffer.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Buffer/OutBuffer.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/CRC.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/CoderPropID.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression,d
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZ,d
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZ/BinTree.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZ/IInWindowStream.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZ/IMatchFinder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZ/InWindow.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZ/OutWindow.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZMA,d
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZMA/Base.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZMA/Decoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/LZMA/Encoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/RangeCoder,d
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/RangeCoder/BitDecoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/RangeCoder/BitEncoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/RangeCoder/BitTreeDecoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/RangeCoder/BitTreeEncoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/RangeCoder/Decoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/Compression/RangeCoder/Encoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/DataErrorException.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/ICodeProgress.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/ICoder.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/ISetCoderProperties.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/ISetDecoderProperties.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/IWriteCoderProperties.cs,f
+FinModelUtility/MKDS Course Modifier/SevenZip/InvalidParamException.cs,f
+FinModelUtility/MKDS Course Modifier/Tao.DevIl.dll,f
+FinModelUtility/MKDS Course Modifier/Tao.OpenGl.dll,f
+FinModelUtility/MKDS Course Modifier/Tao.Platform.Windows.dll,f
+FinModelUtility/MKDS Course Modifier/WaveLib,d
+FinModelUtility/MKDS Course Modifier/WaveLib/BufferFillEventHandler.cs,f
+FinModelUtility/MKDS Course Modifier/WaveLib/WaveFormat.cs,f
+FinModelUtility/MKDS Course Modifier/WaveLib/WaveFormats.cs,f
+FinModelUtility/MKDS Course Modifier/WaveLib/WaveNative.cs,f
+FinModelUtility/MKDS Course Modifier/WaveLib/WaveOutBuffer.cs,f
+FinModelUtility/MKDS Course Modifier/WaveLib/WaveOutHelper.cs,f
+FinModelUtility/MKDS Course Modifier/WaveLib/WaveOutPlayer.cs,f
+FinModelUtility/MKDS Course Modifier/app.config,f
+FinModelUtility/MKDS Course Modifier/lib,d
+FinModelUtility/MKDS Course Modifier/lib/DirectMidiNet.dll,f
+FinModelUtility/MKDS Course Modifier/lib/FastColoredTextBox.dll,f
+FinModelUtility/MKDS Course Modifier/lib/Microsoft.VisualBasic.PowerPacks.Vs.dll,f
+FinModelUtility/MKDS Course Modifier/lib/Microsoft.Xna.Framework.dll,f
+FinModelUtility/MKDS Course Modifier/lib/NAudio.dll,f
+FinModelUtility/MKDS Course Modifier/lib/OpenTK.dll,f
+FinModelUtility/MKDS Course Modifier/lib/Tao.DevIl.dll,f
+FinModelUtility/MKDS Course Modifier/lib/Tao.OpenGl.dll,f
+FinModelUtility/MKDS Course Modifier/lib/Tao.Platform.Windows.dll,f
+FinModelUtility/MKDS Course Modifier/lib/zlib.net.dll,f
+FinModelUtility/MKDS Course Modifier/nnsmcs.dll,f
+FinModelUtility/MKDS Course Modifier/packages.config,f
+FinModelUtility/MKDS Course Modifier/wyDay,d
+FinModelUtility/MKDS Course Modifier/wyDay/Controls,d
+FinModelUtility/MKDS Course Modifier/wyDay/Controls/MENUINFO.cs,f
+FinModelUtility/MKDS Course Modifier/wyDay/Controls/MENUITEMINFO_T_RW.cs,f
+FinModelUtility/MKDS Course Modifier/wyDay/Controls/Properties.cs,f
+FinModelUtility/MKDS Course Modifier/wyDay/Controls/VistaMenu.cs,f
+FinModelUtility/MKDS Course Modifier/zlib.net.dll,f
+FinModelUtility/Mdl2Fbx,d
+FinModelUtility/Mdl2Fbx/Mdl2Fbx.csproj,f
+FinModelUtility/Mdl2Fbx/Program.cs,f
+FinModelUtility/Mdl2Fbx/btypes.py,f
+FinModelUtility/Mdl2Fbx/mdl2obj.py,f
+FinModelUtility/Mdl2Fbx/texdump.py,f
+FinModelUtility/Mod2Fbx Tests,d
+FinModelUtility/Mod2Fbx Tests/GcnSerializablesTest.cs,f
+FinModelUtility/Mod2Fbx Tests/Mod2Fbx Tests.csproj,f
+FinModelUtility/Mod2Fbx,d
+FinModelUtility/Mod2Fbx/.clang-format,f
+FinModelUtility/Mod2Fbx/.gitattributes,f
+FinModelUtility/Mod2Fbx/.gitignore,f
+FinModelUtility/Mod2Fbx/GlobalSuppressions.cs,f
+FinModelUtility/Mod2Fbx/LICENSE,f
+FinModelUtility/Mod2Fbx/Mod2Fbx.csproj,f
+FinModelUtility/Mod2Fbx/Properties,d
+FinModelUtility/Mod2Fbx/Properties/launchSettings.json,f
+FinModelUtility/Mod2Fbx/src,d
+FinModelUtility/Mod2Fbx/src/api,d
+FinModelUtility/Mod2Fbx/src/api/ManualMod2FbxApi.cs,f
+FinModelUtility/Mod2Fbx/src/cli,d
+FinModelUtility/Mod2Fbx/src/cli/Args.cs,f
+FinModelUtility/Mod2Fbx/src/cli/Cli.cs,f
+FinModelUtility/Mod2Fbx/src/cli/ModelConverter.cs,f
+FinModelUtility/Mod2Fbx/src/cli/Options.cs,f
+FinModelUtility/Mod2Fbx/src/gcn,d
+FinModelUtility/Mod2Fbx/src/gcn/Chunk.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/Colour.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/Envelope.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/GcnInterfaces.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/Joint.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/Material.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/MaterialLeft.txt,f
+FinModelUtility/Mod2Fbx/src/gcn/Mesh.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/Mod.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/NBT.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/Vector2.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/Vector3.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/VertexDescriptor.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/VtxMatrix.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/animation,d
+FinModelUtility/Mod2Fbx/src/gcn/animation/Anm.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/collision,d
+FinModelUtility/Mod2Fbx/src/gcn/collision/Collision.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/collision/Plane.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image,d
+FinModelUtility/Mod2Fbx/src/gcn/image/BImageFormat.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/Cmpr.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/I4.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/I8.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/IA4.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/IA8.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/ImageInterfaces.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/Rgb565.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/Rgb5A3.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/Rgba32.cs,f
+FinModelUtility/Mod2Fbx/src/gcn/image/Texture.cs,f
+FinModelUtility/Mod2Fbx/src/util,d
+FinModelUtility/Mod2Fbx/src/util/VectorReader.cs,f
+FinModelUtility/UniversalModelExtractor,d
+FinModelUtility/UniversalModelExtractor/Properties,d
+FinModelUtility/UniversalModelExtractor/Properties/launchSettings.json,f
+FinModelUtility/UniversalModelExtractor/UniversalModelExtractor.csproj,f
+FinModelUtility/UniversalModelExtractor/src,d
+FinModelUtility/UniversalModelExtractor/src/cli,d
+FinModelUtility/UniversalModelExtractor/src/cli/Cli.cs,f
+FinModelUtility/UniversalModelExtractor/src/cli/Options.cs,f
+FinModelUtility/UniversalModelExtractor/src/games,d
+FinModelUtility/UniversalModelExtractor/src/games/GameFileHierarchyUtil.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/animal_crossing,d
+FinModelUtility/UniversalModelExtractor/src/games/animal_crossing/AnimalCrossingExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/luigis_mansion,d
+FinModelUtility/UniversalModelExtractor/src/games/luigis_mansion/LuigisMansionExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/luigis_mansion_3d,d
+FinModelUtility/UniversalModelExtractor/src/games/luigis_mansion_3d/LuigisMansion3dExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/mario_kart_double_dash,d
+FinModelUtility/UniversalModelExtractor/src/games/mario_kart_double_dash/MarioKartDoubleDashExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/ocarina_of_time,d
+FinModelUtility/UniversalModelExtractor/src/games/ocarina_of_time/OcarinaOfTimeBanks.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/ocarina_of_time/OcarinaOfTimeExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/ocarina_of_time_3d,d
+FinModelUtility/UniversalModelExtractor/src/games/ocarina_of_time_3d/OcarinaOfTime3dExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/paper_mario_the_thousand_year_door,d
+FinModelUtility/UniversalModelExtractor/src/games/paper_mario_the_thousand_year_door/PaperMarioTheThousandYearDoorExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/pikmin_1,d
+FinModelUtility/UniversalModelExtractor/src/games/pikmin_1/Pikmin1Extractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/pikmin_2,d
+FinModelUtility/UniversalModelExtractor/src/games/pikmin_2/Pikmin2Extractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/super_mario_sunshine,d
+FinModelUtility/UniversalModelExtractor/src/games/super_mario_sunshine/SuperMarioSunshineExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/games/wind_waker,d
+FinModelUtility/UniversalModelExtractor/src/games/wind_waker/WindWakerExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/msg,d
+FinModelUtility/UniversalModelExtractor/src/msg/MessageUtil.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms,d
+FinModelUtility/UniversalModelExtractor/src/platforms/DirectoryConstants.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn,d
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/GcnFileHierarchyExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools,d
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/Bmd2Fbx.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/GcmDump.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/GcnToolsConstants.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/MagicTextUtil.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/Mod2Fbx.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/RarcDump - Copy.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/RarcDump.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/RelDump.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/Yay0Dec.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/gcn/tools/Yaz0Dec.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/threeDs,d
+FinModelUtility/UniversalModelExtractor/src/platforms/threeDs/ThreeDsFileHierarchyExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/threeDs/tools,d
+FinModelUtility/UniversalModelExtractor/src/platforms/threeDs/tools/GarExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/threeDs/tools/HackingToolkit9ds.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/threeDs/tools/ThreeDsToolsConstants.cs,f
+FinModelUtility/UniversalModelExtractor/src/platforms/threeDs/tools/ZarExtractor.cs,f
+FinModelUtility/UniversalModelExtractor/util,d
+FinModelUtility/UniversalModelExtractor/util/cmd,d
+FinModelUtility/UniversalModelExtractor/util/cmd/ChildProcessTracker.cs,f
+FinModelUtility/UniversalModelExtractor/util/cmd/ProcessUtil.cs,f
+FinModelUtility/UniversalModelExtractor/util/io,d
+FinModelUtility/UniversalModelExtractor/util/io/FileHierarchy.cs,f
+FinModelUtility/UniversalModelExtractor/util/separator,d
+FinModelUtility/UniversalModelExtractor/util/separator/ModelSeparator.cs,f
+FinModelUtility/Utility of Time CSharp Tests,d
+FinModelUtility/Utility of Time CSharp Tests/Utility of Time CSharp Tests.csproj,f
+FinModelUtility/Utility of Time CSharp Tests/displaylist,d
+FinModelUtility/Utility of Time CSharp Tests/displaylist/DisplayListInstructionTest.cs,f
+FinModelUtility/Utility of Time CSharp Tests/helpers,d
+FinModelUtility/Utility of Time CSharp Tests/helpers/IoUtilTest.cs,f
+FinModelUtility/Utility of Time CSharp Tests/ui,d
+FinModelUtility/Utility of Time CSharp Tests/ui/main,d
+FinModelUtility/Utility of Time CSharp Tests/ui/main/viewer,d
+FinModelUtility/Utility of Time CSharp Tests/ui/main/viewer/PickerUtilTest.cs,f
+FinModelUtility/Utility of Time CSharp Tests/util,d
+FinModelUtility/Utility of Time CSharp Tests/util/data,d
+FinModelUtility/Utility of Time CSharp Tests/util/data/ShardedListTest.cs,f
+FinModelUtility/Utility of Time CSharp,d
+FinModelUtility/Utility of Time CSharp/GlobalSuppressions.cs,f
+FinModelUtility/Utility of Time CSharp/Properties,d
+FinModelUtility/Utility of Time CSharp/Properties/AssemblyInfo.cs,f
+FinModelUtility/Utility of Time CSharp/Properties/Resources.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/Properties/Resources.resx,f
+FinModelUtility/Utility of Time CSharp/Resources,d
+FinModelUtility/Utility of Time CSharp/Resources/baseline_loop_black_18dp.png,f
+FinModelUtility/Utility of Time CSharp/Resources/baseline_pause_black_18dp.png,f
+FinModelUtility/Utility of Time CSharp/Resources/baseline_play_arrow_black_18dp.png,f
+FinModelUtility/Utility of Time CSharp/Resources/baseline_search_black_18dp.png,f
+FinModelUtility/Utility of Time CSharp/Resources/uoticon64.ico,f
+FinModelUtility/Utility of Time CSharp/TaoButton.jpg,f
+FinModelUtility/Utility of Time CSharp/Utility of Time CSharp.csproj,f
+FinModelUtility/Utility of Time CSharp/actor,d
+FinModelUtility/Utility of Time CSharp/actor/link,d
+FinModelUtility/Utility of Time CSharp/actor/link/TunicConstants.cs,f
+FinModelUtility/Utility of Time CSharp/animation,d
+FinModelUtility/Utility of Time CSharp/animation/AnimationInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/animation/AnimationReader.cs,f
+FinModelUtility/Utility of Time CSharp/animation/NormalAnimationStructs.cs,f
+FinModelUtility/Utility of Time CSharp/animation/banks,d
+FinModelUtility/Utility of Time CSharp/animation/banks/AnimationBanks.cs,f
+FinModelUtility/Utility of Time CSharp/animation/banks/AnimationBanksInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/animation/link,d
+FinModelUtility/Utility of Time CSharp/animation/link/LinkAnimetionStructs.cs,f
+FinModelUtility/Utility of Time CSharp/animation/playback,d
+FinModelUtility/Utility of Time CSharp/animation/playback/AnimationPlaybackInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/animation/playback/FrameAdvancer.cs,f
+FinModelUtility/Utility of Time CSharp/data,d
+FinModelUtility/Utility of Time CSharp/data/GlobalVars.cs,f
+FinModelUtility/Utility of Time CSharp/data/Structs.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist,d
+FinModelUtility/Utility of Time CSharp/displaylist/DisplayListReader.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/DlInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/DlShaderGenerator.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/DlShaderManager.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/DlShaderParams.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/F3DEX2_Defs.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/F3DEX_Defs.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/RDP_Defs.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/UnpackedCombiner.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/VertexCache.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/instructions,d
+FinModelUtility/Utility of Time CSharp/displaylist/instructions/DLCommand.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/instructions/DisplayListInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/instructions/DlManager.cs,f
+FinModelUtility/Utility of Time CSharp/displaylist/instructions/N64DisplayList.cs,f
+FinModelUtility/Utility of Time CSharp/gl,d
+FinModelUtility/Utility of Time CSharp/gl/GLExtensions.cs,f
+FinModelUtility/Utility of Time CSharp/gl/GlConstants.cs,f
+FinModelUtility/Utility of Time CSharp/gl/ModelViewMatrixTransformer.cs,f
+FinModelUtility/Utility of Time CSharp/gl/ShaderCompiler.cs,f
+FinModelUtility/Utility of Time CSharp/gl/StaticDlModel.cs,f
+FinModelUtility/Utility of Time CSharp/graphics,d
+FinModelUtility/Utility of Time CSharp/graphics/n64,d
+FinModelUtility/Utility of Time CSharp/graphics/n64/Gdp.cs,f
+FinModelUtility/Utility of Time CSharp/graphics/n64/TimgArgs.cs,f
+FinModelUtility/Utility of Time CSharp/graphics/n64/Tmem.cs,f
+FinModelUtility/Utility of Time CSharp/hacks,d
+FinModelUtility/Utility of Time CSharp/hacks/AnimatedTextureHacks.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/BlinkUtil.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/DefaultAnimationBankHack.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/EnvironmentColorHacks.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/HackInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/displaylist,d
+FinModelUtility/Utility of Time CSharp/hacks/displaylist/DisplayListHacks.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/displaylist/LinkChildDisplayListHack.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/face,d
+FinModelUtility/Utility of Time CSharp/hacks/face/IndirectTextureHacks.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/face/LinkIndirectTextureHack.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/face/TektiteIndirectTextureHack.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/face/ZeldaAdultIndirectTextureHack.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/face/ZeldaChildIndirectTextureHack.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/fields,d
+FinModelUtility/Utility of Time CSharp/hacks/fields/DiscreteField.cs,f
+FinModelUtility/Utility of Time CSharp/hacks/fields/HackFieldInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/helpers,d
+FinModelUtility/Utility of Time CSharp/helpers/Functions.cs,f
+FinModelUtility/Utility of Time CSharp/limbs,d
+FinModelUtility/Utility of Time CSharp/limbs/Limb.cs,f
+FinModelUtility/Utility of Time CSharp/limbs/LimbHierarchyReader.cs,f
+FinModelUtility/Utility of Time CSharp/limbs/LimbInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/limbs/LimbMatrices.cs,f
+FinModelUtility/Utility of Time CSharp/limbs/SkeletonRenderer.cs,f
+FinModelUtility/Utility of Time CSharp/math,d
+FinModelUtility/Utility of Time CSharp/math/trig,d
+FinModelUtility/Utility of Time CSharp/math/trig/Interpolation.cs,f
+FinModelUtility/Utility of Time CSharp/memory,d
+FinModelUtility/Utility of Time CSharp/memory/IoUtil.cs,f
+FinModelUtility/Utility of Time CSharp/memory/RamBanks.cs,f
+FinModelUtility/Utility of Time CSharp/memory/files,d
+FinModelUtility/Utility of Time CSharp/memory/files/BetterFileNames.cs,f
+FinModelUtility/Utility of Time CSharp/memory/files/ZFileTypes.cs,f
+FinModelUtility/Utility of Time CSharp/memory/files/ZFiles.cs,f
+FinModelUtility/Utility of Time CSharp/memory/mapper,d
+FinModelUtility/Utility of Time CSharp/memory/mapper/MemoryMapperInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/memory/mapper/ShardedMemory.cs,f
+FinModelUtility/Utility of Time CSharp/model,d
+FinModelUtility/Utility of Time CSharp/model/ModelConverter.cs,f
+FinModelUtility/Utility of Time CSharp/packages.config,f
+FinModelUtility/Utility of Time CSharp/scene,d
+FinModelUtility/Utility of Time CSharp/scene/SceneFileType.cs,f
+FinModelUtility/Utility of Time CSharp/tao,d
+FinModelUtility/Utility of Time CSharp/tao/SimpleOpenGlControl.cs,f
+FinModelUtility/Utility of Time CSharp/texture,d
+FinModelUtility/Utility of Time CSharp/texture/BitSize.cs,f
+FinModelUtility/Utility of Time CSharp/texture/ColorFormat.cs,f
+FinModelUtility/Utility of Time CSharp/texture/DlTextureManager.cs,f
+FinModelUtility/Utility of Time CSharp/texture/OglTextureConverter.cs,f
+FinModelUtility/Utility of Time CSharp/texture/Texture.cs,f
+FinModelUtility/Utility of Time CSharp/texture/TextureCache.cs,f
+FinModelUtility/Utility of Time CSharp/texture/TextureConverter.cs,f
+FinModelUtility/Utility of Time CSharp/texture/TileDescriptor.cs,f
+FinModelUtility/Utility of Time CSharp/ui,d
+FinModelUtility/Utility of Time CSharp/ui/common,d
+FinModelUtility/Utility of Time CSharp/ui/common/component,d
+FinModelUtility/Utility of Time CSharp/ui/common/component/BetterTreeView.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/TransparentTrackBar.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/WaterMarkTextBox.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields,d
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields/DiscreteFieldControl.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields/DiscreteFieldControl.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields/DiscreteFieldControl.resx,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields/FieldControlList.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields/FieldControlList.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields/FieldControlList.resx,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/fields/HostPanel - Copy.resx,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/tabs,d
+FinModelUtility/Utility of Time CSharp/ui/common/component/tabs/HostPanel.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/tabs/HostPanel.cs,f
+FinModelUtility/Utility of Time CSharp/ui/common/component/tabs/HostPanel.resx,f
+FinModelUtility/Utility of Time CSharp/ui/main,d
+FinModelUtility/Utility of Time CSharp/ui/main/files,d
+FinModelUtility/Utility of Time CSharp/ui/main/files/FileTreeView.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/files/FileTreeView.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/files/FileTreeView.resx,f
+FinModelUtility/Utility of Time CSharp/ui/main/files/ZFileTreeView.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs,d
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation,d
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationPlaybackPanel.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationPlaybackPanel.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationPlaybackPanel.resx,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationSelectorPanel.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationSelectorPanel.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationSelectorPanel.resx,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationTab.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationTab.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/tabs/animation/AnimationTab.resx,f
+FinModelUtility/Utility of Time CSharp/ui/main/top,d
+FinModelUtility/Utility of Time CSharp/ui/main/top/help,d
+FinModelUtility/Utility of Time CSharp/ui/main/top/help/AboutBoxDialog.Designer.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/top/help/AboutBoxDialog.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/top/help/AboutBoxDialog.resx,f
+FinModelUtility/Utility of Time CSharp/ui/main/top/help/HelpDropdown.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/viewer,d
+FinModelUtility/Utility of Time CSharp/ui/main/viewer/Camera.cs,f
+FinModelUtility/Utility of Time CSharp/ui/main/viewer/PickerUtil.cs,f
+FinModelUtility/Utility of Time CSharp/util,d
+FinModelUtility/Utility of Time CSharp/util/Asserts.cs,f
+FinModelUtility/Utility of Time CSharp/util/Debug.cs,f
+FinModelUtility/Utility of Time CSharp/util/Time.cs,f
+FinModelUtility/Utility of Time CSharp/util/array,d
+FinModelUtility/Utility of Time CSharp/util/array/ArrayEnumerator.cs,f
+FinModelUtility/Utility of Time CSharp/util/array/ArrayUtil.cs,f
+FinModelUtility/Utility of Time CSharp/util/array/IIndexable.cs,f
+FinModelUtility/Utility of Time CSharp/util/data,d
+FinModelUtility/Utility of Time CSharp/util/data/ShardedList.cs,f
+FinModelUtility/Utility of Time CSharp/util/span,d
+FinModelUtility/Utility of Time CSharp/util/span/Span.cs,f
+FinModelUtility/Utility of Time CSharp/util/span/SpanEnumerator.cs,f
+FinModelUtility/Utility of Time CSharp/util/span/SpanInterfaces.cs,f
+FinModelUtility/Utility of Time CSharp/util/span/SpannableArray.cs,f
+FinModelUtility/Utility of Time,d
+FinModelUtility/Utility of Time/AboutBox.Designer.vb,f
+FinModelUtility/Utility of Time/AboutBox.resx,f
+FinModelUtility/Utility of Time/AboutBox.vb,f
+FinModelUtility/Utility of Time/Animation,d
+FinModelUtility/Utility of Time/Animation/LimbHierarchyReader.vb,f
+FinModelUtility/Utility of Time/Animation/ZAnimation.vb,f
+FinModelUtility/Utility of Time/ApplicationEvents.vb,f
+FinModelUtility/Utility of Time/DL Command Editors,d
+FinModelUtility/Utility of Time/DL Command Editors/CombinerEditor.Designer.vb,f
+FinModelUtility/Utility of Time/DL Command Editors/CombinerEditor.resx,f
+FinModelUtility/Utility of Time/DL Command Editors/CombinerEditor.vb,f
+FinModelUtility/Utility of Time/Data Storage,d
+FinModelUtility/Utility of Time/Data Storage/GlobalVars.vb,f
+FinModelUtility/Utility of Time/Databases,d
+FinModelUtility/Utility of Time/Databases/PresetReader.vb,f
+FinModelUtility/Utility of Time/Display List,d
+FinModelUtility/Utility of Time/Display List/DisplayListReader.vb,f
+FinModelUtility/Utility of Time/Display List/F3DEX2_Parser.vb,f
+FinModelUtility/Utility of Time/Display List/N64DlistAssembler.vb,f
+FinModelUtility/Utility of Time/External Model Formats,d
+FinModelUtility/Utility of Time/External Model Formats/3ds.vb,f
+FinModelUtility/Utility of Time/External Model Formats/OBJData.vb,f
+FinModelUtility/Utility of Time/External Model Formats/OBJParser.vb,f
+FinModelUtility/Utility of Time/External Model Formats/ObjToF3DEX2.vb,f
+FinModelUtility/Utility of Time/Helpers,d
+FinModelUtility/Utility of Time/Helpers/Functions.vb,f
+FinModelUtility/Utility of Time/Helpers/IniWriter.vb,f
+FinModelUtility/Utility of Time/Hex Editor,d
+FinModelUtility/Utility of Time/Hex Editor/HexEditor.Designer.vb,f
+FinModelUtility/Utility of Time/Hex Editor/HexEditor.resx,f
+FinModelUtility/Utility of Time/Hex Editor/HexEditor.vb,f
+FinModelUtility/Utility of Time/Level Creator,d
+FinModelUtility/Utility of Time/Level Creator/LevelCreator.Designer.vb,f
+FinModelUtility/Utility of Time/Level Creator/LevelCreator.resx,f
+FinModelUtility/Utility of Time/Level Creator/LevelCreator.vb,f
+FinModelUtility/Utility of Time/MIPS r4300i,d
+FinModelUtility/Utility of Time/MIPS r4300i/MIPS.vb,f
+FinModelUtility/Utility of Time/Main window,d
+FinModelUtility/Utility of Time/Main window/AboutBoxDialog.Designer.vb,f
+FinModelUtility/Utility of Time/Main window/AboutBoxDialog.resx,f
+FinModelUtility/Utility of Time/Main window/AboutBoxDialog.vb,f
+FinModelUtility/Utility of Time/Main window/ApplicationEvents.vb,f
+FinModelUtility/Utility of Time/Main window/BankSetup.Designer.vb,f
+FinModelUtility/Utility of Time/Main window/BankSetup.resx,f
+FinModelUtility/Utility of Time/Main window/BankSetup.vb,f
+FinModelUtility/Utility of Time/Main window/MainWin.Designer.vb,f
+FinModelUtility/Utility of Time/Main window/MainWin.resx,f
+FinModelUtility/Utility of Time/Main window/MainWin.vb,f
+FinModelUtility/Utility of Time/Main window/SetupDialog.Designer.vb,f
+FinModelUtility/Utility of Time/Main window/SetupDialog.resx,f
+FinModelUtility/Utility of Time/Main window/SetupDialog.vb,f
+FinModelUtility/Utility of Time/Main window/app.config,f
+FinModelUtility/Utility of Time/Main window/uoticon64.ico,f
+FinModelUtility/Utility of Time/My Project,d
+FinModelUtility/Utility of Time/My Project/Application.Designer.vb,f
+FinModelUtility/Utility of Time/My Project/Application.myapp,f
+FinModelUtility/Utility of Time/My Project/AssemblyInfo.vb,f
+FinModelUtility/Utility of Time/My Project/Resources.Designer.vb,f
+FinModelUtility/Utility of Time/My Project/Resources.resx,f
+FinModelUtility/Utility of Time/My Project/Settings.Designer.vb,f
+FinModelUtility/Utility of Time/My Project/Settings.settings,f
+FinModelUtility/Utility of Time/My Project/app.manifest,f
+FinModelUtility/Utility of Time/Preset Dialogs,d
+FinModelUtility/Utility of Time/Preset Dialogs/ActorPresets.Designer.vb,f
+FinModelUtility/Utility of Time/Preset Dialogs/ActorPresets.resx,f
+FinModelUtility/Utility of Time/Preset Dialogs/ActorPresets.vb,f
+FinModelUtility/Utility of Time/Resources,d
+FinModelUtility/Utility of Time/Resources/icon_txt.gif,f
+FinModelUtility/Utility of Time/Tao GL Libs,d
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.DevIl.dll,f
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.DevIl.xml,f
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.FreeGlut.dll,f
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.FreeGlut.xml,f
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.OpenGl.dll,f
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.OpenGl.xml,f
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.Platform.Windows.dll,f
+FinModelUtility/Utility of Time/Tao GL Libs/Tao.Platform.Windows.xml,f
+FinModelUtility/Utility of Time/Tao GL Libs/freeglut.dll,f
+FinModelUtility/Utility of Time/TaoButton.jpg,f
+FinModelUtility/Utility of Time/Utility of Time.vbproj,f
+FinModelUtility/Utility of Time/Utility of Time.vbproj.old,f
+FinModelUtility/Utility of Time/app.config,f
+FinModelUtility/Zar2Fbx,d
+FinModelUtility/Zar2Fbx/Zar2Fbx.csproj,f
+FinModelUtility/Zar2Fbx/src,d
+FinModelUtility/Zar2Fbx/src/api,d
+FinModelUtility/Zar2Fbx/src/api/ManualZar2FbxApi.cs,f
+FinModelUtility/Zar2Fbx/src/api/ModelConverter.cs,f
+FinModelUtility/Zar2Fbx/src/format,d
+FinModelUtility/Zar2Fbx/src/format/cmb,d
+FinModelUtility/Zar2Fbx/src/format/cmb/AttributeSlice.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Bone.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/BoundingBox.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Cmb.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/CmbEnums.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/CmbHeader.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/CmbStringUtil.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Combiner.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/CtrTexture.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/DataTypeUtil.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Mat.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Material.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Mesh.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Mshs.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Primitive.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/PrimitiveSet.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Qtrs.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Sampler.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Sepd.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Shp.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Skl.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Sklm.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Tex.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/TexCoords.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/TexMapper.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Texture.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/Vatr.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/VertexAttribute.cs,f
+FinModelUtility/Zar2Fbx/src/format/cmb/texture,d
+FinModelUtility/Zar2Fbx/src/format/cmb/texture/Etc1.cs,f
+FinModelUtility/Zar2Fbx/src/format/csab,d
+FinModelUtility/Zar2Fbx/src/format/csab/Csab.cs,f
+FinModelUtility/Zar2Fbx/src/format/csab/CsabEnums.cs,f
+FinModelUtility/Zar2Fbx/src/format/ctxb,d
+FinModelUtility/Zar2Fbx/src/format/ctxb/Ctxb.cs,f
+FinModelUtility/Zar2Fbx/src/format/shpa,d
+FinModelUtility/Zar2Fbx/src/format/shpa/Shpa.cs,f
+README.md,f
+cli,d
+cli/out,d
+cli/out/FILES WILL APPEAR HERE.txt,f
+cli/rip_mario_kart_double_dash.bat,f
+cli/rip_ocarina_of_time_3d.bat,f
+cli/rip_pikmin_1.bat,f
+cli/rip_pikmin_1_legacy.bat,f
+cli/rip_pikmin_2.bat,f
+cli/rip_pikmin_2_legacy.bat,f
+cli/rip_super_mario_sunshine.bat,f
+cli/roms,d
+cli/roms/PUT ROMS HERE.txt,f
+cli/tools,d
+cli/tools/HackingToolkit9DSv12,d
+cli/tools/HackingToolkit9DSv12/HackingToolkit9DS.exe,f
+cli/tools/HackingToolkit9DSv12/ReadMe.txt,f
+cli/tools/HackingToolkit9DSv12/SetupUS.exe,f
+cli/tools/bmd2fbx,d
+cli/tools/bmd2fbx/assimp.dll,f
+cli/tools/bmd2fbx/bmd2fbx.exe,f
+cli/tools/bmd2fbx/clrcompression.dll,f
+cli/tools/bmd2fbx/clrjit.dll,f
+cli/tools/bmd2fbx/coreclr.dll,f
+cli/tools/bmd2fbx/glfw3.dll,f
+cli/tools/bmd2fbx/mscordaccore.dll,f
+cli/tools/gar_zar_unpack_v0.2,d
+cli/tools/gar_zar_unpack_v0.2/GAR.exe,f
+cli/tools/gar_zar_unpack_v0.2/ZAR.exe,f
+cli/tools/gar_zar_unpack_v0.2/gar_repack (drag GAR to repack and INDEX to pack).bat,f
+cli/tools/gar_zar_unpack_v0.2/src,d
+cli/tools/gar_zar_unpack_v0.2/src/GAR.dpr,f
+cli/tools/gar_zar_unpack_v0.2/src/GAR.dproj,f
+cli/tools/gar_zar_unpack_v0.2/src/GAR.dproj.local,f
+cli/tools/gar_zar_unpack_v0.2/src/GAR.identcache,f
+cli/tools/gar_zar_unpack_v0.2/src/GAR.res,f
+cli/tools/gar_zar_unpack_v0.2/src/ProjectGroup1.groupproj,f
+cli/tools/gar_zar_unpack_v0.2/src/ProjectGroup1.groupproj.local,f
+cli/tools/gar_zar_unpack_v0.2/src/ZAR.dpr,f
+cli/tools/gar_zar_unpack_v0.2/src/ZAR.dproj,f
+cli/tools/gar_zar_unpack_v0.2/src/ZAR.dproj.local,f
+cli/tools/gar_zar_unpack_v0.2/src/ZAR.identcache,f
+cli/tools/gar_zar_unpack_v0.2/src/ZAR.res,f
+cli/tools/gar_zar_unpack_v0.2/zar_repack (drag GAR to repack and INDEX to pack).bat,f
+cli/tools/mod2fbx,d
+cli/tools/mod2fbx/Mod2Fbx.exe,f
+cli/tools/mod2fbx/assimp.dll,f
+cli/tools/mod2fbx/clrcompression.dll,f
+cli/tools/mod2fbx/clrjit.dll,f
+cli/tools/mod2fbx/coreclr.dll,f
+cli/tools/mod2fbx/mscordaccore.dll,f
+cli/tools/publish_bmd2fbx.bat,f
+cli/tools/publish_mod2fbx.bat,f
+cli/tools/publish_universal_model_extractor.bat,f
+cli/tools/szstools,d
+cli/tools/szstools/Rarc.txt,f
+cli/tools/szstools/gcmdump.cpp,f
+cli/tools/szstools/gcmdump.exe,f
+cli/tools/szstools/rarcdump.cpp,f
+cli/tools/szstools/rarcdump.exe,f
+cli/tools/szstools/readme.txt,f
+cli/tools/szstools/yaz0.txt,f
+cli/tools/szstools/yaz0dec.cpp,f
+cli/tools/szstools/yaz0dec.exe,f
+cli/tools/universal_model_extractor,d
+cli/tools/universal_model_extractor/assimp.dll,f
+cli/tools/universal_model_extractor/bmd2fbx.exe,f
+cli/tools/universal_model_extractor/bmd2fbx.runtimeconfig.json,f
+cli/tools/universal_model_extractor/clrcompression.dll,f
+cli/tools/universal_model_extractor/clrjit.dll,f
+cli/tools/universal_model_extractor/coreclr.dll,f
+cli/tools/universal_model_extractor/glfw3.dll,f
+cli/tools/universal_model_extractor/mod2fbx.exe,f
+cli/tools/universal_model_extractor/mod2fbx.runtimeconfig.json,f
+cli/tools/universal_model_extractor/mscordaccore.dll,f
+cli/tools/universal_model_extractor/universal_model_extractor.exe,f
+cli/tools/yay0dec,d
+cli/tools/yay0dec/yay0dec.cpp,f
+cli/tools/yay0dec/yay0dec.exe,f

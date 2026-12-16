@@ -1,0 +1,96 @@
+.gitattributes,f
+.gitignore,f
+Admin,d
+Admin/Admin.cs,f
+Admin/Command.cs,f
+Admin/Connection.cs,f
+Admin/Database.cs,f
+Admin/File.cs,f
+Admin/Heartbeat.cs,f
+Admin/IW4AdminIcon.ico,f
+Admin/IW4M ADMIN.csproj,f
+Admin/IW4_GameStructs.cs,f
+Admin/Main.cs,f
+Admin/Manager.cs,f
+Admin/Plugins.cs,f
+Admin/Properties,d
+Admin/Properties/AssemblyInfo.cs,f
+Admin/Properties/Settings.Designer.cs,f
+Admin/Properties/Settings.settings,f
+Admin/Server.cs,f
+Admin/Utilities.cs,f
+Admin/app.config,f
+Admin/app.manifest,f
+Admin/config,d
+Admin/config/maps.cfg,f
+Admin/config/messages.cfg,f
+Admin/config/rules.cfg,f
+Admin/lib,d
+Admin/lib/AdminInterface.dll,f
+Admin/lib/Kayak.dll,f
+Admin/lib/SQLite.Interop.dll,f
+Admin/lib/System.Data.SQLite.dll,f
+Admin/m2demo,d
+Admin/m2demo/admin,d
+Admin/m2demo/admin/commands.gsc,f
+Admin/m2demo/admin/main.gsc,f
+Admin/m2demo/maps,d
+Admin/m2demo/maps/mp,d
+Admin/m2demo/maps/mp/_load.gsc,f
+Admin/m2demo/settings,d
+Admin/m2demo/settings/main.gsc,f
+Admin/plugins,d
+Admin/plugins/SimpleStatsPlugin.dll,f
+Admin/plugins/WebfrontPlugin.dll,f
+Admin/version.txt,f
+Admin/webfront,d
+Admin/webfront/bans.html,f
+Admin/webfront/error.html,f
+Admin/webfront/footer.html,f
+Admin/webfront/graph.html,f
+Admin/webfront/header.html,f
+Admin/webfront/main.html,f
+Admin/webfront/notfound.html,f
+Admin/webfront/player.html,f
+Admin/webfront/stats.html,f
+IW4M Admin.sln,f
+Release Build,d
+Release Build/lib,d
+Release Build/lib/AdminInterface.dll,f
+SharedLibrary,d
+SharedLibrary/Ban.cs,f
+SharedLibrary/Command.cs,f
+SharedLibrary/Database.cs,f
+SharedLibrary/Dvar.cs,f
+SharedLibrary/Event.cs,f
+SharedLibrary/File.cs,f
+SharedLibrary/Log.cs,f
+SharedLibrary/Map.cs,f
+SharedLibrary/Miscellaneous.cs,f
+SharedLibrary/Player.cs,f
+SharedLibrary/Plugin.cs,f
+SharedLibrary/Properties,d
+SharedLibrary/Properties/AssemblyInfo.cs,f
+SharedLibrary/Report.cs,f
+SharedLibrary/Server.cs,f
+SharedLibrary/SharedLibrary.csproj,f
+SharedLibrary/SharedLibrary.sln,f
+SharedLibrary/Utilities.cs,f
+Stats Plugin,d
+Stats Plugin/Main.cs,f
+Stats Plugin/Properties,d
+Stats Plugin/Properties/AssemblyInfo.cs,f
+Stats Plugin/Stats Plugin.csproj,f
+Webfront Plugin,d
+Webfront Plugin/Framework.cs,f
+Webfront Plugin/Main.cs,f
+Webfront Plugin/Manager.cs,f
+Webfront Plugin/Properties,d
+Webfront Plugin/Properties/AssemblyInfo.cs,f
+Webfront Plugin/Webfront Plugin.csproj,f
+Welcome Plugin,d
+Welcome Plugin/CountryLookup.cs,f
+Welcome Plugin/Main.cs,f
+Welcome Plugin/Properties,d
+Welcome Plugin/Properties/AssemblyInfo.cs,f
+Welcome Plugin/Welcome Plugin.csproj,f

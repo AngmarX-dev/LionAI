@@ -1,0 +1,87 @@
+.gitignore,f
+LICENSE,f
+MessagesHistoryBrowser.xcodeproj,d
+MessagesHistoryBrowser.xcodeproj/project.pbxproj,f
+MessagesHistoryBrowser.xcodeproj/project.xcworkspace,d
+MessagesHistoryBrowser.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+MessagesHistoryBrowser.xcodeproj/project.xcworkspace/xcshareddata,d
+MessagesHistoryBrowser.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+MessagesHistoryBrowser.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+MessagesHistoryBrowser.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+MessagesHistoryBrowser,d
+MessagesHistoryBrowser/AppDelegate.swift,f
+MessagesHistoryBrowser/Assets.xcassets,d
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset,d
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_128x128.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_128x128@2x.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_16x16.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_16x16@2x.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_256x256.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_256x256@2x.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_32x32.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_32x32@2x.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_512x512.png,f
+MessagesHistoryBrowser/Assets.xcassets/AppIcon.appiconset/Icon_512x512@2x.png,f
+MessagesHistoryBrowser/Assets.xcassets/Contents.json,f
+MessagesHistoryBrowser/Assets.xcassets/icloud icon 2.imageset,d
+MessagesHistoryBrowser/Assets.xcassets/icloud icon 2.imageset/Contents.json,f
+MessagesHistoryBrowser/Assets.xcassets/icloud icon 2.imageset/icloud icon 2.png,f
+MessagesHistoryBrowser/Assets.xcassets/icloud icon.imageset,d
+MessagesHistoryBrowser/Assets.xcassets/icloud icon.imageset/Contents.json,f
+MessagesHistoryBrowser/Assets.xcassets/icloud icon.imageset/icloud icon.png,f
+MessagesHistoryBrowser/Assets.xcassets/icloud_images_download.imageset,d
+MessagesHistoryBrowser/Assets.xcassets/icloud_images_download.imageset/Contents.json,f
+MessagesHistoryBrowser/Assets.xcassets/icloud_images_download.imageset/icloud_images_download.jpeg,f
+MessagesHistoryBrowser/Assets.xcassets/security_setup.imageset,d
+MessagesHistoryBrowser/Assets.xcassets/security_setup.imageset/Contents.json,f
+MessagesHistoryBrowser/Assets.xcassets/security_setup.imageset/security_setup.jpg,f
+MessagesHistoryBrowser/AttachmentsCollectionView.swift,f
+MessagesHistoryBrowser/AttachmentsCollectionViewDelegate.swift,f
+MessagesHistoryBrowser/AttachmentsCollectionViewItem.swift,f
+MessagesHistoryBrowser/AttachmentsCollectionViewItem.xib,f
+MessagesHistoryBrowser/Base.lproj,d
+MessagesHistoryBrowser/Base.lproj/Main.storyboard,f
+MessagesHistoryBrowser/Chat.swift,f
+MessagesHistoryBrowser/ChatAttachment.swift,f
+MessagesHistoryBrowser/ChatContact.swift,f
+MessagesHistoryBrowser/ChatItem.swift,f
+MessagesHistoryBrowser/ChatItemsFetcher.swift,f
+MessagesHistoryBrowser/ChatListViewController.swift,f
+MessagesHistoryBrowser/ChatMessage.swift,f
+MessagesHistoryBrowser/ChatsDatabase.swift,f
+MessagesHistoryBrowser/ContactTableCellView.swift,f
+MessagesHistoryBrowser/ContactsMap.swift,f
+MessagesHistoryBrowser/HTMLExport.swift,f
+MessagesHistoryBrowser/ImageAttachmentCell.swift,f
+MessagesHistoryBrowser/ImportLogsContainer.swift,f
+MessagesHistoryBrowser/Info.plist,f
+MessagesHistoryBrowser/MOCController.swift,f
+MessagesHistoryBrowser/MessageFormatter.swift,f
+MessagesHistoryBrowser/MessagesHistoryBrowser.entitlements,f
+MessagesHistoryBrowser/MessagesHistoryBrowser.xcdatamodeld,d
+MessagesHistoryBrowser/MessagesHistoryBrowser.xcdatamodeld/.xccurrentversion,f
+MessagesHistoryBrowser/MessagesHistoryBrowser.xcdatamodeld/MessagesHistoryBrowser.xcdatamodel,d
+MessagesHistoryBrowser/MessagesHistoryBrowser.xcdatamodeld/MessagesHistoryBrowser.xcdatamodel/contents,f
+MessagesHistoryBrowser/RoundImage.swift,f
+MessagesHistoryBrowser/ViewController.swift,f
+MessagesHistoryBrowser/ViewControllers,d
+MessagesHistoryBrowser/ViewControllers/AboutViewController.swift,f
+MessagesHistoryBrowser/ViewControllers/ChatTableViewController.swift,f
+MessagesHistoryBrowser/ViewControllers/ImageAttachmentDisplayViewController.swift,f
+MessagesHistoryBrowser/ViewControllers/LogsViewController.swift,f
+MessagesHistoryBrowser/ViewControllers/MessagesListViewController.swift,f
+MessagesHistoryBrowser/ViewControllers/ShowAppPrivilegesSetupViewController.swift,f
+MessagesHistoryBrowser/ViewControllers/ShowImagesDownloadViewController.swift,f
+MessagesHistoryBrowser/dsa_pub.pem,f
+MessagesHistoryBrowser/messagesStyle.css,f
+MessagesHistoryBrowser/phone country codes.json,f
+MessagesHistoryBrowserTests,d
+MessagesHistoryBrowserTests/Info.plist,f
+MessagesHistoryBrowserTests/MessagesHistoryBrowserTests.swift,f
+MessagesHistoryBrowserUITests,d
+MessagesHistoryBrowserUITests/Info.plist,f
+MessagesHistoryBrowserUITests/MessagesHistoryBrowserUITests.swift,f
+Podfile,f
+Podfile.lock,f
+README.md,f

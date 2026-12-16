@@ -1,0 +1,684 @@
+.gitattributes,f
+.github,d
+.github/dependabot.yml,f
+.github/workflows,d
+.github/workflows/dependabot-auto-merge.yml,f
+.gitignore,f
+ASP.Net Core API Gateway - 01,d
+ASP.Net Core API Gateway - 01/ASP.Net Core API Gateway - 01.sln,f
+ASP.Net Core API Gateway - 01/ASP.Net Core API Gateway - 01.sln.startup.json,f
+ASP.Net Core API Gateway - 01/Catalog.Api.Tests,d
+ASP.Net Core API Gateway - 01/Catalog.Api.Tests/Catalog.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 01/Catalog.Api.Tests/When_calling_catalog_api.cs,f
+ASP.Net Core API Gateway - 01/Catalog.Api,d
+ASP.Net Core API Gateway - 01/Catalog.Api/Catalog.Api.csproj,f
+ASP.Net Core API Gateway - 01/Catalog.Api/Controllers,d
+ASP.Net Core API Gateway - 01/Catalog.Api/Controllers/ProductsDetailsController.cs,f
+ASP.Net Core API Gateway - 01/Catalog.Api/Data,d
+ASP.Net Core API Gateway - 01/Catalog.Api/Data/MarketingContext.cs,f
+ASP.Net Core API Gateway - 01/Catalog.Api/Data/Models,d
+ASP.Net Core API Gateway - 01/Catalog.Api/Data/Models/ProductDetails.cs,f
+ASP.Net Core API Gateway - 01/Catalog.Api/Program.cs,f
+ASP.Net Core API Gateway - 01/Catalog.Api/Properties,d
+ASP.Net Core API Gateway - 01/Catalog.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 01/Catalog.Api/Startup.cs,f
+ASP.Net Core API Gateway - 01/Catalog.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/Catalog.ViewModelComposition,d
+ASP.Net Core API Gateway - 01/Catalog.ViewModelComposition/Catalog.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 01/Catalog.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 01/Catalog.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 01/Catalog.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/Composition.Tests,d
+ASP.Net Core API Gateway - 01/Composition.Tests/Composition.Tests.csproj,f
+ASP.Net Core API Gateway - 01/Composition.Tests/DelegateHttpClientFactory.cs,f
+ASP.Net Core API Gateway - 01/Composition.Tests/When_calling_composition_gateway.cs,f
+ASP.Net Core API Gateway - 01/CompositionGateway,d
+ASP.Net Core API Gateway - 01/CompositionGateway/CompositionGateway.csproj,f
+ASP.Net Core API Gateway - 01/CompositionGateway/Program.cs,f
+ASP.Net Core API Gateway - 01/CompositionGateway/Properties,d
+ASP.Net Core API Gateway - 01/CompositionGateway/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 01/CompositionGateway/Startup.cs,f
+ASP.Net Core API Gateway - 01/ConfigurationUtils,d
+ASP.Net Core API Gateway - 01/ConfigurationUtils/ConfigurationUtils.csproj,f
+ASP.Net Core API Gateway - 01/ConfigurationUtils/ViewModelCompositionOptionsExtensions.cs,f
+ASP.Net Core API Gateway - 01/JsonUtils,d
+ASP.Net Core API Gateway - 01/JsonUtils/BodyStreamExtensions.cs,f
+ASP.Net Core API Gateway - 01/JsonUtils/CamelCaseToPascalSettings.cs,f
+ASP.Net Core API Gateway - 01/JsonUtils/HttpContentExtensions.cs,f
+ASP.Net Core API Gateway - 01/JsonUtils/JsonUtils.csproj,f
+ASP.Net Core API Gateway - 01/JsonUtils/PascalCaseExpandoObjectConverter.cs,f
+ASP.Net Core API Gateway - 01/JsonUtils/StringExtensions.cs,f
+ASP.Net Core API Gateway - 01/Sales.Api.Tests,d
+ASP.Net Core API Gateway - 01/Sales.Api.Tests/Sales.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 01/Sales.Api.Tests/When_calling_prices_api.cs,f
+ASP.Net Core API Gateway - 01/Sales.Api,d
+ASP.Net Core API Gateway - 01/Sales.Api/Controllers,d
+ASP.Net Core API Gateway - 01/Sales.Api/Controllers/PricesController.cs,f
+ASP.Net Core API Gateway - 01/Sales.Api/Data,d
+ASP.Net Core API Gateway - 01/Sales.Api/Data/Models,d
+ASP.Net Core API Gateway - 01/Sales.Api/Data/Models/ProductPrice.cs,f
+ASP.Net Core API Gateway - 01/Sales.Api/Data/SalesContext.cs,f
+ASP.Net Core API Gateway - 01/Sales.Api/Program.cs,f
+ASP.Net Core API Gateway - 01/Sales.Api/Properties,d
+ASP.Net Core API Gateway - 01/Sales.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 01/Sales.Api/Sales.Api.csproj,f
+ASP.Net Core API Gateway - 01/Sales.Api/Startup.cs,f
+ASP.Net Core API Gateway - 01/Sales.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/Sales.ViewModelComposition,d
+ASP.Net Core API Gateway - 01/Sales.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 01/Sales.ViewModelComposition/Sales.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 01/Sales.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 01/Sales.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/Shipping.Api.Tests,d
+ASP.Net Core API Gateway - 01/Shipping.Api.Tests/Shipping.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 01/Shipping.Api.Tests/Wen_calling_shipping_options_api.cs,f
+ASP.Net Core API Gateway - 01/Shipping.Api,d
+ASP.Net Core API Gateway - 01/Shipping.Api/Controllers,d
+ASP.Net Core API Gateway - 01/Shipping.Api/Controllers/ProductShippingOptionsController.cs,f
+ASP.Net Core API Gateway - 01/Shipping.Api/Data,d
+ASP.Net Core API Gateway - 01/Shipping.Api/Data/Models,d
+ASP.Net Core API Gateway - 01/Shipping.Api/Data/Models/ProductShippingOptions.cs,f
+ASP.Net Core API Gateway - 01/Shipping.Api/Data/ShippingContext.cs,f
+ASP.Net Core API Gateway - 01/Shipping.Api/Program.cs,f
+ASP.Net Core API Gateway - 01/Shipping.Api/Properties,d
+ASP.Net Core API Gateway - 01/Shipping.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 01/Shipping.Api/Shipping.Api.csproj,f
+ASP.Net Core API Gateway - 01/Shipping.Api/Startup.cs,f
+ASP.Net Core API Gateway - 01/Shipping.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/Shipping.ViewModelComposition,d
+ASP.Net Core API Gateway - 01/Shipping.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 01/Shipping.ViewModelComposition/Shipping.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 01/Shipping.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 01/Shipping.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/Shipping.ViewModelComposition/appsettings.Shipping.ViewModelComposition.json,f
+ASP.Net Core API Gateway - 01/Warehouse.Api.Tests,d
+ASP.Net Core API Gateway - 01/Warehouse.Api.Tests/Warehouse.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 01/Warehouse.Api.Tests/When_calling_inventory_api.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.Api,d
+ASP.Net Core API Gateway - 01/Warehouse.Api/Controllers,d
+ASP.Net Core API Gateway - 01/Warehouse.Api/Controllers/InventoryController.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.Api/Data,d
+ASP.Net Core API Gateway - 01/Warehouse.Api/Data/Models,d
+ASP.Net Core API Gateway - 01/Warehouse.Api/Data/Models/StockItem.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.Api/Data/WarehouseContext.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.Api/Program.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.Api/Properties,d
+ASP.Net Core API Gateway - 01/Warehouse.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 01/Warehouse.Api/Startup.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.Api/Warehouse.Api.csproj,f
+ASP.Net Core API Gateway - 01/Warehouse.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.ViewModelComposition,d
+ASP.Net Core API Gateway - 01/Warehouse.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 01/Warehouse.ViewModelComposition/Warehouse.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 01/Warehouse.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 01/nuget.config,f
+ASP.Net Core API Gateway - 02,d
+ASP.Net Core API Gateway - 02/ASP.Net Core API Gateway - 02.sln,f
+ASP.Net Core API Gateway - 02/ASP.Net Core API Gateway - 02.sln.startup.json,f
+ASP.Net Core API Gateway - 02/Catalog.Api.Tests,d
+ASP.Net Core API Gateway - 02/Catalog.Api.Tests/Catalog.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 02/Catalog.Api.Tests/When_calling_catalog_api.cs,f
+ASP.Net Core API Gateway - 02/Catalog.Api,d
+ASP.Net Core API Gateway - 02/Catalog.Api/Catalog.Api.csproj,f
+ASP.Net Core API Gateway - 02/Catalog.Api/Controllers,d
+ASP.Net Core API Gateway - 02/Catalog.Api/Controllers/AvailableProductsController.cs,f
+ASP.Net Core API Gateway - 02/Catalog.Api/Controllers/ProductsDetailsController.cs,f
+ASP.Net Core API Gateway - 02/Catalog.Api/Data,d
+ASP.Net Core API Gateway - 02/Catalog.Api/Data/MarketingContext.cs,f
+ASP.Net Core API Gateway - 02/Catalog.Api/Data/Models,d
+ASP.Net Core API Gateway - 02/Catalog.Api/Data/Models/ProductDetails.cs,f
+ASP.Net Core API Gateway - 02/Catalog.Api/Program.cs,f
+ASP.Net Core API Gateway - 02/Catalog.Api/Properties,d
+ASP.Net Core API Gateway - 02/Catalog.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 02/Catalog.Api/Startup.cs,f
+ASP.Net Core API Gateway - 02/Catalog.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition.Events,d
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition.Events/AvailableProductsLoaded.cs,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition.Events/Catalog.ViewModelComposition.Events.csproj,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition,d
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition/AvailableProductsGetHandler.cs,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition/Catalog.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 02/Catalog.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/Composition.Tests,d
+ASP.Net Core API Gateway - 02/Composition.Tests/Composition.Tests.csproj,f
+ASP.Net Core API Gateway - 02/Composition.Tests/DelegateHttpClientFactory.cs,f
+ASP.Net Core API Gateway - 02/Composition.Tests/When_calling_composition_gateway.cs,f
+ASP.Net Core API Gateway - 02/CompositionGateway,d
+ASP.Net Core API Gateway - 02/CompositionGateway/CompositionGateway.csproj,f
+ASP.Net Core API Gateway - 02/CompositionGateway/Program.cs,f
+ASP.Net Core API Gateway - 02/CompositionGateway/Properties,d
+ASP.Net Core API Gateway - 02/CompositionGateway/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 02/CompositionGateway/Startup.cs,f
+ASP.Net Core API Gateway - 02/ConfigurationUtils,d
+ASP.Net Core API Gateway - 02/ConfigurationUtils/ConfigurationUtils.csproj,f
+ASP.Net Core API Gateway - 02/ConfigurationUtils/ViewModelCompositionOptionsExtensions.cs,f
+ASP.Net Core API Gateway - 02/JsonUtils,d
+ASP.Net Core API Gateway - 02/JsonUtils/BodyStreamExtensions.cs,f
+ASP.Net Core API Gateway - 02/JsonUtils/CamelCaseToPascalSettings.cs,f
+ASP.Net Core API Gateway - 02/JsonUtils/HttpContentExtensions.cs,f
+ASP.Net Core API Gateway - 02/JsonUtils/JsonUtils.csproj,f
+ASP.Net Core API Gateway - 02/JsonUtils/PascalCaseExpandoObjectConverter.cs,f
+ASP.Net Core API Gateway - 02/JsonUtils/StringExtensions.cs,f
+ASP.Net Core API Gateway - 02/Sales.Api.Tests,d
+ASP.Net Core API Gateway - 02/Sales.Api.Tests/Sales.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 02/Sales.Api.Tests/When_calling_prices_api.cs,f
+ASP.Net Core API Gateway - 02/Sales.Api,d
+ASP.Net Core API Gateway - 02/Sales.Api/Controllers,d
+ASP.Net Core API Gateway - 02/Sales.Api/Controllers/PricesController.cs,f
+ASP.Net Core API Gateway - 02/Sales.Api/Data,d
+ASP.Net Core API Gateway - 02/Sales.Api/Data/Models,d
+ASP.Net Core API Gateway - 02/Sales.Api/Data/Models/ProductPrice.cs,f
+ASP.Net Core API Gateway - 02/Sales.Api/Data/SalesContext.cs,f
+ASP.Net Core API Gateway - 02/Sales.Api/Program.cs,f
+ASP.Net Core API Gateway - 02/Sales.Api/Properties,d
+ASP.Net Core API Gateway - 02/Sales.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 02/Sales.Api/Sales.Api.csproj,f
+ASP.Net Core API Gateway - 02/Sales.Api/Startup.cs,f
+ASP.Net Core API Gateway - 02/Sales.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/Sales.ViewModelComposition,d
+ASP.Net Core API Gateway - 02/Sales.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Core API Gateway - 02/Sales.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 02/Sales.ViewModelComposition/Sales.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 02/Sales.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 02/Sales.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/Shipping.Api.Tests,d
+ASP.Net Core API Gateway - 02/Shipping.Api.Tests/Shipping.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 02/Shipping.Api.Tests/Wen_calling_shipping_options_api.cs,f
+ASP.Net Core API Gateway - 02/Shipping.Api,d
+ASP.Net Core API Gateway - 02/Shipping.Api/Controllers,d
+ASP.Net Core API Gateway - 02/Shipping.Api/Controllers/ProductShippingOptionsController.cs,f
+ASP.Net Core API Gateway - 02/Shipping.Api/Data,d
+ASP.Net Core API Gateway - 02/Shipping.Api/Data/Models,d
+ASP.Net Core API Gateway - 02/Shipping.Api/Data/Models/ProductShippingOptions.cs,f
+ASP.Net Core API Gateway - 02/Shipping.Api/Data/ShippingContext.cs,f
+ASP.Net Core API Gateway - 02/Shipping.Api/Program.cs,f
+ASP.Net Core API Gateway - 02/Shipping.Api/Properties,d
+ASP.Net Core API Gateway - 02/Shipping.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 02/Shipping.Api/Shipping.Api.csproj,f
+ASP.Net Core API Gateway - 02/Shipping.Api/Startup.cs,f
+ASP.Net Core API Gateway - 02/Shipping.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/Shipping.ViewModelComposition,d
+ASP.Net Core API Gateway - 02/Shipping.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 02/Shipping.ViewModelComposition/Shipping.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 02/Shipping.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 02/Shipping.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.Api.Tests,d
+ASP.Net Core API Gateway - 02/Warehouse.Api.Tests/Warehouse.Api.Tests.csproj,f
+ASP.Net Core API Gateway - 02/Warehouse.Api.Tests/When_calling_inventory_api.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.Api,d
+ASP.Net Core API Gateway - 02/Warehouse.Api/Controllers,d
+ASP.Net Core API Gateway - 02/Warehouse.Api/Controllers/InventoryController.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.Api/Data,d
+ASP.Net Core API Gateway - 02/Warehouse.Api/Data/Models,d
+ASP.Net Core API Gateway - 02/Warehouse.Api/Data/Models/StockItem.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.Api/Data/WarehouseContext.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.Api/Program.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.Api/Properties,d
+ASP.Net Core API Gateway - 02/Warehouse.Api/Properties/launchSettings.json,f
+ASP.Net Core API Gateway - 02/Warehouse.Api/Startup.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.Api/Warehouse.Api.csproj,f
+ASP.Net Core API Gateway - 02/Warehouse.Api/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.ViewModelComposition,d
+ASP.Net Core API Gateway - 02/Warehouse.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Core API Gateway - 02/Warehouse.ViewModelComposition/Warehouse.ViewModelComposition.csproj,f
+ASP.Net Core API Gateway - 02/Warehouse.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Core API Gateway - 02/nuget.config,f
+ASP.Net Mvc Core UI Composition,d
+ASP.Net Mvc Core UI Composition/ASP.Net Mvc Core UI Composition.sln,f
+ASP.Net Mvc Core UI Composition/ASP.Net Mvc Core UI Composition.sln.startup.json,f
+ASP.Net Mvc Core UI Composition/Catalog.Api.Tests,d
+ASP.Net Mvc Core UI Composition/Catalog.Api.Tests/Catalog.Api.Tests.csproj,f
+ASP.Net Mvc Core UI Composition/Catalog.Api.Tests/When_calling_catalog_api.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api,d
+ASP.Net Mvc Core UI Composition/Catalog.Api/Catalog.Api.csproj,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/Controllers,d
+ASP.Net Mvc Core UI Composition/Catalog.Api/Controllers/AvailableProductsController.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/Controllers/ProductsDetailsController.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/Data,d
+ASP.Net Mvc Core UI Composition/Catalog.Api/Data/MarketingContext.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/Data/Models,d
+ASP.Net Mvc Core UI Composition/Catalog.Api/Data/Models/ProductDetails.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/Program.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/Properties,d
+ASP.Net Mvc Core UI Composition/Catalog.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/Startup.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/appsettings.Development.json,f
+ASP.Net Mvc Core UI Composition/Catalog.Api/appsettings.json,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Attributes.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/AvailableProductsViewComponent.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Catalog.ViewComponents.csproj,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Controllers,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Controllers/HomeController.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Controllers/ProductsController.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Home,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Home/Index.cshtml,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Products,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Products/Details.cshtml,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Shared,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Shared/Components,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Shared/Components/AvailableProducts,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewComponents/Views/Shared/Components/AvailableProducts/Default.cshtml,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition.Events,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition.Events/AvailableProductsLoaded.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition.Events/Catalog.ViewModelComposition.Events.csproj,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition,d
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition/AvailableProductsGetHandler.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition/Catalog.ViewModelComposition.csproj,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core UI Composition/Catalog.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/ConfigurationUtils,d
+ASP.Net Mvc Core UI Composition/ConfigurationUtils/ConfigurationUtils.csproj,f
+ASP.Net Mvc Core UI Composition/ConfigurationUtils/ViewModelCompositionOptionsExtensions.cs,f
+ASP.Net Mvc Core UI Composition/ITOps.UIComposition.Mvc,d
+ASP.Net Mvc Core UI Composition/ITOps.UIComposition.Mvc/ITOps.UIComposition.Mvc.csproj,f
+ASP.Net Mvc Core UI Composition/ITOps.UIComposition.Mvc/MvcBuilderExtensions.cs,f
+ASP.Net Mvc Core UI Composition/ITOps.UIComposition.Mvc/UICompositionSupportAttribute.cs,f
+ASP.Net Mvc Core UI Composition/JsonUtils,d
+ASP.Net Mvc Core UI Composition/JsonUtils/BodyStreamExtensions.cs,f
+ASP.Net Mvc Core UI Composition/JsonUtils/CamelCaseToPascalSettings.cs,f
+ASP.Net Mvc Core UI Composition/JsonUtils/HttpContentExtensions.cs,f
+ASP.Net Mvc Core UI Composition/JsonUtils/JsonUtils.csproj,f
+ASP.Net Mvc Core UI Composition/JsonUtils/PascalCaseExpandoObjectConverter.cs,f
+ASP.Net Mvc Core UI Composition/JsonUtils/StringExtensions.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api.Tests,d
+ASP.Net Mvc Core UI Composition/Sales.Api.Tests/Sales.Api.Tests.csproj,f
+ASP.Net Mvc Core UI Composition/Sales.Api.Tests/When_calling_prices_api.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api,d
+ASP.Net Mvc Core UI Composition/Sales.Api/Controllers,d
+ASP.Net Mvc Core UI Composition/Sales.Api/Controllers/PricesController.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api/Data,d
+ASP.Net Mvc Core UI Composition/Sales.Api/Data/Models,d
+ASP.Net Mvc Core UI Composition/Sales.Api/Data/Models/ProductPrice.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api/Data/Models/ShoppingCart.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api/Data/SalesContext.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api/Program.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api/Properties,d
+ASP.Net Mvc Core UI Composition/Sales.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core UI Composition/Sales.Api/Sales.Api.csproj,f
+ASP.Net Mvc Core UI Composition/Sales.Api/Startup.cs,f
+ASP.Net Mvc Core UI Composition/Sales.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents,d
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/AvailableProductPriceViewComponent.cs,f
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/ProductDetailsPriceViewComponent.cs,f
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Sales.ViewComponents.csproj,f
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Views,d
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Views/Shared,d
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Views/Shared/Components,d
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Views/Shared/Components/AvailableProductPrice,d
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Views/Shared/Components/AvailableProductPrice/Default.cshtml,f
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Views/Shared/Components/ProductDetailsPrice,d
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/Views/Shared/Components/ProductDetailsPrice/Default.cshtml,f
+ASP.Net Mvc Core UI Composition/Sales.ViewComponents/__Attributes.cs,f
+ASP.Net Mvc Core UI Composition/Sales.ViewModelComposition,d
+ASP.Net Mvc Core UI Composition/Sales.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Mvc Core UI Composition/Sales.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core UI Composition/Sales.ViewModelComposition/Sales.ViewModelComposition.csproj,f
+ASP.Net Mvc Core UI Composition/Sales.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core UI Composition/Sales.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.Api.Tests,d
+ASP.Net Mvc Core UI Composition/Shipping.Api.Tests/Shipping.Api.Tests.csproj,f
+ASP.Net Mvc Core UI Composition/Shipping.Api.Tests/Wen_calling_shipping_options_api.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.Api,d
+ASP.Net Mvc Core UI Composition/Shipping.Api/Controllers,d
+ASP.Net Mvc Core UI Composition/Shipping.Api/Controllers/ProductShippingOptionsController.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.Api/Data,d
+ASP.Net Mvc Core UI Composition/Shipping.Api/Data/Models,d
+ASP.Net Mvc Core UI Composition/Shipping.Api/Data/Models/ProductShippingOptions.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.Api/Data/ShippingContext.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.Api/Program.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.Api/Properties,d
+ASP.Net Mvc Core UI Composition/Shipping.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core UI Composition/Shipping.Api/Shipping.Api.csproj,f
+ASP.Net Mvc Core UI Composition/Shipping.Api/Startup.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents,d
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/ProductDetailsShippingOptionsViewComponent.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/Shipping.ViewComponents.csproj,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/Views,d
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/Views/Shared,d
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/Views/Shared/Components,d
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/Views/Shared/Components/ProductDetailsShippingOptions,d
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/Views/Shared/Components/ProductDetailsShippingOptions/Default.cshtml,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewComponents/__Attributes.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewModelComposition,d
+ASP.Net Mvc Core UI Composition/Shipping.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewModelComposition/Shipping.ViewModelComposition.csproj,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core UI Composition/Shipping.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api.Tests,d
+ASP.Net Mvc Core UI Composition/Warehouse.Api.Tests/Warehouse.Api.Tests.csproj,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api.Tests/When_calling_inventory_api.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api,d
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Controllers,d
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Controllers/InventoryController.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Data,d
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Data/Models,d
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Data/Models/StockItem.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Data/WarehouseContext.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Program.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Properties,d
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Startup.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api/Warehouse.Api.csproj,f
+ASP.Net Mvc Core UI Composition/Warehouse.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents,d
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/ProductDetailsInventoryViewComponent.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/Views,d
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/Views/Shared,d
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/Views/Shared/Components,d
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/Views/Shared/Components/ProductDetailsInventory,d
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/Views/Shared/Components/ProductDetailsInventory/Default.cshtml,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/Warehouse.ViewComponents.csproj,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewComponents/__Attributes.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewModelComposition,d
+ASP.Net Mvc Core UI Composition/Warehouse.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewModelComposition/Warehouse.ViewModelComposition.csproj,f
+ASP.Net Mvc Core UI Composition/Warehouse.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core UI Composition/WebApp.Tests,d
+ASP.Net Mvc Core UI Composition/WebApp.Tests/DelegateHttpClientFactory.cs,f
+ASP.Net Mvc Core UI Composition/WebApp.Tests/WebApp.Tests.csproj,f
+ASP.Net Mvc Core UI Composition/WebApp.Tests/When_Invoking_home_page.Should_render_available_products.approved.txt,f
+ASP.Net Mvc Core UI Composition/WebApp.Tests/When_Invoking_home_page.cs,f
+ASP.Net Mvc Core UI Composition/WebApp.Tests/When_Invoking_product_details_page.Should_render_expected_product.approved.txt,f
+ASP.Net Mvc Core UI Composition/WebApp.Tests/When_Invoking_product_details_page.cs,f
+ASP.Net Mvc Core UI Composition/WebApp,d
+ASP.Net Mvc Core UI Composition/WebApp/.bowerrc,f
+ASP.Net Mvc Core UI Composition/WebApp/Program.cs,f
+ASP.Net Mvc Core UI Composition/WebApp/Properties,d
+ASP.Net Mvc Core UI Composition/WebApp/Properties/launchSettings.json,f
+ASP.Net Mvc Core UI Composition/WebApp/Startup.cs,f
+ASP.Net Mvc Core UI Composition/WebApp/Views,d
+ASP.Net Mvc Core UI Composition/WebApp/Views/Shared,d
+ASP.Net Mvc Core UI Composition/WebApp/Views/Shared/Error.cshtml,f
+ASP.Net Mvc Core UI Composition/WebApp/Views/Shared/_Layout.cshtml,f
+ASP.Net Mvc Core UI Composition/WebApp/Views/Shared/_ValidationScriptsPartial.cshtml,f
+ASP.Net Mvc Core UI Composition/WebApp/Views/_ViewImports.cshtml,f
+ASP.Net Mvc Core UI Composition/WebApp/Views/_ViewStart.cshtml,f
+ASP.Net Mvc Core UI Composition/WebApp/WebApp.csproj,f
+ASP.Net Mvc Core UI Composition/WebApp/appsettings.Development.json,f
+ASP.Net Mvc Core UI Composition/WebApp/appsettings.json,f
+ASP.Net Mvc Core UI Composition/WebApp/bower.json,f
+ASP.Net Mvc Core UI Composition/WebApp/bundleconfig.json,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/css,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/css/site.css,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/css/site.min.css,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/favicon.ico,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/images,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/images/banner1.svg,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/images/banner2.svg,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/images/banner3.svg,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/images/banner4.svg,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/js,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/js/site.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/js/site.min.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/.bower.json,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/LICENSE,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.css,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.css.map,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.min.css,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.min.css.map,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.css,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/fonts,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.eot,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.svg,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.ttf,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.woff,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.woff2,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/js,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/bootstrap/dist/js/npm.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation-unobtrusive,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation-unobtrusive/.bower.json,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation/.bower.json,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation/LICENSE.md,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation/dist,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation/dist/additional-methods.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation/dist/additional-methods.min.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation/dist/jquery.validate.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery/.bower.json,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery/LICENSE.txt,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery/dist,d
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery/dist/jquery.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery/dist/jquery.min.js,f
+ASP.Net Mvc Core UI Composition/WebApp/wwwroot/lib/jquery/dist/jquery.min.map,f
+ASP.Net Mvc Core UI Composition/nuget.config,f
+ASP.Net Mvc Core,d
+ASP.Net Mvc Core/ASP.Net Mvc Core.sln,f
+ASP.Net Mvc Core/ASP.Net Mvc Core.sln.startup.json,f
+ASP.Net Mvc Core/Catalog.Api.Tests,d
+ASP.Net Mvc Core/Catalog.Api.Tests/Catalog.Api.Tests.csproj,f
+ASP.Net Mvc Core/Catalog.Api.Tests/When_calling_catalog_api.cs,f
+ASP.Net Mvc Core/Catalog.Api,d
+ASP.Net Mvc Core/Catalog.Api/Catalog.Api.csproj,f
+ASP.Net Mvc Core/Catalog.Api/Controllers,d
+ASP.Net Mvc Core/Catalog.Api/Controllers/AvailableProductsController.cs,f
+ASP.Net Mvc Core/Catalog.Api/Controllers/ProductsDetailsController.cs,f
+ASP.Net Mvc Core/Catalog.Api/Data,d
+ASP.Net Mvc Core/Catalog.Api/Data/MarketingContext.cs,f
+ASP.Net Mvc Core/Catalog.Api/Data/Models,d
+ASP.Net Mvc Core/Catalog.Api/Data/Models/ProductDetails.cs,f
+ASP.Net Mvc Core/Catalog.Api/Program.cs,f
+ASP.Net Mvc Core/Catalog.Api/Properties,d
+ASP.Net Mvc Core/Catalog.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core/Catalog.Api/Startup.cs,f
+ASP.Net Mvc Core/Catalog.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/Catalog.Api/appsettings.Development.json,f
+ASP.Net Mvc Core/Catalog.Api/appsettings.json,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition.Events,d
+ASP.Net Mvc Core/Catalog.ViewModelComposition.Events/AvailableProductsLoaded.cs,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition.Events/Catalog.ViewModelComposition.Events.csproj,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition,d
+ASP.Net Mvc Core/Catalog.ViewModelComposition/AvailableProductsGetHandler.cs,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition/Catalog.ViewModelComposition.csproj,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core/Catalog.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/ConfigurationUtils,d
+ASP.Net Mvc Core/ConfigurationUtils/ConfigurationUtils.csproj,f
+ASP.Net Mvc Core/ConfigurationUtils/ViewModelCompositionOptionsExtensions.cs,f
+ASP.Net Mvc Core/JsonUtils,d
+ASP.Net Mvc Core/JsonUtils/BodyStreamExtensions.cs,f
+ASP.Net Mvc Core/JsonUtils/CamelCaseToPascalSettings.cs,f
+ASP.Net Mvc Core/JsonUtils/HttpContentExtensions.cs,f
+ASP.Net Mvc Core/JsonUtils/JsonUtils.csproj,f
+ASP.Net Mvc Core/JsonUtils/PascalCaseExpandoObjectConverter.cs,f
+ASP.Net Mvc Core/JsonUtils/StringExtensions.cs,f
+ASP.Net Mvc Core/Sales.Api.Tests,d
+ASP.Net Mvc Core/Sales.Api.Tests/Sales.Api.Tests.csproj,f
+ASP.Net Mvc Core/Sales.Api.Tests/When_calling_prices_api.cs,f
+ASP.Net Mvc Core/Sales.Api,d
+ASP.Net Mvc Core/Sales.Api/Controllers,d
+ASP.Net Mvc Core/Sales.Api/Controllers/PricesController.cs,f
+ASP.Net Mvc Core/Sales.Api/Data,d
+ASP.Net Mvc Core/Sales.Api/Data/Models,d
+ASP.Net Mvc Core/Sales.Api/Data/Models/ProductPrice.cs,f
+ASP.Net Mvc Core/Sales.Api/Data/Models/ShoppingCart.cs,f
+ASP.Net Mvc Core/Sales.Api/Data/SalesContext.cs,f
+ASP.Net Mvc Core/Sales.Api/Program.cs,f
+ASP.Net Mvc Core/Sales.Api/Properties,d
+ASP.Net Mvc Core/Sales.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core/Sales.Api/Sales.Api.csproj,f
+ASP.Net Mvc Core/Sales.Api/Startup.cs,f
+ASP.Net Mvc Core/Sales.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/Sales.Api/appsettings.Development.json,f
+ASP.Net Mvc Core/Sales.Api/appsettings.json,f
+ASP.Net Mvc Core/Sales.ViewModelComposition,d
+ASP.Net Mvc Core/Sales.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Mvc Core/Sales.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core/Sales.ViewModelComposition/Sales.ViewModelComposition.csproj,f
+ASP.Net Mvc Core/Sales.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core/Sales.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/Shipping.Api.Tests,d
+ASP.Net Mvc Core/Shipping.Api.Tests/Shipping.Api.Tests.csproj,f
+ASP.Net Mvc Core/Shipping.Api.Tests/Wen_calling_shipping_options_api.cs,f
+ASP.Net Mvc Core/Shipping.Api,d
+ASP.Net Mvc Core/Shipping.Api/Controllers,d
+ASP.Net Mvc Core/Shipping.Api/Controllers/ProductShippingOptionsController.cs,f
+ASP.Net Mvc Core/Shipping.Api/Data,d
+ASP.Net Mvc Core/Shipping.Api/Data/Models,d
+ASP.Net Mvc Core/Shipping.Api/Data/Models/ProductShippingOptions.cs,f
+ASP.Net Mvc Core/Shipping.Api/Data/ShippingContext.cs,f
+ASP.Net Mvc Core/Shipping.Api/Program.cs,f
+ASP.Net Mvc Core/Shipping.Api/Properties,d
+ASP.Net Mvc Core/Shipping.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core/Shipping.Api/Shipping.Api.csproj,f
+ASP.Net Mvc Core/Shipping.Api/Startup.cs,f
+ASP.Net Mvc Core/Shipping.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/Shipping.Api/appsettings.Development.json,f
+ASP.Net Mvc Core/Shipping.Api/appsettings.json,f
+ASP.Net Mvc Core/Shipping.ViewModelComposition,d
+ASP.Net Mvc Core/Shipping.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core/Shipping.ViewModelComposition/Shipping.ViewModelComposition.csproj,f
+ASP.Net Mvc Core/Shipping.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core/Shipping.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/Warehouse.Api.Tests,d
+ASP.Net Mvc Core/Warehouse.Api.Tests/Warehouse.Api.Tests.csproj,f
+ASP.Net Mvc Core/Warehouse.Api.Tests/When_calling_inventory_api.cs,f
+ASP.Net Mvc Core/Warehouse.Api,d
+ASP.Net Mvc Core/Warehouse.Api/Controllers,d
+ASP.Net Mvc Core/Warehouse.Api/Controllers/InventoryController.cs,f
+ASP.Net Mvc Core/Warehouse.Api/Data,d
+ASP.Net Mvc Core/Warehouse.Api/Data/Models,d
+ASP.Net Mvc Core/Warehouse.Api/Data/Models/StockItem.cs,f
+ASP.Net Mvc Core/Warehouse.Api/Data/WarehouseContext.cs,f
+ASP.Net Mvc Core/Warehouse.Api/Program.cs,f
+ASP.Net Mvc Core/Warehouse.Api/Properties,d
+ASP.Net Mvc Core/Warehouse.Api/Properties/launchSettings.json,f
+ASP.Net Mvc Core/Warehouse.Api/Startup.cs,f
+ASP.Net Mvc Core/Warehouse.Api/Warehouse.Api.csproj,f
+ASP.Net Mvc Core/Warehouse.Api/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/Warehouse.Api/appsettings.Development.json,f
+ASP.Net Mvc Core/Warehouse.Api/appsettings.json,f
+ASP.Net Mvc Core/Warehouse.ViewModelComposition,d
+ASP.Net Mvc Core/Warehouse.ViewModelComposition/AvailableProductsLoadedSubscriber.cs,f
+ASP.Net Mvc Core/Warehouse.ViewModelComposition/ProductDetailsGetHandler.cs,f
+ASP.Net Mvc Core/Warehouse.ViewModelComposition/ViewModelCompositionOptionsCustomization.cs,f
+ASP.Net Mvc Core/Warehouse.ViewModelComposition/Warehouse.ViewModelComposition.csproj,f
+ASP.Net Mvc Core/Warehouse.ViewModelComposition/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/WebApp.Tests,d
+ASP.Net Mvc Core/WebApp.Tests/DelegateHttpClientFactory.cs,f
+ASP.Net Mvc Core/WebApp.Tests/WebApp.Tests.csproj,f
+ASP.Net Mvc Core/WebApp.Tests/When_Invoking_home_page.Should_render_available_products.approved.txt,f
+ASP.Net Mvc Core/WebApp.Tests/When_Invoking_home_page.cs,f
+ASP.Net Mvc Core/WebApp.Tests/When_Invoking_product_details_page.Should_render_expected_product.approved.txt,f
+ASP.Net Mvc Core/WebApp.Tests/When_Invoking_product_details_page.cs,f
+ASP.Net Mvc Core/WebApp,d
+ASP.Net Mvc Core/WebApp/.bowerrc,f
+ASP.Net Mvc Core/WebApp/Controllers,d
+ASP.Net Mvc Core/WebApp/Controllers/HomeController.cs,f
+ASP.Net Mvc Core/WebApp/Controllers/ProductsController.cs,f
+ASP.Net Mvc Core/WebApp/Program.cs,f
+ASP.Net Mvc Core/WebApp/Properties,d
+ASP.Net Mvc Core/WebApp/Properties/launchSettings.json,f
+ASP.Net Mvc Core/WebApp/Startup.cs,f
+ASP.Net Mvc Core/WebApp/Views,d
+ASP.Net Mvc Core/WebApp/Views/Home,d
+ASP.Net Mvc Core/WebApp/Views/Home/Index.cshtml,f
+ASP.Net Mvc Core/WebApp/Views/Products,d
+ASP.Net Mvc Core/WebApp/Views/Products/Details.cshtml,f
+ASP.Net Mvc Core/WebApp/Views/Shared,d
+ASP.Net Mvc Core/WebApp/Views/Shared/Error.cshtml,f
+ASP.Net Mvc Core/WebApp/Views/Shared/_Layout.cshtml,f
+ASP.Net Mvc Core/WebApp/Views/Shared/_ValidationScriptsPartial.cshtml,f
+ASP.Net Mvc Core/WebApp/Views/_ViewImports.cshtml,f
+ASP.Net Mvc Core/WebApp/Views/_ViewStart.cshtml,f
+ASP.Net Mvc Core/WebApp/WebApp.csproj,f
+ASP.Net Mvc Core/WebApp/__InternalsVisibleTo.cs,f
+ASP.Net Mvc Core/WebApp/appsettings.Development.json,f
+ASP.Net Mvc Core/WebApp/appsettings.json,f
+ASP.Net Mvc Core/WebApp/bower.json,f
+ASP.Net Mvc Core/WebApp/bundleconfig.json,f
+ASP.Net Mvc Core/WebApp/wwwroot,d
+ASP.Net Mvc Core/WebApp/wwwroot/css,d
+ASP.Net Mvc Core/WebApp/wwwroot/css/site.css,f
+ASP.Net Mvc Core/WebApp/wwwroot/css/site.min.css,f
+ASP.Net Mvc Core/WebApp/wwwroot/favicon.ico,f
+ASP.Net Mvc Core/WebApp/wwwroot/images,d
+ASP.Net Mvc Core/WebApp/wwwroot/images/banner1.svg,f
+ASP.Net Mvc Core/WebApp/wwwroot/images/banner2.svg,f
+ASP.Net Mvc Core/WebApp/wwwroot/images/banner3.svg,f
+ASP.Net Mvc Core/WebApp/wwwroot/images/banner4.svg,f
+ASP.Net Mvc Core/WebApp/wwwroot/js,d
+ASP.Net Mvc Core/WebApp/wwwroot/js/site.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/js/site.min.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/.bower.json,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/LICENSE,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.css,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.css.map,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.min.css,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap-theme.min.css.map,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.css,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/fonts,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.eot,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.svg,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.ttf,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.woff,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/fonts/glyphicons-halflings-regular.woff2,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/js,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/bootstrap/dist/js/npm.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation-unobtrusive,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation-unobtrusive/.bower.json,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation/.bower.json,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation/LICENSE.md,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation/dist,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation/dist/additional-methods.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation/dist/additional-methods.min.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation/dist/jquery.validate.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery/.bower.json,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery/LICENSE.txt,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery/dist,d
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery/dist/jquery.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery/dist/jquery.min.js,f
+ASP.Net Mvc Core/WebApp/wwwroot/lib/jquery/dist/jquery.min.map,f
+ASP.Net Mvc Core/nuget.config,f
+Build.cmd,f
+LICENSE,f
+README.md,f
+appveyor.yml,f
+postman-collection.json,f
+targets,d
+targets/DotnetSdkManager.cs,f
+targets/Program.cs,f
+targets/Targets.csproj,f

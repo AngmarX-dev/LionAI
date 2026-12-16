@@ -1,0 +1,1655 @@
+.changeset,d
+.changeset/README.md,f
+.changeset/config.json,f
+.claude,d
+.claude/commands,d
+.claude/commands/opsx,d
+.claude/commands/opsx/apply.md,f
+.claude/commands/opsx/archive.md,f
+.claude/commands/opsx/bulk-archive.md,f
+.claude/commands/opsx/continue.md,f
+.claude/commands/opsx/explore.md,f
+.claude/commands/opsx/ff.md,f
+.claude/commands/opsx/new.md,f
+.claude/commands/opsx/onboard.md,f
+.claude/commands/opsx/sync.md,f
+.claude/commands/opsx/verify.md,f
+.claude/settings.local.json,f
+.claude/skills,d
+.claude/skills/openspec-apply-change,d
+.claude/skills/openspec-apply-change/SKILL.md,f
+.claude/skills/openspec-archive-change,d
+.claude/skills/openspec-archive-change/SKILL.md,f
+.claude/skills/openspec-bulk-archive-change,d
+.claude/skills/openspec-bulk-archive-change/SKILL.md,f
+.claude/skills/openspec-continue-change,d
+.claude/skills/openspec-continue-change/SKILL.md,f
+.claude/skills/openspec-explore,d
+.claude/skills/openspec-explore/SKILL.md,f
+.claude/skills/openspec-ff-change,d
+.claude/skills/openspec-ff-change/SKILL.md,f
+.claude/skills/openspec-new-change,d
+.claude/skills/openspec-new-change/SKILL.md,f
+.claude/skills/openspec-onboard,d
+.claude/skills/openspec-onboard/SKILL.md,f
+.claude/skills/openspec-sync-specs,d
+.claude/skills/openspec-sync-specs/SKILL.md,f
+.claude/skills/openspec-verify-change,d
+.claude/skills/openspec-verify-change/SKILL.md,f
+.cursor,d
+.cursor/commands,d
+.cursor/commands/opsx-apply.md,f
+.cursor/commands/opsx-archive.md,f
+.cursor/commands/opsx-bulk-archive.md,f
+.cursor/commands/opsx-continue.md,f
+.cursor/commands/opsx-explore.md,f
+.cursor/commands/opsx-ff.md,f
+.cursor/commands/opsx-new.md,f
+.cursor/commands/opsx-onboard.md,f
+.cursor/commands/opsx-sync.md,f
+.cursor/commands/opsx-verify.md,f
+.cursor/skills,d
+.cursor/skills/code-readability-review,d
+.cursor/skills/code-readability-review/SKILL.md,f
+.cursor/skills/openspec-apply-change,d
+.cursor/skills/openspec-apply-change/SKILL.md,f
+.cursor/skills/openspec-archive-change,d
+.cursor/skills/openspec-archive-change/SKILL.md,f
+.cursor/skills/openspec-bulk-archive-change,d
+.cursor/skills/openspec-bulk-archive-change/SKILL.md,f
+.cursor/skills/openspec-continue-change,d
+.cursor/skills/openspec-continue-change/SKILL.md,f
+.cursor/skills/openspec-explore,d
+.cursor/skills/openspec-explore/SKILL.md,f
+.cursor/skills/openspec-ff-change,d
+.cursor/skills/openspec-ff-change/SKILL.md,f
+.cursor/skills/openspec-new-change,d
+.cursor/skills/openspec-new-change/SKILL.md,f
+.cursor/skills/openspec-onboard,d
+.cursor/skills/openspec-onboard/SKILL.md,f
+.cursor/skills/openspec-sync-specs,d
+.cursor/skills/openspec-sync-specs/SKILL.md,f
+.cursor/skills/openspec-verify-change,d
+.cursor/skills/openspec-verify-change/SKILL.md,f
+.cursorrules,f
+.dockerignore,f
+.env.example,f
+.github,d
+.github/workflows,d
+.github/workflows/build.yml,f
+.github/workflows/deploy-site.yml,f
+.github/workflows/e2e-test.yml,f
+.github/workflows/release.yml,f
+.gitignore,f
+.opencode,d
+.opencode/README.md,f
+.opencode/commands,d
+.opencode/commands/opsx-apply.md,f
+.opencode/commands/opsx-archive.md,f
+.opencode/commands/opsx-bulk-archive.md,f
+.opencode/commands/opsx-continue.md,f
+.opencode/commands/opsx-explore.md,f
+.opencode/commands/opsx-ff.md,f
+.opencode/commands/opsx-new.md,f
+.opencode/commands/opsx-onboard.md,f
+.opencode/commands/opsx-sync.md,f
+.opencode/commands/opsx-verify.md,f
+.opencode/skills,d
+.opencode/skills/openspec-apply-change,d
+.opencode/skills/openspec-apply-change/SKILL.md,f
+.opencode/skills/openspec-archive-change,d
+.opencode/skills/openspec-archive-change/SKILL.md,f
+.opencode/skills/openspec-bulk-archive-change,d
+.opencode/skills/openspec-bulk-archive-change/SKILL.md,f
+.opencode/skills/openspec-continue-change,d
+.opencode/skills/openspec-continue-change/SKILL.md,f
+.opencode/skills/openspec-explore,d
+.opencode/skills/openspec-explore/SKILL.md,f
+.opencode/skills/openspec-ff-change,d
+.opencode/skills/openspec-ff-change/SKILL.md,f
+.opencode/skills/openspec-new-change,d
+.opencode/skills/openspec-new-change/SKILL.md,f
+.opencode/skills/openspec-onboard,d
+.opencode/skills/openspec-onboard/SKILL.md,f
+.opencode/skills/openspec-sync-specs,d
+.opencode/skills/openspec-sync-specs/SKILL.md,f
+.opencode/skills/openspec-verify-change,d
+.opencode/skills/openspec-verify-change/SKILL.md,f
+.vscode,d
+.vscode/extensions.json,f
+.vscode/launch.json,f
+.vscode/settings.json,f
+AGENTS.md,f
+AI_RenameFile_Process.md,f
+Dockerfile,f
+README.md,f
+README.zh-CN.md,f
+apps,d
+apps/cli,d
+apps/cli/.gitignore,f
+apps/cli/CHANGELOG.md,f
+apps/cli/README.md,f
+apps/cli/bunfig.toml,f
+apps/cli/docs,d
+apps/cli/docs/ApiDesignGuideline.md,f
+apps/cli/docs/FfprobeAPI.md,f
+apps/cli/docs/FileOperationAPI.md,f
+apps/cli/docs/MCP.md,f
+apps/cli/docs/MediaFolderOperationAPI.md,f
+apps/cli/docs/MediaMetadataAPI.md,f
+apps/cli/docs/NewFileNameAPI.md,f
+apps/cli/docs/ReadImageAPI.md,f
+apps/cli/docs/Ytdlp.md,f
+apps/cli/index.ts,f
+apps/cli/lib,d
+apps/cli/lib/ai-provider.ts,f
+apps/cli/lib/log.ts,f
+apps/cli/lib/logger.ts,f
+apps/cli/package.json,f
+apps/cli/public,d
+apps/cli/public/assets,d
+apps/cli/public/assets/index-CpQOc2yg.css,f
+apps/cli/public/assets/index-CvjoG1J9.js,f
+apps/cli/public/index.html,f
+apps/cli/public/locales,d
+apps/cli/public/locales/en,d
+apps/cli/public/locales/en/tools.json,f
+apps/cli/public/locales/zh-CN,d
+apps/cli/public/locales/zh-CN/tools.json,f
+apps/cli/scripts,d
+apps/cli/scripts/build.ts,f
+apps/cli/server.ts,f
+apps/cli/src,d
+apps/cli/src/events,d
+apps/cli/src/events/askForRenameFilesConfirmation.ts,f
+apps/cli/src/events/index.ts,f
+apps/cli/src/events/ping.ts,f
+apps/cli/src/events/userConfigUpdatedEvent.ts,f
+apps/cli/src/i18n,d
+apps/cli/src/i18n/config.ts,f
+apps/cli/src/i18n/helpers.ts,f
+apps/cli/src/mcp,d
+apps/cli/src/mcp/mcp.ts,f
+apps/cli/src/mcp/mcpServerManager.ts,f
+apps/cli/src/mcp/tools,d
+apps/cli/src/mcp/tools/addRecognizedFileTool.ts,f
+apps/cli/src/mcp/tools/addRenameFileTool.ts,f
+apps/cli/src/mcp/tools/beginRecognizeTaskTool.ts,f
+apps/cli/src/mcp/tools/beginRenameTaskTool.ts,f
+apps/cli/src/mcp/tools/calculateTool.ts,f
+apps/cli/src/mcp/tools/deleteMediaMetadataTool.ts,f
+apps/cli/src/mcp/tools/endRecognizeTaskTool.ts,f
+apps/cli/src/mcp/tools/endRenameTaskTool.ts,f
+apps/cli/src/mcp/tools/getApplicationContextTool.ts,f
+apps/cli/src/mcp/tools/getEpisodeTool.ts,f
+apps/cli/src/mcp/tools/getEpisodesTool.ts,f
+apps/cli/src/mcp/tools/getMediaFoldersTool.ts,f
+apps/cli/src/mcp/tools/getMediaMetadataTool.ts,f
+apps/cli/src/mcp/tools/howToRecognizeEpisodeVideoFilesTool.ts,f
+apps/cli/src/mcp/tools/howToRenameEpisodeVideoFilesTool.ts,f
+apps/cli/src/mcp/tools/index.ts,f
+apps/cli/src/mcp/tools/isFolderExistTool.ts,f
+apps/cli/src/mcp/tools/listFilesTool.ts,f
+apps/cli/src/mcp/tools/mcpToolBase.js,f
+apps/cli/src/mcp/tools/mcpToolBase.ts,f
+apps/cli/src/mcp/tools/readmeTool.ts,f
+apps/cli/src/mcp/tools/renameFolderTool.ts,f
+apps/cli/src/mcp/tools/tmdbGetMovieTool.ts,f
+apps/cli/src/mcp/tools/tmdbGetTvShowTool.ts,f
+apps/cli/src/mcp/tools/tmdbSearchTool.ts,f
+apps/cli/src/mcp/tools/writeMediaMetadataTool.ts,f
+apps/cli/src/proxy,d
+apps/cli/src/proxy/reverseProxy.test.ts,f
+apps/cli/src/proxy/reverseProxy.ts,f
+apps/cli/src/route,d
+apps/cli/src/route/AICheck.ts,f
+apps/cli/src/route/Debug.ts,f
+apps/cli/src/route/DeleteFile.ts,f
+apps/cli/src/route/DownloadImage.test.ts,f
+apps/cli/src/route/DownloadImage.ts,f
+apps/cli/src/route/DownloadImageAsFile.ts,f
+apps/cli/src/route/DownloadImageToTempFile.ts,f
+apps/cli/src/route/GetPendingPlans.ts,f
+apps/cli/src/route/ListDrives.ts,f
+apps/cli/src/route/ListFiles.ts,f
+apps/cli/src/route/Log.ts,f
+apps/cli/src/route/NewFileName.ts,f
+apps/cli/src/route/OpenFile.ts,f
+apps/cli/src/route/OpenInFileManager.ts,f
+apps/cli/src/route/ReadFile.ts,f
+apps/cli/src/route/ReadImage.ts,f
+apps/cli/src/route/RenameFiles.ts,f
+apps/cli/src/route/RenameFolder.ts,f
+apps/cli/src/route/Scrape.ts,f
+apps/cli/src/route/Tmdb.test.ts,f
+apps/cli/src/route/Tmdb.ts,f
+apps/cli/src/route/UpdatePlan.ts,f
+apps/cli/src/route/WriteFile.ts,f
+apps/cli/src/route/ai.ts,f
+apps/cli/src/route/debug,d
+apps/cli/src/route/debug/debugGetApplicationContext.ts,f
+apps/cli/src/route/debug/debugGetEpisodesTool.ts,f
+apps/cli/src/route/debug/debugGetMediaFolders.ts,f
+apps/cli/src/route/debug/debugGetMediaMetadata.ts,f
+apps/cli/src/route/debug/debugIsFolderExistTool.ts,f
+apps/cli/src/route/debug/debugListFilesTool.ts,f
+apps/cli/src/route/debug/debugRecognizeTask.ts,f
+apps/cli/src/route/debug/debugRenameFilesTask.ts,f
+apps/cli/src/route/debug/debugRenameFolderTool.ts,f
+apps/cli/src/route/executeCmd.ts,f
+apps/cli/src/route/ffmpeg,d
+apps/cli/src/route/ffmpeg/Convert.ts,f
+apps/cli/src/route/ffmpeg/Discover.ts,f
+apps/cli/src/route/ffmpeg/Screenshots.ts,f
+apps/cli/src/route/ffmpeg/Tags.test.ts,f
+apps/cli/src/route/ffmpeg/Tags.ts,f
+apps/cli/src/route/ffmpeg/Version.ts,f
+apps/cli/src/route/ffmpeg/WriteTags.test.ts,f
+apps/cli/src/route/ffmpeg/WriteTags.ts,f
+apps/cli/src/route/ffmpeg/pathForFfmpeg.ts,f
+apps/cli/src/route/mediaMetadata,d
+apps/cli/src/route/mediaMetadata/delete.ts,f
+apps/cli/src/route/mediaMetadata/read.ts,f
+apps/cli/src/route/mediaMetadata/renameFilesInMediaMetadata.ts,f
+apps/cli/src/route/mediaMetadata/utils.ts,f
+apps/cli/src/route/mediaMetadata/write.ts,f
+apps/cli/src/route/path-validator.ts,f
+apps/cli/src/route/videocaptioner,d
+apps/cli/src/route/videocaptioner/Discover.test.ts,f
+apps/cli/src/route/videocaptioner/Discover.ts,f
+apps/cli/src/route/videocaptioner/Transcribe.test.ts,f
+apps/cli/src/route/videocaptioner/Transcribe.ts,f
+apps/cli/src/route/ytdlp,d
+apps/cli/src/route/ytdlp/BilibiliEpisodes.ts,f
+apps/cli/src/route/ytdlp/Discover.ts,f
+apps/cli/src/route/ytdlp/Download.test.ts,f
+apps/cli/src/route/ytdlp/Download.ts,f
+apps/cli/src/route/ytdlp/ExtractData.ts,f
+apps/cli/src/route/ytdlp/Version.ts,f
+apps/cli/src/tools,d
+apps/cli/src/tools/askForConfirmation.ts,f
+apps/cli/src/tools/getApplicationContext.ts,f
+apps/cli/src/tools/getEpisode.ts,f
+apps/cli/src/tools/getEpisodes.ts,f
+apps/cli/src/tools/getMediaFolders.ts,f
+apps/cli/src/tools/getMediaMetadata.ts,f
+apps/cli/src/tools/getSelectedMediaMetadata.ts,f
+apps/cli/src/tools/howToRecognizeEpisodeVideoFiles.ts,f
+apps/cli/src/tools/howToRenameEpisodeVideoFiles.ts,f
+apps/cli/src/tools/index.ts,f
+apps/cli/src/tools/isFolderExist.ts,f
+apps/cli/src/tools/listFiles.ts,f
+apps/cli/src/tools/matchEpisode.ts,f
+apps/cli/src/tools/matchEpisodesInBatch.ts,f
+apps/cli/src/tools/readme.ts,f
+apps/cli/src/tools/recognizeMediaFilesTask.ts,f
+apps/cli/src/tools/recognizeMediaFilesTool.ts,f
+apps/cli/src/tools/renameFilesInBatch.ts,f
+apps/cli/src/tools/renameFilesTaskV2.ts,f
+apps/cli/src/tools/renameFilesTool.ts,f
+apps/cli/src/tools/renameFilesToolV2.ts,f
+apps/cli/src/tools/renameFolder.ts,f
+apps/cli/src/tools/tmdbGetMovie.ts,f
+apps/cli/src/tools/tmdbGetTvShow.ts,f
+apps/cli/src/tools/tmdbSearch.ts,f
+apps/cli/src/tools/types.ts,f
+apps/cli/src/utils,d
+apps/cli/src/utils/Ffmpeg.ts,f
+apps/cli/src/utils/VideoCaptioner.test.ts,f
+apps/cli/src/utils/VideoCaptioner.ts,f
+apps/cli/src/utils/Ytdlp.real.test.ts,f
+apps/cli/src/utils/Ytdlp.test.ts,f
+apps/cli/src/utils/Ytdlp.ts,f
+apps/cli/src/utils/YtdlpDumpPlaylist.test.ts,f
+apps/cli/src/utils/config.ts,f
+apps/cli/src/utils/db.ts,f
+apps/cli/src/utils/downloadImage.ts,f
+apps/cli/src/utils/files.test.ts,f
+apps/cli/src/utils/files.ts,f
+apps/cli/src/utils/getMediaFolder.ts,f
+apps/cli/src/utils/mediaMetadata.ts,f
+apps/cli/src/utils/mediaMetadataUtils.ts,f
+apps/cli/src/utils/nfo.ts,f
+apps/cli/src/utils/os.ts,f
+apps/cli/src/utils/permission.test.ts,f
+apps/cli/src/utils/permission.ts,f
+apps/cli/src/utils/renameFileUtils.ts,f
+apps/cli/src/utils/renameRules.test.ts,f
+apps/cli/src/utils/renameRules.ts,f
+apps/cli/src/utils/scrape.ts,f
+apps/cli/src/utils/socketIO.ts,f
+apps/cli/src/utils/tmdb.ts,f
+apps/cli/src/utils/tmdbOutboundFetch.ts,f
+apps/cli/src/utils/tmdbTls.ts,f
+apps/cli/src/utils/traceId.ts,f
+apps/cli/src/validations,d
+apps/cli/src/validations/validateChainingConflicts.ts,f
+apps/cli/src/validations/validateDestFileNotExist.ts,f
+apps/cli/src/validations/validateFileName.ts,f
+apps/cli/src/validations/validateNoAbnormalPaths.ts,f
+apps/cli/src/validations/validateNoDuplicatedDestFile.ts,f
+apps/cli/src/validations/validateNoDuplicatedSourceFile.ts,f
+apps/cli/src/validations/validateNoIdenticalSourceAndDestFile.ts,f
+apps/cli/src/validations/validatePathWithinMediaFolder.ts,f
+apps/cli/src/validations/validateRenameOperations.test.ts,f
+apps/cli/src/validations/validateSourceFileExist.ts,f
+apps/cli/src/version.ts,f
+apps/cli/tasks,d
+apps/cli/tasks/ChatTask.ts,f
+apps/cli/tasks/GetSelectedMediaMetadataTask.ts,f
+apps/cli/tasks/HelloTask.ts,f
+apps/cli/test,d
+apps/cli/test/test-mcp.test.ts,f
+apps/cli/tsconfig.json,f
+apps/cli/vitest.config.ts,f
+apps/docker,d
+apps/docker/Dockerfile,f
+apps/docker/README.md,f
+apps/docker/docs,d
+apps/docker/docs/development-plan.md,f
+apps/docker/package.json,f
+apps/e2e,d
+apps/e2e/.cursor,d
+apps/e2e/.cursor/rules,d
+apps/e2e/.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc,f
+apps/e2e/.gitignore,f
+apps/e2e/Dockerfile,f
+apps/e2e/README.md,f
+apps/e2e/index.ts,f
+apps/e2e/package.json,f
+apps/e2e/test,d
+apps/e2e/test/actions,d
+apps/e2e/test/actions/events.ts,f
+apps/e2e/test/actions/import-folders.ts,f
+apps/e2e/test/actions/openConfigDialog.ts,f
+apps/e2e/test/actions/setApplicationLanguage.ts,f
+apps/e2e/test/actions/setPrimaryDatabaseAndPreferLanguage.ts,f
+apps/e2e/test/componentobjects,d
+apps/e2e/test/componentobjects/ConfigDialog.ts,f
+apps/e2e/test/componentobjects/DownloadVideoDialog.co.ts,f
+apps/e2e/test/componentobjects/Menu.ts,f
+apps/e2e/test/componentobjects/MoviePanel.co.ts,f
+apps/e2e/test/componentobjects/MusicPanel.co.ts,f
+apps/e2e/test/componentobjects/Prompts.ts,f
+apps/e2e/test/componentobjects/RenameDialog.ts,f
+apps/e2e/test/componentobjects/ScrapeDialogCO.ts,f
+apps/e2e/test/componentobjects/Searchbox.co.ts,f
+apps/e2e/test/componentobjects/Sidebar.ts,f
+apps/e2e/test/componentobjects/StatusBar.ts,f
+apps/e2e/test/componentobjects/TVShowPanel.co.ts,f
+apps/e2e/test/componentobjects/TranscribeDialog.co.ts,f
+apps/e2e/test/lib,d
+apps/e2e/test/lib/McpClient.ts,f
+apps/e2e/test/lib/debugGetEpisodesTool.ts,f
+apps/e2e/test/lib/debugGetMediaFoldersTool.ts,f
+apps/e2e/test/lib/debugIsFolderExistTool.ts,f
+apps/e2e/test/lib/debugListFilesTool.ts,f
+apps/e2e/test/lib/debugRecognizeTool.ts,f
+apps/e2e/test/lib/debugRenameFolderTool.ts,f
+apps/e2e/test/lib/debugRenameTool.ts,f
+apps/e2e/test/lib/env.ts,f
+apps/e2e/test/lib/expect-extensions.ts,f
+apps/e2e/test/lib/getApplicationContextTool.ts,f
+apps/e2e/test/lib/getMediaMetadataTool.ts,f
+apps/e2e/test/lib/mcpSpecShared.ts,f
+apps/e2e/test/lib/mcpToolTypes.ts,f
+apps/e2e/test/lib/testbed.ts,f
+apps/e2e/test/lib/waitForDisplay.ts,f
+apps/e2e/test/pageobjects,d
+apps/e2e/test/pageobjects/page.ts,f
+apps/e2e/test/specs,d
+apps/e2e/test/specs/ai,d
+apps/e2e/test/specs/ai/AiTool-GetApplicationContextTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-GetEpisodesTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-GetMediaFoldersTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-GetMediaMetadataTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-IsFolderExistTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-ListFilesTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-RecognizeTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-RenameFolderTool.e2e.ts,f
+apps/e2e/test/specs/ai/AiTool-RenameTool.e2e.ts,f
+apps/e2e/test/specs/ai/Assistant.e2e.ts,f
+apps/e2e/test/specs/config,d
+apps/e2e/test/specs/config/ConfigDialog-AI.e2e.ts,f
+apps/e2e/test/specs/config/ConfigDialog-ExternalTools.e2e.ts,f
+apps/e2e/test/specs/config/ConfigDialog-Settings.e2e.ts,f
+apps/e2e/test/specs/hello.e2e.ts,f
+apps/e2e/test/specs/mcp,d
+apps/e2e/test/specs/mcp/McpAppData-GetApplicationContextTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpAppData-GetMediaFoldersTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-GetEpisodeTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-GetEpisodesTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-GetMediaMetadataTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-IsFolderExistTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-ListFilesTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-RecognizeTaskFlow.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-RenameFolderTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpOther-RenameTaskFlow.e2e.ts,f
+apps/e2e/test/specs/mcp/McpPrompts-HowToRecognizeEpisodeVideoFilesTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpPrompts-HowToRenameEpisodeVideoFilesTool.e2e.ts,f
+apps/e2e/test/specs/mcp/McpPrompts-ReadmeTool.e2e.ts,f
+apps/e2e/test/specs/media-folder-initialization,d
+apps/e2e/test/specs/media-folder-initialization/ImportMediaLibrary.e2e.ts,f
+apps/e2e/test/specs/media-folder-initialization/InitializeMovieByTmdb.e2e.ts,f
+apps/e2e/test/specs/media-folder-initialization/InitializeMovieByTvdb.e2e.ts,f
+apps/e2e/test/specs/media-folder-initialization/InitializeTvShowByTmdb.e2e.ts,f
+apps/e2e/test/specs/media-folder-initialization/InitializeTvShowByTvdb.e2e.ts,f
+apps/e2e/test/specs/movie,d
+apps/e2e/test/specs/movie/Movie-RenameVideoFile.e2e.ts,f
+apps/e2e/test/specs/movie/SearchMovie.e2e.ts,f
+apps/e2e/test/specs/music,d
+apps/e2e/test/specs/music/MusicPanel-Download.e2e.ts,f
+apps/e2e/test/specs/music/MusicPanel-Transcribe.e2e.ts,f
+apps/e2e/test/specs/other,d
+apps/e2e/test/specs/other/App.e2e.ts,f
+apps/e2e/test/specs/other/AppWarningBanner.e2e.ts,f
+apps/e2e/test/specs/other/BackgroundJob.e2e.ts,f
+apps/e2e/test/specs/other/CustomTmdbHost.e2e.ts,f
+apps/e2e/test/specs/other/CustomTvdbHost.e2e.ts,f
+apps/e2e/test/specs/other/RenameFolder.e2e.ts,f
+apps/e2e/test/specs/other/Sidebar.e2e.ts,f
+apps/e2e/test/specs/test.e2e.ts,f
+apps/e2e/test/specs/transcribe,d
+apps/e2e/test/specs/transcribe/Transcribe.e2e.ts,f
+apps/e2e/test/specs/tv,d
+apps/e2e/test/specs/tv/Scrape.e2e.ts,f
+apps/e2e/test/specs/tv/SearchTvShow.e2e.ts,f
+apps/e2e/test/specs/tv/TVShow-RecognizeByPlan.e2e.ts,f
+apps/e2e/test/specs/tv/TVShow-RenameByPlan.e2e.ts,f
+apps/e2e/test/specs/tv/TVShow-RenameEpisodeFile.e2e.ts,f
+apps/e2e/test/specs/tv/TVShow-SelectFileAndLinkToEpisode.e2e.ts,f
+apps/e2e/test/specs/tv/TVShow-UnlinkEpisode.e2e.ts,f
+apps/e2e/test/specs/tvdb,d
+apps/e2e/test/specs/tvdb/McpServerTools-TVDB.e2e.ts,f
+apps/e2e/test/types,d
+apps/e2e/test/types/expect-extensions.d.ts,f
+apps/e2e/tsconfig.json,f
+apps/e2e/wdio.conf.ts,f
+apps/electron,d
+apps/electron/.editorconfig,f
+apps/electron/.gitignore,f
+apps/electron/.prettierignore,f
+apps/electron/.prettierrc.yaml,f
+apps/electron/.vscode,d
+apps/electron/.vscode/extensions.json,f
+apps/electron/.vscode/launch.json,f
+apps/electron/.vscode/settings.json,f
+apps/electron/CHANGELOG.md,f
+apps/electron/README.md,f
+apps/electron/build,d
+apps/electron/build/entitlements.mac.plist,f
+apps/electron/build/icon.icns,f
+apps/electron/build/icon.ico,f
+apps/electron/build/icon.png,f
+apps/electron/dev-app-update.yml,f
+apps/electron/docs,d
+apps/electron/docs/pack-external-binaries-plan.md,f
+apps/electron/electron-builder.yml,f
+apps/electron/electron.vite.config.ts,f
+apps/electron/eslint.config.mjs,f
+apps/electron/package.json,f
+apps/electron/resources,d
+apps/electron/resources/icon.png,f
+apps/electron/src,d
+apps/electron/src/main,d
+apps/electron/src/main/ChannelRoute.ts,f
+apps/electron/src/main/index.ts,f
+apps/electron/src/main/tasks,d
+apps/electron/src/main/tasks/GetConfigTask.ts,f
+apps/electron/src/main/tasks/OpenInFileManagerTask.ts,f
+apps/electron/src/main/types.ts,f
+apps/electron/src/preload,d
+apps/electron/src/preload/index.d.ts,f
+apps/electron/src/preload/index.ts,f
+apps/electron/src/renderer,d
+apps/electron/src/renderer/index.html,f
+apps/electron/tsconfig.json,f
+apps/electron/tsconfig.node.json,f
+apps/electron/tsconfig.web.json,f
+apps/site,d
+apps/site/.nojekyll,f
+apps/site/404.html,f
+apps/site/README.md,f
+apps/site/assets,d
+apps/site/assets/css,d
+apps/site/assets/css/docs.css,f
+apps/site/assets/css/home.css,f
+apps/site/assets/css/main.css,f
+apps/site/assets/img,d
+apps/site/assets/img/favicon.svg,f
+apps/site/assets/img/logo.svg,f
+apps/site/assets/img/screenshot.png,f
+apps/site/assets/js,d
+apps/site/assets/js/docs.js,f
+apps/site/assets/js/main.js,f
+apps/site/en,d
+apps/site/en/docs,d
+apps/site/en/docs/index.html,f
+apps/site/en/docs/video-captioner-macos.html,f
+apps/site/en/index.html,f
+apps/site/index.html,f
+apps/site/robots.txt,f
+apps/site/sitemap.xml,f
+apps/site/zh,d
+apps/site/zh/docs,d
+apps/site/zh/docs/index.html,f
+apps/site/zh/docs/video-captioner-macos.html,f
+apps/site/zh/index.html,f
+apps/ui,d
+apps/ui/.gitignore,f
+apps/ui/CHANGELOG.md,f
+apps/ui/README.md,f
+apps/ui/components.json,f
+apps/ui/eslint.config.js,f
+apps/ui/fix_test.js,f
+apps/ui/index.html,f
+apps/ui/package.json,f
+apps/ui/public,d
+apps/ui/public/download-service-worker.js,f
+apps/ui/public/locales,d
+apps/ui/public/locales/en,d
+apps/ui/public/locales/en/common.json,f
+apps/ui/public/locales/en/components.json,f
+apps/ui/public/locales/en/dialogs.json,f
+apps/ui/public/locales/en/errors.json,f
+apps/ui/public/locales/en/settings.json,f
+apps/ui/public/locales/en/validation.json,f
+apps/ui/public/locales/zh-CN,d
+apps/ui/public/locales/zh-CN/common.json,f
+apps/ui/public/locales/zh-CN/components.json,f
+apps/ui/public/locales/zh-CN/dialogs.json,f
+apps/ui/public/locales/zh-CN/errors.json,f
+apps/ui/public/locales/zh-CN/settings.json,f
+apps/ui/public/locales/zh-CN/validation.json,f
+apps/ui/public/locales/zh-HK,d
+apps/ui/public/locales/zh-HK/common.json,f
+apps/ui/public/locales/zh-HK/components.json,f
+apps/ui/public/locales/zh-HK/dialogs.json,f
+apps/ui/public/locales/zh-HK/errors.json,f
+apps/ui/public/locales/zh-HK/settings.json,f
+apps/ui/public/locales/zh-HK/validation.json,f
+apps/ui/public/locales/zh-TW,d
+apps/ui/public/locales/zh-TW/common.json,f
+apps/ui/public/locales/zh-TW/components.json,f
+apps/ui/public/locales/zh-TW/dialogs.json,f
+apps/ui/public/locales/zh-TW/errors.json,f
+apps/ui/public/locales/zh-TW/settings.json,f
+apps/ui/public/locales/zh-TW/validation.json,f
+apps/ui/public/vite.svg,f
+apps/ui/src,d
+apps/ui/src/AppInitializer.tsx,f
+apps/ui/src/AppNavigation.tsx,f
+apps/ui/src/AppV2.test.tsx,f
+apps/ui/src/AppV2.tsx,f
+apps/ui/src/AppV2Utils.test.ts,f
+apps/ui/src/AppV2Utils.ts,f
+apps/ui/src/actions,d
+apps/ui/src/actions/applyRenameFilesPlanForTvShow.test.ts,f
+apps/ui/src/actions/applyRenameFilesPlanForTvShow.ts,f
+apps/ui/src/actions/handleAiRecognizeConfirm.test.ts,f
+apps/ui/src/actions/handleAiRecognizeConfirm.ts,f
+apps/ui/src/actions/planActions.ts,f
+apps/ui/src/ai,d
+apps/ui/src/ai/Assistant.tsx,f
+apps/ui/src/ai/folderSwitchNotice.ts,f
+apps/ui/src/ai/injectAssistantBeforeLastUserUIMessage.ts,f
+apps/ui/src/ai/pendingFolderSwitch.ts,f
+apps/ui/src/ai/prompts.ts,f
+apps/ui/src/ai/tools,d
+apps/ui/src/ai/tools/GetMediaFolders.tsx,f
+apps/ui/src/ai/tools/GetMediaMetadata.tsx,f
+apps/ui/src/ai/tools/ListFilesInMediaFolder.tsx,f
+apps/ui/src/ai/tools/index.ts,f
+apps/ui/src/api,d
+apps/ui/src/api/chat.ts,f
+apps/ui/src/api/checkAiConnection.ts,f
+apps/ui/src/api/cleanUp.ts,f
+apps/ui/src/api/deleteFile.ts,f
+apps/ui/src/api/deleteMediaMetadata.ts,f
+apps/ui/src/api/downloadImage.ts,f
+apps/ui/src/api/executeCmd.ts,f
+apps/ui/src/api/ffmpeg.ts,f
+apps/ui/src/api/getPendingPlans.ts,f
+apps/ui/src/api/hello.ts,f
+apps/ui/src/api/index.ts,f
+apps/ui/src/api/listDrives.ts,f
+apps/ui/src/api/listFiles.ts,f
+apps/ui/src/api/log.ts,f
+apps/ui/src/api/mediaMetadataRepository.test.ts,f
+apps/ui/src/api/mediaMetadataRepository.ts,f
+apps/ui/src/api/newFileName.ts,f
+apps/ui/src/api/openFile.ts,f
+apps/ui/src/api/openInFileManager.ts,f
+apps/ui/src/api/readFile.ts,f
+apps/ui/src/api/readMediaMatadata.ts,f
+apps/ui/src/api/readMediaMetadataV2.test.ts,f
+apps/ui/src/api/readMediaMetadataV2.ts,f
+apps/ui/src/api/readUserConfig.ts,f
+apps/ui/src/api/renameFile.ts,f
+apps/ui/src/api/renameFiles.ts,f
+apps/ui/src/api/renameFilesInMediaMetadata.ts,f
+apps/ui/src/api/renameFolder.ts,f
+apps/ui/src/api/scrape.ts,f
+apps/ui/src/api/tmdb.test.ts,f
+apps/ui/src/api/tmdb.ts,f
+apps/ui/src/api/updatePlan.ts,f
+apps/ui/src/api/videocaptioner.test.ts,f
+apps/ui/src/api/videocaptioner.ts,f
+apps/ui/src/api/writeFile.ts,f
+apps/ui/src/api/writeMediaMatadata.ts,f
+apps/ui/src/api/writeMediaMetadata.ts,f
+apps/ui/src/api/ytdlp.ts,f
+apps/ui/src/assets,d
+apps/ui/src/assets/react.svg,f
+apps/ui/src/components,d
+apps/ui/src/components/AiBasedRecognizePrompt.tsx,f
+apps/ui/src/components/AiBasedRenameFilePrompt.tsx,f
+apps/ui/src/components/AiIcon.tsx,f
+apps/ui/src/components/AppWarningBanner.tsx,f
+apps/ui/src/components/ConnectionStatusIndicator.tsx,f
+apps/ui/src/components/DatabaseConnectionIndicator.tsx,f
+apps/ui/src/components/FileExplorer.test.tsx,f
+apps/ui/src/components/FileExplorer.tsx,f
+apps/ui/src/components/FileList.tsx,f
+apps/ui/src/components/FloatingPrompt.tsx,f
+apps/ui/src/components/Image.tsx,f
+apps/ui/src/components/ImageViewer.test.tsx,f
+apps/ui/src/components/ImageViewer.tsx,f
+apps/ui/src/components/ImmersiveInput.tsx,f
+apps/ui/src/components/ImmersiveMovieSearchbox.tsx,f
+apps/ui/src/components/ImmersiveSearchbox.test.tsx,f
+apps/ui/src/components/ImmersiveSearchbox.tsx,f
+apps/ui/src/components/IndexedDbObserver.tsx,f
+apps/ui/src/components/LocalFilePanel.tsx,f
+apps/ui/src/components/LocalFilesPanel.tsx,f
+apps/ui/src/components/MediaDatabaseSearchbox.test.tsx,f
+apps/ui/src/components/MediaDatabaseSearchbox.tsx,f
+apps/ui/src/components/MediaPanelInitializingHint.tsx,f
+apps/ui/src/components/MediaPlayer.tsx,f
+apps/ui/src/components/MediaPlayerControlBar.tsx,f
+apps/ui/src/components/MediaPlayerToolbar.tsx,f
+apps/ui/src/components/MediaPlayerTrackList.test.tsx,f
+apps/ui/src/components/MediaPlayerTrackList.tsx,f
+apps/ui/src/components/MediaSearch.tsx,f
+apps/ui/src/components/MessageIndicator.test.tsx,f
+apps/ui/src/components/MovieEpisodeTable.tsx,f
+apps/ui/src/components/MovieHeaderV2.test.tsx,f
+apps/ui/src/components/MovieHeaderV2.tsx,f
+apps/ui/src/components/MoviePanel.tsx,f
+apps/ui/src/components/MusicFileTable.test.tsx,f
+apps/ui/src/components/MusicFileTable.tsx,f
+apps/ui/src/components/MusicHeaderV2.test.tsx,f
+apps/ui/src/components/MusicHeaderV2.tsx,f
+apps/ui/src/components/MusicPanel.downloadJobs.test.tsx,f
+apps/ui/src/components/MusicPanel.test.tsx,f
+apps/ui/src/components/MusicPanel.transcribe.test.tsx,f
+apps/ui/src/components/MusicPanel.tsx,f
+apps/ui/src/components/RuleBasedRecognizePrompt.tsx,f
+apps/ui/src/components/RuleBasedRenameFilePrompt.tsx,f
+apps/ui/src/components/SearchBox.tsx,f
+apps/ui/src/components/StatusBar.test.tsx,f
+apps/ui/src/components/StatusBar.tsx,f
+apps/ui/src/components/TvShowEpisodeTable.tsx,f
+apps/ui/src/components/TvShowHeaderV2.test.tsx,f
+apps/ui/src/components/TvShowHeaderV2.tsx,f
+apps/ui/src/components/TvShowPanel.tsx,f
+apps/ui/src/components/TvShowPanelPrompts.tsx,f
+apps/ui/src/components/TvShowPanelUtils.test.ts,f
+apps/ui/src/components/TvShowPanelUtils.ts,f
+apps/ui/src/components/UnknownMediaTypeWarning.tsx,f
+apps/ui/src/components/UseNfoPrompt.tsx,f
+apps/ui/src/components/UseTmdbidFromFolderNamePrompt.tsx,f
+apps/ui/src/components/app-sidebar.tsx,f
+apps/ui/src/components/assistant-modal.tsx,f
+apps/ui/src/components/attachment.tsx,f
+apps/ui/src/components/background-jobs,d
+apps/ui/src/components/background-jobs/BackgroundJobsIndicator.test.tsx,f
+apps/ui/src/components/background-jobs/BackgroundJobsIndicator.tsx,f
+apps/ui/src/components/background-jobs/BackgroundJobsPopover.tsx,f
+apps/ui/src/components/background-jobs/BackgroundJobsProvider.tsx,f
+apps/ui/src/components/dialogs,d
+apps/ui/src/components/dialogs/ExecuteCmdDialog.tsx,f
+apps/ui/src/components/dialogs/FilePickerDialogUtils.test.ts,f
+apps/ui/src/components/dialogs/FilePickerDialogUtils.ts,f
+apps/ui/src/components/dialogs/ScrapeDialog.tsx,f
+apps/ui/src/components/dialogs/ScrapeDialogV2.test.tsx,f
+apps/ui/src/components/dialogs/ScrapeDialogV2.tsx,f
+apps/ui/src/components/dialogs/TranscribeDialog.test.tsx,f
+apps/ui/src/components/dialogs/TranscribeDialog.tsx,f
+apps/ui/src/components/dialogs/UITranscribeDialog.test.tsx,f
+apps/ui/src/components/dialogs/UITranscribeDialog.tsx,f
+apps/ui/src/components/dialogs/config-dialog.tsx,f
+apps/ui/src/components/dialogs/confirmation-dialog.tsx,f
+apps/ui/src/components/dialogs/delete-track-dialog.tsx,f
+apps/ui/src/components/dialogs/download-video-dialog.test.tsx,f
+apps/ui/src/components/dialogs/download-video-dialog.tsx,f
+apps/ui/src/components/dialogs/edit-media-file-dialog.tsx,f
+apps/ui/src/components/dialogs/file-picker-dialog.test.tsx,f
+apps/ui/src/components/dialogs/file-picker-dialog.tsx,f
+apps/ui/src/components/dialogs/file-property-dialog.tsx,f
+apps/ui/src/components/dialogs/format-converter-dialog.tsx,f
+apps/ui/src/components/dialogs/index.ts,f
+apps/ui/src/components/dialogs/media-search-dialog.tsx,f
+apps/ui/src/components/dialogs/open-folder-dialog.tsx,f
+apps/ui/src/components/dialogs/rename-file-dialog.test.tsx,f
+apps/ui/src/components/dialogs/rename-file-dialog.tsx,f
+apps/ui/src/components/dialogs/rename-folder-dialog.test.tsx,f
+apps/ui/src/components/dialogs/rename-folder-dialog.tsx,f
+apps/ui/src/components/dialogs/spinner-dialog.tsx,f
+apps/ui/src/components/dialogs/types.ts,f
+apps/ui/src/components/episode-file.tsx,f
+apps/ui/src/components/episode-section.tsx,f
+apps/ui/src/components/eventlisteners,d
+apps/ui/src/components/eventlisteners/FixedDelayBackgroundJobHandler.tsx,f
+apps/ui/src/components/eventlisteners/MediaFolderImportedEventHandler.test.tsx,f
+apps/ui/src/components/eventlisteners/MediaFolderImportedEventHandler.tsx,f
+apps/ui/src/components/eventlisteners/MediaLibraryImportedEventHandler.test.ts,f
+apps/ui/src/components/eventlisteners/MediaLibraryImportedEventHandler.tsx,f
+apps/ui/src/components/eventlisteners/MediaMetadataUpdatedEventListener.tsx,f
+apps/ui/src/components/eventlisteners/PingEventListener.tsx,f
+apps/ui/src/components/eventlisteners/RecognizeMediaFilePlanReadyEventListener.tsx,f
+apps/ui/src/components/eventlisteners/RenameFilesPlanReadyEventListener.tsx,f
+apps/ui/src/components/eventlisteners/SocketIoUserConfigFolderRenamedEventListener.tsx,f
+apps/ui/src/components/eventlisteners/UserConfigUpdatedEventListener.tsx,f
+apps/ui/src/components/hooks,d
+apps/ui/src/components/hooks/startToRecognizeByTmdbIdInFolderName.ts,f
+apps/ui/src/components/hooks/useBackgroundJobsIndicator.test.ts,f
+apps/ui/src/components/hooks/useBackgroundJobsIndicator.ts,f
+apps/ui/src/components/hooks/useStatusBar.test.ts,f
+apps/ui/src/components/hooks/useStatusBar.ts,f
+apps/ui/src/components/hooks/useTvShowFileNameGeneration.ts,f
+apps/ui/src/components/hooks/useTvShowPanelState.ts,f
+apps/ui/src/components/hooks/useTvShowRenaming.ts,f
+apps/ui/src/components/hooks/useTvShowWebSocketEvents.ts,f
+apps/ui/src/components/initialization,d
+apps/ui/src/components/initialization/DownloadVideoMessageHandler.tsx,f
+apps/ui/src/components/initialization/UIMediaFolderStoreInitializer.test.tsx,f
+apps/ui/src/components/initialization/UIMediaFolderStoreInitializer.tsx,f
+apps/ui/src/components/language-switcher.tsx,f
+apps/ui/src/components/markdown-text.tsx,f
+apps/ui/src/components/mcp,d
+apps/ui/src/components/mcp/McpIndicator.tsx,f
+apps/ui/src/components/media-folder-content.tsx,f
+apps/ui/src/components/menu.tsx,f
+apps/ui/src/components/mobile,d
+apps/ui/src/components/mobile/NavBar.tsx,f
+apps/ui/src/components/mobile/Navigation.tsx,f
+apps/ui/src/components/mobile/Toolbox.tsx,f
+apps/ui/src/components/mode-toggle.tsx,f
+apps/ui/src/components/movie-files-section.tsx,f
+apps/ui/src/components/rename-rules-combobox.tsx,f
+apps/ui/src/components/search-form.tsx,f
+apps/ui/src/components/shared,d
+apps/ui/src/components/shared/FilterButton.tsx,f
+apps/ui/src/components/shared/MediaFolderToolbar.tsx,f
+apps/ui/src/components/shared/SortingButton.tsx,f
+apps/ui/src/components/sidebar,d
+apps/ui/src/components/sidebar/MediaFolderListItemV2.test.ts,f
+apps/ui/src/components/sidebar/MediaFolderListItemV2.tsx,f
+apps/ui/src/components/thread-list.tsx,f
+apps/ui/src/components/thread.tsx,f
+apps/ui/src/components/three-column-layout.tsx,f
+apps/ui/src/components/tmdb-movie-overview.tsx,f
+apps/ui/src/components/tool-fallback.tsx,f
+apps/ui/src/components/tooltip-icon-button.tsx,f
+apps/ui/src/components/ui,d
+apps/ui/src/components/ui/ComboboxDemo.tsx,f
+apps/ui/src/components/ui/accordion.tsx,f
+apps/ui/src/components/ui/avatar.tsx,f
+apps/ui/src/components/ui/badge.tsx,f
+apps/ui/src/components/ui/breadcrumb.tsx,f
+apps/ui/src/components/ui/button.tsx,f
+apps/ui/src/components/ui/carousel.tsx,f
+apps/ui/src/components/ui/collapsible.tsx,f
+apps/ui/src/components/ui/combobox.tsx,f
+apps/ui/src/components/ui/command.tsx,f
+apps/ui/src/components/ui/config-panel.tsx,f
+apps/ui/src/components/ui/context-menu.tsx,f
+apps/ui/src/components/ui/dialog.tsx,f
+apps/ui/src/components/ui/dropdown-menu.tsx,f
+apps/ui/src/components/ui/hover-card.tsx,f
+apps/ui/src/components/ui/input.tsx,f
+apps/ui/src/components/ui/item.tsx,f
+apps/ui/src/components/ui/label.tsx,f
+apps/ui/src/components/ui/menubar.tsx,f
+apps/ui/src/components/ui/popover.tsx,f
+apps/ui/src/components/ui/progress.tsx,f
+apps/ui/src/components/ui/resizable.tsx,f
+apps/ui/src/components/ui/scroll-area.tsx,f
+apps/ui/src/components/ui/select.tsx,f
+apps/ui/src/components/ui/separator.tsx,f
+apps/ui/src/components/ui/settings,d
+apps/ui/src/components/ui/settings/AiSettings.tsx,f
+apps/ui/src/components/ui/settings/Feedback.tsx,f
+apps/ui/src/components/ui/settings/GeneralSettings.test.tsx,f
+apps/ui/src/components/ui/settings/GeneralSettings.tsx,f
+apps/ui/src/components/ui/shadcn-io,d
+apps/ui/src/components/ui/shadcn-io/ai,d
+apps/ui/src/components/ui/shadcn-io/ai/actions.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/branch.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/code-block.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/conversation.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/image.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/inline-citation.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/loader.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/message.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/prompt-input.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/reasoning.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/response.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/source.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/suggestion.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/task.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/tool.tsx,f
+apps/ui/src/components/ui/shadcn-io/ai/web-preview.tsx,f
+apps/ui/src/components/ui/shadcn-io/code-block,d
+apps/ui/src/components/ui/shadcn-io/code-block/index.tsx,f
+apps/ui/src/components/ui/shadcn-io/code-block/server.tsx,f
+apps/ui/src/components/ui/sheet.tsx,f
+apps/ui/src/components/ui/sidebar.tsx,f
+apps/ui/src/components/ui/skeleton.tsx,f
+apps/ui/src/components/ui/sonner.tsx,f
+apps/ui/src/components/ui/spinner.tsx,f
+apps/ui/src/components/ui/table.tsx,f
+apps/ui/src/components/ui/tabs.tsx,f
+apps/ui/src/components/ui/textarea.tsx,f
+apps/ui/src/components/ui/tooltip.tsx,f
+apps/ui/src/components/v2,d
+apps/ui/src/components/v2/Sidebar.test.tsx,f
+apps/ui/src/components/v2/Sidebar.tsx,f
+apps/ui/src/components/v2/Toolbar.tsx,f
+apps/ui/src/components/v2/ViewSwitcher.tsx,f
+apps/ui/src/components/version-switcher.tsx,f
+apps/ui/src/components/welcome.tsx,f
+apps/ui/src/helpers,d
+apps/ui/src/helpers/TvShowPanel,d
+apps/ui/src/helpers/TvShowPanel/handleEpisodeFileSelect.ts,f
+apps/ui/src/helpers/loadNfo.ts,f
+apps/ui/src/hooks,d
+apps/ui/src/hooks/initialization,d
+apps/ui/src/hooks/initialization/useInitializeImportedMediaFolder.test.ts,f
+apps/ui/src/hooks/initialization/useInitializeImportedMediaFolder.ts,f
+apps/ui/src/hooks/initialization/useRecognizeMovieByNfoMutation.ts,f
+apps/ui/src/hooks/initialization/useRecognizeMovieBySearchingFolderNameInTmdb.ts,f
+apps/ui/src/hooks/initialization/useRecognizeMovieBySearchingFolderNameInTvdb.test.ts,f
+apps/ui/src/hooks/initialization/useRecognizeMovieBySearchingFolderNameInTvdb.ts,f
+apps/ui/src/hooks/initialization/useRecognizeMovieByTmdbIdInFolderNameMutation.ts,f
+apps/ui/src/hooks/initialization/useRecognizeMovieByTvdbIdInFolderNameMutation.ts,f
+apps/ui/src/hooks/initialization/useRecognizeTvShowByNfoMutation.ts,f
+apps/ui/src/hooks/initialization/useRecognizeTvShowBySearchingFolderNameInTmdb.ts,f
+apps/ui/src/hooks/initialization/useRecognizeTvShowBySearchingFolderNameInTvdb.test.ts,f
+apps/ui/src/hooks/initialization/useRecognizeTvShowBySearchingFolderNameInTvdb.ts,f
+apps/ui/src/hooks/initialization/useRecognizeTvShowByTmdbIdInFolderNameMutation.ts,f
+apps/ui/src/hooks/initialization/useRecognizeTvShowByTvdbIdInFolderNameMutation.ts,f
+apps/ui/src/hooks/initialization/useSyncUIMediaFolderStoreFromUserConfig.ts,f
+apps/ui/src/hooks/mediaMetadata,d
+apps/ui/src/hooks/mediaMetadata/index.ts,f
+apps/ui/src/hooks/mediaMetadata/useFetchMediaMetadataMutation.ts,f
+apps/ui/src/hooks/mediaMetadata/useInitializeMediaMetadataMutation.ts,f
+apps/ui/src/hooks/mediaMetadata/useMediaMetadataQuery.ts,f
+apps/ui/src/hooks/mediaMetadata/useUpdateMediaMetadataMutation.ts,f
+apps/ui/src/hooks/use-mobile.ts,f
+apps/ui/src/hooks/useDatabaseConnectionStatus.ts,f
+apps/ui/src/hooks/useDownloadManager.ts,f
+apps/ui/src/hooks/useDownloadThumbnailFromTMDB.ts,f
+apps/ui/src/hooks/useDownloadThumbnailFromTVDB.ts,f
+apps/ui/src/hooks/useFeatures.ts,f
+apps/ui/src/hooks/useGetTmdbMovieMutation.test.ts,f
+apps/ui/src/hooks/useGetTmdbMovieMutation.ts,f
+apps/ui/src/hooks/useGetTmdbTvShowMutation.test.ts,f
+apps/ui/src/hooks/useGetTmdbTvShowMutation.ts,f
+apps/ui/src/hooks/useGetTvdbMovieMutation.ts,f
+apps/ui/src/hooks/useGetTvdbTvShowMutation.ts,f
+apps/ui/src/hooks/useHandleScrapeStart.test.ts,f
+apps/ui/src/hooks/useHandleScrapeStart.ts,f
+apps/ui/src/hooks/useHandleThumbnailDownload.ts,f
+apps/ui/src/hooks/useImage.ts,f
+apps/ui/src/hooks/useRenameMediaFolderMutation.test.ts,f
+apps/ui/src/hooks/useRenameMediaFolderMutation.ts,f
+apps/ui/src/hooks/useScrapeFanartMutation.test.ts,f
+apps/ui/src/hooks/useScrapeFanartMutation.ts,f
+apps/ui/src/hooks/useScrapeNfoMutation.ts,f
+apps/ui/src/hooks/useScrapePosterMutation.test.ts,f
+apps/ui/src/hooks/useScrapePosterMutation.ts,f
+apps/ui/src/hooks/useScrapeThumbnailMutation.ts,f
+apps/ui/src/hooks/useSelectMovieForFolderMutation.test.ts,f
+apps/ui/src/hooks/useSelectMovieForFolderMutation.ts,f
+apps/ui/src/hooks/useSelectTvShowForFolderMutation.test.ts,f
+apps/ui/src/hooks/useSelectTvShowForFolderMutation.ts,f
+apps/ui/src/hooks/useTmdbQueries.ts,f
+apps/ui/src/hooks/useTvdbQueries.ts,f
+apps/ui/src/hooks/useVideoCaptionerStatus.ts,f
+apps/ui/src/hooks/useWebSocket.ts,f
+apps/ui/src/hooks/userConfig,d
+apps/ui/src/hooks/userConfig/AppLanguageSync.tsx,f
+apps/ui/src/hooks/userConfig/index.ts,f
+apps/ui/src/hooks/userConfig/useAddMediaFolderMutation.ts,f
+apps/ui/src/hooks/userConfig/useConfig.ts,f
+apps/ui/src/hooks/userConfig/useHelloQuery.ts,f
+apps/ui/src/hooks/userConfig/useRefreshUserConfig.ts,f
+apps/ui/src/hooks/userConfig/useReloadAppConfig.ts,f
+apps/ui/src/hooks/userConfig/useSaveUserConfigMutation.ts,f
+apps/ui/src/hooks/userConfig/useSetUserConfigInCache.ts,f
+apps/ui/src/hooks/userConfig/useUserConfigQuery.ts,f
+apps/ui/src/hooks/userConfig/userConfigHooks.ts,f
+apps/ui/src/hooks/ytdlp,d
+apps/ui/src/hooks/ytdlp/useYtdlpMutations.ts,f
+apps/ui/src/index.css,f
+apps/ui/src/lib,d
+apps/ui/src/lib/MovieMediaMetadataUtils.ts,f
+apps/ui/src/lib/TmdbUtils.ts,f
+apps/ui/src/lib/TvdbReverseProxy.test.ts,f
+apps/ui/src/lib/TvdbUtils.test.ts,f
+apps/ui/src/lib/TvdbUtils.ts,f
+apps/ui/src/lib/ai-provider.ts,f
+apps/ui/src/lib/ai.ts,f
+apps/ui/src/lib/appQueryKeys.ts,f
+apps/ui/src/lib/applyRenamePairsToUIMediaMetadata.test.ts,f
+apps/ui/src/lib/applyRenamePairsToUIMediaMetadata.ts,f
+apps/ui/src/lib/buildTvShowEpisodeTableRows.test.ts,f
+apps/ui/src/lib/buildTvShowEpisodeTableRows.ts,f
+apps/ui/src/lib/buildTvShowRenameListForPlan.ts,f
+apps/ui/src/lib/doRenameFolder.test.ts,f
+apps/ui/src/lib/doRenameFolder.ts,f
+apps/ui/src/lib/downloadTaskDb.ts,f
+apps/ui/src/lib/downloadVideoJobFactory.ts,f
+apps/ui/src/lib/i18n.ts,f
+apps/ui/src/lib/initializeMusicFolder.test.ts,f
+apps/ui/src/lib/initializeMusicFolder.ts,f
+apps/ui/src/lib/localStorages.ts,f
+apps/ui/src/lib/log.ts,f
+apps/ui/src/lib/mediaFolderRecognitionPipeline.ts,f
+apps/ui/src/lib/mediaMetadataQueryKeys.ts,f
+apps/ui/src/lib/mediaMetadataRefreshUtils.test.ts,f
+apps/ui/src/lib/mediaMetadataRefreshUtils.ts,f
+apps/ui/src/lib/mediaMetadataUtils.test.ts,f
+apps/ui/src/lib/mediaMetadataUtils.ts,f
+apps/ui/src/lib/music.test.ts,f
+apps/ui/src/lib/music.ts,f
+apps/ui/src/lib/musicEvents.test.ts,f
+apps/ui/src/lib/musicEvents.ts,f
+apps/ui/src/lib/nfo.test.ts,f
+apps/ui/src/lib/nfo.ts,f
+apps/ui/src/lib/nfo,d
+apps/ui/src/lib/nfo/index.ts,f
+apps/ui/src/lib/nfo/movieNfo.test.ts,f
+apps/ui/src/lib/nfo/movieNfo.ts,f
+apps/ui/src/lib/nfo/tvshowEpisodeNfo.test.ts,f
+apps/ui/src/lib/nfo/tvshowEpisodeNfo.ts,f
+apps/ui/src/lib/nfo/tvshowNfo.test.ts,f
+apps/ui/src/lib/nfo/tvshowNfo.ts,f
+apps/ui/src/lib/path.ts,f
+apps/ui/src/lib/queryClient.ts,f
+apps/ui/src/lib/recognizeEpisodes.test.ts,f
+apps/ui/src/lib/recognizeEpisodes.ts,f
+apps/ui/src/lib/recognizeEpisodes.worker.ts,f
+apps/ui/src/lib/recognizeMediaFiles.ts,f
+apps/ui/src/lib/recognizeMediaFolder.ts,f
+apps/ui/src/lib/recognizeMediaFolderByTmdbIdInFolderName.ts,f
+apps/ui/src/lib/recognizeMediaFolderByTvdbIdInFolderName.ts,f
+apps/ui/src/lib/recognizeMediaFolderTypes.ts,f
+apps/ui/src/lib/sidebarRowUtils.test.ts,f
+apps/ui/src/lib/sidebarRowUtils.ts,f
+apps/ui/src/lib/tmdbQueryKeys.ts,f
+apps/ui/src/lib/tracksFromDownloadVideoJobs.test.ts,f
+apps/ui/src/lib/tracksFromDownloadVideoJobs.ts,f
+apps/ui/src/lib/transcribeDialogRows.test.ts,f
+apps/ui/src/lib/transcribeDialogRows.ts,f
+apps/ui/src/lib/transcribeFeedback.ts,f
+apps/ui/src/lib/tryToRecognizeMediaFolderBySearchingFolderNameInTMDB.ts,f
+apps/ui/src/lib/tryToRecognizeMediaFolderBySearchingFolderNameInTVDB.ts,f
+apps/ui/src/lib/tvShowMediaMetadataFromTmdbDetails.ts,f
+apps/ui/src/lib/tvdbQueryKeys.ts,f
+apps/ui/src/lib/tvdbSearchDisplay.test.ts,f
+apps/ui/src/lib/tvdbSearchDisplay.ts,f
+apps/ui/src/lib/tvdbSearchNormalize.ts,f
+apps/ui/src/lib/types.ts,f
+apps/ui/src/lib/uiDomainMapper.test.ts,f
+apps/ui/src/lib/uiDomainMapper.ts,f
+apps/ui/src/lib/userConfigQueryKeys.ts,f
+apps/ui/src/lib/utils.ts,f
+apps/ui/src/lib/ytdlpDownloadDefaultArgs.ts,f
+apps/ui/src/main.tsx,f
+apps/ui/src/providers,d
+apps/ui/src/providers/dialog-provider.tsx,f
+apps/ui/src/providers/global-states-provider.tsx,f
+apps/ui/src/providers/theme-provider.tsx,f
+apps/ui/src/stores,d
+apps/ui/src/stores/backgroundJobsStore.test.ts,f
+apps/ui/src/stores/backgroundJobsStore.ts,f
+apps/ui/src/stores/plansStore.ts,f
+apps/ui/src/stores/sidebarStore.ts,f
+apps/ui/src/stores/tvShowPromptsStore.ts,f
+apps/ui/src/stores/uiMediaFolderStore.ts,f
+apps/ui/src/stores/useTmdbIdFromFolderNamePromptStore.ts,f
+apps/ui/src/test,d
+apps/ui/src/test/setup.ts,f
+apps/ui/src/types,d
+apps/ui/src/types/MusicMediaMetadata.ts,f
+apps/ui/src/types/UIMediaFolder.ts,f
+apps/ui/src/types/UIMediaMetadata.ts,f
+apps/ui/src/types/UIRecognizeMediaFilePlan.ts,f
+apps/ui/src/types/UIRenameFilesPlan.ts,f
+apps/ui/src/types/background-jobs.ts,f
+apps/ui/src/types/eventTypes.ts,f
+apps/ui/src/types/i18next.d.ts,f
+apps/ui/src/types/persistUIMediaMetadata.ts,f
+apps/ui/src/utils,d
+apps/ui/src/utils/parseYtdlpPlaylistStdout.test.ts,f
+apps/ui/src/utils/parseYtdlpPlaylistStdout.ts,f
+apps/ui/src/workers,d
+apps/ui/src/workers/DownloadVideoWorker.ts,f
+apps/ui/src/workers/downloadVideo.worker.ts,f
+apps/ui/tsconfig.app.json,f
+apps/ui/tsconfig.json,f
+apps/ui/tsconfig.node.json,f
+apps/ui/tsconfig.vitest.json,f
+apps/ui/vite.config.ts,f
+apps/ui/vitest.config.ts,f
+bin,d
+bin/ffmpeg,d
+bin/ffmpeg/.gitkeep,f
+bin/yt-dlp,d
+bin/yt-dlp/.gitkeep,f
+build.ts,f
+bun.lock,f
+bunfig.toml,f
+ci,d
+ci/download-3pp-binary.sh,f
+dev.ts,f
+docs,d
+docs/AI-driven-recognition.md,f
+docs/DebugAPI.md,f
+docs/ModuleMockingInBunTest.md,f
+docs/RenameFiles.md,f
+docs/YtdlpAPI.md,f
+docs/api,d
+docs/api/ExecuteCmdAPI.md,f
+docs/api/LoggingAPI.md,f
+docs/design,d
+docs/design/SocketIO.md,f
+docs/design/code-structure.md,f
+docs/design/download-bilibili-videos.md,f
+docs/design/download-video.md,f
+docs/design/mcp.md,f
+docs/design/media-metadata-management.md,f
+docs/design/plan-based-actions.md,f
+docs/design/rename-episodes.md,f
+docs/design/user-config.md,f
+docs/design/videocaptioner.md,f
+docs/episode-example.nfo,f
+docs/features.md,f
+docs/import-media-library.md,f
+docs/trace-id-format.md,f
+docs/trace-id.md,f
+docs/tvdb,d
+docs/tvdb/example,d
+docs/tvdb/example/artwork_types.jsonl,f
+docs/tvdb/example/search_api_movie_resp_example.jsonl,f
+docs/tvdb/example/search_api_series_resp_example.jsonl,f
+docs/tvdb/example/seasons_api_resp_example.jsonl,f
+docs/tvdb/example/series_api_resp_example.jsonl,f
+docs/tvdb/example/series_api_translations_zho_resp_example.jsonl,f
+docs/tvdb/tvdb-api.md,f
+docs/tvdb/tvdb_episodes_{id}_extended.md,f
+docs/tvdb/tvdb_search.md,f
+docs/tvdb/tvdb_seasons_{id}_extended.md,f
+docs/tvdb/tvdb_series_{id}.md,f
+docs/tvdb/tvdb_series_{id}_extended.md,f
+docs/tvshow-epsiode.nfo,f
+docs/tvshow-example.nfo,f
+docs/ytdlp,d
+docs/ytdlp/bilibili-data-extraction-example.json,f
+docs/ytdlp/download-collection-in-bilibili.md,f
+mcp,d
+mcp/.cursor,d
+mcp/.cursor/rules,d
+mcp/.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc,f
+mcp/.gitignore,f
+mcp/README.md,f
+mcp/index.ts,f
+mcp/package.json,f
+mcp/tsconfig.json,f
+openspec,d
+openspec/changes,d
+openspec/changes/archive,d
+openspec/changes/archive/2026-04-11-user-config-tanstack-query,d
+openspec/changes/archive/2026-04-11-user-config-tanstack-query/.openspec.yaml,f
+openspec/changes/archive/2026-04-11-user-config-tanstack-query/design.md,f
+openspec/changes/archive/2026-04-11-user-config-tanstack-query/proposal.md,f
+openspec/changes/archive/2026-04-11-user-config-tanstack-query/specs,d
+openspec/changes/archive/2026-04-11-user-config-tanstack-query/specs/user-config-query,d
+openspec/changes/archive/2026-04-11-user-config-tanstack-query/specs/user-config-query/spec.md,f
+openspec/changes/archive/2026-04-11-user-config-tanstack-query/tasks.md,f
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback,d
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/.openspec.yaml,f
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/design.md,f
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/proposal.md,f
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/specs,d
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/specs/transcribe-ui-feedback,d
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/specs/transcribe-ui-feedback/spec.md,f
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/specs/videocaptioner-integration,d
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/specs/videocaptioner-integration/spec.md,f
+openspec/changes/archive/2026-04-21-transcribe-ui-feedback/tasks.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-discovery,d
+openspec/changes/archive/2026-04-21-videocaptioner-discovery/.openspec.yaml,f
+openspec/changes/archive/2026-04-21-videocaptioner-discovery/design.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-discovery/proposal.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-discovery/specs,d
+openspec/changes/archive/2026-04-21-videocaptioner-discovery/specs/videocaptioner-discovery,d
+openspec/changes/archive/2026-04-21-videocaptioner-discovery/specs/videocaptioner-discovery/spec.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-discovery/tasks.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-integration,d
+openspec/changes/archive/2026-04-21-videocaptioner-integration/.openspec.yaml,f
+openspec/changes/archive/2026-04-21-videocaptioner-integration/design.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-integration/proposal.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-integration/specs,d
+openspec/changes/archive/2026-04-21-videocaptioner-integration/specs/videocaptioner-integration,d
+openspec/changes/archive/2026-04-21-videocaptioner-integration/specs/videocaptioner-integration/spec.md,f
+openspec/changes/archive/2026-04-21-videocaptioner-integration/tasks.md,f
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar,d
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar/.openspec.yaml,f
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar/design.md,f
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar/proposal.md,f
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar/specs,d
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar/specs/videocaptioner-discovery,d
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar/specs/videocaptioner-discovery/spec.md,f
+openspec/changes/archive/2026-04-22-message-indicator-in-statusbar/tasks.md,f
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel,d
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel/.openspec.yaml,f
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel/design.md,f
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel/proposal.md,f
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel/specs,d
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel/specs/transcribe-ui-feedback,d
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel/specs/transcribe-ui-feedback/spec.md,f
+openspec/changes/archive/2026-04-22-multiple-selection-in-music-panel/tasks.md,f
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files,d
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files/.openspec.yaml,f
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files/design.md,f
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files/proposal.md,f
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files/specs,d
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files/specs/transcribe-ui-feedback,d
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files/specs/transcribe-ui-feedback/spec.md,f
+openspec/changes/archive/2026-04-23-transcribe-multiple-media-files/tasks.md,f
+openspec/changes/archive/2026-04-23-ui-state-persistant,d
+openspec/changes/archive/2026-04-23-ui-state-persistant/.openspec.yaml,f
+openspec/changes/archive/2026-04-23-ui-state-persistant/design.md,f
+openspec/changes/archive/2026-04-23-ui-state-persistant/proposal.md,f
+openspec/changes/archive/2026-04-23-ui-state-persistant/specs,d
+openspec/changes/archive/2026-04-23-ui-state-persistant/specs/sidebar-selection-persistence,d
+openspec/changes/archive/2026-04-23-ui-state-persistant/specs/sidebar-selection-persistence/spec.md,f
+openspec/changes/archive/2026-04-23-ui-state-persistant/tasks.md,f
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution,d
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/.openspec.yaml,f
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/design.md,f
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/proposal.md,f
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/specs,d
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/specs/sidebar-selection-local-persistence,d
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/specs/sidebar-selection-local-persistence/spec.md,f
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/specs/sidebar-selection-persistence,d
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/specs/sidebar-selection-persistence/spec.md,f
+openspec/changes/archive/2026-04-24-new-ui-state-persistant-solution/tasks.md,f
+openspec/changes/archive/2026-04-24-tmdb-official-api,d
+openspec/changes/archive/2026-04-24-tmdb-official-api/.openspec.yaml,f
+openspec/changes/archive/2026-04-24-tmdb-official-api/design.md,f
+openspec/changes/archive/2026-04-24-tmdb-official-api/proposal.md,f
+openspec/changes/archive/2026-04-24-tmdb-official-api/specs,d
+openspec/changes/archive/2026-04-24-tmdb-official-api/specs/tmdb-endpoint-routing,d
+openspec/changes/archive/2026-04-24-tmdb-official-api/specs/tmdb-endpoint-routing/spec.md,f
+openspec/changes/archive/2026-04-24-tmdb-official-api/tasks.md,f
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy,d
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy/.openspec.yaml,f
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy/design.md,f
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy/proposal.md,f
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy/specs,d
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy/specs/tmdb-api-proxy,d
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy/specs/tmdb-api-proxy/spec.md,f
+openspec/changes/archive/2026-04-25-tmdb-offical-api-proxy/tasks.md,f
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found,d
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/.openspec.yaml,f
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/design.md,f
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/proposal.md,f
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/specs,d
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/specs/statusbar-message-indicator,d
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/specs/statusbar-message-indicator/spec.md,f
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/specs/transcribe-ui-feedback,d
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/specs/transcribe-ui-feedback/spec.md,f
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/specs/videocaptioner-discovery,d
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/specs/videocaptioner-discovery/spec.md,f
+openspec/changes/archive/2026-04-27-disable-transcribe-function-when-videocaptioner-not-found/tasks.md,f
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found,d
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found/.openspec.yaml,f
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found/design.md,f
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found/proposal.md,f
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found/specs,d
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found/specs/statusbar-message-indicator,d
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found/specs/statusbar-message-indicator/spec.md,f
+openspec/changes/archive/2026-04-28-help-link-for-videocaptioner-not-found/tasks.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy,d
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/.openspec.yaml,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/design.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/proposal.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs,d
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/external-api-reverse-proxy,d
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/external-api-reverse-proxy/spec.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tmdb-api-proxy,d
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tmdb-api-proxy/spec.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tmdb-endpoint-routing,d
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tmdb-endpoint-routing/spec.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tmdb-ui-reverse-proxy-access,d
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tmdb-ui-reverse-proxy-access/spec.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tvdb-ui-reverse-proxy-access,d
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/specs/tvdb-ui-reverse-proxy-access/spec.md,f
+openspec/changes/archive/2026-04-30-access-tmdb-and-tvdb-via-reverse-proxy/tasks.md,f
+openspec/changes/archive/2026-04-30-reverse-proxy,d
+openspec/changes/archive/2026-04-30-reverse-proxy/.openspec.yaml,f
+openspec/changes/archive/2026-04-30-reverse-proxy/design.md,f
+openspec/changes/archive/2026-04-30-reverse-proxy/proposal.md,f
+openspec/changes/archive/2026-04-30-reverse-proxy/specs,d
+openspec/changes/archive/2026-04-30-reverse-proxy/specs/external-api-reverse-proxy,d
+openspec/changes/archive/2026-04-30-reverse-proxy/specs/external-api-reverse-proxy/spec.md,f
+openspec/changes/archive/2026-04-30-reverse-proxy/specs/tmdb-api-proxy,d
+openspec/changes/archive/2026-04-30-reverse-proxy/specs/tmdb-api-proxy/spec.md,f
+openspec/changes/archive/2026-04-30-reverse-proxy/specs/tmdb-endpoint-routing,d
+openspec/changes/archive/2026-04-30-reverse-proxy/specs/tmdb-endpoint-routing/spec.md,f
+openspec/changes/archive/2026-04-30-reverse-proxy/tasks.md,f
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel,d
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/.openspec.yaml,f
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/design.md,f
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/proposal.md,f
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/specs,d
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/specs/transcribe-ui-feedback,d
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/specs/transcribe-ui-feedback/spec.md,f
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/specs/tv-movie-panel-transcribe,d
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/specs/tv-movie-panel-transcribe/spec.md,f
+openspec/changes/archive/2026-05-02-transcribe-in-tvshow-panel-and-movie-panel/tasks.md,f
+openspec/changes/archive/2026-05-03-check-ai-connection,d
+openspec/changes/archive/2026-05-03-check-ai-connection/.openspec.yaml,f
+openspec/changes/archive/2026-05-03-check-ai-connection/design.md,f
+openspec/changes/archive/2026-05-03-check-ai-connection/proposal.md,f
+openspec/changes/archive/2026-05-03-check-ai-connection/specs,d
+openspec/changes/archive/2026-05-03-check-ai-connection/specs/ai-settings-check-button,d
+openspec/changes/archive/2026-05-03-check-ai-connection/specs/ai-settings-check-button/spec.md,f
+openspec/changes/archive/2026-05-03-check-ai-connection/tasks.md,f
+openspec/changes/archive/2026-05-03-check-connection-api,d
+openspec/changes/archive/2026-05-03-check-connection-api/.openspec.yaml,f
+openspec/changes/archive/2026-05-03-check-connection-api/design.md,f
+openspec/changes/archive/2026-05-03-check-connection-api/proposal.md,f
+openspec/changes/archive/2026-05-03-check-connection-api/specs,d
+openspec/changes/archive/2026-05-03-check-connection-api/specs/ai-check-connection,d
+openspec/changes/archive/2026-05-03-check-connection-api/specs/ai-check-connection/spec.md,f
+openspec/changes/archive/2026-05-03-check-connection-api/tasks.md,f
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request,d
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request/.openspec.yaml,f
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request/design.md,f
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request/proposal.md,f
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request/specs,d
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request/specs/parallel-tvdb-translation,d
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request/specs/parallel-tvdb-translation/spec.md,f
+openspec/changes/archive/2026-05-03-parallel-tvdb-translation-request/tasks.md,f
+openspec/specs,d
+openspec/specs/ai-check-connection,d
+openspec/specs/ai-check-connection/spec.md,f
+openspec/specs/ai-settings-check-button,d
+openspec/specs/ai-settings-check-button/spec.md,f
+openspec/specs/external-api-reverse-proxy,d
+openspec/specs/external-api-reverse-proxy/spec.md,f
+openspec/specs/music-panel-multi-select-mode,d
+openspec/specs/music-panel-multi-select-mode/spec.md,f
+openspec/specs/parallel-tvdb-translation,d
+openspec/specs/parallel-tvdb-translation/spec.md,f
+openspec/specs/sidebar-selection-local-persistence,d
+openspec/specs/sidebar-selection-local-persistence/spec.md,f
+openspec/specs/sidebar-selection-persistence,d
+openspec/specs/sidebar-selection-persistence/spec.md,f
+openspec/specs/statusbar-message-indicator,d
+openspec/specs/statusbar-message-indicator/spec.md,f
+openspec/specs/tmdb-endpoint-routing,d
+openspec/specs/tmdb-endpoint-routing/spec.md,f
+openspec/specs/tmdb-ui-reverse-proxy-access,d
+openspec/specs/tmdb-ui-reverse-proxy-access/spec.md,f
+openspec/specs/transcribe-ui-feedback,d
+openspec/specs/transcribe-ui-feedback/spec.md,f
+openspec/specs/tv-movie-panel-transcribe,d
+openspec/specs/tv-movie-panel-transcribe/spec.md,f
+openspec/specs/tvdb-ui-reverse-proxy-access,d
+openspec/specs/tvdb-ui-reverse-proxy-access/spec.md,f
+openspec/specs/user-config-query,d
+openspec/specs/user-config-query/spec.md,f
+openspec/specs/videocaptioner-discovery,d
+openspec/specs/videocaptioner-discovery/spec.md,f
+openspec/specs/videocaptioner-integration,d
+openspec/specs/videocaptioner-integration/spec.md,f
+package.json,f
+packages,d
+packages/core,d
+packages/core/.cursor,d
+packages/core/.cursor/rules,d
+packages/core/.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc,f
+packages/core/.gitignore,f
+packages/core/CHANGELOG.md,f
+packages/core/README.md,f
+packages/core/configMigration.ts,f
+packages/core/download-video-validators.test.ts,f
+packages/core/download-video-validators.ts,f
+packages/core/errors.ts,f
+packages/core/event-types.ts,f
+packages/core/mediaMetadata.test.ts,f
+packages/core/mediaMetadata.ts,f
+packages/core/package.json,f
+packages/core/path.test.ts,f
+packages/core/path.ts,f
+packages/core/tsconfig.json,f
+packages/core/types.ts,f
+packages/core/types,d
+packages/core/types/GetEpisodesToolTypes.ts,f
+packages/core/types/RecognizeMediaFilePlan.ts,f
+packages/core/types/RenameFilesPlan.ts,f
+packages/core/types/YtdlpTypes.ts,f
+packages/core/types/plan.ts,f
+packages/core/uri.test.ts,f
+packages/core/uri.ts,f
+packages/core/url.test.ts,f
+packages/core/url.ts,f
+packages/core/userConfig.test.ts,f
+packages/core/userConfig.ts,f
+packages/core/utils.ts,f
+packages/core/vitest.config.ts,f
+packages/test,d
+packages/test/CHANGELOG.md,f
+packages/test/package.json,f
+packages/test/src,d
+packages/test/src/index.ts,f
+packages/test/tsconfig.json,f
+packages/tvdb4,d
+packages/tvdb4/CHANGELOG.md,f
+packages/tvdb4/package.json,f
+packages/tvdb4/src,d
+packages/tvdb4/src/client.test.ts,f
+packages/tvdb4/src/client.ts,f
+packages/tvdb4/src/index.ts,f
+packages/tvdb4/src/logger.ts,f
+packages/tvdb4/src/types.ts,f
+packages/tvdb4/test,d
+packages/tvdb4/test/.gitkeep,f
+packages/tvdb4/test/e2e,d
+packages/tvdb4/test/e2e/.gitkeep,f
+packages/tvdb4/test/e2e/anime-search.test.ts,f
+packages/tvdb4/test/e2e/movie-details.test.ts,f
+packages/tvdb4/test/e2e/movie-search.test.ts,f
+packages/tvdb4/test/e2e/series-episodes.test.ts,f
+packages/tvdb4/test/setup.ts,f
+packages/tvdb4/tsconfig.json,f
+packages/tvdb4/vitest.config.ts,f
+packages/tvdb4/vitest.e2e.config.ts,f
+packages/utils,d
+packages/utils/CHANGELOG.md,f
+packages/utils/package.json,f
+packages/utils/src,d
+packages/utils/src/index.ts,f
+packages/utils/tsconfig.json,f
+pnpm-lock.yaml,f
+pnpm-workspace.yaml,f
+requirement.md,f
+screenshot.png,f
+test,d
+test/ai,d
+test/ai/README.md,f
+test/ai/TC001_HomePage.md,f
+test/ai/TC002_SearchTvShow.md,f
+test/api,d
+test/api/tmdb_series_details_example.json,f
+test/api/tmdb_tv_details_example_season0.json,f
+test/api/tmdb_tv_details_example_season1.json,f
+test/bin,d
+test/bin/setup.ts,f
+test/configs,d
+test/configs/古见同学有交流障碍症.metadata.json,f
+test/mcp-test-client,d
+test/mcp-test-client/.cursor,d
+test/mcp-test-client/.cursor/rules,d
+test/mcp-test-client/.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc,f
+test/mcp-test-client/.gitignore,f
+test/mcp-test-client/README.md,f
+test/mcp-test-client/bun.lock,f
+test/mcp-test-client/index.ts,f
+test/mcp-test-client/package.json,f
+test/mcp-test-client/tsconfig.json,f
+test/media,d
+test/media/[测试用字幕组] キルミーベイベー,d
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第01話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第01話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第01話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第01話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第01話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第02話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第02話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第02話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第02話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第02話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第03話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第03話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第03話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第03話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第03話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第04話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第04話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第04話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第04話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第04話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第05話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第05話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第05話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第05話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第05話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第06話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第06話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第06話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第06話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第06話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第07話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第07話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第07話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第07話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第07話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第08話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第08話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第08話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第08話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第08話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第09話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第09話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第09話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第09話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第09話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第10話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第10話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第10話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第10話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第10話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第11話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第11話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第11話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第11話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第11話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第12話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第12話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第12話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第12話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第12話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第13話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).ass,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第13話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).jpg,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第13話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mka,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第13話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/[Snow-Raws] キルミーベイベー 第13話 (BD 1920x1080 HEVC-YUV420P10 FLACx2).nfo,f
+test/media/[测试用字幕组] キルミーベイベー/fanart.jpg,f
+test/media/[测试用字幕组] キルミーベイベー/poster.jpg,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典,d
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー ED (BD 1920x1080 HEVC-YUV420P10 FLAC).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー MENU01 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー MENU02 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー MENU03 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー MENU04 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー MENU05 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー MENU06 (BD 1920x1080 HEVC-YUV420P10 FLACx2).mkv,f
+test/media/[测试用字幕组] キルミーベイベー/映像特典/[Snow-Raws] キルミーベイベー OP (BD 1920x1080 HEVC-YUV420P10 FLAC).mkv,f
+test/media/music,d
+test/media/music/恭喜发财.mp3,f
+test/media/古见同学有交流障碍症,d
+test/media/古见同学有交流障碍症/Season 01,d
+test/media/古见同学有交流障碍症/Season 01/Season01.jpg,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E01.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E02.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E03.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E04.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E05.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E06.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E07.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E08.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E09.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E10.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E11.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E12.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E13.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E14.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E15.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E16.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E17.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E18.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E19.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E20.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E21.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E22.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E23.mkv,f
+test/media/古见同学有交流障碍症/Season 01/古见同学有交流障碍症 - S01E24.mkv,f
+test/media/古见同学有交流障碍症/fanart.jpg,f
+test/media/古见同学有交流障碍症/poster.jpg,f
+test/media/古见同学有交流障碍症/tvshow.nfo,f
+test/media/四月一日灵异事件簿,d
+test/media/四月一日灵异事件簿/Season 01,d
+test/media/四月一日灵异事件簿/Season 01/Season01.jpg,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E01.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E02.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E03.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E04.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E05.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E06.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E07.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E08.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E09.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E10.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E11.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E12.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E13.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E14.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E15.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E16.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E17.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E18.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E19.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E20.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E21.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E22.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E23.mkv,f
+test/media/四月一日灵异事件簿/Season 01/四月一日灵异事件簿 - S01E24.mkv,f
+test/media/四月一日灵异事件簿/fanart.jpg,f
+test/media/四月一日灵异事件簿/poster.jpg,f
+test/media/四月一日灵异事件簿/tvshow.nfo,f
+test/media/天使降临到我身边！,d
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita! Precious Friends][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita! Precious Friends][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita! Precious Friends][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][01][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][01][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][01][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][02][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][02][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][02][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][03][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][03][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][03][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][04][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][04][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][04][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][05][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][05][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][05][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][06][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][06][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][06][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][07][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][07][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][07][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][08][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][08][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][08][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][09][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][09][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][09][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][10][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][10][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][10][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][11][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][11][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][11][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][12][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][12][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][12][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][OVA][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][OVA][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/天使降临到我身边！/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][OVA][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/夺命小丑2_高清,d
+test/media/夺命小丑2_高清/the-jester-2.mp4,f
+test/media/夺命小丑2_高清/夺命小丑2 (2025).nfo,f
+test/media/我推的孩子,d
+test/media/我推的孩子/S01E01.mp4,f
+test/media/西游记1986版,d
+test/media/西游记1986版/第一集.mp4,f
+test/media/这是一个不存在的番剧名称,d
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita! Precious Friends][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita! Precious Friends][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita! Precious Friends][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][01][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][01][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][01][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][02][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][02][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][02][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][03][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][03][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][03][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][04][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][04][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][04][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][05][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][05][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][05][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][06][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][06][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][06][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][07][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][07][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][07][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][08][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][08][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][08][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][09][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][09][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][09][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][10][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][10][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][10][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][11][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][11][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][11][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][12][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][12][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][12][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][OVA][1080P][BDRip][HEVC-10bit][FLAC].mkv,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][OVA][1080P][BDRip][HEVC-10bit][FLAC].sc.ass,f
+test/media/这是一个不存在的番剧名称/[DBD-Raws][Watashi ni Tenshi ga Maiorita!][OVA][1080P][BDRip][HEVC-10bit][FLAC].tc.ass,f
+test/templates,d
+test/templates/mediaMetadatas,d
+test/templates/mediaMetadatas/天使降临到我身边.metadata.json,f
+test/templates/mediaMetadatas/我推的孩子.metadata.json,f
+test/utils,d
+test/utils/copy-folder-structure.ts,f

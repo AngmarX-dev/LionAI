@@ -1,0 +1,100 @@
+.gitignore,f
+.swift-version,f
+.travis.yml,f
+CHANGELOG.md,f
+CommandLineTool,d
+CommandLineTool/main.swift,f
+CommandLineTool/swiftformat,f
+EditorExtension,d
+EditorExtension/Application,d
+EditorExtension/Application/AppDelegate.swift,f
+EditorExtension/Application/Assets.xcassets,d
+EditorExtension/Application/Assets.xcassets/AppIcon.appiconset,d
+EditorExtension/Application/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+EditorExtension/Application/Base.lproj,d
+EditorExtension/Application/Base.lproj/Main.storyboard,f
+EditorExtension/Application/Info.plist,f
+EditorExtension/Application/SwiftFormatter.entitlements,f
+EditorExtension/Application/ViewController.swift,f
+EditorExtension/Extension,d
+EditorExtension/Extension/CommandErrors.swift,f
+EditorExtension/Extension/FormatEntireFileCommand.swift,f
+EditorExtension/Extension/FormatSelectedSourceCommand.swift,f
+EditorExtension/Extension/Info.plist,f
+EditorExtension/Extension/SourceEditorExtension.swift,f
+EditorExtension/Extension/SwiftFormatter.entitlements,f
+EditorExtension/Extension/XCSourceTextBuffer+SwiftFormat.swift,f
+EditorExtension/SwiftFormat for Xcode.app,d
+EditorExtension/SwiftFormat for Xcode.app/Contents,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftAppKit.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftCore.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftCoreData.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftCoreGraphics.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftCoreImage.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftDarwin.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftDispatch.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftFoundation.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftIOKit.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftObjectiveC.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftQuartzCore.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Frameworks/libswiftXPC.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Info.plist,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/MacOS,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/MacOS/SwiftFormat for Xcode,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/PkgInfo,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns/SwiftFormat.appex,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns/SwiftFormat.appex/Contents,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns/SwiftFormat.appex/Contents/Info.plist,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns/SwiftFormat.appex/Contents/MacOS,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns/SwiftFormat.appex/Contents/MacOS/SwiftFormat,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns/SwiftFormat.appex/Contents/_CodeSignature,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/PlugIns/SwiftFormat.appex/Contents/_CodeSignature/CodeResources,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/Base.lproj,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/Base.lproj/Main.storyboardc,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/Base.lproj/Main.storyboardc/Info.plist,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/Base.lproj/Main.storyboardc/MainMenu.nib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/Base.lproj/Main.storyboardc/NSWindowController-B8D-0N-5wS.nib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/Base.lproj/Main.storyboardc/ViewController.nib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/Base.lproj/Main.storyboardc/XfG-lQ-9wD-view-m2S-Jp-Qdl.nib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/Resources/libswiftRemoteMirror.dylib,f
+EditorExtension/SwiftFormat for Xcode.app/Contents/_CodeSignature,d
+EditorExtension/SwiftFormat for Xcode.app/Contents/_CodeSignature/CodeResources,f
+LICENCE.md,f
+README.md,f
+SwiftFormat.podspec.json,f
+SwiftFormat.xcodeproj,d
+SwiftFormat.xcodeproj/project.pbxproj,f
+SwiftFormat.xcodeproj/project.xcworkspace,d
+SwiftFormat.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+SwiftFormat.xcodeproj/project.xcworkspace/xcshareddata,d
+SwiftFormat.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings,f
+SwiftFormat.xcodeproj/xcshareddata,d
+SwiftFormat.xcodeproj/xcshareddata/xcbaselines,d
+SwiftFormat.xcodeproj/xcshareddata/xcbaselines/015AF2B61DC6A538008F0A8C.xcbaseline,d
+SwiftFormat.xcodeproj/xcshareddata/xcbaselines/015AF2B61DC6A538008F0A8C.xcbaseline/1F44D368-293A-49E8-B611-DF6CA453D87D.plist,f
+SwiftFormat.xcodeproj/xcshareddata/xcbaselines/015AF2B61DC6A538008F0A8C.xcbaseline/Info.plist,f
+SwiftFormat.xcodeproj/xcshareddata/xcschemes,d
+SwiftFormat.xcodeproj/xcshareddata/xcschemes/Performance Tests.xcscheme,f
+SwiftFormat.xcodeproj/xcshareddata/xcschemes/SwiftFormat (Command Line Tool).xcscheme,f
+SwiftFormat.xcodeproj/xcshareddata/xcschemes/SwiftFormat (Editor Extension).xcscheme,f
+SwiftFormat.xcodeproj/xcshareddata/xcschemes/SwiftFormat (Framework).xcscheme,f
+SwiftFormat.xcodeproj/xcshareddata/xcschemes/SwiftFormat for Xcode.xcscheme,f
+SwiftFormat,d
+SwiftFormat/Formatter.swift,f
+SwiftFormat/Info.plist,f
+SwiftFormat/Options.swift,f
+SwiftFormat/Rules.swift,f
+SwiftFormat/SwiftFormat.h,f
+SwiftFormat/SwiftFormat.swift,f
+SwiftFormat/Tokenizer.swift,f
+SwiftFormatTests,d
+SwiftFormatTests/FormatterTests.swift,f
+SwiftFormatTests/Info.plist,f
+SwiftFormatTests/OptionsTests.swift,f
+SwiftFormatTests/PerformanceTests.swift,f
+SwiftFormatTests/RulesTests.swift,f
+SwiftFormatTests/SwiftFormatTests.swift,f
+SwiftFormatTests/TokenizerTests.swift,f

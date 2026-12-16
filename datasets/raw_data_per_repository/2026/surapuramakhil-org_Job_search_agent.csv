@@ -1,0 +1,196 @@
+.actrc,f
+.env.template,f
+.gitattributes,f
+.github,d
+.github/CODE_OF_CONDUCT.md,f
+.github/CONTRIBUTING.md,f
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug-issue.yml,f
+.github/ISSUE_TEMPLATE/config.yml,f
+.github/ISSUE_TEMPLATE/documentation-issue.yml,f
+.github/ISSUE_TEMPLATE/enhancement-issue.yml,f
+.github/workflows,d
+.github/workflows/auto_assign.yaml,f
+.github/workflows/cla.yml,f
+.github/workflows/py_test.yml,f
+.github/workflows/stale.yml,f
+.github/workflows/test_env_setup_and_run_workflow.yml,f
+.gitignore,f
+.pylintrc,f
+.vscode,d
+.vscode/launch.json,f
+.vscode/settings.json,f
+LICENSE,f
+README.md,f
+api_playground,d
+api_playground/google_custom_search.http,f
+api_playground/readme.md,f
+assets,d
+assets/AIHawk.png,f
+assets/resume_schema.yaml,f
+data_folder,d
+data_folder/plain_text_resume.yaml,f
+data_folder/secrets.yaml,f
+data_folder/work_preferences.yaml,f
+docker-compose-tensorzero.yml,f
+docs,d
+docs/CONTRIBUTING.md,f
+docs/Job Search Assistant demo.mp4,f
+docs/LICENSE,f
+docs/configuration.md,f
+docs/data_folder_example,d
+docs/data_folder_example/plain_text_resume.yaml,f
+docs/data_folder_example/secrets.yaml,f
+docs/data_folder_example/work_preferences.yaml,f
+docs/development_diagrams.md,f
+docs/getting_web_search_engine_creds.md,f
+docs/guide_to_autostart_aihawk.pdf,f
+docs/guide_to_setup_ollama_and_gemini.pdf,f
+docs/guide_yaml_sections.pdf,f
+docs/planning.md,f
+docs/project_management.md,f
+docs/tensorzero_setup.md,f
+docs/tools.md,f
+docs/troubleshooting.md,f
+docs/workflow_diagrams.md,f
+funny_sounds,d
+funny_sounds/readme.md,f
+funny_sounds/security_check.wav,f
+poetry.lock,f
+pyproject.toml,f
+pytest.ini,f
+src,d
+src/__init__.py,f
+src/authenticator.py,f
+src/bot_facade.py,f
+src/config.py,f
+src/constants.py,f
+src/custom_exception.py,f
+src/job.py,f
+src/jobContext.py,f
+src/job_application.py,f
+src/job_application_profile.py,f
+src/job_application_saver.py,f
+src/job_applier.py,f
+src/job_manager.py,f
+src/job_portals,d
+src/job_portals/__init__.py,f
+src/job_portals/application_form_elements.py,f
+src/job_portals/base_job_portal.py,f
+src/job_portals/lever,d
+src/job_portals/lever/__init__.py,f
+src/job_portals/lever/application_page.py,f
+src/job_portals/lever/authenticator.py,f
+src/job_portals/lever/job_page.py,f
+src/job_portals/lever/jobs_page.py,f
+src/job_portals/lever/lever.py,f
+src/llm,d
+src/llm/ai_answerer.py,f
+src/llm/llm_manager.py,f
+src/llm/prompts.py,f
+src/logger.py,f
+src/main.py,f
+src/regex_utils.py,f
+src/services,d
+src/services/__init__.py,f
+src/services/web_search_engine.py,f
+src/utils,d
+src/utils/__init__.py,f
+src/utils/browser_utils.py,f
+src/utils/chrome_utils.py,f
+src/utils/string_utils.py,f
+src/utils/time_utils.py,f
+tensorzero_config,d
+tensorzero_config/tensorzero.toml,f
+tests,d
+tests/integration,d
+tests/integration/__init__.py,f
+tests/integration/test_application_saver_integration.py,f
+tests/integration/test_integration_tests.py,f
+tests/integration/test_lever_job_portal.py,f
+tests/integration/test_web_search_engine_integration.py,f
+tests/resources,d
+tests/resources/lever_application_pages,d
+tests/resources/lever_application_pages/job1,d
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page.html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files,d
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/api.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/application.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/awliUtil.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/awliV3.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/bug-snag.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/cbb7f07c-dfbf-4253-a20c-d516f64d7941-1505174008497.png,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/debounce.min.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/hcaptcha(1).html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/hcaptcha(2).html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/hcaptcha(3).html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/hcaptcha-enclave(1).html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/hcaptcha-enclave.html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/hcaptcha.html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/in.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/jquery-3.6.1.min.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/lever-logo-full.svg,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/parseResume.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/retrieveLocations.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_application_page_files/secure-api.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page.html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page_files,d
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page_files/awliWidget,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page_files/bug-snag.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page_files/cbb7f07c-dfbf-4253-a20c-d516f64d7941-1505174008497.png,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page_files/js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page_files/lever-logo-full.svg,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_confirmation_page_files/saved_resource,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_job_page.html,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_job_page_files,d
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_job_page_files/bug-snag.js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_job_page_files/cbb7f07c-dfbf-4253-a20c-d516f64d7941-1505174008497.png,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_job_page_files/js,f
+tests/resources/lever_application_pages/job1/Foodstuffs North Island - Commercial Analyst - Wholesale_job_page_files/lever-logo-full.svg,f
+tests/resources/lever_application_pages/job2,d
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page.html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files",d
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/3e6f9e40-90d3-496a-820d-7ae3201a4d71-1704481877156.png",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/api.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/application.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/bug-snag.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/debounce.min.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/hcaptcha(1).html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/hcaptcha(2).html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/hcaptcha(3).html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/hcaptcha-enclave(1).html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/hcaptcha-enclave.html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/hcaptcha.html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/jquery-3.6.1.min.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/lever-logo-full.svg",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/parseResume.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/retrieveLocations.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_application_page_files/secure-api.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_confirmation_page.html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_confirmation_page_files",d
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_confirmation_page_files/3e6f9e40-90d3-496a-820d-7ae3201a4d71-1704481877156.png",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_confirmation_page_files/bug-snag.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_confirmation_page_files/js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_confirmation_page_files/lever-logo-full.svg",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_job_page.html",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_job_page_files",d
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_job_page_files/3e6f9e40-90d3-496a-820d-7ae3201a4d71-1704481877156.png",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_job_page_files/bug-snag.js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_job_page_files/js",f
+"tests/resources/lever_application_pages/job2/Agiloft - Senior Software Engineer, Full Stack_job_page_files/lever-logo-full.svg",f
+tests/unit,d
+tests/unit/__init__.py,f
+tests/unit/lever,d
+tests/unit/lever/test_application_page.py,f
+tests/unit/search_engine,d
+tests/unit/search_engine/test_search_engine_query_builder.py,f
+tests/unit/search_engine/test_web_search_engine.py,f
+tests/unit/search_engine/test_web_search_engine_factory.py,f
+tests/unit/test_aihawk_bot_facade.py,f
+tests/unit/test_aihawk_easy_applier.py,f
+tests/unit/test_aihawk_job_manager.py,f
+tests/unit/test_job_application_profile.py,f
+tests/unit/test_regex_utils.py,f

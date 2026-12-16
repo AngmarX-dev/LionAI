@@ -1,0 +1,48 @@
+.DS_Store,f
+.gitattributes,f
+.gitignore,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+LICENSE,f
+ML Pipelines scripts,d
+ML Pipelines scripts/codebuild-buildspec.yml,f
+ML Pipelines scripts/evaluate.py,f
+ML Pipelines scripts/pipeline.py,f
+ML Pipelines scripts/preprocess.py,f
+ML Pipelines scripts/test.py,f
+README.md,f
+SageMaker-ModelMonitoring.ipynb,f
+TaxiFare_Predict_Liner_Learner.ipynb,f
+bias_and_explainability.ipynb,f
+bring-custom-container.ipynb,f
+bring-custom-script.ipynb,f
+feature_store_xgboost_direct_marketing_sagemaker.ipynb,f
+iam-policy-sm-cb.txt,f
+iam-policy-sm-trust.txt,f
+images,d
+images/SageMaker_logo.png,f
+images/amazon-sagemaker-ml-services.png,f
+images/sm-experiment-one-training-metrics.png,f
+mnist-2.py,f
+mnist.py,f
+model,d
+model/xgb-churn-prediction-model.tar.gz,f
+nyc-taxi.csv,f
+postprocessor.py,f
+preprocessor.py,f
+processing_xgboost.ipynb,f
+sagemaker_autopilot_direct_marketing.ipynb,f
+scikit_bring_your_own.zip,f
+sklearn-end2end.ipynb,f
+test_data,d
+test_data/test-dataset-input-cols.csv,f
+test_data/test-dataset.csv,f
+test_data/test_sample.csv,f
+test_data/training-dataset-with-header.csv,f
+test_data/training-dataset-without-header.csv,f
+test_data/upload-test-file.txt,f
+test_data/validation.csv,f
+util-cell-enumerate.py,f
+xgboost_debugger_demo.ipynb,f
+xgboost_direct_marketing_sagemaker.ipynb,f
+xgboost_experiments.ipynb,f

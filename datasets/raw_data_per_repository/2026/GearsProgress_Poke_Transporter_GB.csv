@@ -1,0 +1,349 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.gitignore,f
+.gitmodules,f
+Dockerfile,f
+LICENSE,f
+Makefile,f
+PCCS,commit
+Poke_Transporter_GB_mb.sym,f
+README.md,f
+audio,d
+audio/unused audio,d
+audio/unused audio/Looker.mid,f
+audio/unused audio/LookerShort.mid,f
+buildDockerImg.sh,f
+building_on_windows.txt,f
+compress_lz10.sh,f
+docker-compose.yml,f
+docs,d
+docs/EZ_Flash_Omega_DE.md,f
+docs/images,d
+docs/images/multiboot_popup_1.png,f
+docs/images/multiboot_popup_2.png,f
+docs/images/multiboot_popup_3.png,f
+graphics,d
+graphics/GBCS_Shell.grit,f
+graphics/GBCS_Shell.png,f
+graphics/GBC_Shell.grit,f
+graphics/GBC_Shell.png,f
+graphics/GBS_Shell.grit,f
+graphics/GBS_Shell.png,f
+graphics/GB_Shell.grit,f
+graphics/GB_Shell.png,f
+graphics/Grit Documentation,d
+graphics/Grit Documentation/Grit GBA Image Transmogrifier.htm,f
+graphics/Grit Documentation/Grit GBA Image Transmogrifier_files,d
+graphics/Grit Documentation/Grit GBA Image Transmogrifier_files/tonc.css,f
+graphics/Grit Documentation/Grit GBA Image Transmogrifier_files/tonc.js,f
+graphics/Label_Blue.grit,f
+graphics/Label_Blue.png,f
+graphics/Label_Crystal.grit,f
+graphics/Label_Crystal.png,f
+graphics/Label_Gold.grit,f
+graphics/Label_Gold.png,f
+graphics/Label_Green.grit,f
+graphics/Label_Green.png,f
+graphics/Label_Red.grit,f
+graphics/Label_Red.png,f
+graphics/Label_Silver.grit,f
+graphics/Label_Silver.png,f
+graphics/Label_Yellow.grit,f
+graphics/Label_Yellow.png,f
+graphics/arrows.grit,f
+graphics/arrows.png,f
+graphics/background.grit,f
+graphics/background.png,f
+graphics/boxBG.grit,f
+graphics/boxBG.png,f
+graphics/box_select.grit,f
+graphics/box_select.png,f
+graphics/button_cancel_left.grit,f
+graphics/button_cancel_left.png,f
+graphics/button_confirm_left.grit,f
+graphics/button_confirm_left.png,f
+graphics/button_edge.grit,f
+graphics/button_edge.png,f
+graphics/button_no.grit,f
+graphics/button_no.png,f
+graphics/button_yes.grit,f
+graphics/button_yes.png,f
+graphics/dexBG.grit,f
+graphics/dexBG.png,f
+graphics/emerald_cart.grit,f
+graphics/emerald_cart.png,f
+graphics/fennelBG.grit,f
+graphics/fennelBG.png,f
+graphics/flag_eng.grit,f
+graphics/flag_eng.png,f
+graphics/flag_fre.grit,f
+graphics/flag_fre.png,f
+graphics/flag_ger.grit,f
+graphics/flag_ger.png,f
+graphics/flag_ita.grit,f
+graphics/flag_ita.png,f
+graphics/flag_jpn.grit,f
+graphics/flag_jpn.png,f
+graphics/flag_kor.grit,f
+graphics/flag_kor.png,f
+graphics/flag_spa.grit,f
+graphics/flag_spa.png,f
+graphics/fr_cart.grit,f
+graphics/fr_cart.png,f
+graphics/lg_cart.grit,f
+graphics/lg_cart.png,f
+graphics/link_blobs.grit,f
+graphics/link_blobs.png,f
+graphics/link_frame1.grit,f
+graphics/link_frame1.png,f
+graphics/link_frame2.grit,f
+graphics/link_frame2.png,f
+graphics/link_frame3.grit,f
+graphics/link_frame3.png,f
+graphics/lookerFRLG.grit,f
+graphics/lookerFRLG.png,f
+graphics/lookerRSE.grit,f
+graphics/lookerRSE.png,f
+graphics/menu_bars.grit,f
+graphics/menu_bars.png,f
+graphics/openingBG.grit,f
+graphics/openingBG.png,f
+graphics/ptgb_logo_l.grit,f
+graphics/ptgb_logo_l.png,f
+graphics/ptgb_logo_r.grit,f
+graphics/ptgb_logo_r.png,f
+graphics/ruby_cart.grit,f
+graphics/ruby_cart.png,f
+graphics/sapphire_cart.grit,f
+graphics/sapphire_cart.png,f
+graphics/textBoxBG.grit,f
+graphics/textBoxBG.png,f
+graphics/types.grit,f
+graphics/types.png,f
+graphics/unique_duel_frame_menu_sprites.grit,f
+graphics/unique_duel_frame_menu_sprites.png,f
+graphics/unused graphics,d
+graphics/unused graphics/0a_GB.png,f
+graphics/unused graphics/0b_GBC.png,f
+graphics/unused graphics/1_Red.png,f
+graphics/unused graphics/2_Blue.png,f
+graphics/unused graphics/3_Yellow.png,f
+graphics/unused graphics/4_Gold.png,f
+graphics/unused graphics/52692.png,f
+graphics/unused graphics/5_Silver.png,f
+graphics/unused graphics/6_Crystal.png,f
+graphics/unused graphics/7_JpnGold.png,f
+graphics/unused graphics/8_JpnSilver.png,f
+graphics/unused graphics/The_Gears_of_Progress_Official_PFP_Original.png,f
+graphics/unused graphics/background.png,f
+graphics/unused graphics/backgroundNew.png,f
+graphics/unused graphics/background_dark_pals.png,f
+graphics/unused graphics/background_light_pals.png,f
+graphics/unused graphics/boxBG.png,f
+graphics/unused graphics/brin.png,f
+graphics/unused graphics/button_pal.png,f
+graphics/unused graphics/crystal_font.png,f
+graphics/unused graphics/dex_l.png,f
+graphics/unused graphics/dex_m.png,f
+graphics/unused graphics/dex_r.png,f
+graphics/unused graphics/fennel.png,f
+graphics/unused graphics/fennel_bg2.png,f
+graphics/unused graphics/fennel_eyes.png,f
+graphics/unused graphics/fennel_mouth.png,f
+graphics/unused graphics/fennel_text.png,f
+graphics/unused graphics/full dex.png,f
+graphics/unused graphics/gbpallet.png,f
+graphics/unused graphics/gen2_menu_sprites.png,f
+graphics/unused graphics/gen5.png,f
+graphics/unused graphics/gen5trainers.png,f
+graphics/unused graphics/japanese_normal.png,f
+graphics/unused graphics/japanese_small.png,f
+graphics/unused graphics/klang.png,f
+graphics/unused graphics/l_tcg.png,f
+graphics/unused graphics/lang_arrow.png,f
+graphics/unused graphics/latin_normal.png,f
+graphics/unused graphics/latin_short.png,f
+graphics/unused graphics/link_blobs.png,f
+graphics/unused graphics/link_cable.png,f
+graphics/unused graphics/lookers.png,f
+graphics/unused graphics/menu_bars.png,f
+graphics/unused graphics/menu_sprites.png,f
+graphics/unused graphics/metr.png,f
+graphics/unused graphics/oldtextBoxBG.png,f
+graphics/unused graphics/orange_scale_gradient.png,f
+graphics/unused graphics/pkmn_font.png,f
+graphics/unused graphics/prof.png,f
+graphics/unused graphics/prof2.png,f
+graphics/unused graphics/progress.png,f
+graphics/unused graphics/ptgb_logo.png,f
+graphics/unused graphics/ptgb_logo_transparent.png,f
+graphics/unused graphics/shiny_sparkle.png,f
+graphics/unused graphics/tte_font.png,f
+graphics/unused graphics/types.png,f
+include,d
+include/background_engine.h,f
+include/box_menu.h,f
+include/button_handler.h,f
+include/button_menu.h,f
+include/custom_malloc.h,f
+include/debug_mode.h,f
+include/dex_handler.h,f
+include/flash_mem.h,f
+include/gameboy_colour.h,f
+include/gb_link.h,f
+include/gb_rom_values,d
+include/gb_rom_values/base_gb_rom_struct.h,f
+include/global_frame_controller.h,f
+include/interrupt.h,f
+include/japanese_small.h,f
+include/latin_normal.h,f
+include/latin_short.h,f
+include/libraries,d
+include/libraries/Pokemon-Gen3-to-Gen-X,d
+include/libraries/Pokemon-Gen3-to-Gen-X/include,d
+include/libraries/Pokemon-Gen3-to-Gen-X/include/base_include.h,f
+include/libraries/Pokemon-Gen3-to-Gen-X/include/delays.h,f
+include/libraries/Pokemon-Gen3-to-Gen-X/include/save.h,f
+include/libraries/Pokemon-Gen3-to-Gen-X/include/timing_basic.h,f
+include/libraries/Pokemon-Gen3-to-Gen-X/include/useful_qualifiers.h,f
+include/libraries/gba-link-connection,d
+include/libraries/gba-link-connection/LinkCableMultiboot.hpp,f
+include/libraries/gba-link-connection/LinkRawCable.hpp,f
+include/libraries/gba-link-connection/LinkSPI.hpp,f
+include/libraries/libugba,d
+include/libraries/libugba/include,d
+include/libraries/libugba/include/background.h,f
+include/libraries/libugba/include/bios.h,f
+include/libraries/libugba/include/bios_wrappers.h,f
+include/libraries/libugba/include/console.h,f
+include/libraries/libugba/include/debug.h,f
+include/libraries/libugba/include/definitions.h,f
+include/libraries/libugba/include/display.h,f
+include/libraries/libugba/include/dma.h,f
+include/libraries/libugba/include/fp_math.h,f
+include/libraries/libugba/include/hardware.h,f
+include/libraries/libugba/include/input.h,f
+include/libraries/libugba/include/interrupts.h,f
+include/libraries/libugba/include/obj.h,f
+include/libraries/libugba/include/sound.h,f
+include/libraries/libugba/include/sram.h,f
+include/libraries/libugba/include/timer.h,f
+include/libraries/libugba/include/ugba.h,f
+include/libraries/libugba/include/version.h,f
+include/libraries/libugba/include/vram.h,f
+include/libraries/libugba/lib,d
+include/libraries/libugba/lib/libugba.a,f
+include/libraries/nanoprintf,d
+include/libraries/nanoprintf/CONTRIBUTORS.md,f
+include/libraries/nanoprintf/LICENSE,f
+include/libraries/nanoprintf/nanoprintf.h,f
+include/libstd_replacements.h,f
+include/multiboot_upload.h,f
+include/mystery_gift_builder.h,f
+include/mystery_gift_injector.h,f
+include/payload_file_reader.h,f
+include/pkmn_font.h,f
+include/pokedex.h,f
+include/pokemon_party.h,f
+include/pokemon_trade.h,f
+include/random.h,f
+include/rom_data.h,f
+include/save_data_manager.h,f
+include/script_array.h,f
+include/script_obj.h,f
+include/script_var.h,f
+include/select_menu.h,f
+include/sprite_data.h,f
+include/text_data_table.h,f
+include/text_engine.h,f
+loader,d
+loader/Makefile,f
+loader/README.md,f
+loader/source,d
+loader/source/main.c,f
+modifications.md,f
+payload_builder copy.cpp,f
+source,d
+source/background_engine.cpp,f
+source/box_menu.cpp,f
+source/button_handler.cpp,f
+source/button_menu.cpp,f
+source/custom_malloc.cpp,f
+source/delays.cpp,f
+source/dex_handler.cpp,f
+source/flash_mem.cpp,f
+source/gameboy_colour.cpp,f
+source/global_frame_controller.cpp,f
+source/interrupt.cpp,f
+source/interrupts_gba.c,f
+source/irq_handler.s,f
+source/japanese_small.s,f
+source/latin_short.s,f
+source/libstd_replacements.cpp,f
+source/linker_optimizations.cpp,f
+source/main.cpp,f
+source/memory.c,f
+source/multiboot_upload.cpp,f
+source/mystery_gift_builder.cpp,f
+source/mystery_gift_injector.cpp,f
+source/payload_file_reader.cpp,f
+source/pkmn_font.s,f
+source/pokedex.cpp,f
+source/pokemon_party.cpp,f
+source/random.cpp,f
+source/rom_data.cpp,f
+source/save.cpp,f
+source/save_data_manager.cpp,f
+source/script_array.cpp,f
+source/script_obj.cpp,f
+source/script_var.cpp,f
+source/select_menu.cpp,f
+source/sprite_data.cpp,f
+source/text_data_table.cpp,f
+source/text_engine.cpp,f
+text_helper,d
+text_helper/main.py,f
+text_helper/release.xlsx,f
+tools,d
+tools/payload-generator,d
+tools/payload-generator/Makefile,f
+tools/payload-generator/include,d
+tools/payload-generator/include/gb_rom_values,d
+tools/payload-generator/include/gb_rom_values/base_gb_rom_struct.h,f
+tools/payload-generator/include/gb_rom_values/gb_rom_values.h,f
+tools/payload-generator/include/gba_rom_values,d
+tools/payload-generator/include/gba_rom_values/base_gba_rom_struct.h,f
+tools/payload-generator/include/gba_rom_values/gba_rom_values.h,f
+tools/payload-generator/include/payloads,d
+tools/payload-generator/include/payloads/binary_patch_generator.h,f
+tools/payload-generator/include/payloads/payload_builder.h,f
+tools/payload-generator/include/payloads/payload_file_reader.h,f
+tools/payload-generator/include/payloads/payload_file_writer.h,f
+tools/payload-generator/include/payloads/z80_asm.h,f
+tools/payload-generator/src,d
+tools/payload-generator/src/debug_scripts,d
+tools/payload-generator/src/debug_scripts/__pycache__,d
+tools/payload-generator/src/debug_scripts/__pycache__/bgb_link.cpython-313.pyc,f
+tools/payload-generator/src/debug_scripts/bgb_link.py,f
+tools/payload-generator/src/debug_scripts/cable_club_y.py,f
+tools/payload-generator/src/gb_rom_values,d
+tools/payload-generator/src/gb_rom_values/gb_rom_values_eng.cpp,f
+tools/payload-generator/src/gb_rom_values/gb_rom_values_fre.cpp,f
+tools/payload-generator/src/gba_rom_values,d
+tools/payload-generator/src/gba_rom_values/gba_rom_values_eng.cpp,f
+tools/payload-generator/src/gba_rom_values/gba_rom_values_fre.cpp,f
+tools/payload-generator/src/gba_rom_values/gba_rom_values_ger.cpp,f
+tools/payload-generator/src/gba_rom_values/gba_rom_values_ita.cpp,f
+tools/payload-generator/src/gba_rom_values/gba_rom_values_jpn.cpp,f
+tools/payload-generator/src/gba_rom_values/gba_rom_values_spa.cpp,f
+tools/payload-generator/src/main.cpp,f
+tools/payload-generator/src/payloads,d
+tools/payload-generator/src/payloads/binary_patch_generator.cpp,f
+tools/payload-generator/src/payloads/payload_builder.cpp,f
+tools/payload-generator/src/payloads/payload_file_reader.cpp,f
+tools/payload-generator/src/payloads/payload_file_writer.cpp,f
+tools/payload-generator/src/payloads/z80_asm.cpp,f
+updateSYM.bat,f
+vbalink.ini,f

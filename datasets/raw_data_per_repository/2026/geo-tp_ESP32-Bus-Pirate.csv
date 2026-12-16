@@ -1,0 +1,811 @@
+.gitignore,f
+CONTRIBUTING.md,f
+LICENSE,f
+README.md,f
+images,d
+images/2wiresmartcard.gif,f
+images/assets,d
+images/assets/capture_mobile1.png,f
+images/assets/capture_serial_cli.png,f
+images/assets/capture_web_cli.png,f
+images/assets/capute_mobile2.png,f
+images/assets/caputre_mobile3.png,f
+images/assets/illustration1.png,f
+images/assets/illustration10.png,f
+images/assets/illustration4.png,f
+images/assets/illustration8.png,f
+images/assets/illustration9.png,f
+images/assets/illustrations2.png,f
+images/assets/illustrations3.png,f
+images/assets/illustrations5.png,f
+images/assets/illustrations6.png,f
+images/assets/illustrations7.png,f
+images/assets/logo_b.png,f
+images/assets/logo_banner.png,f
+images/assets/logo_banner_transparent.png,f
+images/assets/logo_banner_transparent_gs.png,f
+images/assets/logo_bp.png,f
+images/assets/logo_protocols_banner.png,f
+images/assets/logo_protocols_square.png,f
+images/assets/logo_speaks_all_protocols.png,f
+images/assets/logo_speaks_all_protocols_banner.png,f
+images/assets/logo_speaks_all_protocols_gs.png,f
+images/assets/logo_speaks_all_protocols_square.png,f
+images/assets/logo_square.png,f
+images/assets/logo_square_transparent.png,f
+images/assets/logo_square_transparent_gs.png,f
+images/assets/photo1.JPG,f
+images/assets/photo2.jpg,f
+images/assets/photo3.jpg,f
+images/assets/photo4.JPG,f
+images/assets/photo5.JPG,f
+images/assets/photo6.jpg,f
+images/assets/presentation_all_transparent.png,f
+images/assets/presentation_cli.png,f
+images/assets/presentation_features.png,f
+images/assets/presentation_flasher_scripts_transparent.png,f
+images/assets/presentation_mobile.png,f
+images/assets/presentation_mobile2.png,f
+images/assets/presentation_mobile_transparent.png,f
+images/assets/presentation_serial_wifi_cli.png,f
+images/assets/presentation_serial_wifi_cli_transparent.png,f
+images/atom.jpg,f
+images/atom_s.jpg,f
+images/bt.gif,f
+images/bus_pirate_dock.png,f
+images/bus_pirate_dock_board.png,f
+images/bus_pirate_exp.png,f
+images/bus_pirate_firmware.png,f
+images/bus_pirate_m5burner.jpg,f
+images/bus_pirate_mobile.png,f
+images/bus_pirate_scripts.png,f
+images/bus_pirate_wiki.png,f
+images/cardputer-adv.jpg,f
+images/cardputer-adv_s.jpg,f
+images/cardputer.jpg,f
+images/cardputer_s.png,f
+images/cardputer_with_c5.jpg,f
+images/demo.gif,f
+images/demo10.gif,f
+images/demo11.gif,f
+images/demo12.gif,f
+images/demo13.gif,f
+images/demo14.gif,f
+images/demo15.gif,f
+images/demo16.gif,f
+images/demo2.gif,f
+images/demo3.gif,f
+images/demo4.gif,f
+images/demo5.gif,f
+images/demo6.gif,f
+images/demo7.gif,f
+images/demo8.gif,f
+images/demo9.gif,f
+images/dio.gif,f
+images/flasher.jpg,f
+images/help.gif,f
+images/i2c.gif,f
+images/infrared.gif,f
+images/littlefs.gif,f
+images/logo_protocols_banner_small.png,f
+images/logo_square_small.png,f
+images/m5buspirate.jpg,f
+images/m5buspirate_s.jpg,f
+images/m5stick.jpg,f
+images/m5stick_s.jpg,f
+images/m5sticks3.jpg,f
+images/m5sticks3_s.jpg,f
+images/mobile.jpg,f
+images/mobile_s.jpg,f
+images/pcbway_logo.png,f
+images/presentation_mobile.png,f
+images/rf24.gif,f
+images/rfid.gif,f
+images/s3-devkit.jpg,f
+images/s3-devkit_s.jpg,f
+images/spiflash.gif,f
+images/stamps3.jpg,f
+images/stamps3_s.jpg,f
+images/standalonemode_s.png,f
+images/subghz.gif,f
+images/system.gif,f
+images/t_displays3.jpg,f
+images/t_displays3_s.jpg,f
+images/tembed.jpg,f
+images/tembed_s.jpg,f
+images/tembedbuspirate.jpg,f
+images/tembedbuspirate_s.jpg,f
+images/tembedcc1101.jpg,f
+images/tembedcc1101_s.jpg,f
+images/xiaos3.jpg,f
+images/xiaos3_s.jpg,f
+lib,d
+lib/93cx6,d
+lib/93cx6/93Cx6.c,f
+lib/93cx6/93Cx6.h,f
+lib/EEPROM_SPI_WE,d
+lib/EEPROM_SPI_WE/.piopm,f
+lib/EEPROM_SPI_WE/LICENSE,f
+lib/EEPROM_SPI_WE/README.md,f
+lib/EEPROM_SPI_WE/examples,d
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_basic_read_write,d
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_basic_read_write/EEPROM_SPI_WE_basic_read_write.ino,f
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_continuous_put,d
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_continuous_put/EEPROM_SPI_WE_continuous_put.ino,f
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_erase,d
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_erase/EEPROM_SPI_WE_erase.ino,f
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_sleep_and_protect,d
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_sleep_and_protect/EEPROM_SPI_WE_sleep_and_protect.ino,f
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_small_eeproms,d
+lib/EEPROM_SPI_WE/examples/EEPROM_SPI_WE_small_eeproms/EEPROM_SPI_WE_small_eeproms.ino,f
+lib/EEPROM_SPI_WE/keywords.txt,f
+lib/EEPROM_SPI_WE/library.properties,f
+lib/EEPROM_SPI_WE/src,d
+lib/EEPROM_SPI_WE/src/EEPROM_SPI_WE.cpp,f
+lib/EEPROM_SPI_WE/src/EEPROM_SPI_WE.h,f
+lib/IRremote,d
+lib/IRremote/.github,d
+lib/IRremote/.github/ISSUE_TEMPLATE,d
+lib/IRremote/.github/ISSUE_TEMPLATE/bug_report.yml,f
+lib/IRremote/.github/ISSUE_TEMPLATE/config.yml,f
+lib/IRremote/.github/workflows,d
+lib/IRremote/.github/workflows/LibraryBuild.yml,f
+lib/IRremote/.github/workflows/PlatformIoPublish.yml,f
+lib/IRremote/.gitignore,f
+lib/IRremote/.piopm,f
+lib/IRremote/Contributing.md,f
+lib/IRremote/Contributors.md,f
+lib/IRremote/Doxyfile,f
+lib/IRremote/LICENSE,f
+lib/IRremote/README.md,f
+lib/IRremote/changelog.md,f
+lib/IRremote/examples,d
+lib/IRremote/examples/AllProtocolsOnLCD,d
+lib/IRremote/examples/AllProtocolsOnLCD/ADCUtils.h,f
+lib/IRremote/examples/AllProtocolsOnLCD/ADCUtils.hpp,f
+lib/IRremote/examples/AllProtocolsOnLCD/AllProtocolsOnLCD.ino,f
+lib/IRremote/examples/AllProtocolsOnLCD/LiquidCrystal.cpp,f
+lib/IRremote/examples/AllProtocolsOnLCD/LiquidCrystal.h,f
+lib/IRremote/examples/AllProtocolsOnLCD/LiquidCrystal_I2C.cpp,f
+lib/IRremote/examples/AllProtocolsOnLCD/LiquidCrystal_I2C.h,f
+lib/IRremote/examples/AllProtocolsOnLCD/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ControlRelay,d
+lib/IRremote/examples/ControlRelay/ControlRelay.ino,f
+lib/IRremote/examples/ControlRelay/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/IRDispatcherDemo,d
+lib/IRremote/examples/IRDispatcherDemo/DemoIRCommandMapping.h,f
+lib/IRremote/examples/IRDispatcherDemo/IRCommandDispatcher.h,f
+lib/IRremote/examples/IRDispatcherDemo/IRCommandDispatcher.hpp,f
+lib/IRremote/examples/IRDispatcherDemo/IRDispatcherDemo.ino,f
+lib/IRremote/examples/IRDispatcherDemo/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/IRremoteExtensionTest,d
+lib/IRremote/examples/IRremoteExtensionTest/IRremoteExtensionClass.cpp,f
+lib/IRremote/examples/IRremoteExtensionTest/IRremoteExtensionClass.h,f
+lib/IRremote/examples/IRremoteExtensionTest/IRremoteExtensionTest.ino,f
+lib/IRremote/examples/IRremoteExtensionTest/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/IRremoteInfo,d
+lib/IRremote/examples/IRremoteInfo/IRremoteInfo.ino,f
+lib/IRremote/examples/MicroGirs,d
+lib/IRremote/examples/MicroGirs/MicroGirs.ino,f
+lib/IRremote/examples/MicroGirs/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ReceiveAndSend,d
+lib/IRremote/examples/ReceiveAndSend/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ReceiveAndSend/ReceiveAndSend.ino,f
+lib/IRremote/examples/ReceiveAndSendDistanceWidth,d
+lib/IRremote/examples/ReceiveAndSendDistanceWidth/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ReceiveAndSendDistanceWidth/ReceiveAndSendDistanceWidth.ino,f
+lib/IRremote/examples/ReceiveAndSendHob2Hood,d
+lib/IRremote/examples/ReceiveAndSendHob2Hood/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ReceiveAndSendHob2Hood/ReceiveAndSendHob2Hood.ino,f
+lib/IRremote/examples/ReceiveDemo,d
+lib/IRremote/examples/ReceiveDemo/IRremote_SendDemo_ReceiveDemo.log,f
+lib/IRremote/examples/ReceiveDemo/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ReceiveDemo/ReceiveDemo.ino,f
+lib/IRremote/examples/ReceiveDump,d
+lib/IRremote/examples/ReceiveDump/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ReceiveDump/ReceiveDump.ino,f
+lib/IRremote/examples/ReceiveDump/ReceiveDump.log,f
+lib/IRremote/examples/ReceiveOneAndSendMultiple,d
+lib/IRremote/examples/ReceiveOneAndSendMultiple/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/ReceiveOneAndSendMultiple/ReceiveOneAndSendMultiple.ino,f
+lib/IRremote/examples/ReceiverTimingAnalysis,d
+lib/IRremote/examples/ReceiverTimingAnalysis/ReceiverTimingAnalysis.ino,f
+lib/IRremote/examples/SendAndReceive,d
+lib/IRremote/examples/SendAndReceive/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SendAndReceive/SendAndReceive.ino,f
+lib/IRremote/examples/SendAndReceive/SendAndReceive.log,f
+lib/IRremote/examples/SendBoseWaveDemo,d
+lib/IRremote/examples/SendBoseWaveDemo/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SendBoseWaveDemo/SendBoseWaveDemo.ino,f
+lib/IRremote/examples/SendDemo,d
+lib/IRremote/examples/SendDemo/IRremote_SendDemo_ReceiveDemo.log,f
+lib/IRremote/examples/SendDemo/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SendDemo/SendDemo.ino,f
+lib/IRremote/examples/SendLGAirConditionerDemo,d
+lib/IRremote/examples/SendLGAirConditionerDemo/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SendLGAirConditionerDemo/Readme.md,f
+lib/IRremote/examples/SendLGAirConditionerDemo/SendLGAirConditionerDemo.ino,f
+lib/IRremote/examples/SendProntoDemo,d
+lib/IRremote/examples/SendProntoDemo/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SendProntoDemo/SendProntoDemo.ino,f
+lib/IRremote/examples/SendRawDemo,d
+lib/IRremote/examples/SendRawDemo/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SendRawDemo/SendRawDemo.ino,f
+lib/IRremote/examples/SimpleReceiver,d
+lib/IRremote/examples/SimpleReceiver/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SimpleReceiver/SimpleReceiver.ino,f
+lib/IRremote/examples/SimpleReceiverForHashCodes,d
+lib/IRremote/examples/SimpleReceiverForHashCodes/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SimpleReceiverForHashCodes/SimpleReceiverForHashCodes.ino,f
+lib/IRremote/examples/SimpleReceiverWithCallback,d
+lib/IRremote/examples/SimpleReceiverWithCallback/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SimpleReceiverWithCallback/SimpleReceiverWithCallback.ino,f
+lib/IRremote/examples/SimpleSender,d
+lib/IRremote/examples/SimpleSender/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/SimpleSender/SimpleSender.ino,f
+lib/IRremote/examples/TinyReceiver,d
+lib/IRremote/examples/TinyReceiver/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/TinyReceiver/TinyReceiver.ino,f
+lib/IRremote/examples/TinySender,d
+lib/IRremote/examples/TinySender/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/TinySender/TinySender.ino,f
+lib/IRremote/examples/UnitTest,d
+lib/IRremote/examples/UnitTest/PinDefinitionsAndMore.h,f
+lib/IRremote/examples/UnitTest/UnitTest.ino,f
+lib/IRremote/examples/UnitTest/UnitTest.log,f
+lib/IRremote/examples/UnitTest/UnitTest_64bit.log,f
+lib/IRremote/keywords.txt,f
+lib/IRremote/library.json,f
+lib/IRremote/library.properties,f
+lib/IRremote/pictures,d
+lib/IRremote/pictures/IR_UnitTest_delay.bmp,f
+lib/IRremote/src,d
+lib/IRremote/src/IRFeedbackLED.hpp,f
+lib/IRremote/src/IRProtocol.h,f
+lib/IRremote/src/IRProtocol.hpp,f
+lib/IRremote/src/IRReceive.hpp,f
+lib/IRremote/src/IRSend.hpp,f
+lib/IRremote/src/IRVersion.h,f
+lib/IRremote/src/IRremote.h,f
+lib/IRremote/src/IRremote.hpp,f
+lib/IRremote/src/IRremoteInt.h,f
+lib/IRremote/src/LongUnion.h,f
+lib/IRremote/src/TinyIR.h,f
+lib/IRremote/src/TinyIRReceiver.hpp,f
+lib/IRremote/src/TinyIRSender.hpp,f
+lib/IRremote/src/ac_LG.h,f
+lib/IRremote/src/ac_LG.hpp,f
+lib/IRremote/src/digitalWriteFast.h,f
+lib/IRremote/src/ir_BangOlufsen.hpp,f
+lib/IRremote/src/ir_BoseWave.hpp,f
+lib/IRremote/src/ir_Denon.hpp,f
+lib/IRremote/src/ir_DistanceWidthProtocol.hpp,f
+lib/IRremote/src/ir_FAST.hpp,f
+lib/IRremote/src/ir_JVC.hpp,f
+lib/IRremote/src/ir_Kaseikyo.hpp,f
+lib/IRremote/src/ir_LG.hpp,f
+lib/IRremote/src/ir_Lego.hpp,f
+lib/IRremote/src/ir_MagiQuest.hpp,f
+lib/IRremote/src/ir_NEC.hpp,f
+lib/IRremote/src/ir_Others.hpp,f
+lib/IRremote/src/ir_Pronto.hpp,f
+lib/IRremote/src/ir_RC5_RC6.hpp,f
+lib/IRremote/src/ir_Samsung.hpp,f
+lib/IRremote/src/ir_Sony.hpp,f
+lib/IRremote/src/ir_Template.hpp,f
+lib/IRremote/src/private,d
+lib/IRremote/src/private/IRTimer.hpp,f
+lib/PN532,d
+lib/PN532/Adafruit_I2CDevice.cpp,f
+lib/PN532/Adafruit_I2CDevice.h,f
+lib/PN532/Adafruit_PN532.cpp,f
+lib/PN532/Adafruit_PN532.h,f
+lib/PN532/Adafruit_SPIDevice.cpp,f
+lib/PN532/Adafruit_SPIDevice.h,f
+lib/PN532/README.md,f
+lib/PN532/examples,d
+lib/PN532/examples/apduToBlackBerry,d
+lib/PN532/examples/apduToBlackBerry/.esp32.test.skip,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7,d
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/.classpath,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/.project,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/.settings,d
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/.settings/org.eclipse.jdt.core.prefs,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/BlackBerry_App_Descriptor.xml,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/build.xml,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/res,d
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/res/img,d
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/res/img/icon.png,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/src,d
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/src/mypackage,d
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/src/mypackage/ColorMixer.java,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/src/mypackage/MyApp.java,f
+lib/PN532/examples/apduToBlackBerry/BlackBerry7/src/mypackage/MyScreen.java,f
+lib/PN532/examples/apduToBlackBerry/apduToBlackBerry.ino,f
+lib/PN532/examples/felica_polling,d
+lib/PN532/examples/felica_polling/felica_polling.ino,f
+lib/PN532/examples/iso14443a_uid,d
+lib/PN532/examples/iso14443a_uid/iso14443a_uid.ino,f
+lib/PN532/examples/iso14443as_target,d
+lib/PN532/examples/iso14443as_target/iso14443as_target.ino,f
+lib/PN532/examples/mifareclassic_formatndef,d
+lib/PN532/examples/mifareclassic_formatndef/mifareclassic_formatndef.ino,f
+lib/PN532/examples/mifareclassic_memdump,d
+lib/PN532/examples/mifareclassic_memdump/mifareclassic_memdump.ino,f
+lib/PN532/examples/mifareclassic_ndeftoclassic,d
+lib/PN532/examples/mifareclassic_ndeftoclassic/mifareclassic_ndeftoclassic.ino,f
+lib/PN532/examples/mifareclassic_updatendef,d
+lib/PN532/examples/mifareclassic_updatendef/mifareclassic_updatendef.ino,f
+lib/PN532/examples/ntag2xx_erase,d
+lib/PN532/examples/ntag2xx_erase/ntag2xx_erase.ino,f
+lib/PN532/examples/ntag2xx_read,d
+lib/PN532/examples/ntag2xx_read/ntag2xx_read.ino,f
+lib/PN532/examples/ntag2xx_updatendef,d
+lib/PN532/examples/ntag2xx_updatendef/ntag2xx_updatendef.ino,f
+lib/PN532/examples/readMifare,d
+lib/PN532/examples/readMifare/readMifare.ino,f
+lib/PN532/examples/readMifareClassic,d
+lib/PN532/examples/readMifareClassic/readMifareClassic.ino,f
+lib/PN532/examples/readMifareClassicIrq,d
+lib/PN532/examples/readMifareClassicIrq/readMifareClassicIrq.ino,f
+lib/PN532/library.properties,f
+lib/PN532/license.txt,f
+lib/SmartRC-CC1101-Driver-Lib,d
+lib/SmartRC-CC1101-Driver-Lib/ELECHOUSE_CC1101_SRC_DRV.cpp,f
+lib/SmartRC-CC1101-Driver-Lib/ELECHOUSE_CC1101_SRC_DRV.h,f
+lib/SmartRC-CC1101-Driver-Lib/LICENSE.txt,f
+lib/SmartRC-CC1101-Driver-Lib/README.md,f
+lib/SmartRC-CC1101-Driver-Lib/examples,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Receive_method_advanced,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Receive_method_advanced/cc1101_New_Receive_method_advanced.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Receive_method_minimal,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Receive_method_minimal/cc1101_New_Receive_method_minimal.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Hello_World_advanced,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Hello_World_advanced/cc1101_New_Transmitt_method_Hello_World_advanced.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Hello_World_minimal,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Hello_World_minimal/cc1101_New_Transmitt_method_Hello_World_minimal.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Serial_advanced,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Serial_advanced/cc1101_New_Transmitt_method_Serial_advanced.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Serial_minimal,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/New_Method_without_GDO/cc1101_New_Transmitt_method_Serial_minimal/cc1101_New_Transmitt_method_Serial_minimal.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Receive_advanced,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Receive_advanced/cc1101_Receive_advanced.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Receive_minimal,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Receive_minimal/cc1101_Receive_minimal.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Hello_World_advanced,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Hello_World_advanced/cc1101_Transmitt_Hello_World_advanced.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Hello_World_minimal,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Hello_World_minimal/cc1101_Transmitt_Hello_World_minimal.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Serial_advanced,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Serial_advanced/cc1101_Transmitt_Serial_advanced.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Serial_minimal,d
+lib/SmartRC-CC1101-Driver-Lib/examples/CC1101 default examples/Old_Method_with_GDO/cc1101_Transmitt_Serial_minimal/cc1101_Transmitt_Serial_minimal.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Receive_Raw_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Receive_Raw_cc1101/Receive_Raw_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Receive_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Receive_cc1101/Receive_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Transmit_Raw_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Transmit_Raw_cc1101/Transmit_Raw_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Transmit_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/Transmit_cc1101/Transmit_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/pilight_debug_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/pilight_debug_cc1101/pilight_debug_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/pilight_raw_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/ESPiLight examples cc1101/pilight_raw_cc1101/pilight_raw_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/LearnCode_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/LearnCode_cc1101/LearnCode_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/LightShow_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/LightShow_cc1101/LightShow_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/NewRemoteRepeater,d
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/NewRemoteRepeater/NewRemoteRepeater.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/Retransmitter_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/Retransmitter_cc1101/Retransmitter_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/ShowReceivedCode_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/NewRemoteSwitch examples cc1101/ShowReceivedCode_cc1101/ShowReceivedCode_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ProtocolAnalyzeDemo_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ProtocolAnalyzeDemo_cc1101/ProtocolAnalyzeDemo_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ReceiveDemo_Advanced_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ReceiveDemo_Advanced_cc1101/ReceiveDemo_Advanced_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ReceiveDemo_Advanced_cc1101/output.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ReceiveDemo_Simple_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ReceiveDemo_Simple_cc1101/ReceiveDemo_Simple_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ReceiveDemo_Simple_with_RSSI_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/ReceiveDemo_Simple_with_RSSI_cc1101/ReceiveDemo_Simple_with_RSSI_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/Receive_Send_Decimal_Demo_Simple,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/Receive_Send_Decimal_Demo_Simple/RX-TX_WIRING ESP32.png,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/Receive_Send_Decimal_Demo_Simple/RX-TX_WIRING ESP8266.png,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/Receive_Send_Decimal_Demo_Simple/RX-TX_WIRING NANO_UNO.png,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/Receive_Send_Decimal_Demo_Simple/Receive_Send_Decimal_Demo_Simple.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/Repeater_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/Repeater_cc1101/Repeater_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/SendDemo_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/SendDemo_cc1101/SendDemo_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeA_WithDIPSwitches_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeA_WithDIPSwitches_cc1101/TypeA_WithDIPSwitches_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeB_WithRotaryOrSlidingSwitches_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeB_WithRotaryOrSlidingSwitches_cc1101/TypeB_WithRotaryOrSlidingSwitches_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeC_Intertechno_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeC_Intertechno_cc1101/TypeC_Intertechno_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeD_REV_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/Rc-Switch examples cc1101/TypeD_REV_cc1101/TypeD_REV_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/RemoteSensor examples cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/RemoteSensor examples cc1101/Repeater_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/RemoteSensor examples cc1101/Repeater_cc1101/Repeater_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/RemoteSensor examples cc1101/ThermoHygroReceiver_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/RemoteSensor examples cc1101/ThermoHygroReceiver_cc1101/ThermoHygroReceiver_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/examples/RemoteSensor examples cc1101/ThermoHygroTransmitter_cc1101,d
+lib/SmartRC-CC1101-Driver-Lib/examples/RemoteSensor examples cc1101/ThermoHygroTransmitter_cc1101/ThermoHygroTransmitter_cc1101.ino,f
+lib/SmartRC-CC1101-Driver-Lib/img,d
+lib/SmartRC-CC1101-Driver-Lib/img/Esp32_CC1101.png,f
+lib/SmartRC-CC1101-Driver-Lib/img/Esp8266_CC1101.png,f
+lib/SmartRC-CC1101-Driver-Lib/img/MEGA_CC1101.png,f
+lib/SmartRC-CC1101-Driver-Lib/img/Nano_CC1101.png,f
+lib/SmartRC-CC1101-Driver-Lib/img/TXS0108E_CC1101.png,f
+lib/SmartRC-CC1101-Driver-Lib/img/Wiring_CC1101.png,f
+lib/SmartRC-CC1101-Driver-Lib/keywords.txt,f
+lib/SmartRC-CC1101-Driver-Lib/library.json,f
+lib/SmartRC-CC1101-Driver-Lib/library.properties,f
+partitions,d
+partitions/app4M_spiffs_12M_16MB.csv,f
+partitions/app4M_spiffs_4M_8MB.csv,f
+platformio.ini,f
+src,d
+src/Abstracts,d
+src/Abstracts/ANetworkController.cpp,f
+src/Abstracts/ANetworkController.h,f
+src/Analyzers,d
+src/Analyzers/BinaryAnalyzer.cpp,f
+src/Analyzers/BinaryAnalyzer.h,f
+src/Analyzers/PinAnalyzer.cpp,f
+src/Analyzers/PinAnalyzer.h,f
+src/Analyzers/SubGhzAnalyzer.cpp,f
+src/Analyzers/SubGhzAnalyzer.h,f
+src/Config,d
+src/Config/TerminalTypeConfigurator.cpp,f
+src/Config/TerminalTypeConfigurator.h,f
+src/Config/WifiTypeConfigurator.cpp,f
+src/Config/WifiTypeConfigurator.h,f
+src/Controllers,d
+src/Controllers/BluetoothController.cpp,f
+src/Controllers/BluetoothController.h,f
+src/Controllers/CanController.cpp,f
+src/Controllers/CanController.h,f
+src/Controllers/CellController.cpp,f
+src/Controllers/CellController.h,f
+src/Controllers/DioController.cpp,f
+src/Controllers/DioController.h,f
+src/Controllers/EthernetController.cpp,f
+src/Controllers/EthernetController.h,f
+src/Controllers/ExpanderController.cpp,f
+src/Controllers/ExpanderController.h,f
+src/Controllers/FmController.cpp,f
+src/Controllers/FmController.h,f
+src/Controllers/HdUartController.cpp,f
+src/Controllers/HdUartController.h,f
+src/Controllers/I2cController.cpp,f
+src/Controllers/I2cController.h,f
+src/Controllers/I2sController.cpp,f
+src/Controllers/I2sController.h,f
+src/Controllers/InfraredController.cpp,f
+src/Controllers/InfraredController.h,f
+src/Controllers/JtagController.cpp,f
+src/Controllers/JtagController.h,f
+src/Controllers/LedController.cpp,f
+src/Controllers/LedController.h,f
+src/Controllers/OneWireController.cpp,f
+src/Controllers/OneWireController.h,f
+src/Controllers/Rf24Controller.cpp,f
+src/Controllers/Rf24Controller.h,f
+src/Controllers/RfidController.cpp,f
+src/Controllers/RfidController.h,f
+src/Controllers/SpiController.cpp,f
+src/Controllers/SpiController.h,f
+src/Controllers/SubGhzController.cpp,f
+src/Controllers/SubGhzController.h,f
+src/Controllers/ThreeWireController.cpp,f
+src/Controllers/ThreeWireController.h,f
+src/Controllers/TwoWireController.cpp,f
+src/Controllers/TwoWireController.h,f
+src/Controllers/UartController.cpp,f
+src/Controllers/UartController.h,f
+src/Controllers/UsbS3Controller.cpp,f
+src/Controllers/UsbS3Controller.h,f
+src/Controllers/UtilityController.cpp,f
+src/Controllers/UtilityController.h,f
+src/Controllers/WifiController.cpp,f
+src/Controllers/WifiController.h,f
+src/Data,d
+src/Data/AsciiHid.h,f
+src/Data/AutoCompleteWords.h,f
+src/Data/CellAtProfiles.h,f
+src/Data/FlashDatabase.h,f
+src/Data/I2cKnownAdresses.h,f
+src/Data/InfraredProtocolDefinitions.h,f
+src/Data/NmapUtils.h,f
+src/Data/PcmSoundTestComplete.h,f
+src/Data/Rf24Channels.h,f
+src/Data/SubGhzProtocols.h,f
+src/Data/SugGhzFreqs.h,f
+src/Data/UartAtCommands.h,f
+src/Data/UniversalRemoteCommands.h,f
+src/Data/WelcomeScreen.h,f
+src/Dispatchers,d
+src/Dispatchers/ActionDispatcher.cpp,f
+src/Dispatchers/ActionDispatcher.h,f
+src/Enums,d
+src/Enums/ByteCodeEnum.h,f
+src/Enums/InfraredProtocolEnum.h,f
+src/Enums/LedChipsetEnum.h,f
+src/Enums/LedProtocolEnum.h,f
+src/Enums/ModeEnum.h,f
+src/Enums/SubGhzProtocolEnum.h,f
+src/Enums/TerminalModeEnum.h,f
+src/Enums/TerminalTypeEnum.h,f
+src/Inputs,d
+src/Inputs/CardputerInput.cpp,f
+src/Inputs/CardputerInput.h,f
+src/Inputs/InputKeys.h,f
+src/Inputs/S3DevKitInput.cpp,f
+src/Inputs/S3DevKitInput.h,f
+src/Inputs/SerialTerminalInput.cpp,f
+src/Inputs/SerialTerminalInput.h,f
+src/Inputs/StampS3Input.cpp,f
+src/Inputs/StampS3Input.h,f
+src/Inputs/StickInput.cpp,f
+src/Inputs/StickInput.h,f
+src/Inputs/TdisplayInput.cpp,f
+src/Inputs/TdisplayInput.h,f
+src/Inputs/TembedInput.cpp,f
+src/Inputs/TembedInput.h,f
+src/Inputs/WebTerminalInput.cpp,f
+src/Inputs/WebTerminalInput.h,f
+src/Interfaces,d
+src/Interfaces/IDeviceView.h,f
+src/Interfaces/IInput.h,f
+src/Interfaces/ITerminalView.h,f
+src/Managers,d
+src/Managers/AliasManager.cpp,f
+src/Managers/AliasManager.h,f
+src/Managers/CommandHistoryManager.cpp,f
+src/Managers/CommandHistoryManager.h,f
+src/Managers/UserInputManager.cpp,f
+src/Managers/UserInputManager.h,f
+src/Models,d
+src/Models/ByteCode.h,f
+src/Models/InfraredCommand.h,f
+src/Models/InfraredFileRemoteCommand.h,f
+src/Models/InfraredProtocol.h,f
+src/Models/Instruction.h,f
+src/Models/PinoutConfig.h,f
+src/Models/SubghzFileCommand.h,f
+src/Models/TerminalCommand.h,f
+src/Providers,d
+src/Providers/DependencyProvider.cpp,f
+src/Providers/DependencyProvider.h,f
+src/Selectors,d
+src/Selectors/HorizontalSelector.cpp,f
+src/Selectors/HorizontalSelector.h,f
+src/Servers,d
+src/Servers/HttpServer.cpp,f
+src/Servers/HttpServer.h,f
+src/Servers/WebSocketServer.cpp,f
+src/Servers/WebSocketServer.h,f
+src/Services,d
+src/Services/BluetoothService.cpp,f
+src/Services/BluetoothService.h,f
+src/Services/CanService.cpp,f
+src/Services/CanService.h,f
+src/Services/CellService.cpp,f
+src/Services/CellService.h,f
+src/Services/EthernetService.cpp,f
+src/Services/EthernetService.h,f
+src/Services/FmService.cpp,f
+src/Services/FmService.h,f
+src/Services/HdUartService.cpp,f
+src/Services/HdUartService.h,f
+src/Services/HttpService.cpp,f
+src/Services/HttpService.h,f
+src/Services/I2cService.cpp,f
+src/Services/I2cService.h,f
+src/Services/I2sService.cpp,f
+src/Services/I2sService.h,f
+src/Services/ICMPService.cpp,f
+src/Services/ICMPService.h,f
+src/Services/InfraredService.cpp,f
+src/Services/InfraredService.h,f
+src/Services/JtagService.cpp,f
+src/Services/JtagService.h,f
+src/Services/LedService.cpp,f
+src/Services/LedService.h,f
+src/Services/LittleFsService.cpp,f
+src/Services/LittleFsService.h,f
+src/Services/ModbusService.cpp,f
+src/Services/ModbusService.h,f
+src/Services/NetcatService.cpp,f
+src/Services/NetcatService.h,f
+src/Services/NmapService.cpp,f
+src/Services/NmapService.h,f
+src/Services/NvsService.cpp,f
+src/Services/NvsService.h,f
+src/Services/OneWireService.cpp,f
+src/Services/OneWireService.h,f
+src/Services/PinService.cpp,f
+src/Services/PinService.h,f
+src/Services/Rf24Service.cpp,f
+src/Services/Rf24Service.h,f
+src/Services/RfidService.cpp,f
+src/Services/RfidService.h,f
+src/Services/SdService.cpp,f
+src/Services/SdService.h,f
+src/Services/SpiService.cpp,f
+src/Services/SpiService.h,f
+src/Services/SshService.cpp,f
+src/Services/SshService.h,f
+src/Services/SubGhzService.cpp,f
+src/Services/SubGhzService.h,f
+src/Services/SystemService.cpp,f
+src/Services/SystemService.h,f
+src/Services/TelnetService.cpp,f
+src/Services/TelnetService.h,f
+src/Services/ThreeWireService.cpp,f
+src/Services/ThreeWireService.h,f
+src/Services/TwoWireService.cpp,f
+src/Services/TwoWireService.h,f
+src/Services/UartService.cpp,f
+src/Services/UartService.h,f
+src/Services/UsbS3Service.cpp,f
+src/Services/UsbS3Service.h,f
+src/Services/WifiOpenScannerService.cpp,f
+src/Services/WifiOpenScannerService.h,f
+src/Services/WifiService.cpp,f
+src/Services/WifiService.h,f
+src/Shells,d
+src/Shells/CellCallShell.cpp,f
+src/Shells/CellCallShell.h,f
+src/Shells/CellSmsShell.cpp,f
+src/Shells/CellSmsShell.h,f
+src/Shells/FmBroadcastShell.cpp,f
+src/Shells/FmBroadcastShell.h,f
+src/Shells/GuideShell.cpp,f
+src/Shells/GuideShell.h,f
+src/Shells/HelpShell.cpp,f
+src/Shells/HelpShell.h,f
+src/Shells/I2cEepromShell.cpp,f
+src/Shells/I2cEepromShell.h,f
+src/Shells/IbuttonShell.cpp,f
+src/Shells/IbuttonShell.h,f
+src/Shells/ModbusShell.cpp,f
+src/Shells/ModbusShell.h,f
+src/Shells/OneWireEepromShell.cpp,f
+src/Shells/OneWireEepromShell.h,f
+src/Shells/ProfileShell.cpp,f
+src/Shells/ProfileShell.h,f
+src/Shells/SdCardShell.cpp,f
+src/Shells/SdCardShell.h,f
+src/Shells/SmartCardShell.cpp,f
+src/Shells/SmartCardShell.h,f
+src/Shells/SpiEepromShell.cpp,f
+src/Shells/SpiEepromShell.h,f
+src/Shells/SpiFlashShell.cpp,f
+src/Shells/SpiFlashShell.h,f
+src/Shells/SysInfoShell.cpp,f
+src/Shells/SysInfoShell.h,f
+src/Shells/ThreeWireEepromShell.cpp,f
+src/Shells/ThreeWireEepromShell.h,f
+src/Shells/UartAtShell.cpp,f
+src/Shells/UartAtShell.h,f
+src/Shells/UartEmulationShell.cpp,f
+src/Shells/UartEmulationShell.h,f
+src/Shells/UniversalRemoteShell.cpp,f
+src/Shells/UniversalRemoteShell.h,f
+src/States,d
+src/States/GlobalState.h,f
+src/Transformers,d
+src/Transformers/ArgTransformer.cpp,f
+src/Transformers/ArgTransformer.h,f
+src/Transformers/AtTransformer.cpp,f
+src/Transformers/AtTransformer.h,f
+src/Transformers/InfraredRemoteTransformer.cpp,f
+src/Transformers/InfraredRemoteTransformer.h,f
+src/Transformers/InstructionTransformer.cpp,f
+src/Transformers/InstructionTransformer.h,f
+src/Transformers/JsonTransformer.cpp,f
+src/Transformers/JsonTransformer.h,f
+src/Transformers/PinoutTransformer.cpp,f
+src/Transformers/PinoutTransformer.h,f
+src/Transformers/ProfileTransformer.cpp,f
+src/Transformers/ProfileTransformer.h,f
+src/Transformers/SubGhzTransformer.cpp,f
+src/Transformers/SubGhzTransformer.h,f
+src/Transformers/TerminalCommandTransformer.cpp,f
+src/Transformers/TerminalCommandTransformer.h,f
+src/Transformers/WebRequestTransformer.cpp,f
+src/Transformers/WebRequestTransformer.h,f
+src/Vendors,d
+src/Vendors/CardWifiSetup.cpp,f
+src/Vendors/CardWifiSetup.h,f
+src/Vendors/MakeHex.cpp,f
+src/Vendors/MakeHex.h,f
+src/Vendors/PN532.cpp,f
+src/Vendors/PN532.h,f
+src/Vendors/RFIDInterface.h,f
+src/Vendors/S3WifiSetup.cpp,f
+src/Vendors/S3WifiSetup.h,f
+src/Vendors/StickWifiSetup.cpp,f
+src/Vendors/StickWifiSetup.h,f
+src/Vendors/TdisplayWifiSetup.cpp,f
+src/Vendors/TdisplayWifiSetup.h,f
+src/Vendors/TembedWifiSetup.cpp,f
+src/Vendors/TembedWifiSetup.h,f
+src/Vendors/i2c_sniffer.cpp,f
+src/Vendors/i2c_sniffer.h,f
+src/Vendors/wifi_atks.cpp,f
+src/Vendors/wifi_atks.h,f
+src/Views,d
+src/Views/CardputerDeviceView.cpp,f
+src/Views/CardputerDeviceView.h,f
+src/Views/CardputerTerminalView.cpp,f
+src/Views/CardputerTerminalView.h,f
+src/Views/M5DeviceView.cpp,f
+src/Views/M5DeviceView.h,f
+src/Views/NoScreenDeviceView.cpp,f
+src/Views/NoScreenDeviceView.h,f
+src/Views/SerialTerminalView.cpp,f
+src/Views/SerialTerminalView.h,f
+src/Views/TdisplayDeviceView.cpp,f
+src/Views/TdisplayDeviceView.h,f
+src/Views/TembedDeviceView.cpp,f
+src/Views/TembedDeviceView.h,f
+src/Views/WebTerminalView.cpp,f
+src/Views/WebTerminalView.h,f
+src/main.cpp,f
+test,d
+test/Selectors,d
+test/Selectors/TestHorizontalSelector.cpp,f
+test/main.cpp,f
+webflasher,d
+webflasher/favicon.png,f
+webflasher/firmwares,d
+webflasher/firmwares/bus_expander_boot_app0.bin,f
+webflasher/firmwares/bus_expander_bootloader.bin,f
+webflasher/firmwares/bus_expander_firmware.bin,f
+webflasher/firmwares/bus_expander_partitions.bin,f
+webflasher/firmwares/bus_pirate_15_atoms3lite.bin,f
+webflasher/firmwares/bus_pirate_15_cardputer.bin,f
+webflasher/firmwares/bus_pirate_15_cardputeradv.bin,f
+webflasher/firmwares/bus_pirate_15_s3devkit.bin,f
+webflasher/firmwares/bus_pirate_15_s3devkitn16r8.bin,f
+webflasher/firmwares/bus_pirate_15_stamps3.bin,f
+webflasher/firmwares/bus_pirate_15_sticks3.bin,f
+webflasher/firmwares/bus_pirate_15_tdisplays3.bin,f
+webflasher/firmwares/bus_pirate_15_tembedcc1101.bin,f
+webflasher/firmwares/bus_pirate_15_tembedcc1101plus.bin,f
+webflasher/firmwares/bus_pirate_15_tembeds3.bin,f
+webflasher/firmwares/bus_pirate_15_xiaos3.bin,f
+webflasher/index.html,f
+webflasher/manifests,d
+webflasher/manifests/atoms3lite.json,f
+webflasher/manifests/c5expander.json,f
+webflasher/manifests/cardputer.json,f
+webflasher/manifests/cardputeradv.json,f
+webflasher/manifests/s3devkit.json,f
+webflasher/manifests/s3devkitn16r8.json,f
+webflasher/manifests/stamps3.json,f
+webflasher/manifests/sticks3.json,f
+webflasher/manifests/tdisplays3.json,f
+webflasher/manifests/tembed.json,f
+webflasher/manifests/tembedcc1101.json,f
+webflasher/manifests/tembedcc1101plus.json,f
+webflasher/manifests/xiaoesp32s3.json,f
+webflasher/scripts.js,f
+webflasher/style.css,f
+webui,d
+webui/index.h,f
+webui/scripts.h,f
+webui/style.h,f

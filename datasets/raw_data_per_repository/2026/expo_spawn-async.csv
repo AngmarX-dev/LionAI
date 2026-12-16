@@ -1,0 +1,16 @@
+.github,d
+.github/workflows,d
+.github/workflows/main.yml,f
+.gitignore,f
+.prettierrc,f
+LICENSE,f
+README.md,f
+package.json,f
+src,d
+src/__tests__,d
+src/__tests__/import-test.ts,f
+src/__tests__/signal-self.sh,f
+src/__tests__/spawnAsync-test.ts,f
+src/spawnAsync.ts,f
+tsconfig.json,f
+yarn.lock,f

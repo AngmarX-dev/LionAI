@@ -1,0 +1,107 @@
+.gitattributes,f
+.github,d
+.github/FUNDING.yml,f
+.gitignore,f
+LICENSE.txt,f
+README.md,f
+Third Party Notices.txt,f
+src,d
+src/.editorconfig,f
+src/BitmapUtil2.cs,f
+src/ColorProfiles,d
+src/ColorProfiles/Rec2020-elle-V4-g10.icc,f
+src/ColorProfiles/Rec709-elle-V4-rec709.icc,f
+src/Exif,d
+src/Exif/EndianBinaryReader.cs,f
+src/Exif/Endianess.cs,f
+src/Exif/ExifColorSpace.cs,f
+src/Exif/ExifParser.cs,f
+src/Exif/ExifValueCollection.cs,f
+src/Exif/ExifValueTypeUtil.cs,f
+src/Exif/ExifWriter.cs,f
+src/Exif/IFDEntry.cs,f
+src/Exif/MetadataHelpers.cs,f
+src/Exif/ReadOnlyListExtensions.cs,f
+src/Exif/StreamSegment.cs,f
+src/Exif/TiffConstants.cs,f
+src/ICC Profile,d
+src/ICC Profile/Enums,d
+src/ICC Profile/Enums/ProfileClass.cs,f
+src/ICC Profile/Enums/ProfileColorSpace.cs,f
+src/ICC Profile/Enums/ProfilePlatform.cs,f
+src/ICC Profile/Numeric,d
+src/ICC Profile/Numeric/S15Fixed16.cs,f
+src/ICC Profile/Numeric/XYZNumber.cs,f
+src/ICC Profile/ProfileDateTime.cs,f
+src/ICC Profile/ProfileHeader.cs,f
+src/ICC Profile/ProfileID.cs,f
+src/ICC Profile/ProfileSignature.cs,f
+src/ICC Profile/ProfileVersion.cs,f
+src/ICC Profile/RenderingIntent.cs,f
+src/IgnoredWords.dic,f
+src/Interop,d
+src/Interop/BitmapData.cs,f
+src/Interop/DecoderCallbacks.cs,f
+src/Interop/DecoderImage.cs,f
+src/Interop/DecoderLayerData.cs,f
+src/Interop/DecoderStatus.cs,f
+src/Interop/EncoderImageMetadata.Marshaller.cs,f
+src/Interop/EncoderImageMetadata.cs,f
+src/Interop/EncoderOptions.Marshaller.cs,f
+src/Interop/EncoderOptions.cs,f
+src/Interop/EncoderStatus.cs,f
+src/Interop/ErrorInfo.cs,f
+src/Interop/HResult.cs,f
+src/Interop/HdrFormat.cs,f
+src/Interop/IOCallbacks.cs,f
+src/Interop/JpegXLColorSpace.cs,f
+src/Interop/JpegXLImageChannelRepresentation.cs,f
+src/Interop/JpegXLNative.cs,f
+src/Interop/JpegXL_Arm64.cs,f
+src/Interop/JpegXL_X64.cs,f
+src/Interop/KnownColorProfile.cs,f
+src/Interop/ProgressCallback.cs,f
+src/Interop/QualityToDistanceLookupTable.cs,f
+src/Interop/StreamIOCallbacks.cs,f
+src/Interop/TransparencyMapping.cs,f
+src/JpegXLFileType.cs,f
+src/JpegXLFileType.csproj,f
+src/JpegXLFileType.sln,f
+src/JpegXLFileType.sln.licenseheader,f
+src/JpegXLFileTypeFactory.cs,f
+src/JpegXLLoad.cs,f
+src/JpegXLSave.cs,f
+src/JxlFileTypeIO,d
+src/JxlFileTypeIO/Common.cpp,f
+src/JxlFileTypeIO/Common.h,f
+src/JxlFileTypeIO/Decoder,d
+src/JxlFileTypeIO/Decoder/DecoderContext.cpp,f
+src/JxlFileTypeIO/Decoder/DecoderContext.h,f
+src/JxlFileTypeIO/Decoder/JxlDecoder.cpp,f
+src/JxlFileTypeIO/Decoder/JxlDecoder.h,f
+src/JxlFileTypeIO/Decoder/JxlDecoderTypes.h,f
+src/JxlFileTypeIO/Encoder,d
+src/JxlFileTypeIO/Encoder/JxlEncoder.cpp,f
+src/JxlFileTypeIO/Encoder/JxlEncoder.h,f
+src/JxlFileTypeIO/Encoder/JxlEncoderTypes.h,f
+src/JxlFileTypeIO/Encoder/OutputProcessor.cpp,f
+src/JxlFileTypeIO/Encoder/OutputProcessor.h,f
+src/JxlFileTypeIO/Encoder/PixelFormatConversion.cpp,f
+src/JxlFileTypeIO/Encoder/PixelFormatConversion.h,f
+src/JxlFileTypeIO/JxlFileTypeIO.cpp,f
+src/JxlFileTypeIO/JxlFileTypeIO.h,f
+src/JxlFileTypeIO/JxlFileTypeIO.vcxproj,f
+src/JxlFileTypeIO/JxlFileTypeIO.vcxproj.filters,f
+src/JxlFileTypeIO/resource.h,f
+src/JxlFileTypeIO/vcpkg.json,f
+src/JxlFileTypeIO/version.rc,f
+src/Localization,d
+src/Localization/BuiltinStringResourceManager.cs,f
+src/Localization/IJpegXLStringResourceManager.cs,f
+src/Localization/PdnLocalizedStringResourceManager.cs,f
+src/Properties,d
+src/Properties/AssemblyInfo.cs,f
+src/Properties/Resources.Designer.cs,f
+src/Properties/Resources.resx,f
+src/Properties/launchSettings.json,f
+src/VersionInfo.cs,f

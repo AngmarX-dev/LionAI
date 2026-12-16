@@ -1,0 +1,212 @@
+.cursor,d
+.cursor/rules,d
+.cursor/rules/SECRETS.mdc,f
+.goreleaser.yml,f
+ALLURE.md,f
+ANONYMOUS_FIELD_INIT.md,f
+ANONYMOUS_STRUCT.md,f
+ANY.md,f
+ARCHITECTURE.md,f
+BAD_CODE.md,f
+BEHAVIORAL_RESTRICTION.md,f
+BIPARTITE_GRAPH.md,f
+BODY_CLOSE.md,f
+BREAK.md,f
+BROADCAST_CHANNELS.md,f
+BUILD_CACHE.md,f
+CANCEL.md,f
+CHALLENGE,d
+CHALLENGE/_alexand.go,f
+CHALLENGE/_kirill.go,f
+CHALLENGE/_main.go,f
+CHALLENGE/_serg.go,f
+CHALLENGE/_stasundr.go,f
+CHALLENGE/_viktor.go,f
+CHAN.md,f
+CHANNEL_AS_MAP_KEY.md,f
+CHANNEL_CLOSE.md,f
+CHANNEL_READ_CHECK.md,f
+CHOREOGRAPHY_VS_ORCHESTRATION.md,f
+CONTEXT.md,f
+CONTEXT_ERR.md,f
+CONTEXT_VIA_ARGUMENT.md,f
+COPY_ARGUMENTS.md,f
+DATA_ALIGNMENT.md,f
+DATA_RACE.md,f
+DB.md,f
+DECIMAL.md,f
+DEFER_RECEIVER.md,f
+DEPENDENCY_INJECTION.md,f
+DOTS.md,f
+DYNAMIC_BENCHMARK.md,f
+Dockerfile,f
+EARLY_RETURN.md,f
+EMBEDDED_JSON.md,f
+EQUAL_SLICES.md,f
+ERR.md,f
+ERRORS_IS_AS.md,f
+ERRORS_W_UNWRAP.md,f
+ERR_NAMES.md,f
+ETL_VS_ELT.md,f
+EXCLUDE_TIME_FROM_TEST.md,f
+FALLTHROUGH_BEHAVIOR.md,f
+FINALIZE_RESOURCE.md,f
+FORMAT_VERBS.md,f
+FUNCTIONAL_OPTIONS.md,f
+FUNCTION_LITERAL.md,f
+FUNCTION_PARAMS.md,f
+FUNCTION_SIGNATURE.md,f
+GAID.md,f
+GENERATOR.md,f
+GOB.md,f
+GOROUTINE.md,f
+GOROUTINE_DEFER.md,f
+GOSCHED.md,f
+GO_INSTALL.md,f
+GO_MODULES_REGISTRY.md,f
+GO_MOD_REPLACE.md,f
+GO_TO_MEMORY.md,f
+GO_WORK.md,f
+GRPC.md,f
+GUARD_CLAUSES.md,f
+HIERARCHICAL_CONTEXT.md,f
+HTTP_REQ_FLOW.md,f
+HTTP_RES_FLOW.md,f
+IF_VAR_DECLARATION.md,f
+INCLUDE_OBJECT.md,f
+INSTALL_ANSIBLE.md,f
+INTERFACE.md,f
+INTERFACE_ADDR.md,f
+INTERFACE_COMPARISON.md,f
+INTERFACE_COMPLIANCE_CHECK.md,f
+INTERFACE_NAMING.md,f
+INTERFACE_NIL.md,f
+INTERFACE_NIL_COMPARISON.md,f
+INTERFACE_TYPE_ASSERTION.md,f
+IO_WRITESTRING.md,f
+K8S.md,f
+LICENSE,f
+LITERALS.md,f
+MAP_KEY.md,f
+METHOD_EXPRESSIONS.md,f
+METHOD_RECEIVER_RULES.md,f
+NAMED_TYPE_EMBEDDING.md,f
+NIL_CHAN.md,f
+NIL_POINTER_DEREFERENCE.md,f
+NIL_RECEIVER_METHOD.md,f
+NOSPLUT_NOESCAPE.md,f
+NO_RACE.md,f
+ONE_PR_ONE_TASK.md,f
+ORCHESTRATION_VS_CHOREOGRAPHY.md,f
+PACKAGE_DIRECTORY.md,f
+PADDING.md,f
+PPROF.md,f
+PRINT_ALLOC.md,f
+Q.md,f
+RDNS.md,f
+README.md,f
+RECOVERY_TESTIFY.md,f
+RETRY_ASSERT.md,f
+RFP_FINAM.md,f
+RFP_FIN_MONITORING.md,f
+RFP_FLUTTER_AWESOME.md,f
+RFP_SUMMARY.md,f
+ROUND.md,f
+RUNE_ACCESS.md,f
+SECRETS.md,f
+SEQUENTIAL_VS_PARALLEL.md,f
+SOLID.md,f
+START_TX.md,f
+STRING_INTERPOLATION.md,f
+SWITCH_WITHOUT_CONDITION.md,f
+SYNC_MAP.md,f
+SYNC_POOL.md,f
+TEAMLEAD.md,f
+TEMPLATE_SQL.md,f
+TEMPORAL.md,f
+TILDA.md,f
+TYPED_NIL.md,f
+TYPE_CONVERSION_SURPRISE.md,f
+TYPE_SWITCH_SYNTAX.md,f
+UNIFORM_RECEIVER.md,f
+UNIT_TEST_BY_DEFAULT.md,f
+VAR.md,f
+VARIABLE_SHADING.md,f
+VARIADIC_FUNCTION.md,f
+article,d
+article/a.md,f
+article/b.md,f
+article/c.md,f
+article/d.md,f
+article/e.md,f
+article/f.md,f
+assets,d
+assets/CQRS.jpg,f
+assets/algo.png,f
+assets/blocking_bug_causes.png,f
+assets/cfs-config.png,f
+assets/coupling-vs-cohesion.jpg,f
+assets/goroutines-on-k8s.png,f
+assets/heap.png,f
+assets/http_req_timeouts.png,f
+assets/http_res_timeouts.png,f
+assets/performance.png,f
+assets/temporal,d
+assets/temporal/event-log.png,f
+assets/temporal/high-freq-activity.png,f
+assets/temporal/inversion-of-execution.png,f
+assets/temporal/low-freq-activity.png,f
+assets/temporal/order-management-system.png,f
+assets/temporal/polling-activity.png,f
+assets/temporal/signal-is-not-promise-code.png,f
+assets/temporal/signal-is-not-promise.png,f
+assets/temporal/stateful-execution-model.png,f
+assets/temporal/sync-workflow.png,f
+assets/temporal/true-way.png,f
+assets/temporal/two-db.png,f
+assets/temporal/use-state.png,f
+assets/temporal/workflow-as-code.png,f
+assets/temporal/workflow-cut.png,f
+assets/temporal/workflow-not-determinism-fuckup.png,f
+assets/temporal/workflow-not-determinism-replay-test.png,f
+assets/temporal/workflow-not-determinism-true-go.png,f
+assets/temporal/workflow-not-determinism-version.png,f
+assets/temporal/workflow-not-determinism.png,f
+assets/two_models_of_communucations.png,f
+leetcode,d
+leetcode/1. Two Sum.md,f
+leetcode/100. Same Tree.md,f
+leetcode/101. Symmetric Tree.md,f
+leetcode/11. Container With Most Water.md,f
+leetcode/110. Balanced Binary Tree.md,f
+leetcode/113. Path Sum II.md,f
+leetcode/121. Best Time to Buy and Sell Stock.md,f
+leetcode/122. Best Time to Buy and Sell Stock II.md,f
+leetcode/136. Single Number.md,f
+leetcode/141. Linked List Cycle.md,f
+leetcode/153. Find Minimum in Rotated Sorted Array.md,f
+leetcode/18. 4Sum.md,f
+leetcode/2. Add Two Numbers.md,f
+leetcode/20. Valid Parentheses.md,f
+leetcode/200. Number of Islands.md,f
+leetcode/206. Reverse Linked List.md,f
+leetcode/23. Merge k Sorted Lists.md,f
+leetcode/239. Sliding Window Maximum.md,f
+leetcode/242. Valid Anagram.md,f
+leetcode/301. Remove Invalid Parentheses.md,f
+leetcode/309. Best Time to Buy and Sell Stock with Cooldown.md,f
+leetcode/33. Search in Rotated Sorted Array.md,f
+leetcode/347. Top K Frequent Elements.md,f
+leetcode/374. Guess Number Higher or Lower.md,f
+leetcode/424. Longest Repeating Character Replacement.md,f
+leetcode/438. Find All Anagrams in a String.md,f
+leetcode/480. Sliding Window Median.md,f
+leetcode/49. Group Anagrams.md,f
+leetcode/56. Merge Intervals.md,f
+leetcode/637. Average of Levels in Binary Tree.md,f
+leetcode/692. Top K Frequent Words.md,f
+leetcode/704. Binary Search.md,f
+leetcode/714. Best Time to Buy and Sell Stock with Transaction Fee.md,f
+leetcode/74. Search a 2D Matrix.md,f
+leetcode/763. Partition Labels.md,f
+leetcode/81. Search in Rotated Sorted Array II.md,f

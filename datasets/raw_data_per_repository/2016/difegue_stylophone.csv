@@ -1,0 +1,84 @@
+.gitignore,f
+.travis.yml,f
+LICENSE,f
+LibMpc.sln,f
+LibMpc,d
+LibMpc/Commands,d
+LibMpc/Commands/Commands.Database.cs,f
+LibMpc/Commands/Commands.Output.cs,f
+LibMpc/Commands/Commands.Playlists.cs,f
+LibMpc/Commands/Commands.Reflection.cs,f
+LibMpc/Commands/IMpcCommand.cs,f
+LibMpc/Constants.cs,f
+LibMpc/Exception.cs,f
+LibMpc/LibMpc.xproj,f
+LibMpc/Message,d
+LibMpc/Message/MpdMessage.cs,f
+LibMpc/Message/MpdRequest.cs,f
+LibMpc/Message/MpdResponse.cs,f
+LibMpc/Message/MpdResponseState.cs,f
+LibMpc/Mpc.cs,f
+LibMpc/MpcConnection.cs,f
+LibMpc/MpdDirectoryListing.cs,f
+LibMpc/MpdStatistics.cs,f
+LibMpc/MpdStatus.cs,f
+LibMpc/Properties,d
+LibMpc/Properties/AssemblyInfo.cs,f
+LibMpc/Tags,d
+LibMpc/Tags/FindTags.cs,f
+LibMpc/Tags/MpdTags.cs,f
+LibMpc/Tags/Tag.cs,f
+LibMpc/Types,d
+LibMpc/Types/IMpdFile.cs,f
+LibMpc/Types/MpdDecoderPlugin.cs,f
+LibMpc/Types/MpdDirectory.cs,f
+LibMpc/Types/MpdFile.cs,f
+LibMpc/Types/MpdOutput.cs,f
+LibMpc/Types/MpdPlaylist.cs,f
+LibMpc/project.json,f
+LibMpcTest,d
+LibMpcTest/LibMpcTest.cs,f
+LibMpcTest/LibMpcTest.xproj,f
+LibMpcTest/MpcMock.cs,f
+LibMpcTest/MpdConf.cs,f
+LibMpcTest/MpdMock.cs,f
+LibMpcTest/Properties,d
+LibMpcTest/Properties/AssemblyInfo.cs,f
+LibMpcTest/Server,d
+LibMpcTest/Server/Music,d
+LibMpcTest/Server/Music/A long name directory with some spaces,d
+LibMpcTest/Server/Music/A long name directory with some spaces/Ghost-Sounds.mp3,f
+LibMpcTest/Server/Music/A long name directory with some spaces/Sub Directory Two,d
+LibMpcTest/Server/Music/A long name directory with some spaces/Sub Directory Two/short-trouser-pants-zip-closing.mp3,f
+LibMpcTest/Server/Music/A long name directory with some spaces/Sub Directory Two/starting-engine-Ford-Mondeo-Mk-3-diesel.mp3,f
+LibMpcTest/Server/Music/A long name directory with some spaces/pouring-water-into-mug-of-coffee.mp3,f
+LibMpcTest/Server/Music/Directory With Spaces,d
+LibMpcTest/Server/Music/Directory With Spaces/SubDirectory One,d
+LibMpcTest/Server/Music/Directory With Spaces/SubDirectory One/central-locking-Ford-Mondeo-Mk-3.mp3,f
+LibMpcTest/Server/Music/Directory With Spaces/coin-spin-light.mp3,f
+LibMpcTest/Server/Music/Directory With Spaces/finger-snap-click.mp3,f
+LibMpcTest/Server/Music/Directory,d
+LibMpcTest/Server/Music/Directory/2-Kids-Laughing.mp3,f
+LibMpcTest/Server/Music/Directory/ambient-noise-server-room.mp3,f
+LibMpcTest/Server/Music/_My Directory,d
+LibMpcTest/Server/Music/_My Directory/gas-fire-lighting.mp3,f
+LibMpcTest/Server/Music/teaspoon-stirring-mug-of-coffee.mp3,f
+LibMpcTest/Server/Music/whistle-kettle-boiling.mp3,f
+LibMpcTest/Server/Music/wine-glass-double-chink-clink-cheers.mp3,f
+LibMpcTest/Server/OpenAL32.dll,f
+LibMpcTest/Server/Playlists,d
+LibMpcTest/Server/Playlists/Playlist One.m3u,f
+LibMpcTest/Server/Playlists/Playlist Two.m3u,f
+LibMpcTest/Server/Playlists/_My Playlist.m3u,f
+LibMpcTest/Server/mpd.db,f
+LibMpcTest/Server/mpd.exe,f
+LibMpcTest/Server/openal-info.exe,f
+LibMpcTest/Server/winmm-info.exe,f
+LibMpcTest/TestOutput.cs,f
+LibMpcTest/Tests,d
+LibMpcTest/Tests/DatabaseCommandsTest.cs,f
+LibMpcTest/Tests/OutputCommandsTest.cs,f
+LibMpcTest/Tests/PlaylistsCommandsTest.cs,f
+LibMpcTest/Tests/ReflectionCommandsTest.cs,f
+LibMpcTest/project.json,f
+README.md,f

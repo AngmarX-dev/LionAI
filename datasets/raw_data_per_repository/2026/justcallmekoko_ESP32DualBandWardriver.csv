@@ -1,0 +1,62 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/wardriver_build_parallel.yml,f
+C5_Py_Flasher,d
+C5_Py_Flasher/bins,d
+C5_Py_Flasher/bins/bootloader.bin,f
+C5_Py_Flasher/bins/jcmk_c5_wardriver_v2_2_0.bin,f
+C5_Py_Flasher/bins/partitions.bin,f
+C5_Py_Flasher/c5_flasher.py,f
+LICENSE,f
+README.md,f
+images,d
+images/18650.png,f
+images/c5_wardriver.png,f
+images/c5_wardriver_version.png,f
+images/esp32-c5.png,f
+images/gps.png,f
+images/jcmk.png,f
+images/justcallmekoko.png,f
+images/justcallmekokollc_com.png,f
+mechanical,d
+mechanical/design,d
+mechanical/design/USB-C.dxf,f
+mechanical/printfiles,d
+mechanical/printfiles/STL,d
+mechanical/printfiles/STL/Antenna Marking Tool.stl,f
+mechanical/printfiles/STL/Faceplate.stl,f
+mechanical/printfiles/STL/GPS Antenna Lid.stl,f
+mechanical/printfiles/STL/Main Body (External GPS Antenna).stl,f
+mechanical/printfiles/STL/Main Body (SLS).stl,f
+mechanical/printfiles/STL/Main Body.stl,f
+mechanical/printfiles/STL/Pelican1170,d
+mechanical/printfiles/STL/Pelican1170/Cluster Insert (Left).stl,f
+mechanical/printfiles/STL/Pelican1170/Cluster Insert (Right).stl,f
+mechanical/printfiles/STL/Switch.stl,f
+src,d
+src/BatteryInterface.cpp,f
+src/BatteryInterface.h,f
+src/Buffer.cpp,f
+src/Buffer.h,f
+src/GpsInterface.cpp,f
+src/GpsInterface.h,f
+src/SDInterface.cpp,f
+src/SDInterface.h,f
+src/Switches.cpp,f
+src/Switches.h,f
+src/WiFiOps.cpp,f
+src/WiFiOps.h,f
+src/assets.h,f
+src/configs.h,f
+src/display.cpp,f
+src/display.h,f
+src/logger.cpp,f
+src/logger.h,f
+src/settings.cpp,f
+src/settings.h,f
+src/src.ino,f
+src/ui.cpp,f
+src/ui.h,f
+src/utils.cpp,f
+src/utils.h,f

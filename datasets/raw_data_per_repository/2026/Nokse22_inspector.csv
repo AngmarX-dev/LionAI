@@ -1,0 +1,77 @@
+.github,d
+.github/FUNDING.yml,f
+.github/workflows,d
+.github/workflows/flatpak.yml,f
+.github/workflows/snap.yml,f
+.github/workflows/spelling.yml,f
+.gitignore,f
+COPYING,f
+README.md,f
+data,d
+data/gtk,d
+data/gtk/help-overlay.cmb,f
+data/gtk/help-overlay.ui,f
+data/icons,d
+data/icons/16x16,d
+data/icons/16x16/actions,d
+data/icons/16x16/actions/arrow-circular-top-right-symbolic.svg,f
+data/icons/hicolor,d
+data/icons/hicolor/scalable,d
+data/icons/hicolor/scalable/apps,d
+data/icons/hicolor/scalable/apps/io.github.nokse22.inspector.Devel.svg,f
+data/icons/hicolor/scalable/apps/io.github.nokse22.inspector.svg,f
+data/icons/hicolor/symbolic,d
+data/icons/hicolor/symbolic/apps,d
+data/icons/hicolor/symbolic/apps/io.github.nokse22.inspector-symbolic.svg,f
+data/icons/io.github.nokse22.inspector.Source.svg,f
+data/icons/meson.build,f
+data/inspector.gresource.xml,f
+data/io.github.nokse22.inspector.appdata.xml.in,f
+data/io.github.nokse22.inspector.desktop.in,f
+data/io.github.nokse22.inspector.gschema.xml,f
+data/meson.build,f
+data/resources,d
+data/resources/screenshot 1.png,f
+data/resources/screenshot 2.png,f
+data/resources/screenshot 3.png,f
+data/resources/screenshot 4.png,f
+data/resources/screenshot 5.png,f
+data/resources/screenshot 6.png,f
+data/resources/screenshot 7.png,f
+data/resources/screenshot 8.png,f
+data/resources/screenshot 9.png,f
+data/style.css,f
+data/ui,d
+data/ui/window.ui,f
+io.github.nokse22.inspector.json,f
+meson.build,f
+po,d
+po/LINGUAS,f
+po/POTFILES,f
+po/cs.po,f
+po/de.po,f
+po/fr.po,f
+po/hi.po,f
+po/inspector.pot,f
+po/it.po,f
+po/meson.build,f
+po/nb.po,f
+po/nl.po,f
+po/pl.po,f
+po/pt_BR.po,f
+po/ru.po,f
+po/sr.po,f
+po/sr@latin.po,f
+po/tr.po,f
+po/uk.po,f
+po/zh_CN.po,f
+python3-markdown-it-py.json,f
+python3-weasyprint.json,f
+snap,d
+snap/snapcraft.yaml,f
+src,d
+src/__init__.py,f
+src/inspector.in,f
+src/main.py,f
+src/meson.build,f
+src/window.py,f

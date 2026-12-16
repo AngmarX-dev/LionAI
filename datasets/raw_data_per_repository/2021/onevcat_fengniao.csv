@@ -1,0 +1,170 @@
+.gitignore,f
+.travis.yml,f
+LICENSE,f
+Package.resolved,f
+Package.swift,f
+Package@swift-4.2.swift,f
+Package@swift-5.0.swift,f
+README.md,f
+Sources,d
+Sources/FengNiao,d
+Sources/FengNiao/CommandPrompt.swift,f
+Sources/FengNiao/main.swift,f
+Sources/FengNiaoKit,d
+Sources/FengNiaoKit/ExtensionFindProcess.swift,f
+Sources/FengNiaoKit/Extensions.swift,f
+Sources/FengNiaoKit/FengNiao.swift,f
+Sources/FengNiaoKit/FileSearchRule.swift,f
+Tests,d
+Tests/FengNiaoKitTests,d
+Tests/FengNiaoKitTests/FengNiaoKitSpec.swift,f
+Tests/FengNiaoKitTests/FengNiaoKitTests.swift,f
+Tests/FengNiaoTests,d
+Tests/FengNiaoTests/FengNiaoTests.swift,f
+Tests/Fixtures,d
+Tests/Fixtures/DeleteFiles,d
+Tests/Fixtures/DeleteFiles/Folder,d
+Tests/Fixtures/DeleteFiles/Folder/file_inside_folder,f
+Tests/Fixtures/DeleteFiles/file_in_root,f
+Tests/Fixtures/DeleteReference,d
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj,d
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/CommandLineKit_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/FengNiaoKitTests_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/FengNiaoKit_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/FengNiaoTests_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/PathKit_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/Rainbow_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/Spectre_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/Swiftline_Info.plist,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/project.pbxproj,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/project.xcworkspace,d
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/xcshareddata,d
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/xcshareddata/xcschemes,d
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/xcshareddata/xcschemes/FengNiao.xcscheme,f
+Tests/Fixtures/DeleteReference/FengNiao.xcodeproj/xcshareddata/xcschemes/xcschememanagement.plist,f
+Tests/Fixtures/FileInfo,d
+Tests/Fixtures/FileInfo/SubFolder,d
+Tests/Fixtures/FileInfo/SubFolder/file_1234_bytes,f
+Tests/Fixtures/FileInfo/file_0_byte,f
+Tests/Fixtures/FileInfo/file_1_byte,f
+Tests/Fixtures/FileStringSearcher,d
+Tests/Fixtures/FileStringSearcher/sample.m,f
+Tests/Fixtures/FileStringSearcher/sample.mm,f
+Tests/Fixtures/FileStringSearcher/sample.storyboard,f
+Tests/Fixtures/FileStringSearcher/sample.swift,f
+Tests/Fixtures/FileStringSearcher/sample.txt,f
+Tests/Fixtures/FileStringSearcher/sample.xib,f
+Tests/Fixtures/FindProcess,d
+Tests/Fixtures/FindProcess/Folder1,d
+Tests/Fixtures/FindProcess/Folder1/Ignore,d
+Tests/Fixtures/FindProcess/Folder1/Ignore/ignore_in_folder.png,f
+Tests/Fixtures/FindProcess/Folder1/SubFolder,d
+Tests/Fixtures/FindProcess/Folder1/SubFolder/file3.jpg,f
+Tests/Fixtures/FindProcess/Folder1/file2.png,f
+Tests/Fixtures/FindProcess/Folder1/ignore_ext.swift,f
+Tests/Fixtures/FindProcess/Folder2,d
+Tests/Fixtures/FindProcess/Folder2/file4.jpg,f
+Tests/Fixtures/FindProcess/Folder2/ignore_file.jpg,f
+Tests/Fixtures/FindProcess/file1.png,f
+Tests/Fixtures/PbxprojSearcher,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher.xcodeproj,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher.xcodeproj/project.pbxproj,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher.xcodeproj/project.xcworkspace,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher.xcodeproj/project.xcworkspace/xcshareddata,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/AppDelegate.h,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/AppDelegate.m,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/Assets.xcassets,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/Assets.xcassets/AppIcon.appiconset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/Assets.xcassets/AppIcon.appiconset/file1.png,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/Assets.xcassets/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/Info.plist,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/FengNiaoPbxprojSearcher/main.m,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Circular.imageset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Circular.imageset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Extra Large.imageset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Modular.imageset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Modular.imageset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Complication.complicationset/Utilitarian.imageset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Assets.xcassets/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/ComplicationController.h,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/ComplicationController.m,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/ExtensionDelegate.h,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/ExtensionDelegate.m,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/Info.plist,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/InterfaceController.h,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/InterfaceController.m,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/NotificationController.h,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao Extension/NotificationController.m,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao/Assets.xcassets,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao/Assets.xcassets/AppIcon.appiconset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao/Assets.xcassets/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao/Base.lproj,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao/Base.lproj/Interface.storyboard,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/WatchAppFengNiao/Info.plist,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/Assets.xcassets,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/Assets.xcassets/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/Assets.xcassets/iMessage App Icon.stickersiconset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/Assets.xcassets/iMessage App Icon.stickersiconset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/Assets.xcassets/iMessage App Icon.stickersiconset/file1.png,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/Info.plist,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/MessagesViewController.h,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessage2FengNiao/MessagesViewController.m,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/Assets.xcassets,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/Assets.xcassets/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/Assets.xcassets/MessagesIcon.stickersiconset,d
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/Assets.xcassets/MessagesIcon.stickersiconset/Contents.json,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/Assets.xcassets/MessagesIcon.stickersiconset/file1.png,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/Info.plist,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/MessagesViewController.h,f
+Tests/Fixtures/PbxprojSearcher/FengNiaoPbxprojSearcher/iMessageFengNiao/MessagesViewController.m,f
+Tests/Fixtures/PlistSearcher,d
+Tests/Fixtures/PlistSearcher/sample-Info.plist,f
+Tests/Fixtures/ResourcesInBundle,d
+Tests/Fixtures/ResourcesInBundle/Assets.xcassets,d
+Tests/Fixtures/ResourcesInBundle/Assets.xcassets/icon.appiconset,d
+Tests/Fixtures/ResourcesInBundle/Assets.xcassets/icon.appiconset/icon.png,f
+Tests/Fixtures/ResourcesInBundle/Assets.xcassets/image.imageset,d
+Tests/Fixtures/ResourcesInBundle/Assets.xcassets/image.imageset/imageInSet.png,f
+Tests/Fixtures/ResourcesInBundle/Assets.xcassets/launch.launchimage,d
+Tests/Fixtures/ResourcesInBundle/Assets.xcassets/launch.launchimage/launch.png,f
+Tests/Fixtures/ResourcesInBundle/Bundle.bundle,d
+Tests/Fixtures/ResourcesInBundle/Bundle.bundle/bundle.png,f
+Tests/Fixtures/ResourcesInBundle/Ignore,d
+Tests/Fixtures/ResourcesInBundle/Ignore/ignore.png,f
+Tests/Fixtures/ResourcesInBundle/folder.png,d
+Tests/Fixtures/ResourcesInBundle/folder.png/placeholder,f
+Tests/Fixtures/ResourcesInBundle/normal.png,f
+Tests/Fixtures/ResourcesSuffix,d
+Tests/Fixtures/ResourcesSuffix/cloud.png,f
+Tests/Fixtures/ResourcesSuffix/image@2x.png,f
+Tests/Fixtures/ResourcesSuffix/image@3x.png,f
+Tests/Fixtures/SimpleResource,d
+Tests/Fixtures/SimpleResource/file1.png,f
+Tests/Fixtures/SimpleResource/file2.jpg,f
+Tests/Fixtures/SimpleResource/images.imageset,d
+Tests/Fixtures/SimpleResource/images.imageset/file1.png,f
+Tests/Fixtures/SubFolderSearcher,d
+Tests/Fixtures/SubFolderSearcher/SubFolder1,d
+Tests/Fixtures/SubFolderSearcher/SubFolder1/sample.m,f
+Tests/Fixtures/SubFolderSearcher/SubFolder2,d
+Tests/Fixtures/SubFolderSearcher/SubFolder2/sample.xib,f
+Tests/LinuxMain.swift,f
+codecov.yml,f
+install.sh,f
+logo.png,f

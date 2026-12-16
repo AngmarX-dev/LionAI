@@ -1,0 +1,110 @@
+.gitignore,f
+.swiftlint.yml,f
+.swiftpm,d
+.swiftpm/xcode,d
+.swiftpm/xcode/package.xcworkspace,d
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata,f
+ApphudSDK.podspec,f
+ApphudSDK,d
+ApphudSDK/Apphud.swift,f
+ApphudSDK/ApphudDelegate.swift,f
+ApphudSDK/ApphudError.swift,f
+ApphudSDK/ApphudExtensions.swift,f
+ApphudSDK/ApphudGroup.swift,f
+ApphudSDK/ApphudHttpClient.swift,f
+ApphudSDK/ApphudInternal+Attribution.swift,f
+ApphudSDK/ApphudInternal+Eligibility.swift,f
+ApphudSDK/ApphudInternal+Product.swift,f
+ApphudSDK/ApphudInternal+Purchase.swift,f
+ApphudSDK/ApphudInternal+UserUpdate.swift,f
+ApphudSDK/ApphudInternal.swift,f
+ApphudSDK/ApphudKeychain.swift,f
+ApphudSDK/ApphudLoggerService.swift,f
+ApphudSDK/ApphudNonRenewingPurchase.swift,f
+ApphudSDK/ApphudPaywall.swift,f
+ApphudSDK/ApphudProduct.swift,f
+ApphudSDK/ApphudPurchaseResult.swift,f
+ApphudSDK/ApphudReceipt.swift,f
+ApphudSDK/ApphudRule.swift,f
+ApphudSDK/ApphudScreen.swift,f
+ApphudSDK/ApphudStoreKitWrapper.swift,f
+ApphudSDK/ApphudSubscription.swift,f
+ApphudSDK/ApphudUI,d
+ApphudSDK/ApphudUI/ApphudNavigationController.swift,f
+ApphudSDK/ApphudUI/ApphudRulesManager.swift,f
+ApphudSDK/ApphudUI/ApphudScreenController+Extensions.swift,f
+ApphudSDK/ApphudUI/ApphudScreenController+Macros.swift,f
+ApphudSDK/ApphudUI/ApphudScreenController.swift,f
+ApphudSDK/ApphudUI/ApphudUIDelegate.swift,f
+ApphudSDK/ApphudUser.swift,f
+ApphudSDK/ApphudUserProperty.swift,f
+ApphudSDK/ApphudUserPropertyKey.swift,f
+ApphudSDK/ApphudUtils.swift,f
+Example,d
+Example/.gitignore,f
+Example/ApphudSDKDemo.xcodeproj,d
+Example/ApphudSDKDemo.xcodeproj/project.pbxproj,f
+Example/ApphudSDKDemo.xcodeproj/project.xcworkspace,d
+Example/ApphudSDKDemo.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Example/ApphudSDKDemo.xcodeproj/project.xcworkspace/xcshareddata,d
+Example/ApphudSDKDemo.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Example/ApphudSDKDemo.xcodeproj/xcshareddata,d
+Example/ApphudSDKDemo.xcodeproj/xcshareddata/xcschemes,d
+Example/ApphudSDKDemo.xcodeproj/xcshareddata/xcschemes/ApphudSDKDemo.xcscheme,f
+Example/ApphudSDKDemo.xcodeproj/xcshareddata/xcschemes/StoreKitApphudSDKDemo.xcscheme,f
+Example/ApphudSDKDemo.xcworkspace,d
+Example/ApphudSDKDemo.xcworkspace/contents.xcworkspacedata,f
+Example/ApphudSDKDemo.xcworkspace/xcshareddata,d
+Example/ApphudSDKDemo.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Example/ApphudSDKDemo,d
+Example/ApphudSDKDemo/AppDelegate.swift,f
+Example/ApphudSDKDemo/ApphudDemoApp.entitlements,f
+Example/ApphudSDKDemo/Assets.xcassets,d
+Example/ApphudSDKDemo/Assets.xcassets/AppIcon.appiconset,d
+Example/ApphudSDKDemo/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Example/ApphudSDKDemo/Assets.xcassets/Contents.json,f
+Example/ApphudSDKDemo/Base.lproj,d
+Example/ApphudSDKDemo/Base.lproj/LaunchScreen.storyboard,f
+Example/ApphudSDKDemo/Base.lproj/Main.storyboard,f
+Example/ApphudSDKDemo/Configuration.storekit,f
+Example/ApphudSDKDemo/ContentViewController.swift,f
+Example/ApphudSDKDemo/Extensions.swift,f
+Example/ApphudSDKDemo/Info.plist,f
+Example/ApphudSDKDemo/PaywallCollectionViewCell.swift,f
+Example/ApphudSDKDemo/PaywallViewController.swift,f
+Example/ApphudSDKDemo/Router.swift,f
+Example/ApphudSDKDemo/ViewController.swift,f
+Example/Podfile,f
+Example/Podfile.lock,f
+Example/Pods,d
+Example/Pods/Local Podspecs,d
+Example/Pods/Local Podspecs/ApphudSDK.podspec.json,f
+Example/Pods/Manifest.lock,f
+Example/Pods/Pods.xcodeproj,d
+Example/Pods/Pods.xcodeproj/project.pbxproj,f
+Example/Pods/Target Support Files,d
+Example/Pods/Target Support Files/ApphudSDK,d
+Example/Pods/Target Support Files/ApphudSDK/ApphudSDK-Info.plist,f
+Example/Pods/Target Support Files/ApphudSDK/ApphudSDK-dummy.m,f
+Example/Pods/Target Support Files/ApphudSDK/ApphudSDK-prefix.pch,f
+Example/Pods/Target Support Files/ApphudSDK/ApphudSDK-umbrella.h,f
+Example/Pods/Target Support Files/ApphudSDK/ApphudSDK.debug.xcconfig,f
+Example/Pods/Target Support Files/ApphudSDK/ApphudSDK.modulemap,f
+Example/Pods/Target Support Files/ApphudSDK/ApphudSDK.release.xcconfig,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo,d
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-Info.plist,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-acknowledgements.markdown,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-acknowledgements.plist,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-dummy.m,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-frameworks-Debug-input-files.xcfilelist,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-frameworks-Debug-output-files.xcfilelist,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-frameworks-Release-input-files.xcfilelist,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-frameworks-Release-output-files.xcfilelist,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-frameworks.sh,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo-umbrella.h,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo.debug.xcconfig,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo.modulemap,f
+Example/Pods/Target Support Files/Pods-ApphudSDKDemo/Pods-ApphudSDKDemo.release.xcconfig,f
+LICENSE,f
+Package.swift,f
+README.md,f

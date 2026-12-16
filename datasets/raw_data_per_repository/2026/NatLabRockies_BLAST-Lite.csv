@@ -1,0 +1,160 @@
+.gitignore,f
+.readthedocs.yml,f
+LICENSE,f
+MATLAB BLAST-Lite,d
+MATLAB BLAST-Lite/Application profiles,d
+MATLAB BLAST-Lite/Application profiles/FCR_1PE_LFP.mat,f
+MATLAB BLAST-Lite/Application profiles/PS_3Cluster_1.mat,f
+MATLAB BLAST-Lite/Application profiles/PVBESS_FeedInDamp.mat,f
+MATLAB BLAST-Lite/Application profiles/commercial_ev.csv,f
+MATLAB BLAST-Lite/Application profiles/commercial_ev_lowdod.csv,f
+MATLAB BLAST-Lite/Application profiles/personal_ev_largebatt.csv,f
+MATLAB BLAST-Lite/Application profiles/personal_ev_smallbatt.csv,f
+MATLAB BLAST-Lite/Application profiles/sources.txt,f
+MATLAB BLAST-Lite/Climate data,d
+MATLAB BLAST-Lite/Climate data/Top100MSA_hourlyClimateData.mat,f
+MATLAB BLAST-Lite/Functions,d
+MATLAB BLAST-Lite/Functions/func_LifeMdl_LoadParameters.m,f
+MATLAB BLAST-Lite/Functions/func_LifeMdl_StressStatistics.m,f
+MATLAB BLAST-Lite/Functions/func_LifeMdl_UpdateOutput.m,f
+MATLAB BLAST-Lite/Functions/func_LifeMdl_UpdateStates.m,f
+MATLAB BLAST-Lite/Functions/func_ThrowOutBadData.m,f
+MATLAB BLAST-Lite/Functions/rainflow.m,f
+MATLAB BLAST-Lite/Functions/rainflow.mexw32,f
+MATLAB BLAST-Lite/Functions/rainflow.mexw64,f
+MATLAB BLAST-Lite/Functions/sig2ext.m,f
+MATLAB BLAST-Lite/Model_NMC_Gr.m,f
+MATLAB BLAST-Lite/README.txt,f
+MATLAB BLAST-Lite/simulate_battery_aging.m,f
+NOTICE,f
+README.md,f
+SWR-22-69.docx,f
+assets,d
+assets/ev_life_summary.png,f
+assets/example_battery_control.png,f
+assets/example_battery_life.png,f
+assets/example_thesholds.png,f
+assets/example_uncertainty.png,f
+assets/icon-blast.jpg,f
+assets/optimal_battery_sizing.png,f
+assets/stationary_storage_summary.png,f
+blast,d
+blast/__init__.py,f
+blast/models,d
+blast/models/__init__.py,f
+blast/models/_available_models.py,f
+blast/models/degradation_model.py,f
+blast/models/lfp_gr_250AhPrismatic_2019.py,f
+blast/models/lfp_gr_SonyMurata3Ah_2018.py,f
+blast/models/lmo_gr_NissanLeaf66Ah_2ndLife_2020.py,f
+blast/models/nca_gr_Panasonic3Ah_2018.py,f
+blast/models/nca_grsi_SonyMurata2p5Ah_2023.py,f
+blast/models/nmc111_gr_Kokam75Ah_2017.py,f
+blast/models/nmc111_gr_Sanyo2Ah_2014.py,f
+blast/models/nmc622_gr_DENSO50Ah_2021.py,f
+blast/models/nmc811_grSi_LGM50_5Ah_2021.py,f
+blast/models/nmc811_grSi_LGMJ1_4Ah_2020.py,f
+blast/models/nmc_gr_50Ah_B1_2020.py,f
+blast/models/nmc_gr_50Ah_B2_2020.py,f
+blast/models/nmc_gr_75Ah_A_2019.py,f
+blast/models/nmc_lto_10Ah_2020.py,f
+blast/utils,d
+blast/utils/__init__.py,f
+blast/utils/demo.py,f
+blast/utils/functions.py,f
+blast/utils/rainflow.py,f
+docs,d
+docs/Makefile,f
+docs/make.bat,f
+docs/source,d
+docs/source/autoapi,d
+docs/source/autoapi/blast,d
+docs/source/autoapi/blast/index.rst,f
+docs/source/autoapi/blast/models,d
+docs/source/autoapi/blast/models/degradation_model,d
+docs/source/autoapi/blast/models/degradation_model/index.rst,f
+docs/source/autoapi/blast/models/index.rst,f
+docs/source/autoapi/blast/models/lfp_gr_250AhPrismatic_2019,d
+docs/source/autoapi/blast/models/lfp_gr_250AhPrismatic_2019/index.rst,f
+docs/source/autoapi/blast/models/lfp_gr_SonyMurata3Ah_2018,d
+docs/source/autoapi/blast/models/lfp_gr_SonyMurata3Ah_2018/index.rst,f
+docs/source/autoapi/blast/models/lmo_gr_NissanLeaf66Ah_2ndLife_2020,d
+docs/source/autoapi/blast/models/lmo_gr_NissanLeaf66Ah_2ndLife_2020/index.rst,f
+docs/source/autoapi/blast/models/nca_gr_Panasonic3Ah_2018,d
+docs/source/autoapi/blast/models/nca_gr_Panasonic3Ah_2018/index.rst,f
+docs/source/autoapi/blast/models/nca_grsi_SonyMurata2p5Ah_2023,d
+docs/source/autoapi/blast/models/nca_grsi_SonyMurata2p5Ah_2023/index.rst,f
+docs/source/autoapi/blast/models/nmc111_gr_Kokam75Ah_2017,d
+docs/source/autoapi/blast/models/nmc111_gr_Kokam75Ah_2017/index.rst,f
+docs/source/autoapi/blast/models/nmc111_gr_Sanyo2Ah_2014,d
+docs/source/autoapi/blast/models/nmc111_gr_Sanyo2Ah_2014/index.rst,f
+docs/source/autoapi/blast/models/nmc811_grSi_LGMJ1_4Ah_2020,d
+docs/source/autoapi/blast/models/nmc811_grSi_LGMJ1_4Ah_2020/index.rst,f
+docs/source/autoapi/blast/models/nmc_gr_50Ah_B1_2020,d
+docs/source/autoapi/blast/models/nmc_gr_50Ah_B1_2020/index.rst,f
+docs/source/autoapi/blast/models/nmc_gr_50Ah_B2_2020,d
+docs/source/autoapi/blast/models/nmc_gr_50Ah_B2_2020/index.rst,f
+docs/source/autoapi/blast/models/nmc_gr_75Ah_A_2019,d
+docs/source/autoapi/blast/models/nmc_gr_75Ah_A_2019/index.rst,f
+docs/source/autoapi/blast/models/nmc_lto_10Ah_2020,d
+docs/source/autoapi/blast/models/nmc_lto_10Ah_2020/index.rst,f
+docs/source/autoapi/blast/utils,d
+docs/source/autoapi/blast/utils/demo,d
+docs/source/autoapi/blast/utils/demo/index.rst,f
+docs/source/autoapi/blast/utils/functions,d
+docs/source/autoapi/blast/utils/functions/index.rst,f
+docs/source/autoapi/blast/utils/index.rst,f
+docs/source/autoapi/blast/utils/rainflow,d
+docs/source/autoapi/blast/utils/rainflow/index.rst,f
+docs/source/autoapi/index.rst,f
+docs/source/conf.py,f
+docs/source/index.rst,f
+docs/source/pages,d
+docs/source/pages/assets,d
+docs/source/pages/assets/ev_commercial_multiple_models.PNG,f
+docs/source/pages/assets/ev_commercial_profiles.PNG,f
+docs/source/pages/assets/ev_multiple_models.PNG,f
+docs/source/pages/assets/ev_profiles.PNG,f
+docs/source/pages/assets/example_battery_life.png,f
+docs/source/pages/assets/hawaii_temp.PNG,f
+docs/source/pages/assets/icon-blast.jpg,f
+docs/source/pages/assets/q_multiple_models_1.PNG,f
+docs/source/pages/assets/q_multiple_models_2.PNG,f
+docs/source/pages/assets/synthetic_inputs.PNG,f
+docs/source/pages/assets/synthetic_inputs_temp.PNG,f
+docs/source/pages/assets/synthetic_output_efc_q.PNG,f
+docs/source/pages/assets/synthetic_output_q_contributions.PNG,f
+docs/source/pages/assets/synthetic_output_r_contributions.PNG,f
+docs/source/pages/assets/synthetic_output_time_q.PNG,f
+docs/source/pages/readme.rst,f
+docs/source/pages/user_guide.rst,f
+environment.yml,f
+examples,d
+examples/.hscfg,f
+examples/Telsa_Survey_Model3SR.xlsx,f
+examples/TeslaInfo_Model3LR.csv,f
+examples/application profiles,d
+examples/application profiles/Commercial PV-BESS (NREL).csv,f
+examples/application profiles/Commercial peak shaving.csv,f
+examples/application profiles/EV charging support corner charging station.csv,f
+examples/application profiles/EV charging support rental car depot.csv,f
+examples/application profiles/Electric vehicle,d
+examples/application profiles/Electric vehicle/annual_vmt_cdf.csv,f
+examples/application profiles/Electric vehicle/commercial_ev.csv,f
+examples/application profiles/Electric vehicle/personal_ev_combined.csv,f
+examples/application profiles/Electric vehicle/personal_ev_largebatt.csv,f
+examples/application profiles/Electric vehicle/personal_ev_smallbatt.csv,f
+examples/application profiles/Electric vehicle/vehicle annual miles traveled distributions.xlsx,f
+examples/application profiles/Frequency containment reserve.csv,f
+"examples/application profiles/Residential PV-BESS (CA, mild).csv",f
+"examples/application profiles/Residential PV-BESS (Germany, aggressive).csv",f
+examples/application profiles/Telecom backup power and peak shaving.csv,f
+examples/climates,d
+examples/climates/hourly_temperature_miami.csv,f
+examples/climates/nsrdb_honolulu.csv,f
+examples/example.ipynb,f
+examples/example_EV_life.ipynb,f
+examples/example_fast_calculations.ipynb,f
+examples/example_stationary_storage_life.ipynb,f
+pyproject.toml,f
+version.txt,f

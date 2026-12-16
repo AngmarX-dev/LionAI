@@ -1,0 +1,381 @@
+.gitignore,f
+Minimig.qpf,f
+Minimig.qsf,f
+Minimig.sdc,f
+Minimig.srf,f
+Minimig.sv,f
+Minimig_Q13.qpf,f
+Minimig_Q13.qsf,f
+Minimig_Q13.srf,f
+README.md,f
+TODO,f
+clean.bat,f
+doc,d
+doc/amiga,d
+doc/amiga/Amiga System Memory Map.htm,f
+doc/amiga/aga,d
+doc/amiga/aga/A1200FuncSpec.txt,f
+doc/amiga/aga/AGA Registers.pdf,f
+doc/amiga/aga/AGA.guide,f
+doc/amiga/aga/Action's guide to AGA fixing software!.mht,f
+doc/amiga/aga/Mysterious Ways - How to Code the Amiga - AGA Chipset.mht,f
+doc/amiga/aga/RandyAGA.txt,f
+doc/amiga/aga/aga_guide.lha,f
+doc/amiga/ahi,d
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world.html",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files",d
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(1).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(10).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(11).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(12).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(13).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(14).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(15).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(2).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(3).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(4).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(5).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(6).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(7).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(8).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index(9).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/index.php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/load(1).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/load(2).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/load(3).php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/load.php",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/poweredby_mediawiki_88x31.png",f
+"doc/amiga/ahi/Aros_Developer_AHIDrivers - Wikibooks, open books for an open world_files/wikimedia-button.png",f
+doc/amiga/ahi/ahisrc.tar.gz,f
+doc/amiga/ahi/m68k-amigaos-ahidev.lha,f
+doc/amiga/ahi/m68k-amigaos-ahiusr.lha,f
+doc/amiga/amiga_docs_links.txt,f
+doc/avnet-spartan3,d
+doc/avnet-spartan3/48LC16M16A2-75.pdf,f
+doc/avnet-spartan3/ADV7123.pdf,f
+doc/avnet-spartan3/AT24C256W.pdf,f
+doc/avnet-spartan3/CY7C1041V33.pdf,f
+doc/avnet-spartan3/DP83846A.pdf,f
+doc/avnet-spartan3/Release Notes.txt,f
+doc/avnet-spartan3/TE28F128J3C-150.pdf,f
+doc/avnet-spartan3/Xilinx Spartan-3 Evaluation Kit - BOM 021904F.pdf,f
+doc/avnet-spartan3/Xilinx Spartan-3 Evaluation Kit - Schematics 021904F.pdf,f
+doc/avnet-spartan3/Xilinx Spartan-3 Evaluation Kit - Terms & Conditions 0….pdf,f
+doc/avnet-spartan3/Xilinx Spartan-3 Evaluation Kit - User's Guide 022304F.pdf,f
+doc/avnet-spartan3/avbus,d
+doc/avnet-spartan3/avbus/communications_memory_module_schematic_112202F.pdf,f
+doc/avnet-spartan3/avbus/communications_memory_module_user_guide_112202.pdf,f
+doc/avnet-spartan3/avbus/flash_exp-sch.pdf,f
+doc/avnet-spartan3/avbus/flash_exp-ug.pdf,f
+doc/avnet-spartan3/avbus/flash_exp.bom.pdf,f
+doc/avnet-spartan3/avbus/sdram_exp-bom.pdf,f
+doc/avnet-spartan3/avbus/sdram_exp-sch.pdf,f
+doc/avnet-spartan3/avbus/sdram_exp-ug.pdf,f
+doc/avnet-spartan3/avbus/sram_exp-bom.pdf,f
+doc/avnet-spartan3/avbus/sram_exp-sch.pdf,f
+doc/avnet-spartan3/avbus/sram_exp-ug.pdf,f
+doc/avnet-spartan3/sp3_1500_eval.ucf,f
+doc/fpga,d
+doc/fpga/cyc2_cii5v1.pdf,f
+doc/fpga/cyclone3_handbook.pdf,f
+doc/mist,d
+doc/mist/pcb.pdf,f
+doc/mist/schematic.pdf,f
+doc/rtc,d
+doc/rtc/Amiga    world    ... because it is fun and easy! Clock port expander   .htm,f
+"doc/rtc/Clock port - Wikipedia, the free encyclopedia.htm",f
+doc/rtc/Clock port.htm,f
+doc/rtc/OKI MSM6242B.pdf,f
+doc/rtc/a1200clock_1_sm.jpg,f
+doc/rtc/ide64clock_port.pdf,f
+doc/rtc/subway_sw_manual.pdf,f
+extra,d
+extra/AtapiMagic.lha,f
+extra/MiSTerFileSystem.c,f
+extra/MiSTer_share.lha,f
+extra/MountList,f
+extra/bcpl_end.asm,f
+extra/bcpl_start.asm,f
+extra/build.bat,f
+extra/comment_out_sections.py,f
+extra/dummy.c,f
+extra/lhant.exe,f
+extra/messages.h,f
+extra/patch_bin.py,f
+extra/rtg_driver,d
+extra/rtg_driver/.gitignore,f
+extra/rtg_driver/MiSTer.card.asm,f
+extra/rtg_driver/MiSTer_RTG.lha,f
+extra/rtg_driver/build.bat,f
+extra/rtg_driver/include,d
+extra/rtg_driver/include/P96,d
+extra/rtg_driver/include/P96/P96BoardInfo.i,f
+extra/rtg_driver/include/P96/P96CardStruct.i,f
+extra/rtg_driver/include/P96/P96ModeInfo.i,f
+extra/rtg_driver/include/exec,d
+extra/rtg_driver/include/exec/ables.i,f
+extra/rtg_driver/include/exec/alerts.i,f
+extra/rtg_driver/include/exec/devices.i,f
+extra/rtg_driver/include/exec/errors.i,f
+extra/rtg_driver/include/exec/exec.i,f
+extra/rtg_driver/include/exec/exec_lib.i,f
+extra/rtg_driver/include/exec/execbase.i,f
+extra/rtg_driver/include/exec/initializers.i,f
+extra/rtg_driver/include/exec/interrupts.i,f
+extra/rtg_driver/include/exec/io.i,f
+extra/rtg_driver/include/exec/libraries.i,f
+extra/rtg_driver/include/exec/lists.i,f
+extra/rtg_driver/include/exec/macros.i,f
+extra/rtg_driver/include/exec/memory.i,f
+extra/rtg_driver/include/exec/nodes.i,f
+extra/rtg_driver/include/exec/ports.i,f
+extra/rtg_driver/include/exec/resident.i,f
+extra/rtg_driver/include/exec/semaphores.i,f
+extra/rtg_driver/include/exec/strings.i,f
+extra/rtg_driver/include/exec/tasks.i,f
+extra/rtg_driver/include/exec/types.i,f
+extra/rtg_driver/include/hardware,d
+extra/rtg_driver/include/hardware/adkbits.i,f
+extra/rtg_driver/include/hardware/blit.i,f
+extra/rtg_driver/include/hardware/cia.i,f
+extra/rtg_driver/include/hardware/custom.i,f
+extra/rtg_driver/include/hardware/dmabits.i,f
+extra/rtg_driver/include/hardware/intbits.i,f
+extra/rtg_driver/include/lvo,d
+extra/rtg_driver/include/lvo/exec_lib.i,f
+files.qip,f
+gpl.txt,f
+hps_ext.v,f
+releases,d
+releases/Minimig_20170702.rbf,f
+releases/Minimig_20170712.rbf,f
+releases/Minimig_20170716.rbf,f
+releases/Minimig_20170922.rbf,f
+releases/Minimig_20171229.rbf,f
+releases/Minimig_20180106.rbf,f
+releases/Minimig_20180108.rbf,f
+releases/Minimig_20180304.rbf,f
+releases/Minimig_20180407.rbf,f
+releases/Minimig_20180508.rbf,f
+releases/Minimig_20180509.rbf,f
+releases/Minimig_20180513.rbf,f
+releases/Minimig_20180519.rbf,f
+releases/Minimig_20181208.rbf,f
+releases/Minimig_20181215.rbf,f
+releases/Minimig_20181216.rbf,f
+releases/Minimig_20190112.rbf,f
+releases/Minimig_20190120.rbf,f
+releases/Minimig_20190309.rbf,f
+releases/Minimig_20190501.rbf,f
+releases/Minimig_20190502.rbf,f
+releases/Minimig_20190711.rbf,f
+releases/Minimig_20190717.rbf,f
+releases/Minimig_20190912.rbf,f
+releases/Minimig_20190915.rbf,f
+releases/Minimig_20190920.rbf,f
+releases/Minimig_20190922.rbf,f
+releases/Minimig_20190923.rbf,f
+releases/Minimig_20191007.rbf,f
+releases/Minimig_20191013.rbf,f
+releases/Minimig_20191103.rbf,f
+releases/Minimig_20191111.rbf,f
+releases/Minimig_20191117.rbf,f
+releases/Minimig_20191118.rbf,f
+releases/Minimig_20191124.rbf,f
+releases/Minimig_20191204.rbf,f
+releases/Minimig_20191228.rbf,f
+releases/Minimig_20200205.rbf,f
+releases/Minimig_20200327.rbf,f
+releases/Minimig_20200407.rbf,f
+releases/Minimig_20200421.rbf,f
+releases/Minimig_20200423.rbf,f
+releases/Minimig_20200504.rbf,f
+releases/Minimig_20200505.rbf,f
+releases/Minimig_20200529.rbf,f
+releases/Minimig_20200629.rbf,f
+releases/Minimig_20200701.rbf,f
+releases/Minimig_20201022.rbf,f
+releases/Minimig_20201101.rbf,f
+releases/Minimig_20201105.rbf,f
+releases/Minimig_20210109.rbf,f
+releases/Minimig_20210117.rbf,f
+releases/Minimig_20210119.rbf,f
+releases/Minimig_20210224.rbf,f
+releases/Minimig_20210226.rbf,f
+releases/Minimig_20210305.rbf,f
+releases/Minimig_20210630.rbf,f
+releases/Minimig_20210705.rbf,f
+releases/Minimig_20220105.rbf,f
+releases/Minimig_20220108.rbf,f
+releases/Minimig_20220214.rbf,f
+releases/Minimig_20220301.rbf,f
+releases/Minimig_20220326.rbf,f
+releases/Minimig_20220712.rbf,f
+releases/Minimig_20230216.rbf,f
+releases/Minimig_20230816.rbf,f
+releases/Minimig_20231204.rbf,f
+releases/Minimig_20240409.rbf,f
+releases/Minimig_20240912.rbf,f
+releases/Minimig_20250119.rbf,f
+releases/Minimig_20250621.rbf,f
+releases/Minimig_20260220.rbf,f
+releases/WheelDriverAkiko.adf,f
+rtl,d
+rtl/agnus.qip,f
+rtl/agnus.v,f
+rtl/agnus_audiodma.v,f
+rtl/agnus_beamcounter.v,f
+rtl/agnus_bitplanedma.v,f
+rtl/agnus_blitter.v,f
+rtl/agnus_blitter_adrgen.v,f
+rtl/agnus_blitter_barrelshifter.v,f
+rtl/agnus_blitter_fill.v,f
+rtl/agnus_blitter_minterm.v,f
+rtl/agnus_copper.v,f
+rtl/agnus_diskdma.v,f
+rtl/agnus_refresh.v,f
+rtl/agnus_spritedma.v,f
+rtl/akiko.v,f
+rtl/amiga_clk.v,f
+rtl/bram.vhd,f
+rtl/cart.v,f
+rtl/cdda.v,f
+rtl/cia.qip,f
+rtl/cia_int.v,f
+rtl/cia_timera.v,f
+rtl/cia_timerb.v,f
+rtl/cia_timerd.v,f
+rtl/ciaa.v,f
+rtl/ciab.v,f
+rtl/cpu_cache_new.v,f
+rtl/cpu_wrapper.v,f
+rtl/ddram_ctrl.v,f
+rtl/denise.qip,f
+rtl/denise.v,f
+rtl/denise_bitplane_shifter.v,f
+rtl/denise_bitplanes.v,f
+rtl/denise_collision.v,f
+rtl/denise_colortable.v,f
+rtl/denise_colortable_ram_mf.v,f
+rtl/denise_hamgenerator.v,f
+rtl/denise_playfields.v,f
+rtl/denise_spritepriority.v,f
+rtl/denise_sprites.v,f
+rtl/denise_sprites_shifter.v,f
+rtl/fastchip.v,f
+rtl/fpga-toccata,d
+rtl/fpga-toccata/readme.md,f
+rtl/fpga-toccata/sim,d
+rtl/fpga-toccata/sim/toccata,d
+rtl/fpga-toccata/sim/toccata/toccata_top_tb.sv,f
+rtl/fpga-toccata/sim/toccata/toccata_volume_top_tb.sv,f
+rtl/fpga-toccata/toccata.qip,f
+rtl/fpga-toccata/toccata.sv,f
+rtl/fpga-toccata/toccata_capture.sv,f
+rtl/fpga-toccata/toccata_fifo.sv,f
+rtl/fpga-toccata/toccata_playback.sv,f
+rtl/fpga-toccata/toccata_volume.sv,f
+rtl/fx68k,d
+rtl/fx68k/fx68k.qip,f
+rtl/fx68k/fx68k.sdc,f
+rtl/fx68k/fx68k.sv,f
+rtl/fx68k/fx68k.txt,f
+rtl/fx68k/fx68kAlu.sv,f
+rtl/fx68k/microrom.mem,f
+rtl/fx68k/nanorom.mem,f
+rtl/fx68k/uaddrPla.sv,f
+rtl/gary.v,f
+rtl/gayle.qip,f
+rtl/gayle.v,f
+rtl/ide.v,f
+rtl/minimig.v,f
+rtl/minimig_bankmapper.v,f
+rtl/minimig_m68k_bridge.v,f
+rtl/minimig_sram_bridge.v,f
+rtl/minimig_syscontrol.v,f
+rtl/minimig_version.vh,f
+rtl/paula.qip,f
+rtl/paula.v,f
+rtl/paula_audio.v,f
+rtl/paula_audio_channel.v,f
+rtl/paula_audio_mixer.v,f
+rtl/paula_audio_volume.v,f
+rtl/paula_floppy.v,f
+rtl/paula_floppy_fifo.v,f
+rtl/paula_intcontroller.v,f
+rtl/paula_uart.v,f
+rtl/pll.qip,f
+rtl/pll.v,f
+rtl/pll,d
+rtl/pll/pll_0002.qip,f
+rtl/pll/pll_0002.v,f
+rtl/ram.qip,f
+rtl/rtg.v,f
+rtl/sdram_ctrl.v,f
+rtl/tg68k,d
+rtl/tg68k/TG68K.qip,f
+rtl/tg68k/TG68K.vhd,f
+rtl/tg68k/TG68K_ALU.vhd,f
+rtl/tg68k/TG68K_Pack.vhd,f
+rtl/tg68k/TG68KdotC_Kernel.vhd,f
+rtl/userio.v,f
+sys,d
+sys/alsa.sv,f
+sys/arcade_video.v,f
+sys/ascal.vhd,f
+sys/audio_out.v,f
+sys/build_id.tcl,f
+sys/ddr_svc.sv,f
+sys/f2sdram_safe_terminator.sv,f
+sys/gamma_corr.sv,f
+sys/hps_io.sv,f
+sys/hq2x.sv,f
+sys/i2c.v,f
+sys/i2s.v,f
+sys/iir_filter.v,f
+sys/ltc2308.sv,f
+sys/math.sv,f
+sys/mcp23009.sv,f
+sys/mt32pi.sv,f
+sys/osd.v,f
+sys/pll.13.qip,f
+sys/pll_audio.13.qip,f
+sys/pll_audio.qip,f
+sys/pll_audio.v,f
+sys/pll_audio,d
+sys/pll_audio/pll_audio_0002.qip,f
+sys/pll_audio/pll_audio_0002.v,f
+sys/pll_cfg.qip,f
+sys/pll_cfg,d
+sys/pll_cfg/altera_pll_reconfig_core.v,f
+sys/pll_cfg/altera_pll_reconfig_top.v,f
+sys/pll_cfg/pll_cfg.v,f
+sys/pll_cfg/pll_cfg_hdmi.v,f
+sys/pll_hdmi.13.qip,f
+sys/pll_hdmi.qip,f
+sys/pll_hdmi.v,f
+sys/pll_hdmi,d
+sys/pll_hdmi/pll_hdmi_0002.qip,f
+sys/pll_hdmi/pll_hdmi_0002.v,f
+sys/pll_hdmi_adj.vhd,f
+sys/pll_q13.qip,f
+sys/pll_q17.qip,f
+sys/scandoubler.v,f
+sys/scanlines.v,f
+sys/sd_card.sv,f
+sys/shadowmask.sv,f
+sys/sigma_delta_dac.v,f
+sys/spdif.v,f
+sys/sys.qip,f
+sys/sys.tcl,f
+sys/sys_analog.tcl,f
+sys/sys_dual_sdram.tcl,f
+sys/sys_top.sdc,f
+sys/sys_top.v,f
+sys/sysmem.sv,f
+sys/vga_out.sv,f
+sys/video_cleaner.sv,f
+sys/video_freak.sv,f
+sys/video_freezer.sv,f
+sys/video_mixer.sv,f
+sys/yc_out.sv,f

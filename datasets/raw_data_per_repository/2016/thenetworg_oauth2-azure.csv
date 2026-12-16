@@ -1,0 +1,13 @@
+.gitignore,f
+CHANGELOG.md,f
+LICENSE.md,f
+README.md,f
+composer.json,f
+src,d
+src/Grant,d
+src/Grant/JwtBearer.php,f
+src/Provider,d
+src/Provider/Azure.php,f
+src/Provider/AzureResourceOwner.php,f
+src/Token,d
+src/Token/AccessToken.php,f

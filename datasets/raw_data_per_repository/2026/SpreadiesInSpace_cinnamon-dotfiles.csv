@@ -1,0 +1,1877 @@
+Master-Common.sh,f
+README.md,f
+Setup-Arch.sh,f
+Setup-Common.sh,f
+Setup-Fedora-43.sh,f
+Setup-Gentoo.sh,f
+Setup-LMDE-7.sh,f
+Setup-NixOS-25.11.sh,f
+Setup-OpenSUSE-Tumbleweed.sh,f
+Setup-Slackware-Current.sh,f
+Setup-Void.sh,f
+Setup.sh,f
+Theme.sh,f
+boot,d
+boot/grub,d
+boot/grub/themes,d
+boot/grub/themes/gruvbox-dark,d
+boot/grub/themes/gruvbox-dark/background.png,f
+boot/grub/themes/gruvbox-dark/font.pf2,f
+boot/grub/themes/gruvbox-dark/gruvboxlogo.png,f
+boot/grub/themes/gruvbox-dark/icons,d
+boot/grub/themes/gruvbox-dark/icons/antergos.png,f
+boot/grub/themes/gruvbox-dark/icons/arch.png,f
+boot/grub/themes/gruvbox-dark/icons/chakra.png,f
+boot/grub/themes/gruvbox-dark/icons/custom.png,f
+boot/grub/themes/gruvbox-dark/icons/debian.png,f
+boot/grub/themes/gruvbox-dark/icons/deepin.png,f
+boot/grub/themes/gruvbox-dark/icons/elementary.png,f
+boot/grub/themes/gruvbox-dark/icons/fedora.png,f
+boot/grub/themes/gruvbox-dark/icons/gentoo.png,f
+boot/grub/themes/gruvbox-dark/icons/gnu-linux.png,f
+boot/grub/themes/gruvbox-dark/icons/kali.png,f
+boot/grub/themes/gruvbox-dark/icons/kaos.png,f
+boot/grub/themes/gruvbox-dark/icons/korora.png,f
+boot/grub/themes/gruvbox-dark/icons/kubuntu.png,f
+boot/grub/themes/gruvbox-dark/icons/lfs.png,f
+boot/grub/themes/gruvbox-dark/icons/linux-mint.png,f
+boot/grub/themes/gruvbox-dark/icons/lubuntu.png,f
+boot/grub/themes/gruvbox-dark/icons/mageia.png,f
+boot/grub/themes/gruvbox-dark/icons/manjaro.png,f
+boot/grub/themes/gruvbox-dark/icons/opensuse.png,f
+boot/grub/themes/gruvbox-dark/icons/pop-os.png,f
+boot/grub/themes/gruvbox-dark/icons/pop.png,f
+boot/grub/themes/gruvbox-dark/icons/siduction.png,f
+boot/grub/themes/gruvbox-dark/icons/ubuntu.png,f
+boot/grub/themes/gruvbox-dark/icons/windows.png,f
+boot/grub/themes/gruvbox-dark/icons/xubuntu.png,f
+boot/grub/themes/gruvbox-dark/icons/zorin.png,f
+boot/grub/themes/gruvbox-dark/logo.png,f
+boot/grub/themes/gruvbox-dark/select_c.png,f
+boot/grub/themes/gruvbox-dark/select_e.png,f
+boot/grub/themes/gruvbox-dark/select_n.png,f
+boot/grub/themes/gruvbox-dark/select_ne.png,f
+boot/grub/themes/gruvbox-dark/select_nw.png,f
+boot/grub/themes/gruvbox-dark/select_s.png,f
+boot/grub/themes/gruvbox-dark/select_se.png,f
+boot/grub/themes/gruvbox-dark/select_sw.png,f
+boot/grub/themes/gruvbox-dark/select_w.png,f
+boot/grub/themes/gruvbox-dark/theme.txt,f
+etc,d
+etc/environment,f
+etc/libvirt,d
+etc/libvirt/libvirtd.conf,f
+etc/libvirt/qemu.conf,f
+etc/ligthdm,d
+etc/ligthdm/lightdm-gtk-greeter.conf,f
+etc/ligthdm/lightdm.conf.gtk,f
+etc/ligthdm/lightdm.conf.slick,f
+etc/ligthdm/slick-greeter.conf,f
+etc/makepkg.conf,f
+etc/nanorc,f
+etc/nixos,d
+etc/nixos/configuration.nix,f
+etc/pacman.conf,f
+etc/pacman.d,d
+etc/pacman.d/mirrorlist,f
+etc/portage,d
+etc/portage/binrepos.conf,d
+etc/portage/binrepos.conf/gentoo.conf,f
+etc/portage/binrepos.conf/gentoobinhost.conf,f
+etc/portage/make.conf,f
+etc/portage/make.conf.stage3,f
+etc/portage/package.accept_keywords,d
+etc/portage/package.accept_keywords/gpaste,f
+etc/portage/package.accept_keywords/grub-customizer,f
+etc/portage/package.accept_keywords/haruna,f
+etc/portage/package.accept_keywords/kvantum,f
+etc/portage/package.accept_keywords/lightdm-gtk-greeter-settings,f
+etc/portage/package.accept_keywords/timeshift,f
+etc/portage/package.mask,d
+etc/portage/package.mask/brave,f
+etc/portage/package.mask/neovim,f
+etc/portage/package.use,d
+etc/portage/package.use/00video-cards,f
+etc/portage/package.use/ffmpegthumbnailer,f
+etc/portage/package.use/gedit-plugins,f
+etc/portage/package.use/installkernel,f
+etc/portage/package.use/nemo,f
+etc/portage/package.use/pipewire,f
+etc/portage/package.use/pulseaudio,f
+etc/portage/package.use/python,f
+etc/portage/package.use/qemu,f
+etc/portage/package.use/zzz_autounmask,f
+etc/portage/repos.conf,d
+etc/portage/repos.conf/eselect-repo.conf,f
+etc/samba,d
+etc/samba/smb.conf,f
+etc/slackpkg,d
+etc/slackpkg/blacklist,f
+etc/slackpkg/greylist,f
+etc/slackpkg/mirrors,f
+etc/slackpkg/slackpkg.conf,f
+etc/slackpkg/slackpkgplus.conf,f
+etc/slpkg,d
+etc/slpkg/blacklist.toml,f
+etc/slpkg/repositories.toml,f
+etc/slpkg/slpkg.toml,f
+etc/systemd,d
+etc/systemd/system.conf,f
+extra,d
+extra/Cinnamon 6.4 Theme Patch,d
+extra/Cinnamon 6.4 Theme Patch/1670604530-Gruvbox-Dark-BL.zip.orig,f
+extra/Cinnamon 6.4 Theme Patch/assets,d
+extra/Cinnamon 6.4 Theme Patch/assets/add-workspace-active.svg,f
+extra/Cinnamon 6.4 Theme Patch/assets/add-workspace-hover.svg,f
+extra/Cinnamon 6.4 Theme Patch/assets/add-workspace.svg,f
+extra/Cinnamon 6.4 Theme Patch/assets/toggle-off.svg,f
+extra/Cinnamon 6.4 Theme Patch/assets/toggle-on-dark.svg,f
+extra/Cinnamon 6.4 Theme Patch/assets/trash-icon.svg,f
+extra/Cinnamon 6.4 Theme Patch/cinnamon.css,f
+extra/Cinnamon 6.4 Theme Patch/gtk.css,f
+extra/Cinnamon 6.4 Theme Patch/style_changes_cinnamon_6_4.odt,f
+extra/Cinnamon 6.4 Theme Patch/trigger_audio_dialog.sh,f
+extra/ISO,d
+extra/ISO/Install-Arch.sh,f
+extra/ISO/Install-Common.sh,f
+extra/ISO/Install-Fedora-43.sh,f
+extra/ISO/Install-Gentoo.sh,f
+extra/ISO/Install-LMDE-7.sh,f
+extra/ISO/Install-NixOS-25.11.sh,f
+extra/ISO/Install-Slackware-Current.sh,f
+extra/ISO/Install-Void.sh,f
+extra/ISO/Install-openSUSE-Tumbleweed.sh,f
+extra/ISO/Master-Common.sh,f
+extra/Setup-ISO.sh,f
+extra/Setup.sh,f
+extra/brave-gruvbox.sh,f
+extra/cleanup.sh,f
+extra/grub-btrfs-setup,d
+extra/grub-btrfs-setup/Arch.sh,f
+extra/grub-btrfs-setup/Fedora.sh,f
+extra/grub-btrfs-setup/Gentoo.sh,f
+extra/grub-btrfs-setup/LMDE.sh,f
+extra/grub-btrfs-setup/Slackware.sh,f
+extra/grub-btrfs-setup/Void.sh,f
+extra/grub-btrfs-setup/openSUSE.sh,f
+extra/grub-theme-setup,d
+extra/grub-theme-setup/Arch.sh,f
+extra/grub-theme-setup/Fedora.sh,f
+extra/grub-theme-setup/Gentoo.sh,f
+extra/grub-theme-setup/LMDE.sh,f
+extra/grub-theme-setup/NixOS.sh,f
+extra/grub-theme-setup/Slackware.sh,f
+extra/grub-theme-setup/Void.sh,f
+extra/grub-theme-setup/openSUSE.sh,f
+extra/gruvbox-light,d
+extra/gruvbox-light/1670605460-Gruvbox-Light-BL.zip,f
+extra/gruvbox-light/Gruvbox_Light_Brown,d
+extra/gruvbox-light/Gruvbox_Light_Brown/Gruvbox_Light_Brown.kvconfig,f
+extra/gruvbox-light/Gruvbox_Light_Brown/Gruvbox_Light_Brown.svg,f
+extra/gruvbox-light/bottom.toml,f
+extra/gruvbox-light/chadrc.lua,f
+extra/gruvbox-light/gurvbox-light-gedit46.xml,f
+extra/gruvbox-light/gurvbox-light.xml,f
+extra/gruvbox-light/kdeglobals-light,f
+extra/gruvbox-light/kvantum.kvconfig,f
+extra/gruvbox-light/papirus-icon-theme.sh,f
+extra/gruvbox-light/qt5ct.conf,f
+extra/gruvbox-light/qt6ct.conf,f
+extra/gruvbox-light/synth-shell-prompt-root.config,f
+extra/gruvbox-light/synth-shell-prompt.config,f
+extra/noto-fonts-cjk.sh,f
+extra/noto-fonts.sh,f
+home,d
+home/.bashrc,f
+home/.bashrc.d,d
+home/.bashrc.d/Arch.sh,f
+home/.bashrc.d/Fedora.sh,f
+home/.bashrc.d/Gentoo.sh,f
+home/.bashrc.d/LMDE.sh,f
+home/.bashrc.d/NixOS.sh,f
+home/.bashrc.d/Slackware.sh,f
+home/.bashrc.d/Void.sh,f
+home/.bashrc.d/openSUSE.sh,f
+home/.config,d
+home/.config/BraveSoftware,d
+home/.config/BraveSoftware/Dark-Reader-Settings.json,f
+home/.config/BraveSoftware/Enhancer-for-YouTube-Import-Gruvbox.json,f
+home/.config/BraveSoftware/Speed Dial 2 Icons,d
+home/.config/BraveSoftware/Speed Dial 2 Icons/9anime.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Animepahe.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox,d
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/AnimeBytes.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/ChatGPT.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Chromecast.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Cinnamon.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Claude.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Copilot.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Discord.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Facebook Messenger.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/GitHub.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Gmail.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Google Drive.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/MAL.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Movies.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/My NAS.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Netflix.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Outlook.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Placeholder.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Reddit.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Reminders.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/Speedtest.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/To Do List.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Gruvbox/YouTube.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Outlook.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/PCPartPicker.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/Pastebin.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VDSI_DSFinder.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_9gag_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_AnimeBytes.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_Discord.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_MAL.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_Outlook.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_Speedtest.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_amazon_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_android_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_behance_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_bing_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_bollyrulez_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_box_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_bs_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_buffer_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_bvbforum_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_comunio_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_creativemarket_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_dbrand_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_deviantart_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_dribble_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_dropbox_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_ebay_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_envato_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_etsy_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_facebook_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_flickr_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_forum_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_foursquare_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_gog_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_golem_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Alerts_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Allo_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Calander_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Chromcast_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Chrome2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Chrome_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Classroom_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Daydream_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Docs_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Dou_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Drive2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Drive_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Earth_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Education2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Education_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Express_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Finance2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Finance_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Flights_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Fonts_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Forms_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Gmail_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Groups_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Home2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Home_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Inbox2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Inbox_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Keep_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Maps2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Maps_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_News_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Photos_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_PlayMovies_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_PlayMusic_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_ProjectFi_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Sheets_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Sites_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Slides_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Store_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Tango2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Tango_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Trips_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_WebStore_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Wifi2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_Wifi_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_YouTubeGaming_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_YouTubeKids2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_YouTubeKids3_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_YouTubeKids_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_google_tRANSLATE_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_googleplus_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_heise_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_hi5_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_howcast_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_html5_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_kickstarter_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_kissanime_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_linkedin_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_mailbox_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_medium_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_netflix_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_path_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_paypal_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_periscope_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_pinterest_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_plaxo_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_pornhub_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_quora_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_reddit_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_scribd_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_serienstream_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_shutterstock_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_skype_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_snapchat_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_soundcloud_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_spotify_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_stumbleupon_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_tata_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_ted_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_threema_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_trello_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_tumblr_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_tweetdeck_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_twitch2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_twitch_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_twitter_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_vimeo_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_vivaldi2_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_vivaldi_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_whatsapp_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_wikipedia_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_wordpress_alpha.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_wordpress_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_wwe_alpha.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_wwe_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_yelp_alpha.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_yelp_beta.png,f
+home/.config/BraveSoftware/Speed Dial 2 Icons/VSDI_youtube_beta.png,f
+home/.config/BraveSoftware/speed-dial-2-export-2025-12-10.json,f
+home/.config/BraveSoftware/stylus-2025-12-10.json,f
+home/.config/Kvantum,d
+home/.config/Kvantum/Gruvbox-Dark-Brown,d
+home/.config/Kvantum/Gruvbox-Dark-Brown/Gruvbox-Dark-Brown.kvconfig,f
+home/.config/Kvantum/Gruvbox-Dark-Brown/Gruvbox-Dark-Brown.svg,f
+home/.config/Kvantum/gruvbox-fallnn,d
+home/.config/Kvantum/gruvbox-fallnn/gruvbox-fallnn.kvconfig,f
+home/.config/Kvantum/gruvbox-fallnn/gruvbox-fallnn.svg,f
+home/.config/Kvantum/gruvbox-kvantum,d
+home/.config/Kvantum/gruvbox-kvantum/gruvbox-kvantum.kvconfig,f
+home/.config/Kvantum/gruvbox-kvantum/gruvbox-kvantum.svg,f
+home/.config/Kvantum/kvantum.kvconfig,f
+home/.config/autostart,d
+home/.config/autostart/arch,d
+home/.config/autostart/arch/blueman.desktop,f
+home/.config/autostart/fedora,d
+home/.config/autostart/fedora/blueman.desktop,f
+home/.config/autostart/fedora/caribou-autostart.desktop,f
+home/.config/autostart/fedora/imsettings-start.desktop,f
+home/.config/autostart/fedora/sealertauto.desktop,f
+home/.config/autostart/freebsd,d
+home/.config/autostart/freebsd/copyq.desktop,f
+home/.config/autostart/gentoo,d
+home/.config/autostart/gentoo/Gentoo-print-applet.desktop,f
+home/.config/autostart/gentoo/blueman.desktop,f
+home/.config/autostart/lmde,d
+home/.config/autostart/lmde/blueman.desktop,f
+home/.config/autostart/lmde/mintreport.desktop,f
+home/.config/autostart/lmde/mintupdate.desktop,f
+home/.config/autostart/lmde/mintwelcome.desktop,f
+home/.config/autostart/lmde/print-applet.desktop,f
+home/.config/autostart/nixos,d
+home/.config/autostart/nixos/blueman.desktop,f
+home/.config/autostart/openSUSE,d
+home/.config/autostart/openSUSE/blueman.desktop,f
+home/.config/autostart/openSUSE/org.opensuse.opensuse_welcome_launcher.desktop,f
+home/.config/autostart/puppy,d
+home/.config/autostart/puppy/NetworkManager.desktop,f
+home/.config/autostart/puppy/README.TXT,f
+home/.config/autostart/puppy/connman-ui-gtk.desktop,f
+home/.config/autostart/puppy/firewallstatus.desktop,f
+home/.config/autostart/puppy/freememapplet.desktop,f
+home/.config/autostart/puppy/pa-applet.desktop,f
+home/.config/autostart/puppy/powerapplet_tray.desktop,f
+home/.config/autostart/slackware,d
+home/.config/autostart/slackware/blueman.desktop,f
+home/.config/autostart/slackware/hplip-systray.desktop,f
+home/.config/autostart/slackware/ibus-autostart.desktop,f
+home/.config/autostart/slackware/org.fcitx.Fcitx5.desktop,f
+home/.config/autostart/slackware/org.kde.kalendarac.desktop,f
+home/.config/autostart/slackware/print-applet.desktop,f
+home/.config/autostart/void,d
+home/.config/autostart/void/blueman.desktop,f
+home/.config/bleachbit,d
+home/.config/bleachbit/bleachbit.ini.arch,f
+home/.config/bleachbit/bleachbit.ini.fedora,f
+home/.config/bleachbit/bleachbit.ini.gentoo,f
+home/.config/bleachbit/bleachbit.ini.lmde,f
+home/.config/bleachbit/bleachbit.ini.nixos,f
+home/.config/bleachbit/bleachbit.ini.openSUSE,f
+home/.config/bleachbit/bleachbit.ini.slackware,f
+home/.config/bleachbit/bleachbit.ini.void,f
+home/.config/cinnamon-monitors.xml,f
+home/.config/cinnamon,d
+home/.config/cinnamon/spices.arch,d
+home/.config/cinnamon/spices.arch/Cinnamenu@json,d
+home/.config/cinnamon/spices.arch/Cinnamenu@json/21.json,f
+home/.config/cinnamon/spices.arch/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.arch/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.arch/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.arch/gpaste-reloaded@feuerfuchs.eu/15.json,f
+home/.config/cinnamon/spices.arch/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.arch/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.arch/menu@cinnamon.org,d
+home/.config/cinnamon/spices.arch/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.arch/network@cinnamon.org,d
+home/.config/cinnamon/spices.arch/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.arch/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.arch/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.arch/power@cinnamon.org,d
+home/.config/cinnamon/spices.arch/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.arch/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.arch/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.arch/sound@cinnamon.org,d
+home/.config/cinnamon/spices.arch/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.fedora,d
+home/.config/cinnamon/spices.fedora/Cinnamenu@json,d
+home/.config/cinnamon/spices.fedora/Cinnamenu@json/21.json,f
+home/.config/cinnamon/spices.fedora/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.fedora/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.fedora/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.fedora/gpaste-reloaded@feuerfuchs.eu/15.json,f
+home/.config/cinnamon/spices.fedora/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.fedora/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.fedora/menu@cinnamon.org,d
+home/.config/cinnamon/spices.fedora/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.fedora/network@cinnamon.org,d
+home/.config/cinnamon/spices.fedora/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.fedora/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.fedora/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.fedora/power@cinnamon.org,d
+home/.config/cinnamon/spices.fedora/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.fedora/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.fedora/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.fedora/sound@cinnamon.org,d
+home/.config/cinnamon/spices.fedora/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.gentoo,d
+home/.config/cinnamon/spices.gentoo/Cinnamenu@json,d
+home/.config/cinnamon/spices.gentoo/Cinnamenu@json/23.json,f
+home/.config/cinnamon/spices.gentoo/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.gentoo/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.gentoo/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.gentoo/gpaste-reloaded@feuerfuchs.eu/22.json,f
+home/.config/cinnamon/spices.gentoo/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.gentoo/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.gentoo/menu@cinnamon.org,d
+home/.config/cinnamon/spices.gentoo/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.gentoo/network@cinnamon.org,d
+home/.config/cinnamon/spices.gentoo/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.gentoo/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.gentoo/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.gentoo/power@cinnamon.org,d
+home/.config/cinnamon/spices.gentoo/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.gentoo/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.gentoo/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.gentoo/sound@cinnamon.org,d
+home/.config/cinnamon/spices.gentoo/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.lmde,d
+home/.config/cinnamon/spices.lmde/Cinnamenu@json,d
+home/.config/cinnamon/spices.lmde/Cinnamenu@json/21.json,f
+home/.config/cinnamon/spices.lmde/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.lmde/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.lmde/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.lmde/gpaste-reloaded@feuerfuchs.eu/15.json,f
+home/.config/cinnamon/spices.lmde/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.lmde/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.lmde/menu@cinnamon.org,d
+home/.config/cinnamon/spices.lmde/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.lmde/network@cinnamon.org,d
+home/.config/cinnamon/spices.lmde/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.lmde/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.lmde/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.lmde/power@cinnamon.org,d
+home/.config/cinnamon/spices.lmde/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.lmde/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.lmde/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.lmde/sound@cinnamon.org,d
+home/.config/cinnamon/spices.lmde/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.nixos,d
+home/.config/cinnamon/spices.nixos/Cinnamenu@json,d
+home/.config/cinnamon/spices.nixos/Cinnamenu@json/23.json,f
+home/.config/cinnamon/spices.nixos/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.nixos/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.nixos/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.nixos/gpaste-reloaded@feuerfuchs.eu/22.json,f
+home/.config/cinnamon/spices.nixos/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.nixos/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.nixos/menu@cinnamon.org,d
+home/.config/cinnamon/spices.nixos/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.nixos/network@cinnamon.org,d
+home/.config/cinnamon/spices.nixos/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.nixos/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.nixos/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.nixos/power@cinnamon.org,d
+home/.config/cinnamon/spices.nixos/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.nixos/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.nixos/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.nixos/sound@cinnamon.org,d
+home/.config/cinnamon/spices.nixos/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.openSUSE,d
+home/.config/cinnamon/spices.openSUSE/Cinnamenu@json,d
+home/.config/cinnamon/spices.openSUSE/Cinnamenu@json/21.json,f
+home/.config/cinnamon/spices.openSUSE/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.openSUSE/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.openSUSE/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.openSUSE/gpaste-reloaded@feuerfuchs.eu/15.json,f
+home/.config/cinnamon/spices.openSUSE/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.openSUSE/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.openSUSE/menu@cinnamon.org,d
+home/.config/cinnamon/spices.openSUSE/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.openSUSE/network@cinnamon.org,d
+home/.config/cinnamon/spices.openSUSE/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.openSUSE/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.openSUSE/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.openSUSE/power@cinnamon.org,d
+home/.config/cinnamon/spices.openSUSE/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.openSUSE/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.openSUSE/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.openSUSE/sound@cinnamon.org,d
+home/.config/cinnamon/spices.openSUSE/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.puppy,d
+home/.config/cinnamon/spices.puppy/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.puppy/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.puppy/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.puppy/gpaste-reloaded@feuerfuchs.eu/15.json,f
+home/.config/cinnamon/spices.puppy/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.puppy/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.puppy/menu@cinnamon.org,d
+home/.config/cinnamon/spices.puppy/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.puppy/network@cinnamon.org,d
+home/.config/cinnamon/spices.puppy/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.puppy/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.puppy/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.puppy/power@cinnamon.org,d
+home/.config/cinnamon/spices.puppy/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.puppy/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.puppy/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.puppy/sound@cinnamon.org,d
+home/.config/cinnamon/spices.puppy/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware.current,d
+home/.config/cinnamon/spices.slackware.current/Cinnamenu@json,d
+home/.config/cinnamon/spices.slackware.current/Cinnamenu@json/24.json,f
+home/.config/cinnamon/spices.slackware.current/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.slackware.current/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.slackware.current/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.slackware.current/gpaste-reloaded@feuerfuchs.eu/23.json,f
+home/.config/cinnamon/spices.slackware.current/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.slackware.current/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.slackware.current/menu@cinnamon.org,d
+home/.config/cinnamon/spices.slackware.current/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.slackware.current/network@cinnamon.org,d
+home/.config/cinnamon/spices.slackware.current/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware.current/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.slackware.current/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware.current/power@cinnamon.org,d
+home/.config/cinnamon/spices.slackware.current/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware.current/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.slackware.current/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.slackware.current/sound@cinnamon.org,d
+home/.config/cinnamon/spices.slackware.current/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware,d
+home/.config/cinnamon/spices.slackware/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.slackware/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.slackware/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.slackware/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.slackware/menu@cinnamon.org,d
+home/.config/cinnamon/spices.slackware/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.slackware/network@cinnamon.org,d
+home/.config/cinnamon/spices.slackware/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.slackware/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware/power@cinnamon.org,d
+home/.config/cinnamon/spices.slackware/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.slackware/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.slackware/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.slackware/sound@cinnamon.org,d
+home/.config/cinnamon/spices.slackware/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/cinnamon/spices.void,d
+home/.config/cinnamon/spices.void/Cinnamenu@json,d
+home/.config/cinnamon/spices.void/Cinnamenu@json/21.json,f
+home/.config/cinnamon/spices.void/calendar@cinnamon.org,d
+home/.config/cinnamon/spices.void/calendar@cinnamon.org/13.json,f
+home/.config/cinnamon/spices.void/gpaste-reloaded@feuerfuchs.eu,d
+home/.config/cinnamon/spices.void/gpaste-reloaded@feuerfuchs.eu/15.json,f
+home/.config/cinnamon/spices.void/grouped-window-list@cinnamon.org,d
+home/.config/cinnamon/spices.void/grouped-window-list@cinnamon.org/2.json,f
+home/.config/cinnamon/spices.void/menu@cinnamon.org,d
+home/.config/cinnamon/spices.void/menu@cinnamon.org/0.json,f
+home/.config/cinnamon/spices.void/network@cinnamon.org,d
+home/.config/cinnamon/spices.void/network@cinnamon.org/network@cinnamon.org.json,f
+home/.config/cinnamon/spices.void/notifications@cinnamon.org,d
+home/.config/cinnamon/spices.void/notifications@cinnamon.org/notifications@cinnamon.org.json,f
+home/.config/cinnamon/spices.void/power@cinnamon.org,d
+home/.config/cinnamon/spices.void/power@cinnamon.org/power@cinnamon.org.json,f
+home/.config/cinnamon/spices.void/show-hide-applets@mohammad-sn,d
+home/.config/cinnamon/spices.void/show-hide-applets@mohammad-sn/show-hide-applets@mohammad-sn.json,f
+home/.config/cinnamon/spices.void/sound@cinnamon.org,d
+home/.config/cinnamon/spices.void/sound@cinnamon.org/sound@cinnamon.org.json,f
+home/.config/filezilla,d
+home/.config/filezilla/filezilla.xml,f
+home/.config/filezilla/layout.xml,f
+home/.config/gruvbox-dark-alt.colors,f
+home/.config/haruna,d
+home/.config/haruna/haruna.conf,f
+home/.config/kdeglobals,f
+home/.config/libreoffice,d
+home/.config/libreoffice/arch,d
+home/.config/libreoffice/arch/user,d
+home/.config/libreoffice/arch/user/GraphicsRenderTests.log,f
+home/.config/libreoffice/arch/user/autotext,d
+home/.config/libreoffice/arch/user/autotext/mytexts.bau,f
+home/.config/libreoffice/arch/user/basic,d
+home/.config/libreoffice/arch/user/basic/Standard,d
+home/.config/libreoffice/arch/user/basic/Standard/Module1.xba,f
+home/.config/libreoffice/arch/user/basic/Standard/dialog.xlb,f
+home/.config/libreoffice/arch/user/basic/Standard/script.xlb,f
+home/.config/libreoffice/arch/user/basic/dialog.xlc,f
+home/.config/libreoffice/arch/user/basic/script.xlc,f
+home/.config/libreoffice/arch/user/config,d
+home/.config/libreoffice/arch/user/config/autotbl.fmt,f
+home/.config/libreoffice/arch/user/config/javasettings_Linux_X86_64.xml,f
+home/.config/libreoffice/arch/user/database,d
+home/.config/libreoffice/arch/user/database/biblio.odb,f
+home/.config/libreoffice/arch/user/database/biblio,d
+home/.config/libreoffice/arch/user/database/biblio/biblio.dbf,f
+home/.config/libreoffice/arch/user/database/biblio/biblio.dbt,f
+home/.config/libreoffice/arch/user/database/evolocal.odb,f
+home/.config/libreoffice/arch/user/extensions,d
+home/.config/libreoffice/arch/user/extensions/buildid,f
+home/.config/libreoffice/arch/user/extensions/bundled,d
+home/.config/libreoffice/arch/user/extensions/bundled/extensions.pmap,f
+home/.config/libreoffice/arch/user/extensions/bundled/lastsynchronized,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.bundle.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.bundle.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.component.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.component.PackageRegistryBackend/unorc,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/configmgr.ini,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu152271li5x.tmp,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu152271li5x.tmp/OptionsDialog.xcu,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu152271li5y.tmp,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu152271li5y.tmp/Filter.xcu,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu152271li60.tmp,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu152271li60.tmp/Paths.xcu,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.script.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/bundled/registry/com.sun.star.comp.deployment.script.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/extensions/shared,d
+home/.config/libreoffice/arch/user/extensions/shared/lastsynchronized,f
+home/.config/libreoffice/arch/user/extensions/shared/registry,d
+home/.config/libreoffice/arch/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/extensions/tmp,d
+home/.config/libreoffice/arch/user/extensions/tmp/registry,d
+home/.config/libreoffice/arch/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/gallery,d
+home/.config/libreoffice/arch/user/gallery/sg30.sdv,f
+home/.config/libreoffice/arch/user/gallery/sg30.thm,f
+home/.config/libreoffice/arch/user/pack,d
+home/.config/libreoffice/arch/user/pack/ExtensionInfo.pack,f
+home/.config/libreoffice/arch/user/pack/autotext,d
+home/.config/libreoffice/arch/user/pack/autotext/mytexts.pack,f
+home/.config/libreoffice/arch/user/pack/basic,d
+home/.config/libreoffice/arch/user/pack/basic/Standard,d
+home/.config/libreoffice/arch/user/pack/basic/Standard/Module1.pack,f
+home/.config/libreoffice/arch/user/pack/basic/Standard/dialog.pack,f
+home/.config/libreoffice/arch/user/pack/basic/Standard/script.pack,f
+home/.config/libreoffice/arch/user/pack/basic/dialog.pack,f
+home/.config/libreoffice/arch/user/pack/basic/script.pack,f
+home/.config/libreoffice/arch/user/pack/config,d
+home/.config/libreoffice/arch/user/pack/config/autotbl.pack,f
+home/.config/libreoffice/arch/user/pack/config/javasettings_Linux_X86_64.pack,f
+home/.config/libreoffice/arch/user/pack/database,d
+home/.config/libreoffice/arch/user/pack/database/biblio.pack,f
+home/.config/libreoffice/arch/user/pack/database/biblio,d
+home/.config/libreoffice/arch/user/pack/database/biblio/biblio.pack,f
+home/.config/libreoffice/arch/user/pack/database/evolocal.pack,f
+home/.config/libreoffice/arch/user/pack/registrymodifications.pack,f
+home/.config/libreoffice/arch/user/registrymodifications.xcu,f
+home/.config/libreoffice/arch/user/uno_packages,d
+home/.config/libreoffice/arch/user/uno_packages/cache,d
+home/.config/libreoffice/arch/user/uno_packages/cache/registry,d
+home/.config/libreoffice/arch/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/arch/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/arch/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora,d
+home/.config/libreoffice/fedora/user,d
+home/.config/libreoffice/fedora/user/GraphicsRenderTests.log,f
+home/.config/libreoffice/fedora/user/autotext,d
+home/.config/libreoffice/fedora/user/autotext/mytexts.bau,f
+home/.config/libreoffice/fedora/user/basic,d
+home/.config/libreoffice/fedora/user/basic/Standard,d
+home/.config/libreoffice/fedora/user/basic/Standard/Module1.xba,f
+home/.config/libreoffice/fedora/user/basic/Standard/dialog.xlb,f
+home/.config/libreoffice/fedora/user/basic/Standard/script.xlb,f
+home/.config/libreoffice/fedora/user/basic/dialog.xlc,f
+home/.config/libreoffice/fedora/user/basic/script.xlc,f
+home/.config/libreoffice/fedora/user/config,d
+home/.config/libreoffice/fedora/user/config/autotbl.fmt,f
+home/.config/libreoffice/fedora/user/config/javasettings_Linux_X86_64.xml,f
+home/.config/libreoffice/fedora/user/database,d
+home/.config/libreoffice/fedora/user/database/biblio.odb,f
+home/.config/libreoffice/fedora/user/database/biblio,d
+home/.config/libreoffice/fedora/user/database/biblio/biblio.dbf,f
+home/.config/libreoffice/fedora/user/database/biblio/biblio.dbt,f
+home/.config/libreoffice/fedora/user/database/evolocal.odb,f
+home/.config/libreoffice/fedora/user/extensions,d
+home/.config/libreoffice/fedora/user/extensions/buildid,f
+home/.config/libreoffice/fedora/user/extensions/bundled,d
+home/.config/libreoffice/fedora/user/extensions/bundled/lastsynchronized,f
+home/.config/libreoffice/fedora/user/extensions/bundled/registry,d
+home/.config/libreoffice/fedora/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora/user/extensions/shared,d
+home/.config/libreoffice/fedora/user/extensions/shared/lastsynchronized,f
+home/.config/libreoffice/fedora/user/extensions/shared/registry,d
+home/.config/libreoffice/fedora/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora/user/extensions/tmp,d
+home/.config/libreoffice/fedora/user/extensions/tmp/registry,d
+home/.config/libreoffice/fedora/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora/user/gallery,d
+home/.config/libreoffice/fedora/user/gallery/sg30.sdv,f
+home/.config/libreoffice/fedora/user/gallery/sg30.thm,f
+home/.config/libreoffice/fedora/user/pack,d
+home/.config/libreoffice/fedora/user/pack/ExtensionInfo.pack,f
+home/.config/libreoffice/fedora/user/pack/autotext,d
+home/.config/libreoffice/fedora/user/pack/autotext/mytexts.pack,f
+home/.config/libreoffice/fedora/user/pack/basic,d
+home/.config/libreoffice/fedora/user/pack/basic/Standard,d
+home/.config/libreoffice/fedora/user/pack/basic/Standard/Module1.pack,f
+home/.config/libreoffice/fedora/user/pack/basic/Standard/dialog.pack,f
+home/.config/libreoffice/fedora/user/pack/basic/Standard/script.pack,f
+home/.config/libreoffice/fedora/user/pack/basic/dialog.pack,f
+home/.config/libreoffice/fedora/user/pack/basic/script.pack,f
+home/.config/libreoffice/fedora/user/pack/config,d
+home/.config/libreoffice/fedora/user/pack/config/autotbl.pack,f
+home/.config/libreoffice/fedora/user/pack/config/javasettings_Linux_X86_64.pack,f
+home/.config/libreoffice/fedora/user/pack/database,d
+home/.config/libreoffice/fedora/user/pack/database/biblio.pack,f
+home/.config/libreoffice/fedora/user/pack/database/biblio,d
+home/.config/libreoffice/fedora/user/pack/database/biblio/biblio.pack,f
+home/.config/libreoffice/fedora/user/pack/database/evolocal.pack,f
+home/.config/libreoffice/fedora/user/pack/registrymodifications.pack,f
+home/.config/libreoffice/fedora/user/registrymodifications.xcu,f
+home/.config/libreoffice/fedora/user/uno_packages,d
+home/.config/libreoffice/fedora/user/uno_packages/cache,d
+home/.config/libreoffice/fedora/user/uno_packages/cache/registry,d
+home/.config/libreoffice/fedora/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/fedora/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/fedora/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd,d
+home/.config/libreoffice/freebsd/user,d
+home/.config/libreoffice/freebsd/user/GraphicsRenderTests.log,f
+home/.config/libreoffice/freebsd/user/autotext,d
+home/.config/libreoffice/freebsd/user/autotext/mytexts.bau,f
+home/.config/libreoffice/freebsd/user/basic,d
+home/.config/libreoffice/freebsd/user/basic/Standard,d
+home/.config/libreoffice/freebsd/user/basic/Standard/Module1.xba,f
+home/.config/libreoffice/freebsd/user/basic/Standard/dialog.xlb,f
+home/.config/libreoffice/freebsd/user/basic/Standard/script.xlb,f
+home/.config/libreoffice/freebsd/user/basic/dialog.xlc,f
+home/.config/libreoffice/freebsd/user/basic/script.xlc,f
+home/.config/libreoffice/freebsd/user/config,d
+home/.config/libreoffice/freebsd/user/config/autotbl.fmt,f
+home/.config/libreoffice/freebsd/user/config/javasettings_FreeBSD_X86_64.xml,f
+home/.config/libreoffice/freebsd/user/database,d
+home/.config/libreoffice/freebsd/user/database/biblio.odb,f
+home/.config/libreoffice/freebsd/user/database/biblio,d
+home/.config/libreoffice/freebsd/user/database/biblio/biblio.dbf,f
+home/.config/libreoffice/freebsd/user/database/biblio/biblio.dbt,f
+home/.config/libreoffice/freebsd/user/database/evolocal.odb,f
+home/.config/libreoffice/freebsd/user/extensions,d
+home/.config/libreoffice/freebsd/user/extensions/buildid,f
+home/.config/libreoffice/freebsd/user/extensions/bundled,d
+home/.config/libreoffice/freebsd/user/extensions/bundled/lastsynchronized,f
+home/.config/libreoffice/freebsd/user/extensions/bundled/registry,d
+home/.config/libreoffice/freebsd/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd/user/extensions/shared,d
+home/.config/libreoffice/freebsd/user/extensions/shared/lastsynchronized,f
+home/.config/libreoffice/freebsd/user/extensions/shared/registry,d
+home/.config/libreoffice/freebsd/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd/user/extensions/tmp,d
+home/.config/libreoffice/freebsd/user/extensions/tmp/registry,d
+home/.config/libreoffice/freebsd/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd/user/gallery,d
+home/.config/libreoffice/freebsd/user/gallery/sg30.sdv,f
+home/.config/libreoffice/freebsd/user/gallery/sg30.thm,f
+home/.config/libreoffice/freebsd/user/pack,d
+home/.config/libreoffice/freebsd/user/pack/ExtensionInfo.pack,f
+home/.config/libreoffice/freebsd/user/pack/autotext,d
+home/.config/libreoffice/freebsd/user/pack/autotext/mytexts.pack,f
+home/.config/libreoffice/freebsd/user/pack/basic,d
+home/.config/libreoffice/freebsd/user/pack/basic/Standard,d
+home/.config/libreoffice/freebsd/user/pack/basic/Standard/Module1.pack,f
+home/.config/libreoffice/freebsd/user/pack/basic/Standard/dialog.pack,f
+home/.config/libreoffice/freebsd/user/pack/basic/Standard/script.pack,f
+home/.config/libreoffice/freebsd/user/pack/basic/dialog.pack,f
+home/.config/libreoffice/freebsd/user/pack/basic/script.pack,f
+home/.config/libreoffice/freebsd/user/pack/config,d
+home/.config/libreoffice/freebsd/user/pack/config/autotbl.pack,f
+home/.config/libreoffice/freebsd/user/pack/config/javasettings_FreeBSD_X86_64.pack,f
+home/.config/libreoffice/freebsd/user/pack/database,d
+home/.config/libreoffice/freebsd/user/pack/database/biblio.pack,f
+home/.config/libreoffice/freebsd/user/pack/database/biblio,d
+home/.config/libreoffice/freebsd/user/pack/database/biblio/biblio.pack,f
+home/.config/libreoffice/freebsd/user/pack/database/evolocal.pack,f
+home/.config/libreoffice/freebsd/user/pack/registrymodifications.pack,f
+home/.config/libreoffice/freebsd/user/registrymodifications.xcu,f
+home/.config/libreoffice/freebsd/user/uno_packages,d
+home/.config/libreoffice/freebsd/user/uno_packages/cache,d
+home/.config/libreoffice/freebsd/user/uno_packages/cache/registry,d
+home/.config/libreoffice/freebsd/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/freebsd/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/freebsd/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo,d
+home/.config/libreoffice/gentoo/user,d
+home/.config/libreoffice/gentoo/user/GraphicsRenderTests.log,f
+home/.config/libreoffice/gentoo/user/autotext,d
+home/.config/libreoffice/gentoo/user/autotext/mytexts.bau,f
+home/.config/libreoffice/gentoo/user/basic,d
+home/.config/libreoffice/gentoo/user/basic/Standard,d
+home/.config/libreoffice/gentoo/user/basic/Standard/Module1.xba,f
+home/.config/libreoffice/gentoo/user/basic/Standard/dialog.xlb,f
+home/.config/libreoffice/gentoo/user/basic/Standard/script.xlb,f
+home/.config/libreoffice/gentoo/user/basic/dialog.xlc,f
+home/.config/libreoffice/gentoo/user/basic/script.xlc,f
+home/.config/libreoffice/gentoo/user/config,d
+home/.config/libreoffice/gentoo/user/config/autotbl.fmt,f
+home/.config/libreoffice/gentoo/user/config/javasettings_Linux_X86_64.xml,f
+home/.config/libreoffice/gentoo/user/database,d
+home/.config/libreoffice/gentoo/user/database/biblio.odb,f
+home/.config/libreoffice/gentoo/user/database/biblio,d
+home/.config/libreoffice/gentoo/user/database/biblio/biblio.dbf,f
+home/.config/libreoffice/gentoo/user/database/biblio/biblio.dbt,f
+home/.config/libreoffice/gentoo/user/database/evolocal.odb,f
+home/.config/libreoffice/gentoo/user/extensions,d
+home/.config/libreoffice/gentoo/user/extensions/buildid,f
+home/.config/libreoffice/gentoo/user/extensions/bundled,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/extensions.pmap,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/lastsynchronized,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.bundle.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.bundle.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.component.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.component.PackageRegistryBackend/unorc,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/configmgr.ini,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6d.tmp,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6d.tmp/dictionaries.xcu,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6e.tmp,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6e.tmp/OptionsDialog.xcu,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6g.tmp,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6g.tmp/dictionaries.xcu,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6h.tmp,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6h.tmp/dictionaries.xcu,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6l.tmp,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6l.tmp/OptionsDialog.xcu,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6m.tmp,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6m.tmp/Filter.xcu,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6o.tmp,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu88823p6o.tmp/Paths.xcu,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.script.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/bundled/registry/com.sun.star.comp.deployment.script.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/extensions/shared,d
+home/.config/libreoffice/gentoo/user/extensions/shared/lastsynchronized,f
+home/.config/libreoffice/gentoo/user/extensions/shared/registry,d
+home/.config/libreoffice/gentoo/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/extensions/tmp,d
+home/.config/libreoffice/gentoo/user/extensions/tmp/registry,d
+home/.config/libreoffice/gentoo/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/gallery,d
+home/.config/libreoffice/gentoo/user/gallery/sg30.sdv,f
+home/.config/libreoffice/gentoo/user/gallery/sg30.thm,f
+home/.config/libreoffice/gentoo/user/pack,d
+home/.config/libreoffice/gentoo/user/pack/ExtensionInfo.pack,f
+home/.config/libreoffice/gentoo/user/pack/autotext,d
+home/.config/libreoffice/gentoo/user/pack/autotext/mytexts.pack,f
+home/.config/libreoffice/gentoo/user/pack/basic,d
+home/.config/libreoffice/gentoo/user/pack/basic/Standard,d
+home/.config/libreoffice/gentoo/user/pack/basic/Standard/Module1.pack,f
+home/.config/libreoffice/gentoo/user/pack/basic/Standard/dialog.pack,f
+home/.config/libreoffice/gentoo/user/pack/basic/Standard/script.pack,f
+home/.config/libreoffice/gentoo/user/pack/basic/dialog.pack,f
+home/.config/libreoffice/gentoo/user/pack/basic/script.pack,f
+home/.config/libreoffice/gentoo/user/pack/config,d
+home/.config/libreoffice/gentoo/user/pack/config/autotbl.pack,f
+home/.config/libreoffice/gentoo/user/pack/config/javasettings_Linux_X86_64.pack,f
+home/.config/libreoffice/gentoo/user/pack/database,d
+home/.config/libreoffice/gentoo/user/pack/database/biblio.pack,f
+home/.config/libreoffice/gentoo/user/pack/database/biblio,d
+home/.config/libreoffice/gentoo/user/pack/database/biblio/biblio.pack,f
+home/.config/libreoffice/gentoo/user/pack/database/evolocal.pack,f
+home/.config/libreoffice/gentoo/user/pack/registrymodifications.pack,f
+home/.config/libreoffice/gentoo/user/registrymodifications.xcu,f
+home/.config/libreoffice/gentoo/user/uno_packages,d
+home/.config/libreoffice/gentoo/user/uno_packages/cache,d
+home/.config/libreoffice/gentoo/user/uno_packages/cache/registry,d
+home/.config/libreoffice/gentoo/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/gentoo/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/gentoo/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde,d
+home/.config/libreoffice/lmde/user,d
+home/.config/libreoffice/lmde/user/GraphicsRenderTests.log,f
+home/.config/libreoffice/lmde/user/autotext,d
+home/.config/libreoffice/lmde/user/autotext/mytexts.bau,f
+home/.config/libreoffice/lmde/user/basic,d
+home/.config/libreoffice/lmde/user/basic/Standard,d
+home/.config/libreoffice/lmde/user/basic/Standard/Module1.xba,f
+home/.config/libreoffice/lmde/user/basic/Standard/dialog.xlb,f
+home/.config/libreoffice/lmde/user/basic/Standard/script.xlb,f
+home/.config/libreoffice/lmde/user/basic/dialog.xlc,f
+home/.config/libreoffice/lmde/user/basic/script.xlc,f
+home/.config/libreoffice/lmde/user/config,d
+home/.config/libreoffice/lmde/user/config/autotbl.fmt,f
+home/.config/libreoffice/lmde/user/config/javasettings_Linux_X86_64.xml,f
+home/.config/libreoffice/lmde/user/database,d
+home/.config/libreoffice/lmde/user/database/biblio.odb,f
+home/.config/libreoffice/lmde/user/database/biblio,d
+home/.config/libreoffice/lmde/user/database/biblio/biblio.dbf,f
+home/.config/libreoffice/lmde/user/database/biblio/biblio.dbt,f
+home/.config/libreoffice/lmde/user/database/evolocal.odb,f
+home/.config/libreoffice/lmde/user/extensions,d
+home/.config/libreoffice/lmde/user/extensions/buildid,f
+home/.config/libreoffice/lmde/user/extensions/bundled,d
+home/.config/libreoffice/lmde/user/extensions/bundled/extensions.pmap,f
+home/.config/libreoffice/lmde/user/extensions/bundled/lastsynchronized,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.bundle.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.bundle.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.component.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.component.PackageRegistryBackend/unorc,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/configmgr.ini,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu154393zzfa.tmp,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu154393zzfa.tmp/OptionsDialog.xcu,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu154393zzfb.tmp,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu154393zzfb.tmp/Filter.xcu,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu154393zzfd.tmp,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/lu154393zzfd.tmp/Paths.xcu,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.script.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/bundled/registry/com.sun.star.comp.deployment.script.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/extensions/shared,d
+home/.config/libreoffice/lmde/user/extensions/shared/lastsynchronized,f
+home/.config/libreoffice/lmde/user/extensions/shared/registry,d
+home/.config/libreoffice/lmde/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/extensions/tmp,d
+home/.config/libreoffice/lmde/user/extensions/tmp/registry,d
+home/.config/libreoffice/lmde/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/gallery,d
+home/.config/libreoffice/lmde/user/gallery/sg30.sdv,f
+home/.config/libreoffice/lmde/user/gallery/sg30.thm,f
+home/.config/libreoffice/lmde/user/pack,d
+home/.config/libreoffice/lmde/user/pack/ExtensionInfo.pack,f
+home/.config/libreoffice/lmde/user/pack/autotext,d
+home/.config/libreoffice/lmde/user/pack/autotext/mytexts.pack,f
+home/.config/libreoffice/lmde/user/pack/basic,d
+home/.config/libreoffice/lmde/user/pack/basic/Standard,d
+home/.config/libreoffice/lmde/user/pack/basic/Standard/Module1.pack,f
+home/.config/libreoffice/lmde/user/pack/basic/Standard/dialog.pack,f
+home/.config/libreoffice/lmde/user/pack/basic/Standard/script.pack,f
+home/.config/libreoffice/lmde/user/pack/basic/dialog.pack,f
+home/.config/libreoffice/lmde/user/pack/basic/script.pack,f
+home/.config/libreoffice/lmde/user/pack/config,d
+home/.config/libreoffice/lmde/user/pack/config/autotbl.pack,f
+home/.config/libreoffice/lmde/user/pack/config/javasettings_Linux_X86_64.pack,f
+home/.config/libreoffice/lmde/user/pack/database,d
+home/.config/libreoffice/lmde/user/pack/database/biblio.pack,f
+home/.config/libreoffice/lmde/user/pack/database/biblio,d
+home/.config/libreoffice/lmde/user/pack/database/biblio/biblio.pack,f
+home/.config/libreoffice/lmde/user/pack/database/evolocal.pack,f
+home/.config/libreoffice/lmde/user/pack/registrymodifications.pack,f
+home/.config/libreoffice/lmde/user/registrymodifications.xcu,f
+home/.config/libreoffice/lmde/user/uno_packages,d
+home/.config/libreoffice/lmde/user/uno_packages/cache,d
+home/.config/libreoffice/lmde/user/uno_packages/cache/registry,d
+home/.config/libreoffice/lmde/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml,f
+home/.config/libreoffice/lmde/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend,d
+home/.config/libreoffice/lmde/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml,f
+home/.config/menus,d
+home/.config/menus/arch,d
+home/.config/menus/arch/cinnamon-applications.menu,f
+home/.config/menus/fedora,d
+home/.config/menus/fedora/cinnamon-applications.menu,f
+home/.config/menus/freebsd,d
+home/.config/menus/freebsd/cinnamon-applications.menu,f
+home/.config/menus/gentoo,d
+home/.config/menus/gentoo/cinnamon-applications.menu,f
+home/.config/menus/lmde,d
+home/.config/menus/lmde/cinnamon-applications.menu,f
+home/.config/menus/nixos,d
+home/.config/menus/nixos/cinnamon-applications.menu,f
+home/.config/menus/openSUSE,d
+home/.config/menus/openSUSE/cinnamon-applications.menu,f
+home/.config/menus/puppy,d
+home/.config/menus/puppy/cinnamon-applications.menu,f
+home/.config/menus/slackware,d
+home/.config/menus/slackware/cinnamon-applications.menu,f
+home/.config/menus/void,d
+home/.config/menus/void/cinnamon-applications.menu,f
+home/.config/neofetch,d
+home/.config/neofetch/config.conf,f
+home/.config/neofetch/config.conf.LMDE,f
+home/.config/neofetch/config.conf.freebsd,f
+home/.config/neofetch/config.conf.gentoo,f
+home/.config/neofetch/config.conf.nixos,f
+home/.config/neofetch/config.conf.openSUSE,f
+home/.config/neofetch/config.conf.puppy,f
+home/.config/neofetch/config.conf.slackware,f
+home/.config/neofetch/config.conf.void,f
+home/.config/nvim,d
+home/.config/nvim/lua,d
+home/.config/nvim/lua/chadrc.lua,f
+home/.config/qBittorrent,d
+home/.config/qBittorrent/mumble-dark.qbtheme,f
+home/.config/qBittorrent/qBittorrent.conf.arch,f
+home/.config/qBittorrent/qBittorrent.conf.freebsd,f
+home/.config/qt5ct,d
+home/.config/qt5ct/qt5ct.conf,f
+home/.config/qt6ct,d
+home/.config/qt6ct/qt6ct.conf,f
+home/.config/synth-shell,d
+home/.config/synth-shell/arch,d
+home/.config/synth-shell/arch/synth-shell-prompt.config,f
+home/.config/synth-shell/arch/synth-shell-prompt.sh,f
+home/.config/synth-shell/fedora,d
+home/.config/synth-shell/fedora/synth-shell-prompt.config,f
+home/.config/synth-shell/fedora/synth-shell-prompt.sh,f
+home/.config/synth-shell/gentoo,d
+home/.config/synth-shell/gentoo/synth-shell-prompt.config,f
+home/.config/synth-shell/gentoo/synth-shell-prompt.sh,f
+home/.config/synth-shell/lmde,d
+home/.config/synth-shell/lmde/synth-shell-prompt.config,f
+home/.config/synth-shell/lmde/synth-shell-prompt.sh,f
+home/.config/synth-shell/nixos,d
+home/.config/synth-shell/nixos/synth-shell-prompt.config,f
+home/.config/synth-shell/nixos/synth-shell-prompt.sh,f
+home/.config/synth-shell/root-synth-shell-prompt.config,f
+home/.config/xfce4,d
+home/.config/xfce4/terminal,d
+home/.config/xfce4/terminal/terminalrc,f
+home/.face,f
+home/.local,d
+home/.local/share,d
+home/.local/share/applications,d
+home/.local/share/applications/arch,d
+home/.local/share/applications/arch/bottom.desktop,f
+home/.local/share/applications/arch/brave-browser.desktop,f
+home/.local/share/applications/arch/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/arch/mimeinfo.cache,f
+home/.local/share/applications/arch/octopi.desktop,f
+home/.local/share/applications/fedora,d
+home/.local/share/applications/fedora/Grub Config.desktop,f
+home/.local/share/applications/fedora/bottom.desktop,f
+home/.local/share/applications/fedora/brave-browser.desktop,f
+home/.local/share/applications/fedora/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/fedora/libreoffice-startcenter.desktop,f
+home/.local/share/applications/fedora/mimeinfo.cache,f
+home/.local/share/applications/gentoo,d
+home/.local/share/applications/gentoo/Make Confinguration.desktop,f
+home/.local/share/applications/gentoo/bottom.desktop,f
+home/.local/share/applications/gentoo/brave-browser.desktop,f
+home/.local/share/applications/gentoo/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/gentoo/grub-customizer.desktop,f
+home/.local/share/applications/gentoo/libreoffice25.8-base.desktop,f
+home/.local/share/applications/gentoo/libreoffice25.8-calc.desktop,f
+home/.local/share/applications/gentoo/libreoffice25.8-draw.desktop,f
+home/.local/share/applications/gentoo/libreoffice25.8-impress.desktop,f
+home/.local/share/applications/gentoo/libreoffice25.8-math.desktop,f
+home/.local/share/applications/gentoo/libreoffice25.8-startcenter.desktop,f
+home/.local/share/applications/gentoo/libreoffice25.8-writer.desktop,f
+home/.local/share/applications/gentoo/mimeapps.list,f
+home/.local/share/applications/gentoo/mimeinfo.cache,f
+home/.local/share/applications/lmde,d
+home/.local/share/applications/lmde/bottom.desktop,f
+home/.local/share/applications/lmde/brave-browser.desktop,f
+home/.local/share/applications/lmde/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/lmde/libreoffice-startcenter.desktop,f
+home/.local/share/applications/lmde/mimeapps.list,f
+home/.local/share/applications/lmde/mimeinfo.cache,f
+home/.local/share/applications/nixos,d
+home/.local/share/applications/nixos/Bleachbit.desktop,f
+home/.local/share/applications/nixos/Grub Config.desktop,f
+home/.local/share/applications/nixos/Nix Configuration.desktop,f
+home/.local/share/applications/nixos/base.desktop,f
+home/.local/share/applications/nixos/bottom.desktop,f
+home/.local/share/applications/nixos/brave-browser.desktop,f
+home/.local/share/applications/nixos/calc.desktop,f
+home/.local/share/applications/nixos/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/nixos/draw.desktop,f
+home/.local/share/applications/nixos/impress.desktop,f
+home/.local/share/applications/nixos/math.desktop,f
+home/.local/share/applications/nixos/mimeapps.list,f
+home/.local/share/applications/nixos/mimeinfo.cache,f
+home/.local/share/applications/nixos/startcenter.desktop,f
+home/.local/share/applications/nixos/writer.desktop,f
+home/.local/share/applications/openSUSE,d
+home/.local/share/applications/openSUSE/Grub Config.desktop,f
+home/.local/share/applications/openSUSE/bottom.desktop,f
+home/.local/share/applications/openSUSE/brave-browser.desktop,f
+home/.local/share/applications/openSUSE/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/openSUSE/mimeapps.list,f
+home/.local/share/applications/openSUSE/mimeinfo.cache,f
+home/.local/share/applications/openSUSE/org.opensuse.yast.Packager.desktop,f
+home/.local/share/applications/puppy,d
+home/.local/share/applications/puppy/bottom.desktop,f
+home/.local/share/applications/puppy/brave-browser.desktop,f
+home/.local/share/applications/puppy/ca.desrt.dconf-editor.desktop,f
+home/.local/share/applications/puppy/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/puppy/grub-customizer.desktop,f
+home/.local/share/applications/puppy/libreoffice-startcenter.desktop,f
+home/.local/share/applications/puppy/mimeinfo.cache,f
+home/.local/share/applications/puppy/synaptic.desktop,f
+home/.local/share/applications/slackware,d
+home/.local/share/applications/slackware/Grub Config.desktop,f
+home/.local/share/applications/slackware/SBO Package.desktop,f
+home/.local/share/applications/slackware/bottom.desktop,f
+home/.local/share/applications/slackware/brave-browser.desktop,f
+home/.local/share/applications/slackware/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/slackware/libreoffice-base.desktop,f
+home/.local/share/applications/slackware/libreoffice-calc.desktop,f
+home/.local/share/applications/slackware/libreoffice-draw.desktop,f
+home/.local/share/applications/slackware/libreoffice-impress.desktop,f
+home/.local/share/applications/slackware/libreoffice-math.desktop,f
+home/.local/share/applications/slackware/libreoffice-startcenter.desktop,f
+home/.local/share/applications/slackware/libreoffice-writer.desktop,f
+home/.local/share/applications/slackware/mimeapps.list,f
+home/.local/share/applications/slackware/mimeinfo.cache,f
+home/.local/share/applications/slackware/timeshift-gtk.desktop,f
+home/.local/share/applications/slackware/xfce4-terminal.desktop,f
+home/.local/share/applications/toggle-share.desktop,f
+home/.local/share/applications/void,d
+home/.local/share/applications/void/bottom.desktop,f
+home/.local/share/applications/void/brave-browser.desktop,f
+home/.local/share/applications/void/cinnamon-menu-editor.desktop,f
+home/.local/share/applications/void/mimeinfo.cache,f
+home/.local/share/applications/void/octoxbps.desktop,f
+home/.local/share/cinnamon,d
+home/.local/share/cinnamon/Cinnamenu@json,d
+home/.local/share/cinnamon/Cinnamenu@json/3.2,d
+home/.local/share/cinnamon/Cinnamenu@json/3.2/CREDITS,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/applet.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/buttons.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/constants.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/fuzzy.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/placeDisplay.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/settings-schema.json,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/store.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/store_mozjs24.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/stylesheet.css,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/utils.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/webChromium.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/webFirefox.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/webGoogleChrome.js,f
+home/.local/share/cinnamon/Cinnamenu@json/3.2/webOpera.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0,d
+home/.local/share/cinnamon/Cinnamenu@json/4.0/CREDITS,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/applet.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/appsview.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/browserBookmarks.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/browserHistory.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/categoriesview.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/contextmenu.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/display.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/emoji.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/getFavicons.py,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/mint-remove-application.py,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/resizer.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/search.py,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/searchHistory.py,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/settings-schema.json,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/settings.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/sidebar.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/stylesheet.css,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/suggestions.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/utils.js,f
+home/.local/share/cinnamon/Cinnamenu@json/4.0/wikipediaSearch.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8,d
+home/.local/share/cinnamon/Cinnamenu@json/5.8/CREDITS,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/applet.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/appsview.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/browserBookmarks.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/browserHistory.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/categoriesview.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/contextmenu.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/display.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/emoji.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/getFavicons.py,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/search.py,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/searchHistory.py,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/settings-schema.json,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/sidebar.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/stylesheet.css,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/suggestions.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/utils.js,f
+home/.local/share/cinnamon/Cinnamenu@json/5.8/wikipediaSearch.js,f
+home/.local/share/cinnamon/Cinnamenu@json/icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icon.svg,f
+home/.local/share/cinnamon/Cinnamenu@json/icons,d
+home/.local/share/cinnamon/Cinnamenu@json/icons/ask.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/bing_icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/brave.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/calc.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/duckgo_icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/ecosia.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/google_icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/qwant.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/search.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/startpage.png,f
+home/.local/share/cinnamon/Cinnamenu@json/icons/yahoo_icon.png,f
+home/.local/share/cinnamon/Cinnamenu@json/metadata.json,f
+home/.local/share/cinnamon/Cinnamenu@json/po,d
+home/.local/share/cinnamon/Cinnamenu@json/po/Cinnamenu@json.pot,f
+home/.local/share/cinnamon/Cinnamenu@json/po/ar.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/bg.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/bn.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/ca.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/cs.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/da.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/de.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/el.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/es.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/et.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/eu.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/fa.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/fi.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/fr.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/he.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/hi.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/hr.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/hu.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/id.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/is.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/it.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/ja.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/lt.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/lv.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/nb.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/nl.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/pl.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/pt.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/pt_BR.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/ro.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/ru.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/sk.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/sr.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/sv.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/sw.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/tr.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/uk.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/ur.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/vi.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/zh_CN.po,f
+home/.local/share/cinnamon/Cinnamenu@json/po/zh_TW.po,f
+home/.local/share/cinnamon/applets.640,d
+home/.local/share/cinnamon/applets.640/calendar@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/calendar@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/calendar@cinnamon.org/calendar.js,f
+home/.local/share/cinnamon/applets.640/calendar@cinnamon.org/eventView.js,f
+home/.local/share/cinnamon/applets.640/calendar@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/calendar@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu,d
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4,d
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteHistoryItem.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteHistoryListItem.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteNewItemDialog.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteNotInstalledDialog.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteSearchItem.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/__init__.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/applet.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/metadata.json,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/6.4/stylesheet.css,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/GPasteHistoryItem.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/GPasteHistoryListItem.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/GPasteNewItemDialog.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/GPasteNotInstalledDialog.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/GPasteSearchItem.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/README.md,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/__init__.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/applet.js,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/icon.png,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/install.sh,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/metadata.json,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po,d
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/bg.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/ca.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/da.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/de.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/es.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/fi.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/fr.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/gpaste-reloaded@feuerfuchs.eu.pot,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/hr.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/hu.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/is.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/it.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/nl.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/pl.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/pt.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/ru.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/sv.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/tr.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/vi.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/zh_CN.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/po/zh_TW.po,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/gpaste-reloaded@feuerfuchs.eu/stylesheet.css,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/appGroup.js,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/constants.js,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/news-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/pin-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/screenshot-area-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/screenshot-fullscreen-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/screenshot-window-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/store-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/unpin-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/view-private-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/window-new-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/x-office-database-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/icons/x-office-math-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/menus.js,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/state.js,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/utils.py,f
+home/.local/share/cinnamon/applets.640/grouped-window-list@cinnamon.org/workspace.js,f
+home/.local/share/cinnamon/applets.640/menu@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/menu@cinnamon.org/appUtils.js,f
+home/.local/share/cinnamon/applets.640/menu@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/menu@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/menu@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/icons/network-wireless-signal-excellent-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/icons/network-wireless-signal-good-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/icons/network-wireless-signal-none-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/icons/network-wireless-signal-ok-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/icons/network-wireless-signal-weak-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/network@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/icons/alt-critical-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/icons/critical-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/icons/empty-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/icons/low-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/icons/normal-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/notifications@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/power@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/power@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/power@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/power@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/printers@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/printers@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/printers@cinnamon.org/cancel-print-dialog.py,f
+home/.local/share/cinnamon/applets.640/printers@cinnamon.org/lpstat-a.py,f
+home/.local/share/cinnamon/applets.640/printers@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/printers@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/show-desktop@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/show-desktop@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/show-desktop@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/show-desktop@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn,d
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/1-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/1v-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/2-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/2v-symbolic.svg,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/applet.js,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/icon info,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/icon.png,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/metadata.json,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po,d
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/ca.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/da.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/de.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/es.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/fi.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/fr.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/hu.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/it.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/nl.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/show-hide-applets@mohammad-sn.pot,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/sv.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/vi.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/zh_CN.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/po/zh_TW.po,f
+home/.local/share/cinnamon/applets.640/show-hide-applets@mohammad-sn/settings-schema.json,f
+home/.local/share/cinnamon/applets.640/sound@cinnamon.org,d
+home/.local/share/cinnamon/applets.640/sound@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.640/sound@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.640/sound@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.660,d
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu,d
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4,d
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteHistoryItem.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteHistoryListItem.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteNewItemDialog.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteNotInstalledDialog.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/GPasteSearchItem.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/__init__.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/applet.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/metadata.json,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/settings-schema.json,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/6.4/stylesheet.css,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/GPasteHistoryItem.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/GPasteHistoryListItem.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/GPasteNewItemDialog.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/GPasteNotInstalledDialog.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/GPasteSearchItem.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/README.md,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/__init__.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/applet.js,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/icon.png,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/install.sh,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/metadata.json,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po,d
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/bg.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/ca.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/da.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/de.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/es.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/fi.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/fr.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/gpaste-reloaded@feuerfuchs.eu.pot,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/hr.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/hu.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/is.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/it.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/nl.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/pl.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/pt.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/ru.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/sv.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/tr.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/vi.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/zh_CN.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/po/zh_TW.po,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/settings-schema.json,f
+home/.local/share/cinnamon/applets.660/gpaste-reloaded@feuerfuchs.eu/stylesheet.css,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org,d
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/appGroup.js,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/constants.js,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/news-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/pin-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/screenshot-area-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/screenshot-fullscreen-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/screenshot-window-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/store-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/unpin-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/view-private-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/window-new-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/x-office-database-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/icons/x-office-math-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/menus.js,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/state.js,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/utils.py,f
+home/.local/share/cinnamon/applets.660/grouped-window-list@cinnamon.org/workspace.js,f
+home/.local/share/cinnamon/applets.660/menu@cinnamon.org,d
+home/.local/share/cinnamon/applets.660/menu@cinnamon.org/appUtils.js,f
+home/.local/share/cinnamon/applets.660/menu@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.660/menu@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.660/menu@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org,d
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/icons/network-wireless-signal-excellent-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/icons/network-wireless-signal-good-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/icons/network-wireless-signal-none-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/icons/network-wireless-signal-ok-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/icons/network-wireless-signal-weak-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.660/network@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.660/removable-drives@cinnamon.org,d
+home/.local/share/cinnamon/applets.660/removable-drives@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.660/removable-drives@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn,d
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/1-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/1v-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/2-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/2v-symbolic.svg,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/applet.js,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/icon info,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/icon.png,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/metadata.json,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po,d
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/ca.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/da.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/de.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/es.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/fi.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/fr.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/hu.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/it.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/nl.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/show-hide-applets@mohammad-sn.pot,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/sv.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/vi.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/zh_CN.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/po/zh_TW.po,f
+home/.local/share/cinnamon/applets.660/show-hide-applets@mohammad-sn/settings-schema.json,f
+home/.local/share/cinnamon/applets.660/sound@cinnamon.org,d
+home/.local/share/cinnamon/applets.660/sound@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.660/sound@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.660/sound@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy,d
+home/.local/share/cinnamon/applets.puppy/calendar@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/calendar@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/calendar@cinnamon.org/calendar.js,f
+home/.local/share/cinnamon/applets.puppy/calendar@cinnamon.org/eventView.js,f
+home/.local/share/cinnamon/applets.puppy/calendar@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/calendar@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu,d
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/GPasteHistoryItem.js,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/GPasteHistoryListItem.js,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/GPasteNewItemDialog.js,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/GPasteNotInstalledDialog.js,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/GPasteSearchItem.js,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/README.md,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/__init__.js,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/applet.js,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/icon.png,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/install.sh,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po,d
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/bg.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/da.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/de.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/fi.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/fr.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/hr.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/hu.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/it.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/localization.pot,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/pl.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/ru.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/sv.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/tr.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/po/zh_CN.po,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/gpaste-reloaded@feuerfuchs.eu/stylesheet.css,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/appGroup.js,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/appList.js,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/constants.js,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/news-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/pin-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/screenshot-area-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/screenshot-fullscreen-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/screenshot-window-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/store-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/unpin-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/view-private-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/window-new-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/x-office-database-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/icons/x-office-math-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/menus.js,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/grouped-window-list@cinnamon.org/utils.py,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm,d
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/applet.js,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/icon.png,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po,d
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/da.po,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/de.po,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/es.po,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/fr.po,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/hu.po,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/it.po,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/lorem@vxstorm.pot,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/pt_BR.po,f
+home/.local/share/cinnamon/applets.puppy/lorem@vxstorm/po/zh_CN.po,f
+home/.local/share/cinnamon/applets.puppy/menu@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/menu@cinnamon.org/appUtils.js,f
+home/.local/share/cinnamon/applets.puppy/menu@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/menu@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/menu@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/menu@cinnamon.org/settings-schema.json.orig,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/icons/network-wireless-signal-excellent-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/icons/network-wireless-signal-good-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/icons/network-wireless-signal-none-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/icons/network-wireless-signal-ok-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/icons/network-wireless-signal-weak-secure-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/network@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/icons,d
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/icons/alt-critical-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/icons/critical-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/icons/empty-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/icons/low-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/icons/normal-notif-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/notifications@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/power@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/power@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/power@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/power@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/__pycache__,d
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/__pycache__/cancel-print-dialog.cpython-312.opt-1.pyc,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/__pycache__/cancel-print-dialog.cpython-312.pyc,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/__pycache__/lpstat-a.cpython-312.opt-1.pyc,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/__pycache__/lpstat-a.cpython-312.pyc,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/cancel-print-dialog.py,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/lpstat-a.py,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/printers@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/show-desktop@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/show-desktop@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/show-desktop@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/show-desktop@cinnamon.org/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn,d
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/1-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/2-symbolic.svg,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/applet.js,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/icon info,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/icon.png,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po,d
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/da.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/de.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/draw.pot,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/es.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/fi.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/fr.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/hu.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/it.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/sv.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/po/zh_CN.po,f
+home/.local/share/cinnamon/applets.puppy/show-hide-applets@mohammad-sn/settings-schema.json,f
+home/.local/share/cinnamon/applets.puppy/sound@cinnamon.org,d
+home/.local/share/cinnamon/applets.puppy/sound@cinnamon.org/applet.js,f
+home/.local/share/cinnamon/applets.puppy/sound@cinnamon.org/metadata.json,f
+home/.local/share/cinnamon/applets.puppy/sound@cinnamon.org/settings-schema.json,f
+home/.local/share/desktop-directories,d
+home/.local/share/desktop-directories/cinnamon-other.directory,f
+home/.local/share/gedit,d
+home/.local/share/gedit/styles,d
+home/.local/share/gedit/styles/gruvbox-dark.xml,f
+home/.local/share/libgedit-gtksourceview-300,d
+home/.local/share/libgedit-gtksourceview-300/styles,d
+home/.local/share/libgedit-gtksourceview-300/styles/gruvbox-dark-gedit46.xml,f
+home/.themes,d
+home/.themes/1670604530-Gruvbox-Dark-BL.zip,f
+home/README.md,f
+home/Setup-Arch-Theme.sh,f
+home/Setup-Fedora-Theme.sh,f
+home/Setup-Gentoo-Theme.sh,f
+home/Setup-LMDE-Theme.sh,f
+home/Setup-NixOS-Theme.sh,f
+home/Setup-OpenSUSE-Theme.sh,f
+home/Setup-Slackware-Current-Theme.sh,f
+home/Setup-Void-Theme.sh,f
+home/Theme-Common.sh,f
+home/icons-and-fonts.sh,f
+home/root.bashrc,f
+home/sounds,d
+home/sounds/login.oga,f
+home/sounds/logout.ogg,f
+home/sounds/volume.oga,f
+home/theming,d
+home/theming/Arch,d
+home/theming/Arch/Arch.dconf,f
+home/theming/Arch/Default-Apps-Arch.sh,f
+home/theming/Arch/gnome-terminal-Arch.dconf,f
+home/theming/Fedora,d
+home/theming/Fedora/Default-Apps-Fedora.sh,f
+home/theming/Fedora/Fedora.dconf,f
+home/theming/Fedora/gnome-terminal-Fedora.dconf,f
+home/theming/Fedora/goa-account-fedora.svg,f
+home/theming/Gentoo,d
+home/theming/Gentoo/Default-Apps-Gentoo.sh,f
+home/theming/Gentoo/Gentoo.dconf,f
+home/theming/Gentoo/gnome-terminal-Gentoo.dconf,f
+home/theming/LMDE,d
+home/theming/LMDE/Default-Apps-LMDE.sh,f
+home/theming/LMDE/LMDE.dconf,f
+home/theming/LMDE/gnome-terminal-LMDE.dconf,f
+home/theming/LMDE/linuxmint-logo-filled-ring.svg,f
+home/theming/LMDE/update_neovim.sh,f
+home/theming/NixOS,d
+home/theming/NixOS/Default-Apps-NixOS.sh,f
+home/theming/NixOS/NixAscii.txt,f
+home/theming/NixOS/NixOS-Start.png,f
+home/theming/NixOS/NixOS.dconf,f
+home/theming/NixOS/gnome-terminal-NixOS.dconf,f
+home/theming/Old,d
+home/theming/Old/.bashrc,d
+home/theming/Old/.bashrc/.bashrc.arch,f
+home/theming/Old/.bashrc/.bashrc.fedora,f
+home/theming/Old/.bashrc/.bashrc.gentoo,f
+home/theming/Old/.bashrc/.bashrc.lmde,f
+home/theming/Old/.bashrc/.bashrc.nixos,f
+home/theming/Old/.bashrc/.bashrc.opensuse,f
+home/theming/Old/.bashrc/.bashrc.puppy,f
+home/theming/Old/.bashrc/.bashrc.slackware,f
+home/theming/Old/.bashrc/.bashrc.void,f
+home/theming/Old/.bashrc/synth-shell-prompt-root.sh,f
+home/theming/Old/.bashrc/synth-shell-prompt.sh,f
+home/theming/Puppy,d
+home/theming/Puppy/.xinitrc,f
+home/theming/Puppy/Default-Apps-Puppy.sh,f
+home/theming/Puppy/Puppy.dconf,f
+home/theming/Puppy/update_neovim.sh,f
+home/theming/Slackware,d
+home/theming/Slackware/Default-Apps-Slackware.sh,f
+home/theming/Slackware/Slackware.dconf,f
+home/theming/Slackware/gnome-terminal-Slackware.dconf,f
+home/theming/Void,d
+home/theming/Void/Default-Apps-Void.sh,f
+home/theming/Void/Void.dconf,f
+home/theming/Void/gnome-terminal-Void.dconf,f
+home/theming/Void/update_xdeb.sh,f
+home/theming/gedit-48.dconf,f
+home/theming/gedit.dconf,f
+home/theming/openSUSE,d
+home/theming/openSUSE/Default-Apps-openSUSE.sh,f
+home/theming/openSUSE/gnome-terminal-openSUSE.dconf,f
+home/theming/openSUSE/openSUSE.dconf,f
+home/toggle_share.sh,f
+home/wallpapers.sh,f
+screenshots,d
+screenshots/CinnamonGruvbox2024.png,f
+unsorted,d
+unsorted/Arch,d
+unsorted/Arch/Cinnamon-Downgrade-Arch.sh,f
+unsorted/Arch/config.json,f
+unsorted/Arch/pacman.conf,f
+unsorted/Fedora,d
+unsorted/Fedora/Fedora-Bloat.sh,f
+unsorted/Fedora/Fedora-Btrfs-Mounts-Auto.sh,f
+unsorted/Fedora/Fedora-Btrfs-Mounts.sh,f
+unsorted/Gentoo,d
+unsorted/Gentoo/Gentoo-Binhost-Toggle.sh,f
+unsorted/Gentoo/Install-Gentoo-Old.sh,f
+unsorted/Gentoo/LibreOffice Old Shortcuts,d
+unsorted/Gentoo/LibreOffice Old Shortcuts/libreoffice-base.desktop,f
+unsorted/Gentoo/LibreOffice Old Shortcuts/libreoffice-calc.desktop,f
+unsorted/Gentoo/LibreOffice Old Shortcuts/libreoffice-draw.desktop,f
+unsorted/Gentoo/LibreOffice Old Shortcuts/libreoffice-impress.desktop,f
+unsorted/Gentoo/LibreOffice Old Shortcuts/libreoffice-math.desktop,f
+unsorted/Gentoo/LibreOffice Old Shortcuts/libreoffice-startcenter.desktop,f
+unsorted/Gentoo/LibreOffice Old Shortcuts/libreoffice-writer.desktop,f
+unsorted/Gentoo/Setup-Gentoo-Extras.sh,f
+unsorted/Gentoo/libguestfs-sandbox-fix.sh,f
+unsorted/LMDE,d
+unsorted/LMDE/Cinnamon-DE-Notes,f
+unsorted/LMDE/Debian-Cleaning-Old.sh,f
+unsorted/LMDE/LMDE-Bloat.sh,f
+unsorted/LMDE/LMDEAscii.txt,f
+unsorted/LMDE/Setup-ZRAM-LMDE.sh,f
+unsorted/NixOS,d
+unsorted/NixOS/Setup-NixOS-Extras.sh,f
+unsorted/NixOS/configuration_extras.nix,f
+unsorted/NixOS/filezilla-server.nix,f
+unsorted/Puppy,d
+unsorted/Puppy/Setup-Puppy-Theme.sh,f
+unsorted/Puppy/Setup-Puppy.sh,f
+unsorted/Slackware,d
+unsorted/Slackware/Setup-Slackware-Extras.sh,f
+unsorted/Slackware/Symlink-Repo.sh,f
+unsorted/Slackware/ca-certificates.sh,f
+unsorted/Slackware/glib2-downgrade.sh,f
+unsorted/Slackware/mozjs128.sh,f
+unsorted/Slackware/other,d
+unsorted/Slackware/other/Cinnamon-Downgrade-Slackware.sh,f
+unsorted/Slackware/other/Install-New-Extras.sh,f
+unsorted/Slackware/other/sddm.sh,f
+unsorted/Slackware/other/show-mirrors.sh,f
+unsorted/Slackware/other/slack-revdep.sh,f
+unsorted/Slackware/qemu.sh,f
+unsorted/Void,d
+unsorted/Void/LANCZOS_patch.sh,f
+unsorted/clean_commits.sh,f
+unsorted/enable_serial_console.md,f
+unsorted/format_mount_btrfs.md,f
+unsorted/set_resolution_vm.sh,f
+unsorted/uptime.sh,f

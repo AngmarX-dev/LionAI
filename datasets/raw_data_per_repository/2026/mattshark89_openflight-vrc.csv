@@ -1,0 +1,1313 @@
+.config,d
+.config/dotnet-tools.json,f
+.csharpierrc.json,f
+.editorconfig,f
+.gitattributes,f
+.github,d
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/labeler.yml,f
+.github/workflows,d
+.github/workflows/auto-label.yml,f
+.github/workflows/build-web.yml,f
+.github/workflows/codeql.yml,f
+.github/workflows/gource.yml,f
+.github/workflows/json-validation.yml,f
+.github/workflows/readme-badges.yml,f
+.github/workflows/release.yml,f
+.github/workflows/workflow-trim.yml,f
+.gitignore,f
+Assets,d
+Assets/.gitkeep,f
+Assets/CheckerBoard Red.mat,f
+Assets/CheckerBoard Red.mat.meta,f
+Assets/CheckerBoard.mat,f
+Assets/CheckerBoard.mat.meta,f
+Assets/Dev Textures.meta,f
+Assets/Dev Textures,d
+Assets/Dev Textures/Dark.meta,f
+Assets/Dev Textures/Dark,d
+Assets/Dev Textures/Dark/texture_01.png,f
+Assets/Dev Textures/Dark/texture_01.png.meta,f
+Assets/Dev Textures/Dark/texture_02.png,f
+Assets/Dev Textures/Dark/texture_02.png.meta,f
+Assets/Dev Textures/Dark/texture_03.png,f
+Assets/Dev Textures/Dark/texture_03.png.meta,f
+Assets/Dev Textures/Dark/texture_04.png,f
+Assets/Dev Textures/Dark/texture_04.png.meta,f
+Assets/Dev Textures/Dark/texture_05.png,f
+Assets/Dev Textures/Dark/texture_05.png.meta,f
+Assets/Dev Textures/Dark/texture_06.png,f
+Assets/Dev Textures/Dark/texture_06.png.meta,f
+Assets/Dev Textures/Dark/texture_07.png,f
+Assets/Dev Textures/Dark/texture_07.png.meta,f
+Assets/Dev Textures/Dark/texture_08.png,f
+Assets/Dev Textures/Dark/texture_08.png.meta,f
+Assets/Dev Textures/Dark/texture_09.png,f
+Assets/Dev Textures/Dark/texture_09.png.meta,f
+Assets/Dev Textures/Dark/texture_10.png,f
+Assets/Dev Textures/Dark/texture_10.png.meta,f
+Assets/Dev Textures/Dark/texture_11.png,f
+Assets/Dev Textures/Dark/texture_11.png.meta,f
+Assets/Dev Textures/Dark/texture_12.png,f
+Assets/Dev Textures/Dark/texture_12.png.meta,f
+Assets/Dev Textures/Dark/texture_13.png,f
+Assets/Dev Textures/Dark/texture_13.png.meta,f
+Assets/Dev Textures/Green.meta,f
+Assets/Dev Textures/Green,d
+Assets/Dev Textures/Green/texture_01.png,f
+Assets/Dev Textures/Green/texture_01.png.meta,f
+Assets/Dev Textures/Green/texture_02.png,f
+Assets/Dev Textures/Green/texture_02.png.meta,f
+Assets/Dev Textures/Green/texture_03.png,f
+Assets/Dev Textures/Green/texture_03.png.meta,f
+Assets/Dev Textures/Green/texture_04.png,f
+Assets/Dev Textures/Green/texture_04.png.meta,f
+Assets/Dev Textures/Green/texture_05.png,f
+Assets/Dev Textures/Green/texture_05.png.meta,f
+Assets/Dev Textures/Green/texture_06.png,f
+Assets/Dev Textures/Green/texture_06.png.meta,f
+Assets/Dev Textures/Green/texture_07.png,f
+Assets/Dev Textures/Green/texture_07.png.meta,f
+Assets/Dev Textures/Green/texture_08.png,f
+Assets/Dev Textures/Green/texture_08.png.meta,f
+Assets/Dev Textures/Green/texture_09.png,f
+Assets/Dev Textures/Green/texture_09.png.meta,f
+Assets/Dev Textures/Green/texture_10.png,f
+Assets/Dev Textures/Green/texture_10.png.meta,f
+Assets/Dev Textures/Green/texture_11.png,f
+Assets/Dev Textures/Green/texture_11.png.meta,f
+Assets/Dev Textures/Green/texture_12.png,f
+Assets/Dev Textures/Green/texture_12.png.meta,f
+Assets/Dev Textures/Green/texture_13.png,f
+Assets/Dev Textures/Green/texture_13.png.meta,f
+Assets/Dev Textures/Light.meta,f
+Assets/Dev Textures/Light,d
+Assets/Dev Textures/Light/texture_01.png,f
+Assets/Dev Textures/Light/texture_01.png.meta,f
+Assets/Dev Textures/Light/texture_02.png,f
+Assets/Dev Textures/Light/texture_02.png.meta,f
+Assets/Dev Textures/Light/texture_03.png,f
+Assets/Dev Textures/Light/texture_03.png.meta,f
+Assets/Dev Textures/Light/texture_04.png,f
+Assets/Dev Textures/Light/texture_04.png.meta,f
+Assets/Dev Textures/Light/texture_05.png,f
+Assets/Dev Textures/Light/texture_05.png.meta,f
+Assets/Dev Textures/Light/texture_06.png,f
+Assets/Dev Textures/Light/texture_06.png.meta,f
+Assets/Dev Textures/Light/texture_07.png,f
+Assets/Dev Textures/Light/texture_07.png.meta,f
+Assets/Dev Textures/Light/texture_08.png,f
+Assets/Dev Textures/Light/texture_08.png.meta,f
+Assets/Dev Textures/Light/texture_09.png,f
+Assets/Dev Textures/Light/texture_09.png.meta,f
+Assets/Dev Textures/Light/texture_10.png,f
+Assets/Dev Textures/Light/texture_10.png.meta,f
+Assets/Dev Textures/Light/texture_11.png,f
+Assets/Dev Textures/Light/texture_11.png.meta,f
+Assets/Dev Textures/Light/texture_12.png,f
+Assets/Dev Textures/Light/texture_12.png.meta,f
+Assets/Dev Textures/Light/texture_13.png,f
+Assets/Dev Textures/Light/texture_13.png.meta,f
+Assets/Dev Textures/Orange.meta,f
+Assets/Dev Textures/Orange,d
+Assets/Dev Textures/Orange/texture_01.png,f
+Assets/Dev Textures/Orange/texture_01.png.meta,f
+Assets/Dev Textures/Orange/texture_02.png,f
+Assets/Dev Textures/Orange/texture_02.png.meta,f
+Assets/Dev Textures/Orange/texture_03.png,f
+Assets/Dev Textures/Orange/texture_03.png.meta,f
+Assets/Dev Textures/Orange/texture_04.png,f
+Assets/Dev Textures/Orange/texture_04.png.meta,f
+Assets/Dev Textures/Orange/texture_05.png,f
+Assets/Dev Textures/Orange/texture_05.png.meta,f
+Assets/Dev Textures/Orange/texture_06.png,f
+Assets/Dev Textures/Orange/texture_06.png.meta,f
+Assets/Dev Textures/Orange/texture_07.png,f
+Assets/Dev Textures/Orange/texture_07.png.meta,f
+Assets/Dev Textures/Orange/texture_08.png,f
+Assets/Dev Textures/Orange/texture_08.png.meta,f
+Assets/Dev Textures/Orange/texture_09.png,f
+Assets/Dev Textures/Orange/texture_09.png.meta,f
+Assets/Dev Textures/Orange/texture_10.png,f
+Assets/Dev Textures/Orange/texture_10.png.meta,f
+Assets/Dev Textures/Orange/texture_11.png,f
+Assets/Dev Textures/Orange/texture_11.png.meta,f
+Assets/Dev Textures/Orange/texture_12.png,f
+Assets/Dev Textures/Orange/texture_12.png.meta,f
+Assets/Dev Textures/Orange/texture_13.png,f
+Assets/Dev Textures/Orange/texture_13.png.meta,f
+Assets/Dev Textures/Purple.meta,f
+Assets/Dev Textures/Purple,d
+Assets/Dev Textures/Purple/texture_01.png,f
+Assets/Dev Textures/Purple/texture_01.png.meta,f
+Assets/Dev Textures/Purple/texture_02.png,f
+Assets/Dev Textures/Purple/texture_02.png.meta,f
+Assets/Dev Textures/Purple/texture_03.png,f
+Assets/Dev Textures/Purple/texture_03.png.meta,f
+Assets/Dev Textures/Purple/texture_04.png,f
+Assets/Dev Textures/Purple/texture_04.png.meta,f
+Assets/Dev Textures/Purple/texture_05.png,f
+Assets/Dev Textures/Purple/texture_05.png.meta,f
+Assets/Dev Textures/Purple/texture_06.png,f
+Assets/Dev Textures/Purple/texture_06.png.meta,f
+Assets/Dev Textures/Purple/texture_07.png,f
+Assets/Dev Textures/Purple/texture_07.png.meta,f
+Assets/Dev Textures/Purple/texture_08.png,f
+Assets/Dev Textures/Purple/texture_08.png.meta,f
+Assets/Dev Textures/Purple/texture_09.png,f
+Assets/Dev Textures/Purple/texture_09.png.meta,f
+Assets/Dev Textures/Purple/texture_10.png,f
+Assets/Dev Textures/Purple/texture_10.png.meta,f
+Assets/Dev Textures/Purple/texture_11.png,f
+Assets/Dev Textures/Purple/texture_11.png.meta,f
+Assets/Dev Textures/Purple/texture_12.png,f
+Assets/Dev Textures/Purple/texture_12.png.meta,f
+Assets/Dev Textures/Purple/texture_13.png,f
+Assets/Dev Textures/Purple/texture_13.png.meta,f
+Assets/Dev Textures/Red.meta,f
+Assets/Dev Textures/Red,d
+Assets/Dev Textures/Red/texture_01.png,f
+Assets/Dev Textures/Red/texture_01.png.meta,f
+Assets/Dev Textures/Red/texture_02.png,f
+Assets/Dev Textures/Red/texture_02.png.meta,f
+Assets/Dev Textures/Red/texture_03.png,f
+Assets/Dev Textures/Red/texture_03.png.meta,f
+Assets/Dev Textures/Red/texture_04.png,f
+Assets/Dev Textures/Red/texture_04.png.meta,f
+Assets/Dev Textures/Red/texture_05.png,f
+Assets/Dev Textures/Red/texture_05.png.meta,f
+Assets/Dev Textures/Red/texture_06.png,f
+Assets/Dev Textures/Red/texture_06.png.meta,f
+Assets/Dev Textures/Red/texture_07.png,f
+Assets/Dev Textures/Red/texture_07.png.meta,f
+Assets/Dev Textures/Red/texture_08.png,f
+Assets/Dev Textures/Red/texture_08.png.meta,f
+Assets/Dev Textures/Red/texture_09.png,f
+Assets/Dev Textures/Red/texture_09.png.meta,f
+Assets/Dev Textures/Red/texture_10.png,f
+Assets/Dev Textures/Red/texture_10.png.meta,f
+Assets/Dev Textures/Red/texture_11.png,f
+Assets/Dev Textures/Red/texture_11.png.meta,f
+Assets/Dev Textures/Red/texture_12.png,f
+Assets/Dev Textures/Red/texture_12.png.meta,f
+Assets/Dev Textures/Red/texture_13.png,f
+Assets/Dev Textures/Red/texture_13.png.meta,f
+Assets/New Scene.unity,f
+Assets/New Scene.unity.meta,f
+Assets/Ring.fbx,f
+Assets/Ring.fbx.meta,f
+Assets/Ring.mat,f
+Assets/Ring.mat.meta,f
+Assets/SerializedUdonPrograms.meta,f
+Assets/SerializedUdonPrograms,d
+Assets/SerializedUdonPrograms/00bcc48e3cca3cc4cac4c5a091733a71.asset,f
+Assets/SerializedUdonPrograms/00bcc48e3cca3cc4cac4c5a091733a71.asset.meta,f
+Assets/SerializedUdonPrograms/07eaaba62d50b2e45960810c306a0289.asset,f
+Assets/SerializedUdonPrograms/07eaaba62d50b2e45960810c306a0289.asset.meta,f
+Assets/SerializedUdonPrograms/0a13206cc5d9b754a8da562b0311412a.asset,f
+Assets/SerializedUdonPrograms/0a13206cc5d9b754a8da562b0311412a.asset.meta,f
+Assets/SerializedUdonPrograms/0aa642c0bcfcd6d46be1e6f5dae4eebd.asset,f
+Assets/SerializedUdonPrograms/0aa642c0bcfcd6d46be1e6f5dae4eebd.asset.meta,f
+Assets/SerializedUdonPrograms/0bcdf45d45ca0be468c4336945ca0a1d.asset,f
+Assets/SerializedUdonPrograms/0bcdf45d45ca0be468c4336945ca0a1d.asset.meta,f
+Assets/SerializedUdonPrograms/0cfd2b8f0262db847bfb55bab92d3218.asset,f
+Assets/SerializedUdonPrograms/0cfd2b8f0262db847bfb55bab92d3218.asset.meta,f
+Assets/SerializedUdonPrograms/146e8923535220d4689bb1bef66d6839.asset,f
+Assets/SerializedUdonPrograms/146e8923535220d4689bb1bef66d6839.asset.meta,f
+Assets/SerializedUdonPrograms/16a389a7215d60e49a7c28a3d021b64f.asset,f
+Assets/SerializedUdonPrograms/16a389a7215d60e49a7c28a3d021b64f.asset.meta,f
+Assets/SerializedUdonPrograms/18a8a73823b22934e929c67357a4e2d7.asset,f
+Assets/SerializedUdonPrograms/18a8a73823b22934e929c67357a4e2d7.asset.meta,f
+Assets/SerializedUdonPrograms/1974af287f92b0749a2f7f17231d3b00.asset,f
+Assets/SerializedUdonPrograms/1974af287f92b0749a2f7f17231d3b00.asset.meta,f
+Assets/SerializedUdonPrograms/1acedb947e4c9dc4d8f749557d611c1e.asset,f
+Assets/SerializedUdonPrograms/1acedb947e4c9dc4d8f749557d611c1e.asset.meta,f
+Assets/SerializedUdonPrograms/1d35ce63133cdc44fabd8ce05e13d2b6.asset,f
+Assets/SerializedUdonPrograms/1d35ce63133cdc44fabd8ce05e13d2b6.asset.meta,f
+Assets/SerializedUdonPrograms/1e90e65c11b3fae4c90c1b55d4472db7.asset,f
+Assets/SerializedUdonPrograms/1e90e65c11b3fae4c90c1b55d4472db7.asset.meta,f
+Assets/SerializedUdonPrograms/1f5de94c4aa9ac94b9afeade916175be.asset,f
+Assets/SerializedUdonPrograms/1f5de94c4aa9ac94b9afeade916175be.asset.meta,f
+Assets/SerializedUdonPrograms/1f7e9fb643472ef4d83f2ad49fe34b18.asset,f
+Assets/SerializedUdonPrograms/1f7e9fb643472ef4d83f2ad49fe34b18.asset.meta,f
+Assets/SerializedUdonPrograms/2198d3daa09eca24186cd87102f01cb5.asset,f
+Assets/SerializedUdonPrograms/2198d3daa09eca24186cd87102f01cb5.asset.meta,f
+Assets/SerializedUdonPrograms/281012706fb41b94782dd15f42405146.asset,f
+Assets/SerializedUdonPrograms/281012706fb41b94782dd15f42405146.asset.meta,f
+Assets/SerializedUdonPrograms/2a33cfb0054e5744797a90eb0d12e93e.asset,f
+Assets/SerializedUdonPrograms/2a33cfb0054e5744797a90eb0d12e93e.asset.meta,f
+Assets/SerializedUdonPrograms/2abbea67a1e9935439a051d10de9030a.asset,f
+Assets/SerializedUdonPrograms/2abbea67a1e9935439a051d10de9030a.asset.meta,f
+Assets/SerializedUdonPrograms/2c57b6963c082a144b0311246540719a.asset,f
+Assets/SerializedUdonPrograms/2c57b6963c082a144b0311246540719a.asset.meta,f
+Assets/SerializedUdonPrograms/3053cc98f03a13041a10e0650d9b6e24.asset,f
+Assets/SerializedUdonPrograms/3053cc98f03a13041a10e0650d9b6e24.asset.meta,f
+Assets/SerializedUdonPrograms/320d0ed805337e143a3b817cc9179299.asset,f
+Assets/SerializedUdonPrograms/320d0ed805337e143a3b817cc9179299.asset.meta,f
+Assets/SerializedUdonPrograms/33324f447d661da40b534c9fa93c0ec2.asset,f
+Assets/SerializedUdonPrograms/33324f447d661da40b534c9fa93c0ec2.asset.meta,f
+Assets/SerializedUdonPrograms/358a98096f2187c4eb0cee20115d2f3a.asset,f
+Assets/SerializedUdonPrograms/358a98096f2187c4eb0cee20115d2f3a.asset.meta,f
+Assets/SerializedUdonPrograms/374dee56c7807d146b7680ab7a5751ac.asset,f
+Assets/SerializedUdonPrograms/374dee56c7807d146b7680ab7a5751ac.asset.meta,f
+Assets/SerializedUdonPrograms/3ab20d06b03665f47accbb42846e66c0.asset,f
+Assets/SerializedUdonPrograms/3ab20d06b03665f47accbb42846e66c0.asset.meta,f
+Assets/SerializedUdonPrograms/3d024fda64377514ab33fa3baefec378.asset,f
+Assets/SerializedUdonPrograms/3d024fda64377514ab33fa3baefec378.asset.meta,f
+Assets/SerializedUdonPrograms/3fc012837939e6a489d9f6f64ec27520.asset,f
+Assets/SerializedUdonPrograms/3fc012837939e6a489d9f6f64ec27520.asset.meta,f
+Assets/SerializedUdonPrograms/40c101e29c6427347aa2a2c326e1325b.asset,f
+Assets/SerializedUdonPrograms/40c101e29c6427347aa2a2c326e1325b.asset.meta,f
+Assets/SerializedUdonPrograms/42701fe13384449479df80c6bb57e970.asset,f
+Assets/SerializedUdonPrograms/42701fe13384449479df80c6bb57e970.asset.meta,f
+Assets/SerializedUdonPrograms/4292e0e311753ad4da786f3beffe3ef9.asset,f
+Assets/SerializedUdonPrograms/4292e0e311753ad4da786f3beffe3ef9.asset.meta,f
+Assets/SerializedUdonPrograms/4715e20276be3b141a6a216230cab4e9.asset,f
+Assets/SerializedUdonPrograms/4715e20276be3b141a6a216230cab4e9.asset.meta,f
+Assets/SerializedUdonPrograms/49ba99e73d9ab4349871a10f182ee457.asset,f
+Assets/SerializedUdonPrograms/49ba99e73d9ab4349871a10f182ee457.asset.meta,f
+Assets/SerializedUdonPrograms/4b9eafee44c70f746bc50f5bb4041f1d.asset,f
+Assets/SerializedUdonPrograms/4b9eafee44c70f746bc50f5bb4041f1d.asset.meta,f
+Assets/SerializedUdonPrograms/4de624d2155a0374796e8de1fab739e0.asset,f
+Assets/SerializedUdonPrograms/4de624d2155a0374796e8de1fab739e0.asset.meta,f
+Assets/SerializedUdonPrograms/4eb7aa2be7d95324ea25c03bf1cab34f.asset,f
+Assets/SerializedUdonPrograms/4eb7aa2be7d95324ea25c03bf1cab34f.asset.meta,f
+Assets/SerializedUdonPrograms/52789695735f25341853cf14126940fd.asset,f
+Assets/SerializedUdonPrograms/52789695735f25341853cf14126940fd.asset.meta,f
+Assets/SerializedUdonPrograms/52b25b4af9405d9459e56e984938efab.asset,f
+Assets/SerializedUdonPrograms/52b25b4af9405d9459e56e984938efab.asset.meta,f
+Assets/SerializedUdonPrograms/5463afdb73b505649b857341d262468a.asset,f
+Assets/SerializedUdonPrograms/5463afdb73b505649b857341d262468a.asset.meta,f
+Assets/SerializedUdonPrograms/553f0db2752ead24590f8ac2e1f80c06.asset,f
+Assets/SerializedUdonPrograms/553f0db2752ead24590f8ac2e1f80c06.asset.meta,f
+Assets/SerializedUdonPrograms/566cc00e27d5822449529a3785eae366.asset,f
+Assets/SerializedUdonPrograms/566cc00e27d5822449529a3785eae366.asset.meta,f
+Assets/SerializedUdonPrograms/602c9c7f38af11e44acb71e88557d33d.asset,f
+Assets/SerializedUdonPrograms/602c9c7f38af11e44acb71e88557d33d.asset.meta,f
+Assets/SerializedUdonPrograms/6214db4b51aa1a940a0e175df155fa3d.asset,f
+Assets/SerializedUdonPrograms/6214db4b51aa1a940a0e175df155fa3d.asset.meta,f
+Assets/SerializedUdonPrograms/6657daa4973ee1249aae293810e8bccd.asset,f
+Assets/SerializedUdonPrograms/6657daa4973ee1249aae293810e8bccd.asset.meta,f
+Assets/SerializedUdonPrograms/667c46fd2864a124ea921d98d4914fe5.asset,f
+Assets/SerializedUdonPrograms/667c46fd2864a124ea921d98d4914fe5.asset.meta,f
+Assets/SerializedUdonPrograms/68d999abd6627d04999b5bebe2438687.asset,f
+Assets/SerializedUdonPrograms/68d999abd6627d04999b5bebe2438687.asset.meta,f
+Assets/SerializedUdonPrograms/699261d683532df468f1ed17ff8c8cf1.asset,f
+Assets/SerializedUdonPrograms/699261d683532df468f1ed17ff8c8cf1.asset.meta,f
+Assets/SerializedUdonPrograms/6e7ca2cd784feec46837b26c93cc549f.asset,f
+Assets/SerializedUdonPrograms/6e7ca2cd784feec46837b26c93cc549f.asset.meta,f
+Assets/SerializedUdonPrograms/7021d3ad08c81d54c8598190c706a0c5.asset,f
+Assets/SerializedUdonPrograms/7021d3ad08c81d54c8598190c706a0c5.asset.meta,f
+Assets/SerializedUdonPrograms/71ad2ba2c082d724bbdda2d8ddd47a32.asset,f
+Assets/SerializedUdonPrograms/71ad2ba2c082d724bbdda2d8ddd47a32.asset.meta,f
+Assets/SerializedUdonPrograms/75f3b7bb830f4324a8b2f49814f3493a.asset,f
+Assets/SerializedUdonPrograms/75f3b7bb830f4324a8b2f49814f3493a.asset.meta,f
+Assets/SerializedUdonPrograms/8175c20f542fbaf40811f752bfbf8759.asset,f
+Assets/SerializedUdonPrograms/8175c20f542fbaf40811f752bfbf8759.asset.meta,f
+Assets/SerializedUdonPrograms/853a35cf0f51df6498d68490a1f662e3.asset,f
+Assets/SerializedUdonPrograms/853a35cf0f51df6498d68490a1f662e3.asset.meta,f
+Assets/SerializedUdonPrograms/862f1529f3d9db843a9d9677ecd737d4.asset,f
+Assets/SerializedUdonPrograms/862f1529f3d9db843a9d9677ecd737d4.asset.meta,f
+Assets/SerializedUdonPrograms/8732b730b248f4344a2839981e1ff9f0.asset,f
+Assets/SerializedUdonPrograms/8732b730b248f4344a2839981e1ff9f0.asset.meta,f
+Assets/SerializedUdonPrograms/8ee62b2da3178564eb11eecab0cbd0c9.asset,f
+Assets/SerializedUdonPrograms/8ee62b2da3178564eb11eecab0cbd0c9.asset.meta,f
+Assets/SerializedUdonPrograms/94faef41ab574534786f0d1d98c23e85.asset,f
+Assets/SerializedUdonPrograms/94faef41ab574534786f0d1d98c23e85.asset.meta,f
+Assets/SerializedUdonPrograms/953e2e6278cc9314f9f2913d9bc25309.asset,f
+Assets/SerializedUdonPrograms/953e2e6278cc9314f9f2913d9bc25309.asset.meta,f
+Assets/SerializedUdonPrograms/960cc9038122a8547b35ca0d42b1074f.asset,f
+Assets/SerializedUdonPrograms/960cc9038122a8547b35ca0d42b1074f.asset.meta,f
+Assets/SerializedUdonPrograms/96ee11c7074d21e4f84d189ad35d45fc.asset,f
+Assets/SerializedUdonPrograms/96ee11c7074d21e4f84d189ad35d45fc.asset.meta,f
+Assets/SerializedUdonPrograms/980a7697571ae1540827c8b930f79790.asset,f
+Assets/SerializedUdonPrograms/980a7697571ae1540827c8b930f79790.asset.meta,f
+Assets/SerializedUdonPrograms/9d916a2228b78c646aa46fe3ba85879d.asset,f
+Assets/SerializedUdonPrograms/9d916a2228b78c646aa46fe3ba85879d.asset.meta,f
+Assets/SerializedUdonPrograms/9dc17e2102f14574e921629b752391f4.asset,f
+Assets/SerializedUdonPrograms/9dc17e2102f14574e921629b752391f4.asset.meta,f
+Assets/SerializedUdonPrograms/a1125ad687f8d9f41b0da3667d153a30.asset,f
+Assets/SerializedUdonPrograms/a1125ad687f8d9f41b0da3667d153a30.asset.meta,f
+Assets/SerializedUdonPrograms/a2638f16c1792fe4d929c353ad9e07d0.asset,f
+Assets/SerializedUdonPrograms/a2638f16c1792fe4d929c353ad9e07d0.asset.meta,f
+Assets/SerializedUdonPrograms/a3b924aa5d416d94c86ddd019ccb8441.asset,f
+Assets/SerializedUdonPrograms/a3b924aa5d416d94c86ddd019ccb8441.asset.meta,f
+Assets/SerializedUdonPrograms/a47d8d9116f273e43ad2eb5d2275ec2b.asset,f
+Assets/SerializedUdonPrograms/a47d8d9116f273e43ad2eb5d2275ec2b.asset.meta,f
+Assets/SerializedUdonPrograms/a57243225bd6a94408379a754932c5b6.asset,f
+Assets/SerializedUdonPrograms/a57243225bd6a94408379a754932c5b6.asset.meta,f
+Assets/SerializedUdonPrograms/a7250c474046ad245ac64456f76800ca.asset,f
+Assets/SerializedUdonPrograms/a7250c474046ad245ac64456f76800ca.asset.meta,f
+Assets/SerializedUdonPrograms/a857c942bd8866143927a1b84c602383.asset,f
+Assets/SerializedUdonPrograms/a857c942bd8866143927a1b84c602383.asset.meta,f
+Assets/SerializedUdonPrograms/acd8738ca64f5a9448dfb040d1f2e4d5.asset,f
+Assets/SerializedUdonPrograms/acd8738ca64f5a9448dfb040d1f2e4d5.asset.meta,f
+Assets/SerializedUdonPrograms/b0c60135ec3e09e4796af91290498d4b.asset,f
+Assets/SerializedUdonPrograms/b0c60135ec3e09e4796af91290498d4b.asset.meta,f
+Assets/SerializedUdonPrograms/b1abef3f765f6544f8d053e543be526e.asset,f
+Assets/SerializedUdonPrograms/b1abef3f765f6544f8d053e543be526e.asset.meta,f
+Assets/SerializedUdonPrograms/b2742b200eff11245a7fd4a8525efb6a.asset,f
+Assets/SerializedUdonPrograms/b2742b200eff11245a7fd4a8525efb6a.asset.meta,f
+Assets/SerializedUdonPrograms/b35f97b1813cb064d852c92d1c5c1751.asset,f
+Assets/SerializedUdonPrograms/b35f97b1813cb064d852c92d1c5c1751.asset.meta,f
+Assets/SerializedUdonPrograms/b41adc5e78beff94bace27d7129e70cc.asset,f
+Assets/SerializedUdonPrograms/b41adc5e78beff94bace27d7129e70cc.asset.meta,f
+Assets/SerializedUdonPrograms/b5280742086799a4c8c0a14e90cd913d.asset,f
+Assets/SerializedUdonPrograms/b5280742086799a4c8c0a14e90cd913d.asset.meta,f
+Assets/SerializedUdonPrograms/bca82d494293bab4caea4b1449213174.asset,f
+Assets/SerializedUdonPrograms/bca82d494293bab4caea4b1449213174.asset.meta,f
+Assets/SerializedUdonPrograms/c08de145afd73fe4a9dde30249cdf523.asset,f
+Assets/SerializedUdonPrograms/c08de145afd73fe4a9dde30249cdf523.asset.meta,f
+Assets/SerializedUdonPrograms/c18f674abe767a840b312f8bc3954dbc.asset,f
+Assets/SerializedUdonPrograms/c18f674abe767a840b312f8bc3954dbc.asset.meta,f
+Assets/SerializedUdonPrograms/c8df303ceb45ae84f85a11591f741734.asset,f
+Assets/SerializedUdonPrograms/c8df303ceb45ae84f85a11591f741734.asset.meta,f
+Assets/SerializedUdonPrograms/cac308b897ff0244092e63a1a9138aa8.asset,f
+Assets/SerializedUdonPrograms/cac308b897ff0244092e63a1a9138aa8.asset.meta,f
+Assets/SerializedUdonPrograms/cc2c084c3aff05848a0f1c3afa45174a.asset,f
+Assets/SerializedUdonPrograms/cc2c084c3aff05848a0f1c3afa45174a.asset.meta,f
+Assets/SerializedUdonPrograms/cdeaa82e9eeca4249860474b074fefa2.asset,f
+Assets/SerializedUdonPrograms/cdeaa82e9eeca4249860474b074fefa2.asset.meta,f
+Assets/SerializedUdonPrograms/ce2e3767048960d4396c2d633c42752a.asset,f
+Assets/SerializedUdonPrograms/ce2e3767048960d4396c2d633c42752a.asset.meta,f
+Assets/SerializedUdonPrograms/d0aec96556a840049920b3363b2cfd4d.asset,f
+Assets/SerializedUdonPrograms/d0aec96556a840049920b3363b2cfd4d.asset.meta,f
+Assets/SerializedUdonPrograms/d343e075a25dc5d46b6e979e71f64201.asset,f
+Assets/SerializedUdonPrograms/d343e075a25dc5d46b6e979e71f64201.asset.meta,f
+Assets/SerializedUdonPrograms/da113172081f2ba40b9cc46674a846d0.asset,f
+Assets/SerializedUdonPrograms/da113172081f2ba40b9cc46674a846d0.asset.meta,f
+Assets/SerializedUdonPrograms/da81a429f303a3749a8d7651aac875a0.asset,f
+Assets/SerializedUdonPrograms/da81a429f303a3749a8d7651aac875a0.asset.meta,f
+Assets/SerializedUdonPrograms/dab5a42cb588d6042b990a2698287b70.asset,f
+Assets/SerializedUdonPrograms/dab5a42cb588d6042b990a2698287b70.asset.meta,f
+Assets/SerializedUdonPrograms/dfcb9d6121fc4084e97b5303b0054618.asset,f
+Assets/SerializedUdonPrograms/dfcb9d6121fc4084e97b5303b0054618.asset.meta,f
+Assets/SerializedUdonPrograms/e6090a9a0fe3a2d4fb5c6fe8f7e48be7.asset,f
+Assets/SerializedUdonPrograms/e6090a9a0fe3a2d4fb5c6fe8f7e48be7.asset.meta,f
+Assets/SerializedUdonPrograms/e975ccf0255168f429b48b62c29e756f.asset,f
+Assets/SerializedUdonPrograms/e975ccf0255168f429b48b62c29e756f.asset.meta,f
+Assets/SerializedUdonPrograms/eee5d5d5b3564a242ad4ff5e108170fb.asset,f
+Assets/SerializedUdonPrograms/eee5d5d5b3564a242ad4ff5e108170fb.asset.meta,f
+Assets/SerializedUdonPrograms/f1c1d8f1306e0d547aee37e0209475ad.asset,f
+Assets/SerializedUdonPrograms/f1c1d8f1306e0d547aee37e0209475ad.asset.meta,f
+Assets/SerializedUdonPrograms/fa52d8b703fd906459112715b1ef1f3a.asset,f
+Assets/SerializedUdonPrograms/fa52d8b703fd906459112715b1ef1f3a.asset.meta,f
+Assets/SerializedUdonPrograms/fe96d5c28f5b18940bcd63fea6244fc6.asset,f
+Assets/SerializedUdonPrograms/fe96d5c28f5b18940bcd63fea6244fc6.asset.meta,f
+Assets/TextMesh Pro.meta,f
+Assets/TextMesh Pro,d
+Assets/TextMesh Pro/Documentation.meta,f
+Assets/TextMesh Pro/Documentation,d
+Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf,f
+Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf.meta,f
+Assets/TextMesh Pro/Fonts.meta,f
+Assets/TextMesh Pro/Fonts,d
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt,f
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta,f
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf,f
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta,f
+Assets/TextMesh Pro/Resources.meta,f
+Assets/TextMesh Pro/Resources,d
+Assets/TextMesh Pro/Resources/Fonts & Materials.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials,d
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset,f
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta,f
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt,f
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta,f
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt,f
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta,f
+Assets/TextMesh Pro/Resources/Sprite Assets.meta,f
+Assets/TextMesh Pro/Resources/Sprite Assets,d
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset,f
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta,f
+Assets/TextMesh Pro/Resources/Style Sheets.meta,f
+Assets/TextMesh Pro/Resources/Style Sheets,d
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset,f
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta,f
+Assets/TextMesh Pro/Resources/TMP Settings.asset,f
+Assets/TextMesh Pro/Resources/TMP Settings.asset.meta,f
+Assets/TextMesh Pro/Shaders.meta,f
+Assets/TextMesh Pro/Shaders,d
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader,f
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader,f
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta,f
+Assets/TextMesh Pro/Shaders/TMPro.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro.cginc.meta,f
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta,f
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta,f
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc,f
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta,f
+Assets/TextMesh Pro/Sprites.meta,f
+Assets/TextMesh Pro/Sprites,d
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt,f
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta,f
+Assets/TextMesh Pro/Sprites/EmojiOne.json,f
+Assets/TextMesh Pro/Sprites/EmojiOne.json.meta,f
+Assets/TextMesh Pro/Sprites/EmojiOne.png,f
+Assets/TextMesh Pro/Sprites/EmojiOne.png.meta,f
+Assets/USharpVideo.meta,f
+Assets/USharpVideo,d
+Assets/USharpVideo/Animations.meta,f
+Assets/USharpVideo/Animations,d
+Assets/USharpVideo/Animations/InterpTo0.anim,f
+Assets/USharpVideo/Animations/InterpTo0.anim.meta,f
+Assets/USharpVideo/Animations/InterpTo1.anim,f
+Assets/USharpVideo/Animations/InterpTo1.anim.meta,f
+Assets/USharpVideo/Animations/ReloadButton.controller,f
+Assets/USharpVideo/Animations/ReloadButton.controller.meta,f
+Assets/USharpVideo/Animations/ReloadRotate.anim,f
+Assets/USharpVideo/Animations/ReloadRotate.anim.meta,f
+Assets/USharpVideo/Animations/SliderController.controller,f
+Assets/USharpVideo/Animations/SliderController.controller.meta,f
+Assets/USharpVideo/Examples.meta,f
+Assets/USharpVideo/Examples,d
+Assets/USharpVideo/Examples/Lighting.meta,f
+Assets/USharpVideo/Examples/Lighting,d
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapLow.giparams,f
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapLow.giparams.meta,f
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapNormal.giparams,f
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapNormal.giparams.meta,f
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapOff.giparams,f
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapOff.giparams.meta,f
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapVeryLow.giparams,f
+Assets/USharpVideo/Examples/Lighting/USV_RealtimeLightmapVeryLow.giparams.meta,f
+Assets/USharpVideo/Examples/Materials.meta,f
+Assets/USharpVideo/Examples/Materials,d
+Assets/USharpVideo/Examples/Materials/EmissiveCube.mat,f
+Assets/USharpVideo/Examples/Materials/EmissiveCube.mat.meta,f
+Assets/USharpVideo/Examples/Materials/EnvironmentMat.mat,f
+Assets/USharpVideo/Examples/Materials/EnvironmentMat.mat.meta,f
+Assets/USharpVideo/Examples/Materials/ExampleSceneScreen.mat,f
+Assets/USharpVideo/Examples/Materials/ExampleSceneScreen.mat.meta,f
+Assets/USharpVideo/Examples/Materials/FloorGrid.mat,f
+Assets/USharpVideo/Examples/Materials/FloorGrid.mat.meta,f
+Assets/USharpVideo/Examples/Materials/LightCube.mat,f
+Assets/USharpVideo/Examples/Materials/LightCube.mat.meta,f
+Assets/USharpVideo/Examples/Materials/ShinySphere.mat,f
+Assets/USharpVideo/Examples/Materials/ShinySphere.mat.meta,f
+Assets/USharpVideo/Examples/Materials/Skybox.mat,f
+Assets/USharpVideo/Examples/Materials/Skybox.mat.meta,f
+Assets/USharpVideo/Examples/Prefabs.meta,f
+Assets/USharpVideo/Examples/Prefabs,d
+Assets/USharpVideo/Examples/Prefabs/ReloadButton.prefab,f
+Assets/USharpVideo/Examples/Prefabs/ReloadButton.prefab.meta,f
+Assets/USharpVideo/Examples/Prefabs/ResyncButton.prefab,f
+Assets/USharpVideo/Examples/Prefabs/ResyncButton.prefab.meta,f
+Assets/USharpVideo/Examples/Prefabs/SyncDelayControl.prefab,f
+Assets/USharpVideo/Examples/Prefabs/SyncDelayControl.prefab.meta,f
+Assets/USharpVideo/Examples/Prefabs/URLButton.prefab,f
+Assets/USharpVideo/Examples/Prefabs/URLButton.prefab.meta,f
+Assets/USharpVideo/Examples/Prefabs/VolumeSlider.prefab,f
+Assets/USharpVideo/Examples/Prefabs/VolumeSlider.prefab.meta,f
+Assets/USharpVideo/Examples/Scenes.meta,f
+Assets/USharpVideo/Examples/Scenes,d
+Assets/USharpVideo/Examples/Scenes/PostProcessing Profile.asset,f
+Assets/USharpVideo/Examples/Scenes/PostProcessing Profile.asset.meta,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene.meta,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene,d
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/LightingData.asset,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/LightingData.asset.meta,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/ReflectionProbe-0.exr,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/ReflectionProbe-0.exr.meta,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/VideoPlayerExampleScene_371857150_probes.asset,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/VideoPlayerExampleScene_371857150_probes.asset.meta,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/VideoPlayerExampleScene_LM0_final.hdr,f
+Assets/USharpVideo/Examples/Scenes/VideoPlayerExampleScene/VideoPlayerExampleScene_LM0_final.hdr.meta,f
+Assets/USharpVideo/Examples/Scripts.meta,f
+Assets/USharpVideo/Examples/Scripts,d
+Assets/USharpVideo/Examples/Scripts/ExampleSceneFixup.meta,f
+Assets/USharpVideo/Examples/Scripts/ExampleSceneFixup,d
+Assets/USharpVideo/Examples/Scripts/ExampleSceneFixup/SceneLightmapFixer.cs,f
+Assets/USharpVideo/Examples/Scripts/ExampleSceneFixup/SceneLightmapFixer.cs.meta,f
+Assets/USharpVideo/Examples/Scripts/ExampleVideoPlayer.cs,f
+Assets/USharpVideo/Examples/Scripts/ExampleVideoPlayer.cs.meta,f
+Assets/USharpVideo/Examples/Scripts/PlayURLButton.asset,f
+Assets/USharpVideo/Examples/Scripts/PlayURLButton.asset.meta,f
+Assets/USharpVideo/Examples/Scripts/PlayURLButton.cs,f
+Assets/USharpVideo/Examples/Scripts/PlayURLButton.cs.meta,f
+Assets/USharpVideo/Examples/Scripts/ReloadButton.asset,f
+Assets/USharpVideo/Examples/Scripts/ReloadButton.asset.meta,f
+Assets/USharpVideo/Examples/Scripts/ReloadButton.cs,f
+Assets/USharpVideo/Examples/Scripts/ReloadButton.cs.meta,f
+Assets/USharpVideo/Examples/Scripts/ResyncButton.asset,f
+Assets/USharpVideo/Examples/Scripts/ResyncButton.asset.meta,f
+Assets/USharpVideo/Examples/Scripts/ResyncButton.cs,f
+Assets/USharpVideo/Examples/Scripts/ResyncButton.cs.meta,f
+Assets/USharpVideo/Examples/Scripts/SyncDelayManager.asset,f
+Assets/USharpVideo/Examples/Scripts/SyncDelayManager.asset.meta,f
+Assets/USharpVideo/Examples/Scripts/SyncDelayManager.cs,f
+Assets/USharpVideo/Examples/Scripts/SyncDelayManager.cs.meta,f
+Assets/USharpVideo/Examples/Shaders.meta,f
+Assets/USharpVideo/Examples/Shaders,d
+Assets/USharpVideo/Examples/Shaders/FloorGrid.shader,f
+Assets/USharpVideo/Examples/Shaders/FloorGrid.shader.meta,f
+Assets/USharpVideo/Examples/VideoPlayerExampleScene.unity,f
+Assets/USharpVideo/Examples/VideoPlayerExampleScene.unity.meta,f
+Assets/USharpVideo/Materials.meta,f
+Assets/USharpVideo/Materials,d
+Assets/USharpVideo/Materials/RTGrabMaterial.mat,f
+Assets/USharpVideo/Materials/RTGrabMaterial.mat.meta,f
+Assets/USharpVideo/Materials/UIMaterial.mat,f
+Assets/USharpVideo/Materials/UIMaterial.mat.meta,f
+Assets/USharpVideo/Materials/VideoScreen.mat,f
+Assets/USharpVideo/Materials/VideoScreen.mat.meta,f
+Assets/USharpVideo/Scripts.meta,f
+Assets/USharpVideo/Scripts,d
+Assets/USharpVideo/Scripts/Editor.meta,f
+Assets/USharpVideo/Scripts/Editor,d
+Assets/USharpVideo/Scripts/Editor/EditorURLResolverShim.cs,f
+Assets/USharpVideo/Scripts/Editor/EditorURLResolverShim.cs.meta,f
+Assets/USharpVideo/Scripts/Editor/USharpVideoInspector.cs,f
+Assets/USharpVideo/Scripts/Editor/USharpVideoInspector.cs.meta,f
+Assets/USharpVideo/Scripts/UI.meta,f
+Assets/USharpVideo/Scripts/UI,d
+Assets/USharpVideo/Scripts/UI/SyncModeController.asset,f
+Assets/USharpVideo/Scripts/UI/SyncModeController.asset.meta,f
+Assets/USharpVideo/Scripts/UI/SyncModeController.cs,f
+Assets/USharpVideo/Scripts/UI/SyncModeController.cs.meta,f
+Assets/USharpVideo/Scripts/UI/UIStyle.cs,f
+Assets/USharpVideo/Scripts/UI/UIStyle.cs.meta,f
+Assets/USharpVideo/Scripts/UI/UIStyleMarkup.cs,f
+Assets/USharpVideo/Scripts/UI/UIStyleMarkup.cs.meta,f
+Assets/USharpVideo/Scripts/UI/UIStyler.cs,f
+Assets/USharpVideo/Scripts/UI/UIStyler.cs.meta,f
+Assets/USharpVideo/Scripts/UI/VolumeController.asset,f
+Assets/USharpVideo/Scripts/UI/VolumeController.asset.meta,f
+Assets/USharpVideo/Scripts/UI/VolumeController.cs,f
+Assets/USharpVideo/Scripts/UI/VolumeController.cs.meta,f
+Assets/USharpVideo/Scripts/USharpVideoPlayer.asset,f
+Assets/USharpVideo/Scripts/USharpVideoPlayer.asset.meta,f
+Assets/USharpVideo/Scripts/USharpVideoPlayer.cs,f
+Assets/USharpVideo/Scripts/USharpVideoPlayer.cs.meta,f
+Assets/USharpVideo/Scripts/Utility.meta,f
+Assets/USharpVideo/Scripts/Utility,d
+Assets/USharpVideo/Scripts/Utility/ObjectToggle.asset,f
+Assets/USharpVideo/Scripts/Utility/ObjectToggle.asset.meta,f
+Assets/USharpVideo/Scripts/Utility/ObjectToggle.cs,f
+Assets/USharpVideo/Scripts/Utility/ObjectToggle.cs.meta,f
+Assets/USharpVideo/Scripts/Utility/RenderTextureOutput.asset,f
+Assets/USharpVideo/Scripts/Utility/RenderTextureOutput.asset.meta,f
+Assets/USharpVideo/Scripts/Utility/RenderTextureOutput.cs,f
+Assets/USharpVideo/Scripts/Utility/RenderTextureOutput.cs.meta,f
+Assets/USharpVideo/Scripts/Utility/RendererGIUpdate.asset,f
+Assets/USharpVideo/Scripts/Utility/RendererGIUpdate.asset.meta,f
+Assets/USharpVideo/Scripts/Utility/RendererGIUpdate.cs,f
+Assets/USharpVideo/Scripts/Utility/RendererGIUpdate.cs.meta,f
+Assets/USharpVideo/Scripts/Utility/VideoScreenHandler.asset,f
+Assets/USharpVideo/Scripts/Utility/VideoScreenHandler.asset.meta,f
+Assets/USharpVideo/Scripts/Utility/VideoScreenHandler.cs,f
+Assets/USharpVideo/Scripts/Utility/VideoScreenHandler.cs.meta,f
+Assets/USharpVideo/Scripts/VideoControlHandler.asset,f
+Assets/USharpVideo/Scripts/VideoControlHandler.asset.meta,f
+Assets/USharpVideo/Scripts/VideoControlHandler.cs,f
+Assets/USharpVideo/Scripts/VideoControlHandler.cs.meta,f
+Assets/USharpVideo/Scripts/VideoPlayerManager.asset,f
+Assets/USharpVideo/Scripts/VideoPlayerManager.asset.meta,f
+Assets/USharpVideo/Scripts/VideoPlayerManager.cs,f
+Assets/USharpVideo/Scripts/VideoPlayerManager.cs.meta,f
+Assets/USharpVideo/Shaders.meta,f
+Assets/USharpVideo/Shaders,d
+Assets/USharpVideo/Shaders/CRTRenderTextureProcessor.shader,f
+Assets/USharpVideo/Shaders/CRTRenderTextureProcessor.shader.meta,f
+Assets/USharpVideo/Shaders/Editor.meta,f
+Assets/USharpVideo/Shaders/Editor,d
+Assets/USharpVideo/Shaders/Editor/StandardVideoEmissiveGUI.cs,f
+Assets/USharpVideo/Shaders/Editor/StandardVideoEmissiveGUI.cs.meta,f
+Assets/USharpVideo/Shaders/StandardVideoCore.cginc,f
+Assets/USharpVideo/Shaders/StandardVideoCore.cginc.meta,f
+Assets/USharpVideo/Shaders/StandardVideoEmissive.shader,f
+Assets/USharpVideo/Shaders/StandardVideoEmissive.shader.meta,f
+Assets/USharpVideo/Shaders/UI-MerlinUI.shader,f
+Assets/USharpVideo/Shaders/UI-MerlinUI.shader.meta,f
+Assets/USharpVideo/Styles.meta,f
+Assets/USharpVideo/Styles,d
+Assets/USharpVideo/Styles/Dark.asset,f
+Assets/USharpVideo/Styles/Dark.asset.meta,f
+Assets/USharpVideo/Styles/Default.asset,f
+Assets/USharpVideo/Styles/Default.asset.meta,f
+Assets/USharpVideo/Styles/Light.asset,f
+Assets/USharpVideo/Styles/Light.asset.meta,f
+Assets/USharpVideo/Styles/Monokai.asset,f
+Assets/USharpVideo/Styles/Monokai.asset.meta,f
+Assets/USharpVideo/Styles/Pastal.asset,f
+Assets/USharpVideo/Styles/Pastal.asset.meta,f
+Assets/USharpVideo/Styles/RedPastal.asset,f
+Assets/USharpVideo/Styles/RedPastal.asset.meta,f
+Assets/USharpVideo/Styles/Sepia.asset,f
+Assets/USharpVideo/Styles/Sepia.asset.meta,f
+Assets/USharpVideo/Styles/ShaderPink.asset,f
+Assets/USharpVideo/Styles/ShaderPink.asset.meta,f
+Assets/USharpVideo/Styles/YT.asset,f
+Assets/USharpVideo/Styles/YT.asset.meta,f
+Assets/USharpVideo/Textures.meta,f
+Assets/USharpVideo/Textures,d
+Assets/USharpVideo/Textures/BlackSwatch.png,f
+Assets/USharpVideo/Textures/BlackSwatch.png.meta,f
+Assets/USharpVideo/Textures/TestScreen.jpg,f
+Assets/USharpVideo/Textures/TestScreen.jpg.meta,f
+Assets/USharpVideo/UI.meta,f
+Assets/USharpVideo/UI,d
+Assets/USharpVideo/UI/Feather.meta,f
+Assets/USharpVideo/UI/Feather,d
+Assets/USharpVideo/UI/Feather/InfoIcon.png,f
+Assets/USharpVideo/UI/Feather/InfoIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/ListIcon.png,f
+Assets/USharpVideo/UI/Feather/ListIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/LockIcon.png,f
+Assets/USharpVideo/UI/Feather/LockIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/LoopIcon.png,f
+Assets/USharpVideo/UI/Feather/LoopIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/PauseIcon.png,f
+Assets/USharpVideo/UI/Feather/PauseIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/PlayIcon.png,f
+Assets/USharpVideo/UI/Feather/PlayIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/ReloadIcon.png,f
+Assets/USharpVideo/UI/Feather/ReloadIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/SettingsIcon.png,f
+Assets/USharpVideo/UI/Feather/SettingsIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/StopIcon.png,f
+Assets/USharpVideo/UI/Feather/StopIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/UnlockIcon.png,f
+Assets/USharpVideo/UI/Feather/UnlockIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/VolumeHighIcon.png,f
+Assets/USharpVideo/UI/Feather/VolumeHighIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/VolumeLowIcon.png,f
+Assets/USharpVideo/UI/Feather/VolumeLowIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/VolumeMuteIcon.png,f
+Assets/USharpVideo/UI/Feather/VolumeMuteIcon.png.meta,f
+Assets/USharpVideo/UI/Feather/VolumeOffIcon.png,f
+Assets/USharpVideo/UI/Feather/VolumeOffIcon.png.meta,f
+Assets/USharpVideo/USharpVideo.prefab,f
+Assets/USharpVideo/USharpVideo.prefab.meta,f
+Assets/USharpVideo/version.txt,f
+Assets/USharpVideo/version.txt.meta,f
+Assets/UdonSharp.meta,f
+Assets/UdonSharp,d
+Assets/UdonSharp/UdonSharpDataLocator.asset,f
+Assets/UdonSharp/UdonSharpDataLocator.asset.meta,f
+Assets/UdonSharp/UtilityScripts.meta,f
+Assets/UdonSharp/UtilityScripts,d
+Assets/UdonSharp/UtilityScripts/BoneFollower.asset,f
+Assets/UdonSharp/UtilityScripts/BoneFollower.asset.meta,f
+Assets/UdonSharp/UtilityScripts/BoneFollower.cs,f
+Assets/UdonSharp/UtilityScripts/BoneFollower.cs.meta,f
+Assets/UdonSharp/UtilityScripts/ExampleUtilityTemplate.txt,f
+Assets/UdonSharp/UtilityScripts/ExampleUtilityTemplate.txt.meta,f
+Assets/UdonSharp/UtilityScripts/InteractToggle.asset,f
+Assets/UdonSharp/UtilityScripts/InteractToggle.asset.meta,f
+Assets/UdonSharp/UtilityScripts/InteractToggle.cs,f
+Assets/UdonSharp/UtilityScripts/InteractToggle.cs.meta,f
+Assets/UdonSharp/UtilityScripts/PlayerModSetter.asset,f
+Assets/UdonSharp/UtilityScripts/PlayerModSetter.asset.meta,f
+Assets/UdonSharp/UtilityScripts/PlayerModSetter.cs,f
+Assets/UdonSharp/UtilityScripts/PlayerModSetter.cs.meta,f
+Assets/UdonSharp/UtilityScripts/Synced.meta,f
+Assets/UdonSharp/UtilityScripts/Synced,d
+Assets/UdonSharp/UtilityScripts/Synced/GlobalToggleObject.asset,f
+Assets/UdonSharp/UtilityScripts/Synced/GlobalToggleObject.asset.meta,f
+Assets/UdonSharp/UtilityScripts/Synced/GlobalToggleObject.cs,f
+Assets/UdonSharp/UtilityScripts/Synced/GlobalToggleObject.cs.meta,f
+Assets/UdonSharp/UtilityScripts/Synced/MasterToggleObject.asset,f
+Assets/UdonSharp/UtilityScripts/Synced/MasterToggleObject.asset.meta,f
+Assets/UdonSharp/UtilityScripts/Synced/MasterToggleObject.cs,f
+Assets/UdonSharp/UtilityScripts/Synced/MasterToggleObject.cs.meta,f
+Assets/UdonSharp/UtilityScripts/TrackingDataFollower.asset,f
+Assets/UdonSharp/UtilityScripts/TrackingDataFollower.asset.meta,f
+Assets/UdonSharp/UtilityScripts/TrackingDataFollower.cs,f
+Assets/UdonSharp/UtilityScripts/TrackingDataFollower.cs.meta,f
+Assets/UdonSharp/UtilityScripts/WorldAudioSettings.asset,f
+Assets/UdonSharp/UtilityScripts/WorldAudioSettings.asset.meta,f
+Assets/UdonSharp/UtilityScripts/WorldAudioSettings.cs,f
+Assets/UdonSharp/UtilityScripts/WorldAudioSettings.cs.meta,f
+Assets/World Checker.mat,f
+Assets/World Checker.mat.meta,f
+LICENSE,f
+Packages,d
+Packages/.gitignore,f
+Packages/com.mattshark.openflight,d
+Packages/com.mattshark.openflight/Editor.meta,f
+Packages/com.mattshark.openflight/Editor,d
+Packages/com.mattshark.openflight/Editor/CameraScreenshot.cs,f
+Packages/com.mattshark.openflight/Editor/CameraScreenshot.cs.meta,f
+Packages/com.mattshark.openflight/Editor/ClientSimTestSetup.cs,f
+Packages/com.mattshark.openflight/Editor/ClientSimTestSetup.cs.meta,f
+Packages/com.mattshark.openflight/Editor/OpenFlightWindow.cs,f
+Packages/com.mattshark.openflight/Editor/OpenFlightWindow.cs.meta,f
+Packages/com.mattshark.openflight/Editor/TagNotifier.cs,f
+Packages/com.mattshark.openflight/Editor/TagNotifier.cs.meta,f
+Packages/com.mattshark.openflight/Editor/com.mattshark.openflight.Editor.asmdef,f
+Packages/com.mattshark.openflight/Editor/com.mattshark.openflight.Editor.asmdef.meta,f
+Packages/com.mattshark.openflight/Integrations.meta,f
+Packages/com.mattshark.openflight/Integrations,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/CyanPlayerObjectAssignerEditor.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/CyanPlayerObjectAssignerEditor.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/CyanPlayerObjectPoolEditor.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/CyanPlayerObjectPoolEditor.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/CyanPlayerObjectPoolEditorHelpers.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/CyanPlayerObjectPoolEditorHelpers.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/com.mattshark.openflight.integrations.Cyan.PlayerObjectPool.Editor.asmdef,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Editor/com.mattshark.openflight.integrations.Cyan.PlayerObjectPool.Editor.asmdef.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/CyanTrigger,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/CyanTrigger/DemoCyanTriggerPooledObject (0).prefab,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/CyanTrigger/Example PlayerObjectPool CyanTrigger.unity,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/CyanTrigger/TemplatePoolEventListener.prefab,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/CyanTrigger/TemplatePooledObject.prefab,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonGraph,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonGraph/DemoGraphPoolEventListener.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonGraph/DemoGraphPooledObject (0).prefab,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonGraph/DemoGraphPooledObject.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonGraph/Example PlayerObjectPool UdonGraph.unity,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonGraph/TemplateGraphPoolEventListener.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonGraph/TemplateGraphPooledObject.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/DemoPoolEventListener.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/DemoPoolEventListener.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/DemoPooledObject (0).prefab,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/DemoPooledObject.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/DemoPooledObject.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/Example PlayerObjectPool UdonSharp.unity,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/TemplatePoolEventListener.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/TemplatePoolEventListener.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/TemplatePooledObject.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Examples~/UdonSharp/TemplatePooledObject.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/LICENSE.md,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/LICENSE.md.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/OpenFlightPlayerObjectPool.prefab,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/OpenFlightPlayerObjectPool.prefab.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/PlayerObjectAssigner.prefab,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/PlayerObjectAssigner.prefab.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Readme.txt,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Readme.txt.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Runtime.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Runtime,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Runtime/CyanPoolSetupHelper.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Runtime/CyanPoolSetupHelper.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Runtime/com.mattshark.openflight.integrations.Cyan.PlayerObjectPool.asmdef,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/Runtime/com.mattshark.openflight.integrations.Cyan.PlayerObjectPool.asmdef.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp,d
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/Cyan.PlayerObjectPool.UdonSharp.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/Cyan.PlayerObjectPool.UdonSharp.asset.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectAssigner.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectAssigner.asset.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectAssigner.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectAssigner.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPool.asset,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPool.asset.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPool.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPool.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPoolEventListener.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPoolEventListener.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPoolObject.cs,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/CyanPlayerObjectPoolObject.cs.meta,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/com.mattshark.openflight.integrations.Cyan.PlayerObjectPool.UdonSharp.asmdef,f
+Packages/com.mattshark.openflight/Integrations/Cyan Player Object Pool/UdonSharp/com.mattshark.openflight.integrations.Cyan.PlayerObjectPool.UdonSharp.asmdef.meta,f
+Packages/com.mattshark.openflight/Integrations/Readme.txt,f
+Packages/com.mattshark.openflight/Integrations/Readme.txt.meta,f
+Packages/com.mattshark.openflight/README.md,f
+Packages/com.mattshark.openflight/README.md.meta,f
+Packages/com.mattshark.openflight/Runtime.meta,f
+Packages/com.mattshark.openflight/Runtime,d
+Packages/com.mattshark.openflight/Runtime/Audio.meta,f
+Packages/com.mattshark.openflight/Runtime/Audio,d
+Packages/com.mattshark.openflight/Runtime/Audio/BigWingFlap.mp3,f
+Packages/com.mattshark.openflight/Runtime/Audio/BigWingFlap.mp3.meta,f
+Packages/com.mattshark.openflight/Runtime/Audio/Flying_Sound_FX3.mp3,f
+Packages/com.mattshark.openflight/Runtime/Audio/Flying_Sound_FX3.mp3.meta,f
+Packages/com.mattshark.openflight/Runtime/Audio/brown-noise.ogg,f
+Packages/com.mattshark.openflight/Runtime/Audio/brown-noise.ogg.meta,f
+Packages/com.mattshark.openflight/Runtime/Audio/wind-fwoosh.ogg,f
+Packages/com.mattshark.openflight/Runtime/Audio/wind-fwoosh.ogg.meta,f
+Packages/com.mattshark.openflight/Runtime/Development Scene.unity,f
+Packages/com.mattshark.openflight/Runtime/Development Scene.unity.meta,f
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources.meta,f
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources,d
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources/GameObject Udon Graph Program Asset 1.asset,f
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources/GameObject Udon Graph Program Asset 1.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources/GameObject Udon Graph Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources/GameObject Udon Graph Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources/Gravity Change Test Udon Graph Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Development Scene_UdonProgramSources/Gravity Change Test Udon Graph Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials,d
+Packages/com.mattshark.openflight/Runtime/Materials/Dust Dithered.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Dust Dithered.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Dust.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Dust.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Flat Gizmo.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Flat Gizmo.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Gizmo.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Gizmo.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Green.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Green.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Particles.shader,f
+Packages/com.mattshark.openflight/Runtime/Materials/Particles.shader.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Red.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Red.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/UI Colorized.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/UI Colorized.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/UI Standard.shader,f
+Packages/com.mattshark.openflight/Runtime/Materials/UI Standard.shader.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/X.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/X.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Y.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Y.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/Z.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/Z.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Materials/toggleBox.mat,f
+Packages/com.mattshark.openflight/Runtime/Materials/toggleBox.mat.meta,f
+Packages/com.mattshark.openflight/Runtime/Models.meta,f
+Packages/com.mattshark.openflight/Runtime/Models,d
+Packages/com.mattshark.openflight/Runtime/Models/Gizmo Models.meta,f
+Packages/com.mattshark.openflight/Runtime/Models/Gizmo Models,d
+Packages/com.mattshark.openflight/Runtime/Models/Gizmo Models/Arrow.fbx,f
+Packages/com.mattshark.openflight/Runtime/Models/Gizmo Models/Arrow.fbx.meta,f
+Packages/com.mattshark.openflight/Runtime/OpenFlight (Lite).prefab,f
+Packages/com.mattshark.openflight/Runtime/OpenFlight (Lite).prefab.meta,f
+Packages/com.mattshark.openflight/Runtime/OpenFlight.prefab,f
+Packages/com.mattshark.openflight/Runtime/OpenFlight.prefab.meta,f
+Packages/com.mattshark.openflight/Runtime/Packages_com.mattshark.openflight_Runtime_com.mattshark.openflight.asset,f
+Packages/com.mattshark.openflight/Runtime/Packages_com.mattshark.openflight_Runtime_com.mattshark.openflight.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Prefabs.meta,f
+Packages/com.mattshark.openflight/Runtime/Prefabs,d
+Packages/com.mattshark.openflight/Runtime/Prefabs/OpenFlight Tablet.prefab,f
+Packages/com.mattshark.openflight/Runtime/Prefabs/OpenFlight Tablet.prefab.meta,f
+Packages/com.mattshark.openflight/Runtime/Prefabs/togglebox.fbx,f
+Packages/com.mattshark.openflight/Runtime/Prefabs/togglebox.fbx.meta,f
+Packages/com.mattshark.openflight/Runtime/README.md,f
+Packages/com.mattshark.openflight/Runtime/README.md.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts,d
+Packages/com.mattshark.openflight/Runtime/Scripts/BetaButton.asset,f
+Packages/com.mattshark.openflight/Runtime/Scripts/BetaButton.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Detection.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Detection,d
+Packages/com.mattshark.openflight/Runtime/Scripts/Detection/AvatarDetection.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Detection/AvatarDetection.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Detection/AvatarListLoader.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Detection/AvatarListLoader.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Effects.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Effects,d
+Packages/com.mattshark.openflight/Runtime/Scripts/Effects/EffectsHandler.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Effects/EffectsHandler.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight,d
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight/OpenFlight.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight/OpenFlight.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight/ToggleWingedFlight.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight/ToggleWingedFlight.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight/WingFlightPlusGlide.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Flight/WingFlightPlusGlide.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Gizmos.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Gizmos,d
+Packages/com.mattshark.openflight/Runtime/Scripts/Gizmos/GizmoController.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Gizmos/GizmoController.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking,d
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking/PlayerInfo.prefab,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking/PlayerInfo.prefab.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking/PlayerInfoStore.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking/PlayerInfoStore.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking/PoolController.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Networking/PoolController.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI,d
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ContributerDetection.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ContributerDetection.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ContributerScroller.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ContributerScroller.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ContributerText.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ContributerText.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/DynamicInputField.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/DynamicInputField.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/GithubReleaseInterpreter.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/GithubReleaseInterpreter.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/LoggerProxy.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/LoggerProxy.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/NetworkingDebug.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/NetworkingDebug.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/OpenFlightTablet.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/OpenFlightTablet.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ProxyUdonScript.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/ProxyUdonScript.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler,d
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/Icon.png,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/Icon.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/Icon.png~,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyle.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyle.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyleMarkup.asset,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyleMarkup.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyleMarkup.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyleMarkup.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyler.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UI Styler/UIStyler.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UIBase.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UIBase.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UIGraph.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UIGraph.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UISliderUtility.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UISliderUtility.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UIToggle.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/UIToggle.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/VariableLabel.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/UI/VariableLabel.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils,d
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/CallbackUdonSharpBehaviour.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/CallbackUdonSharpBehaviour.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/LoggableUdonSharpBehaviour.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/LoggableUdonSharpBehaviour.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/Logger.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/Logger.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/ReadOnlyInspectorAttribute.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/ReadOnlyInspectorAttribute.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/SaferRespawn.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/SaferRespawn.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/Util.cs,f
+Packages/com.mattshark.openflight/Runtime/Scripts/Utils/Util.cs.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles,d
+Packages/com.mattshark.openflight/Runtime/Styles/Avali.asset,f
+Packages/com.mattshark.openflight/Runtime/Styles/Avali.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles/Dark.asset,f
+Packages/com.mattshark.openflight/Runtime/Styles/Dark.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles/Discord.asset,f
+Packages/com.mattshark.openflight/Runtime/Styles/Discord.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles/Light.asset,f
+Packages/com.mattshark.openflight/Runtime/Styles/Light.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles/Midnight.asset,f
+Packages/com.mattshark.openflight/Runtime/Styles/Midnight.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles/UI Elements.unity,f
+Packages/com.mattshark.openflight/Runtime/Styles/UI Elements.unity.meta,f
+Packages/com.mattshark.openflight/Runtime/Styles/VRC.asset,f
+Packages/com.mattshark.openflight/Runtime/Styles/VRC.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP,d
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans,d
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/AUTHORS,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/AUTHORS.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/ChangeLog,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/ChangeLog.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LICENSE,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LICENSE.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-Bold.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-Bold.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-BoldItalic.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-BoldItalic.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-Italic.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-Italic.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-Regular.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationMono-Regular.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans SDF (OpenFlight) Rainbow.asset,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans SDF (OpenFlight) Rainbow.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans SDF (OpenFlight).asset,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans SDF (OpenFlight).asset.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-Bold.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-Bold.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-BoldItalic.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-BoldItalic.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-Italic.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-Italic.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-Regular.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSans-Regular.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-Bold.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-Bold.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-BoldItalic.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-BoldItalic.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-Italic.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-Italic.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-Regular.ttf,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/LiberationSerif-Regular.ttf.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/README.md,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/README.md.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/TODO,f
+Packages/com.mattshark.openflight/Runtime/TMP/Liberation Sans/TODO.meta,f
+Packages/com.mattshark.openflight/Runtime/TMP/TMP_SDF-Mobile Rainbow.shader,f
+Packages/com.mattshark.openflight/Runtime/TMP/TMP_SDF-Mobile Rainbow.shader.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures,d
+Packages/com.mattshark.openflight/Runtime/Textures/.rounded.png-autosave.kra,f
+Packages/com.mattshark.openflight/Runtime/Textures/Checkmark 1.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Checkmark 1.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Circle.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Circle.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons,d
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/Icon Attribution.txt,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/Icon Attribution.txt.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/cloud.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/cloud.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/contract.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/contract.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/home.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/home.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/reset.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/reset.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/reset.png~,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/right-left-solid.png~,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/settings.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/settings.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/terminal.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Icons/terminal.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Particles.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Particles,d
+Packages/com.mattshark.openflight/Runtime/Textures/Particles/Dithered Dust.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Particles/Dithered Dust.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Particles/Dust.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Particles/Dust.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/Rig.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/Rig.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/arrow.png~,f
+Packages/com.mattshark.openflight/Runtime/Textures/contract.png~,f
+Packages/com.mattshark.openflight/Runtime/Textures/icon.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/icon.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/qrcode old.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/qrcode old.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/qrcode.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/qrcode.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded Open Side Colored.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded Open Side Colored.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded Open Side.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded Open Side.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded filled.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded filled.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded filled.png~,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/rounded.png~,f
+Packages/com.mattshark.openflight/Runtime/Textures/svg_icon.svg,f
+Packages/com.mattshark.openflight/Runtime/Textures/svg_icon.svg.meta,f
+Packages/com.mattshark.openflight/Runtime/Textures/wingbox.png,f
+Packages/com.mattshark.openflight/Runtime/Textures/wingbox.png.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources,d
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Avatar Detection Udon C# Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Avatar Detection Udon C# Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Avatar Modifiers Toggle Udon C# Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Avatar Modifiers Toggle Udon C# Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/CallbackUdonSharpBehaviour.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/CallbackUdonSharpBehaviour.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ContributerDetection.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ContributerDetection.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ContributerScroller.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ContributerScroller.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ContributerText.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ContributerText.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/DynamicInputField.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/DynamicInputField.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/EffectsHandler.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/EffectsHandler.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/GithubReleaseInterpreter.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/GithubReleaseInterpreter.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/GizmoController.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/GizmoController.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/JSON loader Udon C# Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/JSON loader Udon C# Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Label Udon C# Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Label Udon C# Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/LocalStoreInitializer.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/LocalStoreInitializer.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/LoggableUdonSharpBehaviour.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/LoggableUdonSharpBehaviour.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Logger.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Logger.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/LoggerProxy.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/LoggerProxy.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/OpenFlight.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/OpenFlight.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/OpenFlightProxy Udon C# Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/OpenFlightProxy Udon C# Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/OpenFlightTablet C# Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/OpenFlightTablet C# Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/PlayerInfoStore.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/PlayerInfoStore.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/SaferRespawn.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/SaferRespawn.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/TemporaryQuery.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/TemporaryQuery.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Test Graph Draw Udon C# Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Test Graph Draw Udon C# Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ToggleWingedFlight.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/ToggleWingedFlight.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/UIBase.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/UIBase.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Util.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/Util.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/WingFlightPlusGlide.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/WingFlightPlusGlide.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/WingTip Offset Adjustment Udon C# Program Asset.asset,f
+Packages/com.mattshark.openflight/Runtime/Udon Program Sources/WingTip Offset Adjustment Udon C# Program Asset.asset.meta,f
+Packages/com.mattshark.openflight/Runtime/com.mattshark.openflight.asmdef,f
+Packages/com.mattshark.openflight/Runtime/com.mattshark.openflight.asmdef.meta,f
+Packages/com.mattshark.openflight/Runtime/data.json,f
+Packages/com.mattshark.openflight/Runtime/data.json.meta,f
+Packages/com.mattshark.openflight/Runtime/data_schema.json,f
+Packages/com.mattshark.openflight/Runtime/data_schema.json.meta,f
+Packages/com.mattshark.openflight/package.json,f
+Packages/com.mattshark.openflight/package.json.meta,f
+Packages/com.vrchat.core.vpm-resolver,d
+Packages/com.vrchat.core.vpm-resolver/Editor.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor,d
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies,d
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/ICSharpCode.SharpZipLib.dll,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/ICSharpCode.SharpZipLib.dll.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/SemanticVersioning.License.txt,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/SemanticVersioning.License.txt.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/SemanticVersioning.dll,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/SemanticVersioning.dll.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.License.txt,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.License.txt.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.File.dll,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.File.dll.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.File.txt,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.File.txt.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.Unity3D.License.md,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.Unity3D.License.md.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.Unity3D.dll,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.Sinks.Unity3D.dll.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.dll,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/Serilog.dll.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/YamlDotNet.License.txt,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/YamlDotNet.License.txt.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/YamlDotNet.dll,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/YamlDotNet.dll.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/vpm-core-lib.dll,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Dependencies/vpm-core-lib.dll.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/PackageMaker.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/PackageMaker,d
+Packages/com.vrchat.core.vpm-resolver/Editor/PackageMaker/PackageMakerWindow.cs,f
+Packages/com.vrchat.core.vpm-resolver/Editor/PackageMaker/PackageMakerWindow.cs.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/PackageMaker/PackageMakerWindowData.cs,f
+Packages/com.vrchat.core.vpm-resolver/Editor/PackageMaker/PackageMakerWindowData.cs.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resolver.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resolver,d
+Packages/com.vrchat.core.vpm-resolver/Editor/Resolver/Resolver.cs,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resolver/Resolver.cs.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resolver/ResolverWindow.cs,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resolver/ResolverWindow.cs.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resources.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resources,d
+Packages/com.vrchat.core.vpm-resolver/Editor/Resources/PackageMakerWindowStyle.uss,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resources/PackageMakerWindowStyle.uss.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resources/ResolverWindowStyle.uss,f
+Packages/com.vrchat.core.vpm-resolver/Editor/Resources/ResolverWindowStyle.uss.meta,f
+Packages/com.vrchat.core.vpm-resolver/Editor/com.vrchat.core.vpm-resolver.Editor.asmdef,f
+Packages/com.vrchat.core.vpm-resolver/Editor/com.vrchat.core.vpm-resolver.Editor.asmdef.meta,f
+Packages/com.vrchat.core.vpm-resolver/License.md,f
+Packages/com.vrchat.core.vpm-resolver/License.md.meta,f
+Packages/com.vrchat.core.vpm-resolver/package.json,f
+Packages/com.vrchat.core.vpm-resolver/package.json.meta,f
+Packages/manifest.json,f
+Packages/packages-lock.json,f
+Packages/vpm-manifest.json,f
+ProjectSettings,d
+ProjectSettings/AudioManager.asset,f
+ProjectSettings/BurstAotSettings_Android.json,f
+ProjectSettings/BurstAotSettings_StandaloneWindows.json,f
+ProjectSettings/ClusterInputManager.asset,f
+ProjectSettings/DynamicsManager.asset,f
+ProjectSettings/EditorBuildSettings.asset,f
+ProjectSettings/EditorSettings.asset,f
+ProjectSettings/GraphicsSettings.asset,f
+ProjectSettings/InputManager.asset,f
+ProjectSettings/NavMeshAreas.asset,f
+ProjectSettings/PackageManagerSettings.asset,f
+ProjectSettings/Packages,d
+ProjectSettings/Packages/com.vrchat.base,d
+ProjectSettings/Packages/com.vrchat.base/settings.json,f
+ProjectSettings/Physics2DSettings.asset,f
+ProjectSettings/PresetManager.asset,f
+ProjectSettings/ProjectSettings.asset,f
+ProjectSettings/ProjectVersion.txt,f
+ProjectSettings/QualitySettings.asset,f
+ProjectSettings/TagManager.asset,f
+ProjectSettings/TimeManager.asset,f
+ProjectSettings/UnityConnectSettings.asset,f
+ProjectSettings/VFXManager.asset,f
+ProjectSettings/XRSettings.asset,f
+README.md,f
+RELEASE GUIDE.md,f
+RELEASE TEMPLATE.md,f
+SECURITY.md,f
+Website,d
+Website/app.js,f
+Website/banner_disabled.png,f
+Website/favicon.ico,f
+Website/index.html,f
+Website/styles.css,f
+docs,d
+docs/.nojekyll,f
+docs/ADDINGAVATARS.md,f
+docs/Assets,d
+docs/Assets/UI Styler,d
+docs/Assets/UI Styler/Demo,d
+docs/Assets/UI Styler/Demo/Avali.png,f
+docs/Assets/UI Styler/Demo/ChangingStyles.mp4,f
+docs/Assets/UI Styler/Demo/Dark.png,f
+docs/Assets/UI Styler/Demo/Discord.png,f
+docs/Assets/UI Styler/Demo/Light.png,f
+docs/Assets/UI Styler/Demo/Loop.mp4,f
+docs/Assets/UI Styler/Demo/Midnight.png,f
+docs/Assets/UI Styler/Demo/NewStyle.mp4,f
+docs/Assets/UI Styler/Demo/Render.blend,f
+docs/Assets/UI Styler/Demo/Render.blend1,f
+docs/Assets/UI Styler/Demo/VRC.png,f
+docs/Assets/Unity Interface,d
+docs/Assets/Unity Interface/WingedFlightLocation.png,f
+docs/CUSTOMIZATION.md,f
+docs/Doxygen,d
+docs/Doxygen/.gitignore,f
+docs/Doxygen/DoxygenConfig,f
+docs/FlightPhysics.md,f
+docs/QUICKSTART.md,f
+docs/README.md,f
+docs/Themes.md,f
+docs/_sidebar.md,f
+docs/icon.png,f
+docs/icon_small.png,f
+docs/icon_square.png,f
+docs/index.html,f
+source.json,f

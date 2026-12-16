@@ -1,0 +1,619 @@
+.gitignore,f
+Bin,d
+Bin/Stimulsoft.Base.dll,f
+Bin/Stimulsoft.Controls.Win.dll,f
+Bin/Stimulsoft.Controls.dll,f
+Bin/Stimulsoft.Database.dll,f
+Bin/Stimulsoft.Editor.dll,f
+Bin/Stimulsoft.Report.Check.dll,f
+Bin/Stimulsoft.Report.Design.dll,f
+Bin/Stimulsoft.Report.Helper.dll,f
+Bin/Stimulsoft.Report.Import.dll,f
+Bin/Stimulsoft.Report.Win.dll,f
+Bin/Stimulsoft.Report.dll,f
+Create Report in Runtime from Business Object,d
+Create Report in Runtime from Business Object/App.ico,f
+Create Report in Runtime from Business Object/AssemblyInfo.cs,f
+Create Report in Runtime from Business Object/Create Report in Runtime from Business Object.csproj,f
+Create Report in Runtime from Business Object/Form1.cs,f
+Create Report in Runtime from Business Object/Form1.resx,f
+Create Report in Runtime from Business Object/app.config,f
+Cross-Tab Runtime,d
+Cross-Tab Runtime/App.ico,f
+Cross-Tab Runtime/Cross-Tab Runtime.csproj,f
+Cross-Tab Runtime/Form1.Designer.cs,f
+Cross-Tab Runtime/Form1.cs,f
+Cross-Tab Runtime/Form1.resx,f
+Cross-Tab Runtime/Program.cs,f
+Cross-Tab Runtime/Properties,d
+Cross-Tab Runtime/Properties/AssemblyInfo.cs,f
+Cross-Tab Runtime/Properties/Resources.Designer.cs,f
+Cross-Tab Runtime/Properties/Resources.resx,f
+Cross-Tab Runtime/Properties/Settings.Designer.cs,f
+Cross-Tab Runtime/Properties/Settings.settings,f
+Custom Component 2,d
+Custom Component 2/App.ico,f
+Custom Component 2/AssemblyInfo.cs,f
+Custom Component 2/Custom Component 2.csproj,f
+Custom Component 2/Form1.cs,f
+Custom Component 2/Form1.resx,f
+Custom Component 2/MyCustomComponent.cs,f
+Custom Component 2/MyCustomComponent1.gif,f
+Custom Component 2/MyCustomComponent2.gif,f
+Custom Component 2/MyCustomComponentDesigner.cs,f
+Custom Component 2/MyCustomComponentDesignerForm.cs,f
+Custom Component 2/MyCustomComponentDesignerForm.resx,f
+Custom Component 2/MyCustomComponentWithDataSource.cs,f
+Custom Component 2/app.config,f
+Custom Component,d
+Custom Component/App.ico,f
+Custom Component/AssemblyInfo.cs,f
+Custom Component/Builders,d
+Custom Component/Builders/MyCustomComponentV1Builder.cs,f
+Custom Component/Builders/MyCustomComponentV2Builder.cs,f
+Custom Component/Builders/MyCustomComponentWithDataSourceV1Builder.cs,f
+Custom Component/Builders/MyCustomComponentWithDataSourceV2Builder.cs,f
+Custom Component/Builders/MyCustomComponentWithExpressionV1Builder.cs,f
+Custom Component/Builders/MyCustomComponentWithExpressionV2Builder.cs,f
+Custom Component/Custom Component.csproj,f
+Custom Component/Designers,d
+Custom Component/Designers/MyCustomComponentDesigner.cs,f
+Custom Component/Designers/MyCustomComponentDesignerForm.cs,f
+Custom Component/Designers/MyCustomComponentDesignerForm.resx,f
+Custom Component/Events,d
+Custom Component/Events/StiGetCustomCodeEvent.cs,f
+Custom Component/Events/StiGetCustomCodeEventConverter.cs,f
+Custom Component/Expressions,d
+Custom Component/Expressions/StiCustomCodeExpression.cs,f
+Custom Component/Expressions/StiCustomCodeExpressionConverter.cs,f
+Custom Component/Form1.cs,f
+Custom Component/Form1.resx,f
+Custom Component/MyCustomComponent.cs,f
+Custom Component/MyCustomComponent1.gif,f
+Custom Component/MyCustomComponent2.gif,f
+Custom Component/MyCustomComponent3.gif,f
+Custom Component/MyCustomComponentDesigner.cs,f
+Custom Component/MyCustomComponentDesignerForm.cs,f
+Custom Component/MyCustomComponentDesignerForm.resx,f
+Custom Component/MyCustomComponentWithDataSource.cs,f
+Custom Component/MyCustomComponentWithExpression.cs,f
+Custom Component/Painters,d
+Custom Component/Painters/MyCustomComponentGdiPainter.cs,f
+Custom Component/Painters/MyCustomComponentWithExpressionGdiPainter.cs,f
+Custom Component/app.config,f
+Custom Designer,d
+Custom Designer/App.ico,f
+Custom Designer/AssemblyInfo.cs,f
+Custom Designer/Custom Designer.csproj,f
+Custom Designer/Form1.cs,f
+Custom Designer/Form1.resx,f
+Custom Designer/MyAboutForm.cs,f
+Custom Designer/MyAboutForm.resx,f
+Custom Designer/app.config,f
+Custom Viewer,d
+Custom Viewer/App.ico,f
+Custom Viewer/AssemblyInfo.cs,f
+Custom Viewer/Custom Viewer.csproj,f
+Custom Viewer/CustomPreview.mrt,f
+Custom Viewer/Form1.cs,f
+Custom Viewer/Form1.resx,f
+Custom Viewer/app.config,f
+Data,d
+Data/Demo.xml,f
+Data/Demo.xsd,f
+Data/NWIND.MDB,f
+Demo,d
+Demo/App.ico,f
+Demo/BusinessObjects.cs,f
+Demo/Controls,d
+Demo/Controls/StiDemoButton.cs,f
+Demo/Controls/StiWelcomeScreenControl.Designer.cs,f
+Demo/Controls/StiWelcomeScreenControl.cs,f
+Demo/Controls/StiWelcomeScreenControl.resx,f
+Demo/Demo.csproj,f
+Demo/Program.cs,f
+Demo/Properties,d
+Demo/Properties/AssemblyInfo.cs,f
+Demo/Properties/Resources.Designer.cs,f
+Demo/Properties/Resources.resx,f
+Demo/ReportsEn.xml,f
+Demo/ReportsRu.xml,f
+Demo/Resources,d
+Demo/Resources/CSharpProject.png,f
+Demo/Resources/Documentation.png,f
+Demo/Resources/Forum.png,f
+Demo/Resources/Help.png,f
+Demo/Resources/Hyperlink.png,f
+Demo/Resources/Knowledgebase.png,f
+Demo/Resources/Purchase.png,f
+Demo/Resources/Support.png,f
+Demo/Resources/VBProject.png,f
+Demo/Resources/Video.png,f
+Demo/Resources/buttonDemo.png,f
+Demo/Resources/buttonDocumentation.png,f
+Demo/Resources/buttonForum.png,f
+Demo/Resources/buttonSampleProject.png,f
+Demo/Resources/buttonSupport.png,f
+Demo/Resources/buttonVideo.png,f
+Demo/Resources/logo.png,f
+Demo/StiDemoForm.Designer.cs,f
+Demo/StiDemoForm.cs,f
+Demo/StiDemoForm.resx,f
+Demo/Stimulsoft.snk,f
+Demo/app.config,f
+Demo/app.net.demo.ico,f
+Export Rendered Report,d
+Export Rendered Report/App.ico,f
+Export Rendered Report/AssemblyInfo.cs,f
+Export Rendered Report/Export Rendered Report.csproj,f
+Export Rendered Report/Form1.cs,f
+Export Rendered Report/Form1.resx,f
+Export Rendered Report/app.config,f
+Export Reports,d
+Export Reports/App.ico,f
+Export Reports/AssemblyInfo.cs,f
+Export Reports/Export Reports.csproj,f
+Export Reports/Form1.cs,f
+Export Reports/Form1.resx,f
+Export Reports/app.config,f
+Export many files to One Big PDF,d
+Export many files to One Big PDF/App.ico,f
+Export many files to One Big PDF/Export many files to One Big PDF.csproj,f
+Export many files to One Big PDF/Form1.Designer.cs,f
+Export many files to One Big PDF/Form1.cs,f
+Export many files to One Big PDF/Form1.resx,f
+Export many files to One Big PDF/MasterDetail.mdc,f
+Export many files to One Big PDF/Program.cs,f
+Export many files to One Big PDF/Properties,d
+Export many files to One Big PDF/Properties/AssemblyInfo.cs,f
+Export many files to One Big PDF/Properties/Resources.Designer.cs,f
+Export many files to One Big PDF/Properties/Resources.resx,f
+Export many files to One Big PDF/Properties/Settings.Designer.cs,f
+Export many files to One Big PDF/Properties/Settings.settings,f
+Get Data Tables from Data Base,d
+Get Data Tables from Data Base/App.ico,f
+Get Data Tables from Data Base/Form1.Designer.cs,f
+Get Data Tables from Data Base/Form1.cs,f
+Get Data Tables from Data Base/Form1.resx,f
+Get Data Tables from Data Base/Get Data Tables from Data Base.csproj,f
+Get Data Tables from Data Base/Program.cs,f
+Get Data Tables from Data Base/Properties,d
+Get Data Tables from Data Base/Properties/AssemblyInfo.cs,f
+Get Data Tables from Data Base/Properties/Resources.Designer.cs,f
+Get Data Tables from Data Base/Properties/Resources.resx,f
+Get Data Tables from Data Base/Properties/Settings.Designer.cs,f
+Get Data Tables from Data Base/Properties/Settings.settings,f
+Get Data Tables from Data Base/app.config,f
+Global events Save and Load,d
+Global events Save and Load/Form1.Designer.cs,f
+Global events Save and Load/Form1.cs,f
+Global events Save and Load/Form1.resx,f
+Global events Save and Load/Global events Save and Load.csproj,f
+Global events Save and Load/Program.cs,f
+Global events Save and Load/Properties,d
+Global events Save and Load/Properties/AssemblyInfo.cs,f
+Global events Save and Load/Properties/Resources.Designer.cs,f
+Global events Save and Load/Properties/Resources.resx,f
+Global events Save and Load/Properties/Settings.Designer.cs,f
+Global events Save and Load/Properties/Settings.settings,f
+Global events Save and Load/app.config,f
+Global events Save and Load/app.net.ico,f
+Globalized Reports,d
+Globalized Reports/App.ico,f
+Globalized Reports/AssemblyInfo.cs,f
+Globalized Reports/Form1.cs,f
+Globalized Reports/Form1.resx,f
+Globalized Reports/GlobalizationManager.cs,f
+Globalized Reports/Globalized Reports.csproj,f
+Globalized Reports/GlobalizedSimpleList.mrt,f
+Globalized Reports/MyResources.de-DE.resx,f
+Globalized Reports/MyResources.en-GB.resx,f
+Globalized Reports/MyResources.en-US.resx,f
+Globalized Reports/MyResources.es-ES.resx,f
+Globalized Reports/MyResources.fr-FR.resx,f
+Globalized Reports/MyResources.it-IT.resx,f
+Globalized Reports/MyResources.ru-RU.resx,f
+Globalized Reports/app.config,f
+Invoice Creator,d
+Invoice Creator/App.ico,f
+Invoice Creator/EditForm.Designer.cs,f
+Invoice Creator/EditForm.cs,f
+Invoice Creator/EditForm.resx,f
+Invoice Creator/EmptyTemplate.xml,f
+Invoice Creator/EmptyTemplate.xsd,f
+Invoice Creator/Invoice Creator.csproj,f
+Invoice Creator/Invoices,d
+Invoice Creator/Invoices/Demo.xml,f
+Invoice Creator/Invoices/New Invoice.xml,f
+Invoice Creator/MainForm.Designer.cs,f
+Invoice Creator/MainForm.cs,f
+Invoice Creator/MainForm.resx,f
+Invoice Creator/PrintForm.Designer.cs,f
+Invoice Creator/PrintForm.cs,f
+Invoice Creator/PrintForm.resx,f
+Invoice Creator/Program.cs,f
+Invoice Creator/Properties,d
+Invoice Creator/Properties/AssemblyInfo.cs,f
+Invoice Creator/Properties/Resources.Designer.cs,f
+Invoice Creator/Properties/Resources.resx,f
+Invoice Creator/Properties/Settings.Designer.cs,f
+Invoice Creator/Properties/Settings.settings,f
+Invoice Creator/Reports,d
+Invoice Creator/Reports/Invoice Basic landscape.mrt,f
+Invoice Creator/Reports/Invoice Basic portrait.mrt,f
+Invoice Creator/Reports/Invoice Blue.mrt,f
+Invoice Creator/Resource.Designer.cs,f
+Invoice Creator/Resource.resx,f
+Invoice Creator/app.config,f
+Invoice Creator/app.net.ico,f
+LICENSE,f
+Live Reports,d
+Live Reports/App.ico,f
+Live Reports/AssemblyInfo.cs,f
+Live Reports/Details.mrt,f
+Live Reports/Form1.cs,f
+Live Reports/Form1.resx,f
+Live Reports/Live Reports.csproj,f
+Live Reports/LiveReports.mrt,f
+Live Reports/app.config,f
+MDI Designer,d
+MDI Designer/App.ico,f
+MDI Designer/AssemblyInfo.cs,f
+MDI Designer/Form1.cs,f
+MDI Designer/Form1.resx,f
+MDI Designer/MDI Designer.csproj,f
+MDI Designer/app.config,f
+Memory Test,d
+Memory Test/App.ico,f
+Memory Test/Form1.Designer.cs,f
+Memory Test/Form1.cs,f
+Memory Test/Form1.resx,f
+Memory Test/Master-Detail-Subdetail.mrt,f
+Memory Test/Memory Test.csproj,f
+Memory Test/Program.cs,f
+Memory Test/Properties,d
+Memory Test/Properties/AssemblyInfo.cs,f
+Memory Test/Properties/Resources.Designer.cs,f
+Memory Test/Properties/Resources.resx,f
+Memory Test/Properties/Settings.Designer.cs,f
+Memory Test/Properties/Settings.settings,f
+Memory Test/app.config,f
+My Copyrights,d
+My Copyrights/App.ico,f
+My Copyrights/AssemblyInfo.cs,f
+My Copyrights/Copyrights.mrt,f
+My Copyrights/Form1.cs,f
+My Copyrights/Form1.resx,f
+My Copyrights/My Copyrights.csproj,f
+My Copyrights/app.config,f
+Print Grid,d
+Print Grid/App.ico,f
+Print Grid/AssemblyInfo.cs,f
+Print Grid/Form1.cs,f
+Print Grid/Form1.resx,f
+Print Grid/Print Grid.csproj,f
+Print Grid/app.config,f
+Print Test,d
+Print Test/App.ico,f
+Print Test/AssemblyInfo.cs,f
+Print Test/Form1.cs,f
+Print Test/Form1.resx,f
+Print Test/Print Test.csproj,f
+Print Test/app.config,f
+README.md,f
+Realtime Preview,d
+Realtime Preview/App.ico,f
+Realtime Preview/AssemblyInfo.cs,f
+Realtime Preview/Form1.cs,f
+Realtime Preview/Form1.resx,f
+Realtime Preview/Realtime Preview.csproj,f
+Realtime Preview/app.config,f
+Render in Thread 2,d
+Render in Thread 2/App.ico,f
+Render in Thread 2/Form1.Designer.cs,f
+Render in Thread 2/Form1.cs,f
+Render in Thread 2/Form1.resx,f
+Render in Thread 2/Master-Detail-Subdetail.mrt,f
+Render in Thread 2/Program.cs,f
+Render in Thread 2/Properties,d
+Render in Thread 2/Properties/AssemblyInfo.cs,f
+Render in Thread 2/Properties/Resources.Designer.cs,f
+Render in Thread 2/Properties/Resources.resx,f
+Render in Thread 2/Properties/Settings.Designer.cs,f
+Render in Thread 2/Properties/Settings.settings,f
+Render in Thread 2/Render in Thread 2.csproj,f
+Render in Thread 2/app.config,f
+Render in Thread,d
+Render in Thread/App.ico,f
+Render in Thread/Form1.Designer.cs,f
+Render in Thread/Form1.cs,f
+Render in Thread/Form1.resx,f
+Render in Thread/Master-Detail-Subdetail.mrt,f
+Render in Thread/Program.cs,f
+Render in Thread/Properties,d
+Render in Thread/Properties/AssemblyInfo.cs,f
+Render in Thread/Properties/Resources.Designer.cs,f
+Render in Thread/Properties/Resources.resx,f
+Render in Thread/Properties/Settings.Designer.cs,f
+Render in Thread/Properties/Settings.settings,f
+Render in Thread/Render in Thread.csproj,f
+Render in Thread/app.config,f
+Reports with SQL parameters,d
+Reports with SQL parameters/App.ico,f
+Reports with SQL parameters/AssemblyInfo.cs,f
+Reports with SQL parameters/Form1.cs,f
+Reports with SQL parameters/Form1.resx,f
+Reports with SQL parameters/Reports with SQL parameters.csproj,f
+Reports with SQL parameters/app.config,f
+Reports,d
+Reports/AllGroupFootersAtEnd.mrt,f
+Reports/Anchors.mrt,f
+Reports/BandsSetting.mrt,f
+Reports/BarCodes.mrt,f
+Reports/BookmarksHyperlinks.mrt,f
+Reports/ChartInteraction.mrt,f
+Reports/ChartOnDataband.mrt,f
+Reports/Chart_Gantt.mrt,f
+Reports/Chart_Styles.mrt,f
+Reports/Chart_of_Foreign_official_reserves_in_Euro.mrt,f
+Reports/Chart_of_Foreign_official_reserves_in_France_Italy_Germany.mrt,f
+Reports/Chart_of_GDP_Growth_2005-2010.mrt,f
+Reports/Chart_of_Global_Growth_2006_and_2008.mrt,f
+Reports/Chart_of_Global_Growth_2008.mrt,f
+Reports/Chart_of_Migration_by_Decade_in_USA.mrt,f
+Reports/Chart_of_Oil_Extraction_by_Countries.mrt,f
+Reports/Chart_of_Population.mrt,f
+Reports/Chart_of_Produced_Cars.mrt,f
+Reports/CollectionOfBusinessObjects.mrt,f
+Reports/CrossTabImages.mrt,f
+Reports/CrossTabOnDataBand.mrt,f
+Reports/CrossTabSalesByCountry.mrt,f
+Reports/CrossTabWithCollapsing.mrt,f
+Reports/CrossTabWithHighlightCondition.mrt,f
+Reports/CrossTabWithHighlightCondition2.mrt,f
+Reports/CrossTabWithTwoSummaries.mrt,f
+Reports/CrossTabWithoutColumns.mrt,f
+Reports/CrossTabWithoutRows.mrt,f
+Reports/DrillDownCrossTab.mrt,f
+Reports/DrillDownGroupWithCollapsing.mrt,f
+Reports/DrillDownGroupWithCollapsingWithoutFooter.mrt,f
+Reports/DrillDownListOfProducts.mrt,f
+Reports/DrillDownMasterDetailWithCollapsing.mrt,f
+Reports/DrillDownMultiSelection.mrt,f
+Reports/DrillDownSelection.mrt,f
+Reports/DrillDownSorting.mrt,f
+Reports/DuplicatedInformation.mrt,f
+Reports/EditableReport.mrt,f
+Reports/Gauge_Linear_Scale.mrt,f
+Reports/Gauge_Radial_Scale.mrt,f
+Reports/Grid.mrt,f
+Reports/GroupAndList.mrt,f
+Reports/GroupsTopSales.mrt,f
+Reports/GroupsWithRanges.mrt,f
+Reports/HelloWorld.mrt,f
+Reports/HighlightCondition.mrt,f
+Reports/HtmlTags.mrt,f
+Reports/HtmlTagsFx.mrt,f
+Reports/IEnumerableData.mrt,f
+Reports/Images.mrt,f
+Reports/Indicators.mrt,f
+Reports/Invoice.mrt,f
+Reports/InvoiceWithEmptyBand.mrt,f
+Reports/InvoiceWithGroups.mrt,f
+Reports/Labels.mrt,f
+Reports/LargeCrossTab.mrt,f
+Reports/Master-Detail on DataBand.mrt,f
+Reports/Master-Detail-Subdetail.mrt,f
+Reports/Master-Detail-SubdetailBusinessObjects.mrt,f
+Reports/Master-Detail.mrt,f
+Reports/Master-DetailBusinessObjects.mrt,f
+Reports/Master-DetailCards.mrt,f
+Reports/Master-DetailWithColumns.mrt,f
+Reports/Master-DetailWithEmptyLines.mrt,f
+Reports/Master-DetailWithGroups.mrt,f
+Reports/Master-DetailWithSubReports.mrt,f
+Reports/Master-DetailWithZeroHeight.mrt,f
+Reports/MasterDetail.mrt,f
+Reports/MasterDetailCards.mrt,f
+Reports/MasterDetailOnDataBand.mrt,f
+Reports/MasterDetailSubdetail.mrt,f
+Reports/MasterDetailWithColumns.mrt,f
+Reports/MasterDetailWithEmptyLines.mrt,f
+Reports/MasterDetailWithGroups.mrt,f
+Reports/MasterDetailWithZeroHeight.mrt,f
+Reports/MultiColumnBandsAcrossThenDown.mrt,f
+Reports/MultiColumnBandsDownThenAcross.mrt,f
+Reports/MultiColumnGroup.mrt,f
+Reports/MultiColumnList.mrt,f
+Reports/MultiColumnListContainers.mrt,f
+Reports/MultiContainers.mrt,f
+Reports/NestedGroups.mrt,f
+Reports/ParametersDateRange.mrt,f
+Reports/ParametersDependentParameter.mrt,f
+Reports/ParametersDetailedCategories.mrt,f
+Reports/ParametersDetailedOrders.mrt,f
+Reports/ParametersHighlightCondition.mrt,f
+Reports/ParametersInvoice.mrt,f
+Reports/ParametersSelectingCountry.mrt,f
+Reports/ParametersTwoDependentParameters.mrt,f
+Reports/ReportArguments.mrt,f
+Reports/RichText.mrt,f
+Reports/SQLMasterDetail.mrt,f
+Reports/SQLParameters.mrt,f
+Reports/SQLSimpleQuery.mrt,f
+Reports/SQLSubReportWithParameters.mrt,f
+Reports/SalesInvoice.mrt,f
+Reports/SelectingColumns.mrt,f
+Reports/SelectingRows.mrt,f
+Reports/SelectingSorting.mrt,f
+Reports/Shapes.mrt,f
+Reports/SideBySideGroupWithContainers.mrt,f
+Reports/SideBySideGroupWithSubReports.mrt,f
+Reports/SideBySideListWithContainers.mrt,f
+Reports/SideBySideListWithSubReports.mrt,f
+Reports/SideBySideListWithSubReportsOnDataBand.mrt,f
+Reports/SimpleGroup.mrt,f
+Reports/SimpleGroupWithColumns.mrt,f
+Reports/SimpleList.mrt,f
+Reports/SimpleListBusinessObjects.mrt,f
+Reports/SimpleListWithEmptyLines.mrt,f
+Reports/SingleRowBusinessObject.mrt,f
+Reports/StandardCrossTab.mrt,f
+Reports/TableDrillDownSorting.mrt,f
+Reports/TableFixedColumns.mrt,f
+Reports/TableImages.mrt,f
+Reports/TableInvoiceWithGroups.mrt,f
+Reports/TableMaster-Detail-Subdetail.mrt,f
+Reports/TableSimpleGroup.mrt,f
+Reports/TableSimpleList.mrt,f
+Reports/Tree.mrt,f
+Reports/TreeWithCollapsing.mrt,f
+Reports/TreeWithHeadersFooters.mrt,f
+Reports/TreeWithLockedComponents.mrt,f
+Reports/TreeWithTotals.mrt,f
+Reports/TreeWithTotalsAllLevels.mrt,f
+Reports/TwoCrossTabs.mrt,f
+Reports/TwoMastersOnOneDetail.mrt,f
+Reports/TwoSegmentsOnWidth.mrt,f
+Reports/TwoSimpleLists.mrt,f
+Reports/UnlimitedHeight.mrt,f
+Reports/UnlimitedWidth.mrt,f
+Reports/UserData.mrt,f
+Reports/WPFCollectionOfBusinessObjects.mrt,f
+Reports/WPFIEnumerableData.mrt,f
+Reports/WPFMaster-Detail-SubdetailBusinessObjects.mrt,f
+Reports/WPFMaster-DetailBusinessObjects.mrt,f
+Reports/WPFSimpleListBusinessObjects.mrt,f
+Reports/WPFSingleRowBusinessObject.mrt,f
+Reports/Watermark.mrt,f
+Reports/WrappedCrossTab.mrt,f
+Runtime Report Creation,d
+Runtime Report Creation/App.ico,f
+Runtime Report Creation/AssemblyInfo.cs,f
+Runtime Report Creation/Form1.cs,f
+Runtime Report Creation/Form1.resx,f
+Runtime Report Creation/Runtime Report Creation.csproj,f
+Runtime Report Creation/app.config,f
+Runtime Table Creation,d
+Runtime Table Creation/App.ico,f
+Runtime Table Creation/AssemblyInfo.cs,f
+Runtime Table Creation/Form1.cs,f
+Runtime Table Creation/Form1.resx,f
+Runtime Table Creation/Runtime Table Creation.csproj,f
+Runtime Table Creation/app.config,f
+Sample Progress,d
+Sample Progress/App.ico,f
+Sample Progress/Form1.Designer.cs,f
+Sample Progress/Form1.cs,f
+Sample Progress/Form1.resx,f
+Sample Progress/Master-Detail-Subdetail.mrt,f
+Sample Progress/Program.cs,f
+Sample Progress/Properties,d
+Sample Progress/Properties/AssemblyInfo.cs,f
+Sample Progress/Properties/Resources.Designer.cs,f
+Sample Progress/Properties/Resources.resx,f
+Sample Progress/Properties/Settings.Designer.cs,f
+Sample Progress/Properties/Settings.settings,f
+Sample Progress/Sample Progress.csproj,f
+Sample Progress/app.config,f
+Save and Load Report in Designer,d
+Save and Load Report in Designer/App.ico,f
+Save and Load Report in Designer/Form1.Designer.cs,f
+Save and Load Report in Designer/Form1.cs,f
+Save and Load Report in Designer/Form1.resx,f
+Save and Load Report in Designer/Program.cs,f
+Save and Load Report in Designer/Properties,d
+Save and Load Report in Designer/Properties/AssemblyInfo.cs,f
+Save and Load Report in Designer/Properties/Resources.Designer.cs,f
+Save and Load Report in Designer/Properties/Resources.resx,f
+Save and Load Report in Designer/Properties/Settings.Designer.cs,f
+Save and Load Report in Designer/Properties/Settings.settings,f
+Save and Load Report in Designer/Save and Load Report in Designer.csproj,f
+Save and Load Report in Designer/app.config,f
+Selecting Columns,d
+Selecting Columns/App.ico,f
+Selecting Columns/Form1.Designer.cs,f
+Selecting Columns/Form1.cs,f
+Selecting Columns/Form1.resx,f
+Selecting Columns/Program.cs,f
+Selecting Columns/Properties,d
+Selecting Columns/Properties/AssemblyInfo.cs,f
+Selecting Columns/Properties/Resources.Designer.cs,f
+Selecting Columns/Properties/Resources.resx,f
+Selecting Columns/Properties/Settings.Designer.cs,f
+Selecting Columns/Properties/Settings.settings,f
+Selecting Columns/Selecting Columns.csproj,f
+Selecting Columns/app.config,f
+Sub-Reports,d
+Sub-Reports/App.ico,f
+Sub-Reports/AssemblyInfo.cs,f
+Sub-Reports/Form1.cs,f
+Sub-Reports/Form1.resx,f
+Sub-Reports/Master-Detail.mrt,f
+Sub-Reports/SimpleGroup.mrt,f
+Sub-Reports/SimpleList.mrt,f
+Sub-Reports/Sub-Reports.csproj,f
+Sub-Reports/app.config,f
+User Data in Reports,d
+User Data in Reports/App.ico,f
+User Data in Reports/AssemblyInfo.cs,f
+User Data in Reports/Form1.cs,f
+User Data in Reports/Form1.resx,f
+User Data in Reports/User Data in Reports.csproj,f
+User Data in Reports/UserData.mrt,f
+User Data in Reports/app.config,f
+Using Business Objects,d
+Using Business Objects/App.ico,f
+Using Business Objects/AssemblyInfo.cs,f
+Using Business Objects/BusinessObjects.cs,f
+Using Business Objects/BusinessObjects_IEnumerable.cs,f
+Using Business Objects/BusinessObjects_IEnumerable.mrt,f
+Using Business Objects/BusinessObjects_ITypedList.cs,f
+Using Business Objects/BusinessObjects_ITypedList.mrt,f
+Using Business Objects/Form1.cs,f
+Using Business Objects/Form1.resx,f
+Using Business Objects/Using Business Objects.csproj,f
+Using Business Objects/app.config,f
+Using Linq in Reports,d
+Using Linq in Reports/Book.cs,f
+Using Linq in Reports/Form1.Designer.cs,f
+Using Linq in Reports/Form1.cs,f
+Using Linq in Reports/Form1.resx,f
+Using Linq in Reports/Item.cs,f
+Using Linq in Reports/Movie.cs,f
+Using Linq in Reports/Program.cs,f
+Using Linq in Reports/Properties,d
+Using Linq in Reports/Properties/AssemblyInfo.cs,f
+Using Linq in Reports/Properties/Resources.Designer.cs,f
+Using Linq in Reports/Properties/Resources.resx,f
+Using Linq in Reports/Properties/Settings.Designer.cs,f
+Using Linq in Reports/Properties/Settings.settings,f
+Using Linq in Reports/Report.mrt,f
+Using Linq in Reports/Using Linq in Reports.csproj,f
+Using Linq in Reports/app.config,f
+Using Linq in Reports/app.net.ico,f
+Using Report Variables,d
+Using Report Variables/App.ico,f
+Using Report Variables/AssemblyInfo.cs,f
+Using Report Variables/Form1.cs,f
+Using Report Variables/Form1.resx,f
+Using Report Variables/Using Report Variables.csproj,f
+Using Report Variables/Variables.mrt,f
+Using Report Variables/app.config,f
+Viewer and Right-To-Left,d
+Viewer and Right-To-Left/App.ico,f
+Viewer and Right-To-Left/AssemblyInfo.cs,f
+Viewer and Right-To-Left/BookmarksHyperlinks.mrt,f
+Viewer and Right-To-Left/Form1.cs,f
+Viewer and Right-To-Left/Form1.resx,f
+Viewer and Right-To-Left/Viewer and Right-To-Left.csproj,f
+Viewer and Right-To-Left/app.config,f
+WinForms Samples.sln,f
+Work with Report Components,d
+Work with Report Components/App.ico,f
+Work with Report Components/AssemblyInfo.cs,f
+Work with Report Components/Form1.cs,f
+Work with Report Components/Form1.resx,f
+Work with Report Components/Work with Components.mrt,f
+Work with Report Components/Work with Report Components.csproj,f
+Work with Report Components/app.config,f

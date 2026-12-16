@@ -1,0 +1,70 @@
+.github,d
+.github/workflows,d
+.github/workflows/build.yaml,f
+.github/workflows/release.yaml,f
+.gitignore,f
+.gitmodules,f
+CMakeLists.txt,f
+CMakePresets.json,f
+Changelist.txt,f
+Installer,d
+Installer/EULA.rtf,f
+Installer/build.sh,f
+Installer/eula.md,f
+Installer/macOS,d
+Installer/macOS/distribution.xml,f
+Installer/macOS/scripts,d
+Installer/macOS/scripts/postinstall,f
+Installer/macOS/scripts/preinstall,f
+Installer/macOS/welcome.txt,f
+Installer/win,d
+Installer/win/PAPU.iss,f
+Installer/win/metadata.json,f
+LICENSE,f
+README.md,f
+VERSION,f
+modules,d
+modules/clap-juce-extensions,commit
+modules/dRowAudio,commit
+modules/gin,commit
+modules/juce,commit
+modules/plugin_sdk,commit
+plugin,d
+plugin/Resources,d
+plugin/Resources/Presets,d
+plugin/Resources/Presets/Bright Bass.xml,f
+plugin/Resources/Presets/Hollow Pad.xml,f
+plugin/Resources/Presets/Noise Hat.xml,f
+plugin/Resources/Presets/Plinky Arp.xml,f
+plugin/Resources/Presets/Soft Pulse.xml,f
+plugin/Resources/Presets/Square Lead.xml,f
+plugin/Resources/Presets/Sweep Bass.xml,f
+plugin/Resources/Presets/Vibrato Lead.xml,f
+plugin/Resources/Presets/Wide Stereo.xml,f
+plugin/Resources/icon.png,f
+plugin/Source,d
+plugin/Source/PadPluginEditor.cpp,f
+plugin/Source/PadPluginEditor.h,f
+plugin/Source/PluginEditor.cpp,f
+plugin/Source/PluginEditor.h,f
+plugin/Source/PluginProcessor.cpp,f
+plugin/Source/PluginProcessor.h,f
+plugin/Source/boost,d
+plugin/Source/boost/config.hpp,f
+plugin/Source/boost/cstdint.hpp,f
+plugin/Source/boost/static_assert.hpp,f
+plugin/Source/gb_apu,d
+plugin/Source/gb_apu/Blip_Buffer.cpp,f
+plugin/Source/gb_apu/Blip_Buffer.h,f
+plugin/Source/gb_apu/Blip_Synth.h,f
+plugin/Source/gb_apu/Gb_Apu.cpp,f
+plugin/Source/gb_apu/Gb_Apu.h,f
+plugin/Source/gb_apu/Gb_Oscs.cpp,f
+plugin/Source/gb_apu/Gb_Oscs.h,f
+plugin/Source/gb_apu/LGPL.txt,f
+plugin/Source/gb_apu/Multi_Buffer.cpp,f
+plugin/Source/gb_apu/Multi_Buffer.h,f
+plugin/Source/gb_apu/blargg_common.h,f
+plugin/Source/gb_apu/blargg_source.h,f
+release.sh,f
+tag.sh,f

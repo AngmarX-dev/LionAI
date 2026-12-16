@@ -1,0 +1,15 @@
+.github,d
+.github/workflows,d
+.github/workflows/CI.yml,f
+.github/workflows/CompatHelper.yml,f
+.github/workflows/TagBot.yml,f
+.gitignore,f
+LICENSE.md,f
+Project.toml,f
+README.md,f
+src,d
+src/Hwloc.jl,f
+src/highlevel_api.jl,f
+src/libhwloc.jl,f
+test,d
+test/runtests.jl,f

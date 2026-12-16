@@ -1,0 +1,57 @@
+.github,d
+.github/FUNDING.yml,f
+.github/workflows,d
+.github/workflows/jazzy.yml,f
+.github/workflows/swift.yml,f
+.gitignore,f
+.jazzy.yaml,f
+Examples,d
+Examples/counter,d
+Examples/counter/Package.swift,f
+Examples/counter/Sources,d
+Examples/counter/Sources/counter,d
+Examples/counter/Sources/counter/CounterPlugin.swift,f
+Examples/counter/Sources/counter/DecrementAction.swift,f
+Examples/counter/Sources/counter/Environment.swift,f
+Examples/counter/Sources/counter/IncrementAction.swift,f
+LICENSE,f
+Package.resolved,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/StreamDeck,d
+Sources/StreamDeck/Command Line,d
+Sources/StreamDeck/Command Line/ExportCommand.swift,f
+Sources/StreamDeck/Command Line/PluginCommand.swift,f
+Sources/StreamDeck/Command Line/StreamDeckCommand.swift,f
+Sources/StreamDeck/Command Line/StreamDeckKey.swift,f
+Sources/StreamDeck/Events,d
+Sources/StreamDeck/Events/EventProtocols.swift,f
+Sources/StreamDeck/Events/Events.swift,f
+Sources/StreamDeck/Extensions,d
+Sources/StreamDeck/Extensions/NSImage+Base64.swift,f
+Sources/StreamDeck/Extensions/URL+Argument.swift,f
+Sources/StreamDeck/StreamDeck Plugin,d
+Sources/StreamDeck/StreamDeck Plugin/Action.swift,f
+Sources/StreamDeck/StreamDeck Plugin/PluginDelegate.swift,f
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckError.swift,f
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckPlugin.swift,f
+Sources/StreamDeck/Support Models,d
+Sources/StreamDeck/Support Models/Coordinates.swift,f
+Sources/StreamDeck/Support Models/Environment,d
+Sources/StreamDeck/Support Models/Environment/Environment.swift,f
+Sources/StreamDeck/Support Models/Environment/EnvironmentKey.swift,f
+Sources/StreamDeck/Support Models/Environment/EnvironmentValues.swift,f
+Sources/StreamDeck/Support Models/Fonts.swift,f
+Sources/StreamDeck/Support Models/Hardware.swift,f
+Sources/StreamDeck/Support Models/PluginInfo.swift,f
+Sources/StreamDeck/Support Models/PluginManifest.swift,f
+Tests,d
+Tests/StreamDeckPluginTests,d
+Tests/StreamDeckPluginTests/PluginEventTests.swift,f
+Tests/StreamDeckPluginTests/PluginManifestTests.swift,f
+Tests/StreamDeckPluginTests/PluginRegistrationTests.swift,f
+Tests/StreamDeckPluginTests/StreamDeckPluginTests.swift,f
+Tests/StreamDeckPluginTests/Support,d
+Tests/StreamDeckPluginTests/Support/TestEvents.swift,f
+Tests/StreamDeckPluginTests/Support/TestPlugin.swift,f

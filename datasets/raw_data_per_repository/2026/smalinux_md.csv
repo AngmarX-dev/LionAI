@@ -1,0 +1,458 @@
+.gitignore,f
+.obsidian,d
+.obsidian/app.json,f
+.obsidian/appearance.json,f
+.obsidian/community-plugins.json,f
+.obsidian/core-plugins.json,f
+.obsidian/daily-notes.json,f
+.obsidian/graph.json,f
+.obsidian/hotkeys.json,f
+.obsidian/page-preview.json,f
+.obsidian/plugins,d
+.obsidian/plugins/calendar,d
+.obsidian/plugins/calendar/data.json,f
+.obsidian/plugins/calendar/main.js,f
+.obsidian/plugins/calendar/manifest.json,f
+.obsidian/plugins/emoji-shortcodes,d
+.obsidian/plugins/emoji-shortcodes/data.json,f
+.obsidian/plugins/emoji-shortcodes/main.js,f
+.obsidian/plugins/emoji-shortcodes/manifest.json,f
+.obsidian/plugins/emoji-shortcodes/styles.css,f
+.obsidian/plugins/obsidian-auto-link-title,d
+.obsidian/plugins/obsidian-auto-link-title/data.json,f
+.obsidian/plugins/obsidian-auto-link-title/main.js,f
+.obsidian/plugins/obsidian-auto-link-title/manifest.json,f
+.obsidian/plugins/obsidian-auto-link-title/styles.css,f
+.obsidian/plugins/obsidian-raindrop-highlights,d
+.obsidian/plugins/obsidian-raindrop-highlights/main.js,f
+.obsidian/plugins/obsidian-raindrop-highlights/manifest.json,f
+.obsidian/plugins/obsidian-raindrop-highlights/styles.css,f
+.obsidian/plugins/recent-files-obsidian,d
+.obsidian/plugins/recent-files-obsidian/data.json,f
+.obsidian/plugins/recent-files-obsidian/main.js,f
+.obsidian/plugins/recent-files-obsidian/manifest.json,f
+.obsidian/plugins/recent-files-obsidian/styles.css,f
+.obsidian/plugins/table-editor-obsidian,d
+.obsidian/plugins/table-editor-obsidian/data.json,f
+.obsidian/plugins/table-editor-obsidian/main.js,f
+.obsidian/plugins/table-editor-obsidian/manifest.json,f
+.obsidian/plugins/table-editor-obsidian/styles.css,f
+.obsidian/themes,d
+.obsidian/themes/80s Neon,d
+.obsidian/themes/80s Neon/manifest.json,f
+.obsidian/themes/80s Neon/theme.css,f
+.obsidian/workspace.json,f
+BBB_SCH.pdf,f
+CLAUDE.md,f
+Clippings,d
+Clippings/Audio USB.md,f
+Clippings/Linux Kernel Development for Neovim.md,f
+Clippings/Sparse Semantic Parser.md,f
+Clippings/pinctrl.md,f
+Clippings/⌨️ Keymaps  LazyVim.md,f
+Makefile,f
+README.md,f
+assets,d
+assets/Pasted image 20250429001740.png,f
+assets/Pasted image 20250429002224.png,f
+assets/Pasted image 20250429224658.png,f
+assets/Pasted image 20250430225243.png,f
+assets/Pasted image 20250518170742.jpg,f
+assets/Pasted image 20250518170753.jpg,f
+assets/Pasted image 20250624214437.png,f
+assets/Pasted image 20250624214456.png,f
+assets/l7316hlvaah21.webp,f
+barebox,d
+barebox/dump_stack_register_device-defore.txt,f
+barebox/dump_stack_register_device.txt,f
+content,d
+content/ALSA.md,f
+content/BBB bible.md,f
+content/BBBlfs.md,f
+content/BeagleBone Black P8 and P9 GPIO Pin Reference.md,f
+content/Boot time optimization.md,f
+content/CHAPTER-REVEW.md,f
+content/Design patterns.md,f
+content/Dev Setup.md,f
+content/Device Tree.md,f
+content/Distro boot.md,f
+content/Electronics - Shopping list.md,f
+content/GPIO - Before.md,f
+content/GPIO - day01.md,f
+content/GPIO subsytem.md,f
+content/GPIO-cheatsheet.md,f
+content/GPIO.md,f
+content/Genimage.md,f
+content/LLVM.md,f
+content/Linux corner.md,f
+content/Linux kernel concurrency cheat sheet.md,f
+content/Linux kernel setup.md,f
+content/Linux static major numbers.md,f
+content/Logic analyzer.md,f
+content/My home server.md,f
+content/NeoPixel matrix.md,f
+content/OTA.md,f
+content/OpenOCD.md,f
+content/Quilt.md,f
+content/RTC.md,f
+content/Rauc.md,f
+content/Roadmap.md,f
+content/SPI.md,f
+content/Secure boot.md,f
+content/Timeline.md,f
+content/Tips.md,f
+content/U-boot.md,f
+content/USB FTDI.md,f
+content/Uboot.md,f
+content/Understand BBB Debian.md,f
+content/Untitled 1.md,f
+content/Untitled.md,f
+content/Update Linux kernel on Debian.md,f
+content/WDT_WIER vs WDT_WIRQENSET.md,f
+content/Watchdog-cheatsheet.md,f
+content/Watchdog.md,f
+content/Yocto.md,f
+content/am335x USB mode.md,f
+content/arduino-dotfiles.md,f
+content/barebox io header.md,f
+content/barebox status Tracker.md,f
+content/barebox-Sparse.md,f
+content/barebox-UART.md,f
+content/barebox-led.md,f
+content/barebox-memory-barriers.md,f
+content/barebox.md,f
+content/barebox,d
+content/barebox/drivers.md,f
+content/bitwise.md,f
+content/crust sunxi.md,f
+content/dbus.md,f
+content/dhcp.md,f
+content/dnsmasq.md,f
+content/dotfile.md,f
+content/dotfiles.md,f
+content/dtb debian.md,f
+content/dts.md,f
+content/eBPF.md,f
+content/errno.h.md,f
+content/fastboot.md,f
+content/flashing emmc.md,f
+content/fstab.md,f
+content/git-template.md,f
+content/gpio notes.md,f
+content/gpio-ref-manual.md,f
+content/hash table.md,f
+content/hrtimer.h.md,f
+content/http.md,f
+content/i2c.md,f
+content/i2cdev.md,f
+content/image-builder.md,f
+content/initramfs.md,f
+content/kprobes.md,f
+content/labgrid.md,f
+content/later.md,f
+content/libgpiod.md,f
+content/mDNS.md,f
+content/makeshift.md,f
+content/meta-arm.md,f
+content/neovim.md,f
+content/nfsd.md,f
+content/nginx.md,f
+content/pin-utils.md,f
+content/pinctrl-sunxi.c.md,f
+content/pnbb resources.md,f
+content/poky-nfsroot.md,f
+content/proc_fs.h.md,f
+content/pwm subsystem.md,f
+content/pwm.md,f
+content/py-uio.md,f
+content/rand.md,f
+content/regulator subsystem.md,f
+content/rootfs.md,f
+content/rtc-pcf85363.c.md,f
+content/sigrok.md,f
+content/ssh.md,f
+content/systemd.md,f
+content/testfile.md,f
+content/tftp.md,f
+content/thermal.md,f
+content/tmp.md,f
+content/tmux.md,f
+content/udev.md,f
+content/umpf.md,f
+content/unfsd.md,f
+content/vim-fugitive.md,f
+content/vim.md,f
+content/watchdog-barebox.md,f
+content/xboxdrv.md,f
+content/xmemalign.md,f
+content/yocto-dev.md,f
+content/دعم معتمد على يكتو.md,f
+content/محتويات التوزيعه.md,f
+content/نصائح عامه.md,f
+daily,d
+daily/2026-03-23.md,f
+raindrop,d
+raindrop/BBB,d
+raindrop/BBB/&39;No Bugs&39; Hare on Soft.ware.md,f
+raindrop/BBB/&amp; devnull.md,f
+raindrop/BBB/(105) Techdox - YouTube.md,f
+raindrop/BBB/506 BeagleBoard.org Projects &amp; Tutorials for Beginners and Up - Hackster.io.md,f
+raindrop/BBB/A guide to the Kernel Development Process — The Linux Kernel documentation.md,f
+raindrop/BBB/A tour of the ARM architecture and its Linux support.md,f
+raindrop/BBB/Abdallah Ali Abdallah.md,f
+raindrop/BBB/About the Beaglebone Black PinMux Modes.md,f
+raindrop/BBB/Adafruit Industries - YouTube.md,f
+"raindrop/BBB/Adafruit Industries, Unique &amp; fun DIY electronics and kits.md",f
+raindrop/BBB/Adafruit NeoDriver - I2C to NeoPixel Driver Board - Stemma QT.md,f
+raindrop/BBB/Advanced Audio Effects with a BeagleBone Black and Bela Part 1 Getting Up and Running.md,f
+raindrop/BBB/Amazon.com Embedded Systems Books.md,f
+raindrop/BBB/Andys Workshop.md,f
+raindrop/BBB/Anthony Irwin - YouTube.md,f
+raindrop/BBB/ArmSoM Open Source Hardware Developer Center  ArmSoM docs.md,f
+raindrop/BBB/BB PRU.md,f
+raindrop/BBB/BSP Layers and Reference Images for Yocto Project  Toradex Developer Center.md,f
+raindrop/BBB/BeagleBoard Documentation — BeagleBoard Documentation.md,f
+"raindrop/BBB/BeagleBoard, PRUs, Google Summer of Code, and a Logic Analyzer.md",f
+raindrop/BBB/BeagleBone Black - Communication and Modularity.md,f
+raindrop/BBB/BeagleBone® Black.md,f
+raindrop/BBB/BeaglePlay and ClickID magic.md,f
+raindrop/BBB/BeagleboardBeagleBone Capes - eLinux.org.md,f
+raindrop/BBB/BeagleboardU-boot partitioning layout 2.0 - eLinux.org.md,f
+raindrop/BBB/Beej&39;s Guide to Network Programming.md,f
+raindrop/BBB/BeyondLogic.md,f
+raindrop/BBB/Beyondlogic – Electronics Hardware – Embedded Linux – Internet of Things.md,f
+raindrop/BBB/BinaryAdventure - YouTube.md,f
+"raindrop/BBB/Bitwise, Day 66 Self-Hosting Compiler Rewrite, Part 3.md",f
+raindrop/BBB/Blog  embear GmbH.md,f
+raindrop/BBB/Blog - Jay Carlson.md,f
+raindrop/BBB/Blog - Lennart Heim.md,f
+raindrop/BBB/Blog - Two Six Technologies.md,f
+raindrop/BBB/Blog – embeddedbits.md,f
+raindrop/BBB/Blog.md,f
+raindrop/BBB/Booting Embedded Linux On BeagleBone Black — A Look Beyond The Code.md,f
+raindrop/BBB/Bootlin – Embedded Linux and kernel engineering.md,f
+raindrop/BBB/Brian Fraser - YouTube.md,f
+raindrop/BBB/CHIPSEC v1.8.1 UEFI Shell SPI Dump Command TypeError « Musings.md,f
+raindrop/BBB/CLFS Trac.md,f
+raindrop/BBB/CNX Software - Embedded Systems News.md,f
+raindrop/BBB/CategoryECE597 - eLinux.org.md,f
+raindrop/BBB/China PCB Prototype &amp; Fabrication Manufacturer - PCB Prototype the Easy Way.md,f
+raindrop/BBB/Click Boards - MIKROE (1).md,f
+raindrop/BBB/Click Boards - MIKROE.md,f
+raindrop/BBB/Cloudflare Zero Trust Tunnel Guide Exposing Self-Hosted Services Safely - YouTube.md,f
+raindrop/BBB/Configure aws instance and laptop with one tool  Set up sock proxy using ssh tunnel.md,f
+raindrop/BBB/Cross-Breeding the BeagleBone Black with the ATmega328p.md,f
+raindrop/BBB/Cycling and Coding Around the World.md,f
+raindrop/BBB/Daniel Block.md,f
+raindrop/BBB/Dave Cheney  The acme of foolishness.md,f
+raindrop/BBB/Debian Getting Started with the BeagleBone Black - Embedded  Linux Guides - DigiKey TechForum - An Electronic Component and Engineering Solution Forum.md,f
+raindrop/BBB/DigiKey TechForum - An Electronic Component and Engineering Solution Forum.md,f
+raindrop/BBB/ECE 252 Lecture 29 Asynchronous IO with libevent.md,f
+raindrop/BBB/ECE497 Project Alarm with Remote Speaker.md,f
+raindrop/BBB/Electronics Club.md,f
+raindrop/BBB/Embedded Linux  Introduction To BareBox  Beginners.md,f
+raindrop/BBB/Embedded Linux &amp; Yocto Software and Hardware Development.md,f
+raindrop/BBB/Embedded Linux Completely from Scratch.md,f
+raindrop/BBB/Embedded Linux Conference home.md,f
+raindrop/BBB/Embedded Linux Training (I.MX8M Mini) first steps with Yocto 2. Customization using device tree.md,f
+"raindrop/BBB/Embedded Linux and beyond – Linux, Yocto, Firmware Updates, FOTA.md",f
+raindrop/BBB/Embedded Recipes 2025.md,f
+raindrop/BBB/EmbeededNotes - 1 - Pointer - 1 - Void Pointers (Arabic).md,f
+raindrop/BBB/EmerytHacks.md,f
+raindrop/BBB/Eric Draken - Hard-Problem Solver.md,f
+raindrop/BBB/FOSDEM 2024 - Linux Matchmaking Helping devices and drivers find each other.md,f
+raindrop/BBB/FOSDEM 2025 - Booting blobs between U-Boot and Linux.md,f
+raindrop/BBB/FOSDEM 2025 - Home.md,f
+raindrop/BBB/FOSDEM 2025 - usb9pfs network booting without the network.md,f
+raindrop/BBB/FixHub  Power Series Portable Soldering Station.md,f
+raindrop/BBB/Flashing a Beaglebone Black the COOL Way.md,f
+raindrop/BBB/Freien Treiber 7 Zoll 1024600 Display Kapazitiven Touchscreen Monitor Raspberry Pi Alle Modelle PC BeagleBone schwarz Stecker und Spielen - Google Search.md,f
+raindrop/BBB/Gameboy Emulator Development - Part 02.md,f
+raindrop/BBB/GitHub - eunomia-bpfbpf-developer-tutorial eBPF Developer Tutorial Learning eBPF Step by Step with Examples.md,f
+raindrop/BBB/Grand Idea Studio Home.md,f
+raindrop/BBB/Guide to Financial Independence for Young Ambitious People.md,f
+raindrop/BBB/HOWTO do Linux kernel development — The Linux Kernel documentation.md,f
+raindrop/BBB/Hackaday.io.md,f
+raindrop/BBB/Hackaday.md,f
+raindrop/BBB/Hackster.io - The community dedicated to learning hardware.md,f
+raindrop/BBB/Hands-On Network Programming with C  Cloud &amp; Networking  Paperback.md,f
+raindrop/BBB/Happylab Dein 900m² Makerspace mitten in Wien.md,f
+"raindrop/BBB/Hardware Debugging for Reverse Engineers Part 1 SWD, OpenOCD and Xbox One Controllers.md",f
+raindrop/BBB/Henrik&39;s Blog.md,f
+raindrop/BBB/How I hacked a hardware crypto wallet and recovered $2 million.md,f
+raindrop/BBB/How a toolchain is constructed.md,f
+raindrop/BBB/How do I prevent Conda from activating the base environment by default.md,f
+raindrop/BBB/How to Build Linux kernel for BeagleBone Black - HackMD.md,f
+raindrop/BBB/How to Create a Remote Benchtop Setup for Electronics Engineers.md,f
+raindrop/BBB/How to Design a Custom ESP32 PCB in 19 Minutes (Full Tutorial).md,f
+raindrop/BBB/How to Make a BeagleBone and an Arduino Communicate.md,f
+raindrop/BBB/How-to Articles  Barr Group.md,f
+raindrop/BBB/HydraNFC Shield v2 and Sniffer Decoder Expand Capabilities for NFC Development &amp; Analysis - LinuxGizmos.com.md,f
+raindrop/BBB/I Took a Pay Cut for a More Meaningful Job  Hacker News.md,f
+raindrop/BBB/IBR Leiterplatten GmbH &amp; Co. KG  Ringler  Leiterplattenexperte.md,f
+raindrop/BBB/Init.md,f
+raindrop/BBB/Interrupt  A community and blog for embedded software makers.md,f
+raindrop/BBB/Interrupt.md,f
+raindrop/BBB/Introduction to Embedded Linux Part 7 - Enable WiFi Networking with Yocto  Digi-Key Electronics.md,f
+raindrop/BBB/Introduction to linux kernel driver programming michael opdenacker bootlin.md,f
+"raindrop/BBB/IoT modems and IoT shields [LTE CATM1, NBIoT, 4G, 3G, GSM], GNSS and SENSORS - Arduino, Teensy, Beaglebone and Raspberry PI compatible - home of THE ALPHABET PROJECT.md",f
+raindrop/BBB/James Munns.md,f
+raindrop/BBB/Jamesfitzsimons.com.md,f
+raindrop/BBB/Jürgen Stuber.md,f
+raindrop/BBB/K32A-B Beaglebone Controller Cap by Kulp Lights.md,f
+raindrop/BBB/KVM 1 Important intro (arabic voice).md,f
+raindrop/BBB/Ken Shirriff&39;s blog.md,f
+raindrop/BBB/Khaled Magdy.md,f
+raindrop/BBB/Kickstart Embedded.md,f
+raindrop/BBB/Kiwi Electronics.md,f
+raindrop/BBB/LXA USB-T1L ❤️ Beagle Play Exploring Single Wire Ethernet.md,f
+raindrop/BBB/Latest General Discussion topics - BeagleBoard.md,f
+raindrop/BBB/Latest beaglebone-black topics - BeagleBoard.md,f
+raindrop/BBB/Leading IoT Wireless Product &amp; Solution Provider  Feasycom.md,f
+raindrop/BBB/Leon Anavi - IT Tips &amp;&amp; Tricks.md,f
+raindrop/BBB/Linutronix Linux for Industry.md,f
+raindrop/BBB/Linux 4 SAM - Developer Help.md,f
+raindrop/BBB/Linux Automation - LXA Test Automation Controller.md,f
+raindrop/BBB/Linux Automation - Linux Automation GmbH.md,f
+raindrop/BBB/Linux Device Driver Development Cookbook Develop custom drivers for your embedded Linux applications Rodolfo Giometti 9781838558802 Amazon.com Books.md,f
+"raindrop/BBB/Linux Device Driver Development Everything you need to start with device driver development for Linux kernel and embedded Linux, 2nd Edition John Madieu 9781803240060 Amazon.com Books.md",f
+"raindrop/BBB/Linux Device Drivers Training 03, Modules from Multiple C Files, MODULE_LICENSE(), __init.md",f
+raindrop/BBB/Linux Kernel - KGDB tutorial (24) - SSH connection.md,f
+raindrop/BBB/Linux Kernel Development Exploring USB device drivers.md,f
+raindrop/BBB/Linux Kernel Makefiles — The Linux Kernel documentation.md,f
+raindrop/BBB/Linux Kernel Monkey Log.md,f
+raindrop/BBB/Linux Kernel Programming.md,f
+raindrop/BBB/Linux Kernel Teaching — The Linux Kernel documentation.md,f
+raindrop/BBB/Linux Networking How The Kernel Handles A TCP Connection.md,f
+raindrop/BBB/Linux System Programming - Linux System Programming Talking Directly to the Kernel and C Library.pdf.md,f
+raindrop/BBB/Linux device driver lecture 12  Building kernel module for target.md,f
+raindrop/BBB/Longer Vision Technology.md,f
+raindrop/BBB/Looking after the Inner Penguin  2net.co.uk.md,f
+raindrop/BBB/MCU on Eclipse.md,f
+raindrop/BBB/Maker.io - Powered by DigiKey.md,f
+raindrop/BBB/MarkAYoderPRUCookbook This is a cookbook of the Programmable Realtime Unit on the BeagleBoard.md,f
+raindrop/BBB/Matthew McMillan.md,f
+raindrop/BBB/Memfault Docs  Memfault Docs.md,f
+raindrop/BBB/Microcontroller Tutorials.md,f
+raindrop/BBB/Midnight Commander.md,f
+raindrop/BBB/Modbus &amp; Embedded Systems.md,f
+raindrop/BBB/Mounting the root filesystem via NFS (nfsroot) — The Linux Kernel documentation.md,f
+raindrop/BBB/Moving to NFS root - Raspberry Pie.md,f
+raindrop/BBB/NCC Group  Leading Cyber Security &amp; Managed Services.md,f
+raindrop/BBB/New Raspberry Pi A+ and Raspberry Pi B+ Cases Now Live  Built to Spec.md,f
+raindrop/BBB/None.md,f
+raindrop/BBB/Overlay Filesystem — The Linux Kernel documentation.md,f
+raindrop/BBB/PCB Prototype &amp; PCB Fabrication Manufacturer - JLCPCB.md,f
+raindrop/BBB/PINE64 Store - Main Page.md,f
+raindrop/BBB/PINECIL – Smart Mini Portable Soldering Iron (Version 2) - PINE STORE.md,f
+raindrop/BBB/PRU Cookbook.md,f
+raindrop/BBB/Pengutronix - Blog.md,f
+raindrop/BBB/Pinecil Power Supplies.md,f
+raindrop/BBB/Playing with a BeagleBoard.md,f
+raindrop/BBB/Port-addressable linux device driver with yocto!.md,f
+raindrop/BBB/Preface  Introduction.md,f
+raindrop/BBB/Programming BeagleBone Black PRUs.md,f
+"raindrop/BBB/PyroElectro – News, Projects &amp; Tutorials.md",f
+raindrop/BBB/Real-time programming with BeagleBone PRUs - YouTube.md,f
+raindrop/BBB/Results for &quot;beaglebone&quot; in all - Instructables.md,f
+raindrop/BBB/RobertCNelsonboot-scripts Just a bunch of useful scripts placed under optscripts.md,f
+raindrop/BBB/Ron Munitz - YouTube.md,f
+raindrop/BBB/Rootfs kernel developer.md,f
+raindrop/BBB/Search Results.md,f
+raindrop/BBB/Seeing through hardware counters a journey to threefold performance increase.md,f
+raindrop/BBB/Setup BeagleBone Black with Device tree overlays.md,f
+raindrop/BBB/So you want to build an embedded Linux system - Jay Carlson.md,f
+raindrop/BBB/SoftHard Reset &amp; Watchdog Timer (WDT)  Micropython Machine Module - Learn aws &amp; iot.md,f
+raindrop/BBB/Starting Linux kernel exploration with Eukabuka!.md,f
+"raindrop/BBB/Systemd, read-only rootfs and overlay file system over etc - Bootlin&39;s blog.md",f
+raindrop/BBB/TCPIP for Programmers.md,f
+raindrop/BBB/TFTP &amp; NFS for Embedded Linux Development.md,f
+raindrop/BBB/Tanel Poder - YouTube.md,f
+raindrop/BBB/Tech Explorations.md,f
+raindrop/BBB/The BeagleBone&39;s IO pins inside the software stack that makes them work.md,f
+raindrop/BBB/The Good Penguin - Embedded Software Experts.md,f
+raindrop/BBB/The Holy Grail of Electronics  Practical Electronics for Inventors.md,f
+"raindrop/BBB/The Soul of A New Machine Kidder, Tracy 9780316491976 Amazon.com Books.md",f
+raindrop/BBB/The lunatic’s Blog.md,f
+raindrop/BBB/There’s A Hole In Your SoC Glitching The MediaTek BootROM.md,f
+"raindrop/BBB/Tracing and Linux-Kernel RCU, Paul E. McKenney (IBM).md",f
+raindrop/BBB/Tutorials - SparkFun Learn.md,f
+raindrop/BBB/Tutorials 📖  iximiuz Labs.md,f
+raindrop/BBB/Two Six Technologies  Mission Focused. Impact Driven.md,f
+raindrop/BBB/Understanding Boot — BeagleBoard Documentation.md,f
+raindrop/BBB/Understanding the Device Tree in Embedded Linux A Guide for Beaglebone Black  Microcontroller Tutorials.md,f
+raindrop/BBB/Understanding the Structure of a Linux Kernel Device Driver (1).md,f
+"raindrop/BBB/Understanding the Structure of a Linux Kernel Device Driver - Sergio Prado, Toradex.md",f
+raindrop/BBB/Understanding the Structure of a Linux Kernel Device Driver.md,f
+raindrop/BBB/Unlock the Full Potential of Your Arduino.md,f
+raindrop/BBB/Update bricks smart locks preferred by Airbnb  TechCrunch.md,f
+raindrop/BBB/Updating kernel and bootloader on BeagleBone Black Wireless.md,f
+raindrop/BBB/Uros Popovic.md,f
+raindrop/BBB/Walid Issa.md,f
+raindrop/BBB/Watchdog timer - Wikipedia.md,f
+raindrop/BBB/Watchdog timer on micro controllers - PIC10F.md,f
+raindrop/BBB/Welcome to the Mike’s homepage!.md,f
+raindrop/BBB/What I&39;ve Learned from Hacker News.md,f
+raindrop/BBB/Why You Should Reconsider Playing League of Legends The Risks of Kernel-Level Anti-Cheat Software.md.md,f
+raindrop/BBB/Wired &amp;&amp; Coded;.md,f
+raindrop/BBB/YOCTO variable glossary 30.md,f
+raindrop/BBB/Yocto Linux 3 - Hello World Kernel Module.md,f
+"raindrop/BBB/Yoctopuce, USB Sensors and Actuators.md",f
+raindrop/BBB/Your list  embedded 🥰.md,f
+raindrop/BBB/Yours for the making - Instructables.md,f
+raindrop/BBB/[Arabic] Embedded Linux &amp; Android  A Practical Guide.md,f
+raindrop/BBB/[PATCH v2 0014] am625 support secure loading of full barebox.md,f
+raindrop/BBB/[protofusion].md,f
+raindrop/BBB/a guide to the kernel development process - Google Search.md,f
+raindrop/BBB/after hours coding.md,f
+raindrop/BBB/armhf.com  Ubuntu and Wheezy Images for ARMhf Devices.md,f
+raindrop/BBB/beagleboardimage-builder Image builder.md,f
+raindrop/BBB/beagleboardmeta-beagleboard Support for beagleboard.org devices.md,f
+raindrop/BBB/books الإلكترونيات العملية للمبتكرين.md,f
+raindrop/BBB/boozlachu – Medium.md,f
+raindrop/BBB/casualhacking.md,f
+raindrop/BBB/cdsteinkuehlerbr2rauc Buildroot + RAUC.md,f
+raindrop/BBB/chrysn&39;s tag(b)log.md,f
+raindrop/BBB/dxu’s website.md,f
+"raindrop/BBB/embedded-bostonawesome-embedded-systems A curated list of delightful Embedded Systems libraries, RTOSes, modules, references and more!.md",f
+raindrop/BBB/eudev-projecteudev Repository for eudev development.md,f
+raindrop/BBB/fkromerawesome-embedded-linux A curated list of awesome Embedded Linux resources.md,f
+raindrop/BBB/fpga arabic - Google Search.md,f
+raindrop/BBB/fwupdfwupd A system daemon to allow session software to update firmware.md,f
+raindrop/BBB/gmolveau - Overview.md,f
+raindrop/BBB/googlebloaty Bloaty a size profiler for binaries.md,f
+raindrop/BBB/gsthnz&39;s blog.md,f
+raindrop/BBB/how to do linux kernel development - Google Search.md,f
+raindrop/BBB/i.MXDev Blog.md,f
+raindrop/BBB/iFixit The Free Repair Manual.md,f
+raindrop/BBB/jgarffrpi_ws281x Userspace Raspberry Pi PWM library for WS281X LEDs.md,f
+raindrop/BBB/kernelconfig.io - search config information for linux kernel modules.md,f
+raindrop/BBB/linusw.md,f
+"raindrop/BBB/m3y54mEmbedded-Engineering-Roadmap Comprehensive roadmap for aspiring Embedded Systems Engineers, featuring a curated list of learning resources (1).md",f
+"raindrop/BBB/m3y54mEmbedded-Engineering-Roadmap Comprehensive roadmap for aspiring Embedded Systems Engineers, featuring a curated list of learning resources.md",f
+raindrop/BBB/mastering embedded linux programming - Google Search.md,f
+raindrop/BBB/muArt USB-UART Converter.md,f
+raindrop/BBB/mvpuhubctl uhubctl - USB hub per-port power control.md,f
+raindrop/BBB/nhivpAwesome-Embedded A curated list of awesome embedded programming.md,f
+raindrop/BBB/ojroquesfzf-dirhistory Use FZF to quickly jump to recently visited directories.md,f
+raindrop/BBB/openbmcopenbmc OpenBMC Distribution.md,f
+raindrop/BBB/osresearchLEDscape Beagle Bone Black cape and firmware for driving a large number of WS281x LED strips.md,f
+raindrop/BBB/people.kernel.org Reader.md,f
+raindrop/BBB/phyCORE-i.MX7 — phyCORE-i.MX 7.md,f
+raindrop/BBB/pkg-config.md,f
+raindrop/BBB/radcoloraarch64-linux-gnu Bleeding edge GNU GCC toolchain (CC only) built from sources using latest binutils and glibc.md,f
+raindrop/BBB/sbabicmeta-swupdate Yocto receipes to generate a swupdate rootfilesystem as initrd.md,f
+raindrop/BBB/sbabicmeta-swupdate-boards Examples how to use SWUpdate.md,f
+raindrop/BBB/sigrok.md,f
+raindrop/BBB/smalinux - Repositories.md,f
+raindrop/BBB/smalinuxBeaglebone.md,f
+raindrop/BBB/snagbootdocssnagfactory.md at main · bootlinsnagboot.md,f
+raindrop/BBB/sourcehut hub.md,f
+"raindrop/BBB/sysplaybbb Experiments, Learning, Sharing done at SysPlay on BeagleBone Black.md",f
+"raindrop/BBB/trimstraythe-book-of-secret-knowledge A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cliweb tools and more.md",f
+raindrop/BBB/μArt.md,f
+raindrop/BBB/استعباد الشعوب - Google Search.md,f
+raindrop/BBB/تعديل المبرمجة CH341 Design Problem and 3.3V Logic Level Modification [Arabic Language].md,f
+raindrop/BBB/دورة الالكترونيات العملية - YouTube.md,f
+raindrop/BBB/كتاب Simply AVR مقدمة مبسطة عن النظم المدمجة.md,f
+raindrop/BBB/“Leveraging the Yocto Project to debug an embedded Linux system” by Sergio Prado.md,f

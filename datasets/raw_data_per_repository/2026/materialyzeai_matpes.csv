@@ -1,0 +1,61 @@
+.github,d
+.github/dependabot.yml,f
+.github/workflows,d
+.github/workflows/lint.yml,f
+.gitignore,f
+.pre-commit-config.yaml,f
+.python-version,f
+LICENSE,f
+Procfile,f
+README.md,f
+app.py,f
+assets,d
+assets/Generating MatPES Compatible Training Data for Fine-tuning of Models.md,f
+assets/MatPES_workflow.png,f
+assets/Training a MatPES model.md,f
+assets/Using Pre-Trained Models with MatCalc.md,f
+assets/favicon.ico,f
+assets/logo.svg,f
+assets/matpes.ai.png,f
+assets/matpes.ai.svg,f
+assets/matpes.css,f
+dev,d
+dev/Generate Stats Files.ipynb,f
+docs,d
+docs/apidoc,d
+docs/apidoc/conf.py,f
+docs/apidoc/index.rst,f
+docs/apidoc/matpes.rst,f
+docs/apidoc/modules.rst,f
+docs/changes.md,f
+docs/index.md,f
+docs/matpes.html,f
+docs/modules.html,f
+notebooks,d
+notebooks/Generating MatPES Compatible Training Data for Fine-tuning of Models.ipynb,f
+notebooks/Training a MatPES model.ipynb,f
+notebooks/Using Pre-Trained Models with Matcalc.ipynb,f
+pages,d
+pages/about.py,f
+pages/benchmarks.py,f
+pages/dataset.py,f
+pages/explorer.py,f
+pages/home.py,f
+pages/matcalc-benchmark-pbe.csv,f
+pages/matcalc-benchmark-r2scan.csv,f
+pages/pbe_stats.json,f
+pages/r2scan_stats.json,f
+pages/references.py,f
+pages/tasks.csv,f
+pages/tutorials.py,f
+pages/utils.py,f
+pyproject.toml,f
+src,d
+src/matpes,d
+src/matpes/__init__.py,f
+src/matpes/cli.py,f
+src/matpes/data.py,f
+src/matpes/db.py,f
+src/matpes/py.typed,f
+tasks.py,f
+uv.lock,f

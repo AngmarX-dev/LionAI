@@ -1,0 +1,786 @@
+.gitattributes,f
+.github,d
+.github/FUNDING.yml,f
+.github/workflows,d
+.github/workflows/Generate script update data.yml,f
+.github/workflows/Trigger Update Metadata.yml,f
+.gitignore,f
+.gitmodules,f
+AutoRetainerAPI,commit
+CLA.md,f
+CONTRIBUTING.md,f
+ECommons,commit
+ECommons.IPC,commit
+FFXIVClientStructs,commit
+LICENSE,f
+NightmareUI,commit
+Presets,d
+Presets/A Realm Reborn,d
+Presets/A Realm Reborn/Hunt.md,f
+Presets/CONTRIBUTING.md,f
+Presets/Dawntrail,d
+Presets/Dawntrail/Alliance Raids,d
+Presets/Dawntrail/Alliance Raids/Jeuno - The First Walk.md,f
+Presets/Dawntrail/Alliance Raids/San d'Oria - The Second Walk.md,f
+Presets/Dawntrail/Deep Dungeons,d
+Presets/Dawntrail/Deep Dungeons/Pilgrim's Traverse.md,f
+Presets/Dawntrail/Deep Dungeons/The Final Verse Quantum.md,f
+Presets/Dawntrail/Dungeons,d
+Presets/Dawntrail/Dungeons/100 - Alexandria.md,f
+Presets/Dawntrail/Dungeons/100 - Meso Terminal.md,f
+Presets/Dawntrail/Dungeons/100 - Tender Valley.md,f
+Presets/Dawntrail/Dungeons/100 - The Strayborough Deadwalk.md,f
+Presets/Dawntrail/Dungeons/100 - Underkeep.md,f
+Presets/Dawntrail/Dungeons/100 - Yuweyawata Field Station.md,f
+Presets/Dawntrail/Dungeons/91 - Ihuykatumu.md,f
+Presets/Dawntrail/Dungeons/93 - Worqor Zormor.md,f
+Presets/Dawntrail/Dungeons/95 - The Skydeep Cenote.md,f
+Presets/Dawntrail/Dungeons/97 - Vanguard.md,f
+Presets/Dawntrail/Dungeons/99 - Origenics.md,f
+Presets/Dawntrail/Extreme Trials,d
+Presets/Dawntrail/Extreme Trials/EHMH - The Windward Wilds.md,f
+Presets/Dawntrail/Extreme Trials/EX1 - Worqor Lar Dor.md,f
+Presets/Dawntrail/Extreme Trials/EX2 - Everkeep.md,f
+Presets/Dawntrail/Extreme Trials/EX3 - Sphene's Burden.md,f
+Presets/Dawntrail/Extreme Trials/EX4 - Recollection.md,f
+Presets/Dawntrail/Extreme Trials/EX5 - Necron's Embrace.md,f
+Presets/Dawntrail/Extreme Trials/EX6 - Hell on Rails.md,f
+Presets/Dawntrail/Extreme Trials/EX7 - The Unmaking.md,f
+Presets/Dawntrail/Normal Trials,d
+Presets/Dawntrail/Normal Trials/The Windward Wilds.md,f
+Presets/Dawntrail/Quests,d
+Presets/Dawntrail/Quests/Leafing through the Past.md,f
+Presets/Dawntrail/Raids,d
+Presets/Dawntrail/Raids/Cloud of Darkness (Chaotic).md,f
+Presets/Dawntrail/Raids/Occult Crescent - The Forked Tower - Blood.md,f
+Presets/Dawntrail/Raids/The Arcadion 1 Normal.md,f
+Presets/Dawntrail/Raids/The Arcadion 1 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 10 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 11 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 12 Savage Phase 1.md,f
+Presets/Dawntrail/Raids/The Arcadion 12 Savage Phase 2.md,f
+Presets/Dawntrail/Raids/The Arcadion 2 Normal.md,f
+Presets/Dawntrail/Raids/The Arcadion 2 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 3 Normal.md,f
+Presets/Dawntrail/Raids/The Arcadion 3 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 4 Normal.md,f
+Presets/Dawntrail/Raids/The Arcadion 4 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 5 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 6 Normal.md,f
+Presets/Dawntrail/Raids/The Arcadion 6 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 7 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 8 Normal.md,f
+Presets/Dawntrail/Raids/The Arcadion 8 Savage.md,f
+Presets/Dawntrail/Raids/The Arcadion 9 Savage.md,f
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten,d
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten/0. Common utilities.md,f
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten/Phase 1 - Fatebreaker.md,f
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten/Phase 2 - Usurper of Frost.md,f
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten/Phase 3 - Oracle of Darkness.md,f
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten/Phase 4 - Usurper of Frost and Oracle of Darkness.md,f
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten/Phase 5 - Pandora.md,f
+Presets/Dawntrail/Raids/Ultimate - The Futures Rewritten/README.md,f
+Presets/Dawntrail/The Hunt,d
+Presets/Dawntrail/The Hunt/A-Rank Marks.md,f
+Presets/Dawntrail/The Hunt/Mark Indicators.md,f
+Presets/Dawntrail/Unreal Trials,d
+Presets/Dawntrail/Unreal Trials/Hell's Kier.md,f
+Presets/Dawntrail/Unreal Trials/The Wreath of Snakes.md,f
+Presets/Dawntrail/V&C Dungeons,d
+Presets/Dawntrail/V&C Dungeons/Another Merchant's Tale.md,f
+Presets/Dawntrail/V&C Dungeons/The Merchant's Tale (normal).md,f
+Presets/Endwalker,d
+Presets/Endwalker/Duties,d
+Presets/Endwalker/Duties/Criterion - Aloalo (normal and savage).md,f
+Presets/Endwalker/Duties/Criterion - Another Sil'dihn Subterrane (normal and savage).md,f
+Presets/Endwalker/Duties/Deep Dungeon - Eureka Orthos.md,f
+Presets/Endwalker/Duties/Extreme - Abyssal Fracture.md,f
+Presets/Endwalker/Duties/Extreme - Barbariccia.md,f
+Presets/Endwalker/Duties/Extreme - Endsinger.md,f
+Presets/Endwalker/Duties/Extreme - Hydaelyn.md,f
+Presets/Endwalker/Duties/Extreme - Mount Ordeals.md,f
+Presets/Endwalker/Duties/Extreme - The Voidcast Dais.md,f
+Presets/Endwalker/Duties/Extreme - Zodiark.md,f
+Presets/Endwalker/Duties/Mount Rokkon(Normal&Savage).md,f
+Presets/Endwalker/Duties/Pandaemonium 1 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 10 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 11 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 12-1 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 12-2 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 2 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 3 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 4 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 5 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 6 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 7 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 8-1 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 8-2 Savage.md,f
+Presets/Endwalker/Duties/Pandaemonium 9 Savage.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise (Japanese language).md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise,d
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/0. General Fight triggers.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/Phase 1 - Vault Knights.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/Phase 2 - Thordan.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/Phase 3 - Nidhogg.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/Phase 4 - Eyes.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/Phase 5 - Alternative timeline Thordan.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/Phase 6 - Nidhogg and Hraesvelgr.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/Phase 7 - Dragon-king Thordan.md,f
+Presets/Endwalker/Duties/Ultimate - Dragonsong's Reprise/readme.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol,d
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 1 - Omega.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 2 - Omega M and F.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 3 - Final omega.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 4 - Restarted Omega.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 5 - Dynamis Omega - 1. Delta.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 5 - Dynamis Omega - 2. Sigma.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 5 - Dynamis Omega - 3. Omega.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 5 - Dynamis Omega.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/Phase 6 - Alpha Omega.md,f
+Presets/Endwalker/Duties/Ultimate - The Omega Protocol/readme.md,f
+Presets/Endwalker/Duties/Unreal - Containment Bay P1T6.md,f
+Presets/Endwalker/Duties/Unreal - Containment Bay Z1T9.md,f
+Presets/Endwalker/Duties/Unreal - The Singularity Reactor.md,f
+Presets/Endwalker/Duties/Unreal - Ultima's Bane.md,f
+Presets/Endwalker/Hunt A ranks.md,f
+Presets/Endwalker/Hunt B ranks.md,f
+Presets/Endwalker/Hunt S ranks.md,f
+Presets/Endwalker/Island sanctuary.md,f
+Presets/Endwalker/Quests,d
+Presets/Endwalker/Quests/In from the cold.md,f
+Presets/Endwalker/Quests/Sage Council.md,f
+Presets/Files,d
+Presets/Files/Dawntrail,d
+Presets/Files/Dawntrail/image_224.png,f
+Presets/Files/Dawntrail/image_230.png,f
+Presets/Files/Dawntrail/m8sfang.png,f
+Presets/Files/README.md,f
+Presets/General,d
+Presets/General/DoL presets.md,f
+Presets/General/General-purpose duty presets.md,f
+Presets/General/NPC finding helpers.md,f
+Presets/General/Player and target presets for combat.md,f
+Presets/Heavensward,d
+Presets/Heavensward/Diadem.md,f
+Presets/Heavensward/Hunt.md,f
+Presets/Heavensward/Raids,d
+Presets/Heavensward/Raids/Alexander 8 Savage.md,f
+Presets/INFORMATION.md,f
+Presets/README.md,f
+Presets/Shadowbringers,d
+Presets/Shadowbringers/Dungeons,d
+Presets/Shadowbringers/Dungeons/71 - Holminster Switch.md,f
+Presets/Shadowbringers/Dungeons/73 - Dohn Mheg.md,f
+Presets/Shadowbringers/Dungeons/75 - The Qitana Ravel.md,f
+Presets/Shadowbringers/Dungeons/77 - Malikah's Well.md,f
+Presets/Shadowbringers/Dungeons/79 - Mt Gulg.md,f
+Presets/Shadowbringers/Dungeons/80 - Akadaemia Anyder.md,f
+Presets/Shadowbringers/Dungeons/80 - Amaurot.md,f
+Presets/Shadowbringers/Dungeons/80 - Anamnesia Anyder.md,f
+Presets/Shadowbringers/Dungeons/80 - Matoya's Relict.md,f
+Presets/Shadowbringers/Dungeons/80 - Paglth'an.md,f
+Presets/Shadowbringers/Dungeons/80 - The Grand Cosmos.md,f
+Presets/Shadowbringers/Dungeons/80 - The Heroes' Gauntlet.md,f
+Presets/Shadowbringers/Dungeons/80 - The Twinning.md,f
+Presets/Shadowbringers/Duties,d
+Presets/Shadowbringers/Duties/Ultimate - The Epic of Alexander.md,f
+Presets/Shadowbringers/Hunt.md,f
+Presets/Stormblood,d
+Presets/Stormblood/Duties,d
+Presets/Stormblood/Duties/Ultimate - The Unending Coil of Bahamud.md,f
+Presets/Stormblood/Duties/Ultimate - The Weapon's Refrain.md,f
+Presets/Stormblood/Eureka Bunny Chests Locations.md,f
+Presets/Stormblood/Hunt.md,f
+Presets/WALKTHROUGH.md,f
+PunishLib,commit
+README.md,f
+ScriptUpdateFileGenerator,d
+ScriptUpdateFileGenerator/Program.cs,f
+ScriptUpdateFileGenerator/ScriptUpdateFileGenerator.csproj,f
+Splatoon.sln,f
+Splatoon,d
+Splatoon/BannedSymbols.txt,f
+Splatoon/Data,d
+Splatoon/Data/ActionDescriptor.cs,f
+Splatoon/Data/MapEffectNames,d
+Splatoon/Data/MapEffectNames/MapEffects.RecollectionEx.cs,f
+Splatoon/Data/ProjectionItemDescriptor.cs,f
+Splatoon/Gui,d
+Splatoon/Gui/CGui.cs,f
+Splatoon/Gui/CGuiArchive.cs,f
+Splatoon/Gui/CGuiConfigurations.cs,f
+Splatoon/Gui/CGuiContribute.cs,f
+Splatoon/Gui/CGuiDebug.cs,f
+Splatoon/Gui/CGuiDynamicElements.cs,f
+Splatoon/Gui/CGuiGeneralSettings.cs,f
+Splatoon/Gui/CGuiLogger.cs,f
+Splatoon/Gui/CGuiProfiling.cs,f
+Splatoon/Gui/CGuiRenderers.cs,f
+Splatoon/Gui/ClipZoneSelector.cs,f
+Splatoon/Gui/Explorer.cs,f
+Splatoon/Gui/Layouts,d
+Splatoon/Gui/Layouts/CGuiLayoutFunctions.cs,f
+Splatoon/Gui/Layouts/CGuiLayouts.cs,f
+Splatoon/Gui/Layouts/Elements,d
+Splatoon/Gui/Layouts/Elements/LayoutDrawElement.cs,f
+Splatoon/Gui/Layouts/Header,d
+Splatoon/Gui/Layouts/Header/LayoutDrawHeader.cs,f
+Splatoon/Gui/Layouts/Header/Sections,d
+Splatoon/Gui/Layouts/Header/Sections/DistanceLimit.cs,f
+Splatoon/Gui/Layouts/Header/Sections/Freezing.cs,f
+Splatoon/Gui/Layouts/Header/Sections/JlockSelector.cs,f
+Splatoon/Gui/Layouts/Header/Sections/LayoutConfigurations.cs,f
+Splatoon/Gui/Layouts/Header/Sections/SceneSelector.cs,f
+Splatoon/Gui/Layouts/Header/Sections/Triggers.cs,f
+Splatoon/Gui/Layouts/Header/Sections/ZlockSelector.cs,f
+Splatoon/Gui/Layouts/LayoutDrawSelector.cs,f
+Splatoon/Gui/LogWindow.cs,f
+Splatoon/Gui/PinnedElementEdit.cs,f
+Splatoon/Gui/Popup,d
+Splatoon/Gui/Popup/LinuxWarningPopup.cs,f
+Splatoon/Gui/Popup/PriorityPopupWindow.cs,f
+Splatoon/Gui/RapidImport.cs,f
+Splatoon/Gui/RenderableZoneSelector.cs,f
+Splatoon/Gui/Scripting,d
+Splatoon/Gui/Scripting/ScriptUpdateWindow.cs,f
+Splatoon/Gui/Scripting/TabScripting.cs,f
+Splatoon/Gui/TabContributors.cs,f
+Splatoon/Gui/TabFind.cs,f
+Splatoon/Gui/TabTrustedRepos.cs,f
+Splatoon/Gui/Tabs,d
+Splatoon/Gui/Tabs/TabMapEffect.cs,f
+Splatoon/Gui/Tabs/TabProjection.cs,f
+Splatoon/Gui/Tabs/TabTranslator.cs,f
+Splatoon/Gui/Windows,d
+Splatoon/Gui/Windows/TranslationWorkspaceWindow.cs,f
+Splatoon/LanguageChinese.ini,f
+Splatoon/LanguageGerman.ini,f
+Splatoon/LanguageJapanese.ini,f
+Splatoon/LanguageKorean.ini,f
+Splatoon/Memory,d
+Splatoon/Memory/ActionEffectProcessor.cs,f
+Splatoon/Memory/ActorControlProcessor.cs,f
+Splatoon/Memory/AttachedInfo.cs,f
+Splatoon/Memory/BuffEffectProcessor.cs,f
+Splatoon/Memory/Camera.cs,f
+Splatoon/Memory/DirectorUpdateProcessor.cs,f
+Splatoon/Memory/LogHooks.cs,f
+Splatoon/Memory/MapEffectProcessor.cs,f
+Splatoon/Memory/Marking.cs,f
+Splatoon/Memory/ObjectEffectProcessor.cs,f
+Splatoon/Memory/PackerActorCast.cs,f
+Splatoon/Memory/Scene.cs,f
+Splatoon/Memory/SystemLogProcessor.cs,f
+Splatoon/Memory/TetherProcessor.cs,f
+Splatoon/Modules,d
+Splatoon/Modules/Commands.cs,f
+Splatoon/Modules/ConfigurationMigrator1to2.cs,f
+Splatoon/Modules/EmulatedCombatTimer.cs,f
+Splatoon/Modules/HTTPServer.cs,f
+Splatoon/Modules/Loader.cs,f
+Splatoon/Modules/Logger.cs,f
+Splatoon/Modules/Logging.cs,f
+Splatoon/Modules/PhaseUpdater.cs,f
+Splatoon/Modules/Profiling.cs,f
+Splatoon/Modules/SplatoonIPC.cs,f
+Splatoon/Modules/StreamDetector.cs,f
+Splatoon/Modules/TranslationWorkspace,d
+Splatoon/Modules/TranslationWorkspace/Line.cs,f
+Splatoon/Modules/TranslationWorkspace/LineKind.cs,f
+Splatoon/Modules/TranslationWorkspace/Page.cs,f
+Splatoon/Modules/UnsafeElement.cs,f
+Splatoon/ProjectionGlobalBlacklist.txt,f
+Splatoon/RenderEngines,d
+Splatoon/RenderEngines/CommonRenderUtils.cs,f
+Splatoon/RenderEngines/DirectX11,d
+Splatoon/RenderEngines/DirectX11/DirectX11DisplayObjects.cs,f
+Splatoon/RenderEngines/DirectX11/DirectX11Renderer.cs,f
+Splatoon/RenderEngines/DirectX11/DirectX11Scene.cs,f
+Splatoon/RenderEngines/ImGuiLegacy,d
+Splatoon/RenderEngines/ImGuiLegacy/ImGuiLegacyDisplayObjects.cs,f
+Splatoon/RenderEngines/ImGuiLegacy/ImGuiLegacyRenderer.cs,f
+Splatoon/RenderEngines/ImGuiLegacy/ImGuiLegacyScene.cs,f
+Splatoon/RenderEngines/RenderEngine.cs,f
+Splatoon/RenderEngines/RenderEngineDisabledException.cs,f
+Splatoon/RenderEngines/RenderEngineKind.cs,f
+Splatoon/RenderEngines/RenderManager.cs,f
+Splatoon/Serializables,d
+Splatoon/Serializables/Archive.cs,f
+Splatoon/Serializables/AttentionColorType.cs,f
+Splatoon/Serializables/BlacklistedAction.cs,f
+Splatoon/Serializables/CastAnimationKind.cs,f
+Splatoon/Serializables/Configuration.cs,f
+Splatoon/Serializables/DisplayStyle.cs,f
+Splatoon/Serializables/Element.cs,f
+Splatoon/Serializables/EnumerationType.cs,f
+Splatoon/Serializables/InternationalString.cs,f
+Splatoon/Serializables/Layout.cs,f
+Splatoon/Serializables/LayoutSubconfiguration.cs,f
+Splatoon/Serializables/LineEnd.cs,f
+Splatoon/Serializables/MapEffectData.cs,f
+Splatoon/Serializables/MechanicType.cs,f
+Splatoon/Serializables/PriorityInfoOption.cs,f
+Splatoon/Serializables/TargetAlteration.cs,f
+Splatoon/Serializables/Trigger.cs,f
+Splatoon/Services,d
+Splatoon/Services/!ServiceManager.cs,f
+Splatoon/Services/DataMigrator.cs,f
+Splatoon/Services/InfoBar.cs,f
+Splatoon/Services/MapEffectManager.cs,f
+Splatoon/Services/Projection.cs,f
+Splatoon/Services/ScriptFileWatcher.cs,f
+Splatoon/Services/StatusEffectManager.cs,f
+Splatoon/Services/VbmCamera.cs,f
+Splatoon/Splatoon.cs,f
+Splatoon/Splatoon.csproj,f
+Splatoon/Splatoon.json,f
+Splatoon/SplatoonScripting,d
+Splatoon/SplatoonScripting/BlacklistData.cs,f
+Splatoon/SplatoonScripting/Compiler.cs,f
+Splatoon/SplatoonScripting/Controller.cs,f
+Splatoon/SplatoonScripting/ExportedScriptConfiguration.cs,f
+Splatoon/SplatoonScripting/Extensions.cs,f
+Splatoon/SplatoonScripting/InternalData.cs,f
+Splatoon/SplatoonScripting/Metadata.cs,f
+Splatoon/SplatoonScripting/OverrideData.cs,f
+Splatoon/SplatoonScripting/Priority,d
+Splatoon/SplatoonScripting/Priority/JobbedPlayer.cs,f
+Splatoon/SplatoonScripting/Priority/PriorityData.cs,f
+Splatoon/SplatoonScripting/Priority/PriorityList.cs,f
+Splatoon/SplatoonScripting/Priority/RolePlayerAssignment.cs,f
+Splatoon/SplatoonScripting/Priority/RolePosition.cs,f
+Splatoon/SplatoonScripting/ReferenceCache.cs,f
+Splatoon/SplatoonScripting/ScriptingEngine.cs,f
+Splatoon/SplatoonScripting/ScriptingProcessor.cs,f
+Splatoon/SplatoonScripting/SplatoonScript.cs,f
+Splatoon/Structures,d
+Splatoon/Structures/CachedCastInfo.cs,f
+Splatoon/Structures/CachedObjectEffectInfo.cs,f
+Splatoon/Structures/CachedTetherInfo.cs,f
+Splatoon/Structures/ContentCategory.cs,f
+Splatoon/Structures/DisplayObjectInterfaces.cs,f
+Splatoon/Structures/DynamicElement.cs,f
+Splatoon/Structures/Expansion.cs,f
+Splatoon/Structures/FreezeInfo.cs,f
+Splatoon/Structures/LegacyPreset.cs,f
+Splatoon/Structures/ObjectInfo.cs,f
+Splatoon/Structures/Point2.cs,f
+Splatoon/Structures/Point3.cs,f
+Splatoon/Structures/RecordedStatus.cs,f
+Splatoon/Structures/S2WInfo.cs,f
+Splatoon/Structures/SearchInfo.cs,f
+Splatoon/Structures/VFXInfo.cs,f
+Splatoon/Utility,d
+Splatoon/Utility/Colors.cs,f
+Splatoon/Utility/DictionaryWithEnumKeyConverter.cs,f
+Splatoon/Utility/ElementExtensions.cs,f
+Splatoon/Utility/Global.cs,f
+Splatoon/Utility/ImGuiUtils.cs,f
+Splatoon/Utility/LayoutUtils.cs,f
+Splatoon/Utility/MapEffectNamesAttribute.cs,f
+Splatoon/Utility/Shortcuts.cs,f
+Splatoon/Utility/Utils.cs,f
+Splatoon/WrappedRect.cs,f
+Splatoon/res,d
+Splatoon/res/fxdonut.avfx,f
+Splatoon/res/icon.png,f
+SplatoonScripts,d
+SplatoonScripts/Duties,d
+SplatoonScripts/Duties/Dawntrail,d
+SplatoonScripts/Duties/Dawntrail/Another Merchants Take B1 Sunken Treasure.cs,f
+SplatoonScripts/Duties/Dawntrail/Another Merchants Tale Alluring Order 1.cs,f
+SplatoonScripts/Duties/Dawntrail/Another Merchants Tale B1 Echoed Serenade.cs,f
+SplatoonScripts/Duties/Dawntrail/Darya_Serenade_Script.cs,f
+SplatoonScripts/Duties/Dawntrail/EX2 Projection of Triumph.cs,f
+SplatoonScripts/Duties/Dawntrail/EX4 Escelons Fall.cs,f
+SplatoonScripts/Duties/Dawntrail/EX4 Roseblood 3.cs,f
+SplatoonScripts/Duties/Dawntrail/EX4 Roseblood 4.cs,f
+SplatoonScripts/Duties/Dawntrail/EX5 Relentless Reaping.cs,f
+SplatoonScripts/Duties/Dawntrail/EX6_Arcane_Revelation.cs,f
+SplatoonScripts/Duties/Dawntrail/EX7_Gaze_of_the_Void.cs,f
+SplatoonScripts/Duties/Dawntrail/EXMH_Clamorous_Chase.cs,f
+SplatoonScripts/Duties/Dawntrail/M10S Alleyoop.cs,f
+SplatoonScripts/Duties/Dawntrail/M10S Insane Air.cs,f
+SplatoonScripts/Duties/Dawntrail/M11S Fixed Stampede.cs,f
+SplatoonScripts/Duties/Dawntrail/M11S Flame Breath.cs,f
+SplatoonScripts/Duties/Dawntrail/M11S Majestic Meteor Body Language Edition.cs,f
+SplatoonScripts/Duties/Dawntrail/M11S Majestic Meteor.cs,f
+SplatoonScripts/Duties/Dawntrail/M11S Meteorain.cs,f
+SplatoonScripts/Duties/Dawntrail/M11S Weapons.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S Bloodshed.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S Idyllic Dream.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S P1 Mortal Slayer.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S P1 Snake.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S P2 Clones 1 Navigation.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S P2 Clones 1.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S P2 Clones 2.cs,f
+SplatoonScripts/Duties/Dawntrail/M12S P2 Idyllic Dream Tired.cs,f
+SplatoonScripts/Duties/Dawntrail/M5S Disco Infernal Universal.cs,f
+SplatoonScripts/Duties/Dawntrail/M5S Disco Infernal raidplan.cs,f
+SplatoonScripts/Duties/Dawntrail/M5S Disco Infernal.cs,f
+SplatoonScripts/Duties/Dawntrail/M5S Lets Dance.cs,f
+SplatoonScripts/Duties/Dawntrail/M5S_Lets_Dance_NavigateStandPosition.cs,f
+SplatoonScripts/Duties/Dawntrail/M6S Cloud Navigation.cs,f
+SplatoonScripts/Duties/Dawntrail/M6S Color Riot.cs,f
+SplatoonScripts/Duties/Dawntrail/M6S Lava Towers.cs,f
+SplatoonScripts/Duties/Dawntrail/M6S MagmaTower.cs,f
+SplatoonScripts/Duties/Dawntrail/M6S Target Enforcer.cs,f
+SplatoonScripts/Duties/Dawntrail/M6S Taste of Thunder.cs,f
+SplatoonScripts/Duties/Dawntrail/M7S Blow Seeds.cs,f
+SplatoonScripts/Duties/Dawntrail/M7S Scatter Seeds.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Elemental Purge Cleave.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Lone Wolfs Lament.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Millenial Decay EU.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Millennial Decay.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Pack Predation Telegraphs.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Quad Beckon Moonlight Universal.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Quad Beckon Moonlight.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Rise of the Howling Wind.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Tactical Pack.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Ultraviolent Ray 4th.cs,f
+SplatoonScripts/Duties/Dawntrail/M8S Ultraviolent Ray.cs,f
+SplatoonScripts/Duties/Dawntrail/M9S Hell In a Cell.cs,f
+SplatoonScripts/Duties/Dawntrail/M9S Sanguine Scratch.cs,f
+SplatoonScripts/Duties/Dawntrail/M9S Target Enforcer.cs,f
+SplatoonScripts/Duties/Dawntrail/M9S Vamp Stomp.cs,f
+SplatoonScripts/Duties/Dawntrail/Malefic_Quartering_3.cs,f
+SplatoonScripts/Duties/Dawntrail/Pari_Carpet_Tracker.cs,f
+SplatoonScripts/Duties/Dawntrail/Pari_Rotation_Script.cs,f
+SplatoonScripts/Duties/Dawntrail/Quantum 40,d
+SplatoonScripts/Duties/Dawntrail/Quantum 40/Abyssal Blaze Alternative.cs,f
+SplatoonScripts/Duties/Dawntrail/Quantum 40/Abyssal Blaze.cs,f
+SplatoonScripts/Duties/Dawntrail/Quantum 40/DrawPuddles.cs,f
+SplatoonScripts/Duties/Dawntrail/Quantum 40/Quantum Target Enforcer.cs,f
+SplatoonScripts/Duties/Dawntrail/Quantum 40/Scourging Blaze.cs,f
+SplatoonScripts/Duties/Dawntrail/Quantum 40/Spineslash.cs,f
+SplatoonScripts/Duties/Dawntrail/Quantum 40/TFV Bound By Sin.cs,f
+SplatoonScripts/Duties/Dawntrail/R1S Multiscript.cs,f
+SplatoonScripts/Duties/Dawntrail/R1S Protean Highlight.cs,f
+SplatoonScripts/Duties/Dawntrail/R1S Raining Cats.cs,f
+SplatoonScripts/Duties/Dawntrail/R2S Venom Love Pair Split.cs,f
+SplatoonScripts/Duties/Dawntrail/R4S Chain Lightning.cs,f
+SplatoonScripts/Duties/Dawntrail/R4S Electrope Edge.cs,f
+SplatoonScripts/Duties/Dawntrail/R4S Midnight Sabbath.cs,f
+SplatoonScripts/Duties/Dawntrail/R4S Sunrise Sabbath.cs,f
+SplatoonScripts/Duties/Dawntrail/R4S Unsafe Cannon.cs,f
+SplatoonScripts/Duties/Dawntrail/R4S Witch Hunt.cs,f
+SplatoonScripts/Duties/Dawntrail/Seasonal,d
+SplatoonScripts/Duties/Dawntrail/Seasonal/HatchingTide2026.cs,f
+SplatoonScripts/Duties/Dawntrail/SunkenTreasureAutoFace.cs,f
+SplatoonScripts/Duties/Dawntrail/SwimmingInAirAutoFace.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten,d
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FRU Target Enforcer.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FRU Tether Visualiser.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts,d
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P1 Burn Strike Tower Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P1 Fall of Faith Full Tooler Party.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P1 Turn of the Heavens Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P2 Diamond Dust Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P2 Light Rampant Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P2 Mirror Mirror Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P3 Apocalypse Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P3 Ultimate Relativity Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P4 Akh Morn Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P4 Crystallize Time Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P4 Darklit  Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P5 Fulgent Blade Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/P5 Paradise Regained Full Toolers.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/FullToolerPartyOnlyScrtipts/README.md,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Bound of Faith.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Burn Strike Tower.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Cyclonic Break.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Fall of Faith EN.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Fall of Faith old.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Fall of Faith.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Powder Mark Trail.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P1 Turn of the Heavens.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P2 AutoTargetCrystal.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P2 Delete Intermission Ice.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P2 Diamond Dust.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P2 Light Rampant JP.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P2 Light Rampant.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P2 Mirror Mirror.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P3 Apocalypse.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P3 Ultimate Relativity.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P4 AutoTargetSwitcher.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P4 Crystallize Time.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P4 Darklit.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P5 Fulgent Blade Dodge.cs,f
+SplatoonScripts/Duties/Dawntrail/The Futures Rewritten/P5 Paradise Regained.cs,f
+SplatoonScripts/Duties/Dawntrail/Underkeep_ValiaPira.cs,f
+SplatoonScripts/Duties/Endwalker,d
+SplatoonScripts/Duties/Endwalker/Aloalo Bombs.cs,f
+SplatoonScripts/Duties/Endwalker/Another Aloalo,d
+SplatoonScripts/Duties/Endwalker/Another Aloalo/Boss1 Roar.cs,f
+SplatoonScripts/Duties/Endwalker/Another Aloalo/Boss1 Spring Crystal Tower.cs,f
+SplatoonScripts/Duties/Endwalker/DSR Dooms.cs,f
+SplatoonScripts/Duties/Endwalker/DSR Towers.cs,f
+SplatoonScripts/Duties/Endwalker/DSR Wrath.cs,f
+SplatoonScripts/Duties/Endwalker/DSR_P6_Cauterize_Unsafe.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise,d
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P2 Sanctity Of The Ward First.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P2 Sanctity Of The Ward Second.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P3 Dive from Grace Neo.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P3 Dive from Grace.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P4 Dives.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P5 Caster Limit Break.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P5 Death of the Heavens Neo.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P5 Death of the Heavens.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P5 Wrath of the Heavens.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P6 AutoTargetSwitcher.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P6 Wroth Flames.cs,f
+SplatoonScripts/Duties/Endwalker/Dragonsong's Reprise/P6 Wyrmsbreath First.cs,f
+SplatoonScripts/Duties/Endwalker/P10S Debuffs.cs,f
+SplatoonScripts/Duties/Endwalker/P10S Tethers.cs,f
+SplatoonScripts/Duties/Endwalker/P11S Multiscript.cs,f
+SplatoonScripts/Duties/Endwalker/P12S Caloric Theory.cs,f
+SplatoonScripts/Duties/Endwalker/P12S Classical Concepts.cs,f
+SplatoonScripts/Duties/Endwalker/P12S Limit Cut.cs,f
+SplatoonScripts/Duties/Endwalker/P12S Pangenesis.cs,f
+SplatoonScripts/Duties/Endwalker/P12S Superchain.cs,f
+SplatoonScripts/Duties/Endwalker/P12S Tethers.cs,f
+SplatoonScripts/Duties/Endwalker/P12S Wing Cleaves.cs,f
+SplatoonScripts/Duties/Endwalker/P8S2 Dancer HC Step.cs,f
+SplatoonScripts/Duties/Endwalker/P8S2 Dominion.cs,f
+SplatoonScripts/Duties/Endwalker/P8S2 Limitless Desolation.cs,f
+SplatoonScripts/Duties/Endwalker/P9S Dualspell InOut.cs,f
+SplatoonScripts/Duties/Endwalker/P9S JP LC Strat.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol,d
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/BSOD Adjuster.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Beyond Defense.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Cosmo Meteor Adjuster.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Dancer Auto Step.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Dynamis Delta.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Dynamis Sigma.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Exasquares.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Hello Near Far World.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Hello World MoveGuide.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Hello World.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Limitless Synergy.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/MF Target Enforcer.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Oversampled Wave Cannon.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/P5 Delta Hello Guide.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/P6 MultiScript.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Pantokrator invincible Reminder.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Pantokrator.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Party Synergy.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Program Loop Priority.cs,f
+SplatoonScripts/Duties/Endwalker/The Omega Protocol/Program Loop.cs,f
+SplatoonScripts/Duties/Shadowbringers,d
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander,d
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA P1 Untarget Doll.cs,f
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA P2 1211 Transition.cs,f
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA P2 Nisi.cs,f
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA P2 Temporal Stasis.cs,f
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA P3 Wormhole Formation.cs,f
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA P4 Fate Projection α.cs,f
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA P4 Fate Projection β.cs,f
+SplatoonScripts/Duties/Shadowbringers/The Epic Of Alexander/TEA_P2_Transition.cs,f
+SplatoonScripts/Duties/Stormblood,d
+SplatoonScripts/Duties/Stormblood/UCOB Earthshakers.cs,f
+SplatoonScripts/Duties/Stormblood/UCOB Heavensfall Trio Towers.cs,f
+SplatoonScripts/Duties/Stormblood/UCOB Nael Quotes.cs,f
+SplatoonScripts/Duties/Stormblood/UCOB Tethers.cs,f
+SplatoonScripts/Duties/Stormblood/UCOB dragon baits.cs,f
+SplatoonScripts/Duties/Stormblood/UWU Feather Rain.cs,f
+SplatoonScripts/Duties/Universal,d
+SplatoonScripts/Duties/Universal/Maps Auto Target Numbers.cs,f
+SplatoonScripts/Generic,d
+SplatoonScripts/Generic/ARealmRecordedWhitelistMod.cs,f
+SplatoonScripts/Generic/ActReminder.cs,f
+SplatoonScripts/Generic/AetherSight.cs,f
+SplatoonScripts/Generic/ArtisanCraftCommand.cs,f
+SplatoonScripts/Generic/AutoDutyEnableTankStance.cs,f
+SplatoonScripts/Generic/AutoExec.cs,f
+SplatoonScripts/Generic/AutoFateSync.cs,f
+SplatoonScripts/Generic/AutoHeal.cs,f
+SplatoonScripts/Generic/AutoRetainerCreation.cs,f
+SplatoonScripts/Generic/AutoTargetSwitcher.cs,f
+SplatoonScripts/Generic/AutoTeleport.cs,f
+SplatoonScripts/Generic/AutoUseItem.cs,f
+SplatoonScripts/Generic/CastExplorer.cs,f
+SplatoonScripts/Generic/Chat2Toast.cs,f
+SplatoonScripts/Generic/CheckEmote.cs,f
+SplatoonScripts/Generic/CloseFfxivMutantHandles.cs,f
+SplatoonScripts/Generic/CloseReplayWindows.cs,f
+SplatoonScripts/Generic/CommandOnLogin.cs,f
+SplatoonScripts/Generic/CustomResolutionSwitcher.cs,f
+SplatoonScripts/Generic/DalamudFixer.cs,f
+SplatoonScripts/Generic/DenyAllTrades.cs,f
+SplatoonScripts/Generic/DisableHandleActionOutHook.cs,f
+SplatoonScripts/Generic/EnemyAggro.cs,f
+SplatoonScripts/Generic/EnforceSettings.cs,f
+SplatoonScripts/Generic/ExportBlacklist.cs,f
+SplatoonScripts/Generic/FateVisualiser.cs,f
+SplatoonScripts/Generic/ForceSetDirection.cs,f
+SplatoonScripts/Generic/GenericTargetEnforcer.cs,f
+SplatoonScripts/Generic/HighlightDeadgePlayers.cs,f
+SplatoonScripts/Generic/InventoryLowNotifier.cs,f
+SplatoonScripts/Generic/KillConnection.cs,f
+SplatoonScripts/Generic/LimitFramerate.cs,f
+SplatoonScripts/Generic/LittleLadiesDay2026AutoFarm.cs,f
+SplatoonScripts/Generic/Makeplace2List.cs,f
+SplatoonScripts/Generic/NoSproutIcon.cs,f
+SplatoonScripts/Generic/ObjectExplorer.cs,f
+SplatoonScripts/Generic/OpenPFCreation.cs,f
+SplatoonScripts/Generic/PlayerHighlighter.cs,f
+SplatoonScripts/Generic/PluginInstallerWindowCollapsible.cs,f
+SplatoonScripts/Generic/QuestHighlighter.cs,f
+SplatoonScripts/Generic/QuestionableQuestQueue.cs,f
+SplatoonScripts/Generic/RSVInject.cs,f
+SplatoonScripts/Generic/ReplayNetworkMonitor.cs,f
+SplatoonScripts/Generic/ScriptEventLogger.cs,f
+SplatoonScripts/Generic/ShowEmote.cs,f
+SplatoonScripts/Generic/ShowInfo.cs,f
+SplatoonScripts/Generic/SimpleMitigations.cs,f
+SplatoonScripts/Generic/StatusbarFpsSwitcher.cs,f
+SplatoonScripts/Generic/TargetCircle.cs,f
+SplatoonScripts/Generic/TargetingMe.cs,f
+SplatoonScripts/Generic/Toast2Log.cs,f
+SplatoonScripts/Generic/ToastCommand.cs,f
+SplatoonScripts/Generic/ToggleAutoFaceTarget.cs,f
+SplatoonScripts/Generic/TurnAroundCmd.cs,f
+SplatoonScripts/Generic/UseItemCommand.cs,f
+SplatoonScripts/Generic/ValentineCounter.cs,f
+SplatoonScripts/Generic/VisibilityTerritoryWhitelistAlter.cs,f
+SplatoonScripts/Generic/VnavmeshAlignCameraUnsetter.cs,f
+SplatoonScripts/Generic/WorldWaiter.cs,f
+SplatoonScripts/Generic/ZoneNameToast.cs,f
+SplatoonScripts/SplatoonScriptsOfficial.csproj,f
+SplatoonScripts/Tests,d
+SplatoonScripts/Tests/AbilityIdTest.cs,f
+SplatoonScripts/Tests/ActionEffectTest.cs,f
+SplatoonScripts/Tests/ActionTest.cs,f
+SplatoonScripts/Tests/ActorControlTest.cs,f
+SplatoonScripts/Tests/ArkveldMitigations.cs,f
+SplatoonScripts/Tests/CastStartingTest.cs,f
+SplatoonScripts/Tests/CustomOpenerTest.cs,f
+SplatoonScripts/Tests/DMParser.cs,f
+SplatoonScripts/Tests/DirectorUpdateTest.cs,f
+SplatoonScripts/Tests/DisplayMapEffect.cs,f
+SplatoonScripts/Tests/DownloadPluginTest.cs,f
+SplatoonScripts/Tests/EffectResultTest.cs,f
+SplatoonScripts/Tests/FaceLockTest.cs,f
+SplatoonScripts/Tests/GenericTest.cs,f
+SplatoonScripts/Tests/GenericTest2.cs,f
+SplatoonScripts/Tests/GenericTest3.cs,f
+SplatoonScripts/Tests/GenericTest4.cs,f
+SplatoonScripts/Tests/GenericTest5.cs,f
+SplatoonScripts/Tests/GenericTest6.cs,f
+SplatoonScripts/Tests/GenericTest7.cs,f
+SplatoonScripts/Tests/IPCExample.cs,f
+SplatoonScripts/Tests/Mk2Waymark.cs,f
+SplatoonScripts/Tests/MoveTest.cs,f
+SplatoonScripts/Tests/NumberArrayDataDebug.cs,f
+SplatoonScripts/Tests/ObjectEffectTest.cs,f
+SplatoonScripts/Tests/OmegaMFResearch.cs,f
+SplatoonScripts/Tests/OnResetTest.cs,f
+SplatoonScripts/Tests/PotionTest.cs,f
+SplatoonScripts/Tests/PriorityTest.cs,f
+SplatoonScripts/Tests/RedmoonTest1.cs,f
+SplatoonScripts/Tests/RedmoonTest2.cs,f
+SplatoonScripts/Tests/RedmoonTest3.cs,f
+SplatoonScripts/Tests/RedmoonTest4.cs,f
+SplatoonScripts/Tests/SendSpawnedObjects.cs,f
+SplatoonScripts/Tests/ShowPID.cs,f
+SplatoonScripts/Tests/StatusListMonitoring.cs,f
+SplatoonScripts/Tests/TestActionRequest.cs,f
+SplatoonScripts/Tests/TestE1N.cs,f
+SplatoonScripts/Tests/TetherProcessor2Test.cs,f
+SplatoonScripts/Tests/TrapTest.cs,f
+SplatoonScripts/Tests/VentureOverrideTest.cs,f
+SplatoonScripts/Tests/VolumeControl.cs,f
+SplatoonScripts/blacklist.csv,f
+SplatoonScripts/rsv.ini,f
+SplatoonScripts/update.csv,f
+WrathCombo.API,commit
+docs,d
+docs/help,d
+docs/help/WebAPI.md,f
+docs/help/object_types.md,f
+docs/images,d
+docs/images/instructions,d
+docs/images/instructions/dawntrail,d
+docs/images/instructions/dawntrail/raids,d
+docs/images/instructions/dawntrail/raids/R1S_1.png,f
+docs/images/instructions/dawntrail/raids/R4S_1.png,f
+docs/images/instructions/dawntrail/raids/R4S_2.png,f
+docs/images/instructions/dawntrail/raids/R4S_3.png,f
+docs/images/instructions/dawntrail/raids/R4S_4.png,f
+docs/images/instructions/dawntrail/raids/R4S_5.png,f
+docs/images/mechanic_marker.jpg,f
+docs/images/overview,d
+docs/images/overview/1.png,f
+docs/images/p4s shifts.jpg,f
+docs/images/preset_import,d
+docs/images/preset_import/copy_button.png,f
+docs/images/preset_import/ingame_import.png,f
+docs/images/splatoon_icon.png,f
+docs/images/walkthrough,d
+docs/images/walkthrough/1stack.png,f
+docs/images/walkthrough/2stack.png,f
+docs/images/walkthrough/2vuln.png,f
+docs/images/walkthrough/accountrotate.png,f
+docs/images/walkthrough/ccediting.png,f
+docs/images/walkthrough/ccfixed.jpg,f
+docs/images/walkthrough/ccmovement.gif,f
+docs/images/walkthrough/ccolours.png,f
+docs/images/walkthrough/ccone.png,f
+docs/images/walkthrough/ccrelativeediting.png,f
+docs/images/walkthrough/cfill.png,f
+docs/images/walkthrough/circlelog.png,f
+docs/images/walkthrough/circlestray.png,f
+docs/images/walkthrough/coneoption.png,f
+docs/images/walkthrough/creategroup.png,f
+docs/images/walkthrough/createlayout.png,f
+docs/images/walkthrough/cthick.png,f
+docs/images/walkthrough/dangercircle.png,f
+docs/images/walkthrough/distancetrigger.gif,f
+docs/images/walkthrough/donutexample.gif,f
+docs/images/walkthrough/elementcreate.png,f
+docs/images/walkthrough/enabletrigger.png,f
+docs/images/walkthrough/esize.png,f
+docs/images/walkthrough/explorerex.png,f
+docs/images/walkthrough/finalvfxex.png,f
+docs/images/walkthrough/firepeaks.png,f
+docs/images/walkthrough/firepeaksdraw.png,f
+docs/images/walkthrough/freezetrigger.gif,f
+docs/images/walkthrough/grouped.png,f
+docs/images/walkthrough/groupname.png,f
+docs/images/walkthrough/gurfurlurfind.png,f
+docs/images/walkthrough/gurfurlurlog.png,f
+docs/images/walkthrough/gurgurlur36303.png,f
+docs/images/walkthrough/ifritaoeline.png,f
+docs/images/walkthrough/ifritcone.gif,f
+docs/images/walkthrough/ifritlinecomplete.gif,f
+docs/images/walkthrough/ifritlines.gif,f
+docs/images/walkthrough/infrittrigger.gif,f
+docs/images/walkthrough/larrow.jpg,f
+docs/images/walkthrough/lfixed.jpg,f
+docs/images/walkthrough/lineobject.png,f
+docs/images/walkthrough/lmovement.gif,f
+docs/images/walkthrough/loggerex.png,f
+docs/images/walkthrough/peaks.gif,f
+docs/images/walkthrough/placeholder,f
+docs/images/walkthrough/robjectssettings.png,f
+docs/images/walkthrough/splatoonlogex.png,f
+docs/images/walkthrough/ssexample.png,f
+docs/images/walkthrough/straysettings.png,f
+docs/images/walkthrough/targetoption.png,f
+docs/images/walkthrough/tethercreate.png,f
+docs/images/walkthrough/tetherexample.png,f
+docs/images/walkthrough/toolex.png,f
+docs/images/walkthrough/triggerexample.gif,f
+docs/images/walkthrough/ttypes.png,f
+docs/images/walkthrough/unsafearena.png,f
+docs/images/walkthrough/unsafecircle.png,f
+docs/images/walkthrough/vfxexample1.png,f
+docs/images/walkthrough/vuln1.png,f
+docs/images/walkthrough/whilecasting.png,f
+docs/images/walkthrough/yandradius.png,f
+ffxiv_pictomancy,commit
+meta,d
+meta/config.ini,f
+meta/front.md,f
+revocationList.txt,f
+versions.txt,f

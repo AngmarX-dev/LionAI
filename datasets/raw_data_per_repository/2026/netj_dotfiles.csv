@@ -1,0 +1,182 @@
+.bash,d
+.bash/plugins,d
+.bash/plugins/.gitignore,f
+.bash/plugins/.gitrepo,f
+.bash/plugins/README.md,f
+.bash/plugins/bpm.sh,f
+.bash/plugins/plugin,d
+.bash/plugins/plugin/alias_completion,f
+.bash/plugins/plugin/auto-krenew,f
+.bash/plugins/plugin/auto-tmux,f
+.bash/plugins/plugin/bash-idioms,f
+.bash/plugins/plugin/bash_completion,f
+.bash/plugins/plugin/bash_completion.maven,f
+.bash/plugins/plugin/bpm,f
+.bash/plugins/plugin/bpm.events,f
+.bash/plugins/plugin/bpm.interactive,f
+.bash/plugins/plugin/bpm.utils,f
+.bash/plugins/plugin/coding-aliases,f
+.bash/plugins/plugin/environment,f
+.bash/plugins/plugin/git-helper,f
+.bash/plugins/plugin/k8s-helper,f
+.bash/plugins/plugin/logout-clear,f
+.bash/plugins/plugin/mapreduce,f
+.bash/plugins/plugin/mkv-helper,f
+.bash/plugins/plugin/prompt,f
+.bash/plugins/plugin/screen,f
+.bash/plugins/plugin/shared-ssh-agent,f
+.bash/plugins/plugin/tex-helper,f
+.bash/plugins/plugin/tmux-cwd-sync,f
+.bash/plugins/plugin/tmux-cwd-title,f
+.bash/plugins/plugin/tmux-env-sync,f
+.bash/plugins/plugin/tmux-utils,f
+.bash/plugins/plugin/try+repeat,f
+.bash/plugins/plugin/vim-helper,f
+.bash/plugins/plugin/xtermtitle,f
+.bash/rc.default,f
+.bash/rc.default.Darwin,f
+.config,d
+.config/lazygit,d
+.config/lazygit/config.yml,f
+.emacs,f
+.emacs.d,d
+.emacs.d/elisp,d
+.emacs.d/elisp/Makefile,f
+.fonts.conf,f
+.git-excludesfile,f
+.git-template,d
+.git-template/hooks,d
+.git-template/hooks/ctags,f
+.git-template/hooks/post-checkout,f
+.git-template/hooks/post-commit,f
+.git-template/hooks/post-merge,f
+.git-template/hooks/post-rewrite,f
+.gitignore,f
+.gitmodules,f
+.inputrc,f
+.screenrc,f
+.ssh,d
+.ssh/Makefile,f
+.ssh/README.md,f
+.ssh/aws-ssm-ssh-proxy-magic.sh,f
+.ssh/config.d,d
+.ssh/config.d/00-common,f
+.ssh/config.d/99-aws-ssm-ssh-proxy-magic,f
+.ssh/config.d/99-cloud,f
+.ssh/config.d/99-control-master,f
+.ssh/config.d/99-gcp-start-iap-tunnel-ssh-proxy-magic,f
+.ssh/gcp-start-iap-tunnel-ssh-proxy-magic.sh,f
+.tmux.conf,f
+.toprc,f
+.vim,d
+.vim/.gitignore,f
+.vim/Makefile,f
+.vim/after,d
+.vim/after/plugin,d
+.vim/after/plugin/abolish_netj.vim,f
+.vim/format-latex.pl,f
+.vim/latexmk.sh,f
+.vim/plugged.vim,f
+.vim/synctex.skim-macvim.sh,f
+.vimrc,f
+.zprofile,f
+.zshenv,f
+COPYRIGHT,f
+Fonts,d
+Fonts/.gitignore,f
+Fonts/EnvyCodeR-2048x2048.jpeg,f
+Fonts/Makefile,f
+Fonts/README.md,f
+Fonts/extract,f
+Fonts/genFontsFetchRules,f
+Mac,d
+Mac/.gitignore,f
+Mac/Baeksoo.itermcolors,f
+Mac/Baeksoo.terminal,f
+Mac/CleanByHostPreferences.sh,f
+Mac/Dosa.itermcolors,f
+Mac/Dosa.js,f
+Mac/Dosa.terminal,f
+Mac/Dosanim.terminal,f
+Mac/Install-brew.tool,f
+Mac/Karabiner,d
+Mac/Karabiner/private.xml,f
+Mac/Karabiner/wrap_most_keys.xml,f
+Mac/KarabinerElements,d
+Mac/KarabinerElements/README.md,f
+Mac/KarabinerElements/vim_esc_to_input_source_abc.json,f
+Mac/KeyBindings,d
+Mac/KeyBindings/DefaultKeyBinding.dict,f
+Mac/NSUserKeyEquivalents.sh,f
+Mac/README.md,f
+Mac/Saddo.terminal,f
+Mac/Safari Custom Style for Korean fonts.css,f
+Mac/Scripts,d
+Mac/Scripts/.gitignore,f
+Mac/Scripts/Attic,d
+Mac/Scripts/Attic/Applications,d
+Mac/Scripts/Attic/Applications/Address Book,d
+Mac/Scripts/Attic/Applications/Address Book/Internationalize Phone Numbers.applescript,f
+Mac/Scripts/Attic/Applications/Address Book/Polish IM Labels.applescript,f
+Mac/Scripts/Attic/Applications/Address Book/Set Gmail Email for Google Talk IMs.applescript,f
+Mac/Scripts/Attic/Applications/Address Book/Sync Facebook Profile URL + Chat Fields.applescript,f
+Mac/Scripts/Attic/Applications/Contacts,d
+Mac/Scripts/Attic/Applications/Contacts/Backup a vcf for each group in Contacts.applescript,f
+Mac/Scripts/Attic/Applications/Contacts/Restore vcf per group to Contacts.applescript,f
+Mac/Scripts/Attic/Applications/Dictionary,d
+Mac/Scripts/Attic/Applications/Dictionary/Add to the Sticky Note.applescript,f
+Mac/Scripts/Attic/Applications/Dictionary/Pronounce.applescript,f
+Mac/Scripts/Attic/Applications/Finder,d
+Mac/Scripts/Attic/Applications/Finder/Open with Preview.applescript,f
+Mac/Scripts/Attic/Applications/Finder/Open with Vim.applescript,f
+Mac/Scripts/Attic/Applications/Finder/Set Text Encoding to UTF-8.applescript,f
+Mac/Scripts/Attic/Applications/Finder/Symlink Selected Files from Dropbox.applescript,f
+Mac/Scripts/Attic/Applications/Safari,d
+Mac/Scripts/Attic/Applications/Safari/Enter True Full Screen.applescript,f
+Mac/Scripts/Attic/Applications/Safari/Merge All Safari Windows in Current Desktop.applescript,f
+Mac/Scripts/Attic/Applications/Safari/Open This Page with Chrome.applescript,f
+Mac/Scripts/Attic/Eject All External or Backup Disks.sh,f
+Mac/Scripts/Attic/HelloDisplays.applescript,f
+Mac/Scripts/Attic/HelloDisplays.sh,f
+Mac/Scripts/Attic/Lock Session.applescript,f
+Mac/Scripts/Attic/Maximize Window Vertically.applescript,f
+Mac/Scripts/Attic/NSScreen.py,f
+Mac/Scripts/Attic/New Mail.applescript,f
+Mac/Scripts/Attic/New Note in MacVim.sh,f
+Mac/Scripts/Attic/Open New Finder Window.applescript,f
+Mac/Scripts/Attic/Open New Safari Window.applescript,f
+Mac/Scripts/Attic/Open New Terminal Window with Profile.applescript,f
+Mac/Scripts/Attic/Open New Terminal.applescript,f
+Mac/Scripts/Attic/Renew Kerberos Tickets.applescript,f
+Mac/Scripts/Attic/Renew Kerberos Tickets.tool,f
+Mac/Scripts/Attic/Start ScreenSaver.applescript,f
+Mac/Scripts/Attic/watch-syslog.sh,f
+Mac/Scripts/btt-trigger_named.applescript,f
+Mac/Scripts/macOS-default-browser.applescript,f
+Mac/Tweak.tool,f
+Mac/sleepwatcher,d
+Mac/sleepwatcher/sleep,f
+Mac/sleepwatcher/wakeup,f
+README.md,f
+Windows,d
+Windows/WizardPuTTY.reg,f
+Windows/cmd.reg,f
+Windows/console.reg,f
+Windows/cygwin,d
+Windows/cygwin/.Xdefaults,f
+Windows/cygwin/.bash_local,f
+Windows/cygwin/.input_local,f
+Windows/cygwin/.vim_local,f
+Windows/notepad.reg,f
+bin,d
+bin/ezgithubopen,f
+bin/ezgitprunegone,f
+bin/ezurlopen,f
+env,f
+ghostty,d
+ghostty/config,f
+gnome-terminal,d
+gnome-terminal/Dosa.xml,f
+gnome-terminal/Makefile,f
+gnome-terminal/Wizard.xml,f
+install,f

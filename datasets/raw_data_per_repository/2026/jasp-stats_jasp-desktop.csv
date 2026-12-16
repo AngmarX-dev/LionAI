@@ -1,0 +1,2448 @@
+.cmake-format.yaml,f
+.cpack-ignore,f
+.devcontainer,d
+.devcontainer/Dockerfile,f
+.devcontainer/devcontainer.json,f
+.editorconfig,f
+.gitattributes,f
+.github,d
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE.md,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/issues-reported-here-will-not-be-looked-into--.md,f
+.github/PULL_REQUEST_TEMPLATE.md,f
+.github/workflows,d
+.github/workflows/gatherRemoteBundlesJson.yml,f
+.github/workflows/generate-qml-docs.yml,f
+.github/workflows/macos.yml,f
+.github/workflows/translations.yml,f
+.github/workflows/ubuntu.yml,f
+.github/workflows/windows.yml,f
+.gitignore,f
+.gitmodules,f
+CHANGES.md,f
+CITATION.cff,f
+CMakeLists.txt,f
+CONTRIBUTING.md,f
+COPYING.txt,f
+Common,d
+Common/CMakeLists.txt,f
+Common/appinfo.cpp.in,f
+Common/appinfo.h,f
+Common/columnencoder.cpp,f
+Common/columnencoder.h,f
+Common/columntype.cpp,f
+Common/columntype.h,f
+Common/common.h,f
+Common/dirs.cpp,f
+Common/dirs.h,f
+Common/enginedefinitions.cpp,f
+Common/enginedefinitions.h,f
+Common/enumutilities.h,f
+Common/json,d
+Common/json/allocator.h,f
+Common/json/assertions.h,f
+Common/json/config.h,f
+Common/json/forwards.h,f
+Common/json/json.h,f
+Common/json/json_features.h,f
+Common/json/json_reader.cpp,f
+Common/json/json_tool.h,f
+Common/json/json_value.cpp,f
+Common/json/json_valueiterator.inl,f
+Common/json/json_writer.cpp,f
+Common/json/reader.h,f
+Common/json/value.h,f
+Common/json/version.h,f
+Common/json/writer.h,f
+Common/log.cpp,f
+Common/log.h,f
+Common/otoolstuff.cpp,f
+Common/otoolstuff.h,f
+Common/processinfo.cpp,f
+Common/processinfo.h,f
+Common/r_functionwhitelist.cpp,f
+Common/r_functionwhitelist.h,f
+Common/stringutils.h,f
+Common/tempfiles.cpp,f
+Common/tempfiles.h,f
+Common/timers.cpp,f
+Common/timers.h,f
+Common/utilenums.cpp,f
+Common/utilenums.h,f
+Common/utils.cpp,f
+Common/utils.h,f
+Common/version.cpp,f
+Common/version.h,f
+CommonData,d
+CommonData/.gitignore,f
+CommonData/CMakeLists.txt,f
+CommonData/archivereader.cpp,f
+CommonData/archivereader.h,f
+CommonData/base64.h,f
+CommonData/column.cpp,f
+CommonData/column.h,f
+CommonData/columnutils.cpp,f
+CommonData/columnutils.h,f
+CommonData/createIndexes.sql,f
+CommonData/databaseinterface.cpp,f
+CommonData/databaseinterface.h,f
+CommonData/databridge.cpp,f
+CommonData/databridge.h,f
+CommonData/dataset.cpp,f
+CommonData/dataset.h,f
+CommonData/datasetbasenode.cpp,f
+CommonData/datasetbasenode.h,f
+CommonData/emptyvalues.cpp,f
+CommonData/emptyvalues.h,f
+CommonData/filter.cpp,f
+CommonData/filter.h,f
+CommonData/internalDbDefinition.sql,f
+CommonData/ipcchannel.cpp,f
+CommonData/ipcchannel.h,f
+CommonData/jsonutilities.cpp,f
+CommonData/jsonutilities.h,f
+CommonData/label.cpp,f
+CommonData/label.h,f
+CommonData/rbridge.cpp,f
+CommonData/rbridge.h,f
+Desktop,d
+Desktop/CMakeLists.txt,f
+Desktop/JASP.exe.manifest,f
+Desktop/analysis,d
+Desktop/analysis/analyses.cpp,f
+Desktop/analysis/analyses.h,f
+Desktop/analysis/analysis.cpp,f
+Desktop/analysis/analysis.h,f
+Desktop/communitydefs.h,f
+Desktop/components,d
+Desktop/components/JASP,d
+Desktop/components/JASP/Style,d
+Desktop/components/JASP/Style/ToolTip.qml,f
+Desktop/components/JASP/Style/qmldir,f
+Desktop/components/JASP/Theme,d
+Desktop/components/JASP/Theme/DarkTheme.qml,f
+Desktop/components/JASP/Theme/Theme.qml,f
+Desktop/components/JASP/Theme/qmldir,f
+Desktop/components/JASP/Widgets,d
+Desktop/components/JASP/Widgets/AboutWindow.qml,f
+Desktop/components/JASP/Widgets/AnalysisFormExpander.qml,f
+Desktop/components/JASP/Widgets/AnalysisForms.qml,f
+Desktop/components/JASP/Widgets/ColumnBasicInfo.qml,f
+Desktop/components/JASP/Widgets/CommunityWindow.qml,f
+Desktop/components/JASP/Widgets/ComputeColumnWindow.qml,f
+Desktop/components/JASP/Widgets/ContactWindow.qml,f
+Desktop/components/JASP/Widgets/CreateComputeColumnDialog.qml,f
+Desktop/components/JASP/Widgets/CsvPreview.qml,f
+Desktop/components/JASP/Widgets/CustomMenu.qml,f
+Desktop/components/JASP/Widgets/DataPanel.qml,f
+Desktop/components/JASP/Widgets/DataTableView.qml,f
+Desktop/components/JASP/Widgets/DataTableViewColumnHeader.qml,f
+Desktop/components/JASP/Widgets/DataTableViewColumnHeaderComputedColumnInfo.qml,f
+Desktop/components/JASP/Widgets/DataTableViewEdit.qml,f
+Desktop/components/JASP/Widgets/DataTableViewItem.qml,f
+Desktop/components/JASP/Widgets/DataTableViewRowHeader.qml,f
+Desktop/components/JASP/Widgets/EncryptionSettingsWindow.qml,f
+Desktop/components/JASP/Widgets/EnginesWindow.qml,f
+Desktop/components/JASP/Widgets/ErrorMessage.qml,f
+Desktop/components/JASP/Widgets/FileMenu,d
+Desktop/components/JASP/Widgets/FileMenu/AutoSaves.qml,f
+Desktop/components/JASP/Widgets/FileMenu/BreadCrumbs.qml,f
+Desktop/components/JASP/Widgets/FileMenu/Computer.qml,f
+Desktop/components/JASP/Widgets/FileMenu/CurrentFile.qml,f
+Desktop/components/JASP/Widgets/FileMenu/DataLibrary.qml,f
+Desktop/components/JASP/Widgets/FileMenu/DataLibraryBreadCrumbs.qml,f
+Desktop/components/JASP/Widgets/FileMenu/Database.qml,f
+Desktop/components/JASP/Widgets/FileMenu/FileList.qml,f
+Desktop/components/JASP/Widgets/FileMenu/FileMenu.qml,f
+Desktop/components/JASP/Widgets/FileMenu/ListItem.qml,f
+Desktop/components/JASP/Widgets/FileMenu/MenuHeader.qml,f
+Desktop/components/JASP/Widgets/FileMenu/OSF.qml,f
+Desktop/components/JASP/Widgets/FileMenu/OSFLogin.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsAdvanced.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsData.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsGroupRect.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsLanguage.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsMissingValues.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsResults.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsScrollView.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsTextInput.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsUI.qml,f
+Desktop/components/JASP/Widgets/FileMenu/RecentFiles.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor,d
+Desktop/components/JASP/Widgets/FilterConstructor/Boolean.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/BooleanDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/ColumnDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/ComputedColumnsConstructor.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/DragGeneric.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/DropSpot.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/DropTrash.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/ElementView.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/FilterConstructor.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/FilterConstructor.qmlc,f
+Desktop/components/JASP/Widgets/FilterConstructor/Function.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/FunctionDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/JASPColumn.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/JSONtoFormulas.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/Number.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/NumberDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/Operator.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorSelector.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorSelectorComputedColumns.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorVertical.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorVerticalDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/RowFunction.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/RowFunctionDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/String.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/StringDrag.qml,f
+Desktop/components/JASP/Widgets/FilterWindow.qml,f
+Desktop/components/JASP/Widgets/HelpWindow.qml,f
+Desktop/components/JASP/Widgets/ImageInverter.frag,f
+Desktop/components/JASP/Widgets/ImageInverter.frag.qsb,f
+Desktop/components/JASP/Widgets/ImageInverter.qml,f
+Desktop/components/JASP/Widgets/ImageInverter.vert,f
+Desktop/components/JASP/Widgets/ImageInverter.vert.qsb,f
+Desktop/components/JASP/Widgets/JASPDataView.qml,f
+Desktop/components/JASP/Widgets/JASPMouseAreaToolTipped.qml,f
+Desktop/components/JASP/Widgets/JASPSplitHandle.qml,f
+Desktop/components/JASP/Widgets/LabelEditorWindow.qml,f
+Desktop/components/JASP/Widgets/LoadingIndicator.qml,f
+Desktop/components/JASP/Widgets/MainPage.qml,f
+Desktop/components/JASP/Widgets/MainWindow.qml,f
+Desktop/components/JASP/Widgets/MessageBox.qml,f
+Desktop/components/JASP/Widgets/ModuleInstaller.qml,f
+Desktop/components/JASP/Widgets/ModulesMenu.qml,f
+Desktop/components/JASP/Widgets/PlotEditor,d
+Desktop/components/JASP/Widgets/PlotEditor/PlotEditTabHead.qml,f
+Desktop/components/JASP/Widgets/PlotEditor/PlotEditingAxis.qml,f
+Desktop/components/JASP/Widgets/PlotEditor/PlotEditingReferenceLines.qml,f
+Desktop/components/JASP/Widgets/PlotEditor/PlotEditor.qml,f
+Desktop/components/JASP/Widgets/ProgressBarHolder.qml,f
+Desktop/components/JASP/Widgets/RCommanderWindow.qml,f
+Desktop/components/JASP/Widgets/RenameColumnDialog.qml,f
+Desktop/components/JASP/Widgets/ResizeDataDialog.qml,f
+Desktop/components/JASP/Widgets/Ribbon,d
+Desktop/components/JASP/Widgets/Ribbon/MenuArrowButton.qml,f
+Desktop/components/JASP/Widgets/Ribbon/RibbonBar.qml,f
+Desktop/components/JASP/Widgets/Ribbon/RibbonButton.qml,f
+Desktop/components/JASP/Widgets/Ribbon/Ribbons.qml,f
+Desktop/components/JASP/Widgets/SaveDiscardCancelDialog.qml,f
+Desktop/components/JASP/Widgets/SpinBox.qml,f
+Desktop/components/JASP/Widgets/Supporters.qml,f
+Desktop/components/JASP/Widgets/UIScaleNotifier.qml,f
+Desktop/components/JASP/Widgets/VariablesWindow.qml,f
+Desktop/components/JASP/Widgets/WavyWindow.qml,f
+Desktop/components/JASP/Widgets/WelcomePage.qml,f
+Desktop/components/JASP/Widgets/qmldir,f
+Desktop/container_permission_checker,d
+Desktop/container_permission_checker/main.cpp,f
+Desktop/data,d
+Desktop/data/asyncloader.cpp,f
+Desktop/data/asyncloader.h,f
+Desktop/data/asyncloaderthread.cpp,f
+Desktop/data/asyncloaderthread.h,f
+Desktop/data/columnmodel.cpp,f
+Desktop/data/columnmodel.h,f
+Desktop/data/columnsmodel.cpp,f
+Desktop/data/columnsmodel.h,f
+Desktop/data/computedcolumnmodel.cpp,f
+Desktop/data/computedcolumnmodel.h,f
+Desktop/data/databaseconnectioninfo.cpp,f
+Desktop/data/databaseconnectioninfo.h,f
+Desktop/data/datasetloader.cpp,f
+Desktop/data/datasetloader.h,f
+Desktop/data/datasetpackage.cpp,f
+Desktop/data/datasetpackage.h,f
+Desktop/data/datasetpackageenums.cpp,f
+Desktop/data/datasetpackageenums.h,f
+Desktop/data/datasetpackagesubnodemodel.cpp,f
+Desktop/data/datasetpackagesubnodemodel.h,f
+Desktop/data/datasettablemodel.cpp,f
+Desktop/data/datasettablemodel.h,f
+Desktop/data/datasettableproxy.cpp,f
+Desktop/data/datasettableproxy.h,f
+Desktop/data/expanddataproxymodel.cpp,f
+Desktop/data/expanddataproxymodel.h,f
+Desktop/data/exporters,d
+Desktop/data/exporters/dataexporter.cpp,f
+Desktop/data/exporters/dataexporter.h,f
+Desktop/data/exporters/exporter.cpp,f
+Desktop/data/exporters/exporter.h,f
+Desktop/data/exporters/jaspexporter.cpp,f
+Desktop/data/exporters/jaspexporter.h,f
+Desktop/data/exporters/resultexporter.cpp,f
+Desktop/data/exporters/resultexporter.h,f
+Desktop/data/fileevent.cpp,f
+Desktop/data/fileevent.h,f
+Desktop/data/filtermodel.cpp,f
+Desktop/data/filtermodel.h,f
+Desktop/data/importers,d
+Desktop/data/importers/csv,d
+Desktop/data/importers/csv/csv.cpp,f
+Desktop/data/importers/csv/csv.h,f
+Desktop/data/importers/csv/csvimportcolumn.cpp,f
+Desktop/data/importers/csv/csvimportcolumn.h,f
+Desktop/data/importers/csvimporter.cpp,f
+Desktop/data/importers/csvimporter.h,f
+Desktop/data/importers/database,d
+Desktop/data/importers/database/databaseimportcolumn.cpp,f
+Desktop/data/importers/database/databaseimportcolumn.h,f
+Desktop/data/importers/databaseimporter.cpp,f
+Desktop/data/importers/databaseimporter.h,f
+Desktop/data/importers/excel,d
+Desktop/data/importers/excel/excel.cpp,f
+Desktop/data/importers/excel/excel.h,f
+Desktop/data/importers/excel/excelimportcolumn.cpp,f
+Desktop/data/importers/excel/excelimportcolumn.h,f
+Desktop/data/importers/excelimporter.cpp,f
+Desktop/data/importers/excelimporter.h,f
+Desktop/data/importers/importcolumn.cpp,f
+Desktop/data/importers/importcolumn.h,f
+Desktop/data/importers/importdataset.cpp,f
+Desktop/data/importers/importdataset.h,f
+Desktop/data/importers/importer.cpp,f
+Desktop/data/importers/importer.h,f
+Desktop/data/importers/jaspimporter.cpp,f
+Desktop/data/importers/jaspimporter.h,f
+Desktop/data/importers/minitab,d
+Desktop/data/importers/minitab/minitabimportcolumn.cpp,f
+Desktop/data/importers/minitab/minitabimportcolumn.h,f
+Desktop/data/importers/minitab/mwx.cpp,f
+Desktop/data/importers/minitab/mwx.h,f
+Desktop/data/importers/minitabimporter.cpp,f
+Desktop/data/importers/minitabimporter.h,f
+Desktop/data/importers/ods,d
+Desktop/data/importers/ods/odsimportcolumn.cpp,f
+Desktop/data/importers/ods/odsimportcolumn.h,f
+Desktop/data/importers/ods/odsimportdataset.cpp,f
+Desktop/data/importers/ods/odsimportdataset.h,f
+Desktop/data/importers/ods/odssheetcell.cpp,f
+Desktop/data/importers/ods/odssheetcell.h,f
+Desktop/data/importers/ods/odstypes.cpp,f
+Desktop/data/importers/ods/odstypes.h,f
+Desktop/data/importers/ods/odsxmlcontentshandler.cpp,f
+Desktop/data/importers/ods/odsxmlcontentshandler.h,f
+Desktop/data/importers/ods/odsxmlhandler.cpp,f
+Desktop/data/importers/ods/odsxmlhandler.h,f
+Desktop/data/importers/ods/odsxmlmanifesthandler.cpp,f
+Desktop/data/importers/ods/odsxmlmanifesthandler.h,f
+Desktop/data/importers/odsimporter.cpp,f
+Desktop/data/importers/odsimporter.h,f
+Desktop/data/importers/rdata,d
+Desktop/data/importers/rdata/rdataimportcolumn.cpp,f
+Desktop/data/importers/rdata/rdataimportcolumn.h,f
+Desktop/data/importers/rdata/rdataimportdataset.cpp,f
+Desktop/data/importers/rdata/rdataimportdataset.h,f
+Desktop/data/importers/rdataimporter.cpp,f
+Desktop/data/importers/rdataimporter.h,f
+Desktop/data/importers/readstat,d
+Desktop/data/importers/readstat/readstat_custom_io.cpp,f
+Desktop/data/importers/readstat/readstat_custom_io.h,f
+Desktop/data/importers/readstat/readstat_io_unistd.h,f
+Desktop/data/importers/readstat/readstat_windows_helper.h,f
+Desktop/data/importers/readstat/readstatimportcolumn.cpp,f
+Desktop/data/importers/readstat/readstatimportcolumn.h,f
+Desktop/data/importers/readstat/readstatimportdataset.cpp,f
+Desktop/data/importers/readstat/readstatimportdataset.h,f
+Desktop/data/importers/readstatimporter.cpp,f
+Desktop/data/importers/readstatimporter.h,f
+Desktop/data/jaspencrypt.cpp,f
+Desktop/data/jaspencrypt.h,f
+Desktop/data/jaspencryptiondata.cpp,f
+Desktop/data/jaspencryptiondata.h,f
+Desktop/data/labelfiltergenerator.cpp,f
+Desktop/data/labelfiltergenerator.h,f
+Desktop/data/undostack.cpp,f
+Desktop/data/undostack.h,f
+Desktop/data/workspacemodel.cpp,f
+Desktop/data/workspacemodel.h,f
+Desktop/engine,d
+Desktop/engine/enginerepresentation.cpp,f
+Desktop/engine/enginerepresentation.h,f
+Desktop/engine/enginesync.cpp,f
+Desktop/engine/enginesync.h,f
+Desktop/engine/rscriptstore.h,f
+Desktop/gui,d
+Desktop/gui/.gitignore,f
+Desktop/gui/aboutmodel.cpp,f
+Desktop/gui/aboutmodel.h,f
+Desktop/gui/encryptionsettingsmodel.cpp,f
+Desktop/gui/encryptionsettingsmodel.h,f
+Desktop/gui/githubpat.h.in,f
+Desktop/gui/jaspConfiguration,d
+Desktop/gui/jaspConfiguration/configtype.cpp,f
+Desktop/gui/jaspConfiguration/configtype.h,f
+Desktop/gui/jaspConfiguration/jaspconfiguration.cpp,f
+Desktop/gui/jaspConfiguration/jaspconfiguration.h,f
+Desktop/gui/jaspConfiguration/jaspconfigurationparser.cpp,f
+Desktop/gui/jaspConfiguration/jaspconfigurationparser.h,f
+Desktop/gui/jaspConfiguration/jaspconfigurationtomlparser.cpp,f
+Desktop/gui/jaspConfiguration/jaspconfigurationtomlparser.h,f
+Desktop/gui/jaspConfiguration/parserlibs,d
+Desktop/gui/jaspConfiguration/parserlibs/toml.h,f
+Desktop/gui/jaspversionchecker.cpp,f
+Desktop/gui/jaspversionchecker.h,f
+Desktop/gui/pdfdefinition.cpp,f
+Desktop/gui/pdfdefinition.h,f
+Desktop/gui/preferencesmodel.cpp,f
+Desktop/gui/preferencesmodel.h,f
+Desktop/html,d
+Desktop/html/css,d
+Desktop/html/css/bootstrap.min.css,f
+Desktop/html/css/darkTheme-jasp.css,f
+Desktop/html/css/etch.css,f
+Desktop/html/css/highlight-default.min.css,f
+Desktop/html/css/images,d
+Desktop/html/css/images/animated-overlay.gif,f
+Desktop/html/css/images/darkTheme,d
+Desktop/html/css/images/darkTheme/arrowsmalldownbtn.png,f
+Desktop/html/css/images/darkTheme/closer.png,f
+Desktop/html/css/images/darkTheme/collapse.png,f
+Desktop/html/css/images/darkTheme/empty-plot.png,f
+Desktop/html/css/images/darkTheme/expand.png,f
+Desktop/html/css/images/darkTheme/menu-indicator.svg,f
+Desktop/html/css/images/darkTheme/resizer.png,f
+Desktop/html/css/images/darkTheme/running-large.gif,f
+Desktop/html/css/images/darkTheme/running.gif,f
+Desktop/html/css/images/darkTheme/waiting-large.png,f
+Desktop/html/css/images/darkTheme/waiting.gif,f
+Desktop/html/css/images/darkTheme/waiting.svg,f
+Desktop/html/css/images/editor_icons.png,f
+Desktop/html/css/images/lightTheme,d
+Desktop/html/css/images/lightTheme/arrowsmalldownbtn.png,f
+Desktop/html/css/images/lightTheme/closer.png,f
+Desktop/html/css/images/lightTheme/collapse.png,f
+Desktop/html/css/images/lightTheme/empty-plot.png,f
+Desktop/html/css/images/lightTheme/expand.png,f
+Desktop/html/css/images/lightTheme/menu-indicator.svg,f
+Desktop/html/css/images/lightTheme/resizer.png,f
+Desktop/html/css/images/lightTheme/running-large.gif,f
+Desktop/html/css/images/lightTheme/running.gif,f
+Desktop/html/css/images/lightTheme/waiting-large.png,f
+Desktop/html/css/images/lightTheme/waiting.gif,f
+Desktop/html/css/images/lightTheme/waiting.svg,f
+Desktop/html/css/images/ui-bg_flat_0_aaaaaa_40x100.png,f
+Desktop/html/css/images/ui-bg_flat_75_ffffff_40x100.png,f
+Desktop/html/css/images/ui-bg_glass_55_fbf9ee_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_65_ffffff_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_75_dadada_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_75_e6e6e6_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_95_fef1ec_1x400.png,f
+Desktop/html/css/images/ui-bg_highlight-soft_75_cccccc_1x100.png,f
+Desktop/html/css/images/ui-icons_444444_256x240.png,f
+Desktop/html/css/images/ui-icons_555555_256x240.png,f
+Desktop/html/css/images/ui-icons_777620_256x240.png,f
+Desktop/html/css/images/ui-icons_777777_256x240.png,f
+Desktop/html/css/images/ui-icons_cc0000_256x240.png,f
+Desktop/html/css/images/ui-icons_ffffff_256x240.png,f
+Desktop/html/css/jasp.css,f
+Desktop/html/css/jquery-ui-1.13.2.custom.css,f
+Desktop/html/css/lightTheme-jasp.css,f
+Desktop/html/css/printing.css,f
+Desktop/html/css/quill.snow.css,f
+Desktop/html/img,d
+Desktop/html/img/jasp-logo-black.svg,f
+Desktop/html/img/jasp-logo.svg,f
+Desktop/html/img/jasp-wave-down-blue-120-squat.svg,f
+Desktop/html/img/jasp-wave-down-blue-120.svg,f
+Desktop/html/img/jasp-wave-down-blue-150.svg,f
+Desktop/html/img/jasp-wave-up-green-100.svg,f
+Desktop/html/img/jasp-wave-up-green-120.svg,f
+Desktop/html/img/round-information.svg,f
+Desktop/html/img/snow.gif,f
+Desktop/html/img/triangle-exclamation.svg,f
+Desktop/html/img/ul-orange-dot.png,f
+Desktop/html/index-jasp.html,f
+Desktop/html/index.html,f
+Desktop/html/js,d
+Desktop/html/js/analyses.js,f
+Desktop/html/js/analysis.js,f
+Desktop/html/js/backbone-1.5.0.js,f
+Desktop/html/js/collection.js,f
+Desktop/html/js/column.js,f
+Desktop/html/js/crosstalk-1.2.1,d
+Desktop/html/js/crosstalk-1.2.1/css,d
+Desktop/html/js/crosstalk-1.2.1/css/crosstalk.min.css,f
+Desktop/html/js/crosstalk-1.2.1/js,d
+Desktop/html/js/crosstalk-1.2.1/js/crosstalk.js,f
+Desktop/html/js/crosstalk-1.2.1/js/crosstalk.js.map,f
+Desktop/html/js/crosstalk-1.2.1/js/crosstalk.min.js,f
+Desktop/html/js/crosstalk-1.2.1/js/crosstalk.min.js.map,f
+Desktop/html/js/crosstalk-1.2.1/scss,d
+Desktop/html/js/crosstalk-1.2.1/scss/crosstalk.scss,f
+Desktop/html/js/etch.js,f
+Desktop/html/js/highlight-r.min.js,f
+Desktop/html/js/highlight.min.js,f
+Desktop/html/js/htmlNode.js,f
+Desktop/html/js/htmltools-fill-0.5.8.1,d
+Desktop/html/js/htmltools-fill-0.5.8.1/fill.css,f
+Desktop/html/js/htmlwidgets-1.6.4,d
+Desktop/html/js/htmlwidgets-1.6.4/htmlwidgets.js,f
+Desktop/html/js/image.js,f
+Desktop/html/js/jaspNotes.js,f
+Desktop/html/js/jaspwidgets.js,f
+Desktop/html/js/jquery-3.5.1,d
+Desktop/html/js/jquery-3.5.1/jquery.js,f
+Desktop/html/js/jquery-3.5.1/jquery.min.js,f
+Desktop/html/js/jquery-3.5.1/jquery.min.map,f
+Desktop/html/js/jquery-3.7.0.js,f
+Desktop/html/js/jquery-ui-1.13.2.custom.js,f
+Desktop/html/js/main.js,f
+Desktop/html/js/mathjax-config.js,f
+Desktop/html/js/mathjax-tex-svg-full.js,f
+Desktop/html/js/mrkdwn.js,f
+Desktop/html/js/object.js,f
+Desktop/html/js/plotly-binding-4.10.4,d
+Desktop/html/js/plotly-binding-4.10.4/plotly.js,f
+Desktop/html/js/plotly-htmlwidgets-css-2.11.1,d
+Desktop/html/js/plotly-htmlwidgets-css-2.11.1/plotly-htmlwidgets.css,f
+Desktop/html/js/plotly-main-2.11.1,d
+Desktop/html/js/plotly-main-2.11.1/plotly-latest.min.js,f
+Desktop/html/js/plotly0,d
+Desktop/html/js/plotly0/lib,d
+Desktop/html/js/plotly0/lib/colourpicker,d
+Desktop/html/js/plotly0/lib/colourpicker/LICENSE,f
+Desktop/html/js/plotly0/lib/colourpicker/colourpicker.min.css,f
+Desktop/html/js/plotly0/lib/colourpicker/colourpicker.min.js,f
+Desktop/html/js/plotly0/lib/mathjax,d
+Desktop/html/js/plotly0/lib/mathjax/cdn.js,f
+Desktop/html/js/plotly0/lib/plotlyjs,d
+Desktop/html/js/plotly0/lib/plotlyjs/LICENSE,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales,d
+Desktop/html/js/plotly0/lib/plotlyjs/locales/af.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/am.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ar-dz.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ar-eg.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ar.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/az.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/bg.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/bs.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ca.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/cs.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/cy.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/da.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/de-ch.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/de.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/el.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/eo.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/es-ar.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/es-pe.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/es.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/et.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/eu.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/fa.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/fi.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/fo.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/fr-ch.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/fr.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/gl.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/gu.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/he.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/hi-in.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/hr.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/hu.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/hy.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/id.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/is.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/it.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ja.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ka.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/km.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ko.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/lt.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/lv.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/me-me.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/me.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/mk.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ml.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ms.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/mt.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/nl-be.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/nl.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/no.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/pa.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/pl.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/pt-br.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/pt-pt.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/rm.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ro.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ru.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/sk.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/sl.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/sq.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/sr-sr.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/sr.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/sv.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/sw.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ta.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/th.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/tr.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/tt.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/uk.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/ur.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/vi.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/zh-cn.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/zh-hk.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/locales/zh-tw.js,f
+Desktop/html/js/plotly0/lib/plotlyjs/plotly-htmlwidgets.css,f
+Desktop/html/js/plotly0/lib/plotlyjs/plotly-latest.min.js,f
+Desktop/html/js/plotly0/lib/selectize,d
+Desktop/html/js/plotly0/lib/selectize/selectize.bootstrap3.css,f
+Desktop/html/js/plotly0/lib/selectize/selectize.min.js,f
+Desktop/html/js/plotly0/lib/setprototypeof,d
+Desktop/html/js/plotly0/lib/setprototypeof/LICENSE,f
+Desktop/html/js/plotly0/lib/setprototypeof/setprototypeof.js,f
+Desktop/html/js/plotly0/lib/typedarray,d
+Desktop/html/js/plotly0/lib/typedarray/LICENSE,f
+Desktop/html/js/plotly0/lib/typedarray/typedarray.min.js,f
+Desktop/html/js/plotly0/plotly.js,f
+Desktop/html/js/quill-blot-formatter.min.js,f
+Desktop/html/js/quill.js,f
+Desktop/html/js/qwebchannel.js,f
+Desktop/html/js/reportNode.js,f
+Desktop/html/js/table.js,f
+Desktop/html/js/typedarray-0.1,d
+Desktop/html/js/typedarray-0.1/typedarray.min.js,f
+Desktop/html/js/underscore-min.js,f
+Desktop/html/js/utils.js,f
+Desktop/html/readme.txt,f
+Desktop/icon-jasp.ico,f
+Desktop/icon-pro.ico,f
+Desktop/icon.ico,f
+Desktop/icon.rc,f
+Desktop/jasp_windows-icon.xcf,f
+Desktop/junction_tool,d
+Desktop/junction_tool/main.cpp,f
+Desktop/main.cpp,f
+Desktop/mainwindow.cpp,f
+Desktop/mainwindow.h,f
+Desktop/modules,d
+Desktop/modules/dynamicmodules.cpp,f
+Desktop/modules/dynamicmodules.h,f
+Desktop/modules/installedmodules.cpp,f
+Desktop/modules/installedmodules.h,f
+Desktop/modules/menumodel.cpp,f
+Desktop/modules/menumodel.h,f
+Desktop/modules/modulelibrary.cpp,f
+Desktop/modules/modulelibrary.h,f
+Desktop/modules/ribbonbutton.cpp,f
+Desktop/modules/ribbonbutton.h,f
+Desktop/modules/ribbonmodel.cpp,f
+Desktop/modules/ribbonmodel.h,f
+Desktop/modules/ribbonmodelfiltered.cpp,f
+Desktop/modules/ribbonmodelfiltered.h,f
+Desktop/modules/ribbonmodeluncommon.cpp,f
+Desktop/modules/ribbonmodeluncommon.h,f
+Desktop/osf,d
+Desktop/osf/onlinedataconnection.cpp,f
+Desktop/osf/onlinedataconnection.h,f
+Desktop/osf/onlinedatamanager.cpp,f
+Desktop/osf/onlinedatamanager.h,f
+Desktop/osf/onlinedatanode.cpp,f
+Desktop/osf/onlinedatanode.h,f
+Desktop/osf/onlinedatanodeosf.cpp,f
+Desktop/osf/onlinedatanodeosf.h,f
+Desktop/osf/onlinenode.cpp,f
+Desktop/osf/onlinenode.h,f
+Desktop/osf/onlineusernode.cpp,f
+Desktop/osf/onlineusernode.h,f
+Desktop/osf/onlineusernodeosf.cpp,f
+Desktop/osf/onlineusernodeosf.h,f
+Desktop/osf/osfnam.cpp,f
+Desktop/osf/osfnam.h,f
+Desktop/po,d
+Desktop/po/jaspDesktop-ar.po,f
+Desktop/po/jaspDesktop-bo.po,f
+Desktop/po/jaspDesktop-cs.po,f
+Desktop/po/jaspDesktop-de.po,f
+Desktop/po/jaspDesktop-es.po,f
+Desktop/po/jaspDesktop-et.po,f
+Desktop/po/jaspDesktop-eu.po,f
+Desktop/po/jaspDesktop-fr.po,f
+Desktop/po/jaspDesktop-gl.po,f
+Desktop/po/jaspDesktop-hu.po,f
+Desktop/po/jaspDesktop-id.po,f
+Desktop/po/jaspDesktop-it.po,f
+Desktop/po/jaspDesktop-ja.po,f
+Desktop/po/jaspDesktop-lt.po,f
+Desktop/po/jaspDesktop-nl.po,f
+Desktop/po/jaspDesktop-pl.po,f
+Desktop/po/jaspDesktop-pt.po,f
+Desktop/po/jaspDesktop-ru.po,f
+Desktop/po/jaspDesktop-sq.po,f
+Desktop/po/jaspDesktop-sr.po,f
+Desktop/po/jaspDesktop-ta.po,f
+Desktop/po/jaspDesktop-tr.po,f
+Desktop/po/jaspDesktop-vi.po,f
+Desktop/po/jaspDesktop-zh_Hans.po,f
+Desktop/po/jaspDesktop-zh_Hant.po,f
+Desktop/po/jaspDesktop.pot,f
+Desktop/qquick,d
+Desktop/qquick/datasetview.cpp,f
+Desktop/qquick/datasetview.h,f
+Desktop/qquick/rcommander.cpp,f
+Desktop/qquick/rcommander.h,f
+Desktop/resources,d
+Desktop/resources/CC-Attributions.txt,f
+Desktop/resources/fonts,d
+Desktop/resources/fonts/FiraCode-Retina.ttf,f
+Desktop/resources/fonts/FreeSans.ttf,f
+Desktop/resources/fonts/LICENSE-FiraCode.txt,f
+Desktop/resources/osx,d
+Desktop/resources/osx/ribbonbutton.css,f
+Desktop/resources/win,d
+Desktop/resources/win/stylesheets.qrc,f
+Desktop/results,d
+Desktop/results/ploteditoraxismodel.cpp,f
+Desktop/results/ploteditoraxismodel.h,f
+Desktop/results/ploteditorcoordinates.cpp,f
+Desktop/results/ploteditorcoordinates.h,f
+Desktop/results/ploteditormodel.cpp,f
+Desktop/results/ploteditormodel.h,f
+Desktop/results/ploteditorreferencelines.cpp,f
+Desktop/results/ploteditorreferencelines.h,f
+Desktop/results/resultmenuentry.cpp,f
+Desktop/results/resultmenuentry.h,f
+Desktop/results/resultmenumodel.cpp,f
+Desktop/results/resultmenumodel.h,f
+Desktop/results/resultsjsinterface.cpp,f
+Desktop/results/resultsjsinterface.h,f
+Desktop/resultstesting,d
+Desktop/resultstesting/compareresults.cpp,f
+Desktop/resultstesting/compareresults.h,f
+Desktop/resultstesting/resultscomparetable.cpp,f
+Desktop/resultstesting/resultscomparetable.h,f
+Desktop/translations,d
+Desktop/translations/images,d
+Desktop/translations/images/flag_en.png,f
+Desktop/translations/images/flag_fr.png,f
+Desktop/translations/images/flag_ge.png,f
+Desktop/translations/images/flag_nl.png,f
+Desktop/utilities,d
+Desktop/utilities/application.cpp,f
+Desktop/utilities/application.h,f
+Desktop/utilities/codepageswindows.cpp,f
+Desktop/utilities/codepageswindows.h,f
+Desktop/utilities/csvpreviewmodel.cpp,f
+Desktop/utilities/csvpreviewmodel.h,f
+Desktop/utilities/helpmodel.cpp,f
+Desktop/utilities/helpmodel.h,f
+Desktop/utilities/imgschemehandler.cpp,f
+Desktop/utilities/imgschemehandler.h,f
+Desktop/utilities/languagemodel.cpp,f
+Desktop/utilities/languagemodel.h,f
+Desktop/utilities/plotschemehandler.cpp,f
+Desktop/utilities/plotschemehandler.h,f
+Desktop/utilities/processhelper.cpp,f
+Desktop/utilities/processhelper.h,f
+Desktop/utilities/reporter.cpp,f
+Desktop/utilities/reporter.h,f
+Desktop/utilities/settings.cpp,f
+Desktop/utilities/settings.h,f
+Desktop/utilities/wincontainermanager.cpp,f
+Desktop/utilities/wincontainermanager.h,f
+Desktop/widgets,d
+Desktop/widgets/filemenu,d
+Desktop/widgets/filemenu/actionbuttons.cpp,f
+Desktop/widgets/filemenu/actionbuttons.h,f
+Desktop/widgets/filemenu/autosavefilelistmodel.cpp,f
+Desktop/widgets/filemenu/autosavefilelistmodel.h,f
+Desktop/widgets/filemenu/autosavefilesystem.cpp,f
+Desktop/widgets/filemenu/autosavefilesystem.h,f
+Desktop/widgets/filemenu/autosaves.cpp,f
+Desktop/widgets/filemenu/autosaves.h,f
+Desktop/widgets/filemenu/computer.cpp,f
+Desktop/widgets/filemenu/computer.h,f
+Desktop/widgets/filemenu/computerfilesystem.cpp,f
+Desktop/widgets/filemenu/computerfilesystem.h,f
+Desktop/widgets/filemenu/computerlistmodel.cpp,f
+Desktop/widgets/filemenu/computerlistmodel.h,f
+Desktop/widgets/filemenu/currentdatafile.cpp,f
+Desktop/widgets/filemenu/currentdatafile.h,f
+Desktop/widgets/filemenu/currentfilefilesystem.cpp,f
+Desktop/widgets/filemenu/currentfilefilesystem.h,f
+Desktop/widgets/filemenu/currentfilelistmodel.cpp,f
+Desktop/widgets/filemenu/currentfilelistmodel.h,f
+Desktop/widgets/filemenu/databasefilemenu.cpp,f
+Desktop/widgets/filemenu/databasefilemenu.h,f
+Desktop/widgets/filemenu/datalibrary.cpp,f
+Desktop/widgets/filemenu/datalibrary.h,f
+Desktop/widgets/filemenu/datalibrarybreadcrumbsmodel.cpp,f
+Desktop/widgets/filemenu/datalibrarybreadcrumbsmodel.h,f
+Desktop/widgets/filemenu/datalibraryfilesystem.cpp,f
+Desktop/widgets/filemenu/datalibraryfilesystem.h,f
+Desktop/widgets/filemenu/datalibrarylistmodel.cpp,f
+Desktop/widgets/filemenu/datalibrarylistmodel.h,f
+Desktop/widgets/filemenu/filemenu.cpp,f
+Desktop/widgets/filemenu/filemenu.h,f
+Desktop/widgets/filemenu/filemenubasiclistmodel.cpp,f
+Desktop/widgets/filemenu/filemenubasiclistmodel.h,f
+Desktop/widgets/filemenu/filemenulistitem.h,f
+Desktop/widgets/filemenu/filemenuobject.cpp,f
+Desktop/widgets/filemenu/filemenuobject.h,f
+Desktop/widgets/filemenu/filesystem.cpp,f
+Desktop/widgets/filemenu/filesystem.h,f
+Desktop/widgets/filemenu/filesystementry.h,f
+Desktop/widgets/filemenu/firsttabsstylesheet.qss,f
+Desktop/widgets/filemenu/osf.cpp,f
+Desktop/widgets/filemenu/osf.h,f
+Desktop/widgets/filemenu/osfbreadcrumbslistmodel.cpp,f
+Desktop/widgets/filemenu/osfbreadcrumbslistmodel.h,f
+Desktop/widgets/filemenu/osffilesystem.cpp,f
+Desktop/widgets/filemenu/osffilesystem.h,f
+Desktop/widgets/filemenu/osflistmodel.cpp,f
+Desktop/widgets/filemenu/osflistmodel.h,f
+Desktop/widgets/filemenu/recentfiles.cpp,f
+Desktop/widgets/filemenu/recentfiles.h,f
+Desktop/widgets/filemenu/recentfilesfilesystem.cpp,f
+Desktop/widgets/filemenu/recentfilesfilesystem.h,f
+Desktop/widgets/filemenu/recentfileslistmodel.cpp,f
+Desktop/widgets/filemenu/recentfileslistmodel.h,f
+Desktop/widgets/filemenu/resourcebuttons.cpp,f
+Desktop/widgets/filemenu/resourcebuttons.h,f
+Desktop/widgets/filemenu/resourcebuttonsvisible.cpp,f
+Desktop/widgets/filemenu/resourcebuttonsvisible.h,f
+Desktop/widgets/filemenu/secondtabsstylesheet.qss,f
+Docs,d
+Docs/development,d
+Docs/development/analysis-skeleton.R,f
+Docs/development/git-guide.md,f
+Docs/development/guide-option-names.md,f
+Docs/development/img,d
+Docs/development/img/FindingModuleTarGz.png,f
+Docs/development/img/GithubPatEnv.png,f
+Docs/development/img/GithubPersonalToken.png,f
+Docs/development/img/WindowsJaspRInterfaceDependency.png,f
+Docs/development/img/core-mods.png,f
+Docs/development/img/dev-install-oldschool.png,f
+Docs/development/img/dev-install.png,f
+Docs/development/img/dev-jasp.png,f
+Docs/development/img/extra-mods.png,f
+Docs/development/img/git-guide,d
+Docs/development/img/git-guide/successful-checks.png,f
+Docs/development/img/installation-fail.png,f
+Docs/development/img/nominaltext.png,f
+Docs/development/img/puzzle.svg,f
+Docs/development/img/qml-guide,d
+Docs/development/img/qml-guide/AssignedVariablesList_example_1.png,f
+Docs/development/img/qml-guide/AssignedVariablesList_example_2.png,f
+Docs/development/img/qml-guide/CheckBox_example_1.png,f
+Docs/development/img/qml-guide/CheckBox_example_2.png,f
+Docs/development/img/qml-guide/DoubleField_example_1.png,f
+Docs/development/img/qml-guide/DoubleField_example_2.png,f
+Docs/development/img/qml-guide/DropDown_example_1.png,f
+Docs/development/img/qml-guide/DropDown_example_2.png,f
+Docs/development/img/qml-guide/ExpanderButton_example_1.png,f
+Docs/development/img/qml-guide/Group_example_1.png,f
+Docs/development/img/qml-guide/InputListView_Example.png,f
+Docs/development/img/qml-guide/IntegerField_example_1.png,f
+Docs/development/img/qml-guide/IntegerField_example_2.png,f
+Docs/development/img/qml-guide/PercentField_example_1.png,f
+Docs/development/img/qml-guide/RadioButton_example_1.png,f
+Docs/development/img/qml-guide/RadioButton_example_2.png,f
+Docs/development/img/qml-guide/RepeatedMeasuresFactorsList_example_1.png,f
+Docs/development/img/qml-guide/RowComponents_example.png,f
+Docs/development/img/qml-guide/Slider_example_1.png,f
+Docs/development/img/qml-guide/TableView_Example.png,f
+Docs/development/img/qml-guide/TextField_example_1.png,f
+Docs/development/img/qml-guide/availableVariablesList_example_1_1.png,f
+Docs/development/img/qml-guide/availableVariablesList_example_1_2.png,f
+Docs/development/img/qml-guide/general_example.png,f
+Docs/development/img/r-guide,d
+Docs/development/img/r-guide/example_visual_grouping.png,f
+Docs/development/img/self-signing-macos,d
+Docs/development/img/self-signing-macos/CertificateCreation00.png,f
+Docs/development/img/self-signing-macos/CertificateCreation01.png,f
+Docs/development/img/self-signing-macos/IdentityProperty.png,f
+Docs/development/img/self-signing-macos/keychainJaspByJoris.png,f
+Docs/development/img/upgrades,d
+Docs/development/img/upgrades/ControlMessageInSection.png,f
+Docs/development/img/upgrades/FormMessageAndTwoControlMessages.png,f
+Docs/development/img/upgrades/SectionFoldedWarningGlow.png,f
+Docs/development/img/windows-sign,d
+Docs/development/img/windows-sign/CantInstallJASP.png,f
+Docs/development/img/windows-sign/CertificateImportWizard_LocalMachine.png,f
+Docs/development/img/windows-sign/CertificateImportWizard_TrustedRootCertificationAuthorities.png,f
+Docs/development/jasp-background-materials.md,f
+Docs/development/jasp-build-guide-linux.md,f
+Docs/development/jasp-build-guide-macos.md,f
+Docs/development/jasp-build-guide-windows.md,f
+Docs/development/jasp-building-guide.md,f
+Docs/development/jasp-error-list.md,f
+Docs/development/jasp-guideline-translators.md,f
+Docs/development/jasp-human-guide.md,f
+Docs/development/jasp-licensing.md,f
+Docs/development/jasp-module-structure.md,f
+Docs/development/jasp-module-workflow.md,f
+Docs/development/jasp-modules-tutorial.md,f
+Docs/development/jasp-qml-guide.md,f
+Docs/development/jasp-qml-style-example.qml,f
+Docs/development/jasp-syntax-guide.md,f
+Docs/development/jasp-translation-rules.md,f
+Docs/development/jasp-upgrade-qml.md,f
+Docs/development/msix-nightly-testing.md,f
+Docs/development/project-renaming-options-for-syntax.md,f
+Docs/development/r-analyses-guide.md,f
+Docs/development/r-style-guide.md,f
+Docs/development/r-unit-test-guide.md,f
+Docs/development/r-vs-mpr.md,f
+Docs/development/readme.md,f
+Docs/development/self-signing-macos.md,f
+Docs/development/translate.md,f
+Docs/development/using-development-repository.md,f
+Docs/development/windows-installer.md,f
+Docs/user-guide,d
+Docs/user-guide/logging-enable.png,f
+Docs/user-guide/logging-howto.md,f
+Docs/user-guide/logging-show-log.png,f
+Engine,d
+Engine/CMakeLists.txt,f
+Engine/COPYING,f
+Engine/JASPEngine.exe.manifest,f
+Engine/engine.cpp,f
+Engine/engine.h,f
+Engine/jaspBase,commit
+Engine/jaspModuleBundleManager,commit
+Engine/main.cpp,f
+Modules,d
+Modules/Rcpp_RInside.lock,f
+Modules/install-modules.R.in,f
+Modules/install-renv.R.in,f
+Modules/install-tools.R.in,f
+Modules/modules-settings.json,f
+Modules/remote-bundles.json,f
+NOTICE.txt,f
+QMLComponents,d
+QMLComponents/ALTNavigation,d
+QMLComponents/ALTNavigation/altnavcontrol.cpp,f
+QMLComponents/ALTNavigation/altnavcontrol.h,f
+QMLComponents/ALTNavigation/altnavigation.cpp,f
+QMLComponents/ALTNavigation/altnavigation.h,f
+QMLComponents/ALTNavigation/altnavpostfixassignmentstrategy.cpp,f
+QMLComponents/ALTNavigation/altnavpostfixassignmentstrategy.h,f
+QMLComponents/ALTNavigation/altnavscope.cpp,f
+QMLComponents/ALTNavigation/altnavscope.h,f
+QMLComponents/ALTNavigation/altnavtag.cpp,f
+QMLComponents/ALTNavigation/altnavtag.h,f
+QMLComponents/CMakeLists.txt,f
+QMLComponents/analysisbase.cpp,f
+QMLComponents/analysisbase.h,f
+QMLComponents/analysisform.cpp,f
+QMLComponents/analysisform.h,f
+QMLComponents/boundcontrols,d
+QMLComponents/boundcontrols/boundcontrol.h,f
+QMLComponents/boundcontrols/boundcontrolbase.cpp,f
+QMLComponents/boundcontrols/boundcontrolbase.h,f
+QMLComponents/boundcontrols/boundcontrolcontraststableview.cpp,f
+QMLComponents/boundcontrols/boundcontrolcontraststableview.h,f
+QMLComponents/boundcontrols/boundcontrolfilteredtableview.cpp,f
+QMLComponents/boundcontrols/boundcontrolfilteredtableview.h,f
+QMLComponents/boundcontrols/boundcontrolgridtableview.cpp,f
+QMLComponents/boundcontrols/boundcontrolgridtableview.h,f
+QMLComponents/boundcontrols/boundcontroljagstextarea.cpp,f
+QMLComponents/boundcontrols/boundcontroljagstextarea.h,f
+QMLComponents/boundcontrols/boundcontrollayers.cpp,f
+QMLComponents/boundcontrols/boundcontrollayers.h,f
+QMLComponents/boundcontrols/boundcontrolmeasurescells.cpp,f
+QMLComponents/boundcontrols/boundcontrolmeasurescells.h,f
+QMLComponents/boundcontrols/boundcontrolmultiterms.cpp,f
+QMLComponents/boundcontrols/boundcontrolmultiterms.h,f
+QMLComponents/boundcontrols/boundcontrolrlangtextarea.cpp,f
+QMLComponents/boundcontrols/boundcontrolrlangtextarea.h,f
+QMLComponents/boundcontrols/boundcontrolsourcetextarea.cpp,f
+QMLComponents/boundcontrols/boundcontrolsourcetextarea.h,f
+QMLComponents/boundcontrols/boundcontroltableview.cpp,f
+QMLComponents/boundcontrols/boundcontroltableview.h,f
+QMLComponents/boundcontrols/boundcontrolterms.cpp,f
+QMLComponents/boundcontrols/boundcontrolterms.h,f
+QMLComponents/boundcontrols/boundcontroltextarea.cpp,f
+QMLComponents/boundcontrols/boundcontroltextarea.h,f
+QMLComponents/build_docs.py,f
+QMLComponents/components,d
+QMLComponents/components/JASP,d
+QMLComponents/components/JASP/Controls,d
+QMLComponents/components/JASP/Controls/ALTNavTag.qml,f
+QMLComponents/components/JASP/Controls/AddColumnField.qml,f
+QMLComponents/components/JASP/Controls/AllowedTypeIcons.qml,f
+QMLComponents/components/JASP/Controls/AssignButton.qml,f
+QMLComponents/components/JASP/Controls/AssignedPairsVariablesList.qml,f
+QMLComponents/components/JASP/Controls/AssignedRepeatedMeasuresCells.qml,f
+QMLComponents/components/JASP/Controls/AssignedVariablesList.qml,f
+QMLComponents/components/JASP/Controls/AvailableVariablesList.qml,f
+QMLComponents/components/JASP/Controls/BasicThreeButtonTableView.qml,f
+QMLComponents/components/JASP/Controls/BayesFactorType.qml,f
+QMLComponents/components/JASP/Controls/Button.qml,f
+QMLComponents/components/JASP/Controls/CIField.qml,f
+QMLComponents/components/JASP/Controls/CheckBox.qml,f
+QMLComponents/components/JASP/Controls/CheckColumnIsFreeOrMineField.qml,f
+QMLComponents/components/JASP/Controls/Chi2TestTableView.qml,f
+QMLComponents/components/JASP/Controls/ColorPalette.qml,f
+QMLComponents/components/JASP/Controls/ColorPicker.qml,f
+QMLComponents/components/JASP/Controls/ColumnLayout.qml,f
+QMLComponents/components/JASP/Controls/ComponentsList.qml,f
+QMLComponents/components/JASP/Controls/ComputedColumnField.qml,f
+QMLComponents/components/JASP/Controls/ContrastsList.qml,f
+QMLComponents/components/JASP/Controls/ControlErrorMessage.qml,f
+QMLComponents/components/JASP/Controls/CrossButton.qml,f
+QMLComponents/components/JASP/Controls/CustomContrastsTableView.qml,f
+QMLComponents/components/JASP/Controls/Divider.qml,f
+QMLComponents/components/JASP/Controls/DoubleField.qml,f
+QMLComponents/components/JASP/Controls/DropDown.qml,f
+QMLComponents/components/JASP/Controls/FactorLevelList.qml,f
+QMLComponents/components/JASP/Controls/FactorsForm.qml,f
+QMLComponents/components/JASP/Controls/FactorsList.qml,f
+QMLComponents/components/JASP/Controls/FileSelector.qml,f
+QMLComponents/components/JASP/Controls/Form.qml,f
+QMLComponents/components/JASP/Controls/FormulaField.qml,f
+QMLComponents/components/JASP/Controls/GridLayout.qml,f
+QMLComponents/components/JASP/Controls/Group.qml,f
+QMLComponents/components/JASP/Controls/HelpButton.qml,f
+QMLComponents/components/JASP/Controls/InputListView.qml,f
+QMLComponents/components/JASP/Controls/IntegerField.qml,f
+QMLComponents/components/JASP/Controls/JAGSTextArea.qml,f
+QMLComponents/components/JASP/Controls/JASPScrollBar.qml,f
+QMLComponents/components/JASP/Controls/JagsTableView.qml,f
+QMLComponents/components/JASP/Controls/Label.qml,f
+QMLComponents/components/JASP/Controls/MenuButton.qml,f
+QMLComponents/components/JASP/Controls/ModelTermsList.qml,f
+QMLComponents/components/JASP/Controls/PercentField.qml,f
+QMLComponents/components/JASP/Controls/RadioButton.qml,f
+QMLComponents/components/JASP/Controls/RadioButtonGroup.qml,f
+QMLComponents/components/JASP/Controls/RectangularButton.qml,f
+QMLComponents/components/JASP/Controls/RoundedButton.qml,f
+QMLComponents/components/JASP/Controls/RowLayout.qml,f
+QMLComponents/components/JASP/Controls/ScrollMoreIndicator.qml,f
+QMLComponents/components/JASP/Controls/Section.qml,f
+QMLComponents/components/JASP/Controls/SetSeed.qml,f
+QMLComponents/components/JASP/Controls/SimpleTableView.qml,f
+QMLComponents/components/JASP/Controls/Slider.qml,f
+QMLComponents/components/JASP/Controls/SortMenuButton.qml,f
+QMLComponents/components/JASP/Controls/SubjectivePriors.qml,f
+QMLComponents/components/JASP/Controls/Switch.qml,f
+QMLComponents/components/JASP/Controls/TabView.qml,f
+QMLComponents/components/JASP/Controls/TableView.qml,f
+QMLComponents/components/JASP/Controls/Text.qml,f
+QMLComponents/components/JASP/Controls/TextArea.qml,f
+QMLComponents/components/JASP/Controls/TextField.qml,f
+QMLComponents/components/JASP/Controls/VariablesForm.qml,f
+QMLComponents/components/JASP/Controls/VariablesList.qml,f
+QMLComponents/components/JASP/Controls/qmldir,f
+QMLComponents/components/JASP/Controls/tableviewcolumn.qmodel,f
+QMLComponents/controls,d
+QMLComponents/controls/checkboxbase.cpp,f
+QMLComponents/controls/checkboxbase.h,f
+QMLComponents/controls/colorpickerbase.cpp,f
+QMLComponents/controls/colorpickerbase.h,f
+QMLComponents/controls/comboboxbase.cpp,f
+QMLComponents/controls/comboboxbase.h,f
+QMLComponents/controls/componentslistbase.cpp,f
+QMLComponents/controls/componentslistbase.h,f
+QMLComponents/controls/expanderbuttonbase.cpp,f
+QMLComponents/controls/expanderbuttonbase.h,f
+QMLComponents/controls/factorlevellistbase.cpp,f
+QMLComponents/controls/factorlevellistbase.h,f
+QMLComponents/controls/factorsformbase.cpp,f
+QMLComponents/controls/factorsformbase.h,f
+QMLComponents/controls/groupboxbase.cpp,f
+QMLComponents/controls/groupboxbase.h,f
+QMLComponents/controls/inputlistbase.cpp,f
+QMLComponents/controls/inputlistbase.h,f
+QMLComponents/controls/jaspcontrol.cpp,f
+QMLComponents/controls/jaspcontrol.h,f
+QMLComponents/controls/jaspdoublevalidator.cpp,f
+QMLComponents/controls/jaspdoublevalidator.h,f
+QMLComponents/controls/jasplistcontrol.cpp,f
+QMLComponents/controls/jasplistcontrol.h,f
+QMLComponents/controls/radiobuttonbase.cpp,f
+QMLComponents/controls/radiobuttonbase.h,f
+QMLComponents/controls/radiobuttonsgroupbase.cpp,f
+QMLComponents/controls/radiobuttonsgroupbase.h,f
+QMLComponents/controls/rowcontrols.cpp,f
+QMLComponents/controls/rowcontrols.h,f
+QMLComponents/controls/rsyntaxhighlighter.cpp,f
+QMLComponents/controls/rsyntaxhighlighter.h,f
+QMLComponents/controls/sliderbase.cpp,f
+QMLComponents/controls/sliderbase.h,f
+QMLComponents/controls/sourceitem.cpp,f
+QMLComponents/controls/sourceitem.h,f
+QMLComponents/controls/tableviewbase.cpp,f
+QMLComponents/controls/tableviewbase.h,f
+QMLComponents/controls/textareabase.cpp,f
+QMLComponents/controls/textareabase.h,f
+QMLComponents/controls/textinputbase.cpp,f
+QMLComponents/controls/textinputbase.h,f
+QMLComponents/controls/variablesformbase.cpp,f
+QMLComponents/controls/variablesformbase.h,f
+QMLComponents/controls/variableslistbase.cpp,f
+QMLComponents/controls/variableslistbase.h,f
+QMLComponents/datasetprovider.cpp,f
+QMLComponents/datasetprovider.h,f
+QMLComponents/datasetviewbase.cpp,f
+QMLComponents/datasetviewbase.h,f
+QMLComponents/doc,d
+QMLComponents/doc/CONTRIBUTING.md,f
+QMLComponents/doc/README.md,f
+QMLComponents/doc/fix-markdown.sh,f
+QMLComponents/doc/html_out,d
+QMLComponents/doc/html_out/index.html,f
+QMLComponents/doc/html_out/jasp-controls-qmlmodule.html,f
+QMLComponents/doc/html_out/jasp-qml.index,f
+QMLComponents/doc/html_out/jasp.qhp,f
+QMLComponents/doc/html_out/qml-jasp-controls-addcolumnfield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-addcolumnfield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-allowedtypeicons-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-allowedtypeicons.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignbutton-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignbutton.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignedpairsvariableslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignedpairsvariableslist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignedrepeatedmeasurescells-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignedrepeatedmeasurescells.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignedvariableslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-assignedvariableslist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-availablevariableslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-availablevariableslist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-basicthreebuttontableview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-basicthreebuttontableview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-bayesfactortype-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-bayesfactortype.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-button-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-button.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-checkbox-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-checkbox.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-checkcolumnisfreeorminefield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-checkcolumnisfreeorminefield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-chi2testtableview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-chi2testtableview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-cifield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-cifield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-colorpalette-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-colorpalette.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-columnlayout-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-columnlayout.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-componentslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-componentslist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-computedcolumnfield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-computedcolumnfield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-contrastslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-contrastslist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-controlerrormessage-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-controlerrormessage.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-customcontraststableview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-customcontraststableview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-divider-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-divider.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-doublefield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-doublefield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-dropdown-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-dropdown.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-factorlevellist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-factorlevellist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-factorsform-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-factorsform.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-factorslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-factorslist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-fileselector-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-fileselector.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-form-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-form.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-formulafield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-formulafield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-gridlayout-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-gridlayout.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-group-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-group.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-inputlistview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-inputlistview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-integerfield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-integerfield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-jagstableview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-jagstableview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-jagstextarea-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-jagstextarea.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-label-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-label.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-modeltermslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-modeltermslist.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-percentfield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-percentfield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-radiobutton-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-radiobutton.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-radiobuttongroup-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-radiobuttongroup.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-rowlayout-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-rowlayout.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-section-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-section.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-setseed-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-setseed.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-simpletableview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-simpletableview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-slider-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-slider.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-subjectivepriors-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-subjectivepriors.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-switch-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-switch.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-tableview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-tableview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-tabview-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-tabview.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-text-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-text.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-textarea-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-textarea.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-textfield-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-textfield.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-variablesform-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-variablesform.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-variableslist-members.html,f
+QMLComponents/doc/html_out/qml-jasp-controls-variableslist.html,f
+QMLComponents/doc/html_out/style,d
+QMLComponents/doc/html_out/style/style.css,f
+QMLComponents/doc/html_out/test.html,f
+QMLComponents/doc/index.qdoc,f
+QMLComponents/doc/jasp_qml.qdocconf,f
+QMLComponents/doc/md_out,d
+QMLComponents/doc/md_out/index.md,f
+QMLComponents/doc/md_out/jasp-controls-qmlmodule.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-addcolumnfield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-addcolumnfield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-allowedtypeicons-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-allowedtypeicons.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignbutton-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignbutton.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignedpairsvariableslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignedpairsvariableslist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignedrepeatedmeasurescells-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignedrepeatedmeasurescells.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignedvariableslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-assignedvariableslist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-availablevariableslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-availablevariableslist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-basicthreebuttontableview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-basicthreebuttontableview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-bayesfactortype-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-bayesfactortype.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-button-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-button.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-checkbox-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-checkbox.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-checkcolumnisfreeorminefield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-checkcolumnisfreeorminefield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-chi2testtableview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-chi2testtableview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-cifield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-cifield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-colorpalette-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-colorpalette.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-columnlayout-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-columnlayout.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-componentslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-componentslist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-computedcolumnfield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-computedcolumnfield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-contrastslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-contrastslist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-controlerrormessage-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-controlerrormessage.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-customcontraststableview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-customcontraststableview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-divider-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-divider.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-doublefield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-doublefield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-dropdown-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-dropdown.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-factorlevellist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-factorlevellist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-factorsform-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-factorsform.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-factorslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-factorslist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-fileselector-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-fileselector.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-form-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-form.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-formulafield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-formulafield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-gridlayout-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-gridlayout.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-group-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-group.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-inputlistview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-inputlistview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-integerfield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-integerfield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-jagstableview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-jagstableview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-jagstextarea-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-jagstextarea.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-label-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-label.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-modeltermslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-modeltermslist.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-percentfield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-percentfield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-radiobutton-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-radiobutton.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-radiobuttongroup-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-radiobuttongroup.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-rowlayout-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-rowlayout.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-section-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-section.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-setseed-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-setseed.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-simpletableview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-simpletableview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-slider-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-slider.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-subjectivepriors-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-subjectivepriors.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-switch-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-switch.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-tableview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-tableview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-tabview-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-tabview.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-text-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-text.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-textarea-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-textarea.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-textfield-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-textfield.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-variablesform-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-variablesform.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-variableslist-members.md,f
+QMLComponents/doc/md_out/qml-jasp-controls-variableslist.md,f
+QMLComponents/doc/md_out/test.md,f
+QMLComponents/doc/module.qdoc,f
+QMLComponents/doc/style.css,f
+QMLComponents/doc/test.qdoc,f
+QMLComponents/icons,d
+QMLComponents/icons/FlexplotLogo.svg,f
+QMLComponents/icons/MixedModels_bayesian.svg,f
+QMLComponents/icons/MixedModels_classical.svg,f
+QMLComponents/icons/analysis-JAGS.svg,f
+QMLComponents/icons/audit-estimation.svg,f
+QMLComponents/icons/audit-other.svg,f
+QMLComponents/icons/audit-selection.svg,f
+QMLComponents/icons/darkTheme,d
+QMLComponents/icons/darkTheme/ConditionBy.png,f
+QMLComponents/icons/darkTheme/JASP-logo_blue.svg,f
+QMLComponents/icons/darkTheme/JASP_logo_gray.svg,f
+QMLComponents/icons/darkTheme/JASP_logo_green.svg,f
+QMLComponents/icons/darkTheme/NotR.png,f
+QMLComponents/icons/darkTheme/QuestionMark.png,f
+QMLComponents/icons/darkTheme/R-roundbutton-disabled.svg,f
+QMLComponents/icons/darkTheme/R-roundbutton.svg,f
+QMLComponents/icons/darkTheme/R.png,f
+QMLComponents/icons/darkTheme/Rlogo.svg,f
+QMLComponents/icons/darkTheme/addition-sign-small-green.svg,f
+QMLComponents/icons/darkTheme/addition-sign-small.svg,f
+QMLComponents/icons/darkTheme/addition-sign.svg,f
+QMLComponents/icons/darkTheme/and.png,f
+QMLComponents/icons/darkTheme/arrow-down.png,f
+QMLComponents/icons/darkTheme/arrow-left.png,f
+QMLComponents/icons/darkTheme/arrow-reverse.png,f
+QMLComponents/icons/darkTheme/arrow-right.png,f
+QMLComponents/icons/darkTheme/arrow-up.png,f
+QMLComponents/icons/darkTheme/check-mark.png,f
+QMLComponents/icons/darkTheme/cite.png,f
+QMLComponents/icons/darkTheme/cite.svg,f
+QMLComponents/icons/darkTheme/close-button-black.png,f
+QMLComponents/icons/darkTheme/close-button.png,f
+QMLComponents/icons/darkTheme/code-icon.png,f
+QMLComponents/icons/darkTheme/collapse.png,f
+QMLComponents/icons/darkTheme/columnConstructorBackground.png,f
+QMLComponents/icons/darkTheme/computed.png,f
+QMLComponents/icons/darkTheme/copy.png,f
+QMLComponents/icons/darkTheme/create-folder.png,f
+QMLComponents/icons/darkTheme/cross-sign-small-red.svg,f
+QMLComponents/icons/darkTheme/cross.png,f
+QMLComponents/icons/darkTheme/data-button-erase.svg,f
+QMLComponents/icons/darkTheme/data-button-insert.svg,f
+QMLComponents/icons/darkTheme/data-button-internal.svg,f
+QMLComponents/icons/darkTheme/data-button-new.svg,f
+QMLComponents/icons/darkTheme/data-button-resize.svg,f
+QMLComponents/icons/darkTheme/data-button-sync-off.svg,f
+QMLComponents/icons/darkTheme/data-button-sync-on.svg,f
+QMLComponents/icons/darkTheme/data-button-undo-redo.svg,f
+QMLComponents/icons/darkTheme/data-button.svg,f
+QMLComponents/icons/darkTheme/delete_icon.png,f
+QMLComponents/icons/darkTheme/delete_icon_gray.png,f
+QMLComponents/icons/darkTheme/divide.png,f
+QMLComponents/icons/darkTheme/document-save-as.png,f
+QMLComponents/icons/darkTheme/duplicate.svg,f
+QMLComponents/icons/darkTheme/duplicate_disabled.svg,f
+QMLComponents/icons/darkTheme/edit-pencil.png,f
+QMLComponents/icons/darkTheme/editImage.png,f
+QMLComponents/icons/darkTheme/equal.png,f
+QMLComponents/icons/darkTheme/eraser.png,f
+QMLComponents/icons/darkTheme/eraser_all.png,f
+QMLComponents/icons/darkTheme/error.png,f
+QMLComponents/icons/darkTheme/exclamation.svg,f
+QMLComponents/icons/darkTheme/expand.png,f
+QMLComponents/icons/darkTheme/expanded.png,f
+QMLComponents/icons/darkTheme/expander-arrow-down-disabled.png,f
+QMLComponents/icons/darkTheme/expander-arrow-down-hover.png,f
+QMLComponents/icons/darkTheme/expander-arrow-down.png,f
+QMLComponents/icons/darkTheme/expander-arrow-up-disabled.png,f
+QMLComponents/icons/darkTheme/expander-arrow-up-hover.png,f
+QMLComponents/icons/darkTheme/expander-arrow-up.png,f
+QMLComponents/icons/darkTheme/eyeClosed.png,f
+QMLComponents/icons/darkTheme/eyeOpen.png,f
+QMLComponents/icons/darkTheme/file-jasp.svg,f
+QMLComponents/icons/darkTheme/filter.png,f
+QMLComponents/icons/darkTheme/filterConstructorBackground.png,f
+QMLComponents/icons/darkTheme/folder.svg,f
+QMLComponents/icons/darkTheme/gear.svg,f
+QMLComponents/icons/darkTheme/greaterThan.png,f
+QMLComponents/icons/darkTheme/greaterThanEqual.png,f
+QMLComponents/icons/darkTheme/info-button-black.png,f
+QMLComponents/icons/darkTheme/info-button.png,f
+QMLComponents/icons/darkTheme/install_icon.png,f
+QMLComponents/icons/darkTheme/jasp-logo-black-pro.svg,f
+QMLComponents/icons/darkTheme/jasp-logo-black.svg,f
+QMLComponents/icons/darkTheme/jasp-logo-pro.svg,f
+QMLComponents/icons/darkTheme/jasp-logo.svg,f
+QMLComponents/icons/darkTheme/jasp-wave-down-blue-120.svg,f
+QMLComponents/icons/darkTheme/jasp-wave-down-pro-120.svg,f
+QMLComponents/icons/darkTheme/jasp-wave-up-green-120.svg,f
+QMLComponents/icons/darkTheme/jasp-wave-up-pro-120.svg,f
+QMLComponents/icons/darkTheme/large-arrow-right-selected.png,f
+QMLComponents/icons/darkTheme/large-arrow-right.png,f
+QMLComponents/icons/darkTheme/lessThan.png,f
+QMLComponents/icons/darkTheme/lessThanEqual.png,f
+QMLComponents/icons/darkTheme/loading.svg,f
+QMLComponents/icons/darkTheme/menu-cells-clear.svg,f
+QMLComponents/icons/darkTheme/menu-column-insert-after.svg,f
+QMLComponents/icons/darkTheme/menu-column-insert-before.svg,f
+QMLComponents/icons/darkTheme/menu-column-order-by-values.svg,f
+QMLComponents/icons/darkTheme/menu-column-remove.svg,f
+QMLComponents/icons/darkTheme/menu-column-reverse-values.svg,f
+QMLComponents/icons/darkTheme/menu-column-select.svg,f
+QMLComponents/icons/darkTheme/menu-data-copy.svg,f
+QMLComponents/icons/darkTheme/menu-data-cut.svg,f
+QMLComponents/icons/darkTheme/menu-data-paste.svg,f
+QMLComponents/icons/darkTheme/menu-redo.svg,f
+QMLComponents/icons/darkTheme/menu-row-insert-after.svg,f
+QMLComponents/icons/darkTheme/menu-row-insert-before.svg,f
+QMLComponents/icons/darkTheme/menu-row-remove.svg,f
+QMLComponents/icons/darkTheme/menu-row-select.svg,f
+QMLComponents/icons/darkTheme/menu-select-all.svg,f
+QMLComponents/icons/darkTheme/menu-undo.svg,f
+QMLComponents/icons/darkTheme/minus.png,f
+QMLComponents/icons/darkTheme/modulo.png,f
+QMLComponents/icons/darkTheme/multiply.png,f
+QMLComponents/icons/darkTheme/negative.png,f
+QMLComponents/icons/darkTheme/notEqual.png,f
+QMLComponents/icons/darkTheme/or.png,f
+QMLComponents/icons/darkTheme/osf-logo.png,f
+QMLComponents/icons/darkTheme/plus.png,f
+QMLComponents/icons/darkTheme/product.png,f
+QMLComponents/icons/darkTheme/redo.svg,f
+QMLComponents/icons/darkTheme/right-arrow.png,f
+QMLComponents/icons/darkTheme/rootHead.png,f
+QMLComponents/icons/darkTheme/rootTail.png,f
+QMLComponents/icons/darkTheme/round_addition.png,f
+QMLComponents/icons/darkTheme/round_addition_disabled.png,f
+QMLComponents/icons/darkTheme/sigma.png,f
+QMLComponents/icons/darkTheme/sort-az.png,f
+QMLComponents/icons/darkTheme/sort-za.png,f
+QMLComponents/icons/darkTheme/spreadsheet.svg,f
+QMLComponents/icons/darkTheme/sqrtSelector.png,f
+QMLComponents/icons/darkTheme/square_trashcan.png,f
+QMLComponents/icons/darkTheme/subtraction-sign-small.svg,f
+QMLComponents/icons/darkTheme/subtraction-sign.svg,f
+QMLComponents/icons/darkTheme/sum.png,f
+QMLComponents/icons/darkTheme/summarize.svg,f
+QMLComponents/icons/darkTheme/toolbutton-menu-indicator.svg,f
+QMLComponents/icons/darkTheme/trashcan.png,f
+QMLComponents/icons/darkTheme/trashcan.svg,f
+QMLComponents/icons/darkTheme/trashcan_open.png,f
+QMLComponents/icons/darkTheme/trashcan_open.svg,f
+QMLComponents/icons/darkTheme/ul-orange-dot.png,f
+QMLComponents/icons/darkTheme/undo.svg,f
+QMLComponents/icons/darkTheme/variable-nominal-disabled.svg,f
+QMLComponents/icons/darkTheme/variable-nominal-inactive.svg,f
+QMLComponents/icons/darkTheme/variable-nominal-text-inactive.svg,f
+QMLComponents/icons/darkTheme/variable-nominal-text-transformed.svg,f
+QMLComponents/icons/darkTheme/variable-nominal-text.svg,f
+QMLComponents/icons/darkTheme/variable-nominal-transformed.svg,f
+QMLComponents/icons/darkTheme/variable-nominal.svg,f
+QMLComponents/icons/darkTheme/variable-ordinal-disabled.svg,f
+QMLComponents/icons/darkTheme/variable-ordinal-inactive.svg,f
+QMLComponents/icons/darkTheme/variable-ordinal-transformed.svg,f
+QMLComponents/icons/darkTheme/variable-ordinal.svg,f
+QMLComponents/icons/darkTheme/variable-scale-disabled.svg,f
+QMLComponents/icons/darkTheme/variable-scale-inactive.svg,f
+QMLComponents/icons/darkTheme/variable-scale-transformed.svg,f
+QMLComponents/icons/darkTheme/variable-scale.svg,f
+QMLComponents/icons/darkTheme/variance.png,f
+QMLComponents/icons/darkTheme/workspace-tools.svg,f
+QMLComponents/icons/discoverdistributions-continuousDist.svg,f
+QMLComponents/icons/discoverdistributions-discreteDist.svg,f
+QMLComponents/icons/discoverdistributions-distributions.svg,f
+QMLComponents/icons/equivalence-module.svg,f
+QMLComponents/icons/learn-bayes.svg,f
+QMLComponents/icons/lightTheme,d
+QMLComponents/icons/lightTheme/ConditionBy.png,f
+QMLComponents/icons/lightTheme/JASP-logo_blue.svg,f
+QMLComponents/icons/lightTheme/JASP_logo_gray.svg,f
+QMLComponents/icons/lightTheme/JASP_logo_green.svg,f
+QMLComponents/icons/lightTheme/NotR.png,f
+QMLComponents/icons/lightTheme/QuestionMark.png,f
+QMLComponents/icons/lightTheme/R-roundbutton-disabled.svg,f
+QMLComponents/icons/lightTheme/R-roundbutton.svg,f
+QMLComponents/icons/lightTheme/R.png,f
+QMLComponents/icons/lightTheme/Rlogo.svg,f
+QMLComponents/icons/lightTheme/addition-sign-small-green.svg,f
+QMLComponents/icons/lightTheme/addition-sign-small.svg,f
+QMLComponents/icons/lightTheme/addition-sign.svg,f
+QMLComponents/icons/lightTheme/and.png,f
+QMLComponents/icons/lightTheme/arrow-down.png,f
+QMLComponents/icons/lightTheme/arrow-left.png,f
+QMLComponents/icons/lightTheme/arrow-reverse.png,f
+QMLComponents/icons/lightTheme/arrow-right.png,f
+QMLComponents/icons/lightTheme/arrow-up.png,f
+QMLComponents/icons/lightTheme/check-mark.png,f
+QMLComponents/icons/lightTheme/cite.png,f
+QMLComponents/icons/lightTheme/cite.svg,f
+QMLComponents/icons/lightTheme/close-button-black.png,f
+QMLComponents/icons/lightTheme/close-button.png,f
+QMLComponents/icons/lightTheme/code-icon.png,f
+QMLComponents/icons/lightTheme/collapse.png,f
+QMLComponents/icons/lightTheme/columnConstructorBackground.png,f
+QMLComponents/icons/lightTheme/computed.png,f
+QMLComponents/icons/lightTheme/copy.png,f
+QMLComponents/icons/lightTheme/create-folder.png,f
+QMLComponents/icons/lightTheme/cross-sign-small-red.svg,f
+QMLComponents/icons/lightTheme/cross.png,f
+QMLComponents/icons/lightTheme/data-button-erase.svg,f
+QMLComponents/icons/lightTheme/data-button-insert.svg,f
+QMLComponents/icons/lightTheme/data-button-new.svg,f
+QMLComponents/icons/lightTheme/data-button-resize.svg,f
+QMLComponents/icons/lightTheme/data-button-sync-off.svg,f
+QMLComponents/icons/lightTheme/data-button-sync-on.svg,f
+QMLComponents/icons/lightTheme/data-button-undo-redo.svg,f
+QMLComponents/icons/lightTheme/data-button.svg,f
+QMLComponents/icons/lightTheme/delete_icon.png,f
+QMLComponents/icons/lightTheme/delete_icon_gray.png,f
+QMLComponents/icons/lightTheme/divide.png,f
+QMLComponents/icons/lightTheme/document-save-as.png,f
+QMLComponents/icons/lightTheme/duplicate.svg,f
+QMLComponents/icons/lightTheme/duplicate_disabled.svg,f
+QMLComponents/icons/lightTheme/edit-pencil.png,f
+QMLComponents/icons/lightTheme/editImage.png,f
+QMLComponents/icons/lightTheme/equal.png,f
+QMLComponents/icons/lightTheme/eraser.png,f
+QMLComponents/icons/lightTheme/eraser_all.png,f
+QMLComponents/icons/lightTheme/error.png,f
+QMLComponents/icons/lightTheme/exclamation.svg,f
+QMLComponents/icons/lightTheme/expand.png,f
+QMLComponents/icons/lightTheme/expanded.png,f
+QMLComponents/icons/lightTheme/expander-arrow-down-disabled.png,f
+QMLComponents/icons/lightTheme/expander-arrow-down-hover.png,f
+QMLComponents/icons/lightTheme/expander-arrow-down.png,f
+QMLComponents/icons/lightTheme/expander-arrow-up-disabled.png,f
+QMLComponents/icons/lightTheme/expander-arrow-up-hover.png,f
+QMLComponents/icons/lightTheme/expander-arrow-up.png,f
+QMLComponents/icons/lightTheme/eyeClosed.png,f
+QMLComponents/icons/lightTheme/eyeOpen.png,f
+QMLComponents/icons/lightTheme/file-jasp.svg,f
+QMLComponents/icons/lightTheme/filter.png,f
+QMLComponents/icons/lightTheme/filterConstructorBackground.png,f
+QMLComponents/icons/lightTheme/folder.svg,f
+QMLComponents/icons/lightTheme/gear.svg,f
+QMLComponents/icons/lightTheme/greaterThan.png,f
+QMLComponents/icons/lightTheme/greaterThanEqual.png,f
+QMLComponents/icons/lightTheme/info-button-black.png,f
+QMLComponents/icons/lightTheme/info-button.png,f
+QMLComponents/icons/lightTheme/install_icon.png,f
+QMLComponents/icons/lightTheme/jasp-logo-black-pro.svg,f
+QMLComponents/icons/lightTheme/jasp-logo-black.svg,f
+QMLComponents/icons/lightTheme/jasp-logo-pro.svg,f
+QMLComponents/icons/lightTheme/jasp-logo.svg,f
+QMLComponents/icons/lightTheme/jasp-wave-down-blue-120.svg,f
+QMLComponents/icons/lightTheme/jasp-wave-down-pro-120.svg,f
+QMLComponents/icons/lightTheme/jasp-wave-up-green-120.svg,f
+QMLComponents/icons/lightTheme/jasp-wave-up-pro-120.svg,f
+QMLComponents/icons/lightTheme/large-arrow-right-selected.png,f
+QMLComponents/icons/lightTheme/large-arrow-right.png,f
+QMLComponents/icons/lightTheme/lessThan.png,f
+QMLComponents/icons/lightTheme/lessThanEqual.png,f
+QMLComponents/icons/lightTheme/loading.svg,f
+QMLComponents/icons/lightTheme/menu-cells-clear.svg,f
+QMLComponents/icons/lightTheme/menu-column-insert-after.svg,f
+QMLComponents/icons/lightTheme/menu-column-insert-before.svg,f
+QMLComponents/icons/lightTheme/menu-column-order-by-values.svg,f
+QMLComponents/icons/lightTheme/menu-column-remove.svg,f
+QMLComponents/icons/lightTheme/menu-column-reverse-values.svg,f
+QMLComponents/icons/lightTheme/menu-column-select.svg,f
+QMLComponents/icons/lightTheme/menu-data-copy.svg,f
+QMLComponents/icons/lightTheme/menu-data-cut.svg,f
+QMLComponents/icons/lightTheme/menu-data-paste.svg,f
+QMLComponents/icons/lightTheme/menu-redo.svg,f
+QMLComponents/icons/lightTheme/menu-row-insert-after.svg,f
+QMLComponents/icons/lightTheme/menu-row-insert-before.svg,f
+QMLComponents/icons/lightTheme/menu-row-remove.svg,f
+QMLComponents/icons/lightTheme/menu-row-select.svg,f
+QMLComponents/icons/lightTheme/menu-select-all.svg,f
+QMLComponents/icons/lightTheme/menu-undo.svg,f
+QMLComponents/icons/lightTheme/minus.png,f
+QMLComponents/icons/lightTheme/modulo.png,f
+QMLComponents/icons/lightTheme/multiply.png,f
+QMLComponents/icons/lightTheme/negative.png,f
+QMLComponents/icons/lightTheme/notEqual.png,f
+QMLComponents/icons/lightTheme/or.png,f
+QMLComponents/icons/lightTheme/osf-logo.png,f
+QMLComponents/icons/lightTheme/plus.png,f
+QMLComponents/icons/lightTheme/product.png,f
+QMLComponents/icons/lightTheme/redo.svg,f
+QMLComponents/icons/lightTheme/right-arrow.png,f
+QMLComponents/icons/lightTheme/rootHead.png,f
+QMLComponents/icons/lightTheme/rootTail.png,f
+QMLComponents/icons/lightTheme/round_addition.png,f
+QMLComponents/icons/lightTheme/round_addition_disabled.png,f
+QMLComponents/icons/lightTheme/sigma.png,f
+QMLComponents/icons/lightTheme/sort-az.png,f
+QMLComponents/icons/lightTheme/sort-za.png,f
+QMLComponents/icons/lightTheme/spreadsheet.svg,f
+QMLComponents/icons/lightTheme/sqrtSelector.png,f
+QMLComponents/icons/lightTheme/square_trashcan.png,f
+QMLComponents/icons/lightTheme/subtraction-sign-small.svg,f
+QMLComponents/icons/lightTheme/subtraction-sign.svg,f
+QMLComponents/icons/lightTheme/sum.png,f
+QMLComponents/icons/lightTheme/summarize.svg,f
+QMLComponents/icons/lightTheme/toolbutton-menu-indicator.svg,f
+QMLComponents/icons/lightTheme/trashcan.png,f
+QMLComponents/icons/lightTheme/trashcan.svg,f
+QMLComponents/icons/lightTheme/trashcan_open.png,f
+QMLComponents/icons/lightTheme/trashcan_open.svg,f
+QMLComponents/icons/lightTheme/ul-orange-dot.png,f
+QMLComponents/icons/lightTheme/undo.svg,f
+QMLComponents/icons/lightTheme/variable-nominal-disabled.svg,f
+QMLComponents/icons/lightTheme/variable-nominal-inactive.svg,f
+QMLComponents/icons/lightTheme/variable-nominal-text-inactive.svg,f
+QMLComponents/icons/lightTheme/variable-nominal-text-transformed.svg,f
+QMLComponents/icons/lightTheme/variable-nominal-text.svg,f
+QMLComponents/icons/lightTheme/variable-nominal-transformed.svg,f
+QMLComponents/icons/lightTheme/variable-nominal.svg,f
+QMLComponents/icons/lightTheme/variable-ordinal-disabled.svg,f
+QMLComponents/icons/lightTheme/variable-ordinal-inactive.svg,f
+QMLComponents/icons/lightTheme/variable-ordinal-transformed.svg,f
+QMLComponents/icons/lightTheme/variable-ordinal.svg,f
+QMLComponents/icons/lightTheme/variable-scale-disabled.svg,f
+QMLComponents/icons/lightTheme/variable-scale-inactive.svg,f
+QMLComponents/icons/lightTheme/variable-scale-transformed.svg,f
+QMLComponents/icons/lightTheme/variable-scale.svg,f
+QMLComponents/icons/lightTheme/variance.png,f
+QMLComponents/icons/lightTheme/workspace-tools.svg,f
+QMLComponents/icons/meta-analysis-bayesian.svg,f
+QMLComponents/icons/reliability_icon_bayesian.svg,f
+QMLComponents/icons/reliability_icon_classic.svg,f
+QMLComponents/jasptheme.cpp,f
+QMLComponents/jasptheme.h,f
+QMLComponents/knownissues.cpp,f
+QMLComponents/knownissues.h,f
+QMLComponents/models,d
+QMLComponents/models/columntypesmodel.cpp,f
+QMLComponents/models/columntypesmodel.h,f
+QMLComponents/models/listmodel.cpp,f
+QMLComponents/models/listmodel.h,f
+QMLComponents/models/listmodelassignedinterface.cpp,f
+QMLComponents/models/listmodelassignedinterface.h,f
+QMLComponents/models/listmodelcustomcontrasts.cpp,f
+QMLComponents/models/listmodelcustomcontrasts.h,f
+QMLComponents/models/listmodeldraggable.cpp,f
+QMLComponents/models/listmodeldraggable.h,f
+QMLComponents/models/listmodelfactorlevels.cpp,f
+QMLComponents/models/listmodelfactorlevels.h,f
+QMLComponents/models/listmodelfactorsform.cpp,f
+QMLComponents/models/listmodelfactorsform.h,f
+QMLComponents/models/listmodelfiltereddataentry.cpp,f
+QMLComponents/models/listmodelfiltereddataentry.h,f
+QMLComponents/models/listmodelgridinput.cpp,f
+QMLComponents/models/listmodelgridinput.h,f
+QMLComponents/models/listmodelinputvalue.cpp,f
+QMLComponents/models/listmodelinputvalue.h,f
+QMLComponents/models/listmodelinteractionassigned.cpp,f
+QMLComponents/models/listmodelinteractionassigned.h,f
+QMLComponents/models/listmodeljagsdatainput.cpp,f
+QMLComponents/models/listmodeljagsdatainput.h,f
+QMLComponents/models/listmodellayersassigned.cpp,f
+QMLComponents/models/listmodellayersassigned.h,f
+QMLComponents/models/listmodelmeasurescellsassigned.cpp,f
+QMLComponents/models/listmodelmeasurescellsassigned.h,f
+QMLComponents/models/listmodelmultinomialchi2test.cpp,f
+QMLComponents/models/listmodelmultinomialchi2test.h,f
+QMLComponents/models/listmodelmultitermsassigned.cpp,f
+QMLComponents/models/listmodelmultitermsassigned.h,f
+QMLComponents/models/listmodeltableviewbase.cpp,f
+QMLComponents/models/listmodeltableviewbase.h,f
+QMLComponents/models/listmodeltermsassigned.cpp,f
+QMLComponents/models/listmodeltermsassigned.h,f
+QMLComponents/models/listmodeltermsavailable.cpp,f
+QMLComponents/models/listmodeltermsavailable.h,f
+QMLComponents/models/sortmenumodel.cpp,f
+QMLComponents/models/sortmenumodel.h,f
+QMLComponents/models/term.cpp,f
+QMLComponents/models/term.h,f
+QMLComponents/models/terms.cpp,f
+QMLComponents/models/terms.h,f
+QMLComponents/modules,d
+QMLComponents/modules/analysisentry.cpp,f
+QMLComponents/modules/analysisentry.h,f
+QMLComponents/modules/description,d
+QMLComponents/modules/description/description.cpp,f
+QMLComponents/modules/description/description.h,f
+QMLComponents/modules/description/descriptionchildbase.cpp,f
+QMLComponents/modules/description/descriptionchildbase.h,f
+QMLComponents/modules/description/entrybase.cpp,f
+QMLComponents/modules/description/entrybase.h,f
+QMLComponents/modules/dynamicmodule.cpp,f
+QMLComponents/modules/dynamicmodule.h,f
+QMLComponents/modules/upgrader,d
+QMLComponents/modules/upgrader/changebase.cpp,f
+QMLComponents/modules/upgrader/changebase.h,f
+QMLComponents/modules/upgrader/changecopy.cpp,f
+QMLComponents/modules/upgrader/changecopy.h,f
+QMLComponents/modules/upgrader/changeincompatible.cpp,f
+QMLComponents/modules/upgrader/changeincompatible.h,f
+QMLComponents/modules/upgrader/changejs.cpp,f
+QMLComponents/modules/upgrader/changejs.h,f
+QMLComponents/modules/upgrader/changeremove.cpp,f
+QMLComponents/modules/upgrader/changeremove.h,f
+QMLComponents/modules/upgrader/changerename.cpp,f
+QMLComponents/modules/upgrader/changerename.h,f
+QMLComponents/modules/upgrader/changesetvalue.cpp,f
+QMLComponents/modules/upgrader/changesetvalue.h,f
+QMLComponents/modules/upgrader/upgrade.cpp,f
+QMLComponents/modules/upgrader/upgrade.h,f
+QMLComponents/modules/upgrader/upgradeDefinitions.cpp,f
+QMLComponents/modules/upgrader/upgradeDefinitions.h,f
+QMLComponents/modules/upgrader/upgradechange.cpp,f
+QMLComponents/modules/upgrader/upgradechange.h,f
+QMLComponents/modules/upgrader/upgrader.cpp,f
+QMLComponents/modules/upgrader/upgrader.h,f
+QMLComponents/modules/upgrader/upgrades.cpp,f
+QMLComponents/modules/upgrader/upgrades.h,f
+QMLComponents/modules/upgrader/upgradestep.cpp,f
+QMLComponents/modules/upgrader/upgradestep.h,f
+QMLComponents/preferencesmodelbase.cpp,f
+QMLComponents/preferencesmodelbase.h,f
+QMLComponents/rsyntax,d
+QMLComponents/rsyntax/formulabase.cpp,f
+QMLComponents/rsyntax/formulabase.h,f
+QMLComponents/rsyntax/formulaparser.cpp,f
+QMLComponents/rsyntax/formulaparser.h,f
+QMLComponents/rsyntax/formulasource.cpp,f
+QMLComponents/rsyntax/formulasource.h,f
+QMLComponents/rsyntax/rsyntax.cpp,f
+QMLComponents/rsyntax/rsyntax.h,f
+QMLComponents/sortable.cpp,f
+QMLComponents/sortable.h,f
+QMLComponents/utilities,d
+QMLComponents/utilities/appdirs.cpp,f
+QMLComponents/utilities/appdirs.h.in,f
+QMLComponents/utilities/desktopcommunicator.cpp,f
+QMLComponents/utilities/desktopcommunicator.h,f
+QMLComponents/utilities/dynamicruntimeenums.cpp,f
+QMLComponents/utilities/dynamicruntimeenums.h,f
+QMLComponents/utilities/dynamicruntimeinfo.cpp,f
+QMLComponents/utilities/dynamicruntimeinfo.h,f
+QMLComponents/utilities/extractarchive.cpp,f
+QMLComponents/utilities/extractarchive.h,f
+QMLComponents/utilities/messageforwarder.cpp,f
+QMLComponents/utilities/messageforwarder.h,f
+QMLComponents/utilities/qmlutils.cpp,f
+QMLComponents/utilities/qmlutils.h,f
+QMLComponents/utilities/qutils.cpp,f
+QMLComponents/utilities/qutils.h,f
+QMLComponents/utilities/simplecrypt.cpp,f
+QMLComponents/utilities/simplecrypt.h,f
+QMLComponents/utilities/utiltypes.cpp,f
+QMLComponents/utilities/utiltypes.h,f
+QMLComponents/variableinfo.cpp,f
+QMLComponents/variableinfo.h,f
+R-Interface,d
+R-Interface/CMakeLists.txt,f
+R-Interface/jasprcpp.cpp,f
+R-Interface/jasprcpp.h,f
+R-Interface/jasprcpp_interface.h,f
+README.md,f
+Resources,d
+Resources/Data Sets,d
+"Resources/Data Sets/Big 5 (Dolan, Oort, Stoel & Wicherts, 2009).csv",f
+"Resources/Data Sets/Bugs (Ryan, Wilde & Crist, 2013).csv",f
+Resources/Data Sets/Data Library,d
+Resources/Data Sets/Data Library/1. Descriptives,d
+Resources/Data Sets/Data Library/1. Descriptives/Boxplot.csv,f
+Resources/Data Sets/Data Library/1. Descriptives/Boxplot.jasp,f
+Resources/Data Sets/Data Library/1. Descriptives/Plot layout.csv,f
+Resources/Data Sets/Data Library/1. Descriptives/Plot layout.jasp,f
+Resources/Data Sets/Data Library/1. Descriptives/Repeated measures.csv,f
+Resources/Data Sets/Data Library/1. Descriptives/Repeated measures.jasp,f
+Resources/Data Sets/Data Library/1. Descriptives/Scatter plot.csv,f
+Resources/Data Sets/Data Library/1. Descriptives/Scatter plot.jasp,f
+Resources/Data Sets/Data Library/1. Descriptives/Sleep.csv,f
+Resources/Data Sets/Data Library/1. Descriptives/Sleep.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning,d
+Resources/Data Sets/Data Library/10. Machine Learning/iris.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/iris.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/penguins.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/penguins.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/policeCadetEvaluation.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/policeCadetEvaluation.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/spiral.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/spiral.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/studentGrades.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/studentGrades.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/telcoCustomerChurn.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/telcoCustomerChurn.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/wine.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/wine.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis,d
+Resources/Data Sets/Data Library/11. Meta-Analysis/Acculturation Mismatch and Intergenerational Cultural Conflict.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Acculturation Mismatch and Intergenerational Cultural Conflict.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Effectiveness of the BCG Vaccine Against Tuberculosis.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Effectiveness of the BCG Vaccine Against Tuberculosis.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Effects of Modified School Calendars on Student Achievement.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Effects of Modified School Calendars on Student Achievement.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/EuroSCORE II.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/EuroSCORE II.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Precognition.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Precognition.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Recidivism and Mental Health in Delinquent Juveniles.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Recidivism and Mental Health in Delinquent Juveniles.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Temporal Trends in Fish Community Structures in French Rivers.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/Temporal Trends in Fish Community Structures in French Rivers.jasp,f
+Resources/Data Sets/Data Library/12. Network Analysis,d
+Resources/Data Sets/Data Library/12. Network Analysis/BFI Network.csv,f
+Resources/Data Sets/Data Library/12. Network Analysis/BFI Network.jasp,f
+Resources/Data Sets/Data Library/13. Reliability,d
+Resources/Data Sets/Data Library/13. Reliability/ADD symptoms.csv,f
+Resources/Data Sets/Data Library/13. Reliability/ADD symptoms.jasp,f
+Resources/Data Sets/Data Library/13. Reliability/ASRM - Mania Scale.csv,f
+Resources/Data Sets/Data Library/13. Reliability/ASRM - Mania Scale.jasp,f
+Resources/Data Sets/Data Library/13. Reliability/Fear of Statistics.csv,f
+Resources/Data Sets/Data Library/13. Reliability/Fear of Statistics.jasp,f
+Resources/Data Sets/Data Library/13. Reliability/Interrater Data from Shrout and Fleiss (1979).csv,f
+Resources/Data Sets/Data Library/13. Reliability/Interrater Data from Shrout and Fleiss (1979).jasp,f
+Resources/Data Sets/Data Library/14. SEM,d
+Resources/Data Sets/Data Library/14. SEM/Grand Point Average.csv,f
+Resources/Data Sets/Data Library/14. SEM/Grand Point Average.jasp,f
+Resources/Data Sets/Data Library/14. SEM/Political Democracy.csv,f
+Resources/Data Sets/Data Library/14. SEM/Political Democracy.jasp,f
+Resources/Data Sets/Data Library/15. Prophet,d
+Resources/Data Sets/Data Library/15. Prophet/JASP Webpage Visits.csv,f
+Resources/Data Sets/Data Library/15. Prophet/JASP Webpage Visits.jasp,f
+Resources/Data Sets/Data Library/16. Circular Statistics,d
+Resources/Data Sets/Data Library/16. Circular Statistics/El Nino.csv,f
+Resources/Data Sets/Data Library/16. Circular Statistics/El Nino.jasp,f
+Resources/Data Sets/Data Library/17. Mixed Models,d
+Resources/Data Sets/Data Library/17. Mixed Models/Larks and Owls.csv,f
+Resources/Data Sets/Data Library/17. Mixed Models/Larks and Owls.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control,d
+Resources/Data Sets/Data Library/18. Quality Control/AttributesAgreementAnalysisLongFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/AttributesAgreementAnalysisLongFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/AttributesAgreementAnalysisWideFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/AttributesAgreementAnalysisWideFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/FactorialDesignAnalysis.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/FactorialDesignAnalysis.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRLongFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRLongFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRNestedLongFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRNestedLongFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRNestedWideFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRNestedWideFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRWideFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/GaugerRWideFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/IndividualChartStages.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/IndividualChartStages.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/LinearityStudy.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/LinearityStudy.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/NPAttributesChart.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/NPAttributesChart.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/PAttributesChart.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/PAttributesChart.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/ProcessCapabilityStudyLongFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/ProcessCapabilityStudyLongFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/ProcessCapabilityStudyWideFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/ProcessCapabilityStudyWideFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/RangeMethodDataLongFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/RangeMethodDataLongFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/RangeMethodDataWideFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/RangeMethodDataWideFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/ResponseSurfaceDesignAnalysis.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/ResponseSurfaceDesignAnalysis.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/SubgroupChartLongFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/SubgroupChartLongFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/SubgroupChartWideFormat.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/SubgroupChartWideFormat.jasp,f
+Resources/Data Sets/Data Library/18. Quality Control/Type1InstrumentCapability.csv,f
+Resources/Data Sets/Data Library/18. Quality Control/Type1InstrumentCapability.jasp,f
+Resources/Data Sets/Data Library/19. Survival,d
+Resources/Data Sets/Data Library/19. Survival/Leukemia.csv,f
+Resources/Data Sets/Data Library/19. Survival/Leukemia.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests,d
+Resources/Data Sets/Data Library/2. T-Tests/Directed Reading Activities.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Directed Reading Activities.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Eye Movements.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Eye Movements.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Invisibility Cloak.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Invisibility Cloak.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Kitchen Rolls.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Kitchen Rolls.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Moon and Aggression.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Moon and Aggression.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Stereograms.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Stereograms.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Weight Gain.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Weight Gain.jasp,f
+Resources/Data Sets/Data Library/20. Process,d
+Resources/Data Sets/Data Library/20. Process/Age and Fatigue.csv,f
+Resources/Data Sets/Data Library/20. Process/Age and Fatigue.jasp,f
+Resources/Data Sets/Data Library/20. Process/Climate Change Disasters.csv,f
+Resources/Data Sets/Data Library/20. Process/Climate Change Disasters.jasp,f
+Resources/Data Sets/Data Library/20. Process/Imagery and Memory.csv,f
+Resources/Data Sets/Data Library/20. Process/Imagery and Memory.jasp,f
+Resources/Data Sets/Data Library/20. Process/Presumed Media Influence.csv,f
+Resources/Data Sets/Data Library/20. Process/Presumed Media Influence.jasp,f
+Resources/Data Sets/Data Library/21. JAGS,d
+Resources/Data Sets/Data Library/21. JAGS/ReproducibilityProject.csv,f
+Resources/Data Sets/Data Library/21. JAGS/ReproducibilityProject.jasp,f
+Resources/Data Sets/Data Library/22. Miscellaneous,d
+Resources/Data Sets/Data Library/22. Miscellaneous/Anscombe's Quartet.csv,f
+Resources/Data Sets/Data Library/22. Miscellaneous/Anscombe's Quartet.jasp,f
+Resources/Data Sets/Data Library/22. Miscellaneous/Missing Data.csv,f
+Resources/Data Sets/Data Library/22. Miscellaneous/Missing Data.jasp,f
+Resources/Data Sets/Data Library/22. Miscellaneous/The Datasaurus Dozen (Long).csv,f
+Resources/Data Sets/Data Library/22. Miscellaneous/The Datasaurus Dozen (Long).jasp,f
+Resources/Data Sets/Data Library/22. Miscellaneous/The Datasaurus Dozen (Wide).csv,f
+Resources/Data Sets/Data Library/22. Miscellaneous/The Datasaurus Dozen (Wide).jasp,f
+Resources/Data Sets/Data Library/3. ANOVA,d
+Resources/Data Sets/Data Library/3. ANOVA/Alcohol Attitudes.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Alcohol Attitudes.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Beer Goggles.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Beer Goggles.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Bugs.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Bugs.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Bush Tucker Food.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Bush Tucker Food.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Erotic Pictures and Love.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Erotic Pictures and Love.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Facebook Friends.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Facebook Friends.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Heart Rate.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Heart Rate.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Looks or Personality.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Looks or Personality.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Pain Thresholds.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Pain Thresholds.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Response to Eye Color.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Response to Eye Color.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Singers.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Singers.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Stroop.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Stroop.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Tooth Growth.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Tooth Growth.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Viagra.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Viagra.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/debug.jasp,f
+Resources/Data Sets/Data Library/4. Regression,d
+Resources/Data Sets/Data Library/4. Regression/Adam Sandler.csv,f
+Resources/Data Sets/Data Library/4. Regression/Adam Sandler.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Album Sales.csv,f
+Resources/Data Sets/Data Library/4. Regression/Album Sales.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Auction.csv,f
+Resources/Data Sets/Data Library/4. Regression/Auction.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Big Five Personality Traits.csv,f
+Resources/Data Sets/Data Library/4. Regression/Big Five Personality Traits.jasp,f
+Resources/Data Sets/Data Library/4. Regression/College Success.csv,f
+Resources/Data Sets/Data Library/4. Regression/College Success.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Exam Anxiety.csv,f
+Resources/Data Sets/Data Library/4. Regression/Exam Anxiety.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Fidgeting and Fat Gain.csv,f
+Resources/Data Sets/Data Library/4. Regression/Fidgeting and Fat Gain.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Glasgow Norms.csv,f
+Resources/Data Sets/Data Library/4. Regression/Glasgow Norms.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Physical Activity and BMI.csv,f
+Resources/Data Sets/Data Library/4. Regression/Physical Activity and BMI.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Presidents' Height.csv,f
+Resources/Data Sets/Data Library/4. Regression/Presidents' Height.jasp,f
+Resources/Data Sets/Data Library/4. Regression/The Biggest Liar.csv,f
+Resources/Data Sets/Data Library/4. Regression/The Biggest Liar.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Titanic.csv,f
+Resources/Data Sets/Data Library/4. Regression/Titanic.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Turbines.csv,f
+Resources/Data Sets/Data Library/4. Regression/Turbines.jasp,f
+Resources/Data Sets/Data Library/4. Regression/World Happiness.csv,f
+Resources/Data Sets/Data Library/4. Regression/World Happiness.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies,d
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats and Dogs.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats and Dogs.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Death Penalty.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Death Penalty.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Emily Rosa.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Emily Rosa.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Health Habits.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Health Habits.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Hungry Zombies.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Hungry Zombies.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Listerism.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Listerism.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/MOOC Bias.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/MOOC Bias.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Memory of Life Stresses.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Memory of Life Stresses.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Pi 100 Digits.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Pi 100 Digits.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Sun Block Lotions.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Sun Block Lotions.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Three-Sided Coin.jasp,f
+Resources/Data Sets/Data Library/6. Factor,d
+Resources/Data Sets/Data Library/6. Factor/G Factor.csv,f
+Resources/Data Sets/Data Library/6. Factor/G Factor.jasp,f
+Resources/Data Sets/Data Library/6. Factor/Mental Ability.csv,f
+Resources/Data Sets/Data Library/6. Factor/Mental Ability.jasp,f
+Resources/Data Sets/Data Library/7. Audit,d
+Resources/Data Sets/Data Library/7. Audit/BuildIt_Binary.jasp,f
+Resources/Data Sets/Data Library/7. Audit/BuildIt_Monetary.csv,f
+Resources/Data Sets/Data Library/7. Audit/auditRattle.csv,f
+Resources/Data Sets/Data Library/7. Audit/auditSample.csv,f
+Resources/Data Sets/Data Library/7. Audit/compas.csv,f
+Resources/Data Sets/Data Library/7. Audit/controlTest.csv,f
+Resources/Data Sets/Data Library/7. Audit/controlTestBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/evaluationBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/fairnessEvaluation.jasp,f
+Resources/Data Sets/Data Library/7. Audit/planningAndSelectingBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/sinoForest.csv,f
+Resources/Data Sets/Data Library/7. Audit/sinoForest.jasp,f
+Resources/Data Sets/Data Library/7. Audit/stratification.csv,f
+Resources/Data Sets/Data Library/7. Audit/stratifiedEvaluation.jasp,f
+Resources/Data Sets/Data Library/7. Audit/substantiveTestBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/test-auditBayesianWorkflow.csv,f
+Resources/Data Sets/Data Library/7. Audit/test-auditClassicalWorkflow.csv,f
+Resources/Data Sets/Data Library/8. Bain,d
+Resources/Data Sets/Data Library/8. Bain/bainAncova.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainAnova.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainIndependentSamples.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainOneSample.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainPairedSamples.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainRegression.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainSem.jasp,f
+Resources/Data Sets/Data Library/8. Bain/sesame.csv,f
+Resources/Data Sets/Data Library/9. Discover Distributions,d
+Resources/Data Sets/Data Library/9. Discover Distributions/Distributions.csv,f
+Resources/Data Sets/Data Library/9. Discover Distributions/Normal distribution.jasp,f
+Resources/Data Sets/Data Library/Books,d
+Resources/Data Sets/Data Library/Books/Field - Discovering Statistics,d
+Resources/Data Sets/Data Library/Books/Field - Discovering Statistics/license.txt,f
+"Resources/Data Sets/Data Library/Books/Moore, McCabe, & Craig - Introduction to the Practice of Statistics",d
+"Resources/Data Sets/Data Library/Books/Moore, McCabe, & Craig - Introduction to the Practice of Statistics/license.txt",f
+Resources/Data Sets/JASP Examples Description.csv,f
+Resources/Data Sets/Kitchen Rolls.csv,f
+"Resources/Data Sets/Political Democracy (Bollen, 1989).csv",f
+Resources/Data Sets/Tooth Growth.csv,f
+Resources/Data Sets/debug.csv,f
+Resources/Data Sets/gui-debug.csv,f
+Resources/Data Sets/index.json,f
+Resources/Data Sets/index_de.json,f
+Resources/Data Sets/index_nl.json,f
+Resources/Data Sets/index_zh_Hans.json,f
+Resources/Data Sets/update Data Library.R,f
+Resources/Help,d
+Resources/Help/darkTheme.css,f
+Resources/Help/filemenu,d
+Resources/Help/filemenu/Database.md,f
+Resources/Help/filemenu/SqlServerConnectionExample.png,f
+Resources/Help/filemenu/SqliteImport.png,f
+Resources/Help/filemenu/SqliteImported.png,f
+Resources/Help/goric,d
+Resources/Help/goric/restriktorSyntax.md,f
+Resources/Help/index.html,f
+Resources/Help/index.md,f
+Resources/Help/lightTheme.css,f
+Resources/Help/marked-hljs-ext.js,f
+Resources/Help/marked.js,f
+Resources/Help/other,d
+Resources/Help/other/ComputedColumnHeight.gif,f
+Resources/Help/other/ComputedColumnHeightCategoryDragNDrop.gif,f
+Resources/Help/other/ComputedColumnPopularVote.gif,f
+Resources/Help/other/CreatingComputedColumn.gif,f
+Resources/Help/other/FilteringAgeConditional.gif,f
+Resources/Help/other/FilteringExtraConditional.gif,f
+Resources/Help/other/FilteringMajorOccAndAge.gif,f
+Resources/Help/other/FilteringParticipant.gif,f
+Resources/Help/other/FilteringSex.gif,f
+Resources/Help/other/FilteringStandardDeviation.gif,f
+Resources/Help/other/computedcolumns.html,f
+Resources/Help/other/computedcolumns_nl.html,f
+Resources/Help/other/easyfilterconstructor.html,f
+Resources/Help/other/easyfilterconstructor_nl.html,f
+Resources/Help/other/help.css,f
+Resources/Help/other/plotediting.html,f
+Resources/Help/other/rfilterconstructor.html,f
+Resources/Help/other/rfilterconstructor_nl.html,f
+Resources/Help/preferences,d
+Resources/Help/preferences/PrefsAdvanced.md,f
+Resources/Help/preferences/PrefsAdvanced_nl.md,f
+Resources/Help/preferences/PrefsData.md,f
+Resources/Help/preferences/PrefsData_nl.md,f
+Resources/Help/preferences/PrefsResults.md,f
+Resources/Help/preferences/PrefsResults_nl.md,f
+Resources/Help/preferences/PrefsUI.md,f
+Resources/Help/preferences/PrefsUI_nl.md,f
+Resources/OSF,d
+Resources/OSF/img,d
+Resources/OSF/img/file_extension_jasp.png,f
+Resources/Translations,d
+Resources/Translations/jaspDesktop-de.qm,f
+Resources/Translations/jaspDesktop-eo.qm,f
+Resources/Translations/jaspDesktop-es.qm,f
+Resources/Translations/jaspDesktop-eu.qm,f
+Resources/Translations/jaspDesktop-fr.qm,f
+Resources/Translations/jaspDesktop-gl.qm,f
+Resources/Translations/jaspDesktop-id.qm,f
+Resources/Translations/jaspDesktop-it.qm,f
+Resources/Translations/jaspDesktop-ja.qm,f
+Resources/Translations/jaspDesktop-nl.qm,f
+Resources/Translations/jaspDesktop-pl.qm,f
+Resources/Translations/jaspDesktop-pt.qm,f
+Resources/Translations/jaspDesktop-pt_BR.qm,f
+Resources/Translations/jaspDesktop-ru.qm,f
+Resources/Translations/jaspDesktop-sr.qm,f
+Resources/Translations/jaspDesktop-ta.qm,f
+Resources/Translations/jaspDesktop-tr.qm,f
+Resources/Translations/jaspDesktop-zh_Hans.qm,f
+Resources/Translations/jaspDesktop-zh_Hant.qm,f
+SyntaxInterface,d
+SyntaxInterface/CMakeLists.txt,f
+SyntaxInterface/Dummy.qml,f
+SyntaxInterface/syntaxbridge.cpp,f
+SyntaxInterface/syntaxbridge.h,f
+SyntaxInterface/syntaxbridge_interface.h,f
+Tests,d
+Tests/CMakeLists.txt,f
+Tests/TestLibrary,d
+Tests/TestLibrary/csv,d
+Tests/TestLibrary/csv/Data Import Test CSV.csv,f
+Tests/TestLibrary/csv/Data Import Test CSV.json,f
+Tests/TestLibrary/csv/Data Import Test TSV.json,f
+Tests/TestLibrary/csv/Data Import Test TSV.tsv,f
+Tests/TestLibrary/csv/debug.csv,f
+Tests/TestLibrary/csv/debug.json,f
+Tests/TestLibrary/excel,d
+Tests/TestLibrary/excel/Book5.json,f
+Tests/TestLibrary/excel/Book5.xlsx,f
+Tests/TestLibrary/excel/DogToysDIRTY.json,f
+Tests/TestLibrary/excel/DogToysDIRTY.xlsx,f
+Tests/TestLibrary/excel/statbook_2ed_Excel.json,f
+Tests/TestLibrary/excel/statbook_2ed_Excel.xlsx,f
+Tests/TestLibrary/jasp,d
+Tests/TestLibrary/jasp/Descriptives-Debug.jasp,f
+Tests/TestLibrary/jasp/Descriptives-Debug.json,f
+Tests/TestLibrary/jasp/debug-0.18.3.jasp,f
+Tests/TestLibrary/jasp/debug-0.18.3.json,f
+Tests/TestLibrary/ods,d
+Tests/TestLibrary/ods/Data Import Test ODS.json,f
+Tests/TestLibrary/ods/Data Import Test ODS.ods,f
+Tests/TestLibrary/rdata,d
+Tests/TestLibrary/rdata/debug.json,f
+Tests/TestLibrary/rdata/debug.rds,f
+Tests/TestLibrary/readstat,d
+Tests/TestLibrary/readstat/SPSS_Debug.json,f
+Tests/TestLibrary/readstat/SPSS_Debug.sav,f
+Tests/TestLibrary/readstat/Stata Sample File.dta,f
+Tests/TestLibrary/readstat/Stata Sample File.json,f
+Tests/qmlTests,d
+Tests/qmlTests/tst_checkbox.qml,f
+Tests/qmlTests/tst_doublefield.qml,f
+Tests/qmlTests/tst_doublefieldMinMax.qml,f
+Tests/qmlTests/tst_formulaField.qml,f
+Tests/qmlTests/tst_integerfield.qml,f
+Tests/qmlTests/tst_integerfieldMinMax.qml,f
+Tests/qmlTests/tst_percentfield.qml,f
+Tests/qmlTests/tst_tabViewManual.qml,f
+Tests/qmlTests/tst_textfield.qml,f
+Tests/qmlTests/tst_variablesListWithRowControls.qml,f
+Tests/qmlTests/tst_variablesfListWithMinMaxLevels.qml,f
+Tests/qmlTests/tst_webengine.qml,f
+Tests/testall.cpp,f
+Tests/testall.h,f
+Tests/testcsvpreviewmodel.cpp,f
+Tests/testcsvpreviewmodel.h,f
+Tests/testdebugdata.cpp,f
+Tests/testdebugdata.h,f
+Tests/testengine.cpp,f
+Tests/testengine.h,f
+Tests/testinfo.h,f
+Tests/testqml.cpp,f
+Tests/testqml.h,f
+Tools,d
+Tools/CMake,d
+Tools/CMake/CPM.cmake,f
+Tools/CMake/Clean.cmake.in,f
+Tools/CMake/Conan.cmake,f
+Tools/CMake/Config.cmake,f
+Tools/CMake/Dependencies.cmake,f
+Tools/CMake/Deploy.mac.cmake.in,f
+Tools/CMake/Deploy.win.cmake.in,f
+Tools/CMake/FindRPackagePath.cmake,f
+Tools/CMake/FindRToolsDLLPath.cmake,f
+Tools/CMake/Install.cmake,f
+Tools/CMake/JASP.cmake,f
+Tools/CMake/Libraries.cmake,f
+Tools/CMake/Modules.cmake,f
+Tools/CMake/Pack.cmake,f
+Tools/CMake/Patch.cmake,f
+Tools/CMake/PatchR.cmake,f
+Tools/CMake/Programs.cmake,f
+Tools/CMake/R.cmake,f
+Tools/CMake/Sign.cmake.in,f
+Tools/CMake/Symlink.cmake,f
+Tools/addTagsToAllModules.sh,f
+Tools/buildAllDefaultJaspModules.R,f
+Tools/buildModuleBundlesLocally.R,f
+Tools/checkPOFiles.sh,f
+Tools/createCellarFromRenvCache.py,f
+Tools/debian,d
+Tools/debian/changelog,f
+Tools/debian/compat,f
+Tools/debian/control,f
+Tools/debian/copyright,f
+Tools/debian/jasp.desktop,f
+Tools/debian/jasp.dirs,f
+Tools/debian/jasp.install,f
+Tools/debian/jasp.links,f
+Tools/debian/jasp.svg,f
+Tools/debian/jasp.xml,f
+Tools/debian/menu,f
+Tools/debian/rules,f
+Tools/debian/source,d
+Tools/debian/source/format,f
+Tools/find_package_path.R,f
+Tools/flatpak,d
+Tools/flatpak/128,d
+Tools/flatpak/128/org.jaspstats.JASP.png,f
+Tools/flatpak/64,d
+Tools/flatpak/64/org.jaspstats.JASP.png,f
+Tools/flatpak/JASP.flatpakref,f
+Tools/flatpak/buildFlatpak.md,f
+Tools/flatpak/cleanFlatpak.sh,f
+Tools/flatpak/collectCellar.sh,f
+Tools/flatpak/flatpak_screenshot_0_small.png,f
+Tools/flatpak/org.jaspstats.JASP,f
+Tools/flatpak/org.jaspstats.JASP.appdata.xml,f
+Tools/flatpak/org.jaspstats.JASP.desktop,f
+Tools/flatpak/org.jaspstats.JASP.mime.xml,f
+Tools/flatpak/org.jaspstats.JASP.svg,f
+Tools/gatherBundles.py,f
+Tools/installExpectedPackages.R,f
+Tools/installPackagesFromFile.R,f
+Tools/jaspTools,commit
+Tools/local-build-modules.R.in,f
+Tools/macOS,d
+Tools/macOS/BuildBotScript.sh,f
+Tools/macOS/Cleaner.sh.in,f
+Tools/macOS/Document.icns,f
+Tools/macOS/Info.plist.in,f
+Tools/macOS/JASP.icns,f
+Tools/macOS/Nightlies.plist.in,f
+Tools/macOS/Nightlies.sh.in,f
+Tools/macOS/ParallelSigner.sh.in,f
+Tools/macOS/Upload.sh.in,f
+Tools/macOS/Volume.icns,f
+Tools/macOS/background.png,f
+Tools/macOS/entitlements.plist,f
+Tools/macOS/install_name_prefix_tool.sh,f
+Tools/make-debian-package.sh,f
+Tools/make-flatpak.sh,f
+Tools/make-linux.sh,f
+Tools/make-ubuntu-package.sh,f
+Tools/modScripts,d
+Tools/modScripts/.gitignore,f
+Tools/modScripts/checkMinVersions.sh,f
+Tools/modScripts/qpropAlign.py,f
+Tools/modScripts/translationSplitter.py,f
+Tools/nightliesWWW,d
+Tools/nightliesWWW/.index.php,f
+Tools/nightliesWWW/.style.css,f
+Tools/nightliesWWW/README,f
+Tools/pkglist.R,f
+Tools/pkglist.csv,f
+Tools/pkglist.html,f
+Tools/pkglist.py,f
+Tools/requiredPackages.R,f
+Tools/showVersion.R,f
+Tools/ubuntu,d
+Tools/ubuntu/changelog,f
+Tools/ubuntu/compat,f
+Tools/ubuntu/control,f
+Tools/ubuntu/copyright,f
+Tools/ubuntu/jasp.desktop,f
+Tools/ubuntu/jasp.dirs,f
+Tools/ubuntu/jasp.install,f
+Tools/ubuntu/jasp.links,f
+Tools/ubuntu/jasp.svg,f
+Tools/ubuntu/jasp.xml,f
+Tools/ubuntu/menu,f
+Tools/ubuntu/rules,f
+Tools/ubuntu/source,d
+Tools/ubuntu/source/format,f
+Tools/updateVersionInModules.sh,f
+Tools/windows,d
+Tools/windows/BuildBotScript.cmd,f
+Tools/windows/Upload.cmd.in,f
+Tools/windows/deploy.cmd.in,f
+Tools/windows/installerBackground.png,f
+Tools/windows/installerBanner.png,f
+Tools/windows/jaspLicense.rtf,f
+Tools/windows/msix,d
+Tools/windows/msix/AppxManifest-nightly.xml.in,f
+Tools/windows/msix/AppxManifest-standalone.xml.in,f
+Tools/windows/msix/AppxManifest-store-beta.xml.in,f
+Tools/windows/msix/AppxManifest-store.xml.in,f
+Tools/windows/msix/Assets,d
+Tools/windows/msix/Assets/BadgeLogo.scale-100.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-120.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-125.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-140.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-150.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-160.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-180.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-200.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-220.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-225.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-240.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-250.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-300.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-400.png,f
+Tools/windows/msix/Assets/BadgeLogo.scale-500.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-100.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-120.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-125.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-140.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-150.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-160.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-180.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-200.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-220.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-225.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-240.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-250.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-300.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-400.png,f
+Tools/windows/msix/Assets/SplashScreen.scale-500.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-100.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-120.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-125.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-140.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-150.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-160.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-180.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-200.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-220.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-225.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-240.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-250.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-300.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-400.png,f
+Tools/windows/msix/Assets/Square150x150Logo.scale-500.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-100.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-120.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-125.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-140.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-150.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-160.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-180.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-200.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-220.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-225.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-240.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-250.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-300.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-400.png,f
+Tools/windows/msix/Assets/Square310x310Logo.scale-500.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-100.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-120.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-125.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-140.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-150.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-160.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-180.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-200.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-220.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-225.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-240.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-250.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-300.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-400.png,f
+Tools/windows/msix/Assets/Square44x44Logo.scale-500.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-16.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-16_altform-lightunplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-16_altform-unplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-24.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-24_altform-lightunplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-24_altform-unplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-256.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-256_altform-lightunplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-256_altform-unplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-32.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-32_altform-lightunplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-32_altform-unplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-48.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-48_altform-lightunplated.png,f
+Tools/windows/msix/Assets/Square44x44Logo.targetsize-48_altform-unplated.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-100.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-120.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-125.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-140.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-150.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-160.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-180.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-200.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-220.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-225.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-240.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-250.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-300.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-400.png,f
+Tools/windows/msix/Assets/Square71x71Logo.scale-500.png,f
+Tools/windows/msix/Assets/StoreLogo.scale-100.png,f
+Tools/windows/msix/Assets/StoreLogo.scale-125.png,f
+Tools/windows/msix/Assets/StoreLogo.scale-150.png,f
+Tools/windows/msix/Assets/StoreLogo.scale-200.png,f
+Tools/windows/msix/Assets/StoreLogo.scale-400.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-100.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-120.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-125.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-140.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-150.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-160.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-180.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-200.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-220.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-225.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-240.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-250.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-300.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-400.png,f
+Tools/windows/msix/Assets/Wide310x150Logo.scale-500.png,f
+Tools/windows/msix/config.json,f
+Tools/windows/msix/makelongpathaware.reg,f
+Tools/windows/msix/msix.cmd.in,f
+Tools/windows/msix/staticRuntimeInfo.json,f
+Tools/windows/zip,d
+Tools/windows/zip/ZIP.cmd.in,f
+Tools/windows/zip/staticRuntimeInfo.json,f
+_config.yml,f
+conanfile.py,f
+version.txt,f

@@ -1,0 +1,1070 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.gitignore,f
+Community Events Games,d
+Community Events Games/Pocs,d
+Community Events Games/Pocs/Games.razor,f
+Community Events Games/doom.js,f
+Community Events Games/pacman.js,f
+Community Events Games/snake.js,f
+Community Events Games/spaceinvaders.js,f
+Community Events Games/tetris.js,f
+Directory.Build.props,f
+LICENSE,f
+NetLock RMM Agent Comm,d
+NetLock RMM Agent Comm/Application_Paths.cs,f
+NetLock RMM Agent Comm/Application_Settings.cs,f
+NetLock RMM Agent Comm/Device_Worker.cs,f
+NetLock RMM Agent Comm/Global,d
+NetLock RMM Agent Comm/Global/Configuration,d
+NetLock RMM Agent Comm/Global/Configuration/Agent.cs,f
+NetLock RMM Agent Comm/Global/Device_Information,d
+NetLock RMM Agent Comm/Global/Device_Information/Hardware.cs,f
+NetLock RMM Agent Comm/Global/Device_Information/Network.cs,f
+NetLock RMM Agent Comm/Global/Device_Information/OS.cs,f
+NetLock RMM Agent Comm/Global/Device_Information/Processes.cs,f
+NetLock RMM Agent Comm/Global/Device_Information/Software.cs,f
+NetLock RMM Agent Comm/Global/Events,d
+NetLock RMM Agent Comm/Global/Events/Logger.cs,f
+NetLock RMM Agent Comm/Global/Events/Sender.cs,f
+NetLock RMM Agent Comm/Global/Helper,d
+NetLock RMM Agent Comm/Global/Helper/Encryption.cs,f
+NetLock RMM Agent Comm/Global/Helper/Globalization.cs,f
+NetLock RMM Agent Comm/Global/Helper/Http.cs,f
+NetLock RMM Agent Comm/Global/Helper/IO.cs,f
+NetLock RMM Agent Comm/Global/Helper/Logging.cs,f
+NetLock RMM Agent Comm/Global/Helper/Network.cs,f
+NetLock RMM Agent Comm/Global/Helper/Process_User.cs,f
+NetLock RMM Agent Comm/Global/Helper/Random.cs,f
+NetLock RMM Agent Comm/Global/Helper/UserSessionHelper.cs,f
+NetLock RMM Agent Comm/Global/Initialization,d
+NetLock RMM Agent Comm/Global/Initialization/Check_Connection.cs,f
+NetLock RMM Agent Comm/Global/Initialization/Database.cs,f
+NetLock RMM Agent Comm/Global/Initialization/Health.cs,f
+NetLock RMM Agent Comm/Global/Initialization/Server_Config.cs,f
+NetLock RMM Agent Comm/Global/Initialization/Version.cs,f
+NetLock RMM Agent Comm/Global/Jobs,d
+NetLock RMM Agent Comm/Global/Jobs/Handler.cs,f
+NetLock RMM Agent Comm/Global/Jobs/Time_Scheduler.cs,f
+NetLock RMM Agent Comm/Global/Offline_Mode,d
+NetLock RMM Agent Comm/Global/Offline_Mode/Handler.cs,f
+NetLock RMM Agent Comm/Global/Online_Mode,d
+NetLock RMM Agent Comm/Global/Online_Mode/Handler.cs,f
+NetLock RMM Agent Comm/Global/Sensors,d
+NetLock RMM Agent Comm/Global/Sensors/Handler.cs,f
+NetLock RMM Agent Comm/Global/Sensors/Time_Scheduler.cs,f
+NetLock RMM Agent Comm/HWID_System,d
+NetLock RMM Agent Comm/HWID_System/cpu.cs,f
+NetLock RMM Agent Comm/HWID_System/disk.cs,f
+NetLock RMM Agent Comm/HWID_System/gen.cs,f
+NetLock RMM Agent Comm/HWID_System/winid.cs,f
+NetLock RMM Agent Comm/Linux,d
+NetLock RMM Agent Comm/Linux/Helper,d
+NetLock RMM Agent Comm/Linux/Helper/Bash.cs,f
+NetLock RMM Agent Comm/Linux/Helper/Linux.cs,f
+NetLock RMM Agent Comm/Linux/Helper/Package_Manager.cs,f
+NetLock RMM Agent Comm/Linux/Linux_Worker.cs,f
+NetLock RMM Agent Comm/MacOS,d
+NetLock RMM Agent Comm/MacOS/Helper,d
+NetLock RMM Agent Comm/MacOS/Helper/MacOS.cs,f
+NetLock RMM Agent Comm/MacOS/Helper/Plist.cs,f
+NetLock RMM Agent Comm/MacOS/Helper/Zsh.cs,f
+NetLock RMM Agent Comm/NetLock RMM Agent Comm.csproj,f
+NetLock RMM Agent Comm/NetLock RMM Agent Comm.sln,f
+NetLock RMM Agent Comm/Program.cs,f
+NetLock RMM Agent Comm/Properties,d
+NetLock RMM Agent Comm/Properties/PublishProfiles,d
+NetLock RMM Agent Comm/Properties/PublishProfiles/linux-arm64.pubxml,f
+NetLock RMM Agent Comm/Properties/PublishProfiles/linux-x64.pubxml,f
+NetLock RMM Agent Comm/Properties/PublishProfiles/osx-arm64.pubxml,f
+NetLock RMM Agent Comm/Properties/PublishProfiles/osx-x64.pubxml,f
+NetLock RMM Agent Comm/Properties/PublishProfiles/win-arm64.pubxml,f
+NetLock RMM Agent Comm/Properties/PublishProfiles/win-x64.pubxml,f
+NetLock RMM Agent Comm/Properties/launchSettings.json,f
+NetLock RMM Agent Comm/Windows,d
+NetLock RMM Agent Comm/Windows/Helper,d
+NetLock RMM Agent Comm/Windows/Helper/PowerShell.cs,f
+NetLock RMM Agent Comm/Windows/Helper/Registry.cs,f
+NetLock RMM Agent Comm/Windows/Helper/Service.cs,f
+NetLock RMM Agent Comm/Windows/Helper/WMI.cs,f
+NetLock RMM Agent Comm/Windows/Helper/Windows.cs,f
+NetLock RMM Agent Comm/Windows/Initialization,d
+NetLock RMM Agent Comm/Windows/Initialization/Health.cs,f
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Antivirus,d
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Antivirus/Check_Settings.cs,f
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Antivirus/Eventlog_Crawler.cs,f
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Antivirus/Handler.cs,f
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Antivirus/Scan_Jobs_Scheduler.cs,f
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Antivirus/Set_Settings.cs,f
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Firewall,d
+NetLock RMM Agent Comm/Windows/Microsoft_Defender_Firewall/Handler.cs,f
+NetLock RMM Agent Comm/Windows/Windows_Worker.cs,f
+NetLock RMM Agent Comm/appsettings.Development.json,f
+NetLock RMM Agent Comm/appsettings.json,f
+NetLock RMM Agent Health,d
+NetLock RMM Agent Health/Application_Paths.cs,f
+NetLock RMM Agent Health/Application_Settings.cs,f
+NetLock RMM Agent Health/Global,d
+NetLock RMM Agent Health/Global/Configuration,d
+NetLock RMM Agent Health/Global/Configuration/Agent.cs,f
+NetLock RMM Agent Health/Global/Helper,d
+NetLock RMM Agent Health/Global/Helper/Check_Connection.cs,f
+NetLock RMM Agent Health/Global/Helper/Encryption.cs,f
+NetLock RMM Agent Health/Global/Helper/Http.cs,f
+NetLock RMM Agent Health/Global/Helper/IO.cs,f
+NetLock RMM Agent Health/Global/Helper/Logging.cs,f
+NetLock RMM Agent Health/Global/Helper/Server_Config.cs,f
+NetLock RMM Agent Health/Global/Helper/Service.cs,f
+NetLock RMM Agent Health/Initialization,d
+NetLock RMM Agent Health/Initialization/Health.cs,f
+NetLock RMM Agent Health/Initialization/Server_Config.cs,f
+NetLock RMM Agent Health/Linux,d
+NetLock RMM Agent Health/Linux/Helper,d
+NetLock RMM Agent Health/Linux/Helper/Bash.cs,f
+NetLock RMM Agent Health/Linux/Helper/Linux.cs,f
+NetLock RMM Agent Health/MacOS,d
+NetLock RMM Agent Health/MacOS/Helper,d
+NetLock RMM Agent Health/MacOS/Helper/MacOS.cs,f
+NetLock RMM Agent Health/MacOS/Helper/Zsh.cs,f
+NetLock RMM Agent Health/NetLock RMM Agent Health.csproj,f
+NetLock RMM Agent Health/NetLock RMM Agent Health.sln,f
+NetLock RMM Agent Health/Program.cs,f
+NetLock RMM Agent Health/Properties,d
+NetLock RMM Agent Health/Properties/PublishProfiles,d
+NetLock RMM Agent Health/Properties/PublishProfiles/linux-arm64.pubxml,f
+NetLock RMM Agent Health/Properties/PublishProfiles/linux-x64.pubxml,f
+NetLock RMM Agent Health/Properties/PublishProfiles/osx-arm64.pubxml,f
+NetLock RMM Agent Health/Properties/PublishProfiles/osx-x64.pubxml,f
+NetLock RMM Agent Health/Properties/PublishProfiles/win-arm64.pubxml,f
+NetLock RMM Agent Health/Properties/PublishProfiles/win-x64.pubxml,f
+NetLock RMM Agent Health/Properties/launchSettings.json,f
+NetLock RMM Agent Health/Worker.cs,f
+NetLock RMM Agent Health/appsettings.Development.json,f
+NetLock RMM Agent Health/appsettings.json,f
+NetLock RMM Agent Installer,d
+NetLock RMM Agent Installer/Application_Paths.cs,f
+NetLock RMM Agent Installer/Application_Settings.cs,f
+NetLock RMM Agent Installer/Helper,d
+NetLock RMM Agent Installer/Helper/Check_Connection.cs,f
+NetLock RMM Agent Installer/Helper/Elevation.cs,f
+NetLock RMM Agent Installer/Helper/Encryption.cs,f
+NetLock RMM Agent Installer/Helper/Http.cs,f
+NetLock RMM Agent Installer/Helper/IO.cs,f
+NetLock RMM Agent Installer/Helper/Logging.cs,f
+NetLock RMM Agent Installer/Helper/Process.cs,f
+NetLock RMM Agent Installer/Helper/Server_Config.cs,f
+NetLock RMM Agent Installer/Helper/Service.cs,f
+NetLock RMM Agent Installer/Linux,d
+NetLock RMM Agent Installer/Linux/Helper,d
+NetLock RMM Agent Installer/Linux/Helper/Bash.cs,f
+NetLock RMM Agent Installer/Linux/Helper/Linux.cs,f
+NetLock RMM Agent Installer/MacOS,d
+NetLock RMM Agent Installer/MacOS/Helper,d
+NetLock RMM Agent Installer/MacOS/Helper/MacOS.cs,f
+NetLock RMM Agent Installer/MacOS/Helper/Zsh.cs,f
+NetLock RMM Agent Installer/NetLock RMM Agent Installer.csproj,f
+NetLock RMM Agent Installer/NetLock RMM Agent Installer.sln,f
+NetLock RMM Agent Installer/Program.cs,f
+NetLock RMM Agent Installer/Properties,d
+NetLock RMM Agent Installer/Properties/PublishProfiles,d
+NetLock RMM Agent Installer/Properties/PublishProfiles/linux-arm64.pubxml,f
+NetLock RMM Agent Installer/Properties/PublishProfiles/linux-x64.pubxml,f
+NetLock RMM Agent Installer/Properties/PublishProfiles/osx-arm64.pubxml,f
+NetLock RMM Agent Installer/Properties/PublishProfiles/osx-x64.pubxml,f
+NetLock RMM Agent Installer/Properties/PublishProfiles/win-arm64.pubxml,f
+NetLock RMM Agent Installer/Properties/PublishProfiles/win-x64.pubxml,f
+NetLock RMM Agent Installer/README.md,f
+NetLock RMM Agent Installer/Uninstall.cs,f
+NetLock RMM Agent Installer/Windows,d
+NetLock RMM Agent Installer/Windows/Helper,d
+NetLock RMM Agent Installer/Windows/Helper/Registry.cs,f
+NetLock RMM Agent Remote,d
+NetLock RMM Agent Remote/Application_Paths.cs,f
+NetLock RMM Agent Remote/Application_Settings.cs,f
+NetLock RMM Agent Remote/DisplayDriver,d
+NetLock RMM Agent Remote/DisplayDriver/devcon.exe,f
+NetLock RMM Agent Remote/Global,d
+NetLock RMM Agent Remote/Global/Configuration,d
+NetLock RMM Agent Remote/Global/Configuration/Agent.cs,f
+NetLock RMM Agent Remote/Global/Configuration/Tray_Icon.cs,f
+NetLock RMM Agent Remote/Global/Helper,d
+NetLock RMM Agent Remote/Global/Helper/Base64.cs,f
+NetLock RMM Agent Remote/Global/Helper/Encryption.cs,f
+NetLock RMM Agent Remote/Global/Helper/Http.cs,f
+NetLock RMM Agent Remote/Global/Helper/IO.cs,f
+NetLock RMM Agent Remote/Global/Helper/Logging.cs,f
+NetLock RMM Agent Remote/Global/Helper/Randomizer.cs,f
+NetLock RMM Agent Remote/Global/Helper/Service.cs,f
+NetLock RMM Agent Remote/Global/Helper/Task_Manager.cs,f
+NetLock RMM Agent Remote/HWID_System,d
+NetLock RMM Agent Remote/HWID_System/cpu.cs,f
+NetLock RMM Agent Remote/HWID_System/disk.cs,f
+NetLock RMM Agent Remote/HWID_System/gen.cs,f
+NetLock RMM Agent Remote/HWID_System/winid.cs,f
+NetLock RMM Agent Remote/Initialization,d
+NetLock RMM Agent Remote/Initialization/Check_Connection.cs,f
+NetLock RMM Agent Remote/Initialization/Health.cs,f
+NetLock RMM Agent Remote/Initialization/Server_Config.cs,f
+NetLock RMM Agent Remote/Linux,d
+NetLock RMM Agent Remote/Linux/Helper,d
+NetLock RMM Agent Remote/Linux/Helper/Bash.cs,f
+NetLock RMM Agent Remote/Linux/Helper/Linux.cs,f
+NetLock RMM Agent Remote/Linux/Helper/LinuxSession.cs,f
+NetLock RMM Agent Remote/MacOS,d
+NetLock RMM Agent Remote/MacOS/Helper,d
+NetLock RMM Agent Remote/MacOS/Helper/MacOS.cs,f
+NetLock RMM Agent Remote/MacOS/Helper/MacOSSession.cs,f
+NetLock RMM Agent Remote/MacOS/Helper/Plist.cs,f
+NetLock RMM Agent Remote/MacOS/Helper/Zsh.cs,f
+NetLock RMM Agent Remote/NetLock RMM Agent Remote.csproj,f
+NetLock RMM Agent Remote/NetLock RMM Agent Remote.sln,f
+NetLock RMM Agent Remote/Program.cs,f
+NetLock RMM Agent Remote/Properties,d
+NetLock RMM Agent Remote/Properties/PublishProfiles,d
+NetLock RMM Agent Remote/Properties/PublishProfiles/linux-arm64.pubxml,f
+NetLock RMM Agent Remote/Properties/PublishProfiles/linux-x64.pubxml,f
+NetLock RMM Agent Remote/Properties/PublishProfiles/osx-arm64.pubxml,f
+NetLock RMM Agent Remote/Properties/PublishProfiles/osx-x64.pubxml,f
+NetLock RMM Agent Remote/Properties/PublishProfiles/win-arm64.pubxml,f
+NetLock RMM Agent Remote/Properties/PublishProfiles/win-x64.pubxml,f
+NetLock RMM Agent Remote/Properties/launchSettings.json,f
+NetLock RMM Agent Remote/Relay,d
+NetLock RMM Agent Remote/Relay/RelayEncryption.cs,f
+NetLock RMM Agent Remote/Relay/ServerTrustStore.cs,f
+NetLock RMM Agent Remote/Remote_Worker.cs,f
+NetLock RMM Agent Remote/Windows,d
+NetLock RMM Agent Remote/Windows/Helper,d
+NetLock RMM Agent Remote/Windows/Helper/Eventlog.cs,f
+NetLock RMM Agent Remote/Windows/Helper/PowerShell.cs,f
+NetLock RMM Agent Remote/Windows/Helper/Registry.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl,d
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/ADVAPI32.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/Kernel32.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/SECUR32.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/Sas_Diagnostics.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/Shlwapi.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/User32.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/VirtualDisplayDriver.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/WTSAPI32.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/Win32Interop.cs,f
+NetLock RMM Agent Remote/Windows/Helper/ScreenControl/WindowsSession.cs,f
+NetLock RMM Agent Remote/Windows/Helper/WMI.cs,f
+NetLock RMM Agent Remote/appsettings.Development.json,f
+NetLock RMM Agent Remote/appsettings.json,f
+NetLock RMM Relay App,d
+NetLock RMM Relay App/App.axaml,f
+NetLock RMM Relay App/App.axaml.cs,f
+NetLock RMM Relay App/Application_Paths.cs,f
+NetLock RMM Relay App/Application_Settings.cs,f
+NetLock RMM Relay App/Assets,d
+NetLock RMM Relay App/Assets/logo.png,f
+NetLock RMM Relay App/Assets/trayicon.ico,f
+NetLock RMM Relay App/Global,d
+NetLock RMM Relay App/Global/Config,d
+NetLock RMM Relay App/Global/Config/SecureConfig.cs,f
+NetLock RMM Relay App/Global/Helper,d
+NetLock RMM Relay App/Global/Helper/Encryption.cs,f
+NetLock RMM Relay App/Global/Helper/Logging.cs,f
+NetLock RMM Relay App/HWID_System,d
+NetLock RMM Relay App/HWID_System/cpu.cs,f
+NetLock RMM Relay App/HWID_System/disk.cs,f
+NetLock RMM Relay App/HWID_System/gen.cs,f
+NetLock RMM Relay App/HWID_System/linuxid.cs,f
+NetLock RMM Relay App/HWID_System/macosid.cs,f
+NetLock RMM Relay App/HWID_System/winid.cs,f
+NetLock RMM Relay App/NetLock RMM Relay App.csproj,f
+NetLock RMM Relay App/NetLock RMM Relay App.sln,f
+NetLock RMM Relay App/Program.cs,f
+NetLock RMM Relay App/RelayClient,d
+NetLock RMM Relay App/RelayClient/RelayApiClient.cs,f
+NetLock RMM Relay App/RelayClient/RelayConnection.cs,f
+NetLock RMM Relay App/RelayClient/RelayEncryption.cs,f
+NetLock RMM Relay App/RelayClient/RelayPortManager.cs,f
+NetLock RMM Relay App/RelayClient/ServerTrustStore.cs,f
+NetLock RMM Relay App/ThemeManager.cs,f
+NetLock RMM Relay App/Windows,d
+NetLock RMM Relay App/Windows/LoginWindow.axaml,f
+NetLock RMM Relay App/Windows/LoginWindow.axaml.cs,f
+NetLock RMM Relay App/Windows/SessionsWindow.axaml,f
+NetLock RMM Relay App/Windows/SessionsWindow.axaml.cs,f
+NetLock RMM Relay App/Windows/SetPasswordWindow.axaml,f
+NetLock RMM Relay App/Windows/SetPasswordWindow.axaml.cs,f
+NetLock RMM Relay App/Windows/UnlockWindow.axaml,f
+NetLock RMM Relay App/Windows/UnlockWindow.axaml.cs,f
+NetLock RMM Relay App/app.manifest,f
+NetLock RMM Tray Icon,d
+NetLock RMM Tray Icon/AccessRequestWindow.axaml,f
+NetLock RMM Tray Icon/AccessRequestWindow.axaml.cs,f
+NetLock RMM Tray Icon/ActionSidebar.axaml,f
+NetLock RMM Tray Icon/ActionSidebar.axaml.cs,f
+NetLock RMM Tray Icon/App.axaml,f
+NetLock RMM Tray Icon/App.axaml.cs,f
+NetLock RMM Tray Icon/Application_Paths.cs,f
+NetLock RMM Tray Icon/Application_Settings.cs,f
+NetLock RMM Tray Icon/Assets,d
+NetLock RMM Tray Icon/Assets/trayicon.ico,f
+NetLock RMM Tray Icon/ChatWindow.axaml,f
+NetLock RMM Tray Icon/ChatWindow.axaml.cs,f
+NetLock RMM Tray Icon/Global,d
+NetLock RMM Tray Icon/Global/Chat,d
+NetLock RMM Tray Icon/Global/Chat/ChatMessage.cs,f
+NetLock RMM Tray Icon/Global/Config,d
+NetLock RMM Tray Icon/Global/Config/Handler.cs,f
+NetLock RMM Tray Icon/Global/Helper,d
+NetLock RMM Tray Icon/Global/Helper/Encryption.cs,f
+NetLock RMM Tray Icon/Global/Helper/Logging.cs,f
+NetLock RMM Tray Icon/NetLock RMM Tray Icon.csproj,f
+NetLock RMM Tray Icon/NetLock RMM Tray Icon.sln,f
+NetLock RMM Tray Icon/Program.cs,f
+NetLock RMM Tray Icon/SupportOverlay.axaml,f
+NetLock RMM Tray Icon/SupportOverlay.axaml.cs,f
+NetLock RMM Tray Icon/app.manifest,f
+NetLock-RMM-Server,d
+NetLock-RMM-Server/.config,d
+NetLock-RMM-Server/.config/dotnet-tools.json,f
+NetLock-RMM-Server/Agent,d
+NetLock-RMM-Server/Agent/Windows,d
+NetLock-RMM-Server/Agent/Windows/Authentification.cs,f
+NetLock-RMM-Server/Agent/Windows/Device_Handler.cs,f
+NetLock-RMM-Server/Agent/Windows/Event_Handler.cs,f
+NetLock-RMM-Server/Agent/Windows/Helper.cs,f
+NetLock-RMM-Server/Agent/Windows/Policy_Handler.cs,f
+NetLock-RMM-Server/Agent/Windows/Version_Handler.cs,f
+NetLock-RMM-Server/Application_Paths.cs,f
+NetLock-RMM-Server/Application_Settings.cs,f
+NetLock-RMM-Server/Background_Services,d
+NetLock-RMM-Server/Background_Services/Events_Notification_Service.cs,f
+NetLock-RMM-Server/Background_Services/UpdateStateMonitoringService.cs,f
+NetLock-RMM-Server/Configuration,d
+NetLock-RMM-Server/Configuration/MySQL.cs,f
+NetLock-RMM-Server/Configuration/Roles.cs,f
+NetLock-RMM-Server/Configuration/Server.cs,f
+NetLock-RMM-Server/Configuration/SignalR.cs,f
+NetLock-RMM-Server/Endpoints,d
+NetLock-RMM-Server/Endpoints/Communication_Server.cs,f
+NetLock-RMM-Server/Endpoints/File_Server.cs,f
+NetLock-RMM-Server/Endpoints/Relay_Server.cs,f
+NetLock-RMM-Server/Endpoints/Remote_Server.cs,f
+NetLock-RMM-Server/Events,d
+NetLock-RMM-Server/Events/Sender.cs,f
+NetLock-RMM-Server/Files,d
+NetLock-RMM-Server/Files/Compiler,d
+NetLock-RMM-Server/Files/Compiler/Assembly_Manipulation.cs,f
+NetLock-RMM-Server/Files/Handler.cs,f
+NetLock-RMM-Server/HWID_System,d
+NetLock-RMM-Server/HWID_System/cpu.cs,f
+NetLock-RMM-Server/HWID_System/disk.cs,f
+NetLock-RMM-Server/HWID_System/gen.cs,f
+NetLock-RMM-Server/HWID_System/winid.cs,f
+NetLock-RMM-Server/Helper,d
+NetLock-RMM-Server/Helper/Base64.cs,f
+NetLock-RMM-Server/Helper/Encryption.cs,f
+NetLock-RMM-Server/Helper/Http.cs,f
+NetLock-RMM-Server/Helper/IO.cs,f
+NetLock-RMM-Server/Helper/Logging.cs,f
+NetLock-RMM-Server/Helper/Notifications,d
+NetLock-RMM-Server/Helper/Notifications/Microsoft_Teams.cs,f
+NetLock-RMM-Server/Helper/Notifications/Ntfy_sh.cs,f
+NetLock-RMM-Server/Helper/Notifications/Smtp.cs,f
+NetLock-RMM-Server/Helper/Notifications/Telegram.cs,f
+NetLock-RMM-Server/Helper/Notifications/Webhook.cs,f
+NetLock-RMM-Server/Helper/Random.cs,f
+NetLock-RMM-Server/Helper/System_Information,d
+NetLock-RMM-Server/Helper/System_Information/Handler.cs,f
+NetLock-RMM-Server/Helper/System_Information/Server_Information_Service.cs,f
+NetLock-RMM-Server/Logging,d
+NetLock-RMM-Server/Logging/Handler.cs,f
+NetLock-RMM-Server/Members_Portal,d
+NetLock-RMM-Server/Members_Portal/Config.cs,f
+NetLock-RMM-Server/Members_Portal/Handler.cs,f
+NetLock-RMM-Server/Members_Portal/License.cs,f
+NetLock-RMM-Server/Members_Portal/Members_Portal.cs,f
+NetLock-RMM-Server/Members_Portal/Members_Portal_License_Service.cs,f
+NetLock-RMM-Server/Members_Portal/Obfuscation.cs,f
+NetLock-RMM-Server/Members_Portal/Package_Provider.cs,f
+NetLock-RMM-Server/Members_Portal/VersionCheck.cs,f
+NetLock-RMM-Server/MySQL,d
+NetLock-RMM-Server/MySQL/Config.cs,f
+NetLock-RMM-Server/MySQL/Handler.cs,f
+NetLock-RMM-Server/NetLock RMM Server.csproj,f
+NetLock-RMM-Server/NetLock RMM Server.sln,f
+NetLock-RMM-Server/Program.cs,f
+NetLock-RMM-Server/Properties,d
+NetLock-RMM-Server/Properties/PublishProfiles,d
+NetLock-RMM-Server/Properties/PublishProfiles/FolderProfile.pubxml,f
+NetLock-RMM-Server/Properties/launchSettings.json,f
+NetLock-RMM-Server/README.md,f
+NetLock-RMM-Server/Relay,d
+NetLock-RMM-Server/Relay/CLIENT_RelayEncryption_TEMPLATE.cs,f
+NetLock-RMM-Server/Relay/Handler.cs,f
+NetLock-RMM-Server/Relay/RelayEncryption.cs,f
+NetLock-RMM-Server/Relay/RelayServer.cs,f
+NetLock-RMM-Server/Setup,d
+NetLock-RMM-Server/Setup/Directories.cs,f
+NetLock-RMM-Server/SignalR,d
+NetLock-RMM-Server/SignalR/CommandHub.cs,f
+NetLock-RMM-Server/SignalR/CommandHubSingleton.cs,f
+NetLock-RMM-Server/SignalR/ConnectionManager.cs,f
+NetLock-RMM-Server/SignalR/Webconsole,d
+NetLock-RMM-Server/SignalR/Webconsole/Handler.cs,f
+NetLock-RMM-Server/Uptime_Monitoring,d
+NetLock-RMM-Server/Uptime_Monitoring/Handler.cs,f
+NetLock-RMM-Server/appsettings.Development.json,f
+NetLock-RMM-Server/appsettings.json,f
+NetLock-RMM-Server/global.json,f
+NetLock-RMM-User-Process,d
+NetLock-RMM-User-Process/Application_Paths.cs,f
+NetLock-RMM-User-Process/Linux,d
+NetLock-RMM-User-Process/Linux/Helper,d
+NetLock-RMM-User-Process/Linux/Helper/Bash.cs,f
+NetLock-RMM-User-Process/Linux/Helper/DisplayServerDetector.cs,f
+NetLock-RMM-User-Process/Linux/Helper/LibC.cs,f
+NetLock-RMM-User-Process/Linux/Helper/LibX11.cs,f
+NetLock-RMM-User-Process/Linux/Helper/LibXtst.cs,f
+NetLock-RMM-User-Process/Linux/Keyboard,d
+NetLock-RMM-User-Process/Linux/Keyboard/KeyboardControlLinux.cs,f
+NetLock-RMM-User-Process/Linux/Mouse,d
+NetLock-RMM-User-Process/Linux/Mouse/MouseControlLinux.cs,f
+NetLock-RMM-User-Process/Linux/ScreenControl,d
+NetLock-RMM-User-Process/Linux/ScreenControl/PipeWireScreenCapture.cs,f
+NetLock-RMM-User-Process/Linux/ScreenControl/ScreenCaptureLinux.cs,f
+NetLock-RMM-User-Process/MacOS,d
+NetLock-RMM-User-Process/MacOS/Helper,d
+NetLock-RMM-User-Process/MacOS/Helper/CoreGraphics.cs,f
+NetLock-RMM-User-Process/MacOS/Helper/Zsh.cs,f
+NetLock-RMM-User-Process/MacOS/Keyboard,d
+NetLock-RMM-User-Process/MacOS/Keyboard/KeyboardControlMacOS.cs,f
+NetLock-RMM-User-Process/MacOS/Mouse,d
+NetLock-RMM-User-Process/MacOS/Mouse/MouseControlMacOS.cs,f
+NetLock-RMM-User-Process/MacOS/ScreenControl,d
+NetLock-RMM-User-Process/MacOS/ScreenControl/ScreenCaptureMacOS.cs,f
+NetLock-RMM-User-Process/NetLock RMM User Process.csproj,f
+NetLock-RMM-User-Process/NetLock RMM User Process.sln,f
+NetLock-RMM-User-Process/Program.cs,f
+NetLock-RMM-User-Process/Properties,d
+NetLock-RMM-User-Process/Properties/PublishProfiles,d
+NetLock-RMM-User-Process/Properties/PublishProfiles/linux-arm64.pubxml,f
+NetLock-RMM-User-Process/Properties/PublishProfiles/linux-x64.pubxml,f
+NetLock-RMM-User-Process/Properties/PublishProfiles/osx-arm64.pubxml,f
+NetLock-RMM-User-Process/Properties/PublishProfiles/osx-x64.pubxml,f
+NetLock-RMM-User-Process/Properties/PublishProfiles/win-arm64.pubxml,f
+NetLock-RMM-User-Process/Properties/PublishProfiles/win-x64.pubxml,f
+NetLock-RMM-User-Process/README.md,f
+NetLock-RMM-User-Process/Windows,d
+NetLock-RMM-User-Process/Windows/Helper,d
+NetLock-RMM-User-Process/Windows/Helper/AnimationManager.cs,f
+NetLock-RMM-User-Process/Windows/Helper/CursorManager.cs,f
+NetLock-RMM-User-Process/Windows/Helper/Dpi.cs,f
+NetLock-RMM-User-Process/Windows/Helper/InputBlocker.cs,f
+NetLock-RMM-User-Process/Windows/Helper/Kernel32.cs,f
+NetLock-RMM-User-Process/Windows/Helper/Logging.cs,f
+NetLock-RMM-User-Process/Windows/Helper/ProcessElevation.cs,f
+NetLock-RMM-User-Process/Windows/Helper/Sas_Diagnostics.cs,f
+NetLock-RMM-User-Process/Windows/Helper/ScreenBlanker.cs,f
+NetLock-RMM-User-Process/Windows/Helper/SessionManager.cs,f
+NetLock-RMM-User-Process/Windows/Helper/User32.cs,f
+NetLock-RMM-User-Process/Windows/Helper/WTSAPI32.cs,f
+NetLock-RMM-User-Process/Windows/Keyboard,d
+NetLock-RMM-User-Process/Windows/Keyboard/KeyboardControl.cs,f
+NetLock-RMM-User-Process/Windows/Keyboard/Keys.cs,f
+NetLock-RMM-User-Process/Windows/Mouse,d
+NetLock-RMM-User-Process/Windows/Mouse/MouseControl.cs,f
+NetLock-RMM-User-Process/Windows/ScreenControl,d
+NetLock-RMM-User-Process/Windows/ScreenControl/DesktopDuplicationApiCapture.cs,f
+NetLock-RMM-User-Process/Windows/ScreenControl/OldScreenCapture.cs,f
+NetLock-RMM-User-Process/app.manifest,f
+NetLock-RMM-Web-Console,d
+NetLock-RMM-Web-Console/.config,d
+NetLock-RMM-Web-Console/.config/dotnet-tools.json,f
+NetLock-RMM-Web-Console/Application_Paths.cs,f
+NetLock-RMM-Web-Console/Application_Settings.cs,f
+NetLock-RMM-Web-Console/Changelogs.cs,f
+NetLock-RMM-Web-Console/Classes,d
+NetLock-RMM-Web-Console/Classes/Authentication,d
+NetLock-RMM-Web-Console/Classes/Authentication/AuthProviderRegistrar.cs,f
+NetLock-RMM-Web-Console/Classes/Authentication/Authentication.cs,f
+NetLock-RMM-Web-Console/Classes/Authentication/CustomAuthentificationStateProvider.cs,f
+NetLock-RMM-Web-Console/Classes/Authentication/Permissions.cs,f
+NetLock-RMM-Web-Console/Classes/Authentication/SsoConfig.cs,f
+NetLock-RMM-Web-Console/Classes/Authentication/TokenService.cs,f
+NetLock-RMM-Web-Console/Classes/Authentication/UserSession.cs,f
+NetLock-RMM-Web-Console/Classes/File Server,d
+NetLock-RMM-Web-Console/Classes/File Server/Config.cs,f
+NetLock-RMM-Web-Console/Classes/File Server/Handler.cs,f
+NetLock-RMM-Web-Console/Classes/Helper,d
+NetLock-RMM-Web-Console/Classes/Helper/BCrypt.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Base64.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Encryption.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Http.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/IO.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Logging.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Networking.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Notifications,d
+NetLock-RMM-Web-Console/Classes/Helper/Notifications/Microsoft_Teams.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Notifications/Ntfy_sh.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Notifications/Smtp.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Notifications/Telegram.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Notifications/WebConsole.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Notifications/Webhook.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/Random.cs,f
+NetLock-RMM-Web-Console/Classes/Helper/TenantUpdateService.cs,f
+NetLock-RMM-Web-Console/Classes/Members_Portal,d
+NetLock-RMM-Web-Console/Classes/Members_Portal/Config.cs,f
+NetLock-RMM-Web-Console/Classes/Members_Portal/Handler.cs,f
+NetLock-RMM-Web-Console/Classes/Members_Portal/License.cs,f
+NetLock-RMM-Web-Console/Classes/Members_Portal/Members_Portal_License_Service.cs,f
+NetLock-RMM-Web-Console/Classes/Members_Portal/VersionCheck.cs,f
+NetLock-RMM-Web-Console/Classes/Miscellaneous,d
+NetLock-RMM-Web-Console/Classes/Miscellaneous/FunFacts.cs,f
+NetLock-RMM-Web-Console/Classes/MySQL,d
+NetLock-RMM-Web-Console/Classes/MySQL/AutoCleanupService.cs,f
+NetLock-RMM-Web-Console/Classes/MySQL/Config.cs,f
+NetLock-RMM-Web-Console/Classes/MySQL/Database.cs,f
+NetLock-RMM-Web-Console/Classes/MySQL/Handler.cs,f
+NetLock-RMM-Web-Console/Classes/MySQL/Tenants.cs,f
+NetLock-RMM-Web-Console/Classes/Remote Server,d
+NetLock-RMM-Web-Console/Classes/Remote Server/Config.cs,f
+NetLock-RMM-Web-Console/Classes/ScreenRecorder,d
+NetLock-RMM-Web-Console/Classes/ScreenRecorder/AutoCleanupService.cs,f
+NetLock-RMM-Web-Console/Classes/Security,d
+NetLock-RMM-Web-Console/Classes/Security/RateLimiter.cs,f
+NetLock-RMM-Web-Console/Classes/Setup,d
+NetLock-RMM-Web-Console/Classes/Setup/DNS.cs,f
+NetLock-RMM-Web-Console/Classes/Setup/Directories.cs,f
+NetLock-RMM-Web-Console/Classes/System_Information,d
+NetLock-RMM-Web-Console/Classes/System_Information/Handler.cs,f
+NetLock-RMM-Web-Console/Classes/Theme,d
+NetLock-RMM-Web-Console/Classes/Theme/ThemePalette.cs,f
+NetLock-RMM-Web-Console/Classes/Theme/ThemeUpdateService.cs,f
+NetLock-RMM-Web-Console/Components,d
+NetLock-RMM-Web-Console/Components/App.razor,f
+NetLock-RMM-Web-Console/Components/Layout,d
+NetLock-RMM-Web-Console/Components/Layout/Agent_Download,d
+NetLock-RMM-Web-Console/Components/Layout/Agent_Download/Add_Agent_Configuration_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Layout/Agent_Download/Agent_Download_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Layout/Agent_Download/Config_Replacement_Platform_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Layout/MainLayout.razor,f
+NetLock-RMM-Web-Console/Components/Layout/NavMenu.razor,f
+NetLock-RMM-Web-Console/Components/Layout/Relay,d
+NetLock-RMM-Web-Console/Components/Layout/Relay/Relay_Manager_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages,d
+NetLock-RMM-Web-Console/Components/Pages/Account,d
+NetLock-RMM-Web-Console/Components/Pages/Account/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Account/Dialogs/Relay_Account_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Account/Dialogs/Relay_Identities_Overview_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Account/Home.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Account/Login.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Account/Logout.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Account/SsoCallback.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Automations,d
+NetLock-RMM-Web-Console/Components/Pages/Automations/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Automations/Dialogs/Add_Automations_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Automations/Dialogs/Delete_Automations_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Automations/Dialogs/Edit_Automations_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Automations/Manage_Automations.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Dialogs/Add_Process_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Dialogs/Add_Ruleset_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Dialogs/Delete_Process_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Dialogs/Delete_Ruleset_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Dialogs/Edit_Process_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Dialogs/Edit_Ruleset_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Manage_Rulesets.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Antivirus_Controlled_Folder_Access/Ruleset.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Files,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Files/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Files/Dialogs/Create_Directory_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Files/Dialogs/Rename_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Files/Manage Files.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Jobs,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Jobs/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Jobs/Dialogs/Add_Job_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Jobs/Dialogs/Delete_Job_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Jobs/Dialogs/Duplicate_Job_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Jobs/Dialogs/Edit_Job_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Jobs/Manage_Jobs.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Community Scripts,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Community Scripts/Community_Scripts_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Community Scripts/Import_From_GitHub_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Community Scripts/Publish_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Community Scripts/Report_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Community Scripts/View_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Dialogs/Add_Script_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Dialogs/Delete_Script_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Dialogs/Duplicate_Script_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Dialogs/Edit_Script_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Manage_Scripts.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Manage_Scripts.razor.cs,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Scripts/Script.cs,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Sensors,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Sensors/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Collections/Sensors/Dialogs/Add_Sensor_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Sensors/Dialogs/Delete_Sensor_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Sensors/Dialogs/Duplicate_Sensor_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Sensors/Dialogs/Edit_Sensor_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Collections/Sensors/Manage_Sensors.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Community,d
+NetLock-RMM-Web-Console/Components/Pages/Community/Events,d
+NetLock-RMM-Web-Console/Components/Pages/Community/Events/Virus_Defense_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Dashboard,d
+NetLock-RMM-Web-Console/Components/Pages/Dashboard/Dashboard.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices,d
+NetLock-RMM-Web-Console/Components/Pages/Devices/Devices.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Devices.razor.cs,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Bulk_Remote_Shell,d
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Bulk_Remote_Shell/Bulk_Remote_Shell_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Bulk_Remote_Shell/Bulk_Remote_Shell_Result_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Edit_Label.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Event_Details_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Move_Device_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Move_Devices_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_Authentificate_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_Control,d
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_Control/Code_Signing_Warning_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_Control/Remote_Control_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_EventLog,d
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_EventLog/EventLogEntry.cs,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_EventLog/EventLogStatsResponse.cs,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_EventLog/EventLog_Details_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_EventLog/EventLog_Stats_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_EventLog/Remote_EventLog_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser,d
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/Create_Directory_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/Create_File_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/File_Browser_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/Move_Directory_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/Move_File_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/Rename_Directory_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/Rename_File_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_File_Browser/Result_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_Shell,d
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_Shell/Remote_Shell_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Dialogs/Remote_Shell/Remote_Shell_History_Details_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Devices/Unauthorized_Devices.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Error.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Events,d
+NetLock-RMM-Web-Console/Components/Pages/Events/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Events/Dialogs/Event_Details_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Events/Manage_Events.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies,d
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus,d
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders,d
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Add_Controlled_Folder_Access_Folders_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Delete_Controlled_Folder_Access_Folders_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Edit_Controlled_Folder_Access_Folders_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Exclusions,d
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Exclusions/Add_Exclusion_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Exclusions/Edit_Exclusion_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Scan_Jobs,d
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Scan_Jobs/Add_Scan_Job_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Scan_Jobs/Add_Scan_Job_Directory_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Scan_Jobs/Edit_Scan_Job_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Antivirus/Scan_Jobs/Edit_Scan_Job_Directory_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs/Add_Policy_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs/Delete_Policy_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs/Duplicate_Policy_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs/Export_Data_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs/TrayIcon,d
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs/TrayIcon/Add_Button_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Dialogs/TrayIcon/Edit_Button_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Manage_Policies.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Policies/Policy_Settings.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Redirect.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/E-Mail,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/E-Mail/Add_Mail_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/E-Mail/Delete_Mail_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/E-Mail/Edit_Mail_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/E-Mail/Smtp_Settings_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Manage_Notifications.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Manage_Notifications.razor.cs,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Microsoft_Teams,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Microsoft_Teams/Add_Microsoft_Teams_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Microsoft_Teams/Delete_Microsoft_Teams_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Microsoft_Teams/Edit_Microsoft_Teams_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Ntfy_sh,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Ntfy_sh/Add_Ntfy_sh_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Ntfy_sh/Delete_Ntfy_sh_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Ntfy_sh/Edit_Ntfy_sh_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Telegram,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Telegram/Add_Telegram_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Telegram/Delete_Telegram_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Telegram/Edit_Telegram_Notification_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Webhook,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Webhook/Add_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Webhook/Delete_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/Notifications/Webhook/Edit_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/System_Settings,d
+NetLock-RMM-Web-Console/Components/Pages/Settings/System_Settings/System_Settings.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Settings/UpdateRequired.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants,d
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Group_Management,d
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Group_Management/Add_Group_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Group_Management/Delete_Group_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Group_Management/Edit_Group_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Location_Management,d
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Location_Management/Add_Location_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Location_Management/Delete_Location_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Location_Management/Edit_Location_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Tenant_Management,d
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Tenant_Management/Add_Tenant_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Dialogs/Tenant_Management/Delete_Tenant_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Export_Data_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Location_Management,d
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Location_Management/Location_Settings.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Manage_Tenants.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Tenants/Tenant_Settings.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Users,d
+NetLock-RMM-Web-Console/Components/Pages/Users/Dialogs,d
+NetLock-RMM-Web-Console/Components/Pages/Users/Dialogs/Add_User_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Users/Dialogs/Delete_User_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Users/Dialogs/Reset_Password_User_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Users/Manage_Users.razor,f
+NetLock-RMM-Web-Console/Components/Pages/Users/User_Settings.razor,f
+NetLock-RMM-Web-Console/Components/Routes.razor,f
+NetLock-RMM-Web-Console/Components/Shared,d
+NetLock-RMM-Web-Console/Components/Shared/Changelog.razor,f
+NetLock-RMM-Web-Console/Components/Shared/Export_Data_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Shared/Membership_Reminder_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Shared/Recording_Session_Viewer_Dialog.razor,f
+NetLock-RMM-Web-Console/Components/Shared/SupportDialog.razor,f
+NetLock-RMM-Web-Console/Components/Shared/UpdateAvailableDialog.razor,f
+NetLock-RMM-Web-Console/Components/_Imports.razor,f
+NetLock-RMM-Web-Console/Configuration,d
+NetLock-RMM-Web-Console/Configuration/File Server.cs,f
+NetLock-RMM-Web-Console/Configuration/Members_Portal.cs,f
+NetLock-RMM-Web-Console/Configuration/MySQL.cs,f
+NetLock-RMM-Web-Console/Configuration/Remote Server.cs,f
+NetLock-RMM-Web-Console/Configuration/SSO.cs,f
+NetLock-RMM-Web-Console/Configuration/Web_Console.cs,f
+NetLock-RMM-Web-Console/NetLock RMM Web Console.csproj,f
+NetLock-RMM-Web-Console/NetLock RMM Web Console.sln,f
+NetLock-RMM-Web-Console/Program.cs,f
+NetLock-RMM-Web-Console/Properties,d
+NetLock-RMM-Web-Console/Properties/PublishProfiles,d
+NetLock-RMM-Web-Console/Properties/PublishProfiles/FolderProfile.pubxml,f
+NetLock-RMM-Web-Console/Properties/launchSettings.json,f
+NetLock-RMM-Web-Console/Resources,d
+NetLock-RMM-Web-Console/Resources/Components,d
+NetLock-RMM-Web-Console/Resources/Components/Layout,d
+NetLock-RMM-Web-Console/Resources/Components/Layout/Agent_Download,d
+NetLock-RMM-Web-Console/Resources/Components/Layout/Agent_Download/Add_Agent_Configuration_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/Agent_Download/Add_Agent_Configuration_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/Agent_Download/Add_Agent_Configuration_Dialog.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/Agent_Download/Agent_Download_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/Agent_Download/Agent_Download_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/Agent_Download/Agent_Download_Dialog.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/MainLayout.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/MainLayout.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/NavMenu.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Layout/NavMenu.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Account,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Account/Login.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Account/Login.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Dialogs/Add_Automations_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Dialogs/Add_Automations_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Dialogs/Delete_Automations_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Dialogs/Delete_Automations_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Dialogs/Edit_Automations_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Dialogs/Edit_Automations_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Manage_Automations.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Automations/Manage_Automations.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Add_Process_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Add_Process_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Add_Ruleset_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Add_Ruleset_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Delete_Process_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Delete_Process_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Delete_Ruleset_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Delete_Ruleset_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Edit_Process_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Edit_Process_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Edit_Ruleset_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Edit_Ruleset_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Dialogs/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Manage_Rulesets.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Manage_Rulesets.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Ruleset.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Antivirus_Controlled_Folder_Access/Ruleset.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Add_Job_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Add_Job_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Delete_Job_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Delete_Job_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Edit_Job_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Edit_Job_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Dialogs/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Manage_Jobs.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Jobs/Manage_Jobs.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Add_Script_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Add_Script_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Delete_Script_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Delete_Script_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Edit_Script_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Edit_Script_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Dialogs/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Manage_Scripts.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Scripts/Manage_Scripts.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Add_Sensor_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Add_Sensor_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Add_Sensor_Dialog.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Delete_Sensor_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Delete_Sensor_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Edit_Sensor_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Edit_Sensor_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Dialogs/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Manage_Sensors.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections.Sensors/Manage_Sensors.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files/Dialogs/Create_Directory_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files/Dialogs/Create_Directory_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files/Dialogs/Rename_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files/Dialogs/Rename_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files/Manage_Files.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Collections/Files/Manage_Files.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Dashboard,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Dashboard/Dashboard.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Dashboard/Dashboard.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Dashboard/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Dashboard/Dialogs/Event_Details_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Dashboard/Dialogs/Event_Details_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Devices.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Devices.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Devices.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Move_Device_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Move_Device_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Move_Devices_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Move_Devices_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Authentificate_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Authentificate_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Authentificate_Dialog.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Control,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Control/Remote_Control_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Control/Remote_Control_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Create_Directory_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Create_Directory_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Create_File_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Create_File_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/File_Browser_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/File_Browser_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Move_Directory_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Move_Directory_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Move_File_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Move_File_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Rename_Directory_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Rename_Directory_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Rename_File_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Rename_File_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Result_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_File_Browser/Result_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell/Dialogs/Remote_Shell_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell/Dialogs/Remote_Shell_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell/Remote_Shell_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell/Remote_Shell_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell/Remote_Shell_History_Details_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Dialogs/Remote_Shell/Remote_Shell_History_Details_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Unauthorized_Devices.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Unauthorized_Devices.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Devices/Unauthorized_Devices.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Events,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Events/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Events/Dialogs/Event_Details_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Events/Dialogs/Event_Details_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Events/Manage_Events.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Events/Manage_Events.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Add_Controlled_Folder_Access_Folders_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Add_Controlled_Folder_Access_Folders_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Delete_Controlled_Folder_Access_Folders_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Delete_Controlled_Folder_Access_Folders_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Edit_Controlled_Folder_Access_Folders_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Controlled_Folder_Access_Folders/Edit_Controlled_Folder_Access_Folders_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Exclusions,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Exclusions/Add_Exclusion_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Exclusions/Add_Exclusion_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Exclusions/Delete_Exclusion_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Exclusions/Delete_Exclusion_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Exclusions/Edit_Exclusion_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Exclusions/Edit_Exclusion_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Add_Scan_Job_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Add_Scan_Job_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Add_Scan_Job_Directory_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Add_Scan_Job_Directory_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Delete_Scan_Job_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Delete_Scan_Job_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Delete_Scan_Job_Directory_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Delete_Scan_Job_Directory_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Edit_Scan_Job_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Edit_Scan_Job_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Edit_Scan_Job_Directory_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Antivirus/Scan_Jobs/Edit_Scan_Job_Directory_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Dialogs/Add_Policy_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Dialogs/Add_Policy_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Dialogs/Delete_Policy_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Dialogs/Delete_Policy_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Dialogs/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Dialogs/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Manage_Policies.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Manage_Policies.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Policy_Settings.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Policies/Policy_Settings.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Add_Mail_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Add_Mail_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Delete_Mail_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Delete_Mail_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Edit_Mail_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Edit_Mail_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Smtp_Settings_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/E-Mail/Smtp_Settings_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Manage_Notifications.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Manage_Notifications.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Microsoft Teams,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Microsoft Teams/Add_Microsoft_Teams_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Microsoft Teams/Add_Microsoft_Teams_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Microsoft Teams/Delete_Microsoft_Teams_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Microsoft Teams/Delete_Microsoft_Teams_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Microsoft Teams/Edit_Microsoft_Teams_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Microsoft Teams/Edit_Microsoft_Teams_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh/Add_Ntfy_sh_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh/Add_Ntfy_sh_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh/Add_Ntfy_sh_Notification_Dialog.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh/Delete_Ntfy_sh_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh/Delete_Ntfy_sh_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh/Edit_Ntfy_sh_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Ntfy_sh/Edit_Ntfy_sh_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Telegram,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Telegram/Add_Telegram_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Telegram/Add_Telegram_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Telegram/Delete_Telegram_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Telegram/Delete_Telegram_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Telegram/Edit_Telegram_Notification_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.Notifications/Telegram/Edit_Telegram_Notification_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.System_Settings,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.System_Settings/System_Settings.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.System_Settings/System_Settings.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Settings.System_Settings/System_Settings.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Group_Management,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Group_Management/Add_Group_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Group_Management/Add_Group_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Group_Management/Delete_Group_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Group_Management/Delete_Group_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Group_Management/Edit_Group_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Group_Management/Edit_Group_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Location_Management,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Location_Management/Add_Location_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Location_Management/Add_Location_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Location_Management/Delete_Location_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Location_Management/Delete_Location_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Location_Management/Edit_Location_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Location_Management/Edit_Location_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Tenant_Management,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Tenant_Management/Add_Tenant_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Tenant_Management/Add_Tenant_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Tenant_Management/Delete_Tenant_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Dialogs/Tenant_Management/Delete_Tenant_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Location_Management,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Location_Management/Location_Settings.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Location_Management/Location_Settings.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Manage_Tenants.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Manage_Tenants.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Tenant_Settings.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Tenants/Tenant_Settings.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Uptime_Monitoring,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Uptime_Monitoring/Manage.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Uptime_Monitoring/Manage.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs,d
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Add_User_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Add_User_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Add_User_Dialog.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Delete_User_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Delete_User_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Reset_Password_User_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Dialogs/Reset_Password_User_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Manage_Users.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/Manage_Users.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/User_Settings.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Pages/Users/User_Settings.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Shared,d
+NetLock-RMM-Web-Console/Resources/Components/Shared/Export_Data_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Shared/Export_Data_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Shared/Membership_Reminder_Dialog.de-DE.resx,f
+NetLock-RMM-Web-Console/Resources/Components/Shared/Membership_Reminder_Dialog.en-US.resx,f
+NetLock-RMM-Web-Console/appsettings.Development.json,f
+NetLock-RMM-Web-Console/appsettings.json,f
+NetLock-RMM-Web-Console/global.json,f
+NetLock-RMM-Web-Console/wwwroot,d
+NetLock-RMM-Web-Console/wwwroot/favicon.ico,f
+NetLock-RMM-Web-Console/wwwroot/fonts,d
+NetLock-RMM-Web-Console/wwwroot/fonts/Poppins-Bold.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Poppins-Light.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Poppins-Medium.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Poppins-Regular.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Poppins-SemiBold.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Roboto-Bold.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Roboto-Light.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Roboto-Medium.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/Roboto-Regular.ttf,f
+NetLock-RMM-Web-Console/wwwroot/fonts/poppins.css,f
+NetLock-RMM-Web-Console/wwwroot/fonts/roboto.css,f
+NetLock-RMM-Web-Console/wwwroot/js,d
+NetLock-RMM-Web-Console/wwwroot/js/blood-particles.js,f
+NetLock-RMM-Web-Console/wwwroot/js/copyToClipboard.js,f
+NetLock-RMM-Web-Console/wwwroot/js/custom.js,f
+NetLock-RMM-Web-Console/wwwroot/js/remote_control.js,f
+NetLock-RMM-Web-Console/wwwroot/js/towerdefense.js,f
+NetLock-RMM-Web-Console/wwwroot/media,d
+NetLock-RMM-Web-Console/wwwroot/media/images,d
+NetLock-RMM-Web-Console/wwwroot/media/images/NetLock-Logo-Dark-Transparent.png,f
+NetLock-RMM-Web-Console/wwwroot/media/images/NetLock-RMM- Wallpaper.jpg,f
+NetLock-RMM-Web-Console/wwwroot/media/images/NetLock-RMM-Logo-Transparent.png,f
+NetLock-RMM-Web-Console/wwwroot/media/images/NetLock-RMM-Logo-Transparent.svg,f
+NetLock-RMM-Web-Console/wwwroot/media/images/background.jpg,f
+README.md,f
+SECURITY.md,f

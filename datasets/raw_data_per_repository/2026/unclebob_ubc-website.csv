@@ -1,0 +1,254 @@
+.gitignore,f
+README.md,f
+deps.edn,f
+resources,d
+resources/files,d
+resources/files/aLittleClojure.html,f
+resources/files/about.md,f
+resources/files/advanced-tdd.md,f
+resources/files/clean-agile.md,f
+resources/files/cleanArchitectureCourse.md,f
+resources/files/cleanCodeCourse.md,f
+resources/files/contact.md,f
+resources/files/immersion.md,f
+resources/files/register.md,f
+resources/files/solid.md,f
+resources/files/tdd.md,f
+resources/files/user-groups.md,f
+resources/index.html,f
+resources/js,d
+resources/js/main.js,f
+resources/public,d
+resources/public/books,d
+resources/public/books/1968_Fundamental Algorithms,f
+resources/public/books/1972_structured_programming,f
+resources/public/books/1978_Structured Analysis,f
+resources/public/books/1988_OOSC,f
+resources/public/books/1992_OOSE,f
+resources/public/books/1995_Design_Patterns,f
+resources/public/books/1996_SICP,f
+resources/public/books/1997_Analysis Patterns,f
+resources/public/books/1999_Extreme_Programming_Explained,f
+resources/public/books/1999_Refactoring,f
+resources/public/books/2000_The_Pragmatic_Programmer,f
+resources/public/books/2004_Domain Driven Design,f
+resources/public/books/2005_Working Effectively with Legacy Code,f
+resources/public/books/2008_The Annotated Turing,f
+resources/public/books/2022_A Philosophy of Software Design,f
+resources/public/books/2023_Tidy First,f
+resources/public/categories,d
+resources/public/categories/001_Classes,d
+resources/public/categories/001_Classes/010_Clean Code.md,f
+resources/public/categories/001_Classes/020_Clean Architecture.md,f
+resources/public/categories/001_Classes/030_SOLID Software Design.md,f
+resources/public/categories/001_Classes/040_Test Driven Development.md,f
+resources/public/categories/001_Classes/050_Advanced Test Driven Development.md,f
+resources/public/categories/001_Classes/060_Clean Agile.md,f
+resources/public/categories/001_Classes/070_Agile Immersion.md,f
+resources/public/categories/002_Talks,d
+resources/public/categories/002_Talks/010_Expecting Professionalism.md,f
+resources/public/categories/002_Talks/020_Solid Principles.md,f
+resources/public/categories/002_Talks/030_Component Principles.md,f
+resources/public/categories/002_Talks/040_The Programmers Oath.md,f
+resources/public/categories/002_Talks/050_The Future of Programming.md,f
+resources/public/categories/002_Talks/060_Architecture - The Lost Years.md,f
+resources/public/categories/002_Talks/070_Clean Code - Functions.md,f
+resources/public/categories/002_Talks/080_Test Driven Development.md,f
+resources/public/categories/002_Talks/090_Functional Programming - The Failure of State.md,f
+resources/public/css,d
+resources/public/css/style.css,f
+resources/public/events,d
+resources/public/events/20200127_oreilly_SOLID.md,f
+resources/public/events/20200129_CleanArch.md,f
+resources/public/events/20200203_oreilly_ATDD.md,f
+resources/public/events/20200206_NashvilleTalk.md,f
+resources/public/events/20200224_oreilly_Clean Agile.md,f
+resources/public/events/20200316_CleanArch.md,f
+resources/public/events/20200506_OCP.md,f
+resources/public/events/20200513_LSP.md,f
+resources/public/events/20200520_ISP.md,f
+resources/public/events/20200527_DIP.md,f
+resources/public/events/20200617_Components_1.md,f
+resources/public/events/20200624_Components_2.md,f
+resources/public/events/20200625_SparkDevOps.md,f
+resources/public/events/20200715_CleanCode_1.md,f
+resources/public/events/20200722_CleanCode_2.md,f
+resources/public/events/20200729_CleanCode_3.md,f
+resources/public/events/20200805_CleanCode_4.md,f
+resources/public/events/20200811_oreilly_ATDD.md,f
+resources/public/events/20200812_CleanCode_5.md,f
+resources/public/events/20200817_WroclawJugMeetUp.md,f
+resources/public/events/20200819_CleanCode_6.md,f
+resources/public/events/20200825_oreilly_Clean_Agile.md,f
+resources/public/events/20200826_tdd.md,f
+resources/public/events/20200831_book_sale.md,f
+resources/public/events/20200902_CCTalk.md,f
+resources/public/events/20200909_tdd.md,f
+resources/public/events/20200910_oreilly_SOLID_OO_and_Agile_design.md,f
+resources/public/events/20200916_tdd.md,f
+resources/public/events/20200921_future_of_programming_langs.md,f
+resources/public/events/20200923_tdd.md,f
+resources/public/events/20200924_oreilly_CC.md,f
+resources/public/events/20200925_soujava_webinar.md,f
+resources/public/events/20200930_tdd.md,f
+resources/public/events/20201021_cleanAgile.md,f
+resources/public/events/20201028_cleanAgile.md,f
+resources/public/events/20201104_clean_arch.md,f
+resources/public/events/20201111_clean_arch.md,f
+resources/public/events/20201118_clean_arch.md,f
+resources/public/events/20210111_oreilly_CC.md,f
+resources/public/events/20210125_oreilly_SOLID_OO_and_Agile_design.md,f
+resources/public/events/20210203_audio_book.md,f
+resources/public/events/20210203_design_patterns_webinar1.md,f
+resources/public/events/20210207_audio_book.md,f
+resources/public/events/20210208_oreilly_ATDD.md,f
+resources/public/events/20210210_design_patterns_webinar2.md,f
+resources/public/events/20210217_design_patterns_webinar3.md,f
+resources/public/events/20210222_oreilly_Clean_Agile.md,f
+resources/public/events/20210224_design_patterns_webinar4.md,f
+resources/public/events/20210303_design_patterns_webinar5.md,f
+resources/public/events/20210310_CleanCode_1.md,f
+resources/public/events/20210317_CleanCode_2.md,f
+resources/public/events/20210324_CleanCode_3.md,f
+resources/public/events/20210331_CleanCode_4.md,f
+resources/public/events/20210407_CleanCode_5.md,f
+resources/public/events/20210414_CleanCode_6.md,f
+resources/public/events/20210421_TDD_1.md,f
+resources/public/events/20210428_TDD_2.md,f
+resources/public/events/20210505_TDD_3.md,f
+resources/public/events/20210512_TDD_4.md,f
+resources/public/events/20210519_TDD_5.md,f
+resources/public/events/20210526_CleanArch_1.md,f
+resources/public/events/20210602_CleanArch_2.md,f
+resources/public/events/20210609_CleanArch_3.md,f
+resources/public/events/20210825_TDD_1.md,f
+resources/public/events/20210901_TDD_2.md,f
+resources/public/events/20210908_TDD_3.md,f
+resources/public/events/20210915_TDD_4.md,f
+resources/public/events/20210922_TDD_5.md,f
+resources/public/events/20211013_Clean_Agile_1.md,f
+resources/public/events/20211020_Clean_Agile_2.md,f
+resources/public/events/20211025_oreilly_Clean_Agile.md,f
+resources/public/events/20211026_Future_Of_Programming.md,f
+resources/public/events/20211027_Components_1.md,f
+resources/public/events/20211101_AkitaOnRails_Livestream.md,f
+resources/public/events/20211103_Components_2.md,f
+resources/public/events/20211115_oreilly_Clean_Code.md,f
+resources/public/events/20211117_SOLID_SRP.md,f
+resources/public/events/20211122_oreilly_SOLID.md,f
+resources/public/events/20211124_SOLID_OCP.md,f
+resources/public/events/20211201_SOLID_LSP.md,f
+resources/public/events/20211208_SOLID_ISP.md,f
+resources/public/events/20211213_oreilly_ATDD.md,f
+resources/public/events/20211215_SOLID_DIP.md,f
+resources/public/events/20211220_oreilly_CleanAgile.md,f
+resources/public/events/20220105_CleanArch_1.md,f
+resources/public/events/20220110_oreilly_Clean_Code.md,f
+resources/public/events/20220112_CleanArch_2.md,f
+resources/public/events/20220119_CleanArch_3.md,f
+resources/public/events/20220126_CleanCode_1.md,f
+resources/public/events/20220131_oreilly_SOLID.md,f
+resources/public/events/20220202_CleanCode_2.md,f
+resources/public/events/20220209_CleanCode_3.md,f
+resources/public/events/20220214_oreilly_ATDD.md,f
+resources/public/events/20220216_CleanCode_4.md,f
+resources/public/events/20220223_CleanCode_5.md,f
+resources/public/events/20220228_oreilly_Clean_Agile.md,f
+resources/public/events/20220302_CleanCode_6.md,f
+resources/public/events/20220307_oreilly_Clean_Code.md,f
+resources/public/events/20220309_TDD_1.md,f
+resources/public/events/20220314_oreilly_SOLID.md,f
+resources/public/events/20220316_TDD_2.md,f
+resources/public/events/20220323_TDD_3.md,f
+resources/public/events/20220330_TDD_4.md,f
+resources/public/events/20220404_oreilly_ATDD.md,f
+resources/public/events/20220406_TDD_5.md,f
+resources/public/events/20220420_SOLID_SRP.md,f
+resources/public/events/20220425_oreilly_CleanAgile.md,f
+resources/public/events/20220427_SOLID_OCP.md,f
+resources/public/events/20220502_oreilly_Clean_Code.md,f
+resources/public/events/20220504_SOLID_LSP.md,f
+resources/public/events/20220511_SOLID_ISP.md,f
+resources/public/events/20220516_oreilly_SOLID.md,f
+resources/public/events/20220518_SOLID_DIP.md,f
+resources/public/events/20220701_Master_class_earlybird_expires.md,f
+resources/public/events/20220907_Design_Master_Class.md,f
+resources/public/events/20240403_ATDD.md,f
+resources/public/images,d
+resources/public/images/500NM Map.jpg,f
+resources/public/images/BobCaricature.jpg,f
+resources/public/images/angela.jpeg,f
+resources/public/images/badkey.jpg,f
+resources/public/images/cleancodelogo.png,f
+resources/public/images/five.jpg,f
+resources/public/images/four.jpg,f
+resources/public/images/frebus.jpg,f
+resources/public/images/ledlantern.jpg,f
+resources/public/images/nilkey.jpg,f
+resources/public/images/one.jpg,f
+resources/public/images/protractor.jpg,f
+resources/public/images/puzzle.jpg,f
+resources/public/images/redlaser.jpg,f
+resources/public/images/six.jpg,f
+resources/public/images/the rain in spain.jpg,f
+resources/public/images/three.jpg,f
+resources/public/images/toolbox.jpg,f
+resources/public/images/two.jpg,f
+resources/public/images/ub-small.jpg,f
+resources/zorch,d
+resources/zorch/395nm,f
+resources/zorch/77km,f
+resources/zorch/badkey,f
+resources/zorch/execute,f
+resources/zorch/flows,f
+resources/zorch/forbidden planet,f
+resources/zorch/frebus,f
+resources/zorch/key,f
+resources/zorch/nilkey,f
+resources/zorch/protocol,f
+resources/zorch/sltms,f
+resources/zorch/song,f
+resources/zorch/tdtnhryorefmedieenvthieeunnrneas,f
+resources/zorch/test,f
+resources/zorch/the rain in spain,f
+resources/zorch/thimble,f
+resources/zorch/uprvk,f
+resources/zorch/uprvks,f
+resources/zorch/xzzyzx,f
+src,d
+src/ubc_website,d
+src/ubc_website/entities,d
+src/ubc_website/entities/products.clj,f
+src/ubc_website/interactors,d
+src/ubc_website/interactors/notification_registration.clj,f
+src/ubc_website/interactors/product_page.clj,f
+src/ubc_website/interactors/recommended_books.clj,f
+src/ubc_website/interactors/sidebar.clj,f
+src/ubc_website/interactors/user_groups.clj,f
+src/ubc_website/interactors/zorch.clj,f
+src/ubc_website/main.clj,f
+src/ubc_website/presenters,d
+src/ubc_website/presenters/articles.clj,f
+src/ubc_website/presenters/events.clj,f
+src/ubc_website/presenters/product_page.clj,f
+src/ubc_website/presenters/recommended_books.clj,f
+src/ubc_website/presenters/util.clj,f
+src/ubc_website/routes.clj,f
+src/ubc_website/views,d
+src/ubc_website/views/notifications.clj,f
+src/ubc_website/views/page_utils.clj,f
+src/ubc_website/views/product_page.clj,f
+src/ubc_website/views/recommended_books.clj,f
+src/ubc_website/views/user_groups.clj,f
+test,d
+test/ubc_website,d
+test/ubc_website/interactors,d
+test/ubc_website/interactors/notification_registration_test.clj,f
+test/ubc_website/interactors/product_page_test.clj,f
+test/ubc_website/interactors/recommended_books_test.clj,f
+test/ubc_website/interactors/sidebar_test.clj,f
+test/ubc_website/interactors/test_util.clj,f
+test/ubc_website/main_test.clj,f
+test/ubc_website/presenters,d
+test/ubc_website/presenters/testutil.clj,f
+test/ubc_website/test_runner.clj,f

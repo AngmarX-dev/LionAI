@@ -1,0 +1,446 @@
+.travis.yml,f
+LICENSE,f
+README.md,f
+insane,d
+insane/VERSION.txt,f
+insane/__init__.py,f
+insane/_data.py,f
+insane/_lipid_data.py,f
+insane/cli.py,f
+insane/constants.py,f
+insane/converters.py,f
+insane/core.py,f
+insane/data,d
+insane/data/diacylester.dat,f
+insane/lipids.dat,f
+insane/lipids.py,f
+insane/options.py,f
+insane/pbc.py,f
+insane/structure.py,f
+insane/utils.py,f
+maintainers,d
+maintainers/travis_zip.sh,f
+maintainers/zippackage.sh,f
+setup.py,f
+tests,d
+tests/data,d
+tests/data/inputs,d
+tests/data/inputs/1a0s,d
+tests/data/inputs/1a0s/1a0s.pdb,f
+tests/data/inputs/1a0s/CG1a0s-box.pdb,f
+tests/data/inputs/1a0s/CG1a0s.pdb,f
+tests/data/inputs/1a0s/CG1a0s.top,f
+tests/data/inputs/1a0s/Protein_A.itp,f
+tests/data/simple_case,d
+tests/data/simple_case/-o bilayer.pdb -x 15 -y 15 -z 10 -l DOPC:0.5 -l DOPS:0.5 -sol W,d
+tests/data/simple_case/-o bilayer.pdb -x 15 -y 15 -z 10 -l DOPC:0.5 -l DOPS:0.5 -sol W/bilayer.pdb,f
+tests/data/simple_case/-o bilayer.pdb -x 15 -y 15 -z 10 -l DOPC:0.5 -l DOPS:0.5 -sol W/stderr,f
+tests/data/simple_case/-o bilayer.pdb -x 15 -y 15 -z 10 -l DOPC:0.5 -l DOPS:0.5 -sol W/stdout,f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l LOLO -alname LOLO -alhead C.P -allink G.G -altail CC.CDC",d
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l LOLO -alname LOLO -alhead C.P -allink G.G -altail CC.CDC/stderr",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l LOLO -alname LOLO -alhead C.P -allink G.G -altail CC.CDC/stdout",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l LOLO -alname LOLO -alhead C.P -allink G.G -altail CC.CDC/test.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l POPC",d
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l POPC/stderr",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l POPC/stdout",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -l POPC/test.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W -l POPC",d
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W -l POPC/stderr",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W -l POPC/stdout",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W -l POPC/test.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W",d
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W/stderr",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W/stdout",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol W/test.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol WF",d
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol WF/stderr",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol WF/stdout",f
+"tests/data/simple_case/-o test.gro -box 10,15,20 -sol WF/test.gro",f
+"tests/data/simple_case/-o test.gro -box 10,15,20",d
+"tests/data/simple_case/-o test.gro -box 10,15,20/stderr",f
+"tests/data/simple_case/-o test.gro -box 10,15,20/stdout",f
+"tests/data/simple_case/-o test.gro -box 10,15,20/test.gro",f
+"tests/data/simple_case/-o test.gro -box 25,15,10,0,0,5,0,5,5",d
+"tests/data/simple_case/-o test.gro -box 25,15,10,0,0,5,0,5,5/stderr",f
+"tests/data/simple_case/-o test.gro -box 25,15,10,0,0,5,0,5,5/stdout",f
+"tests/data/simple_case/-o test.gro -box 25,15,10,0,0,5,0,5,5/test.gro",f
+"tests/data/simple_case/-o test.gro -box 25,15,10",d
+"tests/data/simple_case/-o test.gro -box 25,15,10/stderr",f
+"tests/data/simple_case/-o test.gro -box 25,15,10/stdout",f
+"tests/data/simple_case/-o test.gro -box 25,15,10/test.gro",f
+"tests/data/simple_case/-o test.gro -box 25,20,15,90,60,60",d
+"tests/data/simple_case/-o test.gro -box 25,20,15,90,60,60/stderr",f
+"tests/data/simple_case/-o test.gro -box 25,20,15,90,60,60/stdout",f
+"tests/data/simple_case/-o test.gro -box 25,20,15,90,60,60/test.gro",f
+tests/data/simple_case/-o test.gro -box 25,d
+tests/data/simple_case/-o test.gro -box 25/stderr,f
+tests/data/simple_case/-o test.gro -box 25/stdout,f
+tests/data/simple_case/-o test.gro -box 25/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc cubic -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc hexagonal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc optimal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc rectangular -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -hole 4 -pbc square -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc cubic -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc hexagonal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc optimal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc rectangular -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10,d
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10/stderr,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10/stdout,f
+tests/data/simple_case/-o test.gro -disc 8 -pbc square -d 10/test.gro,f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10",d
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/1a0s.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/CG1a0s-box.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/CG1a0s.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/CG1a0s.top",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/Protein_A.itp",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/stderr",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/stdout",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 2,3,4 -d 10/test.gro",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3",d
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/1a0s.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/CG1a0s-box.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/CG1a0s.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/CG1a0s.top",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/Protein_A.itp",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/stderr",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/stdout",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/test.gro",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40",d
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/1a0s.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/CG1a0s-box.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/CG1a0s.pdb",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/CG1a0s.top",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/Protein_A.itp",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/stderr",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/stdout",f
+"tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40/test.gro",f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -center/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -dm 3/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient -od 0.2/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -orient/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 30/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate 40/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb -p CG1a0s.top -l POPC -rotate princ/test.gro,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb,d
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/stderr,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/stdout,f
+tests/data/simple_case/-o test.gro -f CG1a0s.pdb/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc cubic -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc hexagonal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc optimal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc rectangular -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10,d
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10/stderr,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10/stdout,f
+tests/data/simple_case/-o test.gro -hole 4 -pbc square -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -l POPC -l DPPC -d 10,d
+tests/data/simple_case/-o test.gro -l POPC -l DPPC -d 10/stderr,f
+tests/data/simple_case/-o test.gro -l POPC -l DPPC -d 10/stdout,f
+tests/data/simple_case/-o test.gro -l POPC -l DPPC -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -l POPC:2 -l DPPC:1 -d 10,d
+tests/data/simple_case/-o test.gro -l POPC:2 -l DPPC:1 -d 10/stderr,f
+tests/data/simple_case/-o test.gro -l POPC:2 -l DPPC:1 -d 10/stdout,f
+tests/data/simple_case/-o test.gro -l POPC:2 -l DPPC:1 -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -pbc cubic -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -pbc cubic -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -pbc cubic -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -pbc cubic -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -pbc cubic -d 10,d
+tests/data/simple_case/-o test.gro -pbc cubic -d 10/stderr,f
+tests/data/simple_case/-o test.gro -pbc cubic -d 10/stdout,f
+tests/data/simple_case/-o test.gro -pbc cubic -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top,d
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/stderr,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/stdout,f
+tests/data/simple_case/-o test.gro -pbc cubic -f CG1a0s.pdb -p CG1a0s.top/test.gro,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10,d
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top,d
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/stderr,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/stdout,f
+tests/data/simple_case/-o test.gro -pbc hexagonal -f CG1a0s.pdb -p CG1a0s.top/test.gro,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb,d
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/stderr,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/stdout,f
+tests/data/simple_case/-o test.gro -pbc keep -f CG1a0s-box.pdb/test.gro,f
+tests/data/simple_case/-o test.gro -pbc optimal -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -pbc optimal -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -pbc optimal -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -pbc optimal -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -pbc optimal -d 10,d
+tests/data/simple_case/-o test.gro -pbc optimal -d 10/stderr,f
+tests/data/simple_case/-o test.gro -pbc optimal -d 10/stdout,f
+tests/data/simple_case/-o test.gro -pbc optimal -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top,d
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/stderr,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/stdout,f
+tests/data/simple_case/-o test.gro -pbc optimal -f CG1a0s.pdb -p CG1a0s.top/test.gro,f
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10,d
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10/stderr,f
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10/stdout,f
+tests/data/simple_case/-o test.gro -pbc rectangular -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top,d
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/stderr,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/stdout,f
+tests/data/simple_case/-o test.gro -pbc rectangular -f CG1a0s.pdb -p CG1a0s.top/test.gro,f
+tests/data/simple_case/-o test.gro -pbc square -d 10 -dz 5,d
+tests/data/simple_case/-o test.gro -pbc square -d 10 -dz 5/stderr,f
+tests/data/simple_case/-o test.gro -pbc square -d 10 -dz 5/stdout,f
+tests/data/simple_case/-o test.gro -pbc square -d 10 -dz 5/test.gro,f
+tests/data/simple_case/-o test.gro -pbc square -d 10,d
+tests/data/simple_case/-o test.gro -pbc square -d 10/stderr,f
+tests/data/simple_case/-o test.gro -pbc square -d 10/stdout,f
+tests/data/simple_case/-o test.gro -pbc square -d 10/test.gro,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top,d
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.pdb,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/CG1a0s.top,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/Protein_A.itp,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/stderr,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/stdout,f
+tests/data/simple_case/-o test.gro -pbc square -f CG1a0s.pdb -p CG1a0s.top/test.gro,f
+tests/data/simple_case/-o test.gro,d
+tests/data/simple_case/-o test.gro/stderr,f
+tests/data/simple_case/-o test.gro/stdout,f
+tests/data/simple_case/-o test.gro/test.gro,f
+"tests/data/simple_case/-o test.pdb -box 10,15,20",d
+"tests/data/simple_case/-o test.pdb -box 10,15,20/stderr",f
+"tests/data/simple_case/-o test.pdb -box 10,15,20/stdout",f
+"tests/data/simple_case/-o test.pdb -box 10,15,20/test.pdb",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3",d
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/1a0s.pdb",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/CG1a0s-box.pdb",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/CG1a0s.pdb",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/CG1a0s.top",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/Protein_A.itp",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/stderr",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/stdout",f
+"tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -box 20,30,40 -d 3/test.pdb",f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring,d
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/1a0s.pdb,f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/CG1a0s-box.pdb,f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/CG1a0s.pdb,f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/CG1a0s.top,f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/Protein_A.itp,f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/stderr,f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/stdout,f
+tests/data/simple_case/-o test.pdb -f CG1a0s.pdb -p CG1a0s.top -l POPC -ring/test.pdb,f
+tests/data/simple_case/here.pdb,f
+tests/data/simple_case/multi-custom-lipids,d
+tests/data/simple_case/multi-custom-lipids/stderr,f
+tests/data/simple_case/multi-custom-lipids/stdout,f
+tests/data/simple_case/multi-custom-lipids/test.gro,f
+tests/easy_copy.py,f
+tests/run_tests.py,f
+tests/test_absolute.py,f
+tests/test_pbc.py,f
+tests/test_regression.py,f
+tests/test_utils.py,f
+tests/utils.py,f

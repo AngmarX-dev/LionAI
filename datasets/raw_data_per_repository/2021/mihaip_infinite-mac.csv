@@ -1,0 +1,109 @@
+.gitattributes,f
+.gitignore,f
+.gitmodules,f
+.vscode,d
+.vscode/settings.json,f
+Art,d
+Art/Finder 16x16.psd,f
+Art/Finder 32x32.psd,f
+Art/Icon 192.psd,f
+Art/Icon 512.psd,f
+Art/Infinite HD Icon.psd,f
+Art/The Outside World.psd,f
+Dockerfile,f
+LICENSE,f
+Library,d
+Library/Control Panels & Extensions,d
+Library/Control Panels & Extensions/After Dark.zip,f
+Library/Control Panels & Extensions/Kaleidoscope.zip,f
+Library/Control Panels & Extensions/Power Windows.zip,f
+Library/Control Panels & Extensions/SmoothType.zip,f
+Library/Games,d
+Library/Games/Battle Chess.json,f
+Library/Games/ChainShot!.zip,f
+Library/Games/Civilization.json,f
+Library/Games/Cosmic Osmo.json,f
+Library/Games/Dark Castle.json,f
+Library/Games/Glider.zip,f
+Library/Games/Indy and The Last Crusade.json,f
+Library/Games/Lemmings.json,f
+Library/Games/Maelstrom.zip,f
+Library/Games/Marathon 2.zip,f
+Library/Games/Marathon.zip,f
+Library/Games/NS-SHAFT.zip,f
+Library/Games/Prince of Persia.json,f
+Library/Games/SimCity 2000.zip,f
+Library/Games/SimCity.json,f
+Library/Games/The Oregon Trail.json,f
+Library/Graphics,d
+Library/Graphics/Adobe Photoshop.zip,f
+Library/Graphics/MacPaint 1.5.zip,f
+Library/Graphics/MacPaint 2.0.zip,f
+Library/Graphics/UltraPaint.zip,f
+Library/Multimedia,d
+Library/Multimedia/HyperCard.json,f
+Library/Utilities,d
+Library/Utilities/Disk Copy.zip,f
+Library/Utilities/ResEdit.zip,f
+Library/Utilities/Speedometer.zip,f
+README.md,f
+macemu,commit
+package-lock.json,f
+package.json,f
+public,d
+public/favicon.ico,f
+public/index.html,f
+public/logo192.png,f
+public/logo512.png,f
+public/manifest.json,f
+public/robots.txt,f
+requirements.txt,f
+scripts,d
+scripts/build-disk-image.py,f
+scripts/import-basilisk-ii-data.sh,f
+scripts/import-basilisk-ii.sh,f
+scripts/rewrite-basilisk-ii-source-map.py,f
+src,d
+src/App.css,f
+src/App.test.tsx,f
+src/App.tsx,f
+src/BasiliskII,d
+src/BasiliskII/BasiliskII.jsz,f
+src/BasiliskII/BasiliskII.wasmz,f
+src/BasiliskII/emulator-common.ts,f
+src/BasiliskII/emulator-finder.ts,f
+src/BasiliskII/emulator-service-worker.ts,f
+src/BasiliskII/emulator-ui-audio.ts,f
+src/BasiliskII/emulator-ui-extractor.ts,f
+src/BasiliskII/emulator-ui-files.ts,f
+src/BasiliskII/emulator-ui-input.ts,f
+src/BasiliskII/emulator-ui-persistence.ts,f
+src/BasiliskII/emulator-ui-video.ts,f
+src/BasiliskII/emulator-ui.ts,f
+src/BasiliskII/emulator-worker-audio.ts,f
+src/BasiliskII/emulator-worker-chunked-file.ts,f
+src/BasiliskII/emulator-worker-extractor.ts,f
+src/BasiliskII/emulator-worker-files.ts,f
+src/BasiliskII/emulator-worker-input.ts,f
+src/BasiliskII/emulator-worker-lazy-file.ts,f
+src/BasiliskII/emulator-worker-persistence.ts,f
+src/BasiliskII/emulator-worker-video.ts,f
+src/BasiliskII/emulator-worker.ts,f
+src/Data,d
+src/Data/BasiliskIIPrefs.txt,f
+src/Data/Quadra-650.rom.br,f
+src/Mac.css,f
+src/Mac.tsx,f
+src/index.css,f
+src/index.tsx,f
+src/react-app-env.d.ts,f
+src/setupProxy.js,f
+src/setupTests.ts,f
+tsconfig.json,f
+workers-site,d
+workers-site/.cargo-ok,f
+workers-site/.gitignore,f
+workers-site/index.js,f
+workers-site/package-lock.json,f
+workers-site/package.json,f
+wrangler.toml,f

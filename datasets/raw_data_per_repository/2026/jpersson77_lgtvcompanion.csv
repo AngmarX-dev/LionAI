@@ -1,0 +1,121 @@
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug-report.md,f
+.github/ISSUE_TEMPLATE/custom.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/workflows,d
+.github/workflows/continuous-integration.yml,f
+.github/workflows/winget-releaser.yml,f
+.gitignore,f
+Common,d
+Common/common_app_define.h,f
+Common/device.h,f
+Common/event.cpp,f
+Common/event.h,f
+Common/help_commands.h,f
+Common/ipc.cpp,f
+Common/ipc.h,f
+Common/ipc_v2.cpp,f
+Common/ipc_v2.h,f
+Common/lg_api.h,f
+Common/lg_api_buttons.h,f
+Common/lg_api_commands.h,f
+Common/log.cpp,f
+Common/log.h,f
+Common/preferences.cpp,f
+Common/preferences.h,f
+Common/restart_strings.h,f
+Common/tools.cpp,f
+Common/tools.h,f
+Docs,d
+Docs/Build how-to.md,f
+Docs/Commandline.md,f
+Docs/Example scripts,d
+Docs/Example scripts/Automatic picture mode change on game launch (Command line version).ahk,f
+Docs/Example scripts/Automatic picture mode change on game launch (IPC version).ahk,f
+Docs/Example scripts/Flip HDMI inputs.bat,f
+Docs/Example scripts/Microsoft.PowerShell_profile.ps1,f
+Docs/Example scripts/Named pipe client - Read Events Example.ahk,f
+Docs/Example scripts/Named pipe client - Write Commands Example.ahk,f
+Docs/Example scripts/Powershell example.md,f
+Docs/Example scripts/Powershell functions.md,f
+Docs/Example scripts/Read current value and set backlight Example.ahk,f
+Docs/Example scripts/adjustBacklight.ps1,f
+Docs/Scripting.md,f
+LGTV Companion Console,d
+LGTV Companion Console/Console.cpp,f
+LGTV Companion Console/Console.h,f
+LGTV Companion Console/Console.vcxproj,f
+LGTV Companion Console/Console.vcxproj.filters,f
+LGTV Companion Console/LGTV Companion Console.rc,f
+LGTV Companion Console/mainicon.ico,f
+LGTV Companion Console/resource.h,f
+LGTV Companion Service,d
+LGTV Companion Service/LGTV Companion Service.rc,f
+LGTV Companion Service/LGTV Companion Service.vcxproj,f
+LGTV Companion Service/LGTV Companion Service.vcxproj.filters,f
+LGTV Companion Service/button_client.cpp,f
+LGTV Companion Service/button_client.h,f
+LGTV Companion Service/companion.cpp,f
+LGTV Companion Service/companion.h,f
+LGTV Companion Service/main.cpp,f
+LGTV Companion Service/main.h,f
+LGTV Companion Service/mainicon.ico,f
+LGTV Companion Service/resource.h,f
+LGTV Companion Service/transient_arp.cpp,f
+LGTV Companion Service/transient_arp.h,f
+LGTV Companion Service/web_os_client.cpp,f
+LGTV Companion Service/web_os_client.h,f
+LGTV Companion Setup,d
+LGTV Companion Setup/LGTV Companion Setup.wixproj,f
+LGTV Companion Setup/LGTVCdaemon.xml,f
+LGTV Companion Setup/LGTVCother.xml,f
+LGTV Companion Setup/Product.wxs,f
+LGTV Companion Setup/installerbackground.bmp,f
+LGTV Companion Setup/installerbanner.bmp,f
+LGTV Companion Setup/license.rtf,f
+LGTV Companion UI,d
+LGTV Companion UI/LGTV Companion UI.ico,f
+LGTV Companion UI/LGTV Companion UI.rc,f
+LGTV Companion UI/LGTV Companion UI.vcxproj,f
+LGTV Companion UI/LGTV Companion UI.vcxproj.filters,f
+LGTV Companion UI/burger.ico,f
+LGTV Companion UI/cog.ico,f
+LGTV Companion UI/go.ico,f
+LGTV Companion UI/icon3.ico,f
+LGTV Companion UI/lgtv_companion_ui.cpp,f
+LGTV Companion UI/lgtv_companion_ui.h,f
+LGTV Companion UI/mainicon.ico,f
+LGTV Companion UI/resource.h,f
+LGTV Companion UI/scaling.manifest,f
+LGTV Companion UI/targetver.h,f
+LGTV Companion Updater,d
+LGTV Companion Updater/LGTV Companion Updater.rc,f
+LGTV Companion Updater/LGTV Companion Updater.vcxproj,f
+LGTV Companion Updater/LGTV Companion Updater.vcxproj.filters,f
+LGTV Companion Updater/WinToastLib,d
+LGTV Companion Updater/WinToastLib/include,d
+LGTV Companion Updater/WinToastLib/include/wintoastlib.h,f
+LGTV Companion Updater/WinToastLib/src,d
+LGTV Companion Updater/WinToastLib/src/wintoastlib.cpp,f
+LGTV Companion Updater/mainicon.ico,f
+LGTV Companion Updater/resource.h,f
+LGTV Companion Updater/scaling.manifest,f
+LGTV Companion Updater/updater.cpp,f
+LGTV Companion Updater/updater.h,f
+LGTV Companion User,d
+LGTV Companion User/Daemon.cpp,f
+LGTV Companion User/Daemon.h,f
+LGTV Companion User/LGTV Companion User.rc,f
+LGTV Companion User/LGTV Companion User.vcxproj,f
+LGTV Companion User/LGTV Companion User.vcxproj.filters,f
+LGTV Companion User/mainicon.ico,f
+LGTV Companion User/resource.h,f
+LGTV Companion User/scaling.manifest,f
+LGTV Companion User/user_idle_mode.cpp,f
+LGTV Companion User/user_idle_mode.h,f
+LGTVCompanion.sln,f
+LICENSE,f
+README.md,f
+vcpkg.json,f

@@ -1,0 +1,2126 @@
+.gitignore,f
+LICENSE.md,f
+NET 6.0,d
+NET 6.0/.gitignore,f
+NET 6.0/Adding a Font to the Resource,d
+NET 6.0/Adding a Font to the Resource/Adding a Font to the Resource.csproj,f
+NET 6.0/Adding a Font to the Resource/App.ico,f
+NET 6.0/Adding a Font to the Resource/Fonts,d
+NET 6.0/Adding a Font to the Resource/Fonts/Roboto-Black.ttf,f
+NET 6.0/Adding a Font to the Resource/Form1.Designer.cs,f
+NET 6.0/Adding a Font to the Resource/Form1.cs,f
+NET 6.0/Adding a Font to the Resource/Form1.resx,f
+NET 6.0/Adding a Font to the Resource/Program.cs,f
+NET 6.0/Connecting to Data from Code,d
+NET 6.0/Connecting to Data from Code/App.ico,f
+NET 6.0/Connecting to Data from Code/Connecting to Data from Code.csproj,f
+NET 6.0/Connecting to Data from Code/Data,d
+NET 6.0/Connecting to Data from Code/Data/Demo.json,f
+NET 6.0/Connecting to Data from Code/Data/Demo.xml,f
+NET 6.0/Connecting to Data from Code/Data/Demo.xsd,f
+NET 6.0/Connecting to Data from Code/Form1.Designer.cs,f
+NET 6.0/Connecting to Data from Code/Form1.cs,f
+NET 6.0/Connecting to Data from Code/Form1.resx,f
+NET 6.0/Connecting to Data from Code/Program.cs,f
+NET 6.0/Connecting to Data from Code/Reports,d
+NET 6.0/Connecting to Data from Code/Reports/TwoSimpleLists.mrt,f
+NET 6.0/Creating Report at Runtime,d
+NET 6.0/Creating Report at Runtime/App.ico,f
+NET 6.0/Creating Report at Runtime/Creating Report at Runtime.csproj,f
+NET 6.0/Creating Report at Runtime/Data,d
+NET 6.0/Creating Report at Runtime/Data/Demo.json,f
+NET 6.0/Creating Report at Runtime/Form1.Designer.cs,f
+NET 6.0/Creating Report at Runtime/Form1.cs,f
+NET 6.0/Creating Report at Runtime/Form1.resx,f
+NET 6.0/Creating Report at Runtime/Program.cs,f
+NET 6.0/Editing a Report Template in the Designer,d
+NET 6.0/Editing a Report Template in the Designer/App.ico,f
+NET 6.0/Editing a Report Template in the Designer/Editing a Report Template in the Designer.csproj,f
+NET 6.0/Editing a Report Template in the Designer/Form1.Designer.cs,f
+NET 6.0/Editing a Report Template in the Designer/Form1.cs,f
+NET 6.0/Editing a Report Template in the Designer/Form1.resx,f
+NET 6.0/Editing a Report Template in the Designer/Program.cs,f
+NET 6.0/Editing a Report Template in the Designer/Reports,d
+NET 6.0/Editing a Report Template in the Designer/Reports/SimpleList.mrt,f
+NET 6.0/Exporting a Report from Code,d
+NET 6.0/Exporting a Report from Code/App.ico,f
+NET 6.0/Exporting a Report from Code/Exporting a Report from Code.csproj,f
+NET 6.0/Exporting a Report from Code/Form1.Designer.cs,f
+NET 6.0/Exporting a Report from Code/Form1.cs,f
+NET 6.0/Exporting a Report from Code/Form1.resx,f
+NET 6.0/Exporting a Report from Code/Program.cs,f
+NET 6.0/Exporting a Report from Code/Reports,d
+NET 6.0/Exporting a Report from Code/Reports/TwoSimpleLists.mrt,f
+NET 6.0/Localizing the User Interface,d
+NET 6.0/Localizing the User Interface/App.ico,f
+NET 6.0/Localizing the User Interface/Form1.Designer.cs,f
+NET 6.0/Localizing the User Interface/Form1.cs,f
+NET 6.0/Localizing the User Interface/Form1.resx,f
+NET 6.0/Localizing the User Interface/Localization,d
+NET 6.0/Localizing the User Interface/Localization/ar.xml,f
+NET 6.0/Localizing the User Interface/Localization/be.xml,f
+NET 6.0/Localizing the User Interface/Localization/bg.xml,f
+NET 6.0/Localizing the User Interface/Localization/bh.xml,f
+NET 6.0/Localizing the User Interface/Localization/ca-ES.xml,f
+NET 6.0/Localizing the User Interface/Localization/cs.xml,f
+NET 6.0/Localizing the User Interface/Localization/de.xml,f
+NET 6.0/Localizing the User Interface/Localization/el-GR.xml,f
+NET 6.0/Localizing the User Interface/Localization/en-GB.xml,f
+NET 6.0/Localizing the User Interface/Localization/en.xml,f
+NET 6.0/Localizing the User Interface/Localization/es.xml,f
+NET 6.0/Localizing the User Interface/Localization/eu-ES.xml,f
+NET 6.0/Localizing the User Interface/Localization/fa.xml,f
+NET 6.0/Localizing the User Interface/Localization/fr.xml,f
+NET 6.0/Localizing the User Interface/Localization/gl-ES.xml,f
+NET 6.0/Localizing the User Interface/Localization/hr.xml,f
+NET 6.0/Localizing the User Interface/Localization/hu.xml,f
+NET 6.0/Localizing the User Interface/Localization/id.xml,f
+NET 6.0/Localizing the User Interface/Localization/it.xml,f
+NET 6.0/Localizing the User Interface/Localization/ja.xml,f
+NET 6.0/Localizing the User Interface/Localization/ka.xml,f
+NET 6.0/Localizing the User Interface/Localization/ko.xml,f
+NET 6.0/Localizing the User Interface/Localization/ku.xml,f
+NET 6.0/Localizing the User Interface/Localization/lt.xml,f
+NET 6.0/Localizing the User Interface/Localization/nb-NO.xml,f
+NET 6.0/Localizing the User Interface/Localization/nl.xml,f
+NET 6.0/Localizing the User Interface/Localization/pl.xml,f
+NET 6.0/Localizing the User Interface/Localization/pt-BR.xml,f
+NET 6.0/Localizing the User Interface/Localization/pt.xml,f
+NET 6.0/Localizing the User Interface/Localization/ro.xml,f
+NET 6.0/Localizing the User Interface/Localization/ru.xml,f
+NET 6.0/Localizing the User Interface/Localization/sk.xml,f
+NET 6.0/Localizing the User Interface/Localization/sr.xml,f
+NET 6.0/Localizing the User Interface/Localization/sv.xml,f
+NET 6.0/Localizing the User Interface/Localization/tr.xml,f
+NET 6.0/Localizing the User Interface/Localization/uk.xml,f
+NET 6.0/Localizing the User Interface/Localization/vi.xml,f
+NET 6.0/Localizing the User Interface/Localization/zh-CHS.xml,f
+NET 6.0/Localizing the User Interface/Localization/zh-CHT.xml,f
+NET 6.0/Localizing the User Interface/Localizing the User Interface.csproj,f
+NET 6.0/Localizing the User Interface/Program.cs,f
+NET 6.0/Localizing the User Interface/Reports,d
+NET 6.0/Localizing the User Interface/Reports/SimpleList.mrt,f
+NET 6.0/NET 6.0 WinForms Samples.sln,f
+NET 6.0/Showing a Report in the Viewer,d
+NET 6.0/Showing a Report in the Viewer/App.ico,f
+NET 6.0/Showing a Report in the Viewer/Form1.Designer.cs,f
+NET 6.0/Showing a Report in the Viewer/Form1.cs,f
+NET 6.0/Showing a Report in the Viewer/Form1.resx,f
+NET 6.0/Showing a Report in the Viewer/Program.cs,f
+NET 6.0/Showing a Report in the Viewer/Reports,d
+NET 6.0/Showing a Report in the Viewer/Reports/SimpleList.mrt,f
+NET 6.0/Showing a Report in the Viewer/Showing a Report in the Viewer.csproj,f
+NET 6.0/Using Report Variables in Code,d
+NET 6.0/Using Report Variables in Code/App.ico,f
+NET 6.0/Using Report Variables in Code/Form1.Designer.cs,f
+NET 6.0/Using Report Variables in Code/Form1.cs,f
+NET 6.0/Using Report Variables in Code/Form1.resx,f
+NET 6.0/Using Report Variables in Code/Program.cs,f
+NET 6.0/Using Report Variables in Code/Reports,d
+NET 6.0/Using Report Variables in Code/Reports/Variables.mrt,f
+NET 6.0/Using Report Variables in Code/Using Report Variables in Code.csproj,f
+NET 6.0/Using a Custom Data Adapter,d
+NET 6.0/Using a Custom Data Adapter/App.ico,f
+NET 6.0/Using a Custom Data Adapter/Form1.Designer.cs,f
+NET 6.0/Using a Custom Data Adapter/Form1.cs,f
+NET 6.0/Using a Custom Data Adapter/Form1.resx,f
+NET 6.0/Using a Custom Data Adapter/Program.cs,f
+NET 6.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore,d
+NET 6.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore/CustomPostgreSQLAdapterService.cs,f
+NET 6.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore/CustomPostgreSQLDatabase.cs,f
+NET 6.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore/CustomPostgreSQLSource.cs,f
+NET 6.0/Using a Custom Data Adapter/Using a Custom Data Adapter.csproj,f
+NET 8.0,d
+NET 8.0/.gitignore,f
+NET 8.0/Adding a Font to the Resource,d
+NET 8.0/Adding a Font to the Resource/Adding a Font to the Resource.csproj,f
+NET 8.0/Adding a Font to the Resource/App.ico,f
+NET 8.0/Adding a Font to the Resource/Fonts,d
+NET 8.0/Adding a Font to the Resource/Fonts/Roboto-Black.ttf,f
+NET 8.0/Adding a Font to the Resource/Form1.Designer.cs,f
+NET 8.0/Adding a Font to the Resource/Form1.cs,f
+NET 8.0/Adding a Font to the Resource/Form1.resx,f
+NET 8.0/Adding a Font to the Resource/Program.cs,f
+NET 8.0/Connecting to Data from Code,d
+NET 8.0/Connecting to Data from Code/App.ico,f
+NET 8.0/Connecting to Data from Code/Connecting to Data from Code.csproj,f
+NET 8.0/Connecting to Data from Code/Data,d
+NET 8.0/Connecting to Data from Code/Data/Demo.json,f
+NET 8.0/Connecting to Data from Code/Data/Demo.xml,f
+NET 8.0/Connecting to Data from Code/Data/Demo.xsd,f
+NET 8.0/Connecting to Data from Code/Form1.Designer.cs,f
+NET 8.0/Connecting to Data from Code/Form1.cs,f
+NET 8.0/Connecting to Data from Code/Form1.resx,f
+NET 8.0/Connecting to Data from Code/Program.cs,f
+NET 8.0/Connecting to Data from Code/Reports,d
+NET 8.0/Connecting to Data from Code/Reports/TwoSimpleLists.mrt,f
+NET 8.0/Creating Report at Runtime,d
+NET 8.0/Creating Report at Runtime/App.ico,f
+NET 8.0/Creating Report at Runtime/Creating Report at Runtime.csproj,f
+NET 8.0/Creating Report at Runtime/Data,d
+NET 8.0/Creating Report at Runtime/Data/Demo.json,f
+NET 8.0/Creating Report at Runtime/Form1.Designer.cs,f
+NET 8.0/Creating Report at Runtime/Form1.cs,f
+NET 8.0/Creating Report at Runtime/Form1.resx,f
+NET 8.0/Creating Report at Runtime/Program.cs,f
+NET 8.0/Editing a Report Template in the Designer,d
+NET 8.0/Editing a Report Template in the Designer/App.ico,f
+NET 8.0/Editing a Report Template in the Designer/Editing a Report Template in the Designer.csproj,f
+NET 8.0/Editing a Report Template in the Designer/Form1.Designer.cs,f
+NET 8.0/Editing a Report Template in the Designer/Form1.cs,f
+NET 8.0/Editing a Report Template in the Designer/Form1.resx,f
+NET 8.0/Editing a Report Template in the Designer/Program.cs,f
+NET 8.0/Editing a Report Template in the Designer/Reports,d
+NET 8.0/Editing a Report Template in the Designer/Reports/SimpleList.mrt,f
+NET 8.0/Exporting a Report from Code,d
+NET 8.0/Exporting a Report from Code/App.ico,f
+NET 8.0/Exporting a Report from Code/Exporting a Report from Code.csproj,f
+NET 8.0/Exporting a Report from Code/Form1.Designer.cs,f
+NET 8.0/Exporting a Report from Code/Form1.cs,f
+NET 8.0/Exporting a Report from Code/Form1.resx,f
+NET 8.0/Exporting a Report from Code/Program.cs,f
+NET 8.0/Exporting a Report from Code/Reports,d
+NET 8.0/Exporting a Report from Code/Reports/TwoSimpleLists.mrt,f
+NET 8.0/Localizing the User Interface,d
+NET 8.0/Localizing the User Interface/App.ico,f
+NET 8.0/Localizing the User Interface/Form1.Designer.cs,f
+NET 8.0/Localizing the User Interface/Form1.cs,f
+NET 8.0/Localizing the User Interface/Form1.resx,f
+NET 8.0/Localizing the User Interface/Localization,d
+NET 8.0/Localizing the User Interface/Localization/ar.xml,f
+NET 8.0/Localizing the User Interface/Localization/be.xml,f
+NET 8.0/Localizing the User Interface/Localization/bg.xml,f
+NET 8.0/Localizing the User Interface/Localization/bh.xml,f
+NET 8.0/Localizing the User Interface/Localization/ca-ES.xml,f
+NET 8.0/Localizing the User Interface/Localization/cs.xml,f
+NET 8.0/Localizing the User Interface/Localization/de.xml,f
+NET 8.0/Localizing the User Interface/Localization/el-GR.xml,f
+NET 8.0/Localizing the User Interface/Localization/en-GB.xml,f
+NET 8.0/Localizing the User Interface/Localization/en.xml,f
+NET 8.0/Localizing the User Interface/Localization/es.xml,f
+NET 8.0/Localizing the User Interface/Localization/eu-ES.xml,f
+NET 8.0/Localizing the User Interface/Localization/fa.xml,f
+NET 8.0/Localizing the User Interface/Localization/fr.xml,f
+NET 8.0/Localizing the User Interface/Localization/gl-ES.xml,f
+NET 8.0/Localizing the User Interface/Localization/hr.xml,f
+NET 8.0/Localizing the User Interface/Localization/hu.xml,f
+NET 8.0/Localizing the User Interface/Localization/id.xml,f
+NET 8.0/Localizing the User Interface/Localization/it.xml,f
+NET 8.0/Localizing the User Interface/Localization/ja.xml,f
+NET 8.0/Localizing the User Interface/Localization/ka.xml,f
+NET 8.0/Localizing the User Interface/Localization/ko.xml,f
+NET 8.0/Localizing the User Interface/Localization/ku.xml,f
+NET 8.0/Localizing the User Interface/Localization/lt.xml,f
+NET 8.0/Localizing the User Interface/Localization/nb-NO.xml,f
+NET 8.0/Localizing the User Interface/Localization/nl.xml,f
+NET 8.0/Localizing the User Interface/Localization/pl.xml,f
+NET 8.0/Localizing the User Interface/Localization/pt-BR.xml,f
+NET 8.0/Localizing the User Interface/Localization/pt.xml,f
+NET 8.0/Localizing the User Interface/Localization/ro.xml,f
+NET 8.0/Localizing the User Interface/Localization/ru.xml,f
+NET 8.0/Localizing the User Interface/Localization/sk.xml,f
+NET 8.0/Localizing the User Interface/Localization/sr.xml,f
+NET 8.0/Localizing the User Interface/Localization/sv.xml,f
+NET 8.0/Localizing the User Interface/Localization/tr.xml,f
+NET 8.0/Localizing the User Interface/Localization/uk.xml,f
+NET 8.0/Localizing the User Interface/Localization/vi.xml,f
+NET 8.0/Localizing the User Interface/Localization/zh-CHS.xml,f
+NET 8.0/Localizing the User Interface/Localization/zh-CHT.xml,f
+NET 8.0/Localizing the User Interface/Localizing the User Interface.csproj,f
+NET 8.0/Localizing the User Interface/Program.cs,f
+NET 8.0/Localizing the User Interface/Reports,d
+NET 8.0/Localizing the User Interface/Reports/SimpleList.mrt,f
+NET 8.0/NET 8.0 WinForms Samples.sln,f
+NET 8.0/Showing a Report in the Viewer,d
+NET 8.0/Showing a Report in the Viewer/App.ico,f
+NET 8.0/Showing a Report in the Viewer/Form1.Designer.cs,f
+NET 8.0/Showing a Report in the Viewer/Form1.cs,f
+NET 8.0/Showing a Report in the Viewer/Form1.resx,f
+NET 8.0/Showing a Report in the Viewer/Program.cs,f
+NET 8.0/Showing a Report in the Viewer/Reports,d
+NET 8.0/Showing a Report in the Viewer/Reports/SimpleList.mrt,f
+NET 8.0/Showing a Report in the Viewer/Showing a Report in the Viewer.csproj,f
+NET 8.0/Using Report Variables in Code,d
+NET 8.0/Using Report Variables in Code/App.ico,f
+NET 8.0/Using Report Variables in Code/Form1.Designer.cs,f
+NET 8.0/Using Report Variables in Code/Form1.cs,f
+NET 8.0/Using Report Variables in Code/Form1.resx,f
+NET 8.0/Using Report Variables in Code/Program.cs,f
+NET 8.0/Using Report Variables in Code/Reports,d
+NET 8.0/Using Report Variables in Code/Reports/Variables.mrt,f
+NET 8.0/Using Report Variables in Code/Using Report Variables in Code.csproj,f
+NET 8.0/Using a Custom Data Adapter,d
+NET 8.0/Using a Custom Data Adapter/App.ico,f
+NET 8.0/Using a Custom Data Adapter/Form1.Designer.cs,f
+NET 8.0/Using a Custom Data Adapter/Form1.cs,f
+NET 8.0/Using a Custom Data Adapter/Form1.resx,f
+NET 8.0/Using a Custom Data Adapter/Program.cs,f
+NET 8.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore,d
+NET 8.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore/CustomPostgreSQLAdapterService.cs,f
+NET 8.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore/CustomPostgreSQLDatabase.cs,f
+NET 8.0/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL.NETCore/CustomPostgreSQLSource.cs,f
+NET 8.0/Using a Custom Data Adapter/Using a Custom Data Adapter.csproj,f
+NET Framework 4.7.2,d
+NET Framework 4.7.2/.gitignore,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer,d
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Adding a Custom Component to the Designer.csproj,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/App.ico,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/AssemblyInfo.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Builders,d
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Builders/MyCustomComponentV1Builder.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Builders/MyCustomComponentV2Builder.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Builders/MyCustomComponentWithDataSourceV1Builder.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Builders/MyCustomComponentWithDataSourceV2Builder.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Builders/MyCustomComponentWithExpressionV1Builder.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Builders/MyCustomComponentWithExpressionV2Builder.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Designers,d
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Designers/MyCustomComponentDesigner.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Designers/MyCustomComponentDesignerForm.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Designers/MyCustomComponentDesignerForm.resx,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Events,d
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Events/StiGetCustomCodeEvent.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Events/StiGetCustomCodeEventConverter.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Expressions,d
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Expressions/StiCustomCodeExpression.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Expressions/StiCustomCodeExpressionConverter.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Form1.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Form1.resx,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization,d
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ar.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/be.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/bg.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/bh.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/cs.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/de.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/el-GR.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/en-GB.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/en.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/es.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/fa.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/fr.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/hr.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/hu.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/id.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/it.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ja.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ka.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ko.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ku.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/lt.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/nl.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/pl.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/pt.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ro.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/ru.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/sk.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/sr.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/sv.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/tr.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/uk.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/vi.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent1.gif,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent2.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent2.gif,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent2Designer.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent2DesignerForm.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent2DesignerForm.resx,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent2WithDataSource.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent3.gif,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent4.gif,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponent5.gif,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponentDesigner.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponentDesignerForm.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponentDesignerForm.resx,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponentWithDataSource.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/MyCustomComponentWithExpression.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Painters,d
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Painters/MyCustomComponentGdiPainter.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/Painters/MyCustomComponentWithExpressionGdiPainter.cs,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/app.config,f
+NET Framework 4.7.2/Adding a Custom Component to the Designer/packages.config,f
+NET Framework 4.7.2/Adding a Font to the Resource,d
+NET Framework 4.7.2/Adding a Font to the Resource/Adding a Font to the Resource.csproj,f
+NET Framework 4.7.2/Adding a Font to the Resource/App.ico,f
+NET Framework 4.7.2/Adding a Font to the Resource/Fonts,d
+NET Framework 4.7.2/Adding a Font to the Resource/Fonts/Roboto-Black.ttf,f
+NET Framework 4.7.2/Adding a Font to the Resource/Form1.Designer.cs,f
+NET Framework 4.7.2/Adding a Font to the Resource/Form1.cs,f
+NET Framework 4.7.2/Adding a Font to the Resource/Form1.resx,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization,d
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ar.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/be.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/bg.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/bh.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/cs.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/de.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/el-GR.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/en-GB.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/en.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/es.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/fa.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/fr.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/hr.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/hu.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/id.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/it.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ja.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ka.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ko.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ku.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/lt.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/nl.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/pl.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/pt.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ro.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/ru.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/sk.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/sr.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/sv.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/tr.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/uk.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/vi.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Adding a Font to the Resource/Program.cs,f
+NET Framework 4.7.2/Adding a Font to the Resource/Properties,d
+NET Framework 4.7.2/Adding a Font to the Resource/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Adding a Font to the Resource/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Adding a Font to the Resource/Properties/Resources.resx,f
+NET Framework 4.7.2/Adding a Font to the Resource/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Adding a Font to the Resource/Properties/Settings.settings,f
+NET Framework 4.7.2/Adding a Font to the Resource/app.config,f
+NET Framework 4.7.2/Adding a Font to the Resource/packages.config,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme,d
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/App.ico,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/AssemblyInfo.cs,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Changing the Viewer and Designer Theme.csproj,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Form1.cs,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Form1.resx,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Form2.Designer.cs,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Form2.cs,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Form2.resx,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization,d
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ar.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/be.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/bg.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/bh.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/cs.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/de.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/el-GR.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/en-GB.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/en.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/es.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/fa.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/fr.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/hr.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/hu.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/id.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/it.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ja.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ka.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ko.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ku.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/lt.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/nl.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/pl.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/pt.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ro.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/ru.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/sk.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/sr.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/sv.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/tr.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/uk.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/vi.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/app.config,f
+NET Framework 4.7.2/Changing the Viewer and Designer Theme/packages.config,f
+NET Framework 4.7.2/Connecting to Data from Code,d
+NET Framework 4.7.2/Connecting to Data from Code/App.ico,f
+NET Framework 4.7.2/Connecting to Data from Code/Connecting to Data from Code.csproj,f
+NET Framework 4.7.2/Connecting to Data from Code/Data,d
+NET Framework 4.7.2/Connecting to Data from Code/Data/Demo.Designer.cs,f
+NET Framework 4.7.2/Connecting to Data from Code/Data/Demo.json,f
+NET Framework 4.7.2/Connecting to Data from Code/Data/Demo.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Data/Demo.xsc,f
+NET Framework 4.7.2/Connecting to Data from Code/Data/Demo.xsd,f
+NET Framework 4.7.2/Connecting to Data from Code/Data/Demo.xss,f
+NET Framework 4.7.2/Connecting to Data from Code/Form1.Designer.cs,f
+NET Framework 4.7.2/Connecting to Data from Code/Form1.cs,f
+NET Framework 4.7.2/Connecting to Data from Code/Form1.resx,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization,d
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ar.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/be.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/bg.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/bh.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/cs.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/de.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/el-GR.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/en-GB.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/en.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/es.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/fa.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/fr.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/hr.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/hu.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/id.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/it.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ja.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ka.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ko.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ku.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/lt.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/nl.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/pl.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/pt.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ro.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/ru.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/sk.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/sr.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/sv.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/tr.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/uk.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/vi.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Connecting to Data from Code/Program.cs,f
+NET Framework 4.7.2/Connecting to Data from Code/Properties,d
+NET Framework 4.7.2/Connecting to Data from Code/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Connecting to Data from Code/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Connecting to Data from Code/Properties/Resources.resx,f
+NET Framework 4.7.2/Connecting to Data from Code/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Connecting to Data from Code/Properties/Settings.settings,f
+NET Framework 4.7.2/Connecting to Data from Code/Reports,d
+NET Framework 4.7.2/Connecting to Data from Code/Reports/TwoSimpleLists.mrt,f
+NET Framework 4.7.2/Connecting to Data from Code/app.config,f
+NET Framework 4.7.2/Connecting to Data from Code/packages.config,f
+NET Framework 4.7.2/Creating Chart at Runtime,d
+NET Framework 4.7.2/Creating Chart at Runtime/App.ico,f
+NET Framework 4.7.2/Creating Chart at Runtime/AssemblyInfo.cs,f
+NET Framework 4.7.2/Creating Chart at Runtime/Creating Chart at Runtime.csproj,f
+NET Framework 4.7.2/Creating Chart at Runtime/Data,d
+NET Framework 4.7.2/Creating Chart at Runtime/Data/Data.xlsx,f
+NET Framework 4.7.2/Creating Chart at Runtime/Form1.cs,f
+NET Framework 4.7.2/Creating Chart at Runtime/Form1.resx,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization,d
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ar.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/be.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/bg.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/bh.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/cs.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/de.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/el-GR.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/en-GB.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/en.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/es.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/fa.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/fr.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/hr.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/hu.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/id.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/it.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ja.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ka.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ko.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ku.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/lt.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/nl.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/pl.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/pt.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ro.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/ru.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/sk.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/sr.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/sv.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/tr.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/uk.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/vi.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Creating Chart at Runtime/app.config,f
+NET Framework 4.7.2/Creating Chart at Runtime/packages.config,f
+NET Framework 4.7.2/Creating Report at Runtime,d
+NET Framework 4.7.2/Creating Report at Runtime/App.ico,f
+NET Framework 4.7.2/Creating Report at Runtime/AssemblyInfo.cs,f
+NET Framework 4.7.2/Creating Report at Runtime/Creating Report at Runtime.csproj,f
+NET Framework 4.7.2/Creating Report at Runtime/Data,d
+NET Framework 4.7.2/Creating Report at Runtime/Data/Demo.Designer.cs,f
+NET Framework 4.7.2/Creating Report at Runtime/Data/Demo.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Data/Demo.xsc,f
+NET Framework 4.7.2/Creating Report at Runtime/Data/Demo.xsd,f
+NET Framework 4.7.2/Creating Report at Runtime/Data/Demo.xss,f
+NET Framework 4.7.2/Creating Report at Runtime/Form1.cs,f
+NET Framework 4.7.2/Creating Report at Runtime/Form1.resx,f
+NET Framework 4.7.2/Creating Report at Runtime/FormBusiness.cs,f
+NET Framework 4.7.2/Creating Report at Runtime/FormBusiness.resx,f
+NET Framework 4.7.2/Creating Report at Runtime/FormTable.cs,f
+NET Framework 4.7.2/Creating Report at Runtime/FormTable.resx,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization,d
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ar.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/be.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/bg.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/bh.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/cs.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/de.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/el-GR.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/en-GB.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/en.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/es.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/fa.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/fr.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/hr.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/hu.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/id.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/it.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ja.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ka.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ko.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ku.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/lt.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/nl.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/pl.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/pt.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ro.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/ru.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/sk.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/sr.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/sv.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/tr.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/uk.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/vi.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Creating Report at Runtime/app.config,f
+NET Framework 4.7.2/Creating Report at Runtime/packages.config,f
+NET Framework 4.7.2/Customizing the Viewer,d
+NET Framework 4.7.2/Customizing the Viewer/App.ico,f
+NET Framework 4.7.2/Customizing the Viewer/AssemblyInfo.cs,f
+NET Framework 4.7.2/Customizing the Viewer/CustomPreview.mrt,f
+NET Framework 4.7.2/Customizing the Viewer/Customizing the Viewer.csproj,f
+NET Framework 4.7.2/Customizing the Viewer/Form1.cs,f
+NET Framework 4.7.2/Customizing the Viewer/Form1.resx,f
+NET Framework 4.7.2/Customizing the Viewer/Localization,d
+NET Framework 4.7.2/Customizing the Viewer/Localization/ar.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/be.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/bg.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/bh.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/cs.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/de.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/el-GR.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/en-GB.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/en.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/es.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/fa.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/fr.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/hr.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/hu.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/id.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/it.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/ja.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/ka.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/ko.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/ku.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/lt.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/nl.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/pl.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/pt.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/ro.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/ru.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/sk.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/sr.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/sv.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/tr.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/uk.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/vi.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Customizing the Viewer/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Customizing the Viewer/app.config,f
+NET Framework 4.7.2/Customizing the Viewer/packages.config,f
+NET Framework 4.7.2/Demo,d
+NET Framework 4.7.2/Demo/App.ico,f
+NET Framework 4.7.2/Demo/BusinessObjects.cs,f
+NET Framework 4.7.2/Demo/Controls,d
+NET Framework 4.7.2/Demo/Controls/StiDemoButton.cs,f
+NET Framework 4.7.2/Demo/Controls/StiWelcomeScreenControl.Designer.cs,f
+NET Framework 4.7.2/Demo/Controls/StiWelcomeScreenControl.cs,f
+NET Framework 4.7.2/Demo/Controls/StiWelcomeScreenControl.resx,f
+NET Framework 4.7.2/Demo/Data,d
+NET Framework 4.7.2/Demo/Data/Demo.Designer.cs,f
+NET Framework 4.7.2/Demo/Data/Demo.xml,f
+NET Framework 4.7.2/Demo/Data/Demo.xsc,f
+NET Framework 4.7.2/Demo/Data/Demo.xsd,f
+NET Framework 4.7.2/Demo/Data/Demo.xss,f
+NET Framework 4.7.2/Demo/Data/Nwind.mdb,f
+NET Framework 4.7.2/Demo/Demo.csproj,f
+NET Framework 4.7.2/Demo/Localization,d
+NET Framework 4.7.2/Demo/Localization/ar.xml,f
+NET Framework 4.7.2/Demo/Localization/be.xml,f
+NET Framework 4.7.2/Demo/Localization/bg.xml,f
+NET Framework 4.7.2/Demo/Localization/bh.xml,f
+NET Framework 4.7.2/Demo/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Demo/Localization/cs.xml,f
+NET Framework 4.7.2/Demo/Localization/de.xml,f
+NET Framework 4.7.2/Demo/Localization/el-GR.xml,f
+NET Framework 4.7.2/Demo/Localization/en-GB.xml,f
+NET Framework 4.7.2/Demo/Localization/en.xml,f
+NET Framework 4.7.2/Demo/Localization/es.xml,f
+NET Framework 4.7.2/Demo/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Demo/Localization/fa.xml,f
+NET Framework 4.7.2/Demo/Localization/fr.xml,f
+NET Framework 4.7.2/Demo/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Demo/Localization/hr.xml,f
+NET Framework 4.7.2/Demo/Localization/hu.xml,f
+NET Framework 4.7.2/Demo/Localization/id.xml,f
+NET Framework 4.7.2/Demo/Localization/it.xml,f
+NET Framework 4.7.2/Demo/Localization/ja.xml,f
+NET Framework 4.7.2/Demo/Localization/ka.xml,f
+NET Framework 4.7.2/Demo/Localization/ko.xml,f
+NET Framework 4.7.2/Demo/Localization/ku.xml,f
+NET Framework 4.7.2/Demo/Localization/lt.xml,f
+NET Framework 4.7.2/Demo/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Demo/Localization/nl.xml,f
+NET Framework 4.7.2/Demo/Localization/pl.xml,f
+NET Framework 4.7.2/Demo/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Demo/Localization/pt.xml,f
+NET Framework 4.7.2/Demo/Localization/ro.xml,f
+NET Framework 4.7.2/Demo/Localization/ru.xml,f
+NET Framework 4.7.2/Demo/Localization/sk.xml,f
+NET Framework 4.7.2/Demo/Localization/sr.xml,f
+NET Framework 4.7.2/Demo/Localization/sv.xml,f
+NET Framework 4.7.2/Demo/Localization/tr.xml,f
+NET Framework 4.7.2/Demo/Localization/uk.xml,f
+NET Framework 4.7.2/Demo/Localization/vi.xml,f
+NET Framework 4.7.2/Demo/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Demo/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Demo/Program.cs,f
+NET Framework 4.7.2/Demo/Properties,d
+NET Framework 4.7.2/Demo/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Demo/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Demo/Properties/Resources.resx,f
+NET Framework 4.7.2/Demo/Reports,d
+NET Framework 4.7.2/Demo/Reports/AllGroupFootersAtEnd.mrt,f
+NET Framework 4.7.2/Demo/Reports/Anchors.mrt,f
+NET Framework 4.7.2/Demo/Reports/BandsSetting.mrt,f
+NET Framework 4.7.2/Demo/Reports/BarCodes.mrt,f
+NET Framework 4.7.2/Demo/Reports/BookmarksHyperlinks.mrt,f
+NET Framework 4.7.2/Demo/Reports/ChartInteraction.mrt,f
+NET Framework 4.7.2/Demo/Reports/ChartOnDataband.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_Gantt.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_Styles.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Foreign_official_reserves_in_Euro.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Foreign_official_reserves_in_France_Italy_Germany.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_GDP_Growth_2005-2010.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Global_Growth_2006_and_2008.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Global_Growth_2008.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Migration_by_Decade_in_USA.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Oil_Extraction_by_Countries.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Population.mrt,f
+NET Framework 4.7.2/Demo/Reports/Chart_of_Produced_Cars.mrt,f
+NET Framework 4.7.2/Demo/Reports/CollectionOfBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabImages.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabOnDataBand.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabSalesByCountry.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabWithCollapsing.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabWithHighlightCondition.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabWithHighlightCondition2.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabWithTwoSummaries.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabWithoutColumns.mrt,f
+NET Framework 4.7.2/Demo/Reports/CrossTabWithoutRows.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownCrossTab.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownGroupWithCollapsing.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownGroupWithCollapsingWithoutFooter.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownListOfProducts.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownMasterDetailWithCollapsing.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownMultiSelection.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownSelection.mrt,f
+NET Framework 4.7.2/Demo/Reports/DrillDownSorting.mrt,f
+NET Framework 4.7.2/Demo/Reports/DuplicatedInformation.mrt,f
+NET Framework 4.7.2/Demo/Reports/EditableReport.mrt,f
+NET Framework 4.7.2/Demo/Reports/Gauge_Linear_Scale.mrt,f
+NET Framework 4.7.2/Demo/Reports/Gauge_Radial_Scale.mrt,f
+NET Framework 4.7.2/Demo/Reports/Grid.mrt,f
+NET Framework 4.7.2/Demo/Reports/GroupAndList.mrt,f
+NET Framework 4.7.2/Demo/Reports/GroupsTopSales.mrt,f
+NET Framework 4.7.2/Demo/Reports/GroupsWithRanges.mrt,f
+NET Framework 4.7.2/Demo/Reports/HelloWorld.mrt,f
+NET Framework 4.7.2/Demo/Reports/HighlightCondition.mrt,f
+NET Framework 4.7.2/Demo/Reports/HtmlTags.mrt,f
+NET Framework 4.7.2/Demo/Reports/HtmlTagsFx.mrt,f
+NET Framework 4.7.2/Demo/Reports/IEnumerableData.mrt,f
+NET Framework 4.7.2/Demo/Reports/Images.mrt,f
+NET Framework 4.7.2/Demo/Reports/Indicators.mrt,f
+NET Framework 4.7.2/Demo/Reports/Invoice.mrt,f
+NET Framework 4.7.2/Demo/Reports/InvoiceWithEmptyBand.mrt,f
+NET Framework 4.7.2/Demo/Reports/InvoiceWithGroups.mrt,f
+NET Framework 4.7.2/Demo/Reports/Labels.mrt,f
+NET Framework 4.7.2/Demo/Reports/LargeCrossTab.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-Detail on DataBand.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-Detail-Subdetail.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-Detail-SubdetailBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-Detail.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-DetailBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-DetailCards.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-DetailWithColumns.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-DetailWithEmptyLines.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-DetailWithGroups.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-DetailWithSubReports.mrt,f
+NET Framework 4.7.2/Demo/Reports/Master-DetailWithZeroHeight.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetail.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetailCards.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetailOnDataBand.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetailSubdetail.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetailWithColumns.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetailWithEmptyLines.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetailWithGroups.mrt,f
+NET Framework 4.7.2/Demo/Reports/MasterDetailWithZeroHeight.mrt,f
+NET Framework 4.7.2/Demo/Reports/MultiColumnBandsAcrossThenDown.mrt,f
+NET Framework 4.7.2/Demo/Reports/MultiColumnBandsDownThenAcross.mrt,f
+NET Framework 4.7.2/Demo/Reports/MultiColumnGroup.mrt,f
+NET Framework 4.7.2/Demo/Reports/MultiColumnList.mrt,f
+NET Framework 4.7.2/Demo/Reports/MultiColumnListContainers.mrt,f
+NET Framework 4.7.2/Demo/Reports/MultiContainers.mrt,f
+NET Framework 4.7.2/Demo/Reports/NestedGroups.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersDateRange.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersDependentParameter.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersDetailedCategories.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersDetailedOrders.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersHighlightCondition.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersInvoice.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersSelectingCountry.mrt,f
+NET Framework 4.7.2/Demo/Reports/ParametersTwoDependentParameters.mrt,f
+NET Framework 4.7.2/Demo/Reports/ReportArguments.mrt,f
+NET Framework 4.7.2/Demo/Reports/RichText.mrt,f
+NET Framework 4.7.2/Demo/Reports/SQLMasterDetail.mrt,f
+NET Framework 4.7.2/Demo/Reports/SQLParameters.mrt,f
+NET Framework 4.7.2/Demo/Reports/SQLSimpleQuery.mrt,f
+NET Framework 4.7.2/Demo/Reports/SQLSubReportWithParameters.mrt,f
+NET Framework 4.7.2/Demo/Reports/SalesInvoice.mrt,f
+NET Framework 4.7.2/Demo/Reports/SelectingColumns.mrt,f
+NET Framework 4.7.2/Demo/Reports/SelectingRows.mrt,f
+NET Framework 4.7.2/Demo/Reports/SelectingSorting.mrt,f
+NET Framework 4.7.2/Demo/Reports/Shapes.mrt,f
+NET Framework 4.7.2/Demo/Reports/SideBySideGroupWithContainers.mrt,f
+NET Framework 4.7.2/Demo/Reports/SideBySideGroupWithSubReports.mrt,f
+NET Framework 4.7.2/Demo/Reports/SideBySideListWithContainers.mrt,f
+NET Framework 4.7.2/Demo/Reports/SideBySideListWithSubReports.mrt,f
+NET Framework 4.7.2/Demo/Reports/SideBySideListWithSubReportsOnDataBand.mrt,f
+NET Framework 4.7.2/Demo/Reports/SimpleGroup.mrt,f
+NET Framework 4.7.2/Demo/Reports/SimpleGroupWithColumns.mrt,f
+NET Framework 4.7.2/Demo/Reports/SimpleList.mrt,f
+NET Framework 4.7.2/Demo/Reports/SimpleListBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/SimpleListWithEmptyLines.mrt,f
+NET Framework 4.7.2/Demo/Reports/SingleRowBusinessObject.mrt,f
+NET Framework 4.7.2/Demo/Reports/StandardCrossTab.mrt,f
+NET Framework 4.7.2/Demo/Reports/TableDrillDownSorting.mrt,f
+NET Framework 4.7.2/Demo/Reports/TableFixedColumns.mrt,f
+NET Framework 4.7.2/Demo/Reports/TableImages.mrt,f
+NET Framework 4.7.2/Demo/Reports/TableInvoiceWithGroups.mrt,f
+NET Framework 4.7.2/Demo/Reports/TableMaster-Detail-Subdetail.mrt,f
+NET Framework 4.7.2/Demo/Reports/TableSimpleGroup.mrt,f
+NET Framework 4.7.2/Demo/Reports/TableSimpleList.mrt,f
+NET Framework 4.7.2/Demo/Reports/Tree.mrt,f
+NET Framework 4.7.2/Demo/Reports/TreeWithCollapsing.mrt,f
+NET Framework 4.7.2/Demo/Reports/TreeWithHeadersFooters.mrt,f
+NET Framework 4.7.2/Demo/Reports/TreeWithLockedComponents.mrt,f
+NET Framework 4.7.2/Demo/Reports/TreeWithTotals.mrt,f
+NET Framework 4.7.2/Demo/Reports/TreeWithTotalsAllLevels.mrt,f
+NET Framework 4.7.2/Demo/Reports/TwoCrossTabs.mrt,f
+NET Framework 4.7.2/Demo/Reports/TwoMastersOnOneDetail.mrt,f
+NET Framework 4.7.2/Demo/Reports/TwoSegmentsOnWidth.mrt,f
+NET Framework 4.7.2/Demo/Reports/TwoSimpleLists.mrt,f
+NET Framework 4.7.2/Demo/Reports/UnlimitedHeight.mrt,f
+NET Framework 4.7.2/Demo/Reports/UnlimitedWidth.mrt,f
+NET Framework 4.7.2/Demo/Reports/UserData.mrt,f
+NET Framework 4.7.2/Demo/Reports/WPFCollectionOfBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/WPFIEnumerableData.mrt,f
+NET Framework 4.7.2/Demo/Reports/WPFMaster-Detail-SubdetailBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/WPFMaster-DetailBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/WPFSimpleListBusinessObjects.mrt,f
+NET Framework 4.7.2/Demo/Reports/WPFSingleRowBusinessObject.mrt,f
+NET Framework 4.7.2/Demo/Reports/Watermark.mrt,f
+NET Framework 4.7.2/Demo/Reports/WrappedCrossTab.mrt,f
+NET Framework 4.7.2/Demo/ReportsEn.xml,f
+NET Framework 4.7.2/Demo/ReportsRu.xml,f
+NET Framework 4.7.2/Demo/Resources,d
+NET Framework 4.7.2/Demo/Resources/CSharpProject.png,f
+NET Framework 4.7.2/Demo/Resources/Documentation.png,f
+NET Framework 4.7.2/Demo/Resources/Forum.png,f
+NET Framework 4.7.2/Demo/Resources/Help.png,f
+NET Framework 4.7.2/Demo/Resources/Hyperlink.png,f
+NET Framework 4.7.2/Demo/Resources/Knowledgebase.png,f
+NET Framework 4.7.2/Demo/Resources/Purchase.png,f
+NET Framework 4.7.2/Demo/Resources/Support.png,f
+NET Framework 4.7.2/Demo/Resources/VBProject.png,f
+NET Framework 4.7.2/Demo/Resources/Video.png,f
+NET Framework 4.7.2/Demo/Resources/buttonDemo.png,f
+NET Framework 4.7.2/Demo/Resources/buttonDocumentation.png,f
+NET Framework 4.7.2/Demo/Resources/buttonForum.png,f
+NET Framework 4.7.2/Demo/Resources/buttonSampleProject.png,f
+NET Framework 4.7.2/Demo/Resources/buttonSupport.png,f
+NET Framework 4.7.2/Demo/Resources/buttonVideo.png,f
+NET Framework 4.7.2/Demo/Resources/logo.png,f
+NET Framework 4.7.2/Demo/StiDemoForm.Designer.cs,f
+NET Framework 4.7.2/Demo/StiDemoForm.cs,f
+NET Framework 4.7.2/Demo/StiDemoForm.resx,f
+NET Framework 4.7.2/Demo/Stimulsoft.snk,f
+NET Framework 4.7.2/Demo/app.config,f
+NET Framework 4.7.2/Demo/app.net.demo.ico,f
+NET Framework 4.7.2/Demo/packages.config,f
+NET Framework 4.7.2/Drilling Down Report in Live,d
+NET Framework 4.7.2/Drilling Down Report in Live/App.ico,f
+NET Framework 4.7.2/Drilling Down Report in Live/AssemblyInfo.cs,f
+NET Framework 4.7.2/Drilling Down Report in Live/Data,d
+NET Framework 4.7.2/Drilling Down Report in Live/Data/Demo.Designer.cs,f
+NET Framework 4.7.2/Drilling Down Report in Live/Data/Demo.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Data/Demo.xsc,f
+NET Framework 4.7.2/Drilling Down Report in Live/Data/Demo.xsd,f
+NET Framework 4.7.2/Drilling Down Report in Live/Data/Demo.xss,f
+NET Framework 4.7.2/Drilling Down Report in Live/Details.mrt,f
+NET Framework 4.7.2/Drilling Down Report in Live/Drilling Down Report in Live.csproj,f
+NET Framework 4.7.2/Drilling Down Report in Live/Form1.cs,f
+NET Framework 4.7.2/Drilling Down Report in Live/Form1.resx,f
+NET Framework 4.7.2/Drilling Down Report in Live/LiveReports.mrt,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization,d
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ar.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/be.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/bg.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/bh.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/cs.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/de.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/el-GR.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/en-GB.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/en.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/es.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/fa.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/fr.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/hr.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/hu.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/id.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/it.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ja.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ka.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ko.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ku.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/lt.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/nl.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/pl.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/pt.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ro.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/ru.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/sk.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/sr.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/sv.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/tr.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/uk.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/vi.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Drilling Down Report in Live/app.config,f
+NET Framework 4.7.2/Drilling Down Report in Live/packages.config,f
+NET Framework 4.7.2/Editing a Report Template in the Designer,d
+NET Framework 4.7.2/Editing a Report Template in the Designer/App.ico,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Editing a Report Template in the Designer.csproj,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Form1.Designer.cs,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Form1.cs,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Form1.resx,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization,d
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ar.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/be.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/bg.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/bh.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/cs.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/de.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/el-GR.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/en-GB.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/en.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/es.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/fa.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/fr.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/hr.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/hu.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/id.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/it.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ja.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ka.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ko.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ku.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/lt.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/nl.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/pl.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/pt.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ro.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/ru.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/sk.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/sr.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/sv.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/tr.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/uk.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/vi.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Program.cs,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Properties,d
+NET Framework 4.7.2/Editing a Report Template in the Designer/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Properties/Resources.resx,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Properties/Settings.settings,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/Reports,d
+NET Framework 4.7.2/Editing a Report Template in the Designer/Reports/SimpleList.mrt,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/app.config,f
+NET Framework 4.7.2/Editing a Report Template in the Designer/packages.config,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF,d
+NET Framework 4.7.2/Exporting Many Files to Single PDF/App.ico,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Exporting Many Files to Single PDF.csproj,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Form1.Designer.cs,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Form1.cs,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Form1.resx,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization,d
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ar.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/be.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/bg.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/bh.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/cs.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/de.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/el-GR.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/en-GB.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/en.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/es.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/fa.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/fr.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/hr.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/hu.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/id.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/it.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ja.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ka.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ko.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ku.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/lt.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/nl.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/pl.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/pt.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ro.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/ru.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/sk.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/sr.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/sv.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/tr.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/uk.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/vi.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/MasterDetailSubdetail.mdc,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Program.cs,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Properties,d
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Properties/Resources.resx,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/Properties/Settings.settings,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/app.config,f
+NET Framework 4.7.2/Exporting Many Files to Single PDF/packages.config,f
+NET Framework 4.7.2/Exporting a Report from Code,d
+NET Framework 4.7.2/Exporting a Report from Code/App.ico,f
+NET Framework 4.7.2/Exporting a Report from Code/AssemblyInfo.cs,f
+NET Framework 4.7.2/Exporting a Report from Code/Exporting a Report from Code.csproj,f
+NET Framework 4.7.2/Exporting a Report from Code/Form1.cs,f
+NET Framework 4.7.2/Exporting a Report from Code/Form1.resx,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization,d
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ar.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/be.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/bg.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/bh.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/cs.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/de.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/el-GR.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/en-GB.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/en.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/es.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/fa.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/fr.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/hr.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/hu.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/id.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/it.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ja.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ka.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ko.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ku.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/lt.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/nl.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/pl.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/pt.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ro.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/ru.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/sk.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/sr.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/sv.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/tr.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/uk.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/vi.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Exporting a Report from Code/Reports,d
+NET Framework 4.7.2/Exporting a Report from Code/Reports/Anchors.mrt,f
+NET Framework 4.7.2/Exporting a Report from Code/Reports/MasterDetail.mrt,f
+NET Framework 4.7.2/Exporting a Report from Code/Reports/MultiColumnList.mrt,f
+NET Framework 4.7.2/Exporting a Report from Code/Reports/SimpleGroup.mrt,f
+NET Framework 4.7.2/Exporting a Report from Code/Reports/SimpleList.mrt,f
+NET Framework 4.7.2/Exporting a Report from Code/app.config,f
+NET Framework 4.7.2/Exporting a Report from Code/packages.config,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF,d
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/App.config,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Exporting a Report to ZUGFeRD PDF.csproj,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Form1.Designer.cs,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Form1.cs,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Form1.resx,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization,d
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ar.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/be.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/bg.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/bh.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/cs.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/de.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/el-GR.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/en-GB.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/en.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/es.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/fa.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/fr.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/hr.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/hu.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/id.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/it.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ja.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ka.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ko.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ku.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/lt.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/nl.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/pl.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/pt.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ro.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/ru.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/sk.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/sr.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/sv.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/tr.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/uk.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/vi.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Program.cs,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Properties,d
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Properties/Resources.resx,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Properties/Settings.settings,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Reports,d
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Reports/Invoice.mrt,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/Reports/ZUGFeRD-sample.xml,f
+NET Framework 4.7.2/Exporting a Report to ZUGFeRD PDF/packages.config,f
+NET Framework 4.7.2/Globalizing Reports,d
+NET Framework 4.7.2/Globalizing Reports/App.ico,f
+NET Framework 4.7.2/Globalizing Reports/AssemblyInfo.cs,f
+NET Framework 4.7.2/Globalizing Reports/Data,d
+NET Framework 4.7.2/Globalizing Reports/Data/Demo.Designer.cs,f
+NET Framework 4.7.2/Globalizing Reports/Data/Demo.xml,f
+NET Framework 4.7.2/Globalizing Reports/Data/Demo.xsc,f
+NET Framework 4.7.2/Globalizing Reports/Data/Demo.xsd,f
+NET Framework 4.7.2/Globalizing Reports/Data/Demo.xss,f
+NET Framework 4.7.2/Globalizing Reports/Form1.cs,f
+NET Framework 4.7.2/Globalizing Reports/Form1.resx,f
+NET Framework 4.7.2/Globalizing Reports/GlobalizationManager.cs,f
+NET Framework 4.7.2/Globalizing Reports/GlobalizedSimpleList.mrt,f
+NET Framework 4.7.2/Globalizing Reports/Globalizing Reports.csproj,f
+NET Framework 4.7.2/Globalizing Reports/Localization,d
+NET Framework 4.7.2/Globalizing Reports/Localization/ar.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/be.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/bg.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/bh.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/cs.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/de.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/el-GR.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/en-GB.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/en.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/es.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/fa.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/fr.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/hr.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/hu.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/id.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/it.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/ja.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/ka.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/ko.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/ku.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/lt.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/nl.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/pl.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/pt.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/ro.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/ru.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/sk.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/sr.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/sv.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/tr.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/uk.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/vi.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Globalizing Reports/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Globalizing Reports/MyResources.de-DE.resx,f
+NET Framework 4.7.2/Globalizing Reports/MyResources.en-GB.resx,f
+NET Framework 4.7.2/Globalizing Reports/MyResources.en-US.resx,f
+NET Framework 4.7.2/Globalizing Reports/MyResources.es-ES.resx,f
+NET Framework 4.7.2/Globalizing Reports/MyResources.fr-FR.resx,f
+NET Framework 4.7.2/Globalizing Reports/MyResources.it-IT.resx,f
+NET Framework 4.7.2/Globalizing Reports/MyResources.ru-RU.resx,f
+NET Framework 4.7.2/Globalizing Reports/app.config,f
+NET Framework 4.7.2/Globalizing Reports/packages.config,f
+NET Framework 4.7.2/Localizing the User Interface,d
+NET Framework 4.7.2/Localizing the User Interface/App.ico,f
+NET Framework 4.7.2/Localizing the User Interface/Form1.Designer.cs,f
+NET Framework 4.7.2/Localizing the User Interface/Form1.cs,f
+NET Framework 4.7.2/Localizing the User Interface/Form1.resx,f
+NET Framework 4.7.2/Localizing the User Interface/Localization,d
+NET Framework 4.7.2/Localizing the User Interface/Localization/ar.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/be.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/bg.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/bh.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/cs.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/de.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/el-GR.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/en-GB.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/en.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/es.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/fa.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/fr.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/hr.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/hu.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/id.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/it.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/ja.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/ka.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/ko.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/ku.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/lt.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/nl.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/pl.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/pt.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/ro.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/ru.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/sk.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/sr.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/sv.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/tr.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/uk.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/vi.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Localizing the User Interface/Localizing the User Interface.csproj,f
+NET Framework 4.7.2/Localizing the User Interface/Program.cs,f
+NET Framework 4.7.2/Localizing the User Interface/Properties,d
+NET Framework 4.7.2/Localizing the User Interface/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Localizing the User Interface/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Localizing the User Interface/Properties/Resources.resx,f
+NET Framework 4.7.2/Localizing the User Interface/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Localizing the User Interface/Properties/Settings.settings,f
+NET Framework 4.7.2/Localizing the User Interface/Reports,d
+NET Framework 4.7.2/Localizing the User Interface/Reports/SimpleList.mrt,f
+NET Framework 4.7.2/Localizing the User Interface/app.config,f
+NET Framework 4.7.2/Localizing the User Interface/packages.config,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports,d
+NET Framework 4.7.2/Managing Reports with Sub-Reports/App.ico,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/AssemblyInfo.cs,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Form1.cs,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Form1.resx,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization,d
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ar.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/be.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/bg.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/bh.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/cs.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/de.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/el-GR.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/en-GB.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/en.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/es.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/fa.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/fr.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/hr.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/hu.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/id.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/it.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ja.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ka.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ko.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ku.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/lt.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/nl.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/pl.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/pt.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ro.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/ru.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/sk.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/sr.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/sv.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/tr.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/uk.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/vi.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/Managing Reports with Sub-Reports.csproj,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/MasterDetail.mrt,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/SimpleGroup.mrt,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/SimpleList.mrt,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/app.config,f
+NET Framework 4.7.2/Managing Reports with Sub-Reports/packages.config,f
+NET Framework 4.7.2/NET 4.7.2 WinForms Samples.sln,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime,d
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/App.ico,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/AssemblyInfo.cs,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Form1.cs,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Form1.resx,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization,d
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ar.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/be.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/bg.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/bh.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/cs.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/de.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/el-GR.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/en-GB.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/en.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/es.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/fa.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/fr.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/hr.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/hu.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/id.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/it.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ja.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ka.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ko.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ku.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/lt.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/nl.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/pl.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/pt.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ro.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/ru.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/sk.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/sr.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/sv.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/tr.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/uk.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/vi.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/Previewing a Report with AutoUpdate in Realtime.csproj,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/app.config,f
+NET Framework 4.7.2/Previewing a Report with AutoUpdate in Realtime/packages.config,f
+NET Framework 4.7.2/Rendering a Report in the Thread,d
+NET Framework 4.7.2/Rendering a Report in the Thread/App.ico,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Form1.Designer.cs,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Form1.cs,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Form1.resx,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization,d
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ar.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/be.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/bg.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/bh.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/cs.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/de.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/el-GR.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/en-GB.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/en.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/es.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/fa.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/fr.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/hr.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/hu.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/id.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/it.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ja.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ka.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ko.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ku.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/lt.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/nl.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/pl.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/pt.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ro.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/ru.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/sk.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/sr.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/sv.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/tr.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/uk.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/vi.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Rendering a Report in the Thread/MasterDetailSubdetail.mrt,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Program.cs,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Properties,d
+NET Framework 4.7.2/Rendering a Report in the Thread/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Properties/Resources.resx,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Properties/Settings.settings,f
+NET Framework 4.7.2/Rendering a Report in the Thread/Rendering a Report in the Thread.csproj,f
+NET Framework 4.7.2/Rendering a Report in the Thread/app.config,f
+NET Framework 4.7.2/Rendering a Report in the Thread/packages.config,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously,d
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/App.config,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/App.ico,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/FormMain.Designer.cs,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/FormMain.cs,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/FormMain.resx,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization,d
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ar.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/be.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/bg.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/bh.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/cs.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/de.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/el-GR.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/en-GB.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/en.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/es.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/fa.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/fr.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/hr.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/hu.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/id.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/it.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ja.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ka.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ko.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ku.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/lt.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/nl.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/pl.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/pt.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ro.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/ru.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/sk.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/sr.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/sv.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/tr.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/uk.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/vi.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/MasterDetail.mrt,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Program.cs,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Properties,d
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Properties/Resources.resx,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Properties/Settings.settings,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/Rendering and Exporting a Report Asynchronously.csproj,f
+NET Framework 4.7.2/Rendering and Exporting a Report Asynchronously/packages.config,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer,d
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/App.ico,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Form1.Designer.cs,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Form1.cs,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Form1.resx,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization,d
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ar.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/be.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/bg.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/bh.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/cs.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/de.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/el-GR.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/en-GB.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/en.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/es.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/fa.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/fr.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/hr.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/hu.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/id.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/it.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ja.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ka.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ko.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ku.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/lt.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/nl.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/pl.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/pt.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ro.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/ru.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/sk.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/sr.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/sv.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/tr.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/uk.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/vi.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Program.cs,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Properties,d
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Properties/Resources.resx,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Properties/Settings.settings,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/Saving and Loading a Report in the Designer.csproj,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/app.config,f
+NET Framework 4.7.2/Saving and Loading a Report in the Designer/packages.config,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report,d
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/App.ico,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Form1.Designer.cs,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Form1.cs,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Form1.resx,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization,d
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ar.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/be.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/bg.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/bh.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/cs.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/de.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/el-GR.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/en-GB.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/en.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/es.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/fa.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/fr.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/hr.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/hu.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/id.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/it.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ja.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ka.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ko.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ku.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/lt.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/nl.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/pl.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/pt.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ro.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/ru.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/sk.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/sr.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/sv.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/tr.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/uk.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/vi.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/MasterDetailSubdetail.mrt,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Program.cs,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Properties,d
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Properties/Resources.resx,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Properties/Settings.settings,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/Showing a Progress while Rendering a Report.csproj,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/app.config,f
+NET Framework 4.7.2/Showing a Progress while Rendering a Report/packages.config,f
+NET Framework 4.7.2/Showing a Report in the Viewer,d
+NET Framework 4.7.2/Showing a Report in the Viewer/App.ico,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Form1.Designer.cs,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Form1.cs,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Form1.resx,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization,d
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ar.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/be.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/bg.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/bh.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/cs.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/de.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/el-GR.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/en-GB.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/en.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/es.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/fa.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/fr.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/hr.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/hu.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/id.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/it.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ja.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ka.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ko.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ku.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/lt.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/nl.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/pl.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/pt.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ro.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/ru.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/sk.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/sr.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/sv.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/tr.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/uk.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/vi.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Program.cs,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Properties,d
+NET Framework 4.7.2/Showing a Report in the Viewer/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Properties/Resources.resx,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Properties/Settings.settings,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Reports,d
+NET Framework 4.7.2/Showing a Report in the Viewer/Reports/SimpleList.mrt,f
+NET Framework 4.7.2/Showing a Report in the Viewer/Showing a Report in the Viewer.csproj,f
+NET Framework 4.7.2/Showing a Report in the Viewer/app.config,f
+NET Framework 4.7.2/Showing a Report in the Viewer/packages.config,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2,d
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/App.ico,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Form1.Designer.cs,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Form1.cs,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Form1.resx,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization,d
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ar.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/be.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/bg.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/bh.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/cs.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/de.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/el-GR.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/en-GB.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/en.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/es.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/fa.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/fr.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/hr.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/hu.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/id.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/it.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ja.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ka.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ko.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ku.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/lt.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/nl.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/pl.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/pt.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ro.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/ru.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/sk.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/sr.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/sv.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/tr.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/uk.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/vi.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/MasterDetailSubdetail.mrt,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Program.cs,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Properties,d
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Properties/Resources.resx,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Properties/Settings.settings,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/Testing Memory Usage in EngineV1 and EngineV2.csproj,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/app.config,f
+NET Framework 4.7.2/Testing Memory Usage in EngineV1 and EngineV2/packages.config,f
+NET Framework 4.7.2/Using Business Objects in the Report,d
+NET Framework 4.7.2/Using Business Objects in the Report/App.ico,f
+NET Framework 4.7.2/Using Business Objects in the Report/AssemblyInfo.cs,f
+NET Framework 4.7.2/Using Business Objects in the Report/BusinessObjects.cs,f
+NET Framework 4.7.2/Using Business Objects in the Report/BusinessObjects_IEnumerable.cs,f
+NET Framework 4.7.2/Using Business Objects in the Report/BusinessObjects_IEnumerable.mrt,f
+NET Framework 4.7.2/Using Business Objects in the Report/BusinessObjects_ITypedList.cs,f
+NET Framework 4.7.2/Using Business Objects in the Report/BusinessObjects_ITypedList.mrt,f
+NET Framework 4.7.2/Using Business Objects in the Report/Form1.cs,f
+NET Framework 4.7.2/Using Business Objects in the Report/Form1.resx,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization,d
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ar.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/be.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/bg.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/bh.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/cs.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/de.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/el-GR.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/en-GB.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/en.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/es.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/fa.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/fr.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/hr.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/hu.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/id.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/it.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ja.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ka.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ko.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ku.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/lt.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/nl.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/pl.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/pt.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ro.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/ru.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/sk.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/sr.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/sv.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/tr.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/uk.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/vi.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Using Business Objects in the Report/Using Business Objects in the Report.csproj,f
+NET Framework 4.7.2/Using Business Objects in the Report/app.config,f
+NET Framework 4.7.2/Using Business Objects in the Report/packages.config,f
+NET Framework 4.7.2/Using Linq in Reports,d
+NET Framework 4.7.2/Using Linq in Reports/App.ico,f
+NET Framework 4.7.2/Using Linq in Reports/Book.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Form1.Designer.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Form1.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Form1.resx,f
+NET Framework 4.7.2/Using Linq in Reports/Item.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Localization,d
+NET Framework 4.7.2/Using Linq in Reports/Localization/ar.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/be.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/bg.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/bh.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/cs.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/de.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/el-GR.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/en-GB.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/en.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/es.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/fa.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/fr.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/hr.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/hu.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/id.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/it.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/ja.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/ka.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/ko.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/ku.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/lt.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/nl.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/pl.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/pt.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/ro.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/ru.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/sk.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/sr.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/sv.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/tr.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/uk.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/vi.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Using Linq in Reports/Movie.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Program.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Properties,d
+NET Framework 4.7.2/Using Linq in Reports/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Properties/Resources.resx,f
+NET Framework 4.7.2/Using Linq in Reports/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Using Linq in Reports/Properties/Settings.settings,f
+NET Framework 4.7.2/Using Linq in Reports/Report.mrt,f
+NET Framework 4.7.2/Using Linq in Reports/Using Linq in Reports.csproj,f
+NET Framework 4.7.2/Using Linq in Reports/app.config,f
+NET Framework 4.7.2/Using Linq in Reports/packages.config,f
+NET Framework 4.7.2/Using Report Variables in Code,d
+NET Framework 4.7.2/Using Report Variables in Code/App.ico,f
+NET Framework 4.7.2/Using Report Variables in Code/AssemblyInfo.cs,f
+NET Framework 4.7.2/Using Report Variables in Code/Form1.Designer.cs,f
+NET Framework 4.7.2/Using Report Variables in Code/Form1.cs,f
+NET Framework 4.7.2/Using Report Variables in Code/Form1.resx,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization,d
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ar.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/be.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/bg.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/bh.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/cs.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/de.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/el-GR.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/en-GB.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/en.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/es.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/fa.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/fr.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/hr.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/hu.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/id.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/it.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ja.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ka.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ko.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ku.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/lt.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/nl.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/pl.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/pt.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ro.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/ru.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/sk.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/sr.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/sv.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/tr.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/uk.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/vi.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Using Report Variables in Code/Using Report Variables in Code.csproj,f
+NET Framework 4.7.2/Using Report Variables in Code/Variables.mrt,f
+NET Framework 4.7.2/Using Report Variables in Code/app.config,f
+NET Framework 4.7.2/Using Report Variables in Code/packages.config,f
+NET Framework 4.7.2/Using User Data in Reports,d
+NET Framework 4.7.2/Using User Data in Reports/App.ico,f
+NET Framework 4.7.2/Using User Data in Reports/AssemblyInfo.cs,f
+NET Framework 4.7.2/Using User Data in Reports/Form1.cs,f
+NET Framework 4.7.2/Using User Data in Reports/Form1.resx,f
+NET Framework 4.7.2/Using User Data in Reports/Localization,d
+NET Framework 4.7.2/Using User Data in Reports/Localization/ar.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/be.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/bg.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/bh.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/cs.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/de.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/el-GR.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/en-GB.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/en.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/es.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/fa.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/fr.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/hr.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/hu.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/id.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/it.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/ja.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/ka.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/ko.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/ku.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/lt.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/nl.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/pl.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/pt.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/ro.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/ru.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/sk.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/sr.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/sv.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/tr.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/uk.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/vi.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Using User Data in Reports/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Using User Data in Reports/UserData.mrt,f
+NET Framework 4.7.2/Using User Data in Reports/Using User Data in Reports.csproj,f
+NET Framework 4.7.2/Using User Data in Reports/app.config,f
+NET Framework 4.7.2/Using User Data in Reports/packages.config,f
+NET Framework 4.7.2/Using a Custom Data Adapter,d
+NET Framework 4.7.2/Using a Custom Data Adapter/App.ico,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Form1.Designer.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Form1.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Form1.resx,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization,d
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ar.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/be.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/bg.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/bh.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/cs.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/de.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/el-GR.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/en-GB.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/en.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/es.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/fa.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/fr.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/hr.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/hu.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/id.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/it.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ja.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ka.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ko.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ku.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/lt.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/nl.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/pl.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/pt.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ro.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/ru.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/sk.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/sr.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/sv.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/tr.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/uk.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/vi.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Program.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Properties,d
+NET Framework 4.7.2/Using a Custom Data Adapter/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Properties/Resources.resx,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Properties/Settings.settings,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL,d
+NET Framework 4.7.2/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL/CustomPostgreSQLAdapterService.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL/CustomPostgreSQLDatabase.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Stimulsoft.Report.PostgreSQL/CustomPostgreSQLSource.cs,f
+NET Framework 4.7.2/Using a Custom Data Adapter/Using a Custom Data Adapter.csproj,f
+NET Framework 4.7.2/Using a Custom Data Adapter/app.config,f
+NET Framework 4.7.2/Using a Custom Data Adapter/packages.config,f
+NET Framework 4.7.2/Using the Form to Select Columns,d
+NET Framework 4.7.2/Using the Form to Select Columns/App.ico,f
+NET Framework 4.7.2/Using the Form to Select Columns/Data,d
+NET Framework 4.7.2/Using the Form to Select Columns/Data/Demo.Designer.cs,f
+NET Framework 4.7.2/Using the Form to Select Columns/Data/Demo.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Data/Demo.xsc,f
+NET Framework 4.7.2/Using the Form to Select Columns/Data/Demo.xsd,f
+NET Framework 4.7.2/Using the Form to Select Columns/Data/Demo.xss,f
+NET Framework 4.7.2/Using the Form to Select Columns/Form1.Designer.cs,f
+NET Framework 4.7.2/Using the Form to Select Columns/Form1.cs,f
+NET Framework 4.7.2/Using the Form to Select Columns/Form1.resx,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization,d
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ar.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/be.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/bg.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/bh.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/cs.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/de.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/el-GR.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/en-GB.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/en.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/es.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/fa.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/fr.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/hr.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/hu.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/id.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/it.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ja.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ka.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ko.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ku.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/lt.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/nl.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/pl.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/pt.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ro.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/ru.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/sk.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/sr.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/sv.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/tr.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/uk.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/vi.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Using the Form to Select Columns/Program.cs,f
+NET Framework 4.7.2/Using the Form to Select Columns/Properties,d
+NET Framework 4.7.2/Using the Form to Select Columns/Properties/AssemblyInfo.cs,f
+NET Framework 4.7.2/Using the Form to Select Columns/Properties/Resources.Designer.cs,f
+NET Framework 4.7.2/Using the Form to Select Columns/Properties/Resources.resx,f
+NET Framework 4.7.2/Using the Form to Select Columns/Properties/Settings.Designer.cs,f
+NET Framework 4.7.2/Using the Form to Select Columns/Properties/Settings.settings,f
+NET Framework 4.7.2/Using the Form to Select Columns/SelectingColumns.mrt,f
+NET Framework 4.7.2/Using the Form to Select Columns/Using the Form to Select Columns.csproj,f
+NET Framework 4.7.2/Using the Form to Select Columns/app.config,f
+NET Framework 4.7.2/Using the Form to Select Columns/packages.config,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer,d
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/App.ico,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/AssemblyInfo.cs,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/BookmarksAndHyperlinks.mrt,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Form1.cs,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Form1.resx,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization,d
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ar.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/be.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/bg.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/bh.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ca-ES.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/cs.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/de.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/el-GR.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/en-GB.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/en.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/es.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/eu-ES.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/fa.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/fr.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/gl-ES.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/hr.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/hu.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/id.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/it.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ja.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ka.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ko.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ku.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/lt.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/nb-NO.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/nl.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/pl.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/pt-BR.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/pt.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ro.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/ru.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/sk.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/sr.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/sv.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/tr.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/uk.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/vi.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/zh-CHS.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Localization/zh-CHT.xml,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/Using the Right-To-Left Mode in the Viewer.csproj,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/app.config,f
+NET Framework 4.7.2/Using the Right-To-Left Mode in the Viewer/packages.config,f
+README.md,f
+THIRD-PARTY.md,f

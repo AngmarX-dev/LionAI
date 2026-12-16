@@ -1,0 +1,1182 @@
+.gitignore,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+Config-Samples,d
+Config-Samples/EventForwarding-Playground,d
+Config-Samples/EventForwarding-Playground/docker-compose.yml,f
+Config-Samples/Log-Shippers,d
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector,d
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/FLC-SyslogOnly.yaml,f
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/LogScale,d
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/LogScale/LogScale-FLC-BasicLinuxConfig.yaml,f
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/LogScale/LogScale-FLC-BasicWindowsConfig.yaml,f
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/LogScale/LogScale-FLC-MultiSourceWindowsConfig.yaml,f
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/NG-SIEM,d
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/NG-SIEM/NGS-FLC-BasicLinuxConfig.yaml,f
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/NG-SIEM/NGS-FLC-BasicWindowsConfig.yaml,f
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/NG-SIEM/NGS-FLC-MultiSourceWindowsConfig.yaml,f
+Config-Samples/Log-Shippers/Falcon-LogScale-Collector/NG-SIEM/NGS-FLC-SyslogOnly.yaml,f
+Config-Samples/Lookup-Files,d
+Config-Samples/Lookup-Files/LanguageId.csv,f
+Config-Samples/Lookup-Files/cisco-asa_message_class.csv,f
+Config-Samples/Lookup-Files/cisco-asa_severity_lookup.csv,f
+Config-Samples/Lookup-Files/geo_mapping.csv,f
+Config-Samples/Lookup-Files/service-names-port-numbers.csv,f
+CrowdStrike-Query-Language-Map,d
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language,d
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/asn.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/assignment operator.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/bucket.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/case.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/cidr.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/concat.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/concatArray.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/correlate.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/count.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/createEvents.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/default.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/defineTable.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/drop.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/format - concat.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/format - field conversions.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/format - hyperlinks.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/format - rounding numbers.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/formatDuration.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/formatTime.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/geoHash.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/groupBy.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/head.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/in.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/ipLocation.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/join.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/kvParse.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/length.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/lower.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/match (lookup).md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/match.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/parseJson.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/parseXml.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/rdns.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/readFile.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/regex - extraction via capture.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/regex.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/rename.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/replace.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/round.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/search.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/select.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/selfJoinFilter.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/sort.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/splitString.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/table.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/tail.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/test.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/timeChart.md,f
+CrowdStrike-Query-Language-Map/CrowdStrike-Query-Language/top.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search,d
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/bucket.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/coalesce.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/convert.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/dedup.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/eval.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/fields.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/fillnull.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/head.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/in.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/inputlookup.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/iplocation.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/join.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/lookup.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/makemv.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/makeresults.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/mvsplit.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/rare.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/regex.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/rename.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/replace.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/rex.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/search.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/sort.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/spath.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/stats.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/table.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/tail.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/timechart.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/top.md,f
+CrowdStrike-Query-Language-Map/Legacy-Event-Search/where.md,f
+Dashboards-Only,d
+Dashboards-Only/CVE-2025-1146.yaml,f
+Dashboards-Only/CVE-2025-42701_CVE-2025-42706.yaml,f
+Dashboards-Only/CVE-2025-42701_CVE-2025-42706_MSSP_Dashboard.yaml,f
+Dashboards-Only/Fal_Con-2024-Exercise.zip,f
+Dashboards-Only/Okta User Tracking Dashboard.yaml,f
+Dashboards-Only/apperrault_reddit_demo.yaml,f
+LICENSE,f
+Log-Sources,d
+Log-Sources/00-Vendor-Template,d
+Log-Sources/00-Vendor-Template/build.sh,f
+Log-Sources/00-Vendor-Template/src,d
+Log-Sources/00-Vendor-Template/src/LICENSE,f
+Log-Sources/00-Vendor-Template/src/README.md,f
+Log-Sources/00-Vendor-Template/src/manifest.yaml,f
+Log-Sources/1Password,d
+Log-Sources/1Password/README.md,f
+Log-Sources/1Password/files,d
+Log-Sources/1Password/files/Audit-events.csv,f
+Log-Sources/1Password/parsers,d
+Log-Sources/1Password/parsers/1-Password-audit.yaml,f
+Log-Sources/Airlock,d
+Log-Sources/Airlock/AirLockDigital,d
+Log-Sources/Airlock/AirLockDigital/build.sh,f
+Log-Sources/Airlock/AirLockDigital/crowdstrike-lcc--airlock-airlockdigital--0.1.0.zip,f
+Log-Sources/Airlock/AirLockDigital/src,d
+Log-Sources/Airlock/AirLockDigital/src/LICENSE,f
+Log-Sources/Airlock/AirLockDigital/src/README.md,f
+Log-Sources/Airlock/AirLockDigital/src/dashboards,d
+Log-Sources/Airlock/AirLockDigital/src/dashboards/ActivityViewer.yaml,f
+Log-Sources/Airlock/AirLockDigital/src/dashboards/AirlockOverview.yaml,f
+Log-Sources/Airlock/AirLockDigital/src/dashboards/CommandLineOverview..yaml,f
+Log-Sources/Airlock/AirLockDigital/src/dashboards/CommandLineOverview.yaml,f
+Log-Sources/Airlock/AirLockDigital/src/manifest.yaml,f
+Log-Sources/Airlock/AirLockDigital/src/parsers,d
+Log-Sources/Airlock/AirLockDigital/src/parsers/airlock.yaml,f
+Log-Sources/Appomni,d
+Log-Sources/Appomni/.gitignore,f
+Log-Sources/Appomni/appomni--appomni--0.1.0.zip,f
+Log-Sources/Appomni/build.sh,f
+Log-Sources/Appomni/src,d
+Log-Sources/Appomni/src/README.md,f
+Log-Sources/Appomni/src/dashboards,d
+Log-Sources/Appomni/src/dashboards/AppOmniAlerts.yaml,f
+Log-Sources/Appomni/src/dashboards/AppOmniEvents.yaml,f
+Log-Sources/Appomni/src/manifest.yaml,f
+Log-Sources/Appomni/src/parsers,d
+Log-Sources/Appomni/src/parsers/AppOmni.yaml,f
+Log-Sources/Armis,d
+Log-Sources/Armis/Armis-Platform,d
+Log-Sources/Armis/Armis-Platform/armis--armis-platform--0.1.0.zip,f
+Log-Sources/Armis/Armis-Platform/build.sh,f
+Log-Sources/Armis/Armis-Platform/src,d
+Log-Sources/Armis/Armis-Platform/src/README.md,f
+Log-Sources/Armis/Armis-Platform/src/dashboards,d
+Log-Sources/Armis/Armis-Platform/src/dashboards/AlertOverview.yaml,f
+Log-Sources/Armis/Armis-Platform/src/manifest.yaml,f
+Log-Sources/Armis/Armis-Platform/src/parsers,d
+Log-Sources/Armis/Armis-Platform/src/parsers/armis-platform.yaml,f
+Log-Sources/Aruba,d
+Log-Sources/Aruba/Clearpass,d
+Log-Sources/Aruba/Clearpass/aruba--clearpass--0.1.0.zip,f
+Log-Sources/Aruba/Clearpass/build.sh,f
+Log-Sources/Aruba/Clearpass/src,d
+Log-Sources/Aruba/Clearpass/src/README.md,f
+Log-Sources/Aruba/Clearpass/src/dashboards,d
+Log-Sources/Aruba/Clearpass/src/dashboards/AuthenticationFailures.yaml,f
+Log-Sources/Aruba/Clearpass/src/dashboards/ClearPassEventInformation.yaml,f
+Log-Sources/Aruba/Clearpass/src/dashboards/Usersandauthenticationfailures.yaml,f
+Log-Sources/Aruba/Clearpass/src/data,d
+Log-Sources/Aruba/Clearpass/src/data/ClearpassErrorCodes.csv,f
+Log-Sources/Aruba/Clearpass/src/manifest.yaml,f
+Log-Sources/Aruba/Clearpass/src/parsers,d
+Log-Sources/Aruba/Clearpass/src/parsers/aruba-clearpass.yaml,f
+Log-Sources/Asimily,d
+Log-Sources/Asimily/asimily--asimily--0.1.0.zip,f
+Log-Sources/Asimily/build.sh,f
+Log-Sources/Asimily/src,d
+Log-Sources/Asimily/src/README.md,f
+Log-Sources/Asimily/src/dashboards,d
+Log-Sources/Asimily/src/dashboards/AsimilyAlert.yaml,f
+Log-Sources/Asimily/src/manifest.yaml,f
+Log-Sources/Asimily/src/parsers,d
+Log-Sources/Asimily/src/parsers/Asimily.yaml,f
+Log-Sources/Cisco,d
+Log-Sources/Cisco/ASA,d
+Log-Sources/Cisco/ASA/build.sh,f
+Log-Sources/Cisco/ASA/cisco--asa--0.1.0.zip,f
+Log-Sources/Cisco/ASA/src,d
+Log-Sources/Cisco/ASA/src/LICENSE,f
+Log-Sources/Cisco/ASA/src/README.md,f
+Log-Sources/Cisco/ASA/src/dashboards,d
+Log-Sources/Cisco/ASA/src/dashboards/Cisco-ASA-Events.yaml,f
+Log-Sources/Cisco/ASA/src/dashboards/Cisco-ASA-Overview.yaml,f
+Log-Sources/Cisco/ASA/src/dashboards/CiscoASAEvents.yaml,f
+Log-Sources/Cisco/ASA/src/data,d
+Log-Sources/Cisco/ASA/src/data/asa_message_class.csv,f
+Log-Sources/Cisco/ASA/src/data/asa_severity.csv,f
+Log-Sources/Cisco/ASA/src/data/asa_severity_lookup.csv,f
+Log-Sources/Cisco/ASA/src/data/country_codes.csv,f
+Log-Sources/Cisco/ASA/src/manifest.yaml,f
+Log-Sources/Cisco/ASA/src/parsers,d
+Log-Sources/Cisco/ASA/src/parsers/ASA_syslog.yaml,f
+Log-Sources/Cisco/Meraki-Systems-Manager,d
+Log-Sources/Cisco/Meraki-Systems-Manager/build.sh,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src,d
+Log-Sources/Cisco/Meraki-Systems-Manager/src/LICENSE,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src/README.md,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src/manifest.yaml,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src/parsers,d
+Log-Sources/Cisco/Meraki-Systems-Manager/src/parsers/MerakiWebhook.yaml,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src/parsers/screenshots,d
+Log-Sources/Cisco/Meraki-Systems-Manager/src/parsers/screenshots/MerakiWebhookAddReceiver.png,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src/parsers/screenshots/MerakiWebhookTemplate-LiquidBody.png,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src/parsers/screenshots/MerakiWebhookTemplate-LiquidBody.txt,f
+Log-Sources/Cisco/Meraki-Systems-Manager/src/parsers/screenshots/MerakiWebhookTemplate-LiquidHeaders.png,f
+Log-Sources/Claroty,d
+Log-Sources/Claroty/CTD,d
+Log-Sources/Claroty/CTD/build.sh,f
+Log-Sources/Claroty/CTD/src,d
+Log-Sources/Claroty/CTD/src/README.md,f
+Log-Sources/Claroty/CTD/src/dashboards,d
+Log-Sources/Claroty/CTD/src/dashboards/CTDAlerts.yaml,f
+Log-Sources/Claroty/CTD/src/dashboards/CTDEvents.yaml,f
+Log-Sources/Claroty/CTD/src/dashboards/CTDHealth.yaml,f
+Log-Sources/Claroty/CTD/src/dashboards/CTDInsights.yaml,f
+Log-Sources/Claroty/CTD/src/manifest.yaml,f
+Log-Sources/Claroty/CTD/src/parsers,d
+Log-Sources/Claroty/CTD/src/parsers/claroty-cef.yaml,f
+Log-Sources/CrowdStrike,d
+Log-Sources/CrowdStrike/FLTR,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/build.sh,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/crowdstrike--fltr-core--1.3.9.zip,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/LICENSE,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/README.md,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/actions,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/actions/fdr-aidmaster.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/alerts,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/alerts/Example-AlertonHighorCriticalDetectionEvent.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/alerts/Example-ConnectionstoCommonRemoteAccessPorts.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/alerts/Example-PowerShellDownloadsFromaPR2Event.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Audit-FalconUILogs.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Detections-ByAgentID.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Detections-ByAlertType.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Detections-EventSummary.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Detections-FileVantage.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Detections-MITREATT&CKEvaluation.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Health-CloudWorkloadProtection.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Health-InventoryOfInstalledSoftware.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Health-LinuxSensors.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Health-MonitorDeployment.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/OS-WindowsAccountDiscovery.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/OS-WindowsUserLogonActivity.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-AcquireHostDetails.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-ByAgentID.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-ByDNS.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-ByFileHash.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-ByIPAddress.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-ByProcessContext.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-ByUserName.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/Search-ThreatHunting.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/dashboards/zBeta-IdentifyStatisticalAnomalies.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/data,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/data/country-codes.csv,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/data/protocol-number-to-name.csv,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/data/recon_apps.csv,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/data/service-names-port-numbers.csv,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/manifest.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/DNSEvents-JavaGeneratingDNSRequests.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/DNSEvents-SuspiciousDNSRequests.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/DetectionEvents-DetectionSummaryList.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/DetectionEvents-GroupedByAgentId.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/DetectionEvents-MITRETacticsOverTime.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/DetectionEvents-MITRETacticsandTechniques.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/InstalledApplicationEvents-FindSSLVersions.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/InstalledApplicationEvents-HeatMapofSSLVersions.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/LogonEvents-FailedLoginsbyAID.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/LogonEvents-SuccessfulLogonMap.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/LogonEvents-WindowsLogonType.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/NetworkEvents-ConnectionstoCommonRemoteAccessPorts.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/NetworkEvents-RemoteIPIOCandGeoIPLookups.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/NetworkEvents-WindowsProcessConnectionstoaSpecificPort.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/PowerShellEvents-DecodeBase64-EncodedCommandLineInput.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/PowerShellEvents-ShowWindowFlagsDisabled.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-ConnectionstoSuspiciousCountries.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-DNSRequestsFromProcesses.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-IdentifyCommonReconCommands.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-IdentifyLowPortBindings.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-LinuxCommandExecutionList.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-OfficeAttachmentDownloadsFromOutlook.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-OutboundConnectionsFromaProcess.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-ScoreRiskyProcesses.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-UserAccountCreationbyProcess.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/ProcessEvents-WindowsExecutableFileCreation.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/StatusEvents-LinuxSensorModeStatus.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zCommunityId.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zComputerName.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zConfigPlatformIdName.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zDefaultSearchView.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zLogonTypeName.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zUrlFalconAid.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zUrlFalconHash.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zUrlFalconPid.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zUrlShodan.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zUrlVTHA.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zUsbNormalize.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/queries/zUserName.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/scheduled-searches,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/scheduled-searches/fltr-aidmaster-generation.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Detections-ByAgentID.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Search-AcquireHostDetails.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Search-ByAgentID.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Search-ByContextProcessId.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Search-ByFileHash.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Search-ByIPAddress.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Search-ByTargetProcessId.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrcore/src/view-interactions/Search-ByUserName.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/build.sh,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/crowdstrike--fltr-devicecontrol--0.1.1.zip,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/src,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/src/README.md,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/src/dashboards,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/src/dashboards/FileswrittentoUSB.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/src/dashboards/USBDeviceControlActivity.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrdevicecontrol/src/manifest.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/build.sh,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/crowdstrike--fltr-identityprotection--0.1.6.zip,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/README.md,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/dashboards,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/dashboards/DetectionsDashboard.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/dashboards/EventAnalysisDashboard.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/dashboards/Identity-basedDetections.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/dashboards/ThreatHunter.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/manifest.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/ListofADAccountCreationsbyUsername.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/TimeChartofActiveDirectoryAccountChanges.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/TimeChartofTotalADPasswordChanges.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/TopADAccountLockoutsbyUsername.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/TopADAuthenticationFailuresbyUsername.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/TopADPasswordChangesbyUsername.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/TopADUserNameswiththeMostChangeEvents.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltridentityprotection/src/queries/TopSSOAuthenticationFailuresbyUsername.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/build.sh,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/crowdstrike--fltr-lolbins--0.6.1.zip,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/LICENSE,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/README.md,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/manifest.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Certutil-SuspiciousDownloads.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Certutil-SuspiciousEncoding_Decoding.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-MSBuild-MSBuildExecutionswithLogger.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-MSBuild-RareMSBuildChildren.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Mshta-HiddenMshtaWindows.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Mshta-PotentialMshtaWebContentExecution.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Mshta-SuspiciousMshtaFileExecution.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Msiexec-ExecutionswithRemoteDestination.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Msiexec-SuspiciousDLLExecution.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Regsrv32-Suspiciousscrobj-dllExecutions.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Regsrv32-UncommonCommandLines.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Rundll32-CommonSuspiciousParents.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Rundll32-RareDLLFiles.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-Rundll32-ScheduledTasks.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-WMIC-RareRemoteProcessExecutionviaWMIC.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrlolbins/src/queries/LOLBins-WMIC-RareWMICCommands.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/README.md,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/build.sh,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/README.md,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-01-Primer.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-02-EventTags.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-03-FieldNamesSimplified.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-04-Comments.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-05-Timestamps.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-06-Assignment.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-07-RegularExpressions.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-08-CaseStatements.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-09-Functions.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-10-FormattingQueryOutput.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-11-groupBy.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-12-Parameters.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-13-Visualizations.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-14-WidgetFormatting.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-15-Match.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-16-FieldExtraction.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-17-QueryBuilding101.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-18-Hyperlinks.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/dashboards/TheBasics-19-HelpfulQueryExamples.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/data,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/data/service-names-port-numbers.csv,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/manifest.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/queries,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-fltrtutorial/src/queries/UserIsAdmin.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/build.sh,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/crowdstrike--fltr-intelgeo--0.1.2.zip,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/README.md,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/dashboards,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/dashboards/NetworkConnections(IP)-IOC,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/dashboards/NetworkConnections(IP)-IOC/ThreatActors,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/dashboards/NetworkConnections(IP)-IOC/ThreatActors/Geowithflag.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/data,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/data/geo_mapping.csv,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/manifest.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/queries,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/queries/NetworkConnections(IP)-IOC,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/queries/NetworkConnections(IP)-IOC/ThreatActor,d
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/queries/NetworkConnections(IP)-IOC/ThreatActor/GeoIPwithflag.yaml,f
+Log-Sources/CrowdStrike/FLTR/crowdstrike-intelgeo/src/queries/zIOC_traffic_field_normalization.yaml,f
+Log-Sources/CrowdStrike/FLTR/standalone-content,d
+Log-Sources/CrowdStrike/FLTR/standalone-content/README.md,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/dashboards,d
+Log-Sources/CrowdStrike/FLTR/standalone-content/dashboards/CrowdStrikeFalcon-UIAuditTrail.yml,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/dashboards/DetectionEventSummary.yaml,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/dashboards/IPHunt.yaml,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/dashboards/MITREATT&CKEvaluation.yaml,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/dashboards/WindowsT1087.001CQF.yaml,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/dashboards/[WIP]WindowsUserLogonActivity.yaml,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms,d
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/AccountStatus.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ActiveDirectoryAuthenticationMethod.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ActiveDirectoryDataProtocol.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/AsepClass.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/AsepFlags.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/AsepValueType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/AuthenticationFailureMsEr.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/AuthenticationID.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/AverageUsedRam.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/CloudPlatform.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConfigPlatformId.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConnectType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConnectionCipher.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConnectionDirection.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConnectionExchange.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConnectionFlags.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConnectionHash.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ConnectionProtocol.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/CpuClockSpeed.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/CpuVendor.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/CreateProcessType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/DnsResponseType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/DriverLoadFlags.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/DualRequest.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/EfiSupported.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ExclusionSource.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ExclusionType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/FileAttributes.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/FileCategory.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/FileMode.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/FileWrittenFlags.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/FirewallProfile.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/HashAlgorithm.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/HookId.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/HttpMethod.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/IcmpType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ImageSubsystem.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/IntegrityLevel.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/IsAndroidAppContainerized.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/IsNorthBridgeSupported.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/IsOnNetwork.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/IsOnRemovableDisk.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/IsSouthBridgeSupported.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/KDCOptions.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/KerberosAnomaly.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/LdapSearchScope.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/LdapSecurityType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/LogonType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/MachOSubType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/MappedFromUserMode.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/MaxCpuUsage.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/MaxRamUsed.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/MemoryTotal.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/NamedPipeImpersonationType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/NamedPipeOperationType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/NetworkContainmentState.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/NetworkProfile.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/NtlmAvFlags.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ObjectAccessOperationType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ObjectType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/PrimaryModule.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ProductType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/Protocol.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ProvisionState.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/RebootRequired.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/RegOperationType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/RegType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/RemoteAccount.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/RequestType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/RuleAction.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ServiceCurrentState.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ShowWindowFlags.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/Size.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/SourceAccountType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/SourceEndpointHostNameResolutionMethod.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/SourceEndpointIpReputation.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/SourceEndpointNetworkType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/SsoEventSource.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/Status.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/SubStatus.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/TargetAccountType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/TcpConnectErrorCode.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ThreadExecutionControlType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/TlsVersion.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/TokenType.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/UsedDiskSpace.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/UserIsAdmin.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/WellKnownTargetFunction.logscale,f
+Log-Sources/CrowdStrike/FLTR/standalone-content/transforms/ZoneIdentifier.logscale,f
+Log-Sources/CrowdStrike/LogScale,d
+Log-Sources/CrowdStrike/LogScale/dashboards,d
+Log-Sources/CrowdStrike/LogScale/dashboards/Activity-Past7Days,d
+Log-Sources/CrowdStrike/LogScale/dashboards/Activity-Past7Days/AuditActivity-Past7Days.yml,f
+Log-Sources/CrowdStrike/LogScale/dashboards/Activity-Past7Days/README.md,f
+Log-Sources/CrowdStrike/Logging Posture,d
+Log-Sources/CrowdStrike/Logging Posture/Next-GenSIEM-LoggingPosture-1.0.2.yaml,f
+Log-Sources/Google,d
+Log-Sources/Google/ChromeEnterpriseSecurity,d
+Log-Sources/Google/ChromeEnterpriseSecurity/LICENSE.txt,f
+Log-Sources/Google/ChromeEnterpriseSecurity/build.sh,f
+Log-Sources/Google/ChromeEnterpriseSecurity/google--chrome-enterprise-security--0.2.0.zip,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src,d
+Log-Sources/Google/ChromeEnterpriseSecurity/src/README.md,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src/dashboards,d
+Log-Sources/Google/ChromeEnterpriseSecurity/src/dashboards/ChromeOSDataControls.yaml,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src/dashboards/ChromeOSOverview.yaml,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src/dashboards/EventInformation.yaml,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src/dashboards/ExtensionMonitoring.yaml,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src/dashboards/SecurityOverview.yaml,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src/manifest.yaml,f
+Log-Sources/Google/ChromeEnterpriseSecurity/src/parsers,d
+Log-Sources/Google/ChromeEnterpriseSecurity/src/parsers/Google_Chrome_Enterprise.yaml,f
+Log-Sources/Imperva,d
+Log-Sources/Imperva/CloudWAF,d
+Log-Sources/Imperva/CloudWAF/build.sh,f
+Log-Sources/Imperva/CloudWAF/falcon-logscale-community-content--imperva-application-security-cloud-waf--0.2.0.zip,f
+Log-Sources/Imperva/CloudWAF/src,d
+Log-Sources/Imperva/CloudWAF/src/LICENSE,f
+Log-Sources/Imperva/CloudWAF/src/README.md,f
+Log-Sources/Imperva/CloudWAF/src/dashboards,d
+Log-Sources/Imperva/CloudWAF/src/dashboards/.gitignore,f
+Log-Sources/Imperva/CloudWAF/src/dashboards/AccountOverview.yaml,f
+Log-Sources/Imperva/CloudWAF/src/dashboards/Search.yaml,f
+Log-Sources/Imperva/CloudWAF/src/dashboards/WAFOverview.yaml,f
+Log-Sources/Imperva/CloudWAF/src/data,d
+Log-Sources/Imperva/CloudWAF/src/data/.gitignore,f
+Log-Sources/Imperva/CloudWAF/src/data/country_code.csv,f
+Log-Sources/Imperva/CloudWAF/src/data/imperva_severity.csv,f
+Log-Sources/Imperva/CloudWAF/src/manifest.yaml,f
+Log-Sources/Imperva/CloudWAF/src/parsers,d
+Log-Sources/Imperva/CloudWAF/src/parsers/.gitignore,f
+Log-Sources/Imperva/CloudWAF/src/parsers/Imperva_ApplicationSecurity_CloudWebApplicationFirewall_cef.yaml,f
+Log-Sources/Imperva/CloudWAF/src/sample_logs,d
+Log-Sources/Imperva/CloudWAF/src/sample_logs/sample_imperva.log,f
+Log-Sources/Kubernetes,d
+Log-Sources/Kubernetes/Fluent-Bit-Logging,d
+Log-Sources/Kubernetes/Fluent-Bit-Logging/build.sh,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/kubernetes--fluent-bit-logging--0.1.0.zip,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src,d
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/README.md,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/actions,d
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/actions/KubernetesClusterHostnamesLookup.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/actions/KubernetesContainerActionsLookup.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/actions/KubernetesNetworkInterfacesLookup.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards,d
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/AuditEvents.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/CPUMetrics.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/DiskMetrics.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/DockerEvents.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/KubernetesContainerSearch.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/KubernetesControl-PlaneSummary.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/KubernetesDaemons.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/KubernetesEvents.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/MemoryMetrics.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/dashboards/NetworkMetrics.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/manifest.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/parsers,d
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/parsers/fluentbit.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/scheduled-searches,d
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/scheduled-searches/KubernetesClusterHostnames.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/scheduled-searches/KubernetesContainerActions.yaml,f
+Log-Sources/Kubernetes/Fluent-Bit-Logging/src/scheduled-searches/KubernetesNetworkInterfaces.yaml,f
+Log-Sources/LogScale-Internal,d
+Log-Sources/LogScale-Internal/README.md,f
+Log-Sources/LogScale-Internal/build.sh,f
+Log-Sources/LogScale-Internal/crowdstrike--logscale-monitoring--0.1.2.zip,f
+Log-Sources/LogScale-Internal/src,d
+Log-Sources/LogScale-Internal/src/README.md,f
+Log-Sources/LogScale-Internal/src/actions,d
+Log-Sources/LogScale-Internal/src/actions/UploadCollectorIDHostnameCSV.yaml,f
+Log-Sources/LogScale-Internal/src/alerts,d
+Log-Sources/LogScale-Internal/src/alerts/LogCollectorIngestion-NoIngestionin24HWindowbutIngestionover3D.yaml,f
+Log-Sources/LogScale-Internal/src/alerts/LogScaleLogCollectorErrorsGreaterThan5in30minutewindow.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards,d
+Log-Sources/LogScale-Internal/src/dashboards/CollectorOverview.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/CollectorPerformanceMetrics.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/FDRIngestStatus.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/FilterAlertDetails.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/FilterAlertsOverview.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/FleetErrors&LogSourceIngestion.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/Metrics.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/Requests.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/ScheduledSearchDetails.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/ScheduledSearchesOverview.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/StandardAlertDetails.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/StandardAlertsOverview.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/Usage.yaml,f
+Log-Sources/LogScale-Internal/src/dashboards/UserActivity.yaml,f
+Log-Sources/LogScale-Internal/src/manifest.yaml,f
+Log-Sources/LogScale-Internal/src/parsers,d
+Log-Sources/LogScale-Internal/src/parsers/collector-debug.yaml,f
+Log-Sources/LogScale-Internal/src/queries,d
+Log-Sources/LogScale-Internal/src/queries/LogScaleCollectorRequestsAll.yaml,f
+Log-Sources/LogScale-Internal/src/scheduled-searches,d
+Log-Sources/LogScale-Internal/src/scheduled-searches/UploadCollectorHostnameandID.yaml,f
+Log-Sources/LogScale-Internal/src/view-interactions,d
+Log-Sources/LogScale-Internal/src/view-interactions/EditFilterAlert.yaml,f
+Log-Sources/LogScale-Internal/src/view-interactions/EditScheduledSearch.yaml,f
+Log-Sources/LogScale-Internal/src/view-interactions/EditStandardAlert.yaml,f
+Log-Sources/LogScale-Internal/src/view-interactions/ShowFilterAlertDetails.yaml,f
+Log-Sources/LogScale-Internal/src/view-interactions/ShowScheduledSearchDetails.yaml,f
+Log-Sources/LogScale-Internal/src/view-interactions/ShowStandardAlertDetails.yaml,f
+Log-Sources/Microsoft,d
+Log-Sources/Microsoft/AzureAD-EntraID,d
+Log-Sources/Microsoft/AzureAD-EntraID/build.sh,f
+Log-Sources/Microsoft/AzureAD-EntraID/microsoft--azuread--0.1.0.zip,f
+Log-Sources/Microsoft/AzureAD-EntraID/src,d
+Log-Sources/Microsoft/AzureAD-EntraID/src/README.md,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards,d
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/ApplicationManagement.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/DirectoryManagement.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/FailedSignIns.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/GroupManagement.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/Overview.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/SuccessfulSignIns.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/UserManagement.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/dashboards/UserSearch.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/manifest.yaml,f
+Log-Sources/Microsoft/AzureAD-EntraID/src/queries,d
+Log-Sources/Microsoft/AzureAD-EntraID/src/queries/ParseTargetResourceAzureAD.yaml,f
+Log-Sources/Microsoft/Defender-M365,d
+Log-Sources/Microsoft/Defender-M365/build.sh,f
+Log-Sources/Microsoft/Defender-M365/microsoft--defender--0.1.2.zip,f
+Log-Sources/Microsoft/Defender-M365/src,d
+Log-Sources/Microsoft/Defender-M365/src/README.md,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards,d
+Log-Sources/Microsoft/Defender-M365/src/dashboards/AlertInvestigation.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/AlertSummary.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/CloudApps.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Defender-AccountLogonActivity.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Defender-SearchByDNS.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Defender-SearchByDeviceId.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Defender-SearchByIPAddress.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Defender-SearchByProcessContext.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Defender-SearchByUserName.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Defender-SearchbyFileHash.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/dashboards/Identity.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/manifest.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/parsers,d
+Log-Sources/Microsoft/Defender-M365/src/parsers/windows-defender-365.yaml,f
+Log-Sources/Microsoft/Defender-M365/src/queries,d
+Log-Sources/Microsoft/Defender-M365/src/queries/SanitiseURL.yaml,f
+Log-Sources/Microsoft/Intune,d
+Log-Sources/Microsoft/Intune/build.sh,f
+Log-Sources/Microsoft/Intune/microsoft--intune--0.1.0.zip,f
+Log-Sources/Microsoft/Intune/src,d
+Log-Sources/Microsoft/Intune/src/README.md,f
+Log-Sources/Microsoft/Intune/src/dashboards,d
+Log-Sources/Microsoft/Intune/src/dashboards/AuditOverview.yaml,f
+Log-Sources/Microsoft/Intune/src/dashboards/DeviceEnrollment.yaml,f
+Log-Sources/Microsoft/Intune/src/dashboards/DeviceSearch.yaml,f
+Log-Sources/Microsoft/Intune/src/dashboards/DevicesOverview.yaml,f
+Log-Sources/Microsoft/Intune/src/dashboards/Overview.yaml,f
+Log-Sources/Microsoft/Intune/src/manifest.yaml,f
+Log-Sources/Microsoft/Security-Overview,d
+Log-Sources/Microsoft/Security-Overview/build.sh,f
+Log-Sources/Microsoft/Security-Overview/crowdstrike-lcc--microsoft-windows--0.2.0.zip,f
+Log-Sources/Microsoft/Security-Overview/src,d
+Log-Sources/Microsoft/Security-Overview/src/LICENSE,f
+Log-Sources/Microsoft/Security-Overview/src/README.md,f
+Log-Sources/Microsoft/Security-Overview/src/dashboards,d
+Log-Sources/Microsoft/Security-Overview/src/dashboards/WindowsAuthenticationFailureActivity.yaml,f
+Log-Sources/Microsoft/Security-Overview/src/dashboards/WindowsGroupManagement.yaml,f
+Log-Sources/Microsoft/Security-Overview/src/dashboards/WindowsOverview.yaml,f
+Log-Sources/Microsoft/Security-Overview/src/dashboards/WindowsProcessInvestigation.yaml,f
+Log-Sources/Microsoft/Security-Overview/src/dashboards/WindowsUserActivity.yaml,f
+Log-Sources/Microsoft/Security-Overview/src/data,d
+Log-Sources/Microsoft/Security-Overview/src/data/kerberoscodes.csv,f
+Log-Sources/Microsoft/Security-Overview/src/data/ntlmcodes.csv,f
+Log-Sources/Microsoft/Security-Overview/src/data/win_event_codes.ascii.csv,f
+Log-Sources/Microsoft/Security-Overview/src/manifest.yaml,f
+Log-Sources/Microsoft/Security-Overview/src/parsers,d
+Log-Sources/Microsoft/Security-Overview/src/parsers/windows.yaml,f
+Log-Sources/Microsoft/Windows-Logs,d
+Log-Sources/Microsoft/Windows-Logs/build.sh,f
+Log-Sources/Microsoft/Windows-Logs/microsoft-windows--windows-logs--0.1.3.zip,f
+Log-Sources/Microsoft/Windows-Logs/src,d
+Log-Sources/Microsoft/Windows-Logs/src/dashboards,d
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/AccountActivityOverview.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/ActiveDirectoryDomainServicesAudit-Details.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/ActiveDirectoryDomainServicesAudit.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/FailedAuthenticationActivityOverview.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/RemoteDesktopLoginActivity.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/WindowsEventOverview.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/WindowsGroupManagementDashboard.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/dashboards/WindowsProcessAnalysisDashboard.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/data,d
+Log-Sources/Microsoft/Windows-Logs/src/data/kerberoscodes.csv,f
+Log-Sources/Microsoft/Windows-Logs/src/data/ntlmcodes.csv,f
+Log-Sources/Microsoft/Windows-Logs/src/data/win_event_codes.ascii.csv,f
+Log-Sources/Microsoft/Windows-Logs/src/manifest.yaml,f
+Log-Sources/Microsoft/Windows-Logs/src/parsers,d
+Log-Sources/Microsoft/Windows-Logs/src/parsers/flc-microsoft-windows.yaml,f
+Log-Sources/Palo-Alto,d
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only,d
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/build.sh,f
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/pan--firewall-parser-only--1.0.1.zip,f
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/src,d
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/src/LICENSE,f
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/src/README.md,f
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/src/manifest.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/src/parsers,d
+Log-Sources/Palo-Alto/PAN-Firewall-Parser-Only/src/parsers/PaloAltoFirewall.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall,d
+Log-Sources/Palo-Alto/PAN-Firewall/build.sh,f
+Log-Sources/Palo-Alto/PAN-Firewall/pan--firewall--1.0.1.zip,f
+Log-Sources/Palo-Alto/PAN-Firewall/src,d
+Log-Sources/Palo-Alto/PAN-Firewall/src/README.md,f
+Log-Sources/Palo-Alto/PAN-Firewall/src/dashboards,d
+Log-Sources/Palo-Alto/PAN-Firewall/src/dashboards/DataTransmissionRatio.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall/src/dashboards/ExternalTrafficbyAction&GEO.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall/src/dashboards/MetricsDashboard.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall/src/dashboards/SummaryDashboard.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall/src/manifest.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall/src/parsers,d
+Log-Sources/Palo-Alto/PAN-Firewall/src/parsers/PaloAltoFirewall.yaml,f
+Log-Sources/Palo-Alto/PAN-Firewall/src/queries,d
+Log-Sources/Palo-Alto/PAN-Firewall/src/queries/DefaultTrafficView.yaml,f
+Log-Sources/RedHat,d
+Log-Sources/RedHat/Ansible,d
+Log-Sources/RedHat/Ansible/build.sh,f
+Log-Sources/RedHat/Ansible/redhat--ansible--0.1.0.zip,f
+Log-Sources/RedHat/Ansible/src,d
+Log-Sources/RedHat/Ansible/src/README.md,f
+Log-Sources/RedHat/Ansible/src/dashboards,d
+Log-Sources/RedHat/Ansible/src/dashboards/deployment-status.yaml,f
+Log-Sources/RedHat/Ansible/src/dashboards/task-dashboard.yaml,f
+Log-Sources/RedHat/Ansible/src/manifest.yaml,f
+Log-Sources/RedHat/Ansible/src/parsers,d
+Log-Sources/RedHat/Ansible/src/parsers/ansible-logs.yaml,f
+Log-Sources/Robust-Intelligence,d
+Log-Sources/Robust-Intelligence/build.sh,f
+Log-Sources/Robust-Intelligence/robust_intelligence--ai_firewall--0.1.0.zip,f
+Log-Sources/Robust-Intelligence/src,d
+Log-Sources/Robust-Intelligence/src/README.md,f
+Log-Sources/Robust-Intelligence/src/dashboards,d
+Log-Sources/Robust-Intelligence/src/dashboards/RobustIntelligenceAIFirewallResults.yaml,f
+Log-Sources/Robust-Intelligence/src/filter-alerts,d
+Log-Sources/Robust-Intelligence/src/filter-alerts/[Alert]RobustIntelligenceAIFirewallflaggedinputstring.yaml,f
+Log-Sources/Robust-Intelligence/src/filter-alerts/[Alert]RobustIntelligenceAIFirewallflaggedoutputstring.yaml,f
+Log-Sources/Robust-Intelligence/src/manifest.yaml,f
+Log-Sources/Robust-Intelligence/src/parsers,d
+Log-Sources/Robust-Intelligence/src/parsers/Robust_Intelligence_AI_Firewall.yaml,f
+Log-Sources/Sonicwall,d
+Log-Sources/Sonicwall/build.sh,f
+Log-Sources/Sonicwall/sonicwall--firewall--0.1.0.zip,f
+Log-Sources/Sonicwall/src,d
+Log-Sources/Sonicwall/src/README.md,f
+Log-Sources/Sonicwall/src/dashboards,d
+Log-Sources/Sonicwall/src/dashboards/AuthenticationEvents.yaml,f
+Log-Sources/Sonicwall/src/dashboards/ConfigurationChangesEvents.yaml,f
+Log-Sources/Sonicwall/src/dashboards/EventsOverview.yaml,f
+Log-Sources/Sonicwall/src/dashboards/IOC-ThreatActors.yaml,f
+Log-Sources/Sonicwall/src/dashboards/IOCEvents.yaml,f
+Log-Sources/Sonicwall/src/dashboards/IntrusionEvents.yaml,f
+Log-Sources/Sonicwall/src/dashboards/NetworkEvents.yaml,f
+Log-Sources/Sonicwall/src/data,d
+Log-Sources/Sonicwall/src/data/crowdstrike_fltr-firewall-adversaries_geo_mapping.csv,f
+Log-Sources/Sonicwall/src/manifest.yaml,f
+Log-Sources/Sonicwall/src/parsers,d
+Log-Sources/Sonicwall/src/parsers/sonicwall.yaml,f
+Log-Sources/Tausight,d
+Log-Sources/Tausight/build.sh,f
+Log-Sources/Tausight/src,d
+Log-Sources/Tausight/src/README.md,f
+Log-Sources/Tausight/src/actions,d
+Log-Sources/Tausight/src/actions/Endpointdetails-master.yaml,f
+Log-Sources/Tausight/src/actions/Endpointdetailswithencryptionstatus.yaml,f
+Log-Sources/Tausight/src/actions/FileDeletedlist.yaml,f
+Log-Sources/Tausight/src/alerts,d
+Log-Sources/Tausight/src/alerts/Complianceviolations-UnencryptedlaptopdevicewithePHI.yaml,f
+Log-Sources/Tausight/src/alerts/Complianceviolations-ePHImovedtounauthorizedremovablemedia.yaml,f
+Log-Sources/Tausight/src/alerts/Suspiciousactivity-ePHImoved-copiedtounencryptedremovablemedia.yaml,f
+Log-Sources/Tausight/src/alerts/Vulnerabilities-Unencryptedlaptopdetected.yaml,f
+Log-Sources/Tausight/src/alerts/Vulnerabilities-creator-ownerwithexcessivenumberofePHIfiles.yaml,f
+Log-Sources/Tausight/src/alerts/Vulnerabilities-creator-ownerwithexcessivenumberofstale-unusedePHIfiles.yaml,f
+Log-Sources/Tausight/src/dashboards,d
+Log-Sources/Tausight/src/dashboards/Tausight-Alerts.yaml,f
+Log-Sources/Tausight/src/dashboards/Tausight-eMailActivity.yaml,f
+Log-Sources/Tausight/src/dashboards/Tausight-ePHIActivity.yaml,f
+Log-Sources/Tausight/src/dashboards/Tausight-ePHIActivityDetails.yaml,f
+Log-Sources/Tausight/src/dashboards/Tausight-ePHIDetails.yaml,f
+Log-Sources/Tausight/src/dashboards/Tausight-ePHIInventory.yaml,f
+Log-Sources/Tausight/src/dashboards/Tausight-ePHIOwnership.yaml,f
+Log-Sources/Tausight/src/manifest.yaml,f
+Log-Sources/Tausight/src/parsers,d
+Log-Sources/Tausight/src/parsers/tausight-json.yaml,f
+Log-Sources/Tausight/src/queries,d
+Log-Sources/Tausight/src/queries/Tausight_AttachmentHasEphi.yaml,f
+Log-Sources/Tausight/src/queries/Tausight_EmailHasEphi.yaml,f
+Log-Sources/Tausight/src/queries/Tausight_FileDeletedMatch.yaml,f
+Log-Sources/Tausight/src/queries/Tausight_ePHIMovement.yaml,f
+Log-Sources/Tausight/src/queries/Tausight_ePHIMovementWithJoins.yaml,f
+Log-Sources/Tausight/src/queries/Tausight_ePHIStored.yaml,f
+Log-Sources/Tausight/src/queries/Tausight_ePHIStoredWithJoins.yaml,f
+Log-Sources/Tausight/src/scheduled-searches,d
+Log-Sources/Tausight/src/scheduled-searches/Endpointdetails--master.yaml,f
+Log-Sources/Tausight/src/scheduled-searches/FileDeletedlist.yaml,f
+Log-Sources/Tausight/src/scheduled-searches/GenerateEndpointinformation.yaml,f
+Log-Sources/Tausight/tausight--ephi-risk-posture--1.1.0.zip,f
+Log-Sources/Zoom,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket/build.sh,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/lookup_files,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket/lookup_files/county_codes__iso_3166.csv,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/README.md,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/actions,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/actions/ConnectionTypes.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/actions/NetworkTypes.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/actions/ZoomDevices.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/actions/ZoomEventTypes.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/actions/ZoomVersion.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/dashboards,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/dashboards/QSSOverview.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/dashboards/ZoomEventMetrics.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/manifest.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/parsers,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/parsers/zoom_qss.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/scheduled-searches,d
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/scheduled-searches/CollectZoomDevices.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/scheduled-searches/GatherConnectionTypes.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/scheduled-searches/GatherNetworkTypes.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/scheduled-searches/GatherZoomVersions.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/src/scheduled-searches/ZoomEventTypes.yaml,f
+Log-Sources/Zoom/Zoom-QSS-WebSocket/zoom--qss--0.1.0.zip,f
+Log-Sources/Zscaler,d
+Log-Sources/Zscaler/build.sh,f
+Log-Sources/Zscaler/src,d
+Log-Sources/Zscaler/src/README.md,f
+Log-Sources/Zscaler/src/dashboards,d
+Log-Sources/Zscaler/src/dashboards/Web-ThreatActivity.yaml,f
+Log-Sources/Zscaler/src/dashboards/Web-UserInvestigation.yaml,f
+Log-Sources/Zscaler/src/dashboards/Web-WebActivity.yaml,f
+Log-Sources/Zscaler/src/manifest.yaml,f
+Log-Sources/Zscaler/src/queries,d
+Log-Sources/Zscaler/src/queries/Web-Actions-ActionsOverTime.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Actions-ActionsOverTimebyVolume.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Application-TopApplicationClasses.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Application-TopApplicationNames.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Protocol-GETTotalTrafficVolumeinGB.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Protocol-POSTTotalTrafficVolumeinGB.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Protocol-RequestMethodsOverTime.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Protocol-TopEventProtocols.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-CrowdStrikeIOCEnrichmentonDestinationDomain.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-CrowdStrikeIOCEnrichmentonServerIP.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-CrowdStrikeIOCHitsbyUsername.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-CrowdStrikeIOCThreatActorstoCountrybyServerIP.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-CrowdStrikeIOCThreatActorstoDomains.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-CrowdStrikeIOCsbyConfidence.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-CrowdStrikeThreatActorsOverTime.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-TopBlockedDLPDictionaries.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-TopBlockedDLPEngines.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-TopCrowdStrikeIOCsbyCountry.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-TopVendorCategorytoThreatName.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-TopVendorThreatNames.yaml,f
+Log-Sources/Zscaler/src/queries/Web-Threat-TopVendorThreatNamesOverTime.yaml,f
+Log-Sources/Zscaler/src/queries/Web-URL-TopAllowedCategories.yaml,f
+Log-Sources/Zscaler/src/queries/Web-URL-TopAllowedCategoriestoDomains.yaml,f
+Log-Sources/Zscaler/src/queries/Web-URL-TopAllowedDomains.yaml,f
+Log-Sources/Zscaler/src/queries/Web-URL-TopBlockedCategories.yaml,f
+Log-Sources/Zscaler/src/queries/Web-URL-TopBlockedCategoriestoDomains.yaml,f
+Log-Sources/Zscaler/src/queries/Web-URL-TopBlockedDomains.yaml,f
+Log-Sources/Zscaler/src/queries/Web-URL-TopBlockedDomainsandCategories.yaml,f
+Log-Sources/Zscaler/src/queries/Web-User-TopAllowedSuperCategoriesOverTime.yaml,f
+Log-Sources/Zscaler/src/queries/Web-User-TopBlockedSuperCategoriesOverTime.yaml,f
+Log-Sources/Zscaler/src/queries/Web-User-TopUserActivityOverTimebyVolume.yaml,f
+Log-Sources/Zscaler/src/queries/Web-User-TopUserAgents.yaml,f
+Log-Sources/Zscaler/src/queries/Web-User-TotalDistinctLocations.yaml,f
+Log-Sources/Zscaler/src/queries/Web-User-TotalDistinctUsers.yaml,f
+Log-Sources/Zscaler/src/view-interactions,d
+Log-Sources/Zscaler/src/view-interactions/Investigate-Username.yaml,f
+Log-Sources/Zscaler/zscaler--nss-web--0.1.9.zip,f
+Misc,d
+Misc/RmmToolsIoaGroup.zip,f
+Misc/crwd_live_rmm,d
+Misc/crwd_live_rmm/Audit_Dashboard_v5.yaml,f
+Misc/crwd_live_rmm/RMMHunting.yaml,f
+Misc/crwd_live_rmm/rmm_domains.csv,f
+Misc/crwd_live_rmm/rmm_list.csv,f
+Misc/crwd_live_rmm/rmm_tools.csv,f
+Misc/cyberhaven_bad_extensionId.csv,f
+Misc/falcon-query-assets-archive.zip,f
+Misc/rmm_executables_list.csv,f
+Misc/rmm_list.csv,f
+Next-Gen-SIEM,d
+Next-Gen-SIEM/Dashboards,d
+Next-Gen-SIEM/Dashboards/Azure-AD,d
+Next-Gen-SIEM/Dashboards/Azure-AD/README.md,f
+Next-Gen-SIEM/Dashboards/Azure-AD/azure-ad-summary.yaml,f
+Next-Gen-SIEM/Dashboards/Azure-AD/screenshots,d
+Next-Gen-SIEM/Dashboards/Azure-AD/screenshots/azure-ad-summary.png,f
+Next-Gen-SIEM/Dashboards/Azure-EntraID,d
+Next-Gen-SIEM/Dashboards/Azure-EntraID/README.md,f
+Next-Gen-SIEM/Dashboards/Azure-EntraID/azure-entraid-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/Azure-EntraID/screenshots,d
+Next-Gen-SIEM/Dashboards/Azure-EntraID/screenshots/azure-entraid-dashboard.jpg,f
+Next-Gen-SIEM/Dashboards/Azure-MSExchange,d
+Next-Gen-SIEM/Dashboards/Azure-MSExchange/README.md,f
+Next-Gen-SIEM/Dashboards/Azure-MSExchange/azure-msexchange-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/Azure-MSExchange/screenshots,d
+Next-Gen-SIEM/Dashboards/Azure-MSExchange/screenshots/azure-msexchange-dashboard.jpg,f
+Next-Gen-SIEM/Dashboards/Azure-MSSharepoint,d
+Next-Gen-SIEM/Dashboards/Azure-MSSharepoint/README.md,f
+Next-Gen-SIEM/Dashboards/Azure-MSSharepoint/azure-mssharepoint-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/Azure-MSSharepoint/screenshots,d
+Next-Gen-SIEM/Dashboards/Azure-MSSharepoint/screenshots/azure-mssharepoint-dashboard.jpg,f
+Next-Gen-SIEM/Dashboards/Cisco-Firepower,d
+Next-Gen-SIEM/Dashboards/Cisco-Firepower/README.md,f
+Next-Gen-SIEM/Dashboards/Cisco-Firepower/cisco-firepower-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/Cisco-Firepower/screenshots,d
+Next-Gen-SIEM/Dashboards/Cisco-Firepower/screenshots/cisco-firepower-dashboard.jpg,f
+Next-Gen-SIEM/Dashboards/Corelight,d
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_intel.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_ip_interrogation.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_log_hunting.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_name_resolution_insights.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_notices.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_rdp_inferences_overview.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_remote_activity_insights.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_secure_channel_insights.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_security_posture.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_sensor_overview.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_ssh_inferences_overview.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_ssl.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_suricata.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_vpn_insights.yaml,f
+Next-Gen-SIEM/Dashboards/Corelight/Corelight_x509.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike,d
+Next-Gen-SIEM/Dashboards/CrowdStrike/CrowdStrikeNext-GenSIEMDiscoveryDashboard.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/CrowdStrikeNext-GenSIEMIntroductoryDashboard.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/README.md,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR,d
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/EU1,d
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/EU1/SaaSRiskReviewAssessment.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/US1,d
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/US1/SaaSRiskReviewAssessment.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/US2,d
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/US2/SaaSRiskReviewAssessment.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/app_to_id.csv,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/SSRR/integrations.csv,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/data-protection-hunt-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/next-gen-siem-reference-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/next-gen-siem-third-party-data-explorer.yaml,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/screenshots,d
+Next-Gen-SIEM/Dashboards/CrowdStrike/screenshots/data-protection-hunt-dashboard.png,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/screenshots/next-gen-siem-reference-dashboard.png,f
+Next-Gen-SIEM/Dashboards/CrowdStrike/screenshots/next-gen-siem-third-party-data-explorer.jpg,f
+Next-Gen-SIEM/Dashboards/Fortinet-FortiGate,d
+Next-Gen-SIEM/Dashboards/Fortinet-FortiGate/README.md,f
+Next-Gen-SIEM/Dashboards/Fortinet-FortiGate/fortinet-fortigate-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/Fortinet-FortiGate/screenshots,d
+Next-Gen-SIEM/Dashboards/Fortinet-FortiGate/screenshots/fortinet-fortigate-dashboard.jpg,f
+Next-Gen-SIEM/Dashboards/Mimecast,d
+Next-Gen-SIEM/Dashboards/Mimecast/README.md,f
+Next-Gen-SIEM/Dashboards/Mimecast/mimecast-overview-dashboard.yaml,f
+Next-Gen-SIEM/Dashboards/Mimecast/screenshots,d
+Next-Gen-SIEM/Dashboards/Mimecast/screenshots/mimecast-overview-dashboard.png,f
+Next-Gen-SIEM/Dashboards/Netskope,d
+Next-Gen-SIEM/Dashboards/Netskope/Netskope_Dashboard_en-us.yaml,f
+Next-Gen-SIEM/Dashboards/Netskope/Netskope_Dashboard_ja-jp.yaml,f
+Next-Gen-SIEM/Dashboards/Netskope/Netskope_Dashboard_screenshot.jpg,f
+Next-Gen-SIEM/Dashboards/Netskope/README.md,f
+Next-Gen-SIEM/Dashboards/Okta,d
+Next-Gen-SIEM/Dashboards/Okta/README.md,f
+Next-Gen-SIEM/Dashboards/Okta/okta-event-tracking.yaml,f
+Next-Gen-SIEM/Dashboards/Okta/screenshots,d
+Next-Gen-SIEM/Dashboards/Okta/screenshots/okta-event-tracking.png,f
+Next-Gen-SIEM/Dashboards/PaloAlto-Prisma,d
+Next-Gen-SIEM/Dashboards/PaloAlto-Prisma/Prisma_Access_Dashboard_en.yaml,f
+Next-Gen-SIEM/Dashboards/PaloAlto-Prisma/Prisma_Access_Dashboard_v1.0.0_ja_jp.yaml,f
+Next-Gen-SIEM/Dashboards/PaloAlto-Prisma/README.md,f
+Next-Gen-SIEM/Parsers,d
+Next-Gen-SIEM/Parsers/Corelight,d
+Next-Gen-SIEM/Parsers/Corelight/corelight-investigator.yaml,f
+Next-Gen-SIEM/Parsers/Corelight/corelight-sensor.yaml,f
+Parsers-Only,d
+Parsers-Only/Barracuda.yaml,f
+Parsers-Only/Pihole.yaml,f
+Parsers-Only/Squid-proxy.yaml,f
+Parsers-Only/VEEAM.yaml,f
+Parsers-Only/airlock-digital.logscale,f
+Parsers-Only/cisco-asa.logscale,f
+Parsers-Only/cisco-nexus.logscale,f
+Parsers-Only/deciso-opnsense.logscale,f
+Parsers-Only/fortinet-fortigate.yaml,f
+Parsers-Only/imperva-applicationfirewall.logscale,f
+Parsers-Only/microsoft-dhcp-logs.yaml,f
+Parsers-Only/microsoft-dns-logs.yaml,f
+Parsers-Only/qumulo.yaml,f
+Parsers-Only/rsyslog-forwardformat.logscale,f
+Queries-Only,d
+Queries-Only/Cool-Query-Friday,d
+"Queries-Only/Cool-Query-Friday/2021-10-29 - Cool Query Friday - CPU, RAM, Disk, Firmware, TPM 2.0, and Windows 11.md",f
+Queries-Only/Cool-Query-Friday/2023-06-14 - Cool Query Friday - Watching the Watchers - Profiling Falcon Console Logins via Geohashing.md,f
+Queries-Only/Cool-Query-Friday/2023-09-08 - Cool Query Friday - Reflective .Net Module Loads and Program Database (PDB) File Paths.md,f
+Queries-Only/Cool-Query-Friday/2023-09-20 - Cool Query Friday - Up-leveling Teams With Text-box Driven Queries.md,f
+Queries-Only/Cool-Query-Friday/2024-03-01 CQF Live Supporting Queries.md,f
+Queries-Only/Cool-Query-Friday/mappings.csv,f
+Queries-Only/Cool-Query-Friday/win_lolbins.csv,f
+Queries-Only/Helpful-CQL-Queries,d
+Queries-Only/Helpful-CQL-Queries/Aggregate Detection Data by Host.md,f
+Queries-Only/Helpful-CQL-Queries/AssociateTreeIdWithRoot to Pattern Details.md,f
+Queries-Only/Helpful-CQL-Queries/Bottom 10% of NetworkConnct Port Values.md,f
+Queries-Only/Helpful-CQL-Queries/CVE-2025-1146 System Scoping (OsVersionInfo with Logon Data).md,f
+Queries-Only/Helpful-CQL-Queries/CVE-2025-1146 System Scoping (OsVersionInfo).md,f
+Queries-Only/Helpful-CQL-Queries/CVE-2025-1146 System Scoping (aid_master).md,f
+Queries-Only/Helpful-CQL-Queries/CVE-2025-42701 and CVE-2025-42706 Falcon Version Scoping (OsVersionInfo).md,f
+Queries-Only/Helpful-CQL-Queries/CVE-2025-42701 and CVE-2025-42706 Falcon Version Scoping (aid_master_main).md,f
+Queries-Only/Helpful-CQL-Queries/CVE-2025-53770 - SharePoint ToolShell.md,f
+Queries-Only/Helpful-CQL-Queries/Calculate Last Windows Boot Time.md,f
+Queries-Only/Helpful-CQL-Queries/Calculate Process Run Time.md,f
+Queries-Only/Helpful-CQL-Queries/Case to convert Size to appropriate unit of measure.md,f
+Queries-Only/Helpful-CQL-Queries/Cheat bucket Using groupBy.md,f
+Queries-Only/Helpful-CQL-Queries/Check for Falcon AcUninstallConfirmation Event Followed by no Heartbeat Events.md,f
+Queries-Only/Helpful-CQL-Queries/Check for Falcon Analysts Running get Command.md,f
+Queries-Only/Helpful-CQL-Queries/Check for RTR Being Disabled.md,f
+Queries-Only/Helpful-CQL-Queries/Check for Sensors in RFM.md,f
+Queries-Only/Helpful-CQL-Queries/Check for Unsupported Sensors.md,f
+Queries-Only/Helpful-CQL-Queries/Chrome Version Number Evaluation.md,f
+Queries-Only/Helpful-CQL-Queries/ClickFixHunting.md,f
+Queries-Only/Helpful-CQL-Queries/Combine ProcessRollup2 and DnsRequest Events.md,f
+Queries-Only/Helpful-CQL-Queries/Combine ProcessRollup2 and FileWritten Events.md,f
+Queries-Only/Helpful-CQL-Queries/Combine ProcessRollup2 and NetworkConnectIP4 Events.md,f
+Queries-Only/Helpful-CQL-Queries/Count Key-Pairs Beyond GroupBy Max Limit.md,f
+Queries-Only/Helpful-CQL-Queries/Count Windows Discovery Commands Per User.md,f
+Queries-Only/Helpful-CQL-Queries/Create Heatmap of Login Activity.md,f
+Queries-Only/Helpful-CQL-Queries/Critical Environment Variable Changed SSH.md,f
+Queries-Only/Helpful-CQL-Queries/Custom Weighting Command Line and File Name.md,f
+Queries-Only/Helpful-CQL-Queries/Decode Base64.md,f
+Queries-Only/Helpful-CQL-Queries/Decode SignInfoFlags.md,f
+Queries-Only/Helpful-CQL-Queries/Decode VolumeDeviceCharacteristics Bitmask.md,f
+Queries-Only/Helpful-CQL-Queries/Decoding WindowFlags Bitmask.md,f
+Queries-Only/Helpful-CQL-Queries/Domain Controller Resource Utilization,f
+Queries-Only/Helpful-CQL-Queries/Enumerate Browser Extensions.md,f
+Queries-Only/Helpful-CQL-Queries/Enumerate Windows Driver Loads.md,f
+Queries-Only/Helpful-CQL-Queries/Evaluate Falcon Agent Version.md,f
+Queries-Only/Helpful-CQL-Queries/Evaluate Operating System Prevalence.md,f
+Queries-Only/Helpful-CQL-Queries/Failed User Logon Thresholding.md,f
+Queries-Only/Helpful-CQL-Queries/Failed and Successful User Logon Events.md,f
+Queries-Only/Helpful-CQL-Queries/Falcon Authentication from Unexpected GeoHash.md,f
+Queries-Only/Helpful-CQL-Queries/Files Written to Removable Media.md,f
+Queries-Only/Helpful-CQL-Queries/Firewall Rule Additions.md,f
+Queries-Only/Helpful-CQL-Queries/Frequency Analysis via Program Clustering.md,f
+Queries-Only/Helpful-CQL-Queries/Get DNS Resolutions from Browser Processes.md,f
+Queries-Only/Helpful-CQL-Queries/Get Repository Ingestion Data for LogScale SaaS.md,f
+Queries-Only/Helpful-CQL-Queries/Get Repository Ingestion in Raptor.md,f
+Queries-Only/Helpful-CQL-Queries/Get Windows OS Boot Time.md,f
+Queries-Only/Helpful-CQL-Queries/HttpRequestDetect.md,f
+Queries-Only/Helpful-CQL-Queries/Hunt PBD File Paths in Reflective .net Module Loads.md,f
+Queries-Only/Helpful-CQL-Queries/Hunting EDR Freeze.md,f
+Queries-Only/Helpful-CQL-Queries/Hunting bcdedit.exe usage.md,f
+Queries-Only/Helpful-CQL-Queries/ISO_IMG Written to Disk w_ Responsible Process.md,f
+Queries-Only/Helpful-CQL-Queries/Impossible Time To Travel (UserLogon).md,f
+Queries-Only/Helpful-CQL-Queries/Installed Browser Extensions.md,f
+Queries-Only/Helpful-CQL-Queries/Leveraging the aidmaster repo.md,f
+Queries-Only/Helpful-CQL-Queries/Linux Kernel Version.md,f
+"Queries-Only/Helpful-CQL-Queries/Linux Sensors in Kernel Mode, User Mode, and RFM.md",f
+Queries-Only/Helpful-CQL-Queries/List All ITP Detections.md,f
+Queries-Only/Helpful-CQL-Queries/Listening Programs with low port numbers.md,f
+Queries-Only/Helpful-CQL-Queries/Look for files running outside Windows systems folders with name masquerading.md,f
+Queries-Only/Helpful-CQL-Queries/Map Agent ID values to Host Group Names.md,f
+"Queries-Only/Helpful-CQL-Queries/Mean Time to React, Respond, and Resolve.md",f
+Queries-Only/Helpful-CQL-Queries/Merge Legacy AID Master Info.md,f
+Queries-Only/Helpful-CQL-Queries/Merge Parent_Child PR2 with Join.md,f
+Queries-Only/Helpful-CQL-Queries/Omit RFC1819 CIDR Ranges from Search.md,f
+Queries-Only/Helpful-CQL-Queries/OsVersionInfo OsVersionFileData Decode.md,f
+Queries-Only/Helpful-CQL-Queries/PR2 + DNS Cheat Join.md,f
+Queries-Only/Helpful-CQL-Queries/Parse Windows Call Stack.md,f
+Queries-Only/Helpful-CQL-Queries/Percentage of Sensors in RFM.md,f
+Queries-Only/Helpful-CQL-Queries/Percentage of Windows_Mac_Linux Endpoints.md,f
+Queries-Only/Helpful-CQL-Queries/Process ProcessCreateFlags.md,f
+Queries-Only/Helpful-CQL-Queries/ProcessRollup2 Curation.md,f
+Queries-Only/Helpful-CQL-Queries/ProcessRollup2 Files With Mark of the Web.md,f
+Queries-Only/Helpful-CQL-Queries/Profiling IOC and IOA Exclusions in Falcon.md,f
+Queries-Only/Helpful-CQL-Queries/RDP Login World Map.md,f
+Queries-Only/Helpful-CQL-Queries/RFM State by Day.md,f
+Queries-Only/Helpful-CQL-Queries/RMM Tool Hunting.md,f
+Queries-Only/Helpful-CQL-Queries/Rare and Common Encrypted Command Lines.md,f
+Queries-Only/Helpful-CQL-Queries/Resource Utilization.md,f
+Queries-Only/Helpful-CQL-Queries/Scope Network Accept Events.md,f
+Queries-Only/Helpful-CQL-Queries/Script Content Entropy.md,f
+Queries-Only/Helpful-CQL-Queries/Searching Comma Delineated List With User Input.md,f
+Queries-Only/Helpful-CQL-Queries/Sensors without Heartbeat Event in 20 Minutes.md,f
+Queries-Only/Helpful-CQL-Queries/Show Sensor Update Policies.md,f
+Queries-Only/Helpful-CQL-Queries/Support Ends.md,f
+Queries-Only/Helpful-CQL-Queries/Survival of the Fastest.md,f
+Queries-Only/Helpful-CQL-Queries/SystemCapacity & ResourceUtilization.md,f
+Queries-Only/Helpful-CQL-Queries/Systems Initiating Connections to a High Number of Ports.md,f
+Queries-Only/Helpful-CQL-Queries/Two whoami Commands Run.md,f
+Queries-Only/Helpful-CQL-Queries/Use Join on Two Scoped Events.md,f
+Queries-Only/Helpful-CQL-Queries/Use Transpose to Convert Field Names to Upper Case.md,f
+Queries-Only/Helpful-CQL-Queries/User Added to Group.md,f
+Queries-Only/Helpful-CQL-Queries/UserLogon Query.md,f
+Queries-Only/Helpful-CQL-Queries/UserLogon.md,f
+Queries-Only/Helpful-CQL-Queries/Using Editable Threshold Values.md,f
+Queries-Only/Helpful-CQL-Queries/Using correlate() to hunt process lineage.md,f
+Queries-Only/Helpful-CQL-Queries/View Recent RTR Sessions.md,f
+Queries-Only/Helpful-CQL-Queries/Zero Trust Host Assessment Scores.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise,d
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery,d
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1010) Application Window Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1012) Query Registry.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1016) System Network Configuration Discovery,d
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1016) System Network Configuration Discovery/(T1016.001) System Network Configuration Discovery - Internet Connection Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1018) Remote System Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1033) System Owner_User Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1057) Process Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1069) Permission Groups Discovery,d
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1069) Permission Groups Discovery/(T1069.001) Permission Groups Discovery - Local Groups.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1069) Permission Groups Discovery/(T1069.002) Permission Groups Discovery - Domain Groups.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1069) Permission Groups Discovery/(T1069.003) Permission Groups Discovery - Cloud Groups.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1082) System Information Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1083) File and Directory Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1087) Account Discovery,d
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1087) Account Discovery/(T1087.001) Account Discovery - Local Account.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1087) Account Discovery/(T1087.002) Account Discovery - Domain Account.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1087) Account Discovery/(T1087.003) Account Discovery - Email Account.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1087) Account Discovery/(T1087.004) Account Discovery - Cloud Account.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1120) Peripheral Device Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1135) Network Share Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1201) Password Policy Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1217) Browser Information Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1482) Domain Trust Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1518) Software Discovery,d
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1518) Software Discovery/(T1518.001) Software Discovery - Security Software Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1580) Cloud Infrastructure Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1614) System Location Discovery,d
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1614) System Location Discovery/(T1614.001) System Location Discovery - System Language Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1615) Group Policy Discovery.md,f
+Queries-Only/MITRE-ATT&CK-Enterprise/(TA007) Discovery/(T1652) Device Driver Discovery.md,f
+Queries-Only/Queries,d
+Queries-Only/Queries/[CVE-2022-41082] ProxyNotShell Exchange Vulnerability.logscale,f
+Queries-Only/Queries/[CVE-2023-36884] HTML Remote Code Execution Vulnerability - Win.logscale,f
+Queries-Only/Queries/[T1059.001] NSLookup Remote Payload - Win.logscale,f
+Queries-Only/Queries/[T1087.001] Account Discovery - Local Accounts - Lin.logscale,f
+Queries-Only/Queries/[T1087.001] Account Discovery - Local Accounts - Mac.logscale,f
+Queries-Only/Queries/[T1087.001] Account Discovery - Local Accounts - Win.logscale,f
+Queries-Only/Queries/[T1087.002] Account Discovery - Domain Accounts - Lin.logscale,f
+Queries-Only/Queries/[T1087.002] Account Discovery - Domain Accounts - Mac.logscale,f
+Queries-Only/Queries/[T1087.002] Account Discovery - Domain Accounts - Win.logscale,f
+Queries-Only/Queries/[T1552.001] Microsoft Teams Unsecured Credentials In Files.logscale,f
+README.md,f
+Untitled.md,f

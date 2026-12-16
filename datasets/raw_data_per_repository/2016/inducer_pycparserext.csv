@@ -1,0 +1,14 @@
+.gitignore,f
+.gitlab-ci.yml,f
+MANIFEST.in,f
+README.rst,f
+pycparserext,d
+pycparserext/__init__.py,f
+pycparserext/c_generator.py,f
+pycparserext/ext_c_generator.py,f
+pycparserext/ext_c_lexer.py,f
+pycparserext/ext_c_parser.py,f
+setup.cfg,f
+setup.py,f
+test,d
+test/test_pycparserext.py,f

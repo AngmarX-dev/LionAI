@@ -1,0 +1,274 @@
+README.md,f
+arduino-1.0.5,d
+arduino-1.0.5/hardware,d
+arduino-1.0.5/hardware/arduino,d
+arduino-1.0.5/hardware/arduino/cores,d
+arduino-1.0.5/hardware/arduino/cores/add_to_boards.txt,f
+arduino-1.0.5/hardware/arduino/cores/arduino,d
+arduino-1.0.5/hardware/arduino/cores/arduino/Arduino.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/CDC.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Client.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Config.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/ConfigHID.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HID.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HID.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HardwareSerial.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HardwareSerial.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HardwareSerial0.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HardwareSerial1.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HardwareSerial2.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HardwareSerial3.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/HardwareSerial_private.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/IPAddress.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/IPAddress.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Platform.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/PluggableUSB.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/PluggableUSB.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Print.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Print.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Printable.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/QuadEncoder.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Server.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Stream.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Stream.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Tone.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/USBAPI.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/USBCore.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/USBCore.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/USBDesc.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/Udp.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/WCharacter.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/WInterrupts.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/WMath.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/WString.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/WString.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/abi.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/avr-libc,d
+arduino-1.0.5/hardware/arduino/cores/arduino/avr-libc/malloc.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/avr-libc/realloc.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/avr-libc/sectionname.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/avr-libc/stdlib_private.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/binary.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/debug.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/ffb.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/ffb_pro.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/hooks.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/main.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/new.cpp,f
+arduino-1.0.5/hardware/arduino/cores/arduino/new.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/wiring.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/wiring_analog.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/wiring_digital.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/wiring_private.h,f
+arduino-1.0.5/hardware/arduino/cores/arduino/wiring_pulse.S,f
+arduino-1.0.5/hardware/arduino/cores/arduino/wiring_pulse.c,f
+arduino-1.0.5/hardware/arduino/cores/arduino/wiring_shift.c,f
+arduino-1.0.5/hardware/arduino/cores/boards_1_6_21_org_bckp.txt,f
+arduino-1.0.5/hardware/arduino/cores/boards_my_1_6_21.txt,f
+arduino-1.0.5/hardware/arduino/cores/boards_org_1_6_21.txt,f
+arduino-1.0.5/libraries,d
+arduino-1.0.5/libraries/Adafruit_ADS1X15,d
+arduino-1.0.5/libraries/Adafruit_ADS1X15/Adafruit_ADS1015.cpp,f
+arduino-1.0.5/libraries/Adafruit_ADS1X15/Adafruit_ADS1015.h,f
+arduino-1.0.5/libraries/Adafruit_ADS1X15/README.md,f
+arduino-1.0.5/libraries/Adafruit_ADS1X15/examples,d
+arduino-1.0.5/libraries/Adafruit_ADS1X15/examples/comparator,d
+arduino-1.0.5/libraries/Adafruit_ADS1X15/examples/comparator/comparator.pde,f
+arduino-1.0.5/libraries/Adafruit_ADS1X15/examples/differential,d
+arduino-1.0.5/libraries/Adafruit_ADS1X15/examples/differential/differential.pde,f
+arduino-1.0.5/libraries/Adafruit_ADS1X15/examples/singleended,d
+arduino-1.0.5/libraries/Adafruit_ADS1X15/examples/singleended/singleended.pde,f
+arduino-1.0.5/libraries/Adafruit_ADS1X15/library.properties,f
+arduino-1.0.5/libraries/Adafruit_ADS1X15/license.txt,f
+arduino-1.0.5/libraries/Adafruit_MCP4725,d
+arduino-1.0.5/libraries/Adafruit_MCP4725/Adafruit_MCP4725.cpp,f
+arduino-1.0.5/libraries/Adafruit_MCP4725/Adafruit_MCP4725.h,f
+arduino-1.0.5/libraries/Adafruit_MCP4725/README.md,f
+arduino-1.0.5/libraries/Adafruit_MCP4725/examples,d
+arduino-1.0.5/libraries/Adafruit_MCP4725/examples/sinewave,d
+arduino-1.0.5/libraries/Adafruit_MCP4725/examples/sinewave/sinewave.ino,f
+arduino-1.0.5/libraries/Adafruit_MCP4725/examples/trianglewave,d
+arduino-1.0.5/libraries/Adafruit_MCP4725/examples/trianglewave/trianglewave.ino,f
+arduino-1.0.5/libraries/Adafruit_MCP4725/library.properties,f
+arduino-1.0.5/libraries/Adafruit_MCP4725/license.txt,f
+arduino-1.0.5/libraries/Adafruit_MCP4725/trianglewave.png,f
+arduino-1.0.5/libraries/DualVNH5019MotorShield,d
+arduino-1.0.5/libraries/DualVNH5019MotorShield/DualVNH5019MotorShield.cpp,f
+arduino-1.0.5/libraries/DualVNH5019MotorShield/DualVNH5019MotorShield.h,f
+arduino-1.0.5/libraries/DualVNH5019MotorShield/examples,d
+arduino-1.0.5/libraries/DualVNH5019MotorShield/examples/Demo,d
+arduino-1.0.5/libraries/DualVNH5019MotorShield/examples/Demo/Demo.pde,f
+arduino-1.0.5/libraries/DualVNH5019MotorShield/keywords.txt,f
+arduino-1.0.5/libraries/HX711,d
+arduino-1.0.5/libraries/HX711/.gitignore,f
+arduino-1.0.5/libraries/HX711/HX711.cpp,f
+arduino-1.0.5/libraries/HX711/HX711.h,f
+arduino-1.0.5/libraries/HX711/LICENSE,f
+arduino-1.0.5/libraries/HX711/README.md,f
+arduino-1.0.5/libraries/HX711/examples,d
+arduino-1.0.5/libraries/HX711/examples/HX711Serial,d
+arduino-1.0.5/libraries/HX711/examples/HX711Serial/HX711Serial.ino,f
+arduino-1.0.5/libraries/HX711_ADC,d
+arduino-1.0.5/libraries/HX711_ADC/LICENSE,f
+arduino-1.0.5/libraries/HX711_ADC/README.md,f
+arduino-1.0.5/libraries/HX711_ADC/examples,d
+arduino-1.0.5/libraries/HX711_ADC/examples/Calibrate,d
+arduino-1.0.5/libraries/HX711_ADC/examples/Calibrate/Calibrate.ino,f
+arduino-1.0.5/libraries/HX711_ADC/examples/Read_1x_load_cell,d
+arduino-1.0.5/libraries/HX711_ADC/examples/Read_1x_load_cell/Read_1x_load_cell.ino,f
+arduino-1.0.5/libraries/HX711_ADC/examples/Read_2x_load_cell,d
+arduino-1.0.5/libraries/HX711_ADC/examples/Read_2x_load_cell/Read_2x_load_cell.ino,f
+arduino-1.0.5/libraries/HX711_ADC/keywords.txt,f
+arduino-1.0.5/libraries/HX711_ADC/library.properties,f
+arduino-1.0.5/libraries/HX711_ADC/src,d
+arduino-1.0.5/libraries/HX711_ADC/src/HX711_ADC.cpp,f
+arduino-1.0.5/libraries/HX711_ADC/src/HX711_ADC.h,f
+arduino-1.0.5/libraries/SimpleMotion,d
+arduino-1.0.5/libraries/SimpleMotion/busdevice.cpp,f
+arduino-1.0.5/libraries/SimpleMotion/busdevice.h,f
+arduino-1.0.5/libraries/SimpleMotion/examples,d
+arduino-1.0.5/libraries/SimpleMotion/examples/Bugs.txt,f
+arduino-1.0.5/libraries/SimpleMotion/examples/smtest.c,f
+arduino-1.0.5/libraries/SimpleMotion/keywords.txt,f
+arduino-1.0.5/libraries/SimpleMotion/rs232.cpp,f
+arduino-1.0.5/libraries/SimpleMotion/rs232.h,f
+arduino-1.0.5/libraries/SimpleMotion/simplemotion.cpp,f
+arduino-1.0.5/libraries/SimpleMotion/simplemotion.h,f
+arduino-1.0.5/libraries/SimpleMotion/simplemotion_defs.h,f
+arduino-1.0.5/libraries/SimpleMotion/simplemotion_private.h,f
+arduino-1.0.5/libraries/SimpleMotion/sm485.h,f
+arduino-1.0.5/libraries/SimpleMotion/sm_consts.cpp,f
+arduino-1.0.5/libraries/digitalWriteFast,d
+arduino-1.0.5/libraries/digitalWriteFast/Readme.pdf,f
+arduino-1.0.5/libraries/digitalWriteFast/bonus,d
+arduino-1.0.5/libraries/digitalWriteFast/bonus/digitalWrite,d
+arduino-1.0.5/libraries/digitalWriteFast/bonus/digitalWrite/digital_write_macros.h,f
+arduino-1.0.5/libraries/digitalWriteFast/bonus/digitalWrite/keywords.txt,f
+arduino-1.0.5/libraries/digitalWriteFast/bonus/digitalWrite/readMe for digitalWrite.pdf,f
+arduino-1.0.5/libraries/digitalWriteFast/bonus/digitalWrite/wiring.h,f
+arduino-1.0.5/libraries/digitalWriteFast/bonus/digitalWrite/wiring_digital.c,f
+arduino-1.0.5/libraries/digitalWriteFast/digitalWriteFast.h,f
+arduino-1.0.5/libraries/digitalWriteFast/keywords.txt,f
+brWheel_my,d
+brWheel_my/Config.h,f
+brWheel_my/Config.ino,f
+brWheel_my/ConfigHID.h,f
+brWheel_my/ConfigHID.ino,f
+brWheel_my/FEdit1.ffe,f
+brWheel_my/FEdit2.ffe,f
+brWheel_my/Firmware-v141 button box pinout.png,f
+brWheel_my/Firmware-v141 button box pinout.pptx,f
+brWheel_my/Firmware-v15x pinout.png,f
+brWheel_my/Firmware-v15x pinout.pptx,f
+brWheel_my/Firmware-v16x pinout.png,f
+brWheel_my/Firmware-v16x pinout.pptx,f
+brWheel_my/HID.cpp,f
+brWheel_my/HID.h,f
+brWheel_my/Inputs.ino,f
+brWheel_my/QuadEncoder.h,f
+brWheel_my/QuadEncoder.ino,f
+brWheel_my/RS232 commands info.txt,f
+brWheel_my/SerialInterface.ino,f
+brWheel_my/USBAPI.h,f
+brWheel_my/USBCore.cpp,f
+brWheel_my/USBCore.h,f
+brWheel_my/USBDesc.h,f
+brWheel_my/adafruit boards.txt,f
+brWheel_my/brWheel_my.ino,f
+brWheel_my/button box pinout.txt,f
+brWheel_my/debug.h,f
+brWheel_my/debug.ino,f
+brWheel_my/ffb.h,f
+brWheel_my/ffb.ino,f
+brWheel_my/ffb_pro.h,f
+brWheel_my/ffb_pro.ino,f
+brWheel_my/firmware info.txt,f
+brWheel_my/input_report_bytes_ver1.png,f
+brWheel_my/input_report_bytes_ver2.png,f
+brWheel_my/input_report_bytes_ver3.png,f
+brWheel_my/input_report_bytes_ver4.png,f
+brWheel_my/input_report_bytes_ver5.png,f
+brWheel_my/leonardo hex,d
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v11.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v111.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v112.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v12.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v121.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v122.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v13.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v130.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v131.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v133.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v14.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v140.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v141.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v141a.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v141b.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v142.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v150.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v150z.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v151.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v151a.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v152.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v153.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v160.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v160a.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v160z.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v161.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v162.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.leonardo_v163.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v11.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v111.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v112.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v12.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v121.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v122.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v13.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v130.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v131.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v133.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v14.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v140.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v141.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v141a.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v141b.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v142.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v150.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v150z.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v151.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v151a.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v152.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v153.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v160.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v160a.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v160z.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v161.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v162.hex,f
+brWheel_my/leonardo hex/brWheel_my.ino.with_bootloader.leonardo_v163.hex,f
+brWheel_my/leonardo hex/ver_info.txt,f
+brWheel_my/micro hex,d
+brWheel_my/micro hex/brWheel_my.ino.micro_v140.hex,f
+brWheel_my/micro hex/brWheel_my.ino.micro_v141.hex,f
+brWheel_my/micro hex/brWheel_my.ino.micro_v141a.hex,f
+brWheel_my/micro hex/brWheel_my.ino.micro_v141b.hex,f
+brWheel_my/micro hex/brWheel_my.ino.micro_v142.hex,f
+brWheel_my/micro hex/brWheel_my.ino.with_bootloader.micro_v140.hex,f
+brWheel_my/micro hex/brWheel_my.ino.with_bootloader.micro_v141.hex,f
+brWheel_my/micro hex/brWheel_my.ino.with_bootloader.micro_v141a.hex,f
+brWheel_my/micro hex/brWheel_my.ino.with_bootloader.micro_v141b.hex,f
+brWheel_my/micro hex/brWheel_my.ino.with_bootloader.micro_v142.hex,f
+brWheel_my/motor tests,d
+brWheel_my/motor tests/50_pwm.lut,f
+brWheel_my/motor tests/50_pwm_1.lut,f
+brWheel_my/motor tests/60_pwm.lut,f
+brWheel_my/motor tests/log2 2019-01-19 11-40-20.csv,f
+brWheel_my/motor tests/log2 2019-01-19 12-11-56.csv,f
+brWheel_my/motor tests/log2 2019-01-19 12-30-00.csv,f
+brWheel_my/preferences.txt,f
+brWheel_my/pwm.ino,f
+brWheel_my/sine_01.ffe,f
+brWheel_my/sine_square_01.ffe,f
+brWheel_my/wheel control v1_8.png,f
+brWheel_my/wheel control v1_9.png,f
+tx_rw_ferrari_458_wheel_emu_16buttons,d
+tx_rw_ferrari_458_wheel_emu_16buttons/tx_rw_ferrari_458_wheel_emu_16buttons.ino,f

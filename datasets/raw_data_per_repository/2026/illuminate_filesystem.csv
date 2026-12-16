@@ -1,0 +1,16 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/close-pull-request.yml,f
+AwsS3V3Adapter.php,f
+Filesystem.php,f
+FilesystemAdapter.php,f
+FilesystemManager.php,f
+FilesystemServiceProvider.php,f
+LICENSE.md,f
+LocalFilesystemAdapter.php,f
+LockableFile.php,f
+ReceiveFile.php,f
+ServeFile.php,f
+composer.json,f
+functions.php,f

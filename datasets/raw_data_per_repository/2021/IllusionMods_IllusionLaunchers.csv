@@ -1,0 +1,610 @@
+.gitattributes,f
+.gitignore,f
+IllusionLaunchers.sln,f
+LICENSE,f
+README.md,f
+release.ps1,f
+src,d
+src/AI Shoujo Steam,d
+src/AI Shoujo Steam/AI Shoujo Steam.csproj,f
+src/AI Shoujo Steam/App.xaml,f
+src/AI Shoujo Steam/App.xaml.cs,f
+src/AI Shoujo Steam/InitSetting EN.sln,f
+src/AI Shoujo Steam/MainWindow.xaml,f
+src/AI Shoujo Steam/MainWindow.xaml.cs,f
+src/AI Shoujo Steam/Properties,d
+src/AI Shoujo Steam/Properties/AssemblyInfo.cs,f
+src/AI Shoujo Steam/Properties/Resources.cs,f
+src/AI Shoujo Steam/Properties/Resources.resources,f
+src/AI Shoujo Steam/Properties/Settings.Designer.cs,f
+src/AI Shoujo Steam/Properties/Settings.settings,f
+src/AI Shoujo Steam/README.md,f
+src/AI Shoujo Steam/app.config,f
+src/AI Shoujo Steam/app.manifest,f
+src/AI Shoujo Steam/images,d
+src/AI Shoujo Steam/images/AILogo.png,f
+src/AI Shoujo Steam/images/ButtonBG,d
+src/AI Shoujo Steam/images/ButtonBG/manual.png,f
+src/AI Shoujo Steam/images/ButtonBG/startGame.png,f
+src/AI Shoujo Steam/images/ButtonBG/startStudio.png,f
+src/AI Shoujo Steam/images/Chara.png,f
+src/AI Shoujo Steam/images/Chikarin.png,f
+src/AI Shoujo Steam/images/Discord.png,f
+src/AI Shoujo Steam/images/Flags,d
+src/AI Shoujo Steam/images/Flags/Russia.png,f
+src/AI Shoujo Steam/images/Flags/brazil.png,f
+src/AI Shoujo Steam/images/Flags/china.png,f
+src/AI Shoujo Steam/images/Flags/france.png,f
+src/AI Shoujo Steam/images/Flags/germany.png,f
+src/AI Shoujo Steam/images/Flags/japan.png,f
+src/AI Shoujo Steam/images/Flags/norway.png,f
+src/AI Shoujo Steam/images/Flags/south-korea.png,f
+src/AI Shoujo Steam/images/Flags/spain.png,f
+src/AI Shoujo Steam/images/Flags/taiwan.png,f
+src/AI Shoujo Steam/images/Flags/united-kingdom.png,f
+src/AI Shoujo Steam/images/LauncherBG.png,f
+src/AI Shoujo Steam/images/ModernDL_small.png,f
+src/AI Shoujo Steam/images/ModernDiscord_small.png,f
+src/AI Shoujo Steam/images/ModernPatreon_small.png,f
+src/AI Shoujo Steam/images/Patreon.png,f
+src/AI Shoujo Steam/images/icon.ico,f
+src/AI Shoujo Steam/images/psd,d
+src/AI Shoujo Steam/images/psd/Chara.psd,f
+src/AI Shoujo Steam/images/psd/LauncherBG.psd,f
+src/AI Shoujo Steam/images/transBG.png,f
+src/AI Shoujo,d
+src/AI Shoujo/AI Shoujo.csproj,f
+src/AI Shoujo/App.xaml,f
+src/AI Shoujo/App.xaml.cs,f
+src/AI Shoujo/InitSetting EN.sln,f
+src/AI Shoujo/MainWindow.xaml,f
+src/AI Shoujo/MainWindow.xaml.cs,f
+src/AI Shoujo/Properties,d
+src/AI Shoujo/Properties/AssemblyInfo.cs,f
+src/AI Shoujo/Properties/Resources.cs,f
+src/AI Shoujo/Properties/Resources.resources,f
+src/AI Shoujo/Properties/Settings.Designer.cs,f
+src/AI Shoujo/Properties/Settings.settings,f
+src/AI Shoujo/README.md,f
+src/AI Shoujo/app.config,f
+src/AI Shoujo/app.manifest,f
+src/AI Shoujo/images,d
+src/AI Shoujo/images/AILogo.png,f
+src/AI Shoujo/images/ButtonBG,d
+src/AI Shoujo/images/ButtonBG/manual.png,f
+src/AI Shoujo/images/ButtonBG/startGame.png,f
+src/AI Shoujo/images/ButtonBG/startStudio.png,f
+src/AI Shoujo/images/Chara.png,f
+src/AI Shoujo/images/Chikarin.png,f
+src/AI Shoujo/images/Discord.png,f
+src/AI Shoujo/images/Flags,d
+src/AI Shoujo/images/Flags/Russia.png,f
+src/AI Shoujo/images/Flags/brazil.png,f
+src/AI Shoujo/images/Flags/china.png,f
+src/AI Shoujo/images/Flags/france.png,f
+src/AI Shoujo/images/Flags/germany.png,f
+src/AI Shoujo/images/Flags/japan.png,f
+src/AI Shoujo/images/Flags/norway.png,f
+src/AI Shoujo/images/Flags/south-korea.png,f
+src/AI Shoujo/images/Flags/spain.png,f
+src/AI Shoujo/images/Flags/taiwan.png,f
+src/AI Shoujo/images/Flags/united-kingdom.png,f
+src/AI Shoujo/images/LauncherBG.png,f
+src/AI Shoujo/images/ModernDL_small.png,f
+src/AI Shoujo/images/ModernDiscord_small.png,f
+src/AI Shoujo/images/ModernPatreon_small.png,f
+src/AI Shoujo/images/Patreon.png,f
+src/AI Shoujo/images/icon.ico,f
+src/AI Shoujo/images/psd,d
+src/AI Shoujo/images/psd/Chara.psd,f
+src/AI Shoujo/images/psd/LauncherBG.psd,f
+src/AI Shoujo/images/transBG.png,f
+src/Emotion Creators,d
+src/Emotion Creators/App.xaml,f
+src/Emotion Creators/App.xaml.cs,f
+src/Emotion Creators/Emotion Creators.csproj,f
+src/Emotion Creators/InitSetting EN.sln,f
+src/Emotion Creators/MainWindow.xaml,f
+src/Emotion Creators/MainWindow.xaml.cs,f
+src/Emotion Creators/Properties,d
+src/Emotion Creators/Properties/AssemblyInfo.cs,f
+src/Emotion Creators/Properties/Resources.cs,f
+src/Emotion Creators/Properties/Resources.resources,f
+src/Emotion Creators/Properties/Settings.Designer.cs,f
+src/Emotion Creators/Properties/Settings.settings,f
+src/Emotion Creators/README.md,f
+src/Emotion Creators/app.config,f
+src/Emotion Creators/app.manifest,f
+src/Emotion Creators/images,d
+src/Emotion Creators/images/ButtonBG,d
+src/Emotion Creators/images/ButtonBG/manual.png,f
+src/Emotion Creators/images/ButtonBG/startGame.png,f
+src/Emotion Creators/images/ButtonBG/startStudio.png,f
+src/Emotion Creators/images/Chara.png,f
+src/Emotion Creators/images/Chikarin.png,f
+src/Emotion Creators/images/Discord.png,f
+src/Emotion Creators/images/EC_Logo.png,f
+src/Emotion Creators/images/Flags,d
+src/Emotion Creators/images/Flags/Russia.png,f
+src/Emotion Creators/images/Flags/brazil.png,f
+src/Emotion Creators/images/Flags/china.png,f
+src/Emotion Creators/images/Flags/france.png,f
+src/Emotion Creators/images/Flags/germany.png,f
+src/Emotion Creators/images/Flags/japan.png,f
+src/Emotion Creators/images/Flags/norway.png,f
+src/Emotion Creators/images/Flags/south-korea.png,f
+src/Emotion Creators/images/Flags/spain.png,f
+src/Emotion Creators/images/Flags/taiwan.png,f
+src/Emotion Creators/images/Flags/united-kingdom.png,f
+src/Emotion Creators/images/LauncherBG.png,f
+src/Emotion Creators/images/ModernDL_small.png,f
+src/Emotion Creators/images/ModernDiscord_small.png,f
+src/Emotion Creators/images/ModernPatreon_small.png,f
+src/Emotion Creators/images/Patreon.png,f
+src/Emotion Creators/images/icon.ico,f
+src/Emotion Creators/images/psd,d
+src/Emotion Creators/images/psd/Chara.psd,f
+src/Emotion Creators/images/psd/LauncherBG.psd,f
+src/Emotion Creators/images/transBG.png,f
+src/HaremMate,d
+src/HaremMate/App.xaml,f
+src/HaremMate/App.xaml.cs,f
+src/HaremMate/HaremMate.csproj,f
+src/HaremMate/InitSetting EN.sln,f
+src/HaremMate/MainWindow.xaml,f
+src/HaremMate/MainWindow.xaml.cs,f
+src/HaremMate/Properties,d
+src/HaremMate/Properties/AssemblyInfo.cs,f
+src/HaremMate/Properties/Resources.cs,f
+src/HaremMate/Properties/Resources.resources,f
+src/HaremMate/Properties/Settings.Designer.cs,f
+src/HaremMate/Properties/Settings.settings,f
+src/HaremMate/README.md,f
+src/HaremMate/app.config,f
+src/HaremMate/app.manifest,f
+src/HaremMate/images,d
+src/HaremMate/images/ButtonBG,d
+src/HaremMate/images/ButtonBG/manual.png,f
+src/HaremMate/images/ButtonBG/startGame.png,f
+src/HaremMate/images/ButtonBG/startStudio.png,f
+src/HaremMate/images/Chara.png,f
+src/HaremMate/images/Discord.png,f
+src/HaremMate/images/Flags,d
+src/HaremMate/images/Flags/Russia.png,f
+src/HaremMate/images/Flags/brazil.png,f
+src/HaremMate/images/Flags/china.png,f
+src/HaremMate/images/Flags/france.png,f
+src/HaremMate/images/Flags/germany.png,f
+src/HaremMate/images/Flags/japan.png,f
+src/HaremMate/images/Flags/norway.png,f
+src/HaremMate/images/Flags/south-korea.png,f
+src/HaremMate/images/Flags/spain.png,f
+src/HaremMate/images/Flags/taiwan.png,f
+src/HaremMate/images/Flags/united-kingdom.png,f
+src/HaremMate/images/LauncherBG.png,f
+src/HaremMate/images/Logo.png,f
+src/HaremMate/images/ModernDL_small.png,f
+src/HaremMate/images/ModernDiscord_small.png,f
+src/HaremMate/images/ModernPatreon_small.png,f
+src/HaremMate/images/Patreon.png,f
+src/HaremMate/images/icon.ico,f
+src/HaremMate/images/psd,d
+src/HaremMate/images/psd/Chara.psd,f
+src/HaremMate/images/psd/LauncherBG.psd,f
+src/HaremMate/images/transBG.png,f
+src/HoneySelect 2,d
+src/HoneySelect 2/App.xaml,f
+src/HoneySelect 2/App.xaml.cs,f
+src/HoneySelect 2/HoneySelect 2.csproj,f
+src/HoneySelect 2/InitSetting EN.sln,f
+src/HoneySelect 2/MainWindow.xaml,f
+src/HoneySelect 2/MainWindow.xaml.cs,f
+src/HoneySelect 2/Properties,d
+src/HoneySelect 2/Properties/AssemblyInfo.cs,f
+src/HoneySelect 2/Properties/Resources.cs,f
+src/HoneySelect 2/Properties/Resources.resources,f
+src/HoneySelect 2/Properties/Settings.Designer.cs,f
+src/HoneySelect 2/Properties/Settings.settings,f
+src/HoneySelect 2/README.md,f
+src/HoneySelect 2/app.config,f
+src/HoneySelect 2/app.manifest,f
+src/HoneySelect 2/images,d
+src/HoneySelect 2/images/ButtonBG,d
+src/HoneySelect 2/images/ButtonBG/manual.png,f
+src/HoneySelect 2/images/ButtonBG/startGame.png,f
+src/HoneySelect 2/images/ButtonBG/startStudio.png,f
+src/HoneySelect 2/images/ButtonBG/startVR.png,f
+src/HoneySelect 2/images/Chara.png,f
+src/HoneySelect 2/images/Chikarin.png,f
+src/HoneySelect 2/images/Discord.png,f
+src/HoneySelect 2/images/Flags,d
+src/HoneySelect 2/images/Flags/Russia.png,f
+src/HoneySelect 2/images/Flags/brazil.png,f
+src/HoneySelect 2/images/Flags/china.png,f
+src/HoneySelect 2/images/Flags/france.png,f
+src/HoneySelect 2/images/Flags/germany.png,f
+src/HoneySelect 2/images/Flags/japan.png,f
+src/HoneySelect 2/images/Flags/norway.png,f
+src/HoneySelect 2/images/Flags/south-korea.png,f
+src/HoneySelect 2/images/Flags/spain.png,f
+src/HoneySelect 2/images/Flags/taiwan.png,f
+src/HoneySelect 2/images/Flags/united-kingdom.png,f
+src/HoneySelect 2/images/HS2Logo.png,f
+src/HoneySelect 2/images/LauncherBG.png,f
+src/HoneySelect 2/images/ModernDL_small.png,f
+src/HoneySelect 2/images/ModernDiscord_small.png,f
+src/HoneySelect 2/images/ModernPatreon_small.png,f
+src/HoneySelect 2/images/Patreon.png,f
+src/HoneySelect 2/images/icon.ico,f
+src/HoneySelect 2/images/psd,d
+src/HoneySelect 2/images/psd/Chara.psd,f
+src/HoneySelect 2/images/psd/Icon.psd,f
+src/HoneySelect 2/images/psd/LauncherBG.psd,f
+src/HoneySelect 2/images/transBG.png,f
+src/HoneySelect,d
+src/HoneySelect/App.xaml,f
+src/HoneySelect/App.xaml.cs,f
+src/HoneySelect/BootChoice.xaml,f
+src/HoneySelect/BootChoice.xaml.cs,f
+src/HoneySelect/HoneySelect.csproj,f
+src/HoneySelect/InitSetting EN.sln,f
+src/HoneySelect/MainWindow.xaml,f
+src/HoneySelect/MainWindow.xaml.cs,f
+src/HoneySelect/Properties,d
+src/HoneySelect/Properties/AssemblyInfo.cs,f
+src/HoneySelect/Properties/Resources.cs,f
+src/HoneySelect/Properties/Resources.resources,f
+src/HoneySelect/Properties/Settings.Designer.cs,f
+src/HoneySelect/Properties/Settings.settings,f
+src/HoneySelect/README.md,f
+src/HoneySelect/app.config,f
+src/HoneySelect/app.manifest,f
+src/HoneySelect/images,d
+src/HoneySelect/images/ButtonBG,d
+src/HoneySelect/images/ButtonBG/manual.png,f
+src/HoneySelect/images/ButtonBG/startGame.png,f
+src/HoneySelect/images/ButtonBG/startStudio.png,f
+src/HoneySelect/images/ButtonBG/startVR.png,f
+src/HoneySelect/images/Chara.png,f
+src/HoneySelect/images/Discord.png,f
+src/HoneySelect/images/Flags,d
+src/HoneySelect/images/Flags/Russia.png,f
+src/HoneySelect/images/Flags/brazil.png,f
+src/HoneySelect/images/Flags/china.png,f
+src/HoneySelect/images/Flags/france.png,f
+src/HoneySelect/images/Flags/germany.png,f
+src/HoneySelect/images/Flags/japan.png,f
+src/HoneySelect/images/Flags/norway.png,f
+src/HoneySelect/images/Flags/south-korea.png,f
+src/HoneySelect/images/Flags/spain.png,f
+src/HoneySelect/images/Flags/taiwan.png,f
+src/HoneySelect/images/Flags/united-kingdom.png,f
+src/HoneySelect/images/HSLogo.png,f
+src/HoneySelect/images/LaunchBG,d
+src/HoneySelect/images/LaunchBG/PsuedoButton.png,f
+src/HoneySelect/images/LaunchBG/classicBTN.png,f
+src/HoneySelect/images/LaunchBG/neoBTN.png,f
+src/HoneySelect/images/LaunchBG/oculusBTN.png,f
+src/HoneySelect/images/LaunchBG/viveBTN.png,f
+src/HoneySelect/images/LauncherBG.png,f
+src/HoneySelect/images/ModernDL_small.png,f
+src/HoneySelect/images/ModernDiscord_small.png,f
+src/HoneySelect/images/ModernPatreon_small.png,f
+src/HoneySelect/images/Patreon.png,f
+src/HoneySelect/images/icon.ico,f
+src/HoneySelect/images/psd,d
+src/HoneySelect/images/psd/Chara.psd,f
+src/HoneySelect/images/psd/LauncherBG.psd,f
+src/HoneySelect/images/psd/btn.psd,f
+src/HoneySelect/images/transBG.png,f
+src/Koikatsu Party,d
+src/Koikatsu Party/App.xaml,f
+src/Koikatsu Party/App.xaml.cs,f
+src/Koikatsu Party/InitSetting EN.sln,f
+src/Koikatsu Party/Koikatsu Party.csproj,f
+src/Koikatsu Party/MainWindow.xaml,f
+src/Koikatsu Party/MainWindow.xaml.cs,f
+src/Koikatsu Party/Properties,d
+src/Koikatsu Party/Properties/AssemblyInfo.cs,f
+src/Koikatsu Party/Properties/Resources.cs,f
+src/Koikatsu Party/Properties/Resources.resources,f
+src/Koikatsu Party/Properties/Settings.Designer.cs,f
+src/Koikatsu Party/Properties/Settings.settings,f
+src/Koikatsu Party/README.md,f
+src/Koikatsu Party/app.config,f
+src/Koikatsu Party/app.manifest,f
+src/Koikatsu Party/images,d
+src/Koikatsu Party/images/ButtonBG,d
+src/Koikatsu Party/images/ButtonBG/manual.png,f
+src/Koikatsu Party/images/ButtonBG/startGame.png,f
+src/Koikatsu Party/images/ButtonBG/startStudio.png,f
+src/Koikatsu Party/images/ButtonBG/startVR.png,f
+src/Koikatsu Party/images/Chara.png,f
+src/Koikatsu Party/images/Discord.png,f
+src/Koikatsu Party/images/Flags,d
+src/Koikatsu Party/images/Flags/Russia.png,f
+src/Koikatsu Party/images/Flags/brazil.png,f
+src/Koikatsu Party/images/Flags/china.png,f
+src/Koikatsu Party/images/Flags/france.png,f
+src/Koikatsu Party/images/Flags/germany.png,f
+src/Koikatsu Party/images/Flags/japan.png,f
+src/Koikatsu Party/images/Flags/norway.png,f
+src/Koikatsu Party/images/Flags/south-korea.png,f
+src/Koikatsu Party/images/Flags/spain.png,f
+src/Koikatsu Party/images/Flags/taiwan.png,f
+src/Koikatsu Party/images/Flags/united-kingdom.png,f
+src/Koikatsu Party/images/KKLogo.png,f
+src/Koikatsu Party/images/KKPLogo.png,f
+src/Koikatsu Party/images/LauncherBG.png,f
+src/Koikatsu Party/images/ModernDL_small.png,f
+src/Koikatsu Party/images/ModernDiscord_small.png,f
+src/Koikatsu Party/images/ModernPatreon_small.png,f
+src/Koikatsu Party/images/Patreon.png,f
+src/Koikatsu Party/images/icon.ico,f
+src/Koikatsu Party/images/psd,d
+src/Koikatsu Party/images/psd/Chara.psd,f
+src/Koikatsu Party/images/psd/LauncherBG.psd,f
+src/Koikatsu Party/images/transBG.png,f
+src/Koikatsu Sunshine,d
+src/Koikatsu Sunshine/App.xaml,f
+src/Koikatsu Sunshine/App.xaml.cs,f
+src/Koikatsu Sunshine/InitSetting EN.sln,f
+src/Koikatsu Sunshine/Koikatsu Sunshine.csproj,f
+src/Koikatsu Sunshine/MainWindow.xaml,f
+src/Koikatsu Sunshine/MainWindow.xaml.cs,f
+src/Koikatsu Sunshine/Properties,d
+src/Koikatsu Sunshine/Properties/AssemblyInfo.cs,f
+src/Koikatsu Sunshine/Properties/Resources.cs,f
+src/Koikatsu Sunshine/Properties/Resources.resources,f
+src/Koikatsu Sunshine/Properties/Settings.Designer.cs,f
+src/Koikatsu Sunshine/Properties/Settings.settings,f
+src/Koikatsu Sunshine/README.md,f
+src/Koikatsu Sunshine/app.config,f
+src/Koikatsu Sunshine/app.manifest,f
+src/Koikatsu Sunshine/images,d
+src/Koikatsu Sunshine/images/ButtonBG,d
+src/Koikatsu Sunshine/images/ButtonBG/manual.png,f
+src/Koikatsu Sunshine/images/ButtonBG/startGame.png,f
+src/Koikatsu Sunshine/images/ButtonBG/startStudio.png,f
+src/Koikatsu Sunshine/images/ButtonBG/startVR.png,f
+src/Koikatsu Sunshine/images/Chara.png,f
+src/Koikatsu Sunshine/images/Chikarin.png,f
+src/Koikatsu Sunshine/images/Discord.png,f
+src/Koikatsu Sunshine/images/Flags,d
+src/Koikatsu Sunshine/images/Flags/Russia.png,f
+src/Koikatsu Sunshine/images/Flags/brazil.png,f
+src/Koikatsu Sunshine/images/Flags/china.png,f
+src/Koikatsu Sunshine/images/Flags/france.png,f
+src/Koikatsu Sunshine/images/Flags/germany.png,f
+src/Koikatsu Sunshine/images/Flags/japan.png,f
+src/Koikatsu Sunshine/images/Flags/norway.png,f
+src/Koikatsu Sunshine/images/Flags/south-korea.png,f
+src/Koikatsu Sunshine/images/Flags/spain.png,f
+src/Koikatsu Sunshine/images/Flags/taiwan.png,f
+src/Koikatsu Sunshine/images/Flags/united-kingdom.png,f
+src/Koikatsu Sunshine/images/Icon.ico,f
+src/Koikatsu Sunshine/images/KKLogo.png,f
+src/Koikatsu Sunshine/images/LauncherBG.png,f
+src/Koikatsu Sunshine/images/ModernDL_small.png,f
+src/Koikatsu Sunshine/images/ModernDiscord_small.png,f
+src/Koikatsu Sunshine/images/ModernPatreon_small.png,f
+src/Koikatsu Sunshine/images/Patreon.png,f
+src/Koikatsu Sunshine/images/psd,d
+src/Koikatsu Sunshine/images/psd/Chara.psd,f
+src/Koikatsu Sunshine/images/psd/LauncherBG.psd,f
+src/Koikatsu Sunshine/images/transBG.png,f
+src/Koikatsu,d
+src/Koikatsu/App.xaml,f
+src/Koikatsu/App.xaml.cs,f
+src/Koikatsu/InitSetting EN.sln,f
+src/Koikatsu/Koikatsu.csproj,f
+src/Koikatsu/MainWindow.xaml,f
+src/Koikatsu/MainWindow.xaml.cs,f
+src/Koikatsu/Properties,d
+src/Koikatsu/Properties/AssemblyInfo.cs,f
+src/Koikatsu/Properties/Resources.cs,f
+src/Koikatsu/Properties/Resources.resources,f
+src/Koikatsu/Properties/Settings.Designer.cs,f
+src/Koikatsu/Properties/Settings.settings,f
+src/Koikatsu/README.md,f
+src/Koikatsu/app.config,f
+src/Koikatsu/app.manifest,f
+src/Koikatsu/images,d
+src/Koikatsu/images/ButtonBG,d
+src/Koikatsu/images/ButtonBG/manual.png,f
+src/Koikatsu/images/ButtonBG/startGame.png,f
+src/Koikatsu/images/ButtonBG/startStudio.png,f
+src/Koikatsu/images/ButtonBG/startVR.png,f
+src/Koikatsu/images/Chara.png,f
+src/Koikatsu/images/Chikarin.png,f
+src/Koikatsu/images/Discord.png,f
+src/Koikatsu/images/Flags,d
+src/Koikatsu/images/Flags/Russia.png,f
+src/Koikatsu/images/Flags/brazil.png,f
+src/Koikatsu/images/Flags/china.png,f
+src/Koikatsu/images/Flags/france.png,f
+src/Koikatsu/images/Flags/germany.png,f
+src/Koikatsu/images/Flags/japan.png,f
+src/Koikatsu/images/Flags/norway.png,f
+src/Koikatsu/images/Flags/south-korea.png,f
+src/Koikatsu/images/Flags/spain.png,f
+src/Koikatsu/images/Flags/taiwan.png,f
+src/Koikatsu/images/Flags/united-kingdom.png,f
+src/Koikatsu/images/KKLogo.png,f
+src/Koikatsu/images/LauncherBG.png,f
+src/Koikatsu/images/ModernDL_small.png,f
+src/Koikatsu/images/ModernDiscord_small.png,f
+src/Koikatsu/images/ModernPatreon_small.png,f
+src/Koikatsu/images/Patreon.png,f
+src/Koikatsu/images/icon.ico,f
+src/Koikatsu/images/psd,d
+src/Koikatsu/images/psd/Chara.psd,f
+src/Koikatsu/images/psd/LauncherBG.psd,f
+src/Koikatsu/images/transBG.png,f
+src/PlayClub,d
+src/PlayClub/App.xaml,f
+src/PlayClub/App.xaml.cs,f
+src/PlayClub/InitSetting EN.sln,f
+src/PlayClub/MainWindow.xaml,f
+src/PlayClub/MainWindow.xaml.cs,f
+src/PlayClub/PlayClub.csproj,f
+src/PlayClub/Properties,d
+src/PlayClub/Properties/AssemblyInfo.cs,f
+src/PlayClub/Properties/Resources.cs,f
+src/PlayClub/Properties/Resources.resources,f
+src/PlayClub/Properties/Settings.Designer.cs,f
+src/PlayClub/Properties/Settings.settings,f
+src/PlayClub/README.md,f
+src/PlayClub/app.config,f
+src/PlayClub/app.manifest,f
+src/PlayClub/images,d
+src/PlayClub/images/ButtonBG,d
+src/PlayClub/images/ButtonBG/manual.png,f
+src/PlayClub/images/ButtonBG/startGame.png,f
+src/PlayClub/images/ButtonBG/startStudio.png,f
+src/PlayClub/images/Chara.png,f
+src/PlayClub/images/Discord.png,f
+src/PlayClub/images/Flags,d
+src/PlayClub/images/Flags/Russia.png,f
+src/PlayClub/images/Flags/brazil.png,f
+src/PlayClub/images/Flags/china.png,f
+src/PlayClub/images/Flags/france.png,f
+src/PlayClub/images/Flags/germany.png,f
+src/PlayClub/images/Flags/japan.png,f
+src/PlayClub/images/Flags/norway.png,f
+src/PlayClub/images/Flags/south-korea.png,f
+src/PlayClub/images/Flags/spain.png,f
+src/PlayClub/images/Flags/taiwan.png,f
+src/PlayClub/images/Flags/united-kingdom.png,f
+src/PlayClub/images/LauncherBG.png,f
+src/PlayClub/images/ModernDL_small.png,f
+src/PlayClub/images/ModernDiscord_small.png,f
+src/PlayClub/images/ModernPatreon_small.png,f
+src/PlayClub/images/PCLogo.png,f
+src/PlayClub/images/Patreon.png,f
+src/PlayClub/images/icon.ico,f
+src/PlayClub/images/psd,d
+src/PlayClub/images/psd/Chara.psd,f
+src/PlayClub/images/psd/Icon.psd,f
+src/PlayClub/images/psd/LauncherBG.psd,f
+src/PlayClub/images/transBG.png,f
+src/PlayHome,d
+src/PlayHome/App.xaml,f
+src/PlayHome/App.xaml.cs,f
+src/PlayHome/InitSetting EN.sln,f
+src/PlayHome/MainWindow.xaml,f
+src/PlayHome/MainWindow.xaml.cs,f
+src/PlayHome/PlayHome.csproj,f
+src/PlayHome/Properties,d
+src/PlayHome/Properties/AssemblyInfo.cs,f
+src/PlayHome/Properties/Resources.cs,f
+src/PlayHome/Properties/Resources.resources,f
+src/PlayHome/Properties/Settings.Designer.cs,f
+src/PlayHome/Properties/Settings.settings,f
+src/PlayHome/README.md,f
+src/PlayHome/app.config,f
+src/PlayHome/app.manifest,f
+src/PlayHome/images,d
+src/PlayHome/images/ButtonBG,d
+src/PlayHome/images/ButtonBG/manual.png,f
+src/PlayHome/images/ButtonBG/startGame.png,f
+src/PlayHome/images/ButtonBG/startStudio.png,f
+src/PlayHome/images/ButtonBG/startVR.png,f
+src/PlayHome/images/Chara.png,f
+src/PlayHome/images/Discord.png,f
+src/PlayHome/images/Flags,d
+src/PlayHome/images/Flags/Russia.png,f
+src/PlayHome/images/Flags/brazil.png,f
+src/PlayHome/images/Flags/china.png,f
+src/PlayHome/images/Flags/france.png,f
+src/PlayHome/images/Flags/germany.png,f
+src/PlayHome/images/Flags/japan.png,f
+src/PlayHome/images/Flags/norway.png,f
+src/PlayHome/images/Flags/south-korea.png,f
+src/PlayHome/images/Flags/spain.png,f
+src/PlayHome/images/Flags/taiwan.png,f
+src/PlayHome/images/Flags/united-kingdom.png,f
+src/PlayHome/images/LauncherBG.png,f
+src/PlayHome/images/ModernDL_small.png,f
+src/PlayHome/images/ModernDiscord_small.png,f
+src/PlayHome/images/ModernPatreon_small.png,f
+src/PlayHome/images/PHLogo.png,f
+src/PlayHome/images/Patreon.png,f
+src/PlayHome/images/icon.ico,f
+src/PlayHome/images/psd,d
+src/PlayHome/images/psd/Chara.psd,f
+src/PlayHome/images/psd/LauncherBG.psd,f
+src/PlayHome/images/transBG.png,f
+src/Sexy Beach Premium Resort,d
+src/Sexy Beach Premium Resort/App.xaml,f
+src/Sexy Beach Premium Resort/App.xaml.cs,f
+src/Sexy Beach Premium Resort/InitSetting EN.sln,f
+src/Sexy Beach Premium Resort/MainWindow.xaml,f
+src/Sexy Beach Premium Resort/MainWindow.xaml.cs,f
+src/Sexy Beach Premium Resort/Properties,d
+src/Sexy Beach Premium Resort/Properties/AssemblyInfo.cs,f
+src/Sexy Beach Premium Resort/Properties/Resources.cs,f
+src/Sexy Beach Premium Resort/Properties/Resources.resources,f
+src/Sexy Beach Premium Resort/Properties/Settings.Designer.cs,f
+src/Sexy Beach Premium Resort/Properties/Settings.settings,f
+src/Sexy Beach Premium Resort/README.md,f
+src/Sexy Beach Premium Resort/SBPR.csproj,f
+src/Sexy Beach Premium Resort/app.config,f
+src/Sexy Beach Premium Resort/app.manifest,f
+src/Sexy Beach Premium Resort/images,d
+src/Sexy Beach Premium Resort/images/ButtonBG,d
+src/Sexy Beach Premium Resort/images/ButtonBG/manual.png,f
+src/Sexy Beach Premium Resort/images/ButtonBG/startGame.png,f
+src/Sexy Beach Premium Resort/images/ButtonBG/startStudio.png,f
+src/Sexy Beach Premium Resort/images/ButtonBG/startVR.png,f
+src/Sexy Beach Premium Resort/images/Chara.png,f
+src/Sexy Beach Premium Resort/images/Discord.png,f
+src/Sexy Beach Premium Resort/images/Flags,d
+src/Sexy Beach Premium Resort/images/Flags/Russia.png,f
+src/Sexy Beach Premium Resort/images/Flags/brazil.png,f
+src/Sexy Beach Premium Resort/images/Flags/china.png,f
+src/Sexy Beach Premium Resort/images/Flags/france.png,f
+src/Sexy Beach Premium Resort/images/Flags/germany.png,f
+src/Sexy Beach Premium Resort/images/Flags/japan.png,f
+src/Sexy Beach Premium Resort/images/Flags/norway.png,f
+src/Sexy Beach Premium Resort/images/Flags/south-korea.png,f
+src/Sexy Beach Premium Resort/images/Flags/spain.png,f
+src/Sexy Beach Premium Resort/images/Flags/taiwan.png,f
+src/Sexy Beach Premium Resort/images/Flags/united-kingdom.png,f
+src/Sexy Beach Premium Resort/images/LauncherBG.png,f
+src/Sexy Beach Premium Resort/images/ModernDL_small.png,f
+src/Sexy Beach Premium Resort/images/ModernDiscord_small.png,f
+src/Sexy Beach Premium Resort/images/ModernPatreon_small.png,f
+src/Sexy Beach Premium Resort/images/Patreon.png,f
+src/Sexy Beach Premium Resort/images/SBPRLogo.png,f
+src/Sexy Beach Premium Resort/images/icon.ico,f
+src/Sexy Beach Premium Resort/images/psd,d
+src/Sexy Beach Premium Resort/images/psd/Chara.psd,f
+src/Sexy Beach Premium Resort/images/psd/LauncherBG.psd,f
+src/Sexy Beach Premium Resort/images/transBG.png,f
+src/SharedCode,d
+src/SharedCode/AssemblyInfo.cs,f
+src/SharedCode/ComboBoxCustomItem.cs,f
+src/SharedCode/ConfigSetting.cs,f
+src/SharedCode/DEVMODE.cs,f
+src/SharedCode/DISPLAY_DEVICE.cs,f
+src/SharedCode/DevmodeFields.cs,f
+src/SharedCode/DisplayDeviceStateFlags.cs,f
+src/SharedCode/EnvironmentHelper.cs,f
+src/SharedCode/Localizable.Designer.cs,f
+src/SharedCode/Localizable.de.resx,f
+src/SharedCode/Localizable.es.resx,f
+src/SharedCode/Localizable.fr.resx,f
+src/SharedCode/Localizable.ja.resx,f
+src/SharedCode/Localizable.ko.resx,f
+src/SharedCode/Localizable.no.resx,f
+src/SharedCode/Localizable.pt.resx,f
+src/SharedCode/Localizable.resx,f
+src/SharedCode/Localizable.ru.resx,f
+src/SharedCode/Localizable.zh-Hans.resx,f
+src/SharedCode/Localizable.zh-Hant.resx,f
+src/SharedCode/POINTL.cs,f
+src/SharedCode/SettingManager.cs,f
+src/SharedCode/SharedCode.projitems,f
+src/SharedCode/SharedCode.shproj,f
+src/SharedCode/ToggleAdder.cs,f

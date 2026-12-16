@@ -1,0 +1,50 @@
+.gitignore,f
+.travis.yml,f
+AUTHORS,f
+Makefile,f
+NEWS,f
+README,f
+README.asciidoc,f
+TODO,f
+ged2dot.py,f
+inlineize.py,f
+libreoffice,d
+libreoffice/Config.xcs,f
+libreoffice/Config.xcu,f
+libreoffice/Filter.xcu,f
+libreoffice/HACKING,f
+libreoffice/META-INF,d
+libreoffice/META-INF/manifest.xml,f
+libreoffice/Makefile,f
+libreoffice/TODO,f
+libreoffice/Type.xcu,f
+libreoffice/base.py,f
+libreoffice/description.in.xml,f
+libreoffice/dialog.py,f
+libreoffice/filter.py,f
+libreoffice/install,f
+libreoffice/loader.py,f
+libreoffice/screenshot.png,f
+placeholder-f.png,f
+placeholder-m.png,f
+placeholder-u.png,f
+test,d
+test/bom.ged,f
+test/descendantsrc,f
+test/hello.ged,f
+test/husb-cousin.ged,f
+test/images,d
+test/images/Dorothy Jones Y.jpg,f
+test/images/George Smith Y.jpg,f
+test/images/Ray Smith Y.jpg,f
+test/images/Richard Smith Y.jpg,f
+test/images/Valerie Smith Y.jpg,f
+test/nohusb.ged,f
+test/nowife.ged,f
+test/noyeardate.ged,f
+test/partial-name.ged,f
+test/screenshot.ged,f
+test/screenshot.png,f
+test/screenshotrc,f
+test/test.py,f
+tox.ini,f

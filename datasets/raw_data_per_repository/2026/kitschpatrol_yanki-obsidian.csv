@@ -1,0 +1,80 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/ci.yml,f
+.github/workflows/obsidian-plugin-github-release.yml,f
+.github/workflows/set-github-metadata.yml,f
+.gitignore,f
+.prettierignore,f
+.remarkrc.js,f
+.vscode,d
+.vscode/extensions.json,f
+.vscode/settings.json,f
+LICENSE,f
+README.md,f
+assets,d
+assets/banner.gif,f
+cspell.config.ts,f
+eslint.config.ts,f
+examples,d
+examples/Yanki Demo Vault,d
+examples/Yanki Demo Vault/.obsidian,d
+examples/Yanki Demo Vault/.obsidian/app.json,f
+examples/Yanki Demo Vault/.obsidian/appearance.json,f
+examples/Yanki Demo Vault/.obsidian/community-plugins.json,f
+examples/Yanki Demo Vault/.obsidian/core-plugins-migration.json,f
+examples/Yanki Demo Vault/.obsidian/core-plugins.json,f
+examples/Yanki Demo Vault/.obsidian/plugins,d
+examples/Yanki Demo Vault/.obsidian/plugins/hot-reload,d
+examples/Yanki Demo Vault/.obsidian/plugins/hot-reload/LICENSE,f
+examples/Yanki Demo Vault/.obsidian/plugins/hot-reload/README.md,f
+examples/Yanki Demo Vault/.obsidian/plugins/hot-reload/main.js,f
+examples/Yanki Demo Vault/.obsidian/plugins/hot-reload/manifest.json,f
+examples/Yanki Demo Vault/Advanced Syntax,d
+examples/Yanki Demo Vault/Advanced Syntax/Basic (and reversed card) with extra.md,f
+examples/Yanki Demo Vault/Advanced Syntax/Cloze (advanced numbering).md,f
+examples/Yanki Demo Vault/Assets,d
+examples/Yanki Demo Vault/Assets/banner.gif,f
+examples/Yanki Demo Vault/Features,d
+examples/Yanki Demo Vault/Features/Advanced cloze numbering.md,f
+examples/Yanki Demo Vault/Features/Embrace of Anki's default note types.md,f
+examples/Yanki Demo Vault/Features/Existing notes are untouched.md,f
+examples/Yanki Demo Vault/Features/Fancy Markdown.md,f
+examples/Yanki Demo Vault/Features/Furigana Support.md,f
+examples/Yanki Demo Vault/Features/Infer Anki note type from Markdown structure.md,f
+examples/Yanki Demo Vault/Features/Intelligent syncing.md,f
+examples/Yanki Demo Vault/Features/Media asset sync.md,f
+examples/Yanki Demo Vault/Features/Normalize unicode like 'Zoé' !== 'Zoé'.md,f
+examples/Yanki Demo Vault/Features/Note name management.md,f
+examples/Yanki Demo Vault/Features/One Obsidian note is one Anki note.md,f
+examples/Yanki Demo Vault/Features/Support for Obsidian WikiLinks.md,f
+examples/Yanki Demo Vault/Features/Tag support.md,f
+examples/Yanki Demo Vault/Features/Vault folder hierarchy = Anki deck hierarchy.md,f
+examples/Yanki Demo Vault/Note Types,d
+examples/Yanki Demo Vault/Note Types/Basic (and reversed card).md,f
+examples/Yanki Demo Vault/Note Types/Basic (type in the answer).md,f
+examples/Yanki Demo Vault/Note Types/Basic.md,f
+examples/Yanki Demo Vault/Note Types/Cloze.md,f
+examples/Yanki Demo Vault/Welcome to Yanki.md,f
+knip.config.ts,f
+manifest.json,f
+mdat.config.ts,f
+package.json,f
+pnpm-lock.yaml,f
+pnpm-workspace.yaml,f
+prettier.config.ts,f
+scripts,d
+scripts/build.ts,f
+scripts/generate-manifest.ts,f
+src,d
+src/extensions,d
+src/extensions/folder-suggest.ts,f
+src/main.ts,f
+src/settings,d
+src/settings/settings.ts,f
+src/styles.css,f
+src/utilities.ts,f
+stylelint.config.js,f
+tsconfig.build.json,f
+tsconfig.json,f
+versions.json,f

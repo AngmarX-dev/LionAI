@@ -1,0 +1,449 @@
+.gitignore,f
+.python-version,f
+LICENSE,f
+Procfile,f
+README.md,f
+app.json,f
+config,d
+config/__init__.py,f
+config/babel.cfg,f
+config/development.py.template,f
+config/sample-data.json,f
+databasic,d
+databasic/__init__.py,f
+databasic/celeryapp.py,f
+databasic/forms.py,f
+databasic/logic,d
+databasic/logic/__init__.py,f
+databasic/logic/connectthedots.py,f
+databasic/logic/db.py,f
+databasic/logic/filehandler.py,f
+databasic/logic/lazyfile.py,f
+databasic/logic/oauth.py,f
+databasic/logic/stopwords,d
+databasic/logic/stopwords/__init__.py,f
+databasic/logic/stopwords/danish,f
+databasic/logic/stopwords/english,f
+databasic/logic/stopwords/portuguese,f
+databasic/logic/stopwords/spanish,f
+databasic/logic/stopwords/welsh,f
+databasic/logic/stopwords/welsh_english,f
+databasic/logic/test,d
+databasic/logic/test/__init__.py,f
+databasic/logic/test/connectthedotsbigdatatest.py,f
+databasic/logic/test/connectthedotstest.py,f
+databasic/logic/test/dbtest.py,f
+databasic/logic/test/filehandlertest.py,f
+databasic/logic/test/fixtures,d
+databasic/logic/test/fixtures/22kAmazonGameReview.txt,f
+databasic/logic/test/fixtures/HowAmericaInjuresItself_FromNEISS.xlsx,f
+databasic/logic/test/fixtures/airline-routes-centralities.csv,f
+databasic/logic/test/fixtures/airline-routes.csv,f
+databasic/logic/test/fixtures/demo.docx,f
+databasic/logic/test/fixtures/graph.gexf,f
+databasic/logic/test/fixtures/handshake-problem.csv,f
+databasic/logic/test/fixtures/invalid-graph.csv,f
+databasic/logic/test/fixtures/latin-1.txt,f
+databasic/logic/test/fixtures/les-miserables.csv,f
+databasic/logic/test/fixtures/macroman.txt,f
+databasic/logic/test/fixtures/simple-network.csv,f
+databasic/logic/test/fixtures/somerville-tree-details.csv,f
+databasic/logic/test/fixtures/southern-women.csv,f
+databasic/logic/test/fixtures/trailing-comma.csv,f
+databasic/logic/test/fixtures/utf-16.txt,f
+databasic/logic/test/fixtures/utf-8.txt,f
+databasic/logic/test/fixtures/zachary-karate-club.xlsx,f
+databasic/logic/test/wordhandlertest.py,f
+databasic/logic/test/wtfcsvstattest.py,f
+databasic/logic/textanalysis.py,f
+databasic/logic/tfidfanalysis.py,f
+databasic/logic/wordhandler.py,f
+databasic/logic/wtfcsvstat.py,f
+databasic/mail.py,f
+databasic/messages.pot,f
+databasic/static,d
+databasic/static/css,d
+databasic/static/css/bootstrap-theme.css,f
+databasic/static/css/bootstrap-theme.css.map,f
+databasic/static/css/bootstrap-theme.min.css,f
+databasic/static/css/bootstrap.css,f
+databasic/static/css/bootstrap.css.map,f
+databasic/static/css/bootstrap.min.css,f
+databasic/static/css/font-awesome.min.css,f
+databasic/static/files,d
+databasic/static/files/activity-guides,d
+databasic/static/files/activity-guides/cy,d
+databasic/static/files/activity-guides/cy/Connect the Dots Activity Guide.pdf,f
+databasic/static/files/activity-guides/cy/SameDiff Activity Guide.pdf,f
+databasic/static/files/activity-guides/cy/WTFcsv Activity Guide.pdf,f
+databasic/static/files/activity-guides/cy/WordCounter Activity Guide.pdf,f
+databasic/static/files/activity-guides/da,d
+databasic/static/files/activity-guides/da/Connect the Dots Activity Guide.pdf,f
+databasic/static/files/activity-guides/da/SameDiff Activity Guide.pdf,f
+databasic/static/files/activity-guides/da/WTFcsv Activity Guide.pdf,f
+databasic/static/files/activity-guides/da/WordCounter Activity Guide.pdf,f
+databasic/static/files/activity-guides/en,d
+databasic/static/files/activity-guides/en/Build a Data Sculpture.pdf,f
+databasic/static/files/activity-guides/en/Connect the Dots Activity Guide.pdf,f
+databasic/static/files/activity-guides/en/Data Diary.pdf,f
+databasic/static/files/activity-guides/en/Embody a Dataset.pdf,f
+databasic/static/files/activity-guides/en/Evaluating Your Story.pdf,f
+databasic/static/files/activity-guides/en/Finding a story.pdf,f
+databasic/static/files/activity-guides/en/Make a (Data) Scene.pdf,f
+databasic/static/files/activity-guides/en/SameDiff Activity Guide.pdf,f
+databasic/static/files/activity-guides/en/Sketch a Visual Word Web.pdf,f
+databasic/static/files/activity-guides/en/WTFcsv Activity Guide.pdf,f
+databasic/static/files/activity-guides/en/WordCounter Activity Guide.pdf,f
+databasic/static/files/activity-guides/en_CY,d
+databasic/static/files/activity-guides/en_CY/Connect the Dots Activity Guide.pdf,f
+databasic/static/files/activity-guides/en_CY/SameDiff Activity Guide.pdf,f
+databasic/static/files/activity-guides/en_CY/WTFcsv Activity Guide.pdf,f
+databasic/static/files/activity-guides/en_CY/WordCounter Activity Guide.pdf,f
+databasic/static/files/activity-guides/es,d
+databasic/static/files/activity-guides/es/Connect the Dots Activity Guide.pdf,f
+databasic/static/files/activity-guides/es/SameDiff Activity Guide.pdf,f
+databasic/static/files/activity-guides/es/WTFcsv Activity Guide.pdf,f
+databasic/static/files/activity-guides/es/WordCounter Activity Guide.pdf,f
+databasic/static/files/activity-guides/pt,d
+databasic/static/files/activity-guides/pt/Connect the Dots Activity Guide.pdf,f
+databasic/static/files/activity-guides/pt/SameDiff Activity Guide.pdf,f
+databasic/static/files/activity-guides/pt/WTFcsv Activity Guide.pdf,f
+databasic/static/files/activity-guides/pt/WordCounter Activity Guide.pdf,f
+databasic/static/files/activity-materials,d
+databasic/static/files/activity-materials/cy,d
+databasic/static/files/activity-materials/cy/Gweld_UFO_a Adroddwyd_Cymru.csv,f
+databasic/static/files/activity-materials/cy/Infographic Remix Cards.pdf,f
+databasic/static/files/activity-materials/cy/Picking a Technique.pdf,f
+databasic/static/files/activity-materials/cy/UFO_Sightings_Reported_Wales.csv,f
+databasic/static/files/activity-materials/cy/Way_To_go_cym.png,f
+databasic/static/files/activity-materials/da,d
+databasic/static/files/activity-materials/da/Picking a Technique.pdf,f
+databasic/static/files/activity-materials/da/Vurder din fortælling - Evaluate Your Story.pdf,f
+databasic/static/files/activity-materials/en,d
+databasic/static/files/activity-materials/en/Infographic Remix Cards.pdf,f
+databasic/static/files/activity-materials/en/Picking a Technique.pdf,f
+databasic/static/files/activity-materials/en/Storytelling Techniques.pdf,f
+databasic/static/files/activity-materials/en/data sculpture - MIT costs - rev3.pdf,f
+databasic/static/files/activity-materials/en/data sculpture - happiness - rev2.pdf,f
+databasic/static/files/activity-materials/en/data sculpture - ice cream - rev2.pdf,f
+databasic/static/files/activity-materials/en_CY,d
+databasic/static/files/activity-materials/en_CY/Infographic Remix Cards.pdf,f
+databasic/static/files/activity-materials/en_CY/Picking a Technique.pdf,f
+databasic/static/files/activity-materials/en_CY/Storytelling Techniques.pdf,f
+databasic/static/files/activity-materials/en_CY/UFO_Sightings_Reported_Wales.csv,f
+databasic/static/files/activity-materials/en_CY/Way_To_go_ENG.png,f
+databasic/static/files/activity-materials/en_CY/data sculpture - MIT costs - rev3.pdf,f
+databasic/static/files/activity-materials/en_CY/data sculpture - happiness - rev2.pdf,f
+databasic/static/files/activity-materials/en_CY/data sculpture - ice cream - rev2.pdf,f
+databasic/static/files/examples,d
+databasic/static/files/examples/storybook1.pdf,f
+databasic/static/files/user-templates,d
+databasic/static/files/user-templates/en,d
+databasic/static/files/user-templates/en/ctd-template.csv,f
+databasic/static/files/user-templates/es,d
+databasic/static/files/user-templates/es/ctd-template.csv,f
+databasic/static/files/user-templates/pt,d
+databasic/static/files/user-templates/pt/ctd-template.csv,f
+databasic/static/fonts,d
+databasic/static/fonts/FontAwesome.otf,f
+databasic/static/fonts/MyFontsWebfontsKit.js,f
+databasic/static/fonts/avenir,d
+databasic/static/fonts/avenir/AvenirNext-Bold.eot,f
+databasic/static/fonts/avenir/AvenirNext-Bold.ttf,f
+databasic/static/fonts/avenir/AvenirNext-Bold.woff,f
+databasic/static/fonts/avenir/AvenirNext-Bold.woff2,f
+databasic/static/fonts/avenir/AvenirNext-Regular.eot,f
+databasic/static/fonts/avenir/AvenirNext-Regular.ttf,f
+databasic/static/fonts/avenir/AvenirNext-Regular.woff,f
+databasic/static/fonts/avenir/AvenirNext-Regular.woff2,f
+databasic/static/fonts/fontawesome-webfont.eot,f
+databasic/static/fonts/fontawesome-webfont.svg,f
+databasic/static/fonts/fontawesome-webfont.ttf,f
+databasic/static/fonts/fontawesome-webfont.woff,f
+databasic/static/fonts/fontawesome-webfont.woff2,f
+databasic/static/fonts/glyphicons-halflings-regular.eot,f
+databasic/static/fonts/glyphicons-halflings-regular.svg,f
+databasic/static/fonts/glyphicons-halflings-regular.ttf,f
+databasic/static/fonts/glyphicons-halflings-regular.woff,f
+databasic/static/fonts/glyphicons-halflings-regular.woff2,f
+databasic/static/fonts/webfonts,d
+databasic/static/fonts/webfonts/2F9E32_0_0.eot,f
+databasic/static/fonts/webfonts/2F9E32_0_0.ttf,f
+databasic/static/fonts/webfonts/2F9E32_0_0.woff,f
+databasic/static/fonts/webfonts/2F9E32_0_0.woff2,f
+databasic/static/fonts/webfonts/2F9E32_0_unhinted_0.ttf,f
+databasic/static/fonts/webfonts/2F9E32_0_unhinted_0.woff,f
+databasic/static/fonts/webfonts/2F9E32_0_unhinted_0.woff2,f
+databasic/static/fonts/webfonts/2F9E32_1_0.eot,f
+databasic/static/fonts/webfonts/2F9E32_1_0.ttf,f
+databasic/static/fonts/webfonts/2F9E32_1_0.woff,f
+databasic/static/fonts/webfonts/2F9E32_1_0.woff2,f
+databasic/static/fonts/webfonts/2F9E32_1_unhinted_0.ttf,f
+databasic/static/fonts/webfonts/2F9E32_1_unhinted_0.woff,f
+databasic/static/fonts/webfonts/2F9E32_1_unhinted_0.woff2,f
+databasic/static/fonts/webfonts/2F9E32_2_0.eot,f
+databasic/static/fonts/webfonts/2F9E32_2_0.ttf,f
+databasic/static/fonts/webfonts/2F9E32_2_0.woff,f
+databasic/static/fonts/webfonts/2F9E32_2_0.woff2,f
+databasic/static/fonts/webfonts/2F9E32_2_unhinted_0.ttf,f
+databasic/static/fonts/webfonts/2F9E32_2_unhinted_0.woff,f
+databasic/static/fonts/webfonts/2F9E32_2_unhinted_0.woff2,f
+databasic/static/gen,d
+databasic/static/gen/packed.css,f
+databasic/static/gen/packed.js,f
+databasic/static/gen/packed_ctd.js,f
+databasic/static/img,d
+databasic/static/img/background_tile.png,f
+databasic/static/img/background_tile_small.png,f
+databasic/static/img/background_tile_tiny.png,f
+databasic/static/img/backgrounds,d
+databasic/static/img/backgrounds/tiled_background_blue.png,f
+databasic/static/img/backgrounds/tiled_background_green.png,f
+databasic/static/img/backgrounds/tiled_background_pink.png,f
+databasic/static/img/backgrounds/tiled_background_red.png,f
+databasic/static/img/backgrounds/tiled_background_yellow.png,f
+databasic/static/img/ctd-sheet-thumbnail.png,f
+databasic/static/img/culture,d
+databasic/static/img/culture/analyzing-data-1.jpg,f
+databasic/static/img/culture/analyzing-data-1@2x.jpg,f
+databasic/static/img/culture/analyzing-data-1@3x.jpg,f
+databasic/static/img/culture/analyzing-data-2.jpg,f
+databasic/static/img/culture/analyzing-data-2@2x.jpg,f
+databasic/static/img/culture/analyzing-data-2@3x.jpg,f
+databasic/static/img/culture/arrow.png,f
+databasic/static/img/culture/asking-questions-1.jpg,f
+databasic/static/img/culture/asking-questions-1@2x.jpg,f
+databasic/static/img/culture/asking-questions-1@3x.jpg,f
+databasic/static/img/culture/asking-questions-2.jpg,f
+databasic/static/img/culture/asking-questions-2@2x.jpg,f
+databasic/static/img/culture/asking-questions-2@3x.jpg,f
+databasic/static/img/culture/coming-soon.png,f
+databasic/static/img/culture/convince-me-1.jpg,f
+databasic/static/img/culture/convince-me-1@2x.jpg,f
+databasic/static/img/culture/convince-me-1@3x.jpg,f
+databasic/static/img/culture/data-culture-project-logo.png,f
+databasic/static/img/culture/data-culture-project-logo@2x.png,f
+databasic/static/img/culture/data-culture-project-logo@3x.png,f
+databasic/static/img/culture/data-process-cy.png,f
+databasic/static/img/culture/data-process.png,f
+databasic/static/img/culture/databasic-logo-white-transparent-bg.png,f
+databasic/static/img/culture/databasic-logo-white-transparent-bg@2x.png,f
+databasic/static/img/culture/databasic-logo-white-transparent-bg@3x.png,f
+databasic/static/img/culture/databasic-right-decoration.png,f
+databasic/static/img/culture/deconstruct-samples.png,f
+databasic/static/img/culture/gathering-data-1.jpg,f
+databasic/static/img/culture/gathering-data-1@2x.jpg,f
+databasic/static/img/culture/gathering-data-1@3x.jpg,f
+databasic/static/img/culture/img-1102.jpg,f
+databasic/static/img/culture/img-1102@2x.jpg,f
+databasic/static/img/culture/img-1102@3x.jpg,f
+databasic/static/img/culture/paper-spreadsheet-0.jpg,f
+databasic/static/img/culture/paper-spreadsheet-1.jpg,f
+databasic/static/img/culture/paper-spreadsheet-welsh.jpg,f
+databasic/static/img/culture/remix-1.png,f
+databasic/static/img/culture/remix-cards-thumbnail.png,f
+databasic/static/img/culture/remix-handout-thumbnail.png,f
+databasic/static/img/culture/remix-water-thumbnail.png,f
+databasic/static/img/culture/sculpture-brazil.jpg,f
+databasic/static/img/culture/sketch-1.jpg,f
+databasic/static/img/culture/sketch-1@2x.jpg,f
+databasic/static/img/culture/sketch-1@3x.jpg,f
+databasic/static/img/culture/telling-your-story-1.jpg,f
+databasic/static/img/culture/telling-your-story-1@2x.jpg,f
+databasic/static/img/culture/telling-your-story-1@3x.jpg,f
+databasic/static/img/culture/virtual-icon.png,f
+databasic/static/img/culture/word-web-drawing.png,f
+databasic/static/img/culture/word-web-social-exclusion-pt.png,f
+databasic/static/img/data_basic_logo_128.png,f
+databasic/static/img/data_basic_logo_512.png,f
+databasic/static/img/databasic-logo-square.png,f
+databasic/static/img/icons,d
+databasic/static/img/icons/favicon-152.png,f
+databasic/static/img/icons/favicon.ico,f
+databasic/static/img/logos,d
+databasic/static/img/logos/MIT-logo-white.svg,f
+databasic/static/img/logos/connectthedots_white.png,f
+databasic/static/img/logos/ctd.png,f
+databasic/static/img/logos/ctd@2x.png,f
+databasic/static/img/logos/databasic.png,f
+databasic/static/img/logos/databasic_white.png,f
+databasic/static/img/logos/el-large.png,f
+databasic/static/img/logos/el.png,f
+databasic/static/img/logos/northeastern.png,f
+databasic/static/img/logos/samediff.png,f
+databasic/static/img/logos/samediff_white.png,f
+databasic/static/img/logos/sd.png,f
+databasic/static/img/logos/sd@2x.png,f
+databasic/static/img/logos/wc.png,f
+databasic/static/img/logos/wc@2x.png,f
+databasic/static/img/logos/wordcounter.png,f
+databasic/static/img/logos/wordcounter_white.png,f
+databasic/static/img/logos/wtf.png,f
+databasic/static/img/logos/wtf@2x.png,f
+databasic/static/img/logos/wtfcsv.png,f
+databasic/static/img/logos/wtfcsv_white.png,f
+databasic/static/img/photos,d
+databasic/static/img/photos/home1.png,f
+databasic/static/img/photos/home2.png,f
+databasic/static/img/photos/home3.png,f
+databasic/static/img/photos/home4.png,f
+databasic/static/img/photos/home5.png,f
+databasic/static/img/photos/home6.png,f
+databasic/static/img/samediff-sheet-thumbnail.jpg,f
+databasic/static/img/wordcounter-sheet-thumbnail.jpg,f
+databasic/static/img/wtfcsv-sheet-thumbnail.jpg,f
+databasic/static/js,d
+databasic/static/js/connectthedots-validate.js,f
+databasic/static/js/connectthedots.js,f
+databasic/static/js/lib,d
+databasic/static/js/lib/Gettext.js,f
+databasic/static/js/lib/Gettext.min.js,f
+databasic/static/js/lib/additional-methods.min.js,f
+databasic/static/js/lib/bootstrap.js,f
+databasic/static/js/lib/bootstrap.min.js,f
+databasic/static/js/lib/d3.layout.cloud.js,f
+databasic/static/js/lib/d3.min.js,f
+databasic/static/js/lib/d3.tip.js,f
+databasic/static/js/lib/highcharts.js,f
+databasic/static/js/lib/highcharts.src.js,f
+databasic/static/js/lib/jquery.flip.min.js,f
+databasic/static/js/lib/jquery.floatThead-slim.min.js,f
+databasic/static/js/lib/jquery.js,f
+databasic/static/js/lib/jquery.validate.min.js,f
+databasic/static/js/lib/saveSvgAsPng.js,f
+databasic/static/js/lib/underscore.min.js,f
+databasic/static/js/samediff-validate.js,f
+databasic/static/js/samediff.js,f
+databasic/static/js/tool.js,f
+databasic/static/js/wordcounter-validate.js,f
+databasic/static/js/wtfcsv-validate.js,f
+databasic/static/sass,d
+databasic/static/sass/_base.scss,f
+databasic/static/sass/_results.scss,f
+databasic/static/sass/_tool.scss,f
+databasic/static/sass/connectthedots-results.scss,f
+databasic/static/sass/connectthedots.scss,f
+databasic/static/sass/culture.scss,f
+databasic/static/sass/home.scss,f
+databasic/static/sass/layout,d
+databasic/static/sass/layout/_footer.scss,f
+databasic/static/sass/layout/_header.scss,f
+databasic/static/sass/layout/_nav.scss,f
+databasic/static/sass/modules,d
+databasic/static/sass/modules/_input.scss,f
+databasic/static/sass/modules/_mixins.scss,f
+databasic/static/sass/samediff-results.scss,f
+databasic/static/sass/samediff.scss,f
+databasic/static/sass/settings,d
+databasic/static/sass/settings/_colors.scss,f
+databasic/static/sass/settings/_fonts.scss,f
+databasic/static/sass/themes,d
+databasic/static/sass/themes/blue-theme.scss,f
+databasic/static/sass/themes/default-theme.scss,f
+databasic/static/sass/themes/green-theme.scss,f
+databasic/static/sass/themes/home-theme.scss,f
+databasic/static/sass/themes/red-theme.scss,f
+databasic/static/sass/themes/yellow-theme.scss,f
+databasic/static/sass/wordcounter-results.scss,f
+databasic/static/sass/wordcounter.scss,f
+databasic/static/sass/wtfcsv-results.scss,f
+databasic/static/sass/wtfcsv.scss,f
+databasic/tasks.py,f
+databasic/templates,d
+databasic/templates/_language_selector.html,f
+databasic/templates/base.html,f
+databasic/templates/connectthedots,d
+databasic/templates/connectthedots/connectthedots.html,f
+databasic/templates/connectthedots/no_results.html,f
+databasic/templates/connectthedots/results.html,f
+databasic/templates/culture,d
+databasic/templates/culture/connections.html,f
+databasic/templates/culture/convince.html,f
+databasic/templates/culture/culture.html,f
+databasic/templates/culture/culture_activity_base.html,f
+databasic/templates/culture/culture_base.html,f
+databasic/templates/culture/deconstruct.html,f
+databasic/templates/culture/paper_spreadsheet.html,f
+databasic/templates/culture/questions.html,f
+databasic/templates/culture/remix.html,f
+databasic/templates/culture/sculpture.html,f
+databasic/templates/culture/sketch.html,f
+databasic/templates/culture/storybook.html,f
+databasic/templates/culture/testimonials.html,f
+databasic/templates/culture/word_webs.html,f
+databasic/templates/footer.html,f
+databasic/templates/header_base.html,f
+databasic/templates/home,d
+databasic/templates/home/index.html,f
+databasic/templates/home_header.html,f
+databasic/templates/macros.html,f
+databasic/templates/no_results.html,f
+databasic/templates/samediff,d
+databasic/templates/samediff/no_results.html,f
+databasic/templates/samediff/results.html,f
+databasic/templates/samediff/samediff.html,f
+databasic/templates/scripts.html,f
+databasic/templates/tool_base.html,f
+databasic/templates/tool_header.html,f
+databasic/templates/wordcounter,d
+databasic/templates/wordcounter/no_results.html,f
+databasic/templates/wordcounter/results.html,f
+databasic/templates/wordcounter/run-activity.html,f
+databasic/templates/wordcounter/wordcounter.html,f
+databasic/templates/wtfcsv,d
+databasic/templates/wtfcsv/no_results.html,f
+databasic/templates/wtfcsv/results.html,f
+databasic/templates/wtfcsv/wtfcsv.html,f
+databasic/translations,d
+databasic/translations/cy,d
+databasic/translations/cy/LC_MESSAGES,d
+databasic/translations/cy/LC_MESSAGES/messages.json,f
+databasic/translations/cy/LC_MESSAGES/messages.mo,f
+databasic/translations/cy/LC_MESSAGES/messages.po,f
+databasic/translations/da,d
+databasic/translations/da/LC_MESSAGES,d
+databasic/translations/da/LC_MESSAGES/messages.json,f
+databasic/translations/da/LC_MESSAGES/messages.mo,f
+databasic/translations/da/LC_MESSAGES/messages.po,f
+databasic/translations/en_CY,d
+databasic/translations/en_CY/LC_MESSAGES,d
+databasic/translations/en_CY/LC_MESSAGES/messages.json,f
+databasic/translations/en_CY/LC_MESSAGES/messages.mo,f
+databasic/translations/en_CY/LC_MESSAGES/messages.po,f
+databasic/translations/es,d
+databasic/translations/es/LC_MESSAGES,d
+databasic/translations/es/LC_MESSAGES/messages.json,f
+databasic/translations/es/LC_MESSAGES/messages.mo,f
+databasic/translations/es/LC_MESSAGES/messages.po,f
+databasic/translations/pt,d
+databasic/translations/pt/LC_MESSAGES,d
+databasic/translations/pt/LC_MESSAGES/messages.json,f
+databasic/translations/pt/LC_MESSAGES/messages.mo,f
+databasic/translations/pt/LC_MESSAGES/messages.po,f
+databasic/views,d
+databasic/views/__init__.py,f
+databasic/views/connectthedots.py,f
+databasic/views/culture.py,f
+databasic/views/home.py,f
+databasic/views/samediff.py,f
+databasic/views/wordcounter.py,f
+databasic/views/wtfcsv.py,f
+dbutils.py,f
+install.sh,f
+nginx.conf.sigil,f
+nltk.txt,f
+requirements.txt,f
+run.py,f
+scripts,d
+scripts/__init__.py,f
+scripts/init_samples.py,f
+server.wsgi,f
+setup.py,f
+setup.txt,f
+showlocales.py,f
+start.sh,f
+test.py,f
+translations-add-language.sh,f
+translations-compile.sh,f
+translations-init-RUN-ONLY-ONCE.sh,f
+translations-update.sh,f

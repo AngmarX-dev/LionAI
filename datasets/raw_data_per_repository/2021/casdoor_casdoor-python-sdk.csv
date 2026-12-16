@@ -1,0 +1,13 @@
+.gitignore,f
+LICENSE,f
+README.md,f
+pyproject.toml,f
+setup.cfg,f
+src,d
+src/oauth,d
+src/oauth/__init__.py,f
+src/oauth/main.py,f
+src/oauth/user.py,f
+src/tests,d
+src/tests/__init__.py,f
+src/tests/test_oauth.py,f

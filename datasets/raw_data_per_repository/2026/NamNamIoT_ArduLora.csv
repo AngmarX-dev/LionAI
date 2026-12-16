@@ -1,0 +1,93 @@
+.gitignore,f
+Case box 3D board,d
+Case box 3D board/Ardulora.step,f
+Case box 3D board/BOT.step,f
+Case box 3D board/Body_dimentions.png,f
+Case box 3D board/Full.step,f
+Case box 3D board/Lid_dimentions.png,f
+Case box 3D board/TOP.step,f
+Case box 3D board/View1.png,f
+Case box 3D board/View2.png,f
+Case box 3D board/View3.png,f
+Case box 3D board/View4.png,f
+Case box 3D board/View5.png,f
+LICENSE,f
+LoraWan guide.md,f
+README.md,f
+README_for_AI.md,f
+Rak2Ra02.md,f
+Software_setup.md,f
+Source hardware.md,f
+examples,d
+examples/Arduino_Analog,d
+examples/Arduino_Analog/Arduino_Analog.ino,f
+examples/Arduino_Digital,d
+examples/Arduino_Digital/Arduino_Digital.ino,f
+examples/Arduino_Time,d
+examples/Arduino_Time/Arduino_Time.ino,f
+examples/BH1750,d
+examples/BH1750/BH1750.ino,f
+examples/GPS,d
+examples/GPS/GPS.ino,f
+examples/LoRaWan_ABP,d
+examples/LoRaWan_ABP/LoRaWan_ABP.ino,f
+examples/LoRaWan_Class_B,d
+examples/LoRaWan_Class_B/LoRaWan_Class_B.ino,f
+examples/LoRaWan_Info,d
+examples/LoRaWan_Info/LoRaWan_Info.ino,f
+examples/LoRaWan_Multicast,d
+examples/LoRaWan_Multicast/LoRaWan_Multicast.ino,f
+examples/LoRaWan_OTAA,d
+examples/LoRaWan_OTAA/LoRaWan_OTAA.ino,f
+examples/LoRa_P2P,d
+examples/LoRa_P2P/LoRa_P2P.ino,f
+examples/LoRa_P2P_Rx,d
+examples/LoRa_P2P_Rx/LoRa_P2P_Rx.ino,f
+examples/LoRa_P2P_Tx,d
+examples/LoRa_P2P_Tx/LoRa_P2P_Tx.ino,f
+examples/Lora_Modbus,d
+examples/Lora_Modbus/Lora_Modbus.ino,f
+examples/Lora_Modbus/function.cpp,f
+examples/Lora_Modbus/function.h,f
+examples/ModbusRTU_Master,d
+examples/ModbusRTU_Master/Canopus_Modbus.cpp,f
+examples/ModbusRTU_Master/Canopus_Modbus.h,f
+examples/ModbusRTU_Master/ModbusRTU_Master.ino,f
+examples/ModbusRTU_Master/util,d
+examples/ModbusRTU_Master/util/crc16.h,f
+examples/ModbusRTU_Master/util/word.h,f
+examples/ModbusRTU_Slave,d
+examples/ModbusRTU_Slave/ModbusRTU_Slave.ino,f
+examples/ModbusRTU_Slave/ModbusRtu.h,f
+examples/ModbusRTU_Slave/modbus.h,f
+examples/ModbusRTU_Slave/modbusDevice.cpp,f
+examples/ModbusRTU_Slave/modbusDevice.h,f
+examples/ModbusRTU_Slave/modbusRegBank.cpp,f
+examples/ModbusRTU_Slave/modbusRegBank.h,f
+examples/ModbusRTU_Slave/modbusSlave.cpp,f
+examples/ModbusRTU_Slave/modbusSlave.h,f
+examples/RAK3172_OTAA,d
+examples/RAK3172_OTAA/README.md,f
+examples/RAK_Thread,d
+examples/RAK_Thread/RAK_Thread.ino,f
+examples/Rak2Ra02,d
+examples/Rak2Ra02/Ra02,d
+examples/Rak2Ra02/Ra02/Ra02,d
+examples/Rak2Ra02/Ra02/Ra02/Ra02.ino,f
+examples/Rak2Ra02/Rak3172,d
+examples/Rak2Ra02/Rak3172/Rak3172.ino,f
+examples/SHT3X,d
+examples/SHT3X/SHT3X.ino,f
+examples/System_General,d
+examples/System_General/System_General.ino,f
+examples/System_Multitasking,d
+examples/System_Multitasking/System_Multitasking.ino,f
+examples/System_Powersave,d
+examples/System_Powersave/System_Powersave.ino,f
+examples/System_Serial_Lock,d
+examples/System_Serial_Lock/System_Serial_Lock.ino,f
+examples/System_Timer,d
+examples/System_Timer/System_Timer.ino,f
+library.properties,f
+src,d
+src/ArduLora.h,f

@@ -1,0 +1,227 @@
+.github,d
+.github/FUNDING.yml,f
+.gitignore,f
+Docs,d
+Docs/LoadifyEngine.md,f
+LICENSE,f
+Loadify.xcodeproj,d
+Loadify.xcodeproj/project.pbxproj,f
+Loadify.xcodeproj/project.xcworkspace,d
+Loadify.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Loadify.xcodeproj/project.xcworkspace/xcshareddata,d
+Loadify.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Loadify.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+Loadify.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+Loadify.xcodeproj/project.xcworkspace/xcuserdata,d
+Loadify.xcodeproj/project.xcworkspace/xcuserdata/vishweshwaran.xcuserdatad,d
+Loadify.xcodeproj/project.xcworkspace/xcuserdata/vishweshwaran.xcuserdatad/IDEFindNavigatorScopes.plist,f
+Loadify.xcodeproj/xcshareddata,d
+Loadify.xcodeproj/xcshareddata/xcschemes,d
+Loadify.xcodeproj/xcshareddata/xcschemes/Loadify Debug.xcscheme,f
+Loadify.xcodeproj/xcshareddata/xcschemes/Loadify.xcscheme,f
+Loadify.xcodeproj/xcshareddata/xcschemes/LoadifyTests.xcscheme,f
+Loadify.xcodeproj/xcuserdata,d
+Loadify.xcodeproj/xcuserdata/vishweshwaran.xcuserdatad,d
+Loadify.xcodeproj/xcuserdata/vishweshwaran.xcuserdatad/xcdebugger,d
+Loadify.xcodeproj/xcuserdata/vishweshwaran.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+Loadify,d
+Loadify/App,d
+Loadify/App/Constants,d
+Loadify/App/Constants/ApiError.swift,f
+Loadify/App/Enums,d
+Loadify/App/Enums/DownloadStatus.swift,f
+Loadify/App/Enums/Errors.swift,f
+Loadify/App/Enums/VideoQuality.swift,f
+Loadify/App/LoadifyApp.swift,f
+Loadify/Info.plist,f
+Loadify/Model,d
+Loadify/Model/Instagram,d
+Loadify/Model/Instagram/InstagramDetails.swift,f
+Loadify/Model/YouTube,d
+Loadify/Model/YouTube/YouTubeDetails.swift,f
+Loadify/Others,d
+Loadify/Others/Extensions,d
+Loadify/Others/Extensions/Double+Extension.swift,f
+Loadify/Others/Extensions/Int+Extension.swift,f
+Loadify/Others/Extensions/Logger+Extension.swift,f
+Loadify/Others/Extensions/Sequence+Extension.swift,f
+Loadify/Others/Extensions/String+Extension.swift,f
+Loadify/Others/Extensions/Task+Extension.swift,f
+Loadify/Others/Extensions/UIDevice+Extension.swift,f
+Loadify/Others/Extensions/URLSession+Extension.swift,f
+Loadify/Others/Extensions/View+Extension.swift,f
+Loadify/Others/LoadifyConstants.swift,f
+Loadify/Others/Modifiers,d
+Loadify/Others/Modifiers/CardView.swift,f
+Loadify/Others/Modifiers/CustomButtonStyle.swift,f
+Loadify/Others/Modifiers/FontReducer.swift,f
+Loadify/Others/Modifiers/LoaderBackground.swift,f
+Loadify/Others/Resources,d
+Loadify/Others/Resources/Assets.xcassets,d
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset,d
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/100.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/1024.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/114.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/120.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/128.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/144.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/152.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/16.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/167.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/180.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/20.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/256.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/29.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/32.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/40.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/50.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/512.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/57.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/58.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/60.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/64.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/72.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/76.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/80.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/87.png,f
+Loadify/Others/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors,d
+Loadify/Others/Resources/Assets.xcassets/Colors/AccentColor.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/AccentColor.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/app_background.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/app_background.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/blue_accent.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/blue_accent.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/error_red.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/error_red.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/error_red_gradient.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/error_red_gradient.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/grey_text.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/grey_text.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/success_green.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/success_green.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/success_green_gradient.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/success_green_gradient.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Colors/textfield_background.colorset,d
+Loadify/Others/Resources/Assets.xcassets/Colors/textfield_background.colorset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images,d
+Loadify/Others/Resources/Assets.xcassets/Images/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_horizontal.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_horizontal.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_horizontal.imageset/Logo Horizontal.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_horizontal.imageset/Logo Horizontal@2x.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_horizontal.imageset/Logo Horizontal@3x.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_icon.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_icon.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_icon.imageset/Loadify_Blue.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_icon.imageset/Loadify_Blue@2x.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/loadify_icon.imageset/Loadify_Blue@3x.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/not_found.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/not_found.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/not_found.imageset/Image Not Found.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/not_found.imageset/Image Not Found@2x.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/not_found.imageset/Image Not Found@3x.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media,d
+Loadify/Others/Resources/Assets.xcassets/Images/social media/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/facebook.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/social media/facebook.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/facebook.imageset/facebook.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/instagram.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/social media/instagram.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/instagram.imageset/instagram.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/linkedin.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/social media/linkedin.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/linkedin.imageset/linkedin.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/tik-tok.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/social media/tik-tok.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/tik-tok.imageset/tik-tok.png,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/twitter.imageset,d
+Loadify/Others/Resources/Assets.xcassets/Images/social media/twitter.imageset/Contents.json,f
+Loadify/Others/Resources/Assets.xcassets/Images/social media/twitter.imageset/twitter.png,f
+Loadify/Others/Resources/Launch Screen.storyboard,f
+Loadify/Others/Resources/LoadifyIcon.icon,d
+Loadify/Others/Resources/LoadifyIcon.icon/Assets,d
+Loadify/Others/Resources/LoadifyIcon.icon/Assets/loadify.icon.png,f
+Loadify/Others/Resources/LoadifyIcon.icon/icon.json,f
+Loadify/Preview Content,d
+Loadify/Preview Content/Preview Assets.xcassets,d
+Loadify/Preview Content/Preview Assets.xcassets/Contents.json,f
+Loadify/Protocol,d
+Loadify/Protocol/Protocols.swift,f
+Loadify/Services,d
+Loadify/Services/API,d
+Loadify/Services/API/Downloader.swift,f
+Loadify/Services/FileService.swift,f
+Loadify/Services/ImageLoaderService.swift,f
+Loadify/Services/NetworkRequestable.swift,f
+Loadify/Services/PhotosService.swift,f
+Loadify/Services/ReachablityManager.swift,f
+Loadify/View,d
+Loadify/View/Components,d
+Loadify/View/Components/AppInformationView.swift,f
+Loadify/View/Components/Blur.swift,f
+Loadify/View/Components/ChannelView.swift,f
+Loadify/View/Components/CustomTextField.swift,f
+Loadify/View/Components/DownloadBadge.swift,f
+Loadify/View/Components/DownloadButton.swift,f
+Loadify/View/Components/HUD,d
+Loadify/View/Components/HUD/AlertUI.swift,f
+Loadify/View/Components/HUD/Loader.swift,f
+Loadify/View/Components/ImageView.swift,f
+Loadify/View/Components/InfoView.swift,f
+Loadify/View/Components/LoadifyNavigationBar.swift,f
+Loadify/View/Components/MadeWithSwiftLabel.swift,f
+Loadify/View/Components/MenuButton.swift,f
+Loadify/View/Components/NetworkAlert.swift,f
+Loadify/View/Components/PlatformBadgeView.swift,f
+Loadify/View/DownloaderView.swift,f
+Loadify/View/URLView.swift,f
+Loadify/ViewModel,d
+Loadify/ViewModel/DownloaderViewModel.swift,f
+Loadify/ViewModel/URLViewModel.swift,f
+LoadifyEngine.xcframework,d
+LoadifyEngine.xcframework/Info.plist,f
+LoadifyEngine.xcframework/ios-arm64,d
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework,d
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/Info.plist,f
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/LoadifyEngine,f
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/Modules,d
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule,d
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios.abi.json,f
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios.private.swiftinterface,f
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios.swiftdoc,f
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios.swiftinterface,f
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/README.md,f
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/_CodeSignature,d
+LoadifyEngine.xcframework/ios-arm64/LoadifyEngine.framework/_CodeSignature/CodeResources,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator,d
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework,d
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Info.plist,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/LoadifyEngine,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules,d
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule,d
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios-simulator.abi.json,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios-simulator.swiftdoc,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/arm64-apple-ios-simulator.swiftinterface,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/x86_64-apple-ios-simulator.abi.json,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/x86_64-apple-ios-simulator.swiftdoc,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/Modules/LoadifyEngine.swiftmodule/x86_64-apple-ios-simulator.swiftinterface,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/README.md,f
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/_CodeSignature,d
+LoadifyEngine.xcframework/ios-arm64_x86_64-simulator/LoadifyEngine.framework/_CodeSignature/CodeResources,f
+LoadifyShareExtension,d
+LoadifyShareExtension/Info.plist,f
+LoadifyShareExtension/ShareExtensionView.swift,f
+LoadifyShareExtension/ShareViewController.swift,f
+LoadifyTests,d
+LoadifyTests/Mock,d
+LoadifyTests/Mock/JSON,d
+LoadifyTests/Mock/JSON/instagram_response.json,f
+LoadifyTests/Mock/JSON/youtube_response.json,f
+LoadifyTests/Mock/Mockable.swift,f
+LoadifyTests/VideoDetailsTest.swift,f
+README.md,f

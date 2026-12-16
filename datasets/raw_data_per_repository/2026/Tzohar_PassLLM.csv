@@ -1,0 +1,24 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.gitignore,f
+LICENSE,f
+PassLLM_Demo.ipynb,f
+README.md,f
+app.py,f
+inference.py,f
+models,d
+models/PUT MODEL HERE,f
+requirements.txt,f
+src,d
+src/__init__.py,f
+src/config.py,f
+src/generation_engine.py,f
+src/loader.py,f
+src/model.py,f
+target.jsonl,f
+train.py,f
+training,d
+training/generate_data.py,f
+webui.py,f

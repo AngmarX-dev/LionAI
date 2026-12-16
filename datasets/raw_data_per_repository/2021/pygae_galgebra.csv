@@ -1,0 +1,231 @@
+.circleci,d
+.circleci/config.yml,f
+.gitignore,f
+.lgtm.yml,f
+.mailmap,f
+.zenodo.json,f
+LICENSE,f
+README.md,f
+circle-build-package,f
+doc,d
+doc/Makefile,f
+doc/README.md,f
+doc/_sphinxext,d
+doc/_sphinxext/md_include.py,f
+doc/_sphinxext/releases_hack.py,f
+doc/_static,d
+doc/_static/theme_overrides.css,f
+doc/_templates,d
+doc/_templates/autosummary,d
+doc/_templates/autosummary/module.rst,f
+doc/_templates/layout.html,f
+doc/api.rst,f
+doc/bibliography.rst,f
+doc/books,d
+doc/books/Macdonald,d
+doc/books/Macdonald/Conformal Model.pdf,f
+doc/books/Macdonald/GAlgebraPrimer.pdf,f
+doc/books/Macdonald/README.md,f
+doc/books/bookGA.pdf,f
+doc/books/galgebra.pdf,f
+doc/bundled-resources.rst,f
+doc/changelog.rst,f
+doc/conf.py,f
+doc/galgebra.tex,f
+doc/galgebra_guide.rst,f
+doc/getting-started.rst,f
+doc/images,d
+doc/images/Dop.svg,f
+doc/images/Ltrans.svg,f
+doc/images/LtransInst.svg,f
+doc/images/basic_op.svg,f
+doc/images/basic_op.tex,f
+doc/images/dhestenes.jpg,f
+doc/images/galgebra.svg,f
+doc/images/grad.svg,f
+doc/images/grad.tex,f
+doc/images/grad_cmp.svg,f
+doc/images/grad_cmp.tex,f
+doc/images/n_vector_positive_spherical.svg,f
+doc/images/st4_M3.svg,f
+doc/images/st4_M3.tex,f
+doc/images/submanifold.svg,f
+doc/images/submanifold1.svg,f
+doc/images/wkclifford.jpg,f
+doc/index.rst,f
+doc/installation.rst,f
+doc/make.bat,f
+doc/migration.rst,f
+doc/module-components.rst,f
+doc/old_installation.md,f
+doc/old_introduction.md,f
+doc/python,d
+doc/python/BACCAB.pdf,f
+doc/python/BACCAB.py,f
+doc/python/Dirac.pdf,f
+doc/python/Dirac.py,f
+doc/python/Dop.pdf,f
+doc/python/Dop.py,f
+doc/python/EMWaves.pdf,f
+doc/python/EMWaves.py,f
+doc/python/LinearTrans.pdf,f
+doc/python/LinearTrans.py,f
+doc/python/Ltrans.pdf,f
+doc/python/Ltrans.py,f
+doc/python/Ltrans.tex,f
+doc/python/LtransInst.pdf,f
+doc/python/LtransInst.py,f
+doc/python/ReciprocalBasis.pdf,f
+doc/python/ReciprocalBasis.py,f
+doc/python/SphericalCoordinates.pdf,f
+doc/python/SphericalCoordinates.py,f
+doc/python/TensorDef.py,f
+doc/python/diffops.pdf,f
+doc/python/submanifold.pdf,f
+doc/python/submanifold.py,f
+doc/python/submanifold1.pdf,f
+doc/readthedocs-pip-requirements.txt,f
+doc/refs.bib,f
+doc/sympy-representation.rst,f
+doc/tutorials,d
+doc/tutorials/algebra.nblink,f
+examples,d
+examples/LaTeX,d
+examples/LaTeX/4Derr.pdf,f
+examples/LaTeX/4Derr.py,f
+examples/LaTeX/Dop.pdf,f
+examples/LaTeX/Dop.py,f
+examples/LaTeX/FmtChk.pdf,f
+examples/LaTeX/FmtChk.py,f
+examples/LaTeX/christoffel_symbols.pdf,f
+examples/LaTeX/christoffel_symbols.py,f
+examples/LaTeX/colored_christoffel_symbols.pdf,f
+examples/LaTeX/colored_christoffel_symbols.py,f
+examples/LaTeX/curvi_linear_latex.cprof,f
+examples/LaTeX/curvi_linear_latex.pdf,f
+examples/LaTeX/curvi_linear_latex.py,f
+examples/LaTeX/dchk.pdf,f
+examples/LaTeX/dchk.py,f
+examples/LaTeX/diffeq_sys.pdf,f
+examples/LaTeX/diffeq_sys.py,f
+examples/LaTeX/dirac_derive.pdf,f
+examples/LaTeX/dirac_derive.py,f
+examples/LaTeX/em_waves_latex.pdf,f
+examples/LaTeX/em_waves_latex.py,f
+examples/LaTeX/groups.pdf,f
+examples/LaTeX/groups.py,f
+examples/LaTeX/latex_check.pdf,f
+examples/LaTeX/latex_check.py,f
+examples/LaTeX/lin_tran_check.pdf,f
+examples/LaTeX/lin_tran_check.py,f
+examples/LaTeX/linear_EM_waves.pdf,f
+examples/LaTeX/linear_EM_waves.py,f
+examples/LaTeX/manifold.pdf,f
+examples/LaTeX/manifold.py,f
+examples/LaTeX/matrix_latex.pdf,f
+examples/LaTeX/matrix_latex.py,f
+examples/LaTeX/new_bug_grad_exp.pdf,f
+examples/LaTeX/new_bug_grad_exp.py,f
+examples/LaTeX/physics_check_latex.pdf,f
+examples/LaTeX/physics_check_latex.py,f
+examples/LaTeX/print_check_latex.pdf,f
+examples/LaTeX/print_check_latex.py,f
+examples/LaTeX/products_latex.py,f
+examples/LaTeX/second_derivative.pdf,f
+examples/LaTeX/simple_check_latex.py,f
+examples/LaTeX/simple_test_latex.pdf,f
+examples/LaTeX/slow.py,f
+examples/Macdonald,d
+examples/Macdonald/Algebras.py,f
+examples/Macdonald/README.md,f
+examples/Macdonald/cm3.ipynb,f
+examples/Old Format,d
+examples/Old Format/bad_example.py,f
+examples/Old Format/eval_check.py,f
+examples/Old Format/exp_check.py,f
+examples/Old Format/latex_check.pdf,f
+examples/Old Format/latex_check.py,f
+examples/Old Format/matrix_latex.py,f
+examples/Old Format/mv_setup_options.py,f
+examples/Old Format/outdated,d
+examples/Old Format/outdated/manifold_check.py,f
+examples/Old Format/outdated/manifold_check_latex.py,f
+examples/Old Format/physics_check_latex.pdf,f
+examples/Old Format/physics_check_latex.py,f
+examples/Old Format/print_check_latex.pdf,f
+examples/Old Format/print_check_latex.py,f
+examples/Old Format/prob_not_solenoidal.py,f
+examples/Old Format/products_latex.py,f
+examples/Old Format/reflect_test.pdf,f
+examples/Old Format/reflect_test.py,f
+examples/Old Format/simple_check.py,f
+examples/Old Format/simple_check_latex.py,f
+examples/Old Format/simple_test_latex.pdf,f
+examples/Old Format/spherical_latex.pdf,f
+examples/Old Format/spherical_latex.py,f
+examples/Old Format/terminal_check.py,f
+examples/README.md,f
+examples/Terminal,d
+examples/Terminal/1d_grad.py,f
+examples/Terminal/ConformalConsole.py,f
+examples/Terminal/coefs_test.py,f
+examples/Terminal/exp_check.py,f
+examples/Terminal/lt_check.py,f
+examples/Terminal/lt_test.py,f
+examples/Terminal/mv_setup_options.py,f
+examples/Terminal/prob_not_solenoidal.py,f
+examples/Terminal/reciprocal.py,f
+examples/Terminal/rotations.py,f
+examples/Terminal/terminal_check.py,f
+examples/ipython,d
+examples/ipython/LaTeX.ipynb,f
+examples/ipython/Old Format.ipynb,f
+examples/ipython/Smith Sphere.ipynb,f
+examples/ipython/Terminal.ipynb,f
+examples/ipython/colored_christoffel_symbols.ipynb,f
+examples/ipython/dop.ipynb,f
+examples/ipython/galgebra_ipython_helpers.py,f
+examples/ipython/gr_metrics.ipynb,f
+examples/ipython/gsym-printing.ipynb,f
+examples/ipython/inner_product.ipynb,f
+examples/ipython/printing-galgebra.ipynb,f
+examples/ipython/second_derivative.ipynb,f
+examples/ipython/simple_ga_test.ipynb,f
+examples/ipython/st4.ipynb,f
+examples/ipython/tutorial_algebra.ipynb,f
+examples/ipython/verify_doc_python.ipynb,f
+galgebra,d
+galgebra/__init__.py,f
+galgebra/_backports,d
+galgebra/_backports/__init__.py,f
+galgebra/_backports/typing.py,f
+galgebra/_utils,d
+galgebra/_utils/__init__.py,f
+galgebra/_utils/cached_property.py,f
+galgebra/_utils/kwarg_parser.py,f
+galgebra/_utils/parser.py,f
+galgebra/_utils/printable.py,f
+galgebra/_version.py,f
+galgebra/atoms.py,f
+galgebra/deprecated.py,f
+galgebra/dop.py,f
+galgebra/ga.py,f
+galgebra/lt.py,f
+galgebra/metric.py,f
+galgebra/mv.py,f
+galgebra/printer.py,f
+galgebra/utils.py,f
+readthedocs.yml,f
+setup.cfg,f
+setup.py,f
+test,d
+test/.nbval_sanitize.cfg,f
+test/README.md,f
+test/__init__.py,f
+test/test_differential_ops.py,f
+test/test_lt.py,f
+test/test_misc.py,f
+test/test_mv.py,f
+test/test_printer.py,f
+test/test_test.py,f
+test_requirements.txt,f

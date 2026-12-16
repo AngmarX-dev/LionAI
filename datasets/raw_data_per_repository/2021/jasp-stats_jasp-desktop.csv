@@ -1,0 +1,1465 @@
+.editorconfig,f
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE.md,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/issues-reported-here-will-not-be-looked-into--.md,f
+.github/PULL_REQUEST_TEMPLATE.md,f
+.github/workflows,d
+.github/workflows/translations.yml,f
+.gitignore,f
+.gitmodules,f
+CHANGES.md,f
+CONTRIBUTING.md,f
+COPYING.txt,f
+Common,d
+Common/Common.pro,f
+Common/appinfo.cpp,f
+Common/appinfo.h,f
+Common/archivereader.cpp,f
+Common/archivereader.h,f
+Common/column.cpp,f
+Common/column.h,f
+Common/columns.cpp,f
+Common/columns.h,f
+Common/common.h,f
+Common/datablock.cpp,f
+Common/datablock.h,f
+Common/dataset.cpp,f
+Common/dataset.h,f
+Common/dirs.cpp,f
+Common/dirs.h,f
+Common/enginedefinitions.cpp,f
+Common/enginedefinitions.h,f
+Common/ipcchannel.cpp,f
+Common/ipcchannel.h,f
+Common/jaspColumnEncoder,commit
+Common/jsonredirect.h,f
+Common/label.cpp,f
+Common/label.h,f
+Common/labels.cpp,f
+Common/labels.h,f
+Common/log.cpp,f
+Common/log.h,f
+Common/processinfo.cpp,f
+Common/processinfo.h,f
+Common/r_functionwhitelist.cpp,f
+Common/r_functionwhitelist.h,f
+Common/sharedmemory.cpp,f
+Common/sharedmemory.h,f
+Common/tempfiles.cpp,f
+Common/tempfiles.h,f
+Common/timers.cpp,f
+Common/timers.h,f
+Common/utilenums.cpp,f
+Common/utilenums.h,f
+Common/utils.cpp,f
+Common/utils.h,f
+Common/version.cpp,f
+Common/version.h,f
+Desktop,d
+Desktop/Desktop.pro,f
+Desktop/analysis,d
+Desktop/analysis/analyses.cpp,f
+Desktop/analysis/analyses.h,f
+Desktop/analysis/analysis.cpp,f
+Desktop/analysis/analysis.h,f
+Desktop/analysis/analysisform.cpp,f
+Desktop/analysis/analysisform.h,f
+Desktop/analysis/boundcontrol.h,f
+Desktop/analysis/boundcontrolbase.cpp,f
+Desktop/analysis/boundcontrolbase.h,f
+Desktop/analysis/jaspcontrol.cpp,f
+Desktop/analysis/jaspcontrol.h,f
+Desktop/analysis/jaspdoublevalidator.cpp,f
+Desktop/analysis/jaspdoublevalidator.h,f
+Desktop/analysis/knownissues.cpp,f
+Desktop/analysis/knownissues.h,f
+Desktop/analysis/term.cpp,f
+Desktop/analysis/term.h,f
+Desktop/analysis/terms.cpp,f
+Desktop/analysis/terms.h,f
+Desktop/analysis/variableinfo.h,f
+Desktop/components,d
+Desktop/components/JASP,d
+Desktop/components/JASP/Controls,d
+Desktop/components/JASP/Controls/AddColumnField.qml,f
+Desktop/components/JASP/Controls/AssignButton.qml,f
+Desktop/components/JASP/Controls/AssignedPairsVariablesList.qml,f
+Desktop/components/JASP/Controls/AssignedRepeatedMeasuresCells.qml,f
+Desktop/components/JASP/Controls/AssignedVariablesList.qml,f
+Desktop/components/JASP/Controls/AvailableVariablesList.qml,f
+Desktop/components/JASP/Controls/Button.qml,f
+Desktop/components/JASP/Controls/CIField.qml,f
+Desktop/components/JASP/Controls/CheckBox.qml,f
+Desktop/components/JASP/Controls/ColumnLayout.qml,f
+Desktop/components/JASP/Controls/ComboBox.qml,f
+Desktop/components/JASP/Controls/ComponentsList.qml,f
+Desktop/components/JASP/Controls/ComputedColumnField.qml,f
+Desktop/components/JASP/Controls/DoubleField.qml,f
+Desktop/components/JASP/Controls/ExpanderButton.qml,f
+Desktop/components/JASP/Controls/FactorLevelList.qml,f
+Desktop/components/JASP/Controls/FileSelector.qml,f
+Desktop/components/JASP/Controls/Form.qml,f
+Desktop/components/JASP/Controls/FormulaField.qml,f
+Desktop/components/JASP/Controls/GridLayout.qml,f
+Desktop/components/JASP/Controls/GroupBox.qml,f
+Desktop/components/JASP/Controls/HelpButton.qml,f
+Desktop/components/JASP/Controls/InputListView.qml,f
+Desktop/components/JASP/Controls/IntegerField.qml,f
+Desktop/components/JASP/Controls/JAGSTextArea.qml,f
+Desktop/components/JASP/Controls/JASPDataView.qml,f
+Desktop/components/JASP/Controls/JASPScrollBar.qml,f
+Desktop/components/JASP/Controls/Label.qml,f
+Desktop/components/JASP/Controls/ModelTermsList.qml,f
+Desktop/components/JASP/Controls/PercentField.qml,f
+Desktop/components/JASP/Controls/RadioButton.qml,f
+Desktop/components/JASP/Controls/RadioButtonGroup.qml,f
+Desktop/components/JASP/Controls/RowLayout.qml,f
+Desktop/components/JASP/Controls/Slider.qml,f
+Desktop/components/JASP/Controls/Switch.qml,f
+Desktop/components/JASP/Controls/TabView.qml,f
+Desktop/components/JASP/Controls/TableView.qml,f
+Desktop/components/JASP/Controls/Text.qml,f
+Desktop/components/JASP/Controls/TextArea.qml,f
+Desktop/components/JASP/Controls/TextField.qml,f
+Desktop/components/JASP/Controls/VariablesForm.qml,f
+Desktop/components/JASP/Controls/VariablesList.qml,f
+Desktop/components/JASP/Controls/qmldir,f
+Desktop/components/JASP/Controls/tableviewcolumn.qmodel,f
+Desktop/components/JASP/Theme,d
+Desktop/components/JASP/Theme/DarkTheme.qml,f
+Desktop/components/JASP/Theme/Theme.qml,f
+Desktop/components/JASP/Theme/qmldir,f
+Desktop/components/JASP/Widgets,d
+Desktop/components/JASP/Widgets/AboutWindow.qml,f
+Desktop/components/JASP/Widgets/AnalysisFormExpander.qml,f
+Desktop/components/JASP/Widgets/AnalysisForms.qml,f
+Desktop/components/JASP/Widgets/BasicTableViewJasp.qml,f
+Desktop/components/JASP/Widgets/BasicThreeButtonTableView.qml,f
+Desktop/components/JASP/Widgets/BayesFactorType.qml,f
+Desktop/components/JASP/Widgets/Chi2TestTableView.qml,f
+Desktop/components/JASP/Widgets/ComputeColumnWindow.qml,f
+Desktop/components/JASP/Widgets/ContrastsList.qml,f
+Desktop/components/JASP/Widgets/ControlErrorMessage.qml,f
+Desktop/components/JASP/Widgets/CreateComputeColumnDialog.qml,f
+Desktop/components/JASP/Widgets/CrossButton.qml,f
+Desktop/components/JASP/Widgets/CustomContrastsTableView.qml,f
+Desktop/components/JASP/Widgets/CustomMenu.qml,f
+Desktop/components/JASP/Widgets/DataPanel.qml,f
+Desktop/components/JASP/Widgets/DataTableView.qml,f
+Desktop/components/JASP/Widgets/Divider.qml,f
+Desktop/components/JASP/Widgets/FactorsForm.qml,f
+Desktop/components/JASP/Widgets/FactorsList.qml,f
+Desktop/components/JASP/Widgets/FileMenu,d
+Desktop/components/JASP/Widgets/FileMenu/BreadCrumbs.qml,f
+Desktop/components/JASP/Widgets/FileMenu/Computer.qml,f
+Desktop/components/JASP/Widgets/FileMenu/CurrentFile.qml,f
+Desktop/components/JASP/Widgets/FileMenu/DataLibrary.qml,f
+Desktop/components/JASP/Widgets/FileMenu/DataLibraryBreadCrumbs.qml,f
+Desktop/components/JASP/Widgets/FileMenu/FileList.qml,f
+Desktop/components/JASP/Widgets/FileMenu/FileMenu.qml,f
+Desktop/components/JASP/Widgets/FileMenu/ListItem.qml,f
+Desktop/components/JASP/Widgets/FileMenu/MenuHeader.qml,f
+Desktop/components/JASP/Widgets/FileMenu/OSF.qml,f
+Desktop/components/JASP/Widgets/FileMenu/OSFLogin.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsAdvanced.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsData.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsGroupRect.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsMissingValues.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsResults.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsTextInput.qml,f
+Desktop/components/JASP/Widgets/FileMenu/PrefsUI.qml,f
+Desktop/components/JASP/Widgets/FileMenu/RecentFiles.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor,d
+Desktop/components/JASP/Widgets/FilterConstructor/ColumnDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/ColumnsSelector.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/ComputedColumnsConstructor.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/DragGeneric.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/DropSpot.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/DropTrash.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/ElementView.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/FilterConstructor.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/FilterConstructor.qmlc,f
+Desktop/components/JASP/Widgets/FilterConstructor/Function.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/FunctionDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/JASPColumn.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/JSONtoFormulas.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/Number.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/NumberDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/Operator.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorSelector.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorSelectorComputedColumns.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorVertical.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/OperatorVerticalDrag.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/String.qml,f
+Desktop/components/JASP/Widgets/FilterConstructor/StringDrag.qml,f
+Desktop/components/JASP/Widgets/FilterWindow.qml,f
+Desktop/components/JASP/Widgets/HelpWindow.qml,f
+Desktop/components/JASP/Widgets/ImageInverter.qml,f
+Desktop/components/JASP/Widgets/JASPDataView.qml,f
+Desktop/components/JASP/Widgets/JASPMouseAreaToolTipped.qml,f
+Desktop/components/JASP/Widgets/JagsTableView.qml,f
+Desktop/components/JASP/Widgets/LoadingIndicator.qml,f
+Desktop/components/JASP/Widgets/MainPage.qml,f
+Desktop/components/JASP/Widgets/MainWindow.qml,f
+Desktop/components/JASP/Widgets/MenuButton.qml,f
+Desktop/components/JASP/Widgets/MessageBox.qml,f
+Desktop/components/JASP/Widgets/ModuleInstaller.qml,f
+Desktop/components/JASP/Widgets/ModulesMenu.qml,f
+Desktop/components/JASP/Widgets/PlotEditor,d
+Desktop/components/JASP/Widgets/PlotEditor/PlotEditingAxis.qml,f
+Desktop/components/JASP/Widgets/PlotEditor/PlotEditor.qml,f
+Desktop/components/JASP/Widgets/ProgressBarHolder.qml,f
+Desktop/components/JASP/Widgets/RCommanderWindow.qml,f
+Desktop/components/JASP/Widgets/RectangularButton.qml,f
+Desktop/components/JASP/Widgets/Ribbon,d
+Desktop/components/JASP/Widgets/Ribbon/MenuArrowButton.qml,f
+Desktop/components/JASP/Widgets/Ribbon/RibbonBar.qml,f
+Desktop/components/JASP/Widgets/Ribbon/RibbonButton.qml,f
+Desktop/components/JASP/Widgets/Ribbon/Ribbons.qml,f
+Desktop/components/JASP/Widgets/RoundedButton.qml,f
+Desktop/components/JASP/Widgets/SaveDiscardCancelDialog.qml,f
+Desktop/components/JASP/Widgets/SetSeed.qml,f
+Desktop/components/JASP/Widgets/SimpleTableView.qml,f
+Desktop/components/JASP/Widgets/SortMenuButton.qml,f
+Desktop/components/JASP/Widgets/SpinBox.qml,f
+Desktop/components/JASP/Widgets/SplitHandle.qml,f
+Desktop/components/JASP/Widgets/SubjectivePriors.qml,f
+Desktop/components/JASP/Widgets/TableViewJasp.qml,f
+Desktop/components/JASP/Widgets/TableViewStyleJasp.qml,f
+Desktop/components/JASP/Widgets/UIScaleNotifier.qml,f
+Desktop/components/JASP/Widgets/VariablesWindow.qml,f
+Desktop/components/JASP/Widgets/WelcomePage.qml,f
+Desktop/components/JASP/Widgets/qmldir,f
+Desktop/data,d
+Desktop/data/asyncloader.cpp,f
+Desktop/data/asyncloader.h,f
+Desktop/data/asyncloaderthread.cpp,f
+Desktop/data/asyncloaderthread.h,f
+Desktop/data/columnsmodel.cpp,f
+Desktop/data/columnsmodel.h,f
+Desktop/data/computedcolumn.cpp,f
+Desktop/data/computedcolumn.h,f
+Desktop/data/computedcolumns.cpp,f
+Desktop/data/computedcolumns.h,f
+Desktop/data/computedcolumnsmodel.cpp,f
+Desktop/data/computedcolumnsmodel.h,f
+Desktop/data/datasetloader.cpp,f
+Desktop/data/datasetloader.h,f
+Desktop/data/datasetpackage.cpp,f
+Desktop/data/datasetpackage.h,f
+Desktop/data/datasettablemodel.cpp,f
+Desktop/data/datasettablemodel.h,f
+Desktop/data/datasettableproxy.cpp,f
+Desktop/data/datasettableproxy.h,f
+Desktop/data/exporters,d
+Desktop/data/exporters/dataexporter.cpp,f
+Desktop/data/exporters/dataexporter.h,f
+Desktop/data/exporters/exporter.cpp,f
+Desktop/data/exporters/exporter.h,f
+Desktop/data/exporters/jaspexporter.cpp,f
+Desktop/data/exporters/jaspexporter.h,f
+Desktop/data/exporters/odsexporter.cpp,f
+Desktop/data/exporters/odsexporter.h,f
+Desktop/data/exporters/resultexporter.cpp,f
+Desktop/data/exporters/resultexporter.h,f
+Desktop/data/fileevent.cpp,f
+Desktop/data/fileevent.h,f
+Desktop/data/filtermodel.cpp,f
+Desktop/data/filtermodel.h,f
+Desktop/data/importers,d
+Desktop/data/importers/csv.cpp,f
+Desktop/data/importers/csv.h,f
+Desktop/data/importers/csvimportcolumn.cpp,f
+Desktop/data/importers/csvimportcolumn.h,f
+Desktop/data/importers/csvimporter.cpp,f
+Desktop/data/importers/csvimporter.h,f
+Desktop/data/importers/importcolumn.cpp,f
+Desktop/data/importers/importcolumn.h,f
+Desktop/data/importers/importdataset.cpp,f
+Desktop/data/importers/importdataset.h,f
+Desktop/data/importers/importer.cpp,f
+Desktop/data/importers/importer.h,f
+Desktop/data/importers/jaspimporter.cpp,f
+Desktop/data/importers/jaspimporter.h,f
+Desktop/data/importers/ods,d
+Desktop/data/importers/ods/odsimportcolumn.cpp,f
+Desktop/data/importers/ods/odsimportcolumn.h,f
+Desktop/data/importers/ods/odsimportdataset.cpp,f
+Desktop/data/importers/ods/odsimportdataset.h,f
+Desktop/data/importers/ods/odssheetcell.cpp,f
+Desktop/data/importers/ods/odssheetcell.h,f
+Desktop/data/importers/ods/odstypes.cpp,f
+Desktop/data/importers/ods/odstypes.h,f
+Desktop/data/importers/ods/odsxmlcontentshandler.cpp,f
+Desktop/data/importers/ods/odsxmlcontentshandler.h,f
+Desktop/data/importers/ods/odsxmlhandler.cpp,f
+Desktop/data/importers/ods/odsxmlhandler.h,f
+Desktop/data/importers/ods/odsxmlmanifesthandler.cpp,f
+Desktop/data/importers/ods/odsxmlmanifesthandler.h,f
+Desktop/data/importers/odsimporter.cpp,f
+Desktop/data/importers/odsimporter.h,f
+Desktop/data/importers/readstat,d
+Desktop/data/importers/readstat/readstat.h,f
+Desktop/data/importers/readstat/readstat_custom_io.cpp,f
+Desktop/data/importers/readstat/readstat_custom_io.h,f
+Desktop/data/importers/readstat/readstat_io_unistd.h,f
+Desktop/data/importers/readstat/readstat_windows_helper.h,f
+Desktop/data/importers/readstat/readstatimportcolumn.cpp,f
+Desktop/data/importers/readstat/readstatimportcolumn.h,f
+Desktop/data/importers/readstat/readstatimportdataset.cpp,f
+Desktop/data/importers/readstat/readstatimportdataset.h,f
+Desktop/data/importers/readstatimporter.cpp,f
+Desktop/data/importers/readstatimporter.h,f
+Desktop/data/labelfiltergenerator.cpp,f
+Desktop/data/labelfiltergenerator.h,f
+Desktop/data/labelmodel.cpp,f
+Desktop/data/labelmodel.h,f
+Desktop/engine,d
+Desktop/engine/enginerepresentation.cpp,f
+Desktop/engine/enginerepresentation.h,f
+Desktop/engine/enginesync.cpp,f
+Desktop/engine/enginesync.h,f
+Desktop/engine/rscriptstore.h,f
+Desktop/gui,d
+Desktop/gui/aboutmodel.cpp,f
+Desktop/gui/aboutmodel.h,f
+Desktop/gui/columntypesmodel.cpp,f
+Desktop/gui/columntypesmodel.h,f
+Desktop/gui/jaspversionchecker.cpp,f
+Desktop/gui/jaspversionchecker.h,f
+Desktop/gui/messageforwarder.cpp,f
+Desktop/gui/messageforwarder.h,f
+Desktop/gui/preferencesmodel.cpp,f
+Desktop/gui/preferencesmodel.h,f
+Desktop/html,d
+Desktop/html/css,d
+Desktop/html/css/bootstrap.min.css,f
+Desktop/html/css/darkTheme-jasp.css,f
+Desktop/html/css/etch.css,f
+Desktop/html/css/images,d
+Desktop/html/css/images/animated-overlay.gif,f
+Desktop/html/css/images/darkTheme,d
+Desktop/html/css/images/darkTheme/arrowsmalldownbtn.png,f
+Desktop/html/css/images/darkTheme/closer.png,f
+Desktop/html/css/images/darkTheme/collapse.png,f
+Desktop/html/css/images/darkTheme/empty-plot.png,f
+Desktop/html/css/images/darkTheme/expand.png,f
+Desktop/html/css/images/darkTheme/menu-indicator.svg,f
+Desktop/html/css/images/darkTheme/resizer.png,f
+Desktop/html/css/images/darkTheme/running-large.gif,f
+Desktop/html/css/images/darkTheme/running.gif,f
+Desktop/html/css/images/darkTheme/waiting-large.png,f
+Desktop/html/css/images/darkTheme/waiting.gif,f
+Desktop/html/css/images/darkTheme/waiting.svg,f
+Desktop/html/css/images/editor_icons.png,f
+Desktop/html/css/images/lightTheme,d
+Desktop/html/css/images/lightTheme/arrowsmalldownbtn.png,f
+Desktop/html/css/images/lightTheme/closer.png,f
+Desktop/html/css/images/lightTheme/collapse.png,f
+Desktop/html/css/images/lightTheme/empty-plot.png,f
+Desktop/html/css/images/lightTheme/expand.png,f
+Desktop/html/css/images/lightTheme/menu-indicator.svg,f
+Desktop/html/css/images/lightTheme/resizer.png,f
+Desktop/html/css/images/lightTheme/running-large.gif,f
+Desktop/html/css/images/lightTheme/running.gif,f
+Desktop/html/css/images/lightTheme/waiting-large.png,f
+Desktop/html/css/images/lightTheme/waiting.gif,f
+Desktop/html/css/images/lightTheme/waiting.svg,f
+Desktop/html/css/images/ui-bg_flat_0_aaaaaa_40x100.png,f
+Desktop/html/css/images/ui-bg_flat_75_ffffff_40x100.png,f
+Desktop/html/css/images/ui-bg_glass_55_fbf9ee_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_65_ffffff_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_75_dadada_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_75_e6e6e6_1x400.png,f
+Desktop/html/css/images/ui-bg_glass_95_fef1ec_1x400.png,f
+Desktop/html/css/images/ui-bg_highlight-soft_75_cccccc_1x100.png,f
+Desktop/html/css/images/ui-icons_222222_256x240.png,f
+Desktop/html/css/images/ui-icons_2e83ff_256x240.png,f
+Desktop/html/css/images/ui-icons_454545_256x240.png,f
+Desktop/html/css/images/ui-icons_888888_256x240.png,f
+Desktop/html/css/images/ui-icons_cd0a0a_256x240.png,f
+Desktop/html/css/jasp.css,f
+Desktop/html/css/jquery-ui-1.10.1.custom.css,f
+Desktop/html/css/lightTheme-jasp.css,f
+Desktop/html/css/printing.css,f
+Desktop/html/css/quill.snow.css,f
+Desktop/html/html.qrc,f
+Desktop/html/img,d
+Desktop/html/img/jasp-logo-black.svg,f
+Desktop/html/img/jasp-logo.svg,f
+Desktop/html/img/jasp-wave-down-blue-120-squat.svg,f
+Desktop/html/img/jasp-wave-down-blue-120.svg,f
+Desktop/html/img/jasp-wave-down-blue-150.svg,f
+Desktop/html/img/jasp-wave-up-green-100.svg,f
+Desktop/html/img/jasp-wave-up-green-120.svg,f
+Desktop/html/img/snow.gif,f
+Desktop/html/img/ul-orange-dot.png,f
+Desktop/html/index.html,f
+Desktop/html/js,d
+Desktop/html/js/analyses.js,f
+Desktop/html/js/analysis.js,f
+Desktop/html/js/backbone-1.1.2.js,f
+Desktop/html/js/collection.js,f
+Desktop/html/js/column.js,f
+Desktop/html/js/etch.js,f
+Desktop/html/js/htmlNode.js,f
+Desktop/html/js/image.js,f
+Desktop/html/js/jaspwidgets.js,f
+Desktop/html/js/jquery-1.9.1.js,f
+Desktop/html/js/jquery-ui-1.10.1.custom.js,f
+Desktop/html/js/jquery-ui-1.10.1.custom.min.js,f
+Desktop/html/js/main.js,f
+Desktop/html/js/mrkdwn.js,f
+Desktop/html/js/object.js,f
+Desktop/html/js/quill.js,f
+Desktop/html/js/qwebchannel.js,f
+Desktop/html/js/table.js,f
+Desktop/html/js/underscore-min.js,f
+Desktop/html/js/underscore.js,f
+Desktop/html/js/utils.js,f
+Desktop/icon.icns,f
+Desktop/icon.ico,f
+Desktop/icon.rc,f
+Desktop/jasp_windows-icon.xcf,f
+Desktop/main.cpp,f
+Desktop/mainwindow.cpp,f
+Desktop/mainwindow.h,f
+Desktop/modules,d
+Desktop/modules/analysisentry.cpp,f
+Desktop/modules/analysisentry.h,f
+Desktop/modules/analysismenumodel.cpp,f
+Desktop/modules/analysismenumodel.h,f
+Desktop/modules/description,d
+Desktop/modules/description/description.cpp,f
+Desktop/modules/description/description.h,f
+Desktop/modules/description/descriptionchildbase.cpp,f
+Desktop/modules/description/descriptionchildbase.h,f
+Desktop/modules/description/entrybase.cpp,f
+Desktop/modules/description/entrybase.h,f
+Desktop/modules/dynamicmodule.cpp,f
+Desktop/modules/dynamicmodule.h,f
+Desktop/modules/dynamicmodules.cpp,f
+Desktop/modules/dynamicmodules.h,f
+Desktop/modules/ribbonbutton.cpp,f
+Desktop/modules/ribbonbutton.h,f
+Desktop/modules/ribbonmodel.cpp,f
+Desktop/modules/ribbonmodel.h,f
+Desktop/modules/ribbonmodelfiltered.cpp,f
+Desktop/modules/ribbonmodelfiltered.h,f
+Desktop/modules/ribbonmodeluncommon.cpp,f
+Desktop/modules/ribbonmodeluncommon.h,f
+Desktop/modules/upgrader,d
+Desktop/modules/upgrader/changebase.cpp,f
+Desktop/modules/upgrader/changebase.h,f
+Desktop/modules/upgrader/changecopy.cpp,f
+Desktop/modules/upgrader/changecopy.h,f
+Desktop/modules/upgrader/changejs.cpp,f
+Desktop/modules/upgrader/changejs.h,f
+Desktop/modules/upgrader/changeremove.cpp,f
+Desktop/modules/upgrader/changeremove.h,f
+Desktop/modules/upgrader/changerename.cpp,f
+Desktop/modules/upgrader/changerename.h,f
+Desktop/modules/upgrader/changesetvalue.cpp,f
+Desktop/modules/upgrader/changesetvalue.h,f
+Desktop/modules/upgrader/upgrade.cpp,f
+Desktop/modules/upgrader/upgrade.h,f
+Desktop/modules/upgrader/upgradeDefinitions.cpp,f
+Desktop/modules/upgrader/upgradeDefinitions.h,f
+Desktop/modules/upgrader/upgradechange.cpp,f
+Desktop/modules/upgrader/upgradechange.h,f
+Desktop/modules/upgrader/upgrader.cpp,f
+Desktop/modules/upgrader/upgrader.h,f
+Desktop/modules/upgrader/upgrades.cpp,f
+Desktop/modules/upgrader/upgrades.h,f
+Desktop/modules/upgrader/upgrades.json,f
+Desktop/modules/upgrader/upgrades_examples.json,f
+Desktop/modules/upgrader/upgradestep.cpp,f
+Desktop/modules/upgrader/upgradestep.h,f
+Desktop/osf,d
+Desktop/osf/onlinedataconnection.cpp,f
+Desktop/osf/onlinedataconnection.h,f
+Desktop/osf/onlinedatamanager.cpp,f
+Desktop/osf/onlinedatamanager.h,f
+Desktop/osf/onlinedatanode.cpp,f
+Desktop/osf/onlinedatanode.h,f
+Desktop/osf/onlinedatanodeosf.cpp,f
+Desktop/osf/onlinedatanodeosf.h,f
+Desktop/osf/onlinenode.cpp,f
+Desktop/osf/onlinenode.h,f
+Desktop/osf/onlineusernode.cpp,f
+Desktop/osf/onlineusernode.h,f
+Desktop/osf/onlineusernodeosf.cpp,f
+Desktop/osf/onlineusernodeosf.h,f
+Desktop/osf/osfnam.cpp,f
+Desktop/osf/osfnam.h,f
+Desktop/po,d
+Desktop/po/jaspDesktop-de.po,f
+Desktop/po/jaspDesktop-eo.po,f
+Desktop/po/jaspDesktop-es.po,f
+Desktop/po/jaspDesktop-fr.po,f
+Desktop/po/jaspDesktop-gl.po,f
+Desktop/po/jaspDesktop-hu.po,f
+Desktop/po/jaspDesktop-id.po,f
+Desktop/po/jaspDesktop-ja.po,f
+Desktop/po/jaspDesktop-nl.po,f
+Desktop/po/jaspDesktop-pt.po,f
+Desktop/po/jaspDesktop-tr.po,f
+Desktop/po/jaspDesktop-zh_Hans.po,f
+Desktop/po/jaspDesktop-zh_Hant.po,f
+Desktop/po/jaspDesktop.pot,f
+Desktop/qml.qrc,f
+Desktop/qquick,d
+Desktop/qquick/datasetview.cpp,f
+Desktop/qquick/datasetview.h,f
+Desktop/qquick/jasptheme.cpp,f
+Desktop/qquick/jasptheme.h,f
+Desktop/qquick/rcommander.cpp,f
+Desktop/qquick/rcommander.h,f
+Desktop/resources,d
+Desktop/resources/CC-Attributions.txt,f
+Desktop/resources/fonts,d
+Desktop/resources/fonts/FiraCode-Retina.ttf,f
+Desktop/resources/fonts/FreeSans.ttf,f
+Desktop/resources/fonts/LICENSE-FiraCode.txt,f
+Desktop/resources/icons.qrc,f
+Desktop/resources/icons,d
+Desktop/resources/icons/FlexplotLogo.svg,f
+Desktop/resources/icons/MixedModels_bayesian.svg,f
+Desktop/resources/icons/MixedModels_classical.svg,f
+Desktop/resources/icons/Rlogo.svg,f
+Desktop/resources/icons/analysis-JAGS.svg,f
+Desktop/resources/icons/audit-estimation.svg,f
+Desktop/resources/icons/audit-other.svg,f
+Desktop/resources/icons/audit-selection.svg,f
+Desktop/resources/icons/darkTheme,d
+Desktop/resources/icons/darkTheme/ConditionBy.png,f
+Desktop/resources/icons/darkTheme/JASP-logo_blue.svg,f
+Desktop/resources/icons/darkTheme/JASP_logo_gray.svg,f
+Desktop/resources/icons/darkTheme/JASP_logo_green.svg,f
+Desktop/resources/icons/darkTheme/NotR.png,f
+Desktop/resources/icons/darkTheme/QuestionMark.png,f
+Desktop/resources/icons/darkTheme/R.png,f
+Desktop/resources/icons/darkTheme/addition-sign-small-green.svg,f
+Desktop/resources/icons/darkTheme/addition-sign-small.svg,f
+Desktop/resources/icons/darkTheme/addition-sign.svg,f
+Desktop/resources/icons/darkTheme/and.png,f
+Desktop/resources/icons/darkTheme/arrow-down.png,f
+Desktop/resources/icons/darkTheme/arrow-left.png,f
+Desktop/resources/icons/darkTheme/arrow-reverse.png,f
+Desktop/resources/icons/darkTheme/arrow-right.png,f
+Desktop/resources/icons/darkTheme/arrow-up.png,f
+Desktop/resources/icons/darkTheme/check-mark.png,f
+Desktop/resources/icons/darkTheme/cite.png,f
+Desktop/resources/icons/darkTheme/cite.svg,f
+Desktop/resources/icons/darkTheme/close-button-black.png,f
+Desktop/resources/icons/darkTheme/close-button.png,f
+Desktop/resources/icons/darkTheme/code-icon.png,f
+Desktop/resources/icons/darkTheme/collapse.png,f
+Desktop/resources/icons/darkTheme/columnConstructorBackground.png,f
+Desktop/resources/icons/darkTheme/computed.png,f
+Desktop/resources/icons/darkTheme/copy.png,f
+Desktop/resources/icons/darkTheme/create-folder.png,f
+Desktop/resources/icons/darkTheme/cross-sign-small-red.svg,f
+Desktop/resources/icons/darkTheme/cross.png,f
+Desktop/resources/icons/darkTheme/delete_icon.png,f
+Desktop/resources/icons/darkTheme/delete_icon_gray.png,f
+Desktop/resources/icons/darkTheme/divide.png,f
+Desktop/resources/icons/darkTheme/document-save-as.png,f
+Desktop/resources/icons/darkTheme/duplicate.png,f
+Desktop/resources/icons/darkTheme/duplicate_disabled.png,f
+Desktop/resources/icons/darkTheme/edit-pencil.png,f
+Desktop/resources/icons/darkTheme/editImage.png,f
+Desktop/resources/icons/darkTheme/equal.png,f
+Desktop/resources/icons/darkTheme/eraser.png,f
+Desktop/resources/icons/darkTheme/eraser_all.png,f
+Desktop/resources/icons/darkTheme/error.png,f
+Desktop/resources/icons/darkTheme/exclamation.svg,f
+Desktop/resources/icons/darkTheme/expand.png,f
+Desktop/resources/icons/darkTheme/expanded.png,f
+Desktop/resources/icons/darkTheme/expander-arrow-down-disabled.png,f
+Desktop/resources/icons/darkTheme/expander-arrow-down-hover.png,f
+Desktop/resources/icons/darkTheme/expander-arrow-down.png,f
+Desktop/resources/icons/darkTheme/expander-arrow-up-disabled.png,f
+Desktop/resources/icons/darkTheme/expander-arrow-up-hover.png,f
+Desktop/resources/icons/darkTheme/expander-arrow-up.png,f
+Desktop/resources/icons/darkTheme/eyeClosed.png,f
+Desktop/resources/icons/darkTheme/eyeOpen.png,f
+Desktop/resources/icons/darkTheme/file-jasp.svg,f
+Desktop/resources/icons/darkTheme/filter.png,f
+Desktop/resources/icons/darkTheme/filterConstructorBackground.png,f
+Desktop/resources/icons/darkTheme/folder.svg,f
+Desktop/resources/icons/darkTheme/gear.svg,f
+Desktop/resources/icons/darkTheme/greaterThan.png,f
+Desktop/resources/icons/darkTheme/greaterThanEqual.png,f
+Desktop/resources/icons/darkTheme/info-button-black.png,f
+Desktop/resources/icons/darkTheme/info-button.png,f
+Desktop/resources/icons/darkTheme/install_icon.png,f
+Desktop/resources/icons/darkTheme/jasp-logo-black.svg,f
+Desktop/resources/icons/darkTheme/jasp-logo.svg,f
+Desktop/resources/icons/darkTheme/jasp-wave-down-blue-120.svg,f
+Desktop/resources/icons/darkTheme/jasp-wave-up-green-120.svg,f
+Desktop/resources/icons/darkTheme/large-arrow-right.png,f
+Desktop/resources/icons/darkTheme/lessThan.png,f
+Desktop/resources/icons/darkTheme/lessThanEqual.png,f
+Desktop/resources/icons/darkTheme/loading.svg,f
+Desktop/resources/icons/darkTheme/modulo.png,f
+Desktop/resources/icons/darkTheme/negative.png,f
+Desktop/resources/icons/darkTheme/notEqual.png,f
+Desktop/resources/icons/darkTheme/or.png,f
+Desktop/resources/icons/darkTheme/osf-logo.png,f
+Desktop/resources/icons/darkTheme/product.png,f
+Desktop/resources/icons/darkTheme/redo.svg,f
+Desktop/resources/icons/darkTheme/right-arrow.png,f
+Desktop/resources/icons/darkTheme/rootHead.png,f
+Desktop/resources/icons/darkTheme/rootTail.png,f
+Desktop/resources/icons/darkTheme/sigma.png,f
+Desktop/resources/icons/darkTheme/sort-az.png,f
+Desktop/resources/icons/darkTheme/sort-za.png,f
+Desktop/resources/icons/darkTheme/spreadsheet.svg,f
+Desktop/resources/icons/darkTheme/square_trashcan.png,f
+Desktop/resources/icons/darkTheme/subtraction-sign-small.svg,f
+Desktop/resources/icons/darkTheme/subtraction-sign.svg,f
+Desktop/resources/icons/darkTheme/sum.png,f
+Desktop/resources/icons/darkTheme/summarize.svg,f
+Desktop/resources/icons/darkTheme/toolbutton-menu-indicator.svg,f
+Desktop/resources/icons/darkTheme/trashcan.png,f
+Desktop/resources/icons/darkTheme/trashcan.svg,f
+Desktop/resources/icons/darkTheme/trashcan_open.png,f
+Desktop/resources/icons/darkTheme/trashcan_open.svg,f
+Desktop/resources/icons/darkTheme/ul-orange-dot.png,f
+Desktop/resources/icons/darkTheme/undo.svg,f
+Desktop/resources/icons/darkTheme/variable-nominal-disabled.png,f
+Desktop/resources/icons/darkTheme/variable-nominal-disabled.svg,f
+Desktop/resources/icons/darkTheme/variable-nominal-inactive.png,f
+Desktop/resources/icons/darkTheme/variable-nominal-inactive.svg,f
+Desktop/resources/icons/darkTheme/variable-nominal-text-inactive.png,f
+Desktop/resources/icons/darkTheme/variable-nominal-text-inactive.svg,f
+Desktop/resources/icons/darkTheme/variable-nominal-text.png,f
+Desktop/resources/icons/darkTheme/variable-nominal-text.svg,f
+Desktop/resources/icons/darkTheme/variable-nominal.png,f
+Desktop/resources/icons/darkTheme/variable-nominal.svg,f
+Desktop/resources/icons/darkTheme/variable-ordinal-disabled.png,f
+Desktop/resources/icons/darkTheme/variable-ordinal-disabled.svg,f
+Desktop/resources/icons/darkTheme/variable-ordinal-inactive.png,f
+Desktop/resources/icons/darkTheme/variable-ordinal-inactive.svg,f
+Desktop/resources/icons/darkTheme/variable-ordinal.png,f
+Desktop/resources/icons/darkTheme/variable-ordinal.svg,f
+Desktop/resources/icons/darkTheme/variable-scale-disabled.png,f
+Desktop/resources/icons/darkTheme/variable-scale-disabled.svg,f
+Desktop/resources/icons/darkTheme/variable-scale-inactive.png,f
+Desktop/resources/icons/darkTheme/variable-scale-inactive.svg,f
+Desktop/resources/icons/darkTheme/variable-scale.png,f
+Desktop/resources/icons/darkTheme/variable-scale.svg,f
+Desktop/resources/icons/darkTheme/variance.png,f
+Desktop/resources/icons/discoverdistributions-continuousDist.svg,f
+Desktop/resources/icons/discoverdistributions-discreteDist.svg,f
+Desktop/resources/icons/discoverdistributions-distributions.svg,f
+Desktop/resources/icons/equivalence-module.svg,f
+Desktop/resources/icons/learn-bayes.svg,f
+Desktop/resources/icons/lightTheme,d
+Desktop/resources/icons/lightTheme/ConditionBy.png,f
+Desktop/resources/icons/lightTheme/JASP-logo_blue.svg,f
+Desktop/resources/icons/lightTheme/JASP_logo_gray.svg,f
+Desktop/resources/icons/lightTheme/JASP_logo_green.svg,f
+Desktop/resources/icons/lightTheme/NotR.png,f
+Desktop/resources/icons/lightTheme/QuestionMark.png,f
+Desktop/resources/icons/lightTheme/R.png,f
+Desktop/resources/icons/lightTheme/addition-sign-small-green.svg,f
+Desktop/resources/icons/lightTheme/addition-sign-small.svg,f
+Desktop/resources/icons/lightTheme/addition-sign.svg,f
+Desktop/resources/icons/lightTheme/and.png,f
+Desktop/resources/icons/lightTheme/arrow-down.png,f
+Desktop/resources/icons/lightTheme/arrow-left.png,f
+Desktop/resources/icons/lightTheme/arrow-reverse.png,f
+Desktop/resources/icons/lightTheme/arrow-right.png,f
+Desktop/resources/icons/lightTheme/arrow-up.png,f
+Desktop/resources/icons/lightTheme/check-mark.png,f
+Desktop/resources/icons/lightTheme/cite.png,f
+Desktop/resources/icons/lightTheme/cite.svg,f
+Desktop/resources/icons/lightTheme/close-button-black.png,f
+Desktop/resources/icons/lightTheme/close-button.png,f
+Desktop/resources/icons/lightTheme/code-icon.png,f
+Desktop/resources/icons/lightTheme/collapse.png,f
+Desktop/resources/icons/lightTheme/columnConstructorBackground.png,f
+Desktop/resources/icons/lightTheme/computed.png,f
+Desktop/resources/icons/lightTheme/copy.png,f
+Desktop/resources/icons/lightTheme/create-folder.png,f
+Desktop/resources/icons/lightTheme/cross-sign-small-red.svg,f
+Desktop/resources/icons/lightTheme/cross.png,f
+Desktop/resources/icons/lightTheme/delete_icon.png,f
+Desktop/resources/icons/lightTheme/delete_icon_gray.png,f
+Desktop/resources/icons/lightTheme/divide.png,f
+Desktop/resources/icons/lightTheme/document-save-as.png,f
+Desktop/resources/icons/lightTheme/duplicate.png,f
+Desktop/resources/icons/lightTheme/duplicate_disabled.png,f
+Desktop/resources/icons/lightTheme/edit-pencil.png,f
+Desktop/resources/icons/lightTheme/editImage.png,f
+Desktop/resources/icons/lightTheme/equal.png,f
+Desktop/resources/icons/lightTheme/eraser.png,f
+Desktop/resources/icons/lightTheme/eraser_all.png,f
+Desktop/resources/icons/lightTheme/error.png,f
+Desktop/resources/icons/lightTheme/exclamation.svg,f
+Desktop/resources/icons/lightTheme/expand.png,f
+Desktop/resources/icons/lightTheme/expanded.png,f
+Desktop/resources/icons/lightTheme/expander-arrow-down-disabled.png,f
+Desktop/resources/icons/lightTheme/expander-arrow-down-hover.png,f
+Desktop/resources/icons/lightTheme/expander-arrow-down.png,f
+Desktop/resources/icons/lightTheme/expander-arrow-up-disabled.png,f
+Desktop/resources/icons/lightTheme/expander-arrow-up-hover.png,f
+Desktop/resources/icons/lightTheme/expander-arrow-up.png,f
+Desktop/resources/icons/lightTheme/eyeClosed.png,f
+Desktop/resources/icons/lightTheme/eyeOpen.png,f
+Desktop/resources/icons/lightTheme/file-jasp.svg,f
+Desktop/resources/icons/lightTheme/filter.png,f
+Desktop/resources/icons/lightTheme/filterConstructorBackground.png,f
+Desktop/resources/icons/lightTheme/folder.svg,f
+Desktop/resources/icons/lightTheme/gear.svg,f
+Desktop/resources/icons/lightTheme/greaterThan.png,f
+Desktop/resources/icons/lightTheme/greaterThanEqual.png,f
+Desktop/resources/icons/lightTheme/info-button-black.png,f
+Desktop/resources/icons/lightTheme/info-button.png,f
+Desktop/resources/icons/lightTheme/install_icon.png,f
+Desktop/resources/icons/lightTheme/jasp-logo-black.svg,f
+Desktop/resources/icons/lightTheme/jasp-logo.svg,f
+Desktop/resources/icons/lightTheme/jasp-wave-down-blue-120.svg,f
+Desktop/resources/icons/lightTheme/jasp-wave-up-green-120.svg,f
+Desktop/resources/icons/lightTheme/large-arrow-right.png,f
+Desktop/resources/icons/lightTheme/lessThan.png,f
+Desktop/resources/icons/lightTheme/lessThanEqual.png,f
+Desktop/resources/icons/lightTheme/loading.svg,f
+Desktop/resources/icons/lightTheme/modulo.png,f
+Desktop/resources/icons/lightTheme/negative.png,f
+Desktop/resources/icons/lightTheme/notEqual.png,f
+Desktop/resources/icons/lightTheme/or.png,f
+Desktop/resources/icons/lightTheme/osf-logo.png,f
+Desktop/resources/icons/lightTheme/product.png,f
+Desktop/resources/icons/lightTheme/redo.svg,f
+Desktop/resources/icons/lightTheme/right-arrow.png,f
+Desktop/resources/icons/lightTheme/rootHead.png,f
+Desktop/resources/icons/lightTheme/rootTail.png,f
+Desktop/resources/icons/lightTheme/sigma.png,f
+Desktop/resources/icons/lightTheme/sort-az.png,f
+Desktop/resources/icons/lightTheme/sort-za.png,f
+Desktop/resources/icons/lightTheme/spreadsheet.svg,f
+Desktop/resources/icons/lightTheme/square_trashcan.png,f
+Desktop/resources/icons/lightTheme/subtraction-sign-small.svg,f
+Desktop/resources/icons/lightTheme/subtraction-sign.svg,f
+Desktop/resources/icons/lightTheme/sum.png,f
+Desktop/resources/icons/lightTheme/summarize.svg,f
+Desktop/resources/icons/lightTheme/toolbutton-menu-indicator.svg,f
+Desktop/resources/icons/lightTheme/trashcan.png,f
+Desktop/resources/icons/lightTheme/trashcan.svg,f
+Desktop/resources/icons/lightTheme/trashcan_open.png,f
+Desktop/resources/icons/lightTheme/trashcan_open.svg,f
+Desktop/resources/icons/lightTheme/ul-orange-dot.png,f
+Desktop/resources/icons/lightTheme/undo.svg,f
+Desktop/resources/icons/lightTheme/variable-nominal-disabled.png,f
+Desktop/resources/icons/lightTheme/variable-nominal-disabled.svg,f
+Desktop/resources/icons/lightTheme/variable-nominal-inactive.png,f
+Desktop/resources/icons/lightTheme/variable-nominal-inactive.svg,f
+Desktop/resources/icons/lightTheme/variable-nominal-text-inactive.png,f
+Desktop/resources/icons/lightTheme/variable-nominal-text-inactive.svg,f
+Desktop/resources/icons/lightTheme/variable-nominal-text.png,f
+Desktop/resources/icons/lightTheme/variable-nominal-text.svg,f
+Desktop/resources/icons/lightTheme/variable-nominal.png,f
+Desktop/resources/icons/lightTheme/variable-nominal.svg,f
+Desktop/resources/icons/lightTheme/variable-ordinal-disabled.png,f
+Desktop/resources/icons/lightTheme/variable-ordinal-disabled.svg,f
+Desktop/resources/icons/lightTheme/variable-ordinal-inactive.png,f
+Desktop/resources/icons/lightTheme/variable-ordinal-inactive.svg,f
+Desktop/resources/icons/lightTheme/variable-ordinal.png,f
+Desktop/resources/icons/lightTheme/variable-ordinal.svg,f
+Desktop/resources/icons/lightTheme/variable-scale-disabled.png,f
+Desktop/resources/icons/lightTheme/variable-scale-disabled.svg,f
+Desktop/resources/icons/lightTheme/variable-scale-inactive.png,f
+Desktop/resources/icons/lightTheme/variable-scale-inactive.svg,f
+Desktop/resources/icons/lightTheme/variable-scale.png,f
+Desktop/resources/icons/lightTheme/variable-scale.svg,f
+Desktop/resources/icons/lightTheme/variance.png,f
+Desktop/resources/icons/meta-analysis-bayesian.svg,f
+Desktop/resources/icons/reliability_icon_bayesian.svg,f
+Desktop/resources/icons/reliability_icon_classic.svg,f
+Desktop/resources/osx,d
+Desktop/resources/osx/ribbonbutton.css,f
+Desktop/resources/resources.qrc,f
+Desktop/resources/win,d
+Desktop/resources/win/stylesheets.qrc,f
+Desktop/results,d
+Desktop/results/ploteditoraxismodel.cpp,f
+Desktop/results/ploteditoraxismodel.h,f
+Desktop/results/ploteditorcoordinates.cpp,f
+Desktop/results/ploteditorcoordinates.h,f
+Desktop/results/ploteditormodel.cpp,f
+Desktop/results/ploteditormodel.h,f
+Desktop/results/resultmenuentry.cpp,f
+Desktop/results/resultmenuentry.h,f
+Desktop/results/resultmenumodel.cpp,f
+Desktop/results/resultmenumodel.h,f
+Desktop/results/resultsjsinterface.cpp,f
+Desktop/results/resultsjsinterface.h,f
+Desktop/resultstesting,d
+Desktop/resultstesting/compareresults.cpp,f
+Desktop/resultstesting/compareresults.h,f
+Desktop/resultstesting/resultscomparetable.cpp,f
+Desktop/resultstesting/resultscomparetable.h,f
+Desktop/translations,d
+Desktop/translations/images,d
+Desktop/translations/images/flag_en.png,f
+Desktop/translations/images/flag_fr.png,f
+Desktop/translations/images/flag_ge.png,f
+Desktop/translations/images/flag_nl.png,f
+Desktop/utilities,d
+Desktop/utilities/appdirs.cpp,f
+Desktop/utilities/appdirs.h,f
+Desktop/utilities/application.cpp,f
+Desktop/utilities/application.h,f
+Desktop/utilities/extractarchive.cpp,f
+Desktop/utilities/extractarchive.h,f
+Desktop/utilities/helpmodel.cpp,f
+Desktop/utilities/helpmodel.h,f
+Desktop/utilities/jsonutilities.cpp,f
+Desktop/utilities/jsonutilities.h,f
+Desktop/utilities/languagemodel.cpp,f
+Desktop/utilities/languagemodel.h,f
+Desktop/utilities/processhelper.cpp,f
+Desktop/utilities/processhelper.h,f
+Desktop/utilities/qmlutils.cpp,f
+Desktop/utilities/qmlutils.h,f
+Desktop/utilities/qutils.cpp,f
+Desktop/utilities/qutils.h,f
+Desktop/utilities/settings.cpp,f
+Desktop/utilities/settings.h,f
+Desktop/utilities/simplecrypt.cpp,f
+Desktop/utilities/simplecrypt.h,f
+Desktop/utilities/simplecryptkey.h,f
+Desktop/widgets,d
+Desktop/widgets/boundcontrolcontraststableview.cpp,f
+Desktop/widgets/boundcontrolcontraststableview.h,f
+Desktop/widgets/boundcontrolfilteredtableview.cpp,f
+Desktop/widgets/boundcontrolfilteredtableview.h,f
+Desktop/widgets/boundcontrolgridtableview.cpp,f
+Desktop/widgets/boundcontrolgridtableview.h,f
+Desktop/widgets/boundcontroljagstextarea.cpp,f
+Desktop/widgets/boundcontroljagstextarea.h,f
+Desktop/widgets/boundcontrollavaantextarea.cpp,f
+Desktop/widgets/boundcontrollavaantextarea.h,f
+Desktop/widgets/boundcontrollayers.cpp,f
+Desktop/widgets/boundcontrollayers.h,f
+Desktop/widgets/boundcontrolmeasurescells.cpp,f
+Desktop/widgets/boundcontrolmeasurescells.h,f
+Desktop/widgets/boundcontrolmultiterms.cpp,f
+Desktop/widgets/boundcontrolmultiterms.h,f
+Desktop/widgets/boundcontrolsourcetextarea.cpp,f
+Desktop/widgets/boundcontrolsourcetextarea.h,f
+Desktop/widgets/boundcontroltableview.cpp,f
+Desktop/widgets/boundcontroltableview.h,f
+Desktop/widgets/boundcontrolterms.cpp,f
+Desktop/widgets/boundcontrolterms.h,f
+Desktop/widgets/boundcontroltextarea.cpp,f
+Desktop/widgets/boundcontroltextarea.h,f
+Desktop/widgets/checkboxbase.cpp,f
+Desktop/widgets/checkboxbase.h,f
+Desktop/widgets/comboboxbase.cpp,f
+Desktop/widgets/comboboxbase.h,f
+Desktop/widgets/componentslistbase.cpp,f
+Desktop/widgets/componentslistbase.h,f
+Desktop/widgets/expanderbuttonbase.cpp,f
+Desktop/widgets/expanderbuttonbase.h,f
+Desktop/widgets/factorlevellistbase.cpp,f
+Desktop/widgets/factorlevellistbase.h,f
+Desktop/widgets/factorsformbase.cpp,f
+Desktop/widgets/factorsformbase.h,f
+Desktop/widgets/filemenu,d
+Desktop/widgets/filemenu/actionbuttons.cpp,f
+Desktop/widgets/filemenu/actionbuttons.h,f
+Desktop/widgets/filemenu/computer.cpp,f
+Desktop/widgets/filemenu/computer.h,f
+Desktop/widgets/filemenu/computerfilesystem.cpp,f
+Desktop/widgets/filemenu/computerfilesystem.h,f
+Desktop/widgets/filemenu/computerlistmodel.cpp,f
+Desktop/widgets/filemenu/computerlistmodel.h,f
+Desktop/widgets/filemenu/currentdatafile.cpp,f
+Desktop/widgets/filemenu/currentdatafile.h,f
+Desktop/widgets/filemenu/currentfilefilesystem.cpp,f
+Desktop/widgets/filemenu/currentfilefilesystem.h,f
+Desktop/widgets/filemenu/currentfilelistmodel.cpp,f
+Desktop/widgets/filemenu/currentfilelistmodel.h,f
+Desktop/widgets/filemenu/datalibrary.cpp,f
+Desktop/widgets/filemenu/datalibrary.h,f
+Desktop/widgets/filemenu/datalibrarybreadcrumbsmodel.cpp,f
+Desktop/widgets/filemenu/datalibrarybreadcrumbsmodel.h,f
+Desktop/widgets/filemenu/datalibraryfilesystem.cpp,f
+Desktop/widgets/filemenu/datalibraryfilesystem.h,f
+Desktop/widgets/filemenu/datalibrarylistmodel.cpp,f
+Desktop/widgets/filemenu/datalibrarylistmodel.h,f
+Desktop/widgets/filemenu/filemenu.cpp,f
+Desktop/widgets/filemenu/filemenu.h,f
+Desktop/widgets/filemenu/filemenubasiclistmodel.cpp,f
+Desktop/widgets/filemenu/filemenubasiclistmodel.h,f
+Desktop/widgets/filemenu/filemenulistitem.h,f
+Desktop/widgets/filemenu/filemenuobject.cpp,f
+Desktop/widgets/filemenu/filemenuobject.h,f
+Desktop/widgets/filemenu/filesystem.cpp,f
+Desktop/widgets/filemenu/filesystem.h,f
+Desktop/widgets/filemenu/filesystementry.h,f
+Desktop/widgets/filemenu/firsttabsstylesheet.qss,f
+Desktop/widgets/filemenu/osf.cpp,f
+Desktop/widgets/filemenu/osf.h,f
+Desktop/widgets/filemenu/osfbreadcrumbslistmodel.cpp,f
+Desktop/widgets/filemenu/osfbreadcrumbslistmodel.h,f
+Desktop/widgets/filemenu/osffilesystem.cpp,f
+Desktop/widgets/filemenu/osffilesystem.h,f
+Desktop/widgets/filemenu/osflistmodel.cpp,f
+Desktop/widgets/filemenu/osflistmodel.h,f
+Desktop/widgets/filemenu/recentfiles.cpp,f
+Desktop/widgets/filemenu/recentfiles.h,f
+Desktop/widgets/filemenu/recentfilesfilesystem.cpp,f
+Desktop/widgets/filemenu/recentfilesfilesystem.h,f
+Desktop/widgets/filemenu/recentfileslistmodel.cpp,f
+Desktop/widgets/filemenu/recentfileslistmodel.h,f
+Desktop/widgets/filemenu/resourcebuttons.cpp,f
+Desktop/widgets/filemenu/resourcebuttons.h,f
+Desktop/widgets/filemenu/resourcebuttonsvisible.cpp,f
+Desktop/widgets/filemenu/resourcebuttonsvisible.h,f
+Desktop/widgets/filemenu/secondtabsstylesheet.qss,f
+Desktop/widgets/inputlistbase.cpp,f
+Desktop/widgets/inputlistbase.h,f
+Desktop/widgets/interactionmodel.cpp,f
+Desktop/widgets/interactionmodel.h,f
+Desktop/widgets/jasplistcontrol.cpp,f
+Desktop/widgets/jasplistcontrol.h,f
+Desktop/widgets/lavaansyntaxhighlighter.cpp,f
+Desktop/widgets/lavaansyntaxhighlighter.h,f
+Desktop/widgets/listmodel.cpp,f
+Desktop/widgets/listmodel.h,f
+Desktop/widgets/listmodelassignedinterface.cpp,f
+Desktop/widgets/listmodelassignedinterface.h,f
+Desktop/widgets/listmodelavailableinterface.cpp,f
+Desktop/widgets/listmodelavailableinterface.h,f
+Desktop/widgets/listmodelcustomcontrasts.cpp,f
+Desktop/widgets/listmodelcustomcontrasts.h,f
+Desktop/widgets/listmodeldraggable.cpp,f
+Desktop/widgets/listmodeldraggable.h,f
+Desktop/widgets/listmodelfactorlevels.cpp,f
+Desktop/widgets/listmodelfactorlevels.h,f
+Desktop/widgets/listmodelfactorsform.cpp,f
+Desktop/widgets/listmodelfactorsform.h,f
+Desktop/widgets/listmodelfiltereddataentry.cpp,f
+Desktop/widgets/listmodelfiltereddataentry.h,f
+Desktop/widgets/listmodelgridinput.cpp,f
+Desktop/widgets/listmodelgridinput.h,f
+Desktop/widgets/listmodelinputvalue.cpp,f
+Desktop/widgets/listmodelinputvalue.h,f
+Desktop/widgets/listmodelinteractionassigned.cpp,f
+Desktop/widgets/listmodelinteractionassigned.h,f
+Desktop/widgets/listmodelinteractionavailable.cpp,f
+Desktop/widgets/listmodelinteractionavailable.h,f
+Desktop/widgets/listmodeljagsdatainput.cpp,f
+Desktop/widgets/listmodeljagsdatainput.h,f
+Desktop/widgets/listmodellabelvalueterms.cpp,f
+Desktop/widgets/listmodellabelvalueterms.h,f
+Desktop/widgets/listmodellayersassigned.cpp,f
+Desktop/widgets/listmodellayersassigned.h,f
+Desktop/widgets/listmodelmeasurescellsassigned.cpp,f
+Desktop/widgets/listmodelmeasurescellsassigned.h,f
+Desktop/widgets/listmodelmultinomialchi2test.cpp,f
+Desktop/widgets/listmodelmultinomialchi2test.h,f
+Desktop/widgets/listmodelmultitermsassigned.cpp,f
+Desktop/widgets/listmodelmultitermsassigned.h,f
+Desktop/widgets/listmodeltableviewbase.cpp,f
+Desktop/widgets/listmodeltableviewbase.h,f
+Desktop/widgets/listmodeltermsassigned.cpp,f
+Desktop/widgets/listmodeltermsassigned.h,f
+Desktop/widgets/listmodeltermsavailable.cpp,f
+Desktop/widgets/listmodeltermsavailable.h,f
+Desktop/widgets/radiobuttonbase.cpp,f
+Desktop/widgets/radiobuttonbase.h,f
+Desktop/widgets/radiobuttonsgroupbase.cpp,f
+Desktop/widgets/radiobuttonsgroupbase.h,f
+Desktop/widgets/rowcontrols.cpp,f
+Desktop/widgets/rowcontrols.h,f
+Desktop/widgets/sliderbase.cpp,f
+Desktop/widgets/sliderbase.h,f
+Desktop/widgets/sortable.cpp,f
+Desktop/widgets/sortable.h,f
+Desktop/widgets/sortmenumodel.cpp,f
+Desktop/widgets/sortmenumodel.h,f
+Desktop/widgets/sourceitem.cpp,f
+Desktop/widgets/sourceitem.h,f
+Desktop/widgets/tableviewbase.cpp,f
+Desktop/widgets/tableviewbase.h,f
+Desktop/widgets/textareabase.cpp,f
+Desktop/widgets/textareabase.h,f
+Desktop/widgets/textinputbase.cpp,f
+Desktop/widgets/textinputbase.h,f
+Desktop/widgets/variablesformbase.cpp,f
+Desktop/widgets/variablesformbase.h,f
+Desktop/widgets/variableslistbase.cpp,f
+Desktop/widgets/variableslistbase.h,f
+Docs,d
+Docs/development,d
+Docs/development/analysis-skeleton.R,f
+Docs/development/git-guide.md,f
+Docs/development/img,d
+Docs/development/img/FindingModuleTarGz.png,f
+Docs/development/img/GithubPatEnv.png,f
+Docs/development/img/GithubPersonalToken.png,f
+Docs/development/img/WindowsJaspRInterfaceDependency.png,f
+Docs/development/img/nominaltext.png,f
+Docs/development/img/qml-guide,d
+Docs/development/img/qml-guide/AssignedVariablesList_example_1.png,f
+Docs/development/img/qml-guide/AssignedVariablesList_example_2.png,f
+Docs/development/img/qml-guide/CheckBox_example_1.png,f
+Docs/development/img/qml-guide/CheckBox_example_2.png,f
+Docs/development/img/qml-guide/DoubleField_example_1.png,f
+Docs/development/img/qml-guide/DoubleField_example_2.png,f
+Docs/development/img/qml-guide/DropDown_example_1.png,f
+Docs/development/img/qml-guide/DropDown_example_2.png,f
+Docs/development/img/qml-guide/ExpanderButton_example_1.png,f
+Docs/development/img/qml-guide/Group_example_1.png,f
+Docs/development/img/qml-guide/InputListView_Example.png,f
+Docs/development/img/qml-guide/IntegerField_example_1.png,f
+Docs/development/img/qml-guide/IntegerField_example_2.png,f
+Docs/development/img/qml-guide/PercentField_example_1.png,f
+Docs/development/img/qml-guide/RadioButton_example_1.png,f
+Docs/development/img/qml-guide/RadioButton_example_2.png,f
+Docs/development/img/qml-guide/RepeatedMeasuresFactorsList_example_1.png,f
+Docs/development/img/qml-guide/RowComponents_example.png,f
+Docs/development/img/qml-guide/Slider_example_1.png,f
+Docs/development/img/qml-guide/TableView_Example.png,f
+Docs/development/img/qml-guide/TextField_example_1.png,f
+Docs/development/img/qml-guide/availableVariablesList_example_1_1.png,f
+Docs/development/img/qml-guide/availableVariablesList_example_1_2.png,f
+Docs/development/img/qml-guide/general_example.png,f
+Docs/development/img/r-guide,d
+Docs/development/img/r-guide/example_visual_grouping.png,f
+Docs/development/jasp-adding-module.md,f
+Docs/development/jasp-building-guide.md,f
+Docs/development/jasp-error-list.md,f
+Docs/development/jasp-guideline-translators.md,f
+Docs/development/jasp-human-guide.md,f
+Docs/development/jasp-licensing.md,f
+Docs/development/jasp-module-workflow.md,f
+Docs/development/jasp-qml-guide.md,f
+Docs/development/jasp-qml-style-example.qml,f
+Docs/development/jasp-translation-rules.md,f
+Docs/development/jasp-upgrade-qml.md,f
+Docs/development/r-analyses-guide.md,f
+Docs/development/r-style-guide.md,f
+Docs/development/r-unit-test-guide.md,f
+Docs/development/r-vs-mpr.md,f
+Docs/development/readme.md,f
+Docs/development/translate.md,f
+Docs/development/using-development-repository.md,f
+Docs/user-guide,d
+Docs/user-guide/logging-enable.png,f
+Docs/user-guide/logging-howto.md,f
+Docs/user-guide/logging-show-log.png,f
+Engine,d
+Engine/Engine.pro,f
+Engine/engine.cpp,f
+Engine/engine.h,f
+Engine/jaspBase,commit
+Engine/jaspGraphs,commit
+Engine/main.cpp,f
+Engine/otoolstuff.cpp,f
+Engine/otoolstuff.h,f
+Engine/rbridge.cpp,f
+Engine/rbridge.h,f
+JASP.pri,f
+JASP.pro,f
+Modules,d
+Modules/InstallModule.pri,f
+Modules/Modules.pro,f
+Modules/jaspAnova,commit
+Modules/jaspAudit,commit
+Modules/jaspBain,commit
+Modules/jaspCircular,commit
+Modules/jaspDescriptives,commit
+Modules/jaspDistributions,commit
+Modules/jaspEquivalenceTTests,commit
+Modules/jaspFactor,commit
+Modules/jaspFrequencies,commit
+Modules/jaspJags,commit
+Modules/jaspLearnBayes,commit
+Modules/jaspMachineLearning,commit
+Modules/jaspMetaAnalysis,commit
+Modules/jaspMixedModels,commit
+Modules/jaspNetwork,commit
+Modules/jaspProcessControl,commit
+Modules/jaspProphet,commit
+Modules/jaspRegression,commit
+Modules/jaspReliability,commit
+Modules/jaspSem,commit
+Modules/jaspSummaryStatistics,commit
+Modules/jaspTTests,commit
+Modules/jaspVisualModeling,commit
+NOTICE.txt,f
+R-Interface,d
+R-Interface/R-Interface.pro,f
+R-Interface/R,d
+R-Interface/R/symlinkTools.R,f
+R-Interface/R/workarounds.R,f
+R-Interface/RInside,d
+R-Interface/RInside/Callbacks.h,f
+R-Interface/RInside/MemBuf.cpp,f
+R-Interface/RInside/MemBuf.h,f
+R-Interface/RInside/RInside.cpp,f
+R-Interface/RInside/RInside.h,f
+R-Interface/RInside/RInsideAutoloads.h,f
+R-Interface/RInside/RInsideCommon.h,f
+R-Interface/RInside/RInsideConfig.h,f
+R-Interface/RInside/RInsideEnvVars.h,f
+R-Interface/RInside/setenv,d
+R-Interface/RInside/setenv/setenv.c,f
+R-Interface/jaspResults,commit
+R-Interface/jasprcpp.cpp,f
+R-Interface/jasprcpp.h,f
+R-Interface/jasprcpp_interface.h,f
+README.md,f
+R_HOME.pri,f
+R_INSTALL_CMDS.pri,f
+Resources,d
+Resources/Data Sets,d
+"Resources/Data Sets/Big 5 (Dolan, Oort, Stoel & Wicherts, 2009).csv",f
+"Resources/Data Sets/Bugs (Ryan, Wilde & Crist, 2013).csv",f
+Resources/Data Sets/Data Library,d
+Resources/Data Sets/Data Library/1. Descriptives,d
+Resources/Data Sets/Data Library/1. Descriptives/Sleep.csv,f
+Resources/Data Sets/Data Library/1. Descriptives/Sleep.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning,d
+Resources/Data Sets/Data Library/10. Machine Learning/iris.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/iris.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/studentGrades.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/studentGrades.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/telcoCustomerChurn.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/telcoCustomerChurn.jasp,f
+Resources/Data Sets/Data Library/10. Machine Learning/wine.csv,f
+Resources/Data Sets/Data Library/10. Machine Learning/wine.jasp,f
+Resources/Data Sets/Data Library/11. Meta-Analysis,d
+Resources/Data Sets/Data Library/11. Meta-Analysis/BCG Vaccine.csv,f
+Resources/Data Sets/Data Library/11. Meta-Analysis/BCG Vaccine.jasp,f
+Resources/Data Sets/Data Library/12. Network Analysis,d
+Resources/Data Sets/Data Library/12. Network Analysis/BFI Network.csv,f
+Resources/Data Sets/Data Library/12. Network Analysis/BFI Network.jasp,f
+Resources/Data Sets/Data Library/13. Reliability,d
+Resources/Data Sets/Data Library/13. Reliability/ASRM - Mania Scale.csv,f
+Resources/Data Sets/Data Library/13. Reliability/ASRM - Mania Scale.jasp,f
+Resources/Data Sets/Data Library/13. Reliability/Fear of Statistics.csv,f
+Resources/Data Sets/Data Library/13. Reliability/Fear of Statistics.jasp,f
+Resources/Data Sets/Data Library/13. Reliability/Interrater Data from Shrout and Fleiss (1979).csv,f
+Resources/Data Sets/Data Library/13. Reliability/Interrater Data from Shrout and Fleiss (1979).jasp,f
+Resources/Data Sets/Data Library/14. SEM,d
+Resources/Data Sets/Data Library/14. SEM/Grand Point Average.csv,f
+Resources/Data Sets/Data Library/14. SEM/Grand Point Average.jasp,f
+Resources/Data Sets/Data Library/14. SEM/Political Democracy.csv,f
+Resources/Data Sets/Data Library/14. SEM/Political Democracy.jasp,f
+Resources/Data Sets/Data Library/14. SEM/Social Participation.csv,f
+Resources/Data Sets/Data Library/14. SEM/Social Participation.jasp,f
+Resources/Data Sets/Data Library/15. Prophet,d
+Resources/Data Sets/Data Library/15. Prophet/JASP Webpage Visits.csv,f
+Resources/Data Sets/Data Library/15. Prophet/JASP Webpage Visits.jasp,f
+Resources/Data Sets/Data Library/16. Circular Statistics,d
+Resources/Data Sets/Data Library/16. Circular Statistics/El Nino.csv,f
+Resources/Data Sets/Data Library/16. Circular Statistics/El Nino.jasp,f
+Resources/Data Sets/Data Library/17. Miscellaneous,d
+Resources/Data Sets/Data Library/17. Miscellaneous/Anscombe's Quartet.csv,f
+Resources/Data Sets/Data Library/17. Miscellaneous/Anscombe's Quartet.jasp,f
+Resources/Data Sets/Data Library/17. Miscellaneous/Missing Data.csv,f
+Resources/Data Sets/Data Library/17. Miscellaneous/Missing Data.jasp,f
+Resources/Data Sets/Data Library/17. Miscellaneous/The Datasaurus Dozen (Long).csv,f
+Resources/Data Sets/Data Library/17. Miscellaneous/The Datasaurus Dozen (Long).jasp,f
+Resources/Data Sets/Data Library/17. Miscellaneous/The Datasaurus Dozen (Wide).csv,f
+Resources/Data Sets/Data Library/17. Miscellaneous/The Datasaurus Dozen (Wide).jasp,f
+Resources/Data Sets/Data Library/2. T-Tests,d
+Resources/Data Sets/Data Library/2. T-Tests/Directed Reading Activities.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Directed Reading Activities.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Eye Movements.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Eye Movements.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Invisibility Cloak.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Invisibility Cloak.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Kitchen Rolls.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Kitchen Rolls.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Moon and Aggression.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Moon and Aggression.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Stereograms.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Stereograms.jasp,f
+Resources/Data Sets/Data Library/2. T-Tests/Weight Gain.csv,f
+Resources/Data Sets/Data Library/2. T-Tests/Weight Gain.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA,d
+Resources/Data Sets/Data Library/3. ANOVA/Alcohol Attitudes.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Alcohol Attitudes.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Beer Goggles.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Beer Goggles.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Bugs.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Bugs.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Bush Tucker Food.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Bush Tucker Food.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Erotic Pictures and Love.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Erotic Pictures and Love.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Facebook Friends.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Facebook Friends.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Heart Rate.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Heart Rate.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Looks or Personality.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Looks or Personality.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Pain Thresholds.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Pain Thresholds.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Response to Eye Color.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Response to Eye Color.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Singers.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Singers.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Tooth Growth.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Tooth Growth.jasp,f
+Resources/Data Sets/Data Library/3. ANOVA/Viagra.csv,f
+Resources/Data Sets/Data Library/3. ANOVA/Viagra.jasp,f
+Resources/Data Sets/Data Library/4. Regression,d
+Resources/Data Sets/Data Library/4. Regression/Adam Sandler.csv,f
+Resources/Data Sets/Data Library/4. Regression/Adam Sandler.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Album Sales.csv,f
+Resources/Data Sets/Data Library/4. Regression/Album Sales.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Auction.csv,f
+Resources/Data Sets/Data Library/4. Regression/Auction.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Big Five Personality Traits.csv,f
+Resources/Data Sets/Data Library/4. Regression/Big Five Personality Traits.jasp,f
+Resources/Data Sets/Data Library/4. Regression/College Success.csv,f
+Resources/Data Sets/Data Library/4. Regression/College Success.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Exam Anxiety.csv,f
+Resources/Data Sets/Data Library/4. Regression/Exam Anxiety.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Fidgeting and Fat Gain.csv,f
+Resources/Data Sets/Data Library/4. Regression/Fidgeting and Fat Gain.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Glasgow Norms.csv,f
+Resources/Data Sets/Data Library/4. Regression/Glasgow Norms.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Physical Activity and BMI.csv,f
+Resources/Data Sets/Data Library/4. Regression/Physical Activity and BMI.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Presidents' Height.csv,f
+Resources/Data Sets/Data Library/4. Regression/Presidents' Height.jasp,f
+Resources/Data Sets/Data Library/4. Regression/The Biggest Liar.csv,f
+Resources/Data Sets/Data Library/4. Regression/The Biggest Liar.jasp,f
+Resources/Data Sets/Data Library/4. Regression/Titanic.csv,f
+Resources/Data Sets/Data Library/4. Regression/Titanic.jasp,f
+Resources/Data Sets/Data Library/4. Regression/World Happiness.csv,f
+Resources/Data Sets/Data Library/4. Regression/World Happiness.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies,d
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats and Dogs.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats and Dogs.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Dancing Cats.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Death Penalty.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Death Penalty.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Emily Rosa.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Emily Rosa.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Health Habits.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Health Habits.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Hungry Zombies.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Hungry Zombies.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Listerism.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Listerism.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/MOOC Bias.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/MOOC Bias.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Memory of Life Stresses.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Memory of Life Stresses.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Sun Block Lotions.csv,f
+Resources/Data Sets/Data Library/5. Frequencies/Sun Block Lotions.jasp,f
+Resources/Data Sets/Data Library/5. Frequencies/Three-Sided Coin.jasp,f
+Resources/Data Sets/Data Library/6. Factor,d
+Resources/Data Sets/Data Library/6. Factor/G Factor.csv,f
+Resources/Data Sets/Data Library/6. Factor/G Factor.jasp,f
+Resources/Data Sets/Data Library/6. Factor/G Factor_old.jasp,f
+Resources/Data Sets/Data Library/7. Audit,d
+Resources/Data Sets/Data Library/7. Audit/BuildIt_Binary.jasp,f
+Resources/Data Sets/Data Library/7. Audit/BuildIt_Monetary.csv,f
+Resources/Data Sets/Data Library/7. Audit/auditRattle.csv,f
+Resources/Data Sets/Data Library/7. Audit/auditSample.csv,f
+Resources/Data Sets/Data Library/7. Audit/controlTest.csv,f
+Resources/Data Sets/Data Library/7. Audit/controlTestBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/evaluationBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/planningAndSelectingBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/sinoForest.csv,f
+Resources/Data Sets/Data Library/7. Audit/sinoForest.jasp,f
+Resources/Data Sets/Data Library/7. Audit/substantiveTestBayesian.jasp,f
+Resources/Data Sets/Data Library/7. Audit/test-auditBayesianWorkflow.csv,f
+Resources/Data Sets/Data Library/7. Audit/test-auditClassicalWorkflow.csv,f
+Resources/Data Sets/Data Library/8. Bain,d
+Resources/Data Sets/Data Library/8. Bain/bainAncova.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainAnova.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainIndependentSamples.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainOneSample.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainPairedSamples.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainRegression.jasp,f
+Resources/Data Sets/Data Library/8. Bain/bainSem.jasp,f
+Resources/Data Sets/Data Library/8. Bain/sesame.csv,f
+Resources/Data Sets/Data Library/9. Discover Distributions,d
+Resources/Data Sets/Data Library/9. Discover Distributions/Distributions.csv,f
+Resources/Data Sets/Data Library/9. Discover Distributions/Normal distribution.jasp,f
+Resources/Data Sets/Data Library/Books,d
+Resources/Data Sets/Data Library/Books/Field - Discovering Statistics,d
+Resources/Data Sets/Data Library/Books/Field - Discovering Statistics/license.txt,f
+"Resources/Data Sets/Data Library/Books/Moore, McCabe, & Craig - Introduction to the Practice of Statistics",d
+"Resources/Data Sets/Data Library/Books/Moore, McCabe, & Craig - Introduction to the Practice of Statistics/license.txt",f
+Resources/Data Sets/JASP Examples Description.csv,f
+Resources/Data Sets/Kitchen Rolls.csv,f
+"Resources/Data Sets/Political Democracy (Bollen, 1989).csv",f
+Resources/Data Sets/Tooth Growth.csv,f
+Resources/Data Sets/debug.csv,f
+Resources/Data Sets/index.json,f
+Resources/Data Sets/index_de.json,f
+Resources/Data Sets/index_nl.json,f
+Resources/Data Sets/update Data Library.R,f
+Resources/Help,d
+Resources/Help/darkTheme.css,f
+Resources/Help/index.html,f
+Resources/Help/index.md,f
+Resources/Help/lightTheme.css,f
+Resources/Help/marked.js,f
+Resources/Help/other,d
+Resources/Help/other/ComputedColumnHeight.gif,f
+Resources/Help/other/ComputedColumnHeightCategoryDragNDrop.gif,f
+Resources/Help/other/ComputedColumnPopularVote.gif,f
+Resources/Help/other/CreatingComputedColumn.gif,f
+Resources/Help/other/FilteringAgeConditional.gif,f
+Resources/Help/other/FilteringExtraConditional.gif,f
+Resources/Help/other/FilteringMajorOccAndAge.gif,f
+Resources/Help/other/FilteringParticipant.gif,f
+Resources/Help/other/FilteringSex.gif,f
+Resources/Help/other/FilteringStandardDeviation.gif,f
+Resources/Help/other/computedcolumns.html,f
+Resources/Help/other/computedcolumns_nl.html,f
+Resources/Help/other/easyfilterconstructor.html,f
+Resources/Help/other/easyfilterconstructor_nl.html,f
+Resources/Help/other/help.css,f
+Resources/Help/other/plotediting.html,f
+Resources/Help/other/rfilterconstructor.html,f
+Resources/Help/other/rfilterconstructor_nl.html,f
+Resources/Help/preferences,d
+Resources/Help/preferences/prefsadvanced.md,f
+Resources/Help/preferences/prefsadvanced_nl.md,f
+Resources/Help/preferences/prefsdata.md,f
+Resources/Help/preferences/prefsdata_nl.md,f
+Resources/Help/preferences/prefsresults.md,f
+Resources/Help/preferences/prefsresults_nl.md,f
+Resources/Help/preferences/prefsui.md,f
+Resources/Help/preferences/prefsui_nl.md,f
+Resources/OSF,d
+Resources/OSF/img,d
+Resources/OSF/img/file_extension_jasp.png,f
+Resources/Translations,d
+Resources/Translations/jaspDesktop-de.qm,f
+Resources/Translations/jaspDesktop-eo.qm,f
+Resources/Translations/jaspDesktop-es.qm,f
+Resources/Translations/jaspDesktop-gl.qm,f
+Resources/Translations/jaspDesktop-id.qm,f
+Resources/Translations/jaspDesktop-ja.qm,f
+Resources/Translations/jaspDesktop-nl.qm,f
+Resources/Translations/jaspDesktop-pt.qm,f
+Resources/Translations/jaspDesktop-tr.qm,f
+Resources/Translations/jaspDesktop-zh_Hans.qm,f
+Tools,d
+Tools/autobuild.cmd,f
+Tools/copyR.cmd,f
+Tools/copyRSub.cmd,f
+Tools/debian,d
+Tools/debian/changelog,f
+Tools/debian/compat,f
+Tools/debian/control,f
+Tools/debian/copyright,f
+Tools/debian/jasp.desktop,f
+Tools/debian/jasp.dirs,f
+Tools/debian/jasp.install,f
+Tools/debian/jasp.links,f
+Tools/debian/jasp.svg,f
+Tools/debian/jasp.xml,f
+Tools/debian/menu,f
+Tools/debian/rules,f
+Tools/debian/source,d
+Tools/debian/source/format,f
+Tools/flatpak,d
+Tools/flatpak/128,d
+Tools/flatpak/128/org.jaspstats.JASP.png,f
+Tools/flatpak/64,d
+Tools/flatpak/64/org.jaspstats.JASP.png,f
+Tools/flatpak/JASP-screenshot-0.png,f
+Tools/flatpak/JASP.flatpakref,f
+Tools/flatpak/RPackages.json,f
+Tools/flatpak/buildFlatpak.md,f
+Tools/flatpak/expectedPackages.json,f
+Tools/flatpak/gather-r-package-info.R,f
+Tools/flatpak/org.jaspstats.JASP.appdata.xml,f
+Tools/flatpak/org.jaspstats.JASP.desktop,f
+Tools/flatpak/org.jaspstats.JASP.json,f
+Tools/flatpak/org.jaspstats.JASP.svg,f
+Tools/flatpak/setup-rpkgs,d
+Tools/flatpak/setup-rpkgs/.gitignore,f
+Tools/flatpak/setup-rpkgs/R,d
+Tools/flatpak/setup-rpkgs/R/Rprofile.R,f
+Tools/flatpak/setup-rpkgs/R/flatpakGeneratePkgsList.R,f
+Tools/flatpak/setup-rpkgs/R/flatpakRegenerateRenvStructure.R,f
+Tools/flatpak/setup-rpkgs/R/functions.R,f
+Tools/flatpak/setup-rpkgs/R/validators.R,f
+Tools/flatpak/setup-rpkgs/README.md,f
+Tools/flatpak/setup-rpkgs/TODO.md,f
+Tools/flatpak/setup-rpkgs/renv.lock,f
+Tools/flatpak/setup-rpkgs/renv,d
+Tools/flatpak/setup-rpkgs/renv/.gitignore,f
+Tools/flatpak/setup-rpkgs/renv/activate.R,f
+Tools/installExpectedPackages.R,f
+Tools/installPackagesFromFile.R,f
+Tools/jaspTools,commit
+Tools/macOS,d
+Tools/macOS/GenerateLanguageFiles.sh,f
+Tools/macOS/Info.plist.template,f
+Tools/macOS/background-original.png,f
+Tools/macOS/background.png,f
+Tools/macOS/background.svg,f
+Tools/macOS/entitlements.plist,f
+Tools/macOS/icon.icns,f
+Tools/macOS/sign-mac.sh,f
+Tools/make-clean-osx.sh,f
+Tools/make-debian-package.sh,f
+Tools/make-dmg.sh,f
+Tools/make-flatpak.sh,f
+Tools/make-linux.sh,f
+Tools/make-ubuntu-package.sh,f
+Tools/modScripts,d
+Tools/modScripts/.gitignore,f
+Tools/modScripts/checkMinVersions.sh,f
+Tools/modScripts/qpropAlign.py,f
+Tools/modScripts/translationSplitter.py,f
+Tools/nightliesWWW,d
+Tools/nightliesWWW/.index.php,f
+Tools/nightliesWWW/.style.css,f
+Tools/nightliesWWW/README,f
+Tools/pkglist.R,f
+Tools/pkglist.csv,f
+Tools/pkglist.html,f
+Tools/qt_dir_finder.sh,f
+Tools/requiredPackages.R,f
+Tools/showVersion.R,f
+Tools/translate.R,f
+Tools/translate.cmd,f
+Tools/ubuntu,d
+Tools/ubuntu/changelog,f
+Tools/ubuntu/compat,f
+Tools/ubuntu/control,f
+Tools/ubuntu/copyright,f
+Tools/ubuntu/jasp.desktop,f
+Tools/ubuntu/jasp.dirs,f
+Tools/ubuntu/jasp.install,f
+Tools/ubuntu/jasp.links,f
+Tools/ubuntu/jasp.svg,f
+Tools/ubuntu/jasp.xml,f
+Tools/ubuntu/menu,f
+Tools/ubuntu/rules,f
+Tools/ubuntu/source,d
+Tools/ubuntu/source/format,f
+Tools/upload-dmg.sh,f
+Tools/upload-msi.cmd,f
+Tools/wix,d
+Tools/wix/installerBackground.png,f
+Tools/wix/installerBanner.png,f
+Tools/wix/jasp.wxs,f
+Tools/wix/jaspLicense.rtf,f
+jasp.desktop,f

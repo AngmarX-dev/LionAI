@@ -1,0 +1,13 @@
+.gitignore,f
+.travis.yml,f
+Cargo.toml,f
+Changelog.md,f
+LICENSE,f
+README.md,f
+src,d
+src/lib.rs,f
+src/lsb_release.rs,f
+src/windows_ver.rs,f
+tests,d
+tests/lsb_release_test.rs,f
+tests/windows_ver_test.rs,f

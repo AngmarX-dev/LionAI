@@ -1,0 +1,148 @@
+.github,d
+.github/workflows,d
+.github/workflows/swift.yml,f
+.gitignore,f
+Docs,d
+Docs/CONTRIBUTING.md,f
+Docs/Images,d
+Docs/Images/architecture_overview.png,f
+Docs/Images/collection_view_memory_usage.gif,f
+Docs/Images/day_range_selection_horizontal.png,f
+Docs/Images/day_range_selection_vertical.png,f
+Docs/Images/demo_picker.png,f
+Docs/Images/experience_host.png,f
+Docs/Images/experience_reservation.png,f
+Docs/Images/horizon_calendar_memory_usage.gif,f
+Docs/Images/scroll_to_day_with_animation_horizontal.gif,f
+Docs/Images/scroll_to_day_with_animation_vertical.gif,f
+Docs/Images/selected_day_tooltip_horizontal.png,f
+Docs/Images/selected_day_tooltip_vertical.png,f
+Docs/Images/single_day_selection_horizontal.png,f
+Docs/Images/single_day_selection_vertical.png,f
+Docs/Images/stay_availability.png,f
+Docs/Images/stay_search.png,f
+Docs/Images/tutorial1.png,f
+Docs/Images/tutorial2.png,f
+Docs/Images/tutorial3.png,f
+Docs/Images/tutorial4.png,f
+Docs/Images/tutorial5.png,f
+Docs/Images/tutorial6.png,f
+Docs/Images/wish_list.png,f
+Docs/PULL_REQUEST_TEMPLATE.md,f
+Docs/TECHNICAL_DETAILS.md,f
+Example,d
+Example/HorizonCalendarExample.xcworkspace,d
+Example/HorizonCalendarExample.xcworkspace/contents.xcworkspacedata,f
+Example/HorizonCalendarExample.xcworkspace/xcshareddata,d
+Example/HorizonCalendarExample.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Example/HorizonCalendarExample.xcworkspace/xcuserdata,d
+Example/HorizonCalendarExample.xcworkspace/xcuserdata/bryan.xcuserdatad,d
+Example/HorizonCalendarExample.xcworkspace/xcuserdata/bryan.xcuserdatad/IDEFindNavigatorScopes.plist,f
+Example/HorizonCalendarExample.xcworkspace/xcuserdata/bryan.xcuserdatad/xcdebugger,d
+Example/HorizonCalendarExample.xcworkspace/xcuserdata/bryan.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+Example/HorizonCalendarExample,d
+Example/HorizonCalendarExample/HorizonCalendarExample.xcodeproj,d
+Example/HorizonCalendarExample/HorizonCalendarExample.xcodeproj/project.pbxproj,f
+Example/HorizonCalendarExample/HorizonCalendarExample.xcodeproj/xcuserdata,d
+Example/HorizonCalendarExample/HorizonCalendarExample.xcodeproj/xcuserdata/bryan.xcuserdatad,d
+Example/HorizonCalendarExample/HorizonCalendarExample.xcodeproj/xcuserdata/bryan.xcuserdatad/xcschemes,d
+Example/HorizonCalendarExample/HorizonCalendarExample.xcodeproj/xcuserdata/bryan.xcuserdatad/xcschemes/xcschememanagement.plist,f
+Example/HorizonCalendarExample/HorizonCalendarExample,d
+Example/HorizonCalendarExample/HorizonCalendarExample/AppDelegate.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Assets.xcassets,d
+Example/HorizonCalendarExample/HorizonCalendarExample/Assets.xcassets/AppIcon.appiconset,d
+Example/HorizonCalendarExample/HorizonCalendarExample/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Assets.xcassets/Contents.json,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Base.lproj,d
+Example/HorizonCalendarExample/HorizonCalendarExample/Base.lproj/LaunchScreen.storyboard,f
+Example/HorizonCalendarExample/HorizonCalendarExample/DayRangeIndicatorView.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers,d
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers/DayRangeSelectionDemoViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers/DemoViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers/LargeDayRangeDemoViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers/PartialMonthVisibilityDemoViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers/ScrollToDayWithAnimationDemoViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers/SelectedDayTooltipDemoViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Demo View Controllers/SingleDaySelectionDemoViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/DemoPickerViewController.swift,f
+Example/HorizonCalendarExample/HorizonCalendarExample/Info.plist,f
+Example/HorizonCalendarExample/HorizonCalendarExample/TooltipView.swift,f
+HorizonCalendar.podspec,f
+HorizonCalendar.xcodeproj,d
+HorizonCalendar.xcodeproj/project.pbxproj,f
+HorizonCalendar.xcodeproj/project.xcworkspace,d
+HorizonCalendar.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+HorizonCalendar.xcodeproj/project.xcworkspace/xcshareddata,d
+HorizonCalendar.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+HorizonCalendar.xcodeproj/xcshareddata,d
+HorizonCalendar.xcodeproj/xcshareddata/xcschemes,d
+HorizonCalendar.xcodeproj/xcshareddata/xcschemes/HorizonCalendar.xcscheme,f
+HorizonCalendar.xcodeproj/xcuserdata,d
+HorizonCalendar.xcodeproj/xcuserdata/bryan.xcuserdatad,d
+HorizonCalendar.xcodeproj/xcuserdata/bryan.xcuserdatad/xcdebugger,d
+HorizonCalendar.xcodeproj/xcuserdata/bryan.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+HorizonCalendar.xcodeproj/xcuserdata/bryan.xcuserdatad/xcschemes,d
+HorizonCalendar.xcodeproj/xcuserdata/bryan.xcuserdatad/xcschemes/xcschememanagement.plist,f
+Info.plist,f
+LICENSE,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/Internal,d
+Sources/Internal/Calendar+Helpers.swift,f
+Sources/Internal/Dictionary+MutatingValueForKey.swift,f
+Sources/Internal/DoubleLayoutPassHelpers.swift,f
+Sources/Internal/FrameProvider.swift,f
+Sources/Internal/InternalAnyCalendarItemModel.swift,f
+Sources/Internal/ItemView.swift,f
+Sources/Internal/ItemViewReuseManager.swift,f
+Sources/Internal/LayoutItem.swift,f
+Sources/Internal/LayoutItemTypeEnumerator.swift,f
+Sources/Internal/OffScreenCalendarItemAccessibilityElement.swift,f
+Sources/Internal/PaginationHelpers.swift,f
+Sources/Internal/RenderInContextObservingLayer.swift,f
+Sources/Internal/ScreenPixelAlignment.swift,f
+Sources/Internal/ScrollMetricsMutator.swift,f
+Sources/Internal/ScrollToItemContext.swift,f
+Sources/Internal/VisibleCalendarItem.swift,f
+Sources/Internal/VisibleItemsProvider.swift,f
+Sources/Public,d
+Sources/Public/AnyCalendarItemModel.swift,f
+Sources/Public/CalendarItemModel.swift,f
+Sources/Public/CalendarItemViewRepresentable.swift,f
+Sources/Public/CalendarView.swift,f
+Sources/Public/CalendarViewContent.swift,f
+Sources/Public/CalendarViewScrollPosition.swift,f
+Sources/Public/Day.swift,f
+Sources/Public/DayOfWeekPosition.swift,f
+Sources/Public/DayRange.swift,f
+Sources/Public/Deprecations.swift,f
+Sources/Public/Item Views,d
+Sources/Public/Item Views/DayOfWeekView.swift,f
+Sources/Public/Item Views/DayView.swift,f
+Sources/Public/Item Views/DrawingConfig.swift,f
+Sources/Public/Item Views/MonthHeaderView.swift,f
+Sources/Public/Item Views/Shape.swift,f
+Sources/Public/Item Views/UIEdgeInsets+Hashable.swift,f
+Sources/Public/Legacy CalendarItem Support,d
+Sources/Public/Legacy CalendarItem Support/CalendarItem.swift,f
+Sources/Public/Legacy CalendarItem Support/CalendarViewContent+CalendarItem.swift,f
+Sources/Public/Month.swift,f
+Sources/Public/MonthRange.swift,f
+Sources/Public/MonthsLayout.swift,f
+Tests,d
+Tests/DayHelperTests.swift,f
+Tests/DayOfWeekPositionTests.swift,f
+Tests/FrameProviderTests.swift,f
+Tests/HorizontalMonthsLayoutOptionsTests.swift,f
+Tests/Info.plist,f
+Tests/ItemViewReuseManagerTests.swift,f
+Tests/LayoutItemTypeEnumeratorTests.swift,f
+Tests/LegacyItemViewReuseManagerTests.swift,f
+Tests/MonthHelperTests.swift,f
+Tests/MonthRowTests.swift,f
+Tests/MonthTests.swift,f
+Tests/PaginationHelpersTests.swift,f
+Tests/ScreenPixelAlignmentTests.swift,f
+Tests/ScrollMetricsMutatorTests.swift,f
+Tests/VisibleItemsProviderTests.swift,f

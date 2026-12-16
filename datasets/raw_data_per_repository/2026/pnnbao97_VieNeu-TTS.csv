@@ -1,0 +1,111 @@
+.dockerignore,f
+.env.example,f
+.github,d
+.github/FUNDING.yml,f
+.github/workflows,d
+.github/workflows/release.yml,f
+.gitignore,f
+.python-version,f
+LICENSE,f
+Makefile,f
+README.md,f
+README.vi.md,f
+README_PYPI.md,f
+apps,d
+apps/__init__.py,f
+apps/gradio_main.py,f
+apps/gradio_xpu.py,f
+apps/web_stream.py,f
+client,d
+client/client.html,f
+config.yaml,f
+docker,d
+docker/Dockerfile.gpu,f
+docker/Dockerfile.serve,f
+docker/docker-compose.build.yml,f
+docker/docker-compose.prod.yml,f
+docker/docker-compose.yml,f
+docs,d
+docs/CUSTOM_MODEL_USAGE.md,f
+docs/Deploy.md,f
+docs/Deploy.vi.md,f
+docs/makefile_usage.md,f
+docs/makefile_usage.vi.md,f
+examples,d
+examples/__init__.py,f
+examples/audio_ref,d
+examples/audio_ref/example.txt,f
+examples/audio_ref/example.wav,f
+examples/audio_ref/example_2.txt,f
+examples/audio_ref/example_2.wav,f
+examples/audio_ref/example_3.txt,f
+examples/audio_ref/example_3.wav,f
+examples/audio_ref/example_4.txt,f
+examples/audio_ref/example_4.wav,f
+examples/audio_ref/example_ngoc_huyen.wav,f
+examples/main.py,f
+examples/main_remote.py,f
+finetune,d
+finetune/README.md,f
+finetune/configs,d
+finetune/configs/lora_config.py,f
+finetune/create_voices_json.py,f
+finetune/data_scripts,d
+finetune/data_scripts/encode_data.py,f
+finetune/data_scripts/filter_data.py,f
+finetune/data_scripts/get_hf_sample.py,f
+finetune/finetune_VieNeu-TTS.ipynb,f
+finetune/merge_lora.py,f
+finetune/train.py,f
+pyproject.toml,f
+requirements_xpu.txt,f
+run_xpu.bat,f
+setup_xpu_uv.bat,f
+src,d
+src/vieneu,d
+src/vieneu/__init__.py,f
+src/vieneu/assets,d
+src/vieneu/assets/samples,d
+src/vieneu/assets/samples/Bình (nam miền Bắc).pt,f
+src/vieneu/assets/samples/Bình (nam miền Bắc).txt,f
+src/vieneu/assets/samples/Bình (nam miền Bắc).wav,f
+src/vieneu/assets/samples/Ly (nữ miền Bắc).pt,f
+src/vieneu/assets/samples/Ly (nữ miền Bắc).txt,f
+src/vieneu/assets/samples/Ly (nữ miền Bắc).wav,f
+src/vieneu/assets/samples/Ngọc (nữ miền Bắc).pt,f
+src/vieneu/assets/samples/Ngọc (nữ miền Bắc).txt,f
+src/vieneu/assets/samples/Ngọc (nữ miền Bắc).wav,f
+src/vieneu/assets/samples/Tuyên (nam miền Bắc).pt,f
+src/vieneu/assets/samples/Tuyên (nam miền Bắc).txt,f
+src/vieneu/assets/samples/Tuyên (nam miền Bắc).wav,f
+src/vieneu/assets/samples/Vĩnh (nam miền Nam).pt,f
+src/vieneu/assets/samples/Vĩnh (nam miền Nam).txt,f
+src/vieneu/assets/samples/Vĩnh (nam miền Nam).wav,f
+src/vieneu/assets/samples/Đoan (nữ miền Nam).pt,f
+src/vieneu/assets/samples/Đoan (nữ miền Nam).txt,f
+src/vieneu/assets/samples/Đoan (nữ miền Nam).wav,f
+src/vieneu/assets/voices.json,f
+src/vieneu/base.py,f
+src/vieneu/core_xpu.py,f
+src/vieneu/factory.py,f
+src/vieneu/fast.py,f
+src/vieneu/remote.py,f
+src/vieneu/serve.py,f
+src/vieneu/standard.py,f
+src/vieneu/turbo.py,f
+src/vieneu/utils.py,f
+src/vieneu_utils,d
+src/vieneu_utils/__init__.py,f
+src/vieneu_utils/core_utils.py,f
+src/vieneu_utils/phonemize_text.py,f
+src/vieneu_utils/url_extract.py,f
+tests,d
+tests/README.md,f
+tests/test_base_utils.py,f
+tests/test_engine_fast.py,f
+tests/test_engine_remote.py,f
+tests/test_engine_standard.py,f
+tests/test_engine_turbo.py,f
+tests/test_factory.py,f
+tests/test_utils.py,f
+uv.lock,f

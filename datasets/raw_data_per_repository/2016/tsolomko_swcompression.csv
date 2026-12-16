@@ -1,0 +1,210 @@
+.gitattributes,f
+.gitignore,f
+.jazzy.yaml,f
+.swift-version,f
+.travis.yml,f
+CHANGELOG.md,f
+LICENSE,f
+Package.swift,f
+README.md,f
+SWCompression.podspec,f
+SWCompression.xcodeproj,d
+SWCompression.xcodeproj/project.pbxproj,f
+SWCompression.xcodeproj/project.xcworkspace,d
+SWCompression.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+SWCompression.xcodeproj/xcshareddata,d
+SWCompression.xcodeproj/xcshareddata/xcschemes,d
+SWCompression.xcodeproj/xcshareddata/xcschemes/SWCompression iOS.xcscheme,f
+SWCompression.xcodeproj/xcshareddata/xcschemes/SWCompression tvOS.xcscheme,f
+SWCompression.xcodeproj/xcshareddata/xcschemes/SWCompression watchOS.xcscheme,f
+SWCompression.xcodeproj/xcshareddata/xcschemes/SWCompression.xcscheme,f
+Sources,d
+Sources/BZip2.swift,f
+Sources/CheckSums.swift,f
+Sources/DataWithPointer.swift,f
+Sources/Deflate.swift,f
+Sources/Extensions.swift,f
+Sources/GzipArchive.swift,f
+Sources/HuffmanTree.swift,f
+Sources/LZMA.swift,f
+Sources/LZMA2.swift,f
+Sources/LZMABitTreeDecoder.swift,f
+Sources/LZMADecoder.swift,f
+Sources/LZMALenDecoder.swift,f
+Sources/LZMAOutWindow.swift,f
+Sources/LZMARangeDecoder.swift,f
+Sources/Protocols.swift,f
+Sources/Service,d
+Sources/Service/Info-iOS.plist,f
+Sources/Service/Info-tvOS.plist,f
+Sources/Service/Info-watchOS.plist,f
+Sources/Service/Info.plist,f
+Sources/Service/SWCompression.h,f
+Sources/XZArchive.swift,f
+Sources/ZlibArchive.swift,f
+Tests,d
+Tests/Bzip2Tests.swift,f
+Tests/Constants.swift,f
+Tests/DeflateTests.swift,f
+Tests/GzipTests.swift,f
+Tests/Info.plist,f
+Tests/LzmaTests.swift,f
+Tests/Results,d
+Tests/Results/debug_1_2_0,f
+Tests/Results/debug_1_2_1,f
+Tests/Results/debug_1_2_2,f
+Tests/Results/debug_2_0_0,f
+Tests/Results/filter_test.py,f
+Tests/Results/release_1_2_1,f
+Tests/Results/release_1_2_2,f
+Tests/Results/release_2_0_0,f
+Tests/Test Files,d
+Tests/Test Files/Answers,d
+Tests/Test Files/Answers/random_file.answer,f
+Tests/Test Files/Answers/test1.answer,f
+Tests/Test Files/Answers/test2.answer,f
+Tests/Test Files/Answers/test3.answer,f
+Tests/Test Files/Answers/test4.answer,f
+Tests/Test Files/Answers/test5.answer,f
+Tests/Test Files/Answers/test6.answer,f
+Tests/Test Files/Answers/test7.answer,f
+Tests/Test Files/Answers/test8.answer,f
+Tests/Test Files/BZip2,d
+Tests/Test Files/BZip2/test1.bz2,f
+Tests/Test Files/BZip2/test2.bz2,f
+Tests/Test Files/BZip2/test3.bz2,f
+Tests/Test Files/BZip2/test4.bz2,f
+Tests/Test Files/BZip2/test5.bz2,f
+Tests/Test Files/BZip2/test6.bz2,f
+Tests/Test Files/BZip2/test7.bz2,f
+Tests/Test Files/Deflate,d
+Tests/Test Files/Deflate/test1.deflate,f
+Tests/Test Files/Deflate/test2.deflate,f
+Tests/Test Files/Deflate/test3.deflate,f
+Tests/Test Files/Deflate/test4.deflate,f
+Tests/Test Files/Deflate/test5.deflate,f
+Tests/Test Files/Deflate/test6.deflate,f
+Tests/Test Files/Deflate/test7.deflate,f
+Tests/Test Files/GZip,d
+Tests/Test Files/GZip/random_file.gz,f
+Tests/Test Files/GZip/test1.gz,f
+Tests/Test Files/GZip/test2.gz,f
+Tests/Test Files/GZip/test3.gz,f
+Tests/Test Files/GZip/test4.gz,f
+Tests/Test Files/GZip/test5.gz,f
+Tests/Test Files/GZip/test6.gz,f
+Tests/Test Files/GZip/test7.gz,f
+Tests/Test Files/LZMA,d
+Tests/Test Files/LZMA/test10.lzma,f
+Tests/Test Files/LZMA/test11.lzma,f
+Tests/Test Files/LZMA/test8.lzma,f
+Tests/Test Files/LZMA/test9.lzma,f
+Tests/Test Files/XZ,d
+Tests/Test Files/XZ/test1.xz,f
+Tests/Test Files/XZ/test2.xz,f
+Tests/Test Files/XZ/test3.xz,f
+Tests/Test Files/XZ/test4.xz,f
+Tests/Test Files/XZ/test5.xz,f
+Tests/Test Files/XZ/test6.xz,f
+Tests/Test Files/XZ/test7.xz,f
+Tests/Test Files/random_file.zlib,f
+Tests/Test Files/test.zlib,f
+Tests/XzTests.swift,f
+Tests/ZlibTests.swift,f
+docs,d
+docs/Classes.html,f
+docs/Classes,d
+docs/Classes/BZip2.html,f
+docs/Classes/Deflate.html,f
+docs/Classes/GzipArchive.html,f
+docs/Classes/LZMA.html,f
+docs/Classes/LZMA2.html,f
+docs/Classes/XZArchive.html,f
+docs/Classes/ZlibArchive.html,f
+docs/Enums.html,f
+docs/Enums,d
+docs/Enums/BZip2Error.html,f
+docs/Enums/DeflateError.html,f
+docs/Enums/GzipError.html,f
+docs/Enums/LZMA2Error.html,f
+docs/Enums/LZMAError.html,f
+docs/Enums/XZError.html,f
+docs/Enums/ZlibError.html,f
+docs/Protocols.html,f
+docs/Protocols,d
+docs/Protocols/Archive.html,f
+docs/Protocols/DecompressionAlgorithm.html,f
+docs/Structs.html,f
+docs/Structs,d
+docs/Structs/GzipHeader.html,f
+docs/Structs/GzipHeader,d
+docs/Structs/GzipHeader/CompressionMethod.html,f
+docs/Structs/GzipHeader/FileSystemType.html,f
+docs/Structs/ZlibHeader.html,f
+docs/Structs/ZlibHeader,d
+docs/Structs/ZlibHeader/CompressionLevel.html,f
+docs/Structs/ZlibHeader/CompressionMethod.html,f
+docs/css,d
+docs/css/highlight.css,f
+docs/css/jazzy.css,f
+docs/docsets,d
+docs/docsets/SWCompression.docset,d
+docs/docsets/SWCompression.docset/Contents,d
+docs/docsets/SWCompression.docset/Contents/Info.plist,f
+docs/docsets/SWCompression.docset/Contents/Resources,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes/BZip2.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes/Deflate.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes/GzipArchive.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes/LZMA.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes/LZMA2.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes/XZArchive.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Classes/ZlibArchive.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums/BZip2Error.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums/DeflateError.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums/GzipError.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums/LZMA2Error.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums/LZMAError.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums/XZError.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Enums/ZlibError.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Protocols.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Protocols,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Protocols/Archive.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Protocols/DecompressionAlgorithm.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/GzipHeader.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/GzipHeader,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/GzipHeader/CompressionMethod.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/GzipHeader/FileSystemType.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/ZlibHeader.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/ZlibHeader,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/ZlibHeader/CompressionLevel.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/Structs/ZlibHeader/CompressionMethod.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/css,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/css/highlight.css,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/css/jazzy.css,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/img,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/img/carat.png,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/img/dash.png,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/img/gh.png,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/index.html,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/js,d
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/js/jazzy.js,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/js/jquery.min.js,f
+docs/docsets/SWCompression.docset/Contents/Resources/Documents/undocumented.json,f
+docs/docsets/SWCompression.docset/Contents/Resources/docSet.dsidx,f
+docs/docsets/SWCompression.tgz,f
+docs/img,d
+docs/img/carat.png,f
+docs/img/dash.png,f
+docs/img/gh.png,f
+docs/index.html,f
+docs/js,d
+docs/js/jazzy.js,f
+docs/js/jquery.min.js,f
+docs/undocumented.json,f

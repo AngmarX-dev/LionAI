@@ -1,0 +1,135 @@
+.gitignore,f
+Demo,d
+Demo/HandDemo,d
+Demo/HandDemo/HandVectorDemo.xcodeproj,d
+Demo/HandDemo/HandVectorDemo.xcodeproj/project.pbxproj,f
+Demo/HandDemo/HandVectorDemo.xcodeproj/project.xcworkspace,d
+Demo/HandDemo/HandVectorDemo.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Demo/HandDemo/HandVectorDemo.xcodeproj/project.xcworkspace/xcshareddata,d
+Demo/HandDemo/HandVectorDemo.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Demo/HandDemo/HandVectorDemo.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings,f
+Demo/HandDemo/HandVectorDemo.xcodeproj/xcshareddata,d
+Demo/HandDemo/HandVectorDemo.xcodeproj/xcshareddata/xcschemes,d
+Demo/HandDemo/HandVectorDemo.xcodeproj/xcshareddata/xcschemes/HandVectorDemo.xcscheme,f
+Demo/HandDemo/HandVectorDemo,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset,d
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Assets.xcassets/Contents.json,f
+Demo/HandDemo/HandVectorDemo/Extensions,d
+Demo/HandDemo/HandVectorDemo/Extensions/Codable+Extensions.swift,f
+Demo/HandDemo/HandVectorDemo/Extensions/Entity+Extensions.swift,f
+Demo/HandDemo/HandVectorDemo/HandVectorApp.swift,f
+Demo/HandDemo/HandVectorDemo/HandVectorView.swift,f
+Demo/HandDemo/HandVectorDemo/HandViewModel.swift,f
+Demo/HandDemo/HandVectorDemo/Info.plist,f
+Demo/HandDemo/HandVectorDemo/Module.swift,f
+Demo/HandDemo/HandVectorDemo/Preview Content,d
+Demo/HandDemo/HandVectorDemo/Preview Content/Preview Assets.xcassets,d
+Demo/HandDemo/HandVectorDemo/Preview Content/Preview Assets.xcassets/Contents.json,f
+Demo/HandDemo/HandVectorDemo/RealityViews,d
+Demo/HandDemo/HandVectorDemo/RealityViews/FingerShapeImmersiveView.swift,f
+Demo/HandDemo/HandVectorDemo/RealityViews/MatchBuildinImmersiveView.swift,f
+Demo/HandDemo/HandVectorDemo/RealityViews/RecordAndMatchImmersiveView.swift,f
+Demo/HandDemo/HandVectorDemo/Views,d
+Demo/HandDemo/HandVectorDemo/Views/FingerShape.swift,f
+Demo/HandDemo/HandVectorDemo/Views/MatchAllBuiltin.swift,f
+Demo/HandDemo/HandVectorDemo/Views/RecordAndMatch.swift,f
+Demo/HandDemo/HandVectorDemo/en.lproj,d
+Demo/HandDemo/HandVectorDemo/en.lproj/en.lproj,d
+Demo/HandDemo/HandVectorDemo/en.lproj/en.lproj/Localizable.strings,f
+Demo/HandDemo/HandVectorDemo/zh-Hans.lproj,d
+Demo/HandDemo/HandVectorDemo/zh-Hans.lproj/zh-Hans.lproj,d
+Demo/HandDemo/HandVectorDemo/zh-Hans.lproj/zh-Hans.lproj/Localizable.strings,f
+LICENSE,f
+Package.swift,f
+README.md,f
+README_CN.md,f
+READMEv1,d
+READMEv1/README.md,f
+READMEv1/README_CN.md,f
+READMEv1/Resources,d
+READMEv1/Resources/960x540mv.webp,f
+READMEv1/Resources/HandVectorLogo.png,f
+READMEv1/Resources/handVectorDemoMatchOK.gif,f
+READMEv1/Resources/handVectorDemoRecordMatch.gif,f
+READMEv1/Resources/handVectorTest.gif,f
+READMEv1/Resources/skygestures_demo1.gif,f
+Resources,d
+Resources/FingerShapFullCurl.png,f
+Resources/FingerShapeBaseCurl.png,f
+Resources/FingerShapeDifferenceCurl.png,f
+Resources/FingerShapePinch.png,f
+Resources/FingerShapeSpread.png,f
+Resources/FingerShapeTipCurl.png,f
+Resources/FingerShaper.gif,f
+Resources/HandVectorFileStructure.png,f
+Resources/HandVectorLogo.png,f
+Resources/MatchAllBuiltin.gif,f
+Resources/RecordAndMatch.gif,f
+Resources/UntityXRHandsCoverImage.png,f
+Resources/handVectorTest.gif,f
+Sources,d
+Sources/HandVector,d
+Sources/HandVector/BuiltinJson,d
+Sources/HandVector/BuiltinJson/BuiltinHand.json,f
+Sources/HandVector/Extensions,d
+Sources/HandVector/Extensions/Codable+Extensions.swift,f
+Sources/HandVector/Extensions/HandAnchor+Extensions.swift,f
+Sources/HandVector/Extensions/HandSkeleton+Extensions.swift,f
+Sources/HandVector/HVFingerShape.swift,f
+Sources/HandVector/HVHandInfo+CosineSimilary.swift,f
+Sources/HandVector/HVHandInfo+Direction.swift,f
+Sources/HandVector/HVHandInfo.swift,f
+Sources/HandVector/HVHandJsonModel.swift,f
+Sources/HandVector/HVJointInfo.swift,f
+Sources/HandVector/HVJointOfFinger.swift,f
+Sources/HandVector/HandVector.swift,f
+Sources/HandVector/HandVectorManager.swift,f
+Sources/HandVector/SimHands,d
+Sources/HandVector/SimHands/Bonjour,d
+Sources/HandVector/SimHands/Bonjour/BonjourSession.swift,f
+Sources/HandVector/SimHands/Bonjour/Extensions,d
+Sources/HandVector/SimHands/Bonjour/Extensions/MCPeerID+Extensions.swift,f
+Sources/HandVector/SimHands/Bonjour/Peer.swift,f
+Sources/HandVector/SimHands/Bonjour/ProgressWatcher.swift,f
+Sources/HandVector/SimHands/Bonjour/readme.md,f
+Sources/HandVector/SimHands/VisionSimHands.swift,f
+Tests,d
+Tests/HandVectorTests,d
+Tests/HandVectorTests/HandVectorTests.swift,f
+macOS Helper,d
+macOS Helper/VisionSimHands.xcodeproj,d
+macOS Helper/VisionSimHands.xcodeproj/project.pbxproj,f
+macOS Helper/VisionSimHands.xcodeproj/project.xcworkspace,d
+macOS Helper/VisionSimHands.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+macOS Helper/VisionSimHands.xcodeproj/project.xcworkspace/xcshareddata,d
+macOS Helper/VisionSimHands.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+macOS Helper/VisionSimHands.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+macOS Helper/VisionSimHands.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+macOS Helper/VisionSimHands,d
+macOS Helper/VisionSimHands/AppDelegate.swift,f
+macOS Helper/VisionSimHands/Assets.xcassets,d
+macOS Helper/VisionSimHands/Assets.xcassets/AccentColor.colorset,d
+macOS Helper/VisionSimHands/Assets.xcassets/AccentColor.colorset/Contents.json,f
+macOS Helper/VisionSimHands/Assets.xcassets/AppIcon.appiconset,d
+macOS Helper/VisionSimHands/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+macOS Helper/VisionSimHands/Assets.xcassets/Contents.json,f
+macOS Helper/VisionSimHands/Base.lproj,d
+macOS Helper/VisionSimHands/Base.lproj/Main.storyboard,f
+macOS Helper/VisionSimHands/Info.plist,f
+macOS Helper/VisionSimHands/ViewController.swift,f
+macOS Helper/VisionSimHands/VisionSimHands.entitlements,f
+macOS Helper/VisionSimHands/index.html,f

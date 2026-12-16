@@ -1,0 +1,235 @@
+.gitignore,f
+Client,d
+Client/README.md,f
+Client/Source,d
+Client/Source/logo.png,f
+Client/Source/xeroflow_client.py,f
+Client/Source/xeroflow_client_config.json,f
+Client/requirements.txt,f
+Client/resources,d
+Client/resources/Charts and Diagrams.txt,f
+Client/resources/Standard Operating Procedure Template.txt,f
+Client/resources/TEK Company General information.txt,f
+Client/resources/TEK MSA SLA reference information.txt,f
+Client/resources/full tek assistant prompt.txt,f
+Client/start_client.bat,f
+Client/start_client.sh,f
+Client/start_xeroflow.bat,f
+Client/venv.old,d
+Client/venv.old/Scripts,d
+Client/venv.old/Scripts/Activate.ps1,f
+Client/venv.old/Scripts/activate,f
+Client/venv.old/Scripts/activate.bat,f
+Client/venv.old/Scripts/deactivate.bat,f
+Client/venv.old/Scripts/normalizer.exe,f
+Client/venv.old/Scripts/pip.exe,f
+Client/venv.old/Scripts/pip3.11.exe,f
+Client/venv.old/Scripts/pip3.exe,f
+Client/venv.old/Scripts/python.exe,f
+Client/venv.old/Scripts/pythonw.exe,f
+Client/venv.old/pyvenv.cfg,f
+ExportExcel.py,f
+INSTALL_CAIRO.md,f
+Images,d
+Images/python_108Ev4PbJ2.png,f
+Images/python_2W40E1weMG.png,f
+Images/python_hzt8HKh5NI.png,f
+Images/python_p7yiBWyWHj.png,f
+Images/python_us9lBIGguj.png,f
+KROKI_INSTALLATION.md,f
+LICENSE,f
+README.md,f
+config.yaml.template,f
+config,d
+config/module_settings.json,f
+config/pricing_config.json,f
+current-v1.json,f
+databases,d
+databases/Eric Writting,d
+databases/Eric Writting/search_metrics.jsonl,f
+databases/agentic_test,d
+databases/agentic_test/documents.json,f
+databases/agentic_test/faiss.index,f
+databases/agentic_test/metadata.json,f
+databases/agentic_test/search_metrics.jsonl,f
+databases/workflow,d
+databases/workflow/documents.json,f
+databases/workflow/faiss.index,f
+databases/workflow/metadata.json,f
+databases/workflow/notes.json,f
+databases/workflow/search_metrics.jsonl,f
+docs,d
+docs/WHATSAPP_SETUP.md,f
+docs/WHATSAPP_WEB_SETUP.md,f
+git-sync.bat,f
+install-update.bat,f
+main.py,f
+manage_nodes_window.py,f
+modules,d
+modules/ide.py,f
+modules/preprocess.py,f
+modules/versions,d
+modules/versions/main,d
+modules/versions/main/main.py_20241017_081352.py,f
+modules/versions/main/main.py_20241017_130541.py,f
+modules/versions/manage_apis_window,d
+modules/versions/manage_apis_window/manage_apis_window.py_20241017_133605.py,f
+modules/versions/untitled,d
+modules/versions/untitled/version_20241017_152221.py,f
+modules/versions/version_20241016_222105.py,f
+modules/versions/version_20241016_222121.py,f
+modules/web_scraper.py,f
+node_editor.py,f
+node_editor_modern.py,f
+nodes,d
+nodes/Accumulate_Output_node.py,f
+nodes/Accumulator_node.py,f
+nodes/Accumulator_node.py.old,f
+nodes/Array_process_Test_process_node.py,f
+nodes/Array_process_Test_process_node_v2.py,f
+nodes/Assistant_node.py,f
+nodes/Assistant_node.py.old,f
+nodes/Node_template.py,f
+nodes/OUTLINEWRITERV3_README.md,f
+nodes/PARSEANDSCRAPE_README.md,f
+nodes/SearchScrapeSummarize.py,f
+nodes/Search_node.py,f
+nodes/__init__.py,f
+nodes/accumulate_outputv2_node.py,f
+nodes/agent_comms_channel_node.py,f
+nodes/array_processor_node.py,f
+nodes/base_node.py,f
+nodes/basic_node.py,f
+nodes/calendar_node.py,f
+nodes/chat_node.py,f
+nodes/conditional_router_node.py,f
+nodes/email_node.py,f
+nodes/export_document_node.py,f
+nodes/long_outputV2_node.py,f
+nodes/long_outputV2_node_old.py,f
+nodes/long_outputV3_node.py,f
+nodes/long_outputV3_node.py.old,f
+nodes/long_output_node.py,f
+nodes/long_outputv4_node.py,f
+nodes/master_agent_node.py,f
+nodes/merger_node.py,f
+nodes/missing_node.py,f
+nodes/outline_writerV2_node.py,f
+nodes/outline_writer_node.py,f
+nodes/outline_writerv3_node.py,f
+nodes/parseandscrape_node.py,f
+nodes/passthrough_node.py,f
+nodes/preprocess_node.py,f
+nodes/process_image_node.py,f
+nodes/review_node.py,f
+nodes/searchandscrape.py,f
+nodes/slack_node.py,f
+nodes/splitter_node.py,f
+nodes/task_tracker_node.py,f
+nodes/team_lead_node.py,f
+nodes/web_scrape_node.py,f
+nodes/web_search_node.py,f
+nodes/whatsapp_integration_node.py,f
+nodes/whatsapp_web_node.py,f
+nodes/whisper_api.html,f
+nodes/worker_agent_node.py,f
+nodes/youtube_transcript_node.py,f
+outputreference.txt,f
+package-lock.json,f
+package.json,f
+requirements.txt,f
+run.bat,f
+run.sh,f
+services,d
+services/api_service.py,f
+services/pricing_service.py,f
+services/token_logger.py,f
+setup.bat,f
+setup.sh,f
+src,d
+src/__init__.py,f
+src/api,d
+src/api/handler.py,f
+src/api/preprocessing.py,f
+src/database,d
+src/database/db_tools.py,f
+src/export,d
+src/export/excel.py,f
+src/export/formatting.py,f
+src/export/process_output.py,f
+src/export/word.py,f
+src/ui,d
+src/ui/admin_console.py,f
+src/ui/dialogs,d
+src/ui/dialogs/manage_apis.py,f
+src/ui/dialogs/manage_databases.py,f
+src/ui/dialogs/manage_documents.py,f
+src/ui/dialogs/manage_modules.py,f
+src/ui/dialogs/manage_nodes.py,f
+src/ui/dialogs/manage_settings.py,f
+src/ui/main_window.py,f
+src/ui/node_editor.py,f
+src/utils,d
+src/utils/__init__.py,f
+src/utils/config.py,f
+src/workflows,d
+src/workflows/auto_startup.py,f
+src/workflows/node_registry.py,f
+src/workflows/process_graph.py,f
+src/workflows/workflow_manager.py,f
+tests,d
+tests/test_export.py,f
+tests/test_kroki.py,f
+tests/test_kroki_png.py,f
+tests/test_mermaid_wide.py,f
+tests/test_mermaid_width.py,f
+tests/test_param_sanitization.py,f
+tools,d
+tools/rag_eval.py,f
+utils,d
+utils/__init__.py,f
+utils/array_review_window.py,f
+utils/ffmpeg_installer.py,f
+utils/progress_window.py,f
+utils/refinement_review_window.py,f
+workflow_data,d
+workflow_data/workflow_history.json,f
+workflow_history.json,f
+workflows,d
+workflows/AI Coder.yaml,f
+workflows/Assistantv2.yaml,f
+workflows/Basic Assistant Template.yaml,f
+workflows/Bulk Flux Prompt Generation.yaml,f
+workflows/Code Improvement.yaml,f
+workflows/Convert Text to Script.yaml,f
+workflows/Create Podcast Script from Content.yaml,f
+workflows/General Requests.yaml,f
+workflows/Generate and Accumulate Data.yaml,f
+workflows/Get Youtube Transcript.yaml,f
+workflows/Improve.yaml,f
+workflows/Interactive Chat.yaml,f
+workflows/Long Form Content Creation.yaml,f
+workflows/Long Form Content General v2.yaml,f
+workflows/Long Form Content General.yaml,f
+workflows/Long Form content creation v3.yaml,f
+workflows/Long Podcast Creator.yaml,f
+workflows/Master Agent Template.yaml,f
+workflows/Outline Writer.yaml,f
+workflows/Plan - Execute - Improve.yaml,f
+workflows/Research and write Guide.yaml,f
+workflows/Series Bible Creator.yaml,f
+workflows/Social Media Post Generation.yaml,f
+workflows/TEK Master Assistant.yaml,f
+workflows/Web Search and Summary.yaml,f
+workflows/WebSearchScrape-Chat.yaml,f
+workflows/Write long form story content.yaml,f
+workflows/Write long form technical content.yaml,f
+workflows/Youtube Assistant.yaml,f
+workflows/Youtube Title Description and Tags.yaml,f
+workflows/agentic test.yaml,f
+workflows/assistant.yaml,f
+workflows/test logic.yaml,f
+workflows/web search and report.yaml,f
+workflows/webscraping.yaml,f
+workflows/websearch.yaml,f
+workflows/websearchscapeandsummarize.yaml,f

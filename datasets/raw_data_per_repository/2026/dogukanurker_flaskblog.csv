@@ -1,0 +1,332 @@
+.dockerignore,f
+.env.example,f
+.github,d
+.github/FUNDING.yaml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/dependabot.yaml,f
+.github/workflows,d
+.github/workflows/code-quality.yaml,f
+.github/workflows/e2e-tests.yaml,f
+.gitignore,f
+.pre-commit-config.yaml,f
+AGENTS.md,f
+CITATION.cff,f
+CLAUDE.md,f
+Dockerfile,f
+LICENSE,f
+Makefile,f
+README.md,f
+app,d
+app/app.py,f
+app/database.py,f
+app/instance,d
+app/instance/flaskblog.db,f
+app/models.py,f
+app/pyproject.toml,f
+app/routes,d
+app/routes/about.py,f
+app/routes/account_settings.py,f
+app/routes/admin_panel.py,f
+app/routes/admin_panel_comments.py,f
+app/routes/admin_panel_posts.py,f
+app/routes/admin_panel_users.py,f
+app/routes/category.py,f
+app/routes/change_language.py,f
+app/routes/change_password.py,f
+app/routes/change_profile_picture.py,f
+app/routes/change_username.py,f
+app/routes/create_post.py,f
+app/routes/dashboard.py,f
+app/routes/edit_post.py,f
+app/routes/index.py,f
+app/routes/login.py,f
+app/routes/logout.py,f
+app/routes/password_reset.py,f
+app/routes/post.py,f
+app/routes/privacy_policy.py,f
+app/routes/return_post_banner.py,f
+app/routes/search.py,f
+app/routes/search_bar.py,f
+app/routes/set_language.py,f
+app/routes/set_theme.py,f
+app/routes/signup.py,f
+app/routes/user.py,f
+app/routes/verify_user.py,f
+app/scripts,d
+app/scripts/README.md,f
+app/scripts/migrate_data.py,f
+app/settings.py,f
+app/static,d
+app/static/js,d
+app/static/js/markdown_editor.js,f
+app/static/js/navbar.js,f
+app/static/js/search_bar.js,f
+app/static/js/time_stamp.js,f
+app/templates,d
+app/templates/about.html,f
+app/templates/account_settings.html,f
+app/templates/admin_panel.html,f
+app/templates/admin_panel_comments.html,f
+app/templates/admin_panel_users.html,f
+app/templates/category.html,f
+app/templates/change_language.html,f
+app/templates/change_password.html,f
+app/templates/change_profile_picture.html,f
+app/templates/change_username.html,f
+app/templates/components,d
+app/templates/components/category_container.html,f
+app/templates/components/change_theme.html,f
+app/templates/components/flash.html,f
+app/templates/components/footer.html,f
+app/templates/components/navbar.html,f
+app/templates/components/pagination.html,f
+app/templates/components/post_card_macro.html,f
+app/templates/components/sort_menu.html,f
+app/templates/create_post.html,f
+app/templates/csrf_error.html,f
+app/templates/dashboard.html,f
+app/templates/edit_post.html,f
+app/templates/index.html,f
+app/templates/layout.html,f
+app/templates/login.html,f
+app/templates/not_found.html,f
+app/templates/password_reset.html,f
+app/templates/post.html,f
+app/templates/privacy_policy.html,f
+app/templates/search.html,f
+app/templates/search_bar.html,f
+app/templates/signup.html,f
+app/templates/unauthorized.html,f
+app/templates/user.html,f
+app/templates/verify_user.html,f
+app/translations,d
+app/translations/de.json,f
+app/translations/en.json,f
+app/translations/es.json,f
+app/translations/fr.json,f
+app/translations/hi.json,f
+app/translations/ja.json,f
+app/translations/pl.json,f
+app/translations/pt.json,f
+app/translations/ru.json,f
+app/translations/tr.json,f
+app/translations/uk.json,f
+app/translations/zh.json,f
+app/utils,d
+app/utils/add_points.py,f
+app/utils/after_request.py,f
+app/utils/before_request,d
+app/utils/before_request/browser_language.py,f
+app/utils/calculate_read_time.py,f
+app/utils/change_user_role.py,f
+app/utils/context_processor,d
+app/utils/context_processor/is_login.py,f
+app/utils/context_processor/is_registration.py,f
+app/utils/context_processor/markdown.py,f
+app/utils/context_processor/return_post_url_id.py,f
+app/utils/context_processor/return_post_url_slug.py,f
+app/utils/context_processor/return_user_profile_picture.py,f
+app/utils/context_processor/translations.py,f
+app/utils/delete.py,f
+app/utils/error_handlers,d
+app/utils/error_handlers/csrf_error_handler.py,f
+app/utils/error_handlers/not_found_error_handler.py,f
+app/utils/error_handlers/unauthorized_error_handler.py,f
+app/utils/flash_message.py,f
+app/utils/forms,d
+app/utils/forms/change_password_form.py,f
+app/utils/forms/change_profile_picture_form.py,f
+app/utils/forms/change_user_name_form.py,f
+app/utils/forms/comment_form.py,f
+app/utils/forms/create_post_form.py,f
+app/utils/forms/login_form.py,f
+app/utils/forms/password_reset_form.py,f
+app/utils/forms/sign_up_form.py,f
+app/utils/forms/verify_user_form.py,f
+app/utils/generate_url_id_from_post.py,f
+app/utils/get_post_url_id_from_post.py,f
+app/utils/get_profile_picture.py,f
+app/utils/log.py,f
+app/utils/markdown_renderer.py,f
+app/utils/paginate.py,f
+app/utils/terminal_ascii.py,f
+app/utils/time.py,f
+app/utils/translations.py,f
+app/uv.lock,f
+docs,d
+docs/CODE_OF_CONDUCT.md,f
+docs/CONTRIBUTING.md,f
+docs/SECURITY.md,f
+docs/bug_report.md,f
+docs/feature_request.md,f
+docs/pull_request_template.md,f
+images,d
+images/Change Theme Button,d
+images/Change Theme Button/changetheme.gif,f
+images/Change Theme Button/changetheme.mp4,f
+images/Dark.png,f
+images/GitHubBanner.png,f
+images/Icon180.ico,f
+images/Light.png,f
+images/LogoNormal.png,f
+images/LogoSmall.png,f
+images/Mail,d
+images/Mail/Desktop,d
+images/Mail/Desktop/Dark,d
+images/Mail/Desktop/Dark/Password Reset.png,f
+images/Mail/Desktop/Dark/Verify Account.png,f
+images/Mail/Desktop/Dark/Welcome.png,f
+images/Mail/Desktop/Light,d
+images/Mail/Desktop/Light/Password Reset.png,f
+images/Mail/Desktop/Light/Verify Account.png,f
+images/Mail/Desktop/Light/Welcome.png,f
+images/Mail/Mobile,d
+images/Mail/Mobile/Dark,d
+images/Mail/Mobile/Dark/Password Reset.png,f
+images/Mail/Mobile/Dark/Verify Account.png,f
+images/Mail/Mobile/Dark/Welcome.png,f
+images/Mail/Mobile/Light,d
+images/Mail/Mobile/Light/Password Reset.png,f
+images/Mail/Mobile/Light/Verify Account.png,f
+images/Mail/Mobile/Light/Welcome.png,f
+images/Terminal,d
+images/Terminal/Terminal.png,f
+images/desktop,d
+images/desktop/dark,d
+images/desktop/dark/404 Not Found.png,f
+images/desktop/dark/About.png,f
+images/desktop/dark/Admin Comments.png,f
+images/desktop/dark/Admin Posts.png,f
+images/desktop/dark/Admin Users.png,f
+images/desktop/dark/Admin.png,f
+images/desktop/dark/Category.png,f
+images/desktop/dark/Change Password.png,f
+images/desktop/dark/Change Profile Picture.png,f
+images/desktop/dark/Change Username.png,f
+images/desktop/dark/Comment.png,f
+images/desktop/dark/Create Post.png,f
+images/desktop/dark/Dashboard.png,f
+images/desktop/dark/Edit Post.png,f
+images/desktop/dark/Home.png,f
+images/desktop/dark/Login.png,f
+images/desktop/dark/Missing CSRF Token.png,f
+images/desktop/dark/Password Reset.png,f
+images/desktop/dark/Privacy Policy.png,f
+images/desktop/dark/Search.png,f
+images/desktop/dark/Settings.png,f
+images/desktop/dark/Signup.png,f
+images/desktop/dark/User with Login.png,f
+images/desktop/dark/Verify User.png,f
+images/desktop/dark/post.png,f
+images/desktop/dark/reCAPTCHA Error.png,f
+images/desktop/dark/user.png,f
+images/desktop/light,d
+images/desktop/light/404 Not Found.png,f
+images/desktop/light/About.png,f
+images/desktop/light/Admin Comments.png,f
+images/desktop/light/Admin Posts.png,f
+images/desktop/light/Admin Users.png,f
+images/desktop/light/Admin.png,f
+images/desktop/light/Category.png,f
+images/desktop/light/Change Password.png,f
+images/desktop/light/Change Profile Picture.png,f
+images/desktop/light/Change Username.png,f
+images/desktop/light/Comment.png,f
+images/desktop/light/Create Post.png,f
+images/desktop/light/Dashboard.png,f
+images/desktop/light/Edit Post.png,f
+images/desktop/light/Home.png,f
+images/desktop/light/Login.png,f
+images/desktop/light/Missing CSRF Token.png,f
+images/desktop/light/Password Reset.png,f
+images/desktop/light/Privacy Policy.png,f
+images/desktop/light/Search.png,f
+images/desktop/light/Settings.png,f
+images/desktop/light/Signup.png,f
+images/desktop/light/User with Login.png,f
+images/desktop/light/Verify User.png,f
+images/desktop/light/post.png,f
+images/desktop/light/reCAPTCHA Error.png,f
+images/desktop/light/user.png,f
+images/mobile,d
+images/mobile/dark,d
+images/mobile/dark/404 Not Found.png,f
+images/mobile/dark/About.png,f
+images/mobile/dark/Admin Comments.png,f
+images/mobile/dark/Admin Posts.png,f
+images/mobile/dark/Admin Users.png,f
+images/mobile/dark/Admin.png,f
+images/mobile/dark/Category.png,f
+images/mobile/dark/Change Password.png,f
+images/mobile/dark/Change Profile Picture.png,f
+images/mobile/dark/Change Username.png,f
+images/mobile/dark/Comment.png,f
+images/mobile/dark/Create Post.png,f
+images/mobile/dark/Dashboard.png,f
+images/mobile/dark/Edit Post.png,f
+images/mobile/dark/Home.png,f
+images/mobile/dark/Login.png,f
+images/mobile/dark/Missing CSRF Token.png,f
+images/mobile/dark/Password Reset.png,f
+images/mobile/dark/Post.png,f
+images/mobile/dark/Privacy Policy.png,f
+images/mobile/dark/Search.png,f
+images/mobile/dark/Settings.png,f
+images/mobile/dark/Signup.png,f
+images/mobile/dark/User with Login.png,f
+images/mobile/dark/User.png,f
+images/mobile/dark/Verify User.png,f
+images/mobile/dark/reCAPTCHA Error.png,f
+images/mobile/light,d
+images/mobile/light/404 Not Found.png,f
+images/mobile/light/About.png,f
+images/mobile/light/Admin Comments.png,f
+images/mobile/light/Admin Posts.png,f
+images/mobile/light/Admin Users.png,f
+images/mobile/light/Admin.png,f
+images/mobile/light/Category.png,f
+images/mobile/light/Change Password.png,f
+images/mobile/light/Change Profile Picture.png,f
+images/mobile/light/Change Username.png,f
+images/mobile/light/Comment.png,f
+images/mobile/light/Create Post.png,f
+images/mobile/light/Dashboard.png,f
+images/mobile/light/Edit Post.png,f
+images/mobile/light/Home.png,f
+images/mobile/light/Login.png,f
+images/mobile/light/Missing CSRF Token.png,f
+images/mobile/light/Password Reset.png,f
+images/mobile/light/Post.png,f
+images/mobile/light/Privacy Policy.png,f
+images/mobile/light/Search.png,f
+images/mobile/light/Settings.png,f
+images/mobile/light/Signup.png,f
+images/mobile/light/User with Login.png,f
+images/mobile/light/User.png,f
+images/mobile/light/Verify User.png,f
+images/mobile/light/reCAPTCHA Error.png,f
+pytest.ini,f
+tests,d
+tests/README.md,f
+tests/__init__.py,f
+tests/conftest.py,f
+tests/e2e,d
+tests/e2e/__init__.py,f
+tests/e2e/auth,d
+tests/e2e/auth/__init__.py,f
+tests/e2e/auth/test_login.py,f
+tests/e2e/auth/test_logout.py,f
+tests/e2e/auth/test_signup.py,f
+tests/e2e/conftest.py,f
+tests/e2e/helpers,d
+tests/e2e/helpers/__init__.py,f
+tests/e2e/helpers/database_helpers.py,f
+tests/e2e/helpers/test_data.py,f
+tests/e2e/pages,d
+tests/e2e/pages/__init__.py,f
+tests/e2e/pages/base_page.py,f
+tests/e2e/pages/login_page.py,f
+tests/e2e/pages/navbar_component.py,f
+tests/e2e/pages/signup_page.py,f

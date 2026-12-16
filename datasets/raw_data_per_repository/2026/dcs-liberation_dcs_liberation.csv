@@ -1,0 +1,3412 @@
+.coveragerc,f
+.git-blame-ignore-revs,f
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug-report.yml,f
+.github/ISSUE_TEMPLATE/campaign_update.md,f
+.github/ISSUE_TEMPLATE/config.yml,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/ISSUE_TEMPLATE/mod_support.md,f
+.github/ISSUE_TEMPLATE/new-game-bug.yml,f
+.github/actions,d
+.github/actions/build-app,d
+.github/actions/build-app/action.yaml,f
+.github/actions/mypy,d
+.github/actions/mypy/action.yaml,f
+.github/actions/setup-liberation-js,d
+.github/actions/setup-liberation-js/action.yaml,f
+.github/actions/setup-liberation-python,d
+.github/actions/setup-liberation-python/action.yaml,f
+.github/pull_request_template.md,f
+.github/workflows,d
+.github/workflows/build.yml,f
+.github/workflows/lint.yml,f
+.github/workflows/release.yml,f
+.github/workflows/test.yml,f
+.gitignore,f
+.pre-commit-config.yaml,f
+.readthedocs.yaml,f
+.vscode,d
+.vscode/launch.json,f
+.vscode/tasks.json,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+LICENSE,f
+README.md,f
+changelog.md,f
+client,d
+client/.gitignore,f
+client/.vscode,d
+client/.vscode/launch.json,f
+client/README.md,f
+client/main.js,f
+client/openapi-config.ts,f
+client/package-lock.json,f
+client/package.json,f
+client/public,d
+client/public/favicon.ico,f
+client/public/index.html,f
+client/public/logo192.png,f
+client/public/logo512.png,f
+client/public/manifest.json,f
+client/public/robots.txt,f
+client/src,d
+client/src/App.test.tsx,f
+client/src/App.tsx,f
+client/src/api,d
+client/src/api/_liberationApi.ts,f
+client/src/api/actions.ts,f
+client/src/api/backend.ts,f
+client/src/api/baseApi.ts,f
+client/src/api/combat.ts,f
+client/src/api/combatSlice.ts,f
+client/src/api/controlPointsSlice.ts,f
+client/src/api/eventstream.tsx,f
+client/src/api/flightsSlice.ts,f
+client/src/api/frontLinesSlice.ts,f
+client/src/api/gamestate.ts,f
+client/src/api/iadsNetworkSlice.ts,f
+client/src/api/liberationApi.ts,f
+client/src/api/mapSlice.ts,f
+client/src/api/navMeshSlice.ts,f
+client/src/api/supplyRoutesSlice.ts,f
+client/src/api/tgosSlice.ts,f
+client/src/api/threatZonesSlice.ts,f
+client/src/api/unculledZonesSlice.ts,f
+client/src/app,d
+client/src/app/hooks.ts,f
+client/src/app/store.ts,f
+client/src/components,d
+client/src/components/aircraft,d
+client/src/components/aircraft/Aircraft.test.tsx,f
+client/src/components/aircraft/Aircraft.tsx,f
+client/src/components/aircraft/index.ts,f
+client/src/components/aircraftlayer,d
+client/src/components/aircraftlayer/AircraftLayer.test.tsx,f
+client/src/components/aircraftlayer/AircraftLayer.tsx,f
+client/src/components/aircraftlayer/index.ts,f
+client/src/components/airdefenserangelayer,d
+client/src/components/airdefenserangelayer/AirDefenseRangeLayer.test.tsx,f
+client/src/components/airdefenserangelayer/AirDefenseRangeLayer.tsx,f
+client/src/components/airdefenserangelayer/index.ts,f
+client/src/components/combat,d
+client/src/components/combat/Combat.test.tsx,f
+client/src/components/combat/Combat.tsx,f
+client/src/components/combat/index.ts,f
+client/src/components/combatlayer,d
+client/src/components/combatlayer/CombatLayer.test.tsx,f
+client/src/components/combatlayer/CombatLayer.tsx,f
+client/src/components/combatlayer/index.ts,f
+client/src/components/controlpoints,d
+client/src/components/controlpoints/ControlPoint.tsx,f
+client/src/components/controlpoints/EventHandlers.ts,f
+client/src/components/controlpoints/Icons.tsx,f
+client/src/components/controlpoints/LocationTooltipText.tsx,f
+client/src/components/controlpoints/MobileControlPoint.tsx,f
+client/src/components/controlpoints/MovementPath.tsx,f
+client/src/components/controlpoints/StaticControlPoint.tsx,f
+client/src/components/controlpoints/index.ts,f
+client/src/components/controlpointslayer,d
+client/src/components/controlpointslayer/ControlPointsLayer.test.tsx,f
+client/src/components/controlpointslayer/ControlPointsLayer.tsx,f
+client/src/components/controlpointslayer/index.ts,f
+client/src/components/cullingexclusionzones,d
+client/src/components/cullingexclusionzones/CullingExclusionZones.test.tsx,f
+client/src/components/cullingexclusionzones/CullingExclusionZones.tsx,f
+client/src/components/cullingexclusionzones/index.ts,f
+client/src/components/flightplan,d
+client/src/components/flightplan/FlightPlan.tsx,f
+client/src/components/flightplan/index.ts,f
+client/src/components/flightplanslayer,d
+client/src/components/flightplanslayer/FlightPlansLayer.test.tsx,f
+client/src/components/flightplanslayer/FlightPlansLayer.tsx,f
+client/src/components/flightplanslayer/index.ts,f
+client/src/components/frontline,d
+client/src/components/frontline/FrontLine.test.tsx,f
+client/src/components/frontline/FrontLine.tsx,f
+client/src/components/frontline/index.ts,f
+client/src/components/frontlineslayer,d
+client/src/components/frontlineslayer/FrontLinesLayer.test.tsx,f
+client/src/components/frontlineslayer/FrontLinesLayer.tsx,f
+client/src/components/frontlineslayer/index.ts,f
+client/src/components/iadsnetwork,d
+client/src/components/iadsnetwork/IadsNetwork.tsx,f
+client/src/components/iadsnetwork/index.ts,f
+client/src/components/iadsnetworklayer,d
+client/src/components/iadsnetworklayer/IadsNetworkLayer.tsx,f
+client/src/components/iadsnetworklayer/index.ts,f
+client/src/components/liberationmap,d
+client/src/components/liberationmap/LiberationMap.css,f
+client/src/components/liberationmap/LiberationMap.tsx,f
+client/src/components/liberationmap/index.ts,f
+client/src/components/navmesh,d
+client/src/components/navmesh/NavMeshLayer.test.tsx,f
+client/src/components/navmesh/NavMeshLayer.tsx,f
+client/src/components/navmesh/index.ts,f
+client/src/components/ruler,d
+client/src/components/ruler/Ruler.css,f
+client/src/components/ruler/Ruler.tsx,f
+client/src/components/ruler/index.ts,f
+client/src/components/ruler/leaflet-ruler.d.ts,f
+client/src/components/socketprovider,d
+client/src/components/socketprovider/socketprovider.tsx,f
+client/src/components/splitlines,d
+client/src/components/splitlines/SplitLines.test.tsx,f
+client/src/components/splitlines/SplitLines.tsx,f
+client/src/components/supplyroute,d
+client/src/components/supplyroute/SupplyRoute.test.tsx,f
+client/src/components/supplyroute/SupplyRoute.tsx,f
+client/src/components/supplyroute/index.ts,f
+client/src/components/supplyrouteslayer,d
+client/src/components/supplyrouteslayer/SupplyRoutesLayer.tsx,f
+client/src/components/supplyrouteslayer/index.ts,f
+client/src/components/terrainzones,d
+client/src/components/terrainzones/TerrainZonesLayers.tsx,f
+client/src/components/terrainzones/index.ts,f
+client/src/components/tgos,d
+client/src/components/tgos/Tgo.tsx,f
+client/src/components/tgos/index.ts,f
+client/src/components/tgoslayer,d
+client/src/components/tgoslayer/TgosLayer.tsx,f
+client/src/components/tgoslayer/index.ts,f
+client/src/components/threatzones,d
+client/src/components/threatzones/CoalitionThreatZones.tsx,f
+client/src/components/threatzones/ThreatZone.tsx,f
+client/src/components/threatzones/ThreatZonesLayer.tsx,f
+client/src/components/threatzones/index.ts,f
+client/src/components/waypointdebugzones,d
+client/src/components/waypointdebugzones/HoldZones.tsx,f
+client/src/components/waypointdebugzones/JoinZones.tsx,f
+client/src/components/waypointdebugzones/WaypointDebugZonesControls.tsx,f
+client/src/components/waypointmarker,d
+client/src/components/waypointmarker/WaypointMarker.test.tsx,f
+client/src/components/waypointmarker/WaypointMarker.tsx,f
+client/src/components/waypointmarker/index.ts,f
+client/src/hooks,d
+client/src/hooks/useEventSteam.ts,f
+client/src/hooks/useInitialGameState.tsx,f
+client/src/hooks/useSocket.ts,f
+client/src/index.css,f
+client/src/index.tsx,f
+client/src/logo.svg,f
+client/src/mergeRefs.test.tsx,f
+client/src/mergeRefs.ts,f
+client/src/react-app-env.d.ts,f
+client/src/serviceWorker.ts,f
+client/src/setupTests.ts,f
+client/src/testutils,d
+client/src/testutils/index.tsx,f
+client/tsconfig.json,f
+codecov.yaml,f
+docs,d
+docs/Makefile,f
+docs/conf.py,f
+docs/dev,d
+docs/dev/design,d
+docs/dev/design/index.rst,f
+docs/dev/design/turnless.md,f
+docs/dev/index.rst,f
+docs/game,d
+docs/game/index.rst,f
+docs/index.rst,f
+docs/make.bat,f
+docs/modding,d
+docs/modding/fuel-consumption-measurement.md,f
+docs/modding/images,d
+docs/modding/images/ground_object_buy_menu.png,f
+docs/modding/images/layout_miz_example.png,f
+docs/modding/images/layouts.png,f
+docs/modding/index.rst,f
+docs/modding/layouts.rst,f
+docs/modding/weather.rst,f
+docs/requirements.txt,f
+game,d
+game/__init__.py,f
+game/aircraftparkinglocation.py,f
+game/armedforces,d
+game/armedforces/armedforces.py,f
+game/armedforces/forcegroup.py,f
+game/atcdata.py,f
+game/ato,d
+game/ato/__init__.py,f
+game/ato/airtaaskingorder.py,f
+game/ato/closestairfields.py,f
+game/ato/flight.py,f
+game/ato/flightmember.py,f
+game/ato/flightmembers.py,f
+game/ato/flightplans,d
+game/ato/flightplans/__init__.py,f
+game/ato/flightplans/aewc.py,f
+game/ato/flightplans/airassault.py,f
+game/ato/flightplans/airlift.py,f
+game/ato/flightplans/antiship.py,f
+game/ato/flightplans/bai.py,f
+game/ato/flightplans/barcap.py,f
+game/ato/flightplans/capbuilder.py,f
+game/ato/flightplans/cas.py,f
+game/ato/flightplans/custom.py,f
+game/ato/flightplans/dead.py,f
+game/ato/flightplans/escort.py,f
+game/ato/flightplans/ferry.py,f
+game/ato/flightplans/flightplan.py,f
+game/ato/flightplans/flightplanbuildertypes.py,f
+game/ato/flightplans/formation.py,f
+game/ato/flightplans/formationattack.py,f
+game/ato/flightplans/ibuilder.py,f
+game/ato/flightplans/invalidobjectivelocation.py,f
+game/ato/flightplans/loiter.py,f
+game/ato/flightplans/ocaaircraft.py,f
+game/ato/flightplans/ocarunway.py,f
+game/ato/flightplans/packagerefueling.py,f
+game/ato/flightplans/patrolling.py,f
+game/ato/flightplans/planningerror.py,f
+game/ato/flightplans/refuelingflightplan.py,f
+game/ato/flightplans/rtb.py,f
+game/ato/flightplans/sead.py,f
+game/ato/flightplans/shiprecoverytanker.py,f
+game/ato/flightplans/standard.py,f
+game/ato/flightplans/strike.py,f
+game/ato/flightplans/sweep.py,f
+game/ato/flightplans/tarcap.py,f
+game/ato/flightplans/theaterrefueling.py,f
+game/ato/flightplans/uizonedisplay.py,f
+game/ato/flightplans/waypointbuilder.py,f
+game/ato/flightroster.py,f
+game/ato/flightstate,d
+game/ato/flightstate/__init__.py,f
+game/ato/flightstate/actionstate.py,f
+game/ato/flightstate/atdeparture.py,f
+game/ato/flightstate/completed.py,f
+game/ato/flightstate/flightstate.py,f
+game/ato/flightstate/incombat.py,f
+game/ato/flightstate/inflight.py,f
+game/ato/flightstate/killed.py,f
+game/ato/flightstate/navigating.py,f
+game/ato/flightstate/racetrack.py,f
+game/ato/flightstate/startup.py,f
+game/ato/flightstate/takeoff.py,f
+game/ato/flightstate/taxi.py,f
+game/ato/flightstate/uninitialized.py,f
+game/ato/flightstate/waitingforstart.py,f
+game/ato/flighttype.py,f
+game/ato/flightwaypoint.py,f
+game/ato/flightwaypointtype.py,f
+game/ato/iflightroster.py,f
+game/ato/loadouts.py,f
+game/ato/package.py,f
+game/ato/packagewaypoints.py,f
+game/ato/starttype.py,f
+game/ato/traveltime.py,f
+game/callsigns,d
+game/callsigns/callsign.py,f
+game/callsigns/callsigngenerator.py,f
+game/campaignloader,d
+game/campaignloader/__init__.py,f
+game/campaignloader/campaign.py,f
+game/campaignloader/campaignairwingconfig.py,f
+game/campaignloader/controlpointbuilder.py,f
+game/campaignloader/controlpointconfig.py,f
+game/campaignloader/defaultsquadronassigner.py,f
+game/campaignloader/factionrecommendation.py,f
+game/campaignloader/mizcampaignloader.py,f
+game/campaignloader/squadrondefgenerator.py,f
+game/coalition.py,f
+game/commander,d
+game/commander/__init__.py,f
+game/commander/battlepositions.py,f
+game/commander/missionproposals.py,f
+game/commander/missionscheduler.py,f
+game/commander/objectivefinder.py,f
+game/commander/packagebuilder.py,f
+game/commander/packagefulfiller.py,f
+game/commander/tasks,d
+game/commander/tasks/compound,d
+game/commander/tasks/compound/aewcsupport.py,f
+game/commander/tasks/compound/attackairinfrastructure.py,f
+game/commander/tasks/compound/attackbattlepositions.py,f
+game/commander/tasks/compound/attackbuildings.py,f
+game/commander/tasks/compound/capturebase.py,f
+game/commander/tasks/compound/capturebases.py,f
+game/commander/tasks/compound/defendbase.py,f
+game/commander/tasks/compound/defendbases.py,f
+game/commander/tasks/compound/degradeiads.py,f
+game/commander/tasks/compound/destroyenemygroundunits.py,f
+game/commander/tasks/compound/frontlinedefense.py,f
+game/commander/tasks/compound/interdictreinforcements.py,f
+game/commander/tasks/compound/nextaction.py,f
+game/commander/tasks/compound/protectairspace.py,f
+game/commander/tasks/compound/reduceenemyfrontlinecapacity.py,f
+game/commander/tasks/compound/refuelingsupport.py,f
+game/commander/tasks/compound/theatersupport.py,f
+game/commander/tasks/frontlinestancetask.py,f
+game/commander/tasks/packageplanningtask.py,f
+game/commander/tasks/primitive,d
+game/commander/tasks/primitive/aewc.py,f
+game/commander/tasks/primitive/aggressiveattack.py,f
+game/commander/tasks/primitive/antiship.py,f
+game/commander/tasks/primitive/antishipping.py,f
+game/commander/tasks/primitive/bai.py,f
+game/commander/tasks/primitive/barcap.py,f
+game/commander/tasks/primitive/breakthroughattack.py,f
+game/commander/tasks/primitive/cas.py,f
+game/commander/tasks/primitive/convoyinterdiction.py,f
+game/commander/tasks/primitive/dead.py,f
+game/commander/tasks/primitive/defensivestance.py,f
+game/commander/tasks/primitive/eliminationattack.py,f
+game/commander/tasks/primitive/oca.py,f
+game/commander/tasks/primitive/refueling.py,f
+game/commander/tasks/primitive/retreatstance.py,f
+game/commander/tasks/primitive/strike.py,f
+game/commander/tasks/theatercommandertask.py,f
+game/commander/theatercommander.py,f
+game/commander/theaterstate.py,f
+game/config.py,f
+game/data,d
+game/data/__init__.py,f
+game/data/alic.py,f
+game/data/building_data.py,f
+game/data/doctrine.py,f
+game/data/groups.py,f
+game/data/radar_db.py,f
+game/data/units.py,f
+game/data/weapons.py,f
+game/db,d
+game/db/__init__.py,f
+game/db/database.py,f
+game/db/gamedb.py,f
+game/dcs,d
+game/dcs/__init__.py,f
+game/dcs/aircrafttype.py,f
+game/dcs/beacons.py,f
+game/dcs/groundunittype.py,f
+game/dcs/helpers.py,f
+game/dcs/lasercodeconfig.py,f
+game/dcs/propertyvalue.py,f
+game/dcs/shipunittype.py,f
+game/dcs/unitproperty.py,f
+game/dcs/unittype.py,f
+game/debriefing.py,f
+game/factions,d
+game/factions/__init__.py,f
+game/factions/faction.py,f
+game/factions/factions.py,f
+game/flightplan,d
+game/flightplan/__init__.py,f
+game/flightplan/holdzonegeometry.py,f
+game/flightplan/ipsolver.py,f
+game/flightplan/joinzonegeometry.py,f
+game/flightplan/refuelzonegeometry.py,f
+game/flightplan/waypointactions,d
+game/flightplan/waypointactions/__init__.py,f
+game/flightplan/waypointactions/engagetargets.py,f
+game/flightplan/waypointactions/hold.py,f
+game/flightplan/waypointactions/taskcontext.py,f
+game/flightplan/waypointactions/waypointaction.py,f
+game/flightplan/waypointoptions,d
+game/flightplan/waypointoptions/__init__.py,f
+game/flightplan/waypointoptions/formation.py,f
+game/flightplan/waypointoptions/waypointoption.py,f
+game/flightplan/waypointsolver.py,f
+game/flightplan/waypointsolverloader.py,f
+game/flightplan/waypointstrategy.py,f
+game/game.py,f
+game/ground_forces,d
+game/ground_forces/__init__.py,f
+game/ground_forces/ai_ground_planner.py,f
+game/ground_forces/combat_stance.py,f
+game/groundunitorders.py,f
+game/htn.py,f
+game/income.py,f
+game/infos,d
+game/infos/information.py,f
+game/lasercodes,d
+game/lasercodes/__init__.py,f
+game/lasercodes/ilasercoderegistry.py,f
+game/lasercodes/lasercode.py,f
+game/lasercodes/lasercoderegistry.py,f
+game/layout,d
+game/layout/__init__.py,f
+game/layout/layout.py,f
+game/layout/layoutloader.py,f
+game/layout/layoutmapping.py,f
+game/logging_config.py,f
+game/missiongenerator,d
+game/missiongenerator/__init__.py,f
+game/missiongenerator/airconflictdescription.py,f
+game/missiongenerator/aircraft,d
+game/missiongenerator/aircraft/__init__.py,f
+game/missiongenerator/aircraft/aircraftbehavior.py,f
+game/missiongenerator/aircraft/aircraftgenerator.py,f
+game/missiongenerator/aircraft/aircraftpainter.py,f
+game/missiongenerator/aircraft/bingoestimator.py,f
+game/missiongenerator/aircraft/flightdata.py,f
+game/missiongenerator/aircraft/flightgroupconfigurator.py,f
+game/missiongenerator/aircraft/flightgroupspawner.py,f
+game/missiongenerator/aircraft/waypoints,d
+game/missiongenerator/aircraft/waypoints/__init__.py,f
+game/missiongenerator/aircraft/waypoints/antishipingress.py,f
+game/missiongenerator/aircraft/waypoints/baiingress.py,f
+game/missiongenerator/aircraft/waypoints/cargostop.py,f
+game/missiongenerator/aircraft/waypoints/casingress.py,f
+game/missiongenerator/aircraft/waypoints/deadingress.py,f
+game/missiongenerator/aircraft/waypoints/default.py,f
+game/missiongenerator/aircraft/waypoints/joinpoint.py,f
+game/missiongenerator/aircraft/waypoints/landingpoint.py,f
+game/missiongenerator/aircraft/waypoints/landingzone.py,f
+game/missiongenerator/aircraft/waypoints/ocaaircraftingress.py,f
+game/missiongenerator/aircraft/waypoints/ocarunwayingress.py,f
+game/missiongenerator/aircraft/waypoints/pydcswaypointbuilder.py,f
+game/missiongenerator/aircraft/waypoints/racetrack.py,f
+game/missiongenerator/aircraft/waypoints/racetrackend.py,f
+game/missiongenerator/aircraft/waypoints/recoverytanker.py,f
+game/missiongenerator/aircraft/waypoints/refuel.py,f
+game/missiongenerator/aircraft/waypoints/seadingress.py,f
+game/missiongenerator/aircraft/waypoints/splitpoint.py,f
+game/missiongenerator/aircraft/waypoints/strikeingress.py,f
+game/missiongenerator/aircraft/waypoints/target.py,f
+game/missiongenerator/aircraft/waypoints/waypointgenerator.py,f
+game/missiongenerator/briefinggenerator.py,f
+game/missiongenerator/cargoshipgenerator.py,f
+game/missiongenerator/convoygenerator.py,f
+game/missiongenerator/drawingsgenerator.py,f
+game/missiongenerator/environmentgenerator.py,f
+game/missiongenerator/flotgenerator.py,f
+game/missiongenerator/forcedoptionsgenerator.py,f
+game/missiongenerator/frontlineconflictdescription.py,f
+game/missiongenerator/kneeboard.py,f
+game/missiongenerator/logisticsgenerator.py,f
+game/missiongenerator/luagenerator.py,f
+game/missiongenerator/missiondata.py,f
+game/missiongenerator/missiongenerator.py,f
+game/missiongenerator/tgogenerator.py,f
+game/missiongenerator/triggergenerator.py,f
+game/missiongenerator/visualsgenerator.py,f
+game/models,d
+game/models/game_stats.py,f
+game/modsupport.py,f
+game/naming.py,f
+game/navmesh.py,f
+game/orderedset.py,f
+game/persistence,d
+game/persistence/__init__.py,f
+game/persistence/paths.py,f
+game/persistence/savegamebundle.py,f
+game/persistence/savemanager.py,f
+game/plugins,d
+game/plugins/__init__.py,f
+game/plugins/luaplugin.py,f
+game/plugins/manager.py,f
+game/point_with_heading.py,f
+game/polldebriefingfilethread.py,f
+game/positioned.py,f
+game/procurement.py,f
+game/profiling.py,f
+game/provider.py,f
+game/purchaseadapter.py,f
+game/radio,d
+game/radio/__init__.py,f
+game/radio/channels.py,f
+game/radio/radios.py,f
+game/radio/tacan.py,f
+game/runways.py,f
+game/savecompat.py,f
+game/scenery_group.py,f
+game/server,d
+game/server/__init__.py,f
+game/server/app.py,f
+game/server/combat,d
+game/server/combat/__init__.py,f
+game/server/combat/models.py,f
+game/server/controlpoints,d
+game/server/controlpoints/__init__.py,f
+game/server/controlpoints/models.py,f
+game/server/controlpoints/routes.py,f
+game/server/debuggeometries,d
+game/server/debuggeometries/__init__.py,f
+game/server/debuggeometries/models.py,f
+game/server/debuggeometries/routes.py,f
+game/server/dependencies.py,f
+game/server/eventstream,d
+game/server/eventstream/__init__.py,f
+game/server/eventstream/eventstream.py,f
+game/server/eventstream/models.py,f
+game/server/eventstream/routes.py,f
+game/server/flights,d
+game/server/flights/__init__.py,f
+game/server/flights/models.py,f
+game/server/flights/routes.py,f
+game/server/frontlines,d
+game/server/frontlines/__init__.py,f
+game/server/frontlines/models.py,f
+game/server/frontlines/routes.py,f
+game/server/game,d
+game/server/game/__init__.py,f
+game/server/game/models.py,f
+game/server/game/routes.py,f
+game/server/iadsnetwork,d
+game/server/iadsnetwork/__init__.py,f
+game/server/iadsnetwork/models.py,f
+game/server/iadsnetwork/routes.py,f
+game/server/leaflet.py,f
+game/server/mapzones,d
+game/server/mapzones/__init__.py,f
+game/server/mapzones/models.py,f
+game/server/mapzones/routes.py,f
+game/server/navmesh,d
+game/server/navmesh/__init__.py,f
+game/server/navmesh/models.py,f
+game/server/navmesh/routes.py,f
+game/server/qt,d
+game/server/qt/__init__.py,f
+game/server/qt/routes.py,f
+game/server/security.py,f
+game/server/server.py,f
+game/server/settings.py,f
+game/server/supplyroutes,d
+game/server/supplyroutes/__init__.py,f
+game/server/supplyroutes/models.py,f
+game/server/supplyroutes/routes.py,f
+game/server/tgos,d
+game/server/tgos/__init__.py,f
+game/server/tgos/models.py,f
+game/server/tgos/routes.py,f
+game/server/waypoints,d
+game/server/waypoints/__init__.py,f
+game/server/waypoints/models.py,f
+game/server/waypoints/routes.py,f
+game/settings,d
+game/settings/__init__.py,f
+game/settings/booleanoption.py,f
+game/settings/boundedfloatoption.py,f
+game/settings/boundedintoption.py,f
+game/settings/choicesoption.py,f
+game/settings/minutesoption.py,f
+game/settings/optiondescription.py,f
+game/settings/settings.py,f
+game/settings/skilloption.py,f
+game/sidc.py,f
+game/sim,d
+game/sim/__init__.py,f
+game/sim/aircraftsimulation.py,f
+game/sim/combat,d
+game/sim/combat/__init__.py,f
+game/sim/combat/aircombat.py,f
+game/sim/combat/aircraftengagementzones.py,f
+game/sim/combat/atip.py,f
+game/sim/combat/combatinitiator.py,f
+game/sim/combat/defendingsam.py,f
+game/sim/combat/frozencombat.py,f
+game/sim/combat/joinablecombat.py,f
+game/sim/combat/samengagementzones.py,f
+game/sim/controlpointsimulation.py,f
+game/sim/gameloop.py,f
+game/sim/gamelooptimer.py,f
+game/sim/gameupdatecallbacks.py,f
+game/sim/gameupdateevents.py,f
+game/sim/missionresultsprocessor.py,f
+game/sim/missionsimulation.py,f
+game/sim/simspeedsetting.py,f
+game/sim/simulationresults.py,f
+game/squadrons,d
+game/squadrons/__init__.py,f
+game/squadrons/airwing.py,f
+game/squadrons/operatingbases.py,f
+game/squadrons/pilot.py,f
+game/squadrons/squadron.py,f
+game/squadrons/squadrondef.py,f
+game/squadrons/squadrondefloader.py,f
+game/theater,d
+game/theater/__init__.py,f
+game/theater/base.py,f
+game/theater/bullseye.py,f
+game/theater/conflicttheater.py,f
+game/theater/controlpoint.py,f
+game/theater/daytimemap.py,f
+game/theater/frontline.py,f
+game/theater/iadsnetwork,d
+game/theater/iadsnetwork/iadsnetwork.py,f
+game/theater/iadsnetwork/iadsrole.py,f
+game/theater/landmap.py,f
+game/theater/missiontarget.py,f
+game/theater/presetlocation.py,f
+game/theater/seasonalconditions.py,f
+game/theater/start_generator.py,f
+game/theater/theatergroundobject.py,f
+game/theater/theatergroup.py,f
+game/theater/theaterloader.py,f
+game/theater/transitnetwork.py,f
+game/threatzones.py,f
+game/timeofday.py,f
+game/transfers.py,f
+game/turnstate.py,f
+game/typeguard.py,f
+game/unitmap.py,f
+game/utils.py,f
+game/version.py,f
+game/weather,d
+game/weather/__init__.py,f
+game/weather/atmosphericconditions.py,f
+game/weather/clouds.py,f
+game/weather/conditions.py,f
+game/weather/fog.py,f
+game/weather/weather.py,f
+game/weather/weatherarchetype.py,f
+game/weather/wind.py,f
+game/weather/windspeedgenerators.py,f
+game/zipfileext.py,f
+installer,d
+installer/ISCC.exe,f
+installer/dcs_liberation.iss,f
+liberation_theme.json,f
+mypy.ini,f
+pydcs_extensions,d
+pydcs_extensions/__init__.py,f
+pydcs_extensions/a4ec,d
+pydcs_extensions/a4ec/__init__.py,f
+pydcs_extensions/a4ec/a4ec.py,f
+pydcs_extensions/f104,d
+pydcs_extensions/f104/__init__.py,f
+pydcs_extensions/f104/f104.py,f
+pydcs_extensions/f22a,d
+pydcs_extensions/f22a/__init__.py,f
+pydcs_extensions/f22a/f22a.py,f
+pydcs_extensions/f4,d
+pydcs_extensions/f4/__init__.py,f
+pydcs_extensions/f4/f4.py,f
+pydcs_extensions/fa18efg,d
+pydcs_extensions/fa18efg/__init__.py,f
+pydcs_extensions/fa18efg/fa18efg.py,f
+pydcs_extensions/frenchpack,d
+pydcs_extensions/frenchpack/__init__.py,f
+pydcs_extensions/frenchpack/frenchpack.py,f
+pydcs_extensions/hercules,d
+pydcs_extensions/hercules/__init__.py,f
+pydcs_extensions/hercules/hercules.py,f
+pydcs_extensions/highdigitsams,d
+pydcs_extensions/highdigitsams/__init__.py,f
+pydcs_extensions/highdigitsams/highdigitsams.py,f
+pydcs_extensions/jas39,d
+pydcs_extensions/jas39/__init__.py,f
+pydcs_extensions/jas39/jas39.py,f
+pydcs_extensions/ov10a,d
+pydcs_extensions/ov10a/__init__.py,f
+pydcs_extensions/ov10a/ov10a.py,f
+pydcs_extensions/su57,d
+pydcs_extensions/su57/__init__.py,f
+pydcs_extensions/su57/su57.py,f
+pydcs_extensions/uh60l,d
+pydcs_extensions/uh60l/__init__.py,f
+pydcs_extensions/uh60l/uh60l.py,f
+pydcs_extensions/weapon_injector.py,f
+pyinstaller.spec,f
+pytest.ini,f
+qt_ui,d
+qt_ui/__init__.py,f
+qt_ui/blocksignals.py,f
+qt_ui/cheatcontext.py,f
+qt_ui/delegates.py,f
+qt_ui/dialogs.py,f
+qt_ui/errorreporter.py,f
+qt_ui/liberation_install.py,f
+qt_ui/liberation_theme.py,f
+qt_ui/logging_handler.py,f
+qt_ui/main.py,f
+qt_ui/models.py,f
+qt_ui/simcontroller.py,f
+qt_ui/uiconstants.py,f
+qt_ui/uiflags.py,f
+qt_ui/uncaughtexceptionhandler.py,f
+qt_ui/widgets,d
+qt_ui/widgets/QBudgetBox.py,f
+qt_ui/widgets/QConditionsWidget.py,f
+qt_ui/widgets/QDebriefingInformation.py,f
+qt_ui/widgets/QFactionsInfos.py,f
+qt_ui/widgets/QFlightSizeSpinner.py,f
+qt_ui/widgets/QIntelBox.py,f
+qt_ui/widgets/QLabeledWidget.py,f
+qt_ui/widgets/QLiberationCalendar.py,f
+qt_ui/widgets/QTopPanel.py,f
+qt_ui/widgets/ato.py,f
+qt_ui/widgets/clientslots.py,f
+qt_ui/widgets/combos,d
+qt_ui/widgets/combos/QAircraftTypeSelector.py,f
+qt_ui/widgets/combos/QArrivalAirfieldSelector.py,f
+qt_ui/widgets/combos/QFilteredComboBox.py,f
+qt_ui/widgets/combos/QFlightTypeComboBox.py,f
+qt_ui/widgets/combos/QPredefinedWaypointSelectionComboBox.py,f
+qt_ui/widgets/combos/liveryselector.py,f
+qt_ui/widgets/combos/primarytaskselector.py,f
+qt_ui/widgets/floatspinners.py,f
+qt_ui/widgets/map,d
+qt_ui/widgets/map/QLiberationMap.py,f
+qt_ui/widgets/simspeedcontrols.py,f
+qt_ui/widgets/spinsliders.py,f
+qt_ui/windows,d
+qt_ui/windows/AirWingConfigurationDialog.py,f
+qt_ui/windows/AirWingDialog.py,f
+qt_ui/windows/BugReportDialog.py,f
+qt_ui/windows/GameUpdateSignal.py,f
+qt_ui/windows/PendingTransfersDialog.py,f
+qt_ui/windows/QDebriefingWindow.py,f
+qt_ui/windows/QLiberationWindow.py,f
+qt_ui/windows/QUnitInfoWindow.py,f
+qt_ui/windows/QWaitingForMissionResultWindow.py,f
+qt_ui/windows/SquadronDialog.py,f
+qt_ui/windows/basemenu,d
+qt_ui/windows/basemenu/DepartingConvoysMenu.py,f
+qt_ui/windows/basemenu/NewUnitTransferDialog.py,f
+qt_ui/windows/basemenu/QBaseMenu2.py,f
+qt_ui/windows/basemenu/QBaseMenuTabs.py,f
+qt_ui/windows/basemenu/UnitTransactionFrame.py,f
+qt_ui/windows/basemenu/airfield,d
+qt_ui/windows/basemenu/airfield/QAircraftRecruitmentMenu.py,f
+qt_ui/windows/basemenu/airfield/QAirfieldCommand.py,f
+qt_ui/windows/basemenu/ground_forces,d
+qt_ui/windows/basemenu/ground_forces/QArmorRecruitmentMenu.py,f
+qt_ui/windows/basemenu/ground_forces/QGroundForcesHQ.py,f
+qt_ui/windows/basemenu/ground_forces/QGroundForcesStrategy.py,f
+qt_ui/windows/basemenu/ground_forces/QGroundForcesStrategySelector.py,f
+qt_ui/windows/basemenu/intel,d
+qt_ui/windows/basemenu/intel/QIntelInfo.py,f
+qt_ui/windows/finances,d
+qt_ui/windows/finances/QFinancesMenu.py,f
+qt_ui/windows/gameoverdialog.py,f
+qt_ui/windows/groundobject,d
+qt_ui/windows/groundobject/QBuildingInfo.py,f
+qt_ui/windows/groundobject/QGroundObjectBuyMenu.py,f
+qt_ui/windows/groundobject/QGroundObjectMenu.py,f
+qt_ui/windows/groundobject/QGroundObjectReplacementMenu.py,f
+qt_ui/windows/infos,d
+qt_ui/windows/infos/QInfoItem.py,f
+qt_ui/windows/infos/QInfoList.py,f
+qt_ui/windows/infos/QInfoPanel.py,f
+qt_ui/windows/infos/QInfoWidget.py,f
+qt_ui/windows/intel.py,f
+qt_ui/windows/logs,d
+qt_ui/windows/logs/QLogsWindow.py,f
+qt_ui/windows/mission,d
+qt_ui/windows/mission/QEditFlightDialog.py,f
+qt_ui/windows/mission/QFlightItem.py,f
+qt_ui/windows/mission/QPackageDialog.py,f
+qt_ui/windows/mission/QPlannedFlightsView.py,f
+qt_ui/windows/mission/flight,d
+qt_ui/windows/mission/flight/QF14FlightComputerEditor.py,f
+qt_ui/windows/mission/flight/QFlightAircraftEditor.py,f
+qt_ui/windows/mission/flight/QFlightCreator.py,f
+qt_ui/windows/mission/flight/QFlightPlanner.py,f
+qt_ui/windows/mission/flight/SquadronSelector.py,f
+qt_ui/windows/mission/flight/payload,d
+qt_ui/windows/mission/flight/payload/QFlightPayloadTab.py,f
+qt_ui/windows/mission/flight/payload/QLoadoutEditor.py,f
+qt_ui/windows/mission/flight/payload/QPylonEditor.py,f
+qt_ui/windows/mission/flight/payload/missingpropertydataerror.py,f
+qt_ui/windows/mission/flight/payload/ownlasercodeinfo.py,f
+qt_ui/windows/mission/flight/payload/propertycheckbox.py,f
+qt_ui/windows/mission/flight/payload/propertycombobox.py,f
+qt_ui/windows/mission/flight/payload/propertyeditor.py,f
+qt_ui/windows/mission/flight/payload/propertyspinbox.py,f
+qt_ui/windows/mission/flight/payload/weaponlasercodeselector.py,f
+qt_ui/windows/mission/flight/settings,d
+qt_ui/windows/mission/flight/settings/FlightPlanPropertiesGroup.py,f
+qt_ui/windows/mission/flight/settings/QCustomName.py,f
+qt_ui/windows/mission/flight/settings/QFlightSlotEditor.py,f
+qt_ui/windows/mission/flight/settings/QFlightStartType.py,f
+qt_ui/windows/mission/flight/settings/QFlightTypeTaskInfo.py,f
+qt_ui/windows/mission/flight/settings/QGeneralFlightSettingsTab.py,f
+qt_ui/windows/mission/flight/waypoints,d
+qt_ui/windows/mission/flight/waypoints/QFlightWaypointInfoBox.py,f
+qt_ui/windows/mission/flight/waypoints/QFlightWaypointItem.py,f
+qt_ui/windows/mission/flight/waypoints/QFlightWaypointList.py,f
+qt_ui/windows/mission/flight/waypoints/QFlightWaypointTab.py,f
+qt_ui/windows/mission/flight/waypoints/QPredefinedWaypointSelectionWindow.py,f
+qt_ui/windows/newgame,d
+qt_ui/windows/newgame/QCampaignList.py,f
+qt_ui/windows/newgame/QNewGameWizard.py,f
+qt_ui/windows/notes,d
+qt_ui/windows/notes/QNotesWindow.py,f
+qt_ui/windows/preferences,d
+qt_ui/windows/preferences/QLiberationFirstStartWindow.py,f
+qt_ui/windows/preferences/QLiberationPreferences.py,f
+qt_ui/windows/preferences/QLiberationPreferencesWindow.py,f
+qt_ui/windows/settings,d
+qt_ui/windows/settings/QSettingsWindow.py,f
+qt_ui/windows/settings/plugins.py,f
+qt_ui/windows/stats,d
+qt_ui/windows/stats/QAircraftChart.py,f
+qt_ui/windows/stats/QArmorChart.py,f
+qt_ui/windows/stats/QStatsWindow.py,f
+requirements.txt,f
+resources,d
+resources/briefing,d
+resources/briefing/templates,d
+resources/briefing/templates/briefingtemplate_CN.j2,f
+resources/briefing/templates/briefingtemplate_EN.j2,f
+resources/briefing/templates/briefingtemplate_FR.j2,f
+resources/campaigns,d
+resources/campaigns/TblisiGap.miz,f
+resources/campaigns/TblisiGap.yaml,f
+resources/campaigns/TheFalconWentOverTheMountain.miz,f
+resources/campaigns/TheFalconWentOverTheMountain.yaml,f
+resources/campaigns/TheValleyOfRotary.miz,f
+resources/campaigns/TheValleyOfRotary.yaml,f
+resources/campaigns/battle_for_no_mans_land.miz,f
+resources/campaigns/battle_for_no_mans_land.yaml,f
+resources/campaigns/battle_of_abu_dhabi.miz,f
+resources/campaigns/battle_of_abu_dhabi.yaml,f
+resources/campaigns/black_sea.miz,f
+resources/campaigns/black_sea.yaml,f
+resources/campaigns/caen_to_evreux.miz,f
+resources/campaigns/caen_to_evreux.yaml,f
+resources/campaigns/exercise_bright_star.miz,f
+resources/campaigns/exercise_bright_star.yaml,f
+resources/campaigns/exercise_vegas_nerve.miz,f
+resources/campaigns/exercise_vegas_nerve.yaml,f
+resources/campaigns/final_countdown_2.miz,f
+resources/campaigns/final_countdown_2.yaml,f
+resources/campaigns/golan_heights_lite.miz,f
+resources/campaigns/golan_heights_lite.yaml,f
+resources/campaigns/grabthars_hammer.miz,f
+resources/campaigns/grabthars_hammer.yaml,f
+resources/campaigns/gran_polvorin.miz,f
+resources/campaigns/gran_polvorin.yaml,f
+resources/campaigns/northern_russia.miz,f
+resources/campaigns/northern_russia.yaml,f
+resources/campaigns/operation_aegean_aegis.miz,f
+resources/campaigns/operation_aegean_aegis.yaml,f
+resources/campaigns/operation_allied_sword.miz,f
+resources/campaigns/operation_allied_sword.yaml,f
+resources/campaigns/operation_blackball.miz,f
+resources/campaigns/operation_blackball.yaml,f
+resources/campaigns/operation_dynamo.miz,f
+resources/campaigns/operation_dynamo.yaml,f
+resources/campaigns/operation_gazelle.miz,f
+resources/campaigns/operation_gazelle.yaml,f
+resources/campaigns/operation_noisy_cricket.miz,f
+resources/campaigns/operation_noisy_cricket.yaml,f
+resources/campaigns/operation_peace_spring.miz,f
+resources/campaigns/operation_peace_spring.yaml,f
+resources/campaigns/operation_vectrons_claw.miz,f
+resources/campaigns/operation_vectrons_claw.yaml,f
+resources/campaigns/operation_velvet_thunder.miz,f
+resources/campaigns/operation_velvet_thunder.yaml,f
+resources/campaigns/pacific_repartee.miz,f
+resources/campaigns/pacific_repartee.yaml,f
+resources/campaigns/scenic_inland.miz,f
+resources/campaigns/scenic_inland.yaml,f
+resources/campaigns/scenic_merge.miz,f
+resources/campaigns/scenic_merge.yaml,f
+resources/campaigns/scenic_route.miz,f
+resources/campaigns/scenic_route.yaml,f
+resources/campaigns/syria_full_map.miz,f
+resources/campaigns/syria_full_map.yaml,f
+resources/campaigns/tripoint_hostility.miz,f
+resources/campaigns/tripoint_hostility.yaml,f
+resources/campaigns/up_the_coast.miz,f
+resources/campaigns/up_the_coast.yaml,f
+resources/cau_groundobjects.p,f
+resources/caucasus.p,f
+resources/caumap.gif,f
+resources/customized_payloads,d
+resources/customized_payloads/A-10A.lua,f
+resources/customized_payloads/A-10C.lua,f
+resources/customized_payloads/A-10C_2.lua,f
+resources/customized_payloads/A-20G.lua,f
+resources/customized_payloads/A-4E-C.lua,f
+resources/customized_payloads/AH-1W.lua,f
+resources/customized_payloads/AH-64A.lua,f
+resources/customized_payloads/AH-64D.lua,f
+resources/customized_payloads/AH-64D_BLK_II.lua,f
+resources/customized_payloads/AJS37.lua,f
+resources/customized_payloads/AV8BNA.lua,f
+resources/customized_payloads/B-17G.lua,f
+resources/customized_payloads/B-1B.lua,f
+resources/customized_payloads/B-52H.lua,f
+resources/customized_payloads/Bf-109K-4.lua,f
+resources/customized_payloads/Bronco-OV-10A.lua,f
+resources/customized_payloads/C-101CC.lua,f
+resources/customized_payloads/CH-47Fbl1.lua,f
+resources/customized_payloads/EA-18G.lua,f
+resources/customized_payloads/F-117A.lua,f
+resources/customized_payloads/F-14A-135-GR-Early.lua,f
+resources/customized_payloads/F-14A-135-GR.lua,f
+resources/customized_payloads/F-14B.lua,f
+resources/customized_payloads/F-15C.lua,f
+resources/customized_payloads/F-15E.lua,f
+resources/customized_payloads/F-15ESE.lua,f
+resources/customized_payloads/F-16A.lua,f
+resources/customized_payloads/F-16C_50.lua,f
+resources/customized_payloads/F-22A.lua,f
+resources/customized_payloads/F-4E-45MC.lua,f
+resources/customized_payloads/F-5E-3.lua,f
+resources/customized_payloads/F-86F Sabre.lua,f
+resources/customized_payloads/FA-18C_hornet.lua,f
+resources/customized_payloads/FA-18E.lua,f
+resources/customized_payloads/FA-18F.lua,f
+resources/customized_payloads/FW-190A8.lua,f
+resources/customized_payloads/FW-190D9.lua,f
+resources/customized_payloads/H-6J.lua,f
+resources/customized_payloads/Hercules.lua,f
+resources/customized_payloads/I-16.lua,f
+resources/customized_payloads/J-11A.lua,f
+resources/customized_payloads/JAS39Gripen.lua,f
+resources/customized_payloads/JAS39Gripen_AG.lua,f
+resources/customized_payloads/JF-17.lua,f
+resources/customized_payloads/Ju-88A4.lua,f
+resources/customized_payloads/Ka-50.lua,f
+resources/customized_payloads/Ka-50_3.lua,f
+resources/customized_payloads/L-39C.lua,f
+resources/customized_payloads/L-39ZA.lua,f
+resources/customized_payloads/M-2000C.lua,f
+resources/customized_payloads/MB-339A.lua,f
+resources/customized_payloads/MQ-9 Reaper.lua,f
+resources/customized_payloads/Mi-24P.lua,f
+resources/customized_payloads/Mi-24V.lua,f
+resources/customized_payloads/Mi-28.lua,f
+resources/customized_payloads/Mi-8MT.lua,f
+resources/customized_payloads/MiG-15bis.lua,f
+resources/customized_payloads/MiG-19P.lua,f
+resources/customized_payloads/MiG-21bis.lua,f
+resources/customized_payloads/MiG-23MLD.lua,f
+resources/customized_payloads/MiG-25PD.lua,f
+resources/customized_payloads/MiG-25RBT.lua,f
+resources/customized_payloads/MiG-27K.lua,f
+resources/customized_payloads/MiG-29 Fulcrum.lua,f
+resources/customized_payloads/MiG-29A.lua,f
+resources/customized_payloads/MiG-29G.lua,f
+resources/customized_payloads/MiG-29S.lua,f
+resources/customized_payloads/MiG-31.lua,f
+resources/customized_payloads/Mirage 2000-5.lua,f
+resources/customized_payloads/Mirage-F1B.lua,f
+resources/customized_payloads/Mirage-F1BE.lua,f
+resources/customized_payloads/Mirage-F1C-200.lua,f
+resources/customized_payloads/Mirage-F1CE.lua,f
+resources/customized_payloads/Mirage-F1CT.lua,f
+resources/customized_payloads/Mirage-F1EE.lua,f
+resources/customized_payloads/Mirage-F1EQ.lua,f
+resources/customized_payloads/Mirage-F1M-CE.lua,f
+resources/customized_payloads/Mirage-F1M-EE.lua,f
+resources/customized_payloads/MosquitoFBMkVI.lua,f
+resources/customized_payloads/OH-58D.lua,f
+resources/customized_payloads/OH58D.lua,f
+resources/customized_payloads/P-47D-30.lua,f
+resources/customized_payloads/P-47D-30bl1.lua,f
+resources/customized_payloads/P-47D-40.lua,f
+resources/customized_payloads/P-51D-30-NA.lua,f
+resources/customized_payloads/P-51D.lua,f
+resources/customized_payloads/RQ-1A Predator.lua,f
+resources/customized_payloads/S-3B.lua,f
+resources/customized_payloads/SA342L.lua,f
+resources/customized_payloads/SA342M.lua,f
+resources/customized_payloads/SA342Minigun.lua,f
+resources/customized_payloads/SA342Mistral.lua,f
+resources/customized_payloads/SH-60B.lua,f
+resources/customized_payloads/SpitfireLFMkIX.lua,f
+resources/customized_payloads/SpitfireLFMkIXCW.lua,f
+resources/customized_payloads/Su-17M4.lua,f
+resources/customized_payloads/Su-24M.lua,f
+resources/customized_payloads/Su-25.lua,f
+resources/customized_payloads/Su-25T.lua,f
+resources/customized_payloads/Su-27.lua,f
+resources/customized_payloads/Su-30.lua,f
+resources/customized_payloads/Su-33.lua,f
+resources/customized_payloads/Su-34.lua,f
+resources/customized_payloads/Su-57.lua,f
+resources/customized_payloads/Tornado GR4.lua,f
+resources/customized_payloads/Tornado IDS.lua,f
+resources/customized_payloads/Tu-142.lua,f
+resources/customized_payloads/Tu-160.lua,f
+resources/customized_payloads/Tu-22M3.lua,f
+resources/customized_payloads/Tu-95MS.lua,f
+resources/customized_payloads/UH-1H.lua,f
+resources/customized_payloads/UH-60L.lua,f
+resources/customized_payloads/VSN_F104G.lua,f
+resources/customized_payloads/VSN_F104S.lua,f
+resources/customized_payloads/VSN_F104S_AG.lua,f
+resources/customized_payloads/VSN_F4B.lua,f
+resources/customized_payloads/VSN_F4C.lua,f
+resources/customized_payloads/WingLoong-I.lua,f
+resources/dcs,d
+resources/dcs/beacons,d
+resources/dcs/beacons/caucasus.json,f
+resources/dcs/beacons/falklands.json,f
+resources/dcs/beacons/germanycoldwar.json,f
+resources/dcs/beacons/kola.json,f
+resources/dcs/beacons/marianaislands.json,f
+resources/dcs/beacons/nevada.json,f
+resources/dcs/beacons/normandy.json,f
+resources/dcs/beacons/persiangulf.json,f
+resources/dcs/beacons/sinai.json,f
+resources/dcs/beacons/syria.json,f
+resources/dcs/beacons/thechannel.json,f
+resources/default_logging.yaml,f
+resources/default_options.lua,f
+resources/doctrines,d
+resources/doctrines/coldwar.yaml,f
+resources/doctrines/modern.yaml,f
+resources/doctrines/ww2.yaml,f
+resources/factions,d
+resources/factions/NATO_Desert_Storm.yaml,f
+resources/factions/NATO_OIF.yaml,f
+resources/factions/allies_1940.yaml,f
+resources/factions/allies_1944.yaml,f
+resources/factions/allies_1944_free.yaml,f
+resources/factions/argentina_1982.yaml,f
+resources/factions/australia_2005.yaml,f
+resources/factions/australia_2009.yaml,f
+resources/factions/bluefor_coldwar.yaml,f
+resources/factions/bluefor_modern.yaml,f
+resources/factions/blufor_late_coldwar.yaml,f
+resources/factions/canada_2005.yaml,f
+resources/factions/china_2010.yaml,f
+resources/factions/dprk_1950_fictional.yaml,f
+resources/factions/egypt_1973.yaml,f
+resources/factions/egypt_2000.yaml,f
+resources/factions/final_countdown_2.yaml,f
+resources/factions/france_1985.yaml,f
+resources/factions/france_1995.yaml,f
+resources/factions/france_2005.yaml,f
+resources/factions/gdr_1985.yaml,f
+resources/factions/georgia_2008.yaml,f
+resources/factions/germany_1940.yaml,f
+resources/factions/germany_1942.yaml,f
+resources/factions/germany_1944.yaml,f
+resources/factions/germany_1944_free.yaml,f
+resources/factions/germany_1990.yaml,f
+resources/factions/greece_2005.yaml,f
+resources/factions/india_2010.yaml,f
+resources/factions/insurgents.yaml,f
+resources/factions/insurgents_hard.yaml,f
+resources/factions/iran_1988.yaml,f
+resources/factions/iran_2015.yaml,f
+resources/factions/iraq_1991.yaml,f
+resources/factions/israel_1948.yaml,f
+resources/factions/israel_1973.yaml,f
+resources/factions/israel_1982.yaml,f
+resources/factions/israel_2000.yaml,f
+resources/factions/israel_2012.yaml,f
+resources/factions/italy_1990.yaml,f
+resources/factions/japan_1944.yaml,f
+resources/factions/japan_2005.yaml,f
+resources/factions/libya_2011.yaml,f
+resources/factions/netherlands_1990.yaml,f
+resources/factions/north_korea_2000.yaml,f
+resources/factions/nva_1970.yaml,f
+resources/factions/pakistan_2015.yaml,f
+resources/factions/peru_1995.yaml,f
+resources/factions/pmc_russian.yaml,f
+resources/factions/pmc_russian_hard.yaml,f
+resources/factions/pmc_us.yaml,f
+resources/factions/poland_2010.yaml,f
+resources/factions/redfor_china_2010.yaml,f
+resources/factions/redfor_russia_2010.yaml,f
+resources/factions/russia_1955.yaml,f
+resources/factions/russia_1965.yaml,f
+resources/factions/russia_1975.yaml,f
+resources/factions/russia_1980.yaml,f
+resources/factions/russia_1990.yaml,f
+resources/factions/russia_2010.yaml,f
+resources/factions/russia_2020.yaml,f
+resources/factions/soviet_union_1943.yaml,f
+resources/factions/spain_1990.yaml,f
+resources/factions/sweden_1970.yaml,f
+resources/factions/sweden_1990.yaml,f
+resources/factions/sweden_2002.yaml,f
+resources/factions/syria_1948.yaml,f
+resources/factions/syria_1967.yaml,f
+resources/factions/syria_1967_with_ww2_weapons.yaml,f
+resources/factions/syria_1973.yaml,f
+resources/factions/syria_1982.yaml,f
+resources/factions/syria_2011.yaml,f
+resources/factions/syria_2012.yaml,f
+resources/factions/turkey_2005.yaml,f
+resources/factions/uae_2005.yaml,f
+resources/factions/uae_2015.yaml,f
+resources/factions/uk_1944.yaml,f
+resources/factions/uk_1990.yaml,f
+resources/factions/ukraine_2010.yaml,f
+resources/factions/unc_1950_fictional.yaml,f
+resources/factions/us_aggressors.yaml,f
+resources/factions/usa_1944.yaml,f
+resources/factions/usa_1945.yaml,f
+resources/factions/usa_1955.yaml,f
+resources/factions/usa_1960.yaml,f
+resources/factions/usa_1965.yaml,f
+resources/factions/usa_1970.yaml,f
+resources/factions/usa_1975.yaml,f
+resources/factions/usa_1990.yaml,f
+resources/factions/usa_2005.yaml,f
+resources/factions/usn_1985.yaml,f
+resources/factions/usn_2005.yaml,f
+resources/factions/usn_2009.yaml,f
+resources/fonts,d
+resources/fonts/Inconsolata.otf,f
+resources/fonts/OFL.txt,f
+resources/frontlines,d
+resources/frontlines/caucasus.json,f
+resources/groups,d
+resources/groups/Ally-Flak.yaml,f
+resources/groups/Carrier_Strike_Group_8.yaml,f
+resources/groups/Chinese-Navy.yaml,f
+resources/groups/Cold-War-Flak.yaml,f
+resources/groups/Flak.yaml,f
+resources/groups/Freya.yaml,f
+resources/groups/HQ-2.yaml,f
+resources/groups/HQ-7.yaml,f
+resources/groups/Hawk.yaml,f
+resources/groups/IRIS-T SLM.yaml,f
+resources/groups/KS-19.yaml,f
+resources/groups/NASAMS-B.yaml,f
+resources/groups/NASAMS-C.yaml,f
+resources/groups/Patriot.yaml,f
+resources/groups/Rapier.yaml,f
+resources/groups/Roland.yaml,f
+resources/groups/Russian-Navy.yaml,f
+resources/groups/SA-10.yaml,f
+resources/groups/SA-10B.yaml,f
+resources/groups/SA-11.yaml,f
+resources/groups/SA-12.yaml,f
+resources/groups/SA-17.yaml,f
+resources/groups/SA-2.yaml,f
+resources/groups/SA-20.yaml,f
+resources/groups/SA-20B.yaml,f
+resources/groups/SA-23.yaml,f
+resources/groups/SA-2_high_digit_sam.yaml,f
+resources/groups/SA-3.yaml,f
+resources/groups/SA-3_high_digit_sam.yaml,f
+resources/groups/SA-5.yaml,f
+resources/groups/SA-6.yaml,f
+resources/groups/Silkworm.yaml,f
+resources/groups/WW2LST.yaml,f
+resources/icon.ico,f
+resources/icon.png,f
+resources/layouts,d
+resources/layouts/anti_air,d
+resources/layouts/anti_air/2_Launcher.miz,f
+resources/layouts/anti_air/2_Launcher.yaml,f
+resources/layouts/anti_air/4_Launcher_Circle.yaml,f
+resources/layouts/anti_air/4_Launcher_Semicircle.yaml,f
+resources/layouts/anti_air/6_Launcher_Circle.miz,f
+resources/layouts/anti_air/6_Launcher_Circle.yaml,f
+resources/layouts/anti_air/6_Launcher_Semicircle.miz,f
+resources/layouts/anti_air/6_Launcher_Semicircle.yaml,f
+resources/layouts/anti_air/8_Launcher_Circle.miz,f
+resources/layouts/anti_air/AAA_Site.miz,f
+resources/layouts/anti_air/AAA_Site.yaml,f
+resources/layouts/anti_air/Cold_War_Flak_Site.miz,f
+resources/layouts/anti_air/Cold_War_Flak_Site.yaml,f
+resources/layouts/anti_air/Early-Warning_Radar.miz,f
+resources/layouts/anti_air/Early-Warning_Radar.yaml,f
+resources/layouts/anti_air/Flak_Site.miz,f
+resources/layouts/anti_air/Flak_Site.yaml,f
+resources/layouts/anti_air/Freya_EWR_Site.miz,f
+resources/layouts/anti_air/Freya_EWR_Site.yaml,f
+resources/layouts/anti_air/Patriot_Battery.miz,f
+resources/layouts/anti_air/Patriot_Battery.yaml,f
+resources/layouts/anti_air/S-300_Site.miz,f
+resources/layouts/anti_air/S-300_Site.yaml,f
+resources/layouts/anti_air/SHORAD.yaml,f
+resources/layouts/anti_air/WW2_Ally_Flak_Site.miz,f
+resources/layouts/anti_air/WW2_Ally_Flak_Site.yaml,f
+resources/layouts/anti_air/WW2_Flak_Site.miz,f
+resources/layouts/anti_air/WW2_Flak_Site.yaml,f
+resources/layouts/anti_air/shorad.miz,f
+resources/layouts/buildings,d
+resources/layouts/buildings/allycamp1.yaml,f
+resources/layouts/buildings/ammo1.yaml,f
+resources/layouts/buildings/buildings.miz,f
+resources/layouts/buildings/buildingsww2.miz,f
+resources/layouts/buildings/command_center.yaml,f
+resources/layouts/buildings/comms.yaml,f
+resources/layouts/buildings/derrick1.yaml,f
+resources/layouts/buildings/factory1.yaml,f
+resources/layouts/buildings/farp1.yaml,f
+resources/layouts/buildings/fob1.yaml,f
+resources/layouts/buildings/fuel1.yaml,f
+resources/layouts/buildings/oil1.yaml,f
+resources/layouts/buildings/power1.yaml,f
+resources/layouts/buildings/village1.yaml,f
+resources/layouts/buildings/ware1.yaml,f
+resources/layouts/buildings/ww2bunker1.yaml,f
+resources/layouts/buildings/ww2bunker2.yaml,f
+resources/layouts/defenses,d
+resources/layouts/defenses/Silkworm.miz,f
+resources/layouts/defenses/Silkworm.yaml,f
+resources/layouts/defenses/missile.miz,f
+resources/layouts/defenses/missile.yaml,f
+resources/layouts/ground_forces,d
+resources/layouts/ground_forces/Armor_Group.yaml,f
+resources/layouts/ground_forces/Armor_Group_with_Anti-Air.yaml,f
+resources/layouts/ground_forces/ground_forces.miz,f
+resources/layouts/naval,d
+resources/layouts/naval/Carrier_Group.miz,f
+resources/layouts/naval/Carrier_Group.yaml,f
+resources/layouts/naval/Carrier_Strike_Group_8.miz,f
+resources/layouts/naval/Carrier_Strike_Group_8.yaml,f
+resources/layouts/naval/LHA_Group.miz,f
+resources/layouts/naval/LHA_Group.yaml,f
+resources/layouts/naval/Naval-Group.miz,f
+resources/layouts/naval/Naval-Group.yaml,f
+resources/layouts/naval/Naval-Two-Ship.miz,f
+resources/layouts/naval/Naval-Two-Ship.yaml,f
+resources/layouts/naval/WW2-LST.miz,f
+resources/layouts/naval/WW2-LST.yaml,f
+resources/layouts/original_generator_layouts.miz,f
+resources/marianasislands.gif,f
+resources/nevada.gif,f
+resources/nevada.p,f
+resources/normandy.gif,f
+resources/payloads,d
+resources/payloads/_directory_for_payloads,f
+resources/persiangulf.gif,f
+resources/plugins,d
+resources/plugins/_doc,d
+resources/plugins/_doc/0.png,f
+resources/plugins/_doc/1.png,f
+resources/plugins/_doc/2.png,f
+resources/plugins/_doc/plugins_readme.md,f
+resources/plugins/base,d
+resources/plugins/base/dcs_liberation.lua,f
+resources/plugins/base/json.lua,f
+resources/plugins/base/mist_4_5_126.lua,f
+resources/plugins/base/plugin.json,f
+resources/plugins/ctld,d
+resources/plugins/ctld/CTLD.lua,f
+resources/plugins/ctld/ctld-config.lua,f
+resources/plugins/ctld/plugin.json,f
+resources/plugins/ewrs,d
+resources/plugins/ewrs/LICENSE,f
+resources/plugins/ewrs/ewrs.lua,f
+resources/plugins/ewrs/plugin.json,f
+resources/plugins/herculescargo,d
+resources/plugins/herculescargo/Hercules_Cargo.lua,f
+resources/plugins/herculescargo/plugin.json,f
+resources/plugins/lotatc,d
+resources/plugins/lotatc/LotAtcExport-config.lua,f
+resources/plugins/lotatc/LotAtcExport.lua,f
+resources/plugins/lotatc/plugin.json,f
+resources/plugins/plugins.json,f
+resources/plugins/skynetiads,d
+resources/plugins/skynetiads/LICENSE.md,f
+resources/plugins/skynetiads/plugin.json,f
+resources/plugins/skynetiads/skynet-iads-compiled.lua,f
+resources/plugins/skynetiads/skynetiads-config.lua,f
+resources/plugins/splashdamage,d
+resources/plugins/splashdamage/LICENSE.md,f
+resources/plugins/splashdamage/Weapons_Damage_Updated.lua,f
+resources/plugins/splashdamage/plugin.json,f
+resources/scripts,d
+resources/scripts/MissionScripting.lua,f
+resources/scripts/MissionScripting.original.lua,f
+resources/squadrons,d
+resources/squadrons/A-10A Warthog,d
+resources/squadrons/A-10A Warthog/104th FS.yaml,f
+resources/squadrons/A-10A Warthog/118th FS.yaml,f
+resources/squadrons/A-10A Warthog/172nd FS.yaml,f
+resources/squadrons/A-10A Warthog/184th FS.yaml,f
+resources/squadrons/A-10A Warthog/190th FS.yaml,f
+resources/squadrons/A-10A Warthog/25th FS.yaml,f
+resources/squadrons/A-10A Warthog/354th FS.yaml,f
+resources/squadrons/A-10A Warthog/355th FS.yaml,f
+resources/squadrons/A-10A Warthog/357th FS.yaml,f
+resources/squadrons/A-10A Warthog/358th FS.yaml,f
+resources/squadrons/A-10A Warthog/47th FS.yaml,f
+resources/squadrons/A-10A Warthog/74th TFS.yaml,f
+resources/squadrons/A-10A Warthog/81st FS.yaml,f
+resources/squadrons/A-10C Warthog I,d
+resources/squadrons/A-10C Warthog I/104th FS.yaml,f
+resources/squadrons/A-10C Warthog I/118th FS.yaml,f
+resources/squadrons/A-10C Warthog I/172nd FS.yaml,f
+resources/squadrons/A-10C Warthog I/184th FS.yaml,f
+resources/squadrons/A-10C Warthog I/190th FS.yaml,f
+resources/squadrons/A-10C Warthog I/25th FS.yaml,f
+resources/squadrons/A-10C Warthog I/354th FS.yaml,f
+resources/squadrons/A-10C Warthog I/355th FS.yaml,f
+resources/squadrons/A-10C Warthog I/357th FS.yaml,f
+resources/squadrons/A-10C Warthog I/358th FS.yaml,f
+resources/squadrons/A-10C Warthog I/47th FS.yaml,f
+resources/squadrons/A-10C Warthog I/74th TFS.yaml,f
+resources/squadrons/A-10C Warthog I/81st FS.yaml,f
+resources/squadrons/A-10C Warthog II,d
+resources/squadrons/A-10C Warthog II/25th FS.yaml,f
+resources/squadrons/A-10C Warthog II/354th FS.yaml,f
+resources/squadrons/A-10C Warthog II/355th FS.yaml,f
+resources/squadrons/A-10C Warthog II/357th FS.yaml,f
+resources/squadrons/A-10C Warthog II/358th FS.yaml,f
+resources/squadrons/A-10C Warthog II/81st FS.yaml,f
+resources/squadrons/A-4E Skyhawk,d
+resources/squadrons/A-4E Skyhawk/IAF 110th Sqn.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-144.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-153.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-163.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-164.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-195.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-212.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-45.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-55.yaml,f
+resources/squadrons/A-4E Skyhawk/VA-64.yaml,f
+resources/squadrons/A-4E Skyhawk/VMA-121.yaml,f
+resources/squadrons/A-4E Skyhawk/VMA-124.yaml,f
+resources/squadrons/A-4E Skyhawk/VMA-131.yaml,f
+resources/squadrons/A-4E Skyhawk/VMA-142.yaml,f
+resources/squadrons/A-4E Skyhawk/VMA-211.yaml,f
+resources/squadrons/A-4E Skyhawk/VMA-311.yaml,f
+resources/squadrons/A-4E Skyhawk/VMA-322.yaml,f
+resources/squadrons/A20,d
+resources/squadrons/A20/no_107_squadron_raf.yaml,f
+resources/squadrons/AH-1X,d
+resources/squadrons/AH-1X/HMLA-169-AH1W.yaml,f
+resources/squadrons/AH-1X/HMLA-269-AH1W.yaml,f
+resources/squadrons/AH-1X/IAF 160th Sqn.yaml,f
+resources/squadrons/AH-64D,d
+"resources/squadrons/AH-64D/A Company, 1-211th ARB.yaml",f
+"resources/squadrons/AH-64D/A Company, 1-227th ARB.yaml",f
+"resources/squadrons/AH-64D/C Company, 2-159th ARB.yaml",f
+resources/squadrons/AH-64D/IAF 113th Sqn.yaml,f
+resources/squadrons/AH-64D/RNLAF Redskins 301 Sqn.yaml,f
+resources/squadrons/AH-64D/US Army 229th Aviation Battalion.yaml,f
+"resources/squadrons/AH-64D/Wolfpack, 1-82 ARB.yaml",f
+resources/squadrons/AV-8BNA,d
+resources/squadrons/AV-8BNA/VMA-214.yaml,f
+resources/squadrons/AV-8BNA/VMA-223.yaml,f
+resources/squadrons/BF-109K4,d
+resources/squadrons/BF-109K4/Jagdgeschwader_53.yaml,f
+resources/squadrons/E-2 Hawkeye,d
+resources/squadrons/E-2 Hawkeye/VAW-125.yaml,f
+resources/squadrons/E-3 Sentry,d
+resources/squadrons/E-3 Sentry/USAF 960th AACS.yaml,f
+resources/squadrons/Eagle,d
+resources/squadrons/Eagle/IAF 106th Sqn.yaml,f
+resources/squadrons/Eagle/USAF 12th FS.yaml,f
+resources/squadrons/Eagle/USAF 390th FS.yaml,f
+resources/squadrons/Eagle/USAF 493rd FS.yaml,f
+resources/squadrons/Eagle/USAF 58th FS.yaml,f
+resources/squadrons/F-14A 135-GR Tomcat (Late),d
+resources/squadrons/F-14A 135-GR Tomcat (Late)/VF-11.yaml,f
+resources/squadrons/F-14A 135-GR Tomcat (Late)/VF-111.yaml,f
+resources/squadrons/F-14A 135-GR Tomcat (Late)/VF-21.yaml,f
+resources/squadrons/F-14A 135-GR Tomcat (Late)/VF-211.yaml,f
+resources/squadrons/F-14A 135-GR Tomcat (Late)/VF-33.yaml,f
+resources/squadrons/F-14B Tomcat,d
+resources/squadrons/F-14B Tomcat/VF-101.yaml,f
+resources/squadrons/F-14B Tomcat/VF-102.yaml,f
+resources/squadrons/F-14B Tomcat/VF-142.yaml,f
+resources/squadrons/F-14B Tomcat/VF-143.yaml,f
+resources/squadrons/F-14B Tomcat/VF-211.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+),d
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/17-WS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/333-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/334-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/335-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/336-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/389-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/391-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/492-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/494-FS.yaml,f
+resources/squadrons/F-15E Strike Eagle (Suite 4+)/69-SQ.yaml,f
+resources/squadrons/F-4B,d
+resources/squadrons/F-4B/VF-151.yaml,f
+resources/squadrons/F-4B/VF-51.yaml,f
+resources/squadrons/F-4B/VMFA-212.yaml,f
+resources/squadrons/F-4C,d
+resources/squadrons/F-4C/43 TFS.yaml,f
+resources/squadrons/F-4C/433 TFS.yaml,f
+resources/squadrons/F-4E-45MC,d
+resources/squadrons/F-4E-45MC/EAF 222-FG-GG.yaml,f
+resources/squadrons/F-4E-45MC/EAF 222-FG-SEA.yaml,f
+resources/squadrons/F-4E-45MC/GAF JG-72.yaml,f
+resources/squadrons/F-4E-45MC/GAF JG-74.yaml,f
+resources/squadrons/F-4E-45MC/HAF 338-FS.yaml,f
+resources/squadrons/F-4E-45MC/IAF 119-FS.yaml,f
+resources/squadrons/F-4E-45MC/IAF-69-FS.yaml,f
+resources/squadrons/F-4E-45MC/IRIAF 69-TFS.yaml,f
+resources/squadrons/F-4E-45MC/JASDF 8-TFS.yaml,f
+resources/squadrons/F-4E-45MC/RAAF 1-SQN.yaml,f
+resources/squadrons/F-4E-45MC/RAF 43-SQN.yaml,f
+resources/squadrons/F-4E-45MC/ROKAF 153-SQN.yaml,f
+resources/squadrons/F-4E-45MC/TuAF 111-FILO.yaml,f
+resources/squadrons/F-4E-45MC/USAF 110-ANG-BS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 141-TFS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 163-TFG.yaml,f
+resources/squadrons/F-4E-45MC/USAF 20-FS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 36-TFS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 457-ANG-FS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 469-FTS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 512-TFS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 526-TFS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 57-FIS.yaml,f
+resources/squadrons/F-4E-45MC/USAF 68-FS.yaml,f
+resources/squadrons/FW-190A8,d
+resources/squadrons/FW-190A8/Jagdgeschwader_26.yaml,f
+resources/squadrons/FW-190D9,d
+resources/squadrons/FW-190D9/Jagdgeschwader_54.yaml,f
+resources/squadrons/Ju88A4,d
+resources/squadrons/Ju88A4/Kustenfliegergruppe_106.yaml,f
+resources/squadrons/KC-130,d
+resources/squadrons/KC-130/VMGR-352.yaml,f
+resources/squadrons/KC-135,d
+resources/squadrons/KC-135/18th ARS.yaml,f
+resources/squadrons/KC-135/TuAF 101st Tanker Squadron.yaml,f
+resources/squadrons/KC-135MPRS,d
+resources/squadrons/KC-135MPRS/340th EARS.yaml,f
+resources/squadrons/Mi-24,d
+resources/squadrons/Mi-24/SAAF 765th Sqn.yaml,f
+resources/squadrons/Mi-24/SAAF 766th Sqn.yaml,f
+resources/squadrons/Mi-8,d
+resources/squadrons/Mi-8/SAAF 253th Sqn.yaml,f
+resources/squadrons/Mi-8/SAAF 255th Sqn.yaml,f
+resources/squadrons/Mig-21,d
+resources/squadrons/Mig-21/DPRK 34th Sqn.yaml,f
+resources/squadrons/Mig-21/DPRK 42nd Sqn.yaml,f
+resources/squadrons/Mig-21/IRIAF 51 TFS.yaml,f
+resources/squadrons/Mig-21/IRIAF 52 TFS.yaml,f
+resources/squadrons/Mig-21/IRIAF 53 TFS.yaml,f
+resources/squadrons/Mig-21/SAAF 679th Sqn.yaml,f
+resources/squadrons/Mig-21/SAAF 680th Sqn.yaml,f
+resources/squadrons/Mig-21/SAAF 825th Sqn.yaml,f
+resources/squadrons/Mig-21/SAAF 8th Sqn.yaml,f
+resources/squadrons/Mig-21/VPAF - 921st Sao Do.yaml,f
+resources/squadrons/Mig-21/VPAF - 927th Fighter Regiment Metal.yaml,f
+resources/squadrons/Mig-21/VPAF - 927th Lam Son - 6122.yaml,f
+resources/squadrons/Mig-21/VVS 115th GvIAP Fighter Regiment.yaml,f
+resources/squadrons/Mig-21/VVS 116th CBP Training Center.yaml,f
+resources/squadrons/Mig-21/VVS 185th GvIAP Fighter Regiment.yaml,f
+resources/squadrons/Mig-21/VVS 234th GvIAP Fighter Regiment.yaml,f
+resources/squadrons/Mig-23,d
+resources/squadrons/Mig-23/SAAF 678th Sqn.yaml,f
+resources/squadrons/Mig-25,d
+resources/squadrons/Mig-25/SAAF 1st Sqn.yaml,f
+resources/squadrons/Mig-29,d
+resources/squadrons/Mig-29/Russia VVS 115th GvIAP.yaml,f
+resources/squadrons/Mig-29/Russia VVS 28th GvIAP.yaml,f
+resources/squadrons/Mig-29/Russia VVS 31st GvIAP.yaml,f
+resources/squadrons/Mig-29/Russia VVS 773rd IAP.yaml,f
+resources/squadrons/Mig-29/SAAF 697th Sqn.yaml,f
+resources/squadrons/Mig-29/SAAF 699th Sqn.yaml,f
+resources/squadrons/Mirage-F1,d
+resources/squadrons/Mirage-F1/AAE Squadron 1-5 Vendee.yaml,f
+resources/squadrons/Mirage-F1/AAE Squadron 3-33 Lorraine.yaml,f
+resources/squadrons/Mirage-F1/IQAF 89th Squadron.yaml,f
+resources/squadrons/Mirage-F1/IQAF 91st Squadron.yaml,f
+resources/squadrons/Mirage-F1/SASF 14th Wing - 141st Squadron.yaml,f
+resources/squadrons/Mirage-F1/SASF 14th Wing - 142nd Squadron.yaml,f
+resources/squadrons/Mirage-F1/SASF 14th Wing - NATO.yaml,f
+resources/squadrons/Mirage-F1/SASF 46th Wing - 462nd Squadron.yaml,f
+resources/squadrons/MosquitoFBMkVI,d
+resources/squadrons/MosquitoFBMkVI/no_21_squadron_raf.yaml,f
+resources/squadrons/OH58D,d
+resources/squadrons/OH58D/AUS Army.yaml,f
+resources/squadrons/OH58D/DE Army.yaml,f
+resources/squadrons/OH58D/ES Army.yaml,f
+resources/squadrons/OH58D/FR Army.yaml,f
+resources/squadrons/OH58D/GR Army.yaml,f
+resources/squadrons/OH58D/HR 393EH.yaml,f
+resources/squadrons/OH58D/ISR Army.yaml,f
+resources/squadrons/OH58D/JPN Army.yaml,f
+resources/squadrons/OH58D/NL Army.yaml,f
+resources/squadrons/OH58D/PL Army.yaml,f
+resources/squadrons/OH58D/RU Army.yaml,f
+resources/squadrons/OH58D/TN ANG 1-230.yaml,f
+resources/squadrons/OH58D/TUN Army.yaml,f
+resources/squadrons/OH58D/TWN Army.yaml,f
+resources/squadrons/OH58D/UK Army Desert.yaml,f
+resources/squadrons/OH58D/UK Army.yaml,f
+resources/squadrons/OH58D/US 1-17 A.yaml,f
+resources/squadrons/OH58D/US 1-17 B.yaml,f
+resources/squadrons/OH58D/US 1-6 A.yaml,f
+resources/squadrons/OH58D/US 3-17 B.yaml,f
+resources/squadrons/OH58D/US 3-17 C.yaml,f
+resources/squadrons/OH58D/US 6-17.yaml,f
+resources/squadrons/OH58D/US 6-6.yaml,f
+resources/squadrons/OH58D/US 7-17 A.yaml,f
+resources/squadrons/OV-10A Bronco,d
+resources/squadrons/OV-10A Bronco/19th TASS.yaml,f
+resources/squadrons/OV-10A Bronco/20th TASS.yaml,f
+resources/squadrons/OV-10A Bronco/VAL-4.yaml,f
+resources/squadrons/OV-10A Bronco/VMO-2.yaml,f
+resources/squadrons/OV-10A Bronco/VMO-5.yaml,f
+resources/squadrons/OV-10A Bronco/VS-41 Shamrocks.yaml,f
+resources/squadrons/S-3B,d
+resources/squadrons/S-3B/VS-35.yaml,f
+resources/squadrons/S-3B/VS-35F.yaml,f
+resources/squadrons/SH-60B,d
+resources/squadrons/SH-60B/HSM-40.yaml,f
+resources/squadrons/SpitfireLFMkIX,d
+resources/squadrons/SpitfireLFMkIX/no_145_squadron_raf.yaml,f
+resources/squadrons/SpitfireLFMkIX/no_16_squadron_raf.yaml,f
+resources/squadrons/SpitfireLFMkIXCW,d
+resources/squadrons/SpitfireLFMkIXCW/no_126_squadron_raf.yaml,f
+resources/squadrons/Strike Eagle,d
+resources/squadrons/Strike Eagle/335th FS.yaml,f
+resources/squadrons/Strike Eagle/492nd FS.yaml,f
+resources/squadrons/Strike Eagle/IAF 69th Sqn.yaml,f
+resources/squadrons/Su-17,d
+resources/squadrons/Su-17/SAAF 677th Sqn.yaml,f
+resources/squadrons/Su-17/SAAF 685th Sqn.yaml,f
+resources/squadrons/Su-17/SAAF 827th Sqn.yaml,f
+resources/squadrons/Su-24,d
+resources/squadrons/Su-24/SAAF 819th Sqn.yaml,f
+resources/squadrons/Tornado,d
+resources/squadrons/Tornado/RAF No12 Squadron.yaml,f
+resources/squadrons/UH-1,d
+resources/squadrons/UH-1/HMLA-169-UH1H.yaml,f
+resources/squadrons/UH-1/HMLA-269-UH1H.yaml,f
+resources/squadrons/UH-60,d
+resources/squadrons/UH-60/US Army 101st Combat Aviation Brigade.yaml,f
+resources/squadrons/globemaster,d
+resources/squadrons/globemaster/15th-Airlift.yaml,f
+resources/squadrons/hornet,d
+resources/squadrons/hornet/VFA-106.yaml,f
+resources/squadrons/hornet/VFA-113.yaml,f
+resources/squadrons/hornet/VFA-192.yaml,f
+resources/squadrons/hornet/VMFA-122.yaml,f
+resources/squadrons/hornet/VMFA-251.yaml,f
+resources/squadrons/m2000-5,d
+resources/squadrons/m2000-5/ADA_EscadronDeChasse_1-2_Cigognes.yaml,f
+resources/squadrons/m2000-5/ADA_EscadronDeChasse_2-2_CoteDOr.yaml,f
+resources/squadrons/m2000c,d
+resources/squadrons/m2000c/ADA_EscadronDeChasse_1-12_Cambresis.yaml,f
+resources/squadrons/m2000c/ADA_EscadronDeChasse_1-30_Alsace.yaml,f
+resources/squadrons/m2000c/ADA_EscadronDeChasse_2-5_IleDeFrance.yaml,f
+resources/squadrons/m2000c/FAP_EscuadronAereo_412_Halcones.yaml,f
+resources/squadrons/sa342,d
+resources/squadrons/sa342/ALAT_1er_RHC.yaml,f
+resources/squadrons/sa342/ALAT_3eme_RHC.yaml,f
+resources/squadrons/sa342/ALAT_5eme_RHC.yaml,f
+resources/squadrons/sa342/ALAT_DOAS.yaml,f
+resources/squadrons/sa342/SAAF 976th Sqn.yaml,f
+resources/squadrons/sa342/SAAF 977th Sqn.yaml,f
+resources/squadrons/sa342/SAAF 988th Sqn.yaml,f
+resources/squadrons/sa342/SAAF 989th Sqn.yaml,f
+resources/squadrons/viper,d
+resources/squadrons/viper/191-Filo.yaml,f
+resources/squadrons/viper/HAF 335 Tiger Squadron.yaml,f
+resources/squadrons/viper/HAF 336 Olympus Squadron.yaml,f
+resources/squadrons/viper/HAF 337 Ghost Squadron.yaml,f
+resources/squadrons/viper/HAF 340 Fox Squadron.yaml,f
+resources/squadrons/viper/HAF 341 Arrow Squadron.yaml,f
+resources/squadrons/viper/HAF 343 Star Squadron.yaml,f
+resources/squadrons/viper/HAF 346 Jason Squadron.yaml,f
+resources/squadrons/viper/HAF 347 Perseus Squadron.yaml,f
+resources/squadrons/viper/HAF_330_Thunder_squadron.yaml,f
+resources/squadrons/viper/IAF 101st Sqn.yaml,f
+resources/squadrons/viper/IAF 110th Sqn.yaml,f
+resources/squadrons/viper/IAF 117th Sqn.yaml,f
+resources/squadrons/viper/USAF 132nd WG.yaml,f
+resources/squadrons/viper/USAF 13th FS.yaml,f
+resources/squadrons/viper/USAF 14th FS.yaml,f
+resources/squadrons/viper/USAF 152nd FS.yaml,f
+resources/squadrons/viper/USAF 174th FS.yaml,f
+resources/squadrons/viper/USAF 179th FS.yaml,f
+resources/squadrons/viper/USAF 22nd FS.yaml,f
+resources/squadrons/viper/USAF 23rd FS.yaml,f
+resources/squadrons/viper/USAF 36th FS.yaml,f
+resources/squadrons/viper/USAF 480th FS.yaml,f
+resources/squadrons/viper/USAF 522nd FS.yaml,f
+resources/squadrons/viper/USAF 55th FS.yaml,f
+resources/squadrons/viper/USAF 77th FS.yaml,f
+resources/squadrons/viper/USAF 79th FS.yaml,f
+resources/squadrons/viper/USAF 80th FS.yaml,f
+resources/stylesheets,d
+resources/stylesheets/check-hover.png,f
+resources/stylesheets/check.png,f
+resources/stylesheets/chevron-down.png,f
+resources/stylesheets/chevron-up.png,f
+resources/stylesheets/style-dcs.css,f
+resources/stylesheets/style.css,f
+resources/stylesheets/windows-style.css,f
+resources/syria.gif,f
+resources/theaters,d
+resources/theaters/caucasus,d
+resources/theaters/caucasus/info.yaml,f
+resources/theaters/caucasus/landmap.p,f
+resources/theaters/falklands,d
+resources/theaters/falklands/info.yaml,f
+resources/theaters/falklands/landmap.p,f
+resources/theaters/marianaislands,d
+resources/theaters/marianaislands/info.yaml,f
+resources/theaters/marianaislands/landmap.p,f
+resources/theaters/nevada,d
+resources/theaters/nevada/info.yaml,f
+resources/theaters/nevada/landmap.p,f
+resources/theaters/normandy,d
+resources/theaters/normandy/info.yaml,f
+resources/theaters/normandy/landmap.p,f
+resources/theaters/persian gulf,d
+resources/theaters/persian gulf/info.yaml,f
+resources/theaters/persian gulf/landmap.p,f
+resources/theaters/sinai,d
+resources/theaters/sinai/info.yaml,f
+resources/theaters/sinai/landmap.p,f
+resources/theaters/syria,d
+resources/theaters/syria/info.yaml,f
+resources/theaters/syria/landmap.p,f
+resources/theaters/the channel,d
+resources/theaters/the channel/info.yaml,f
+resources/theaters/the channel/landmap.p,f
+resources/tools,d
+resources/tools/arcgis_landmap_import.py,f
+resources/tools/cau_groundobjects.miz,f
+resources/tools/cau_terrain.miz,f
+resources/tools/channel_terrain.miz,f
+resources/tools/datalint.py,f
+resources/tools/dcs,f
+resources/tools/fix_layout_orientation.py,f
+resources/tools/generate_frontlines.py,f
+resources/tools/generate_landmap.py,f
+resources/tools/groundobject_templates.miz,f
+resources/tools/gulf_terrain.miz,f
+resources/tools/import_beacons.py,f
+resources/tools/loadoutviewer.py,f
+resources/tools/marianaislands_terrain.miz,f
+resources/tools/miz_diff.py,f
+resources/tools/mkrelease.py,f
+resources/tools/nev_terrain.miz,f
+resources/tools/normandy_terrain.miz,f
+resources/tools/syria_terrain.miz,f
+resources/tools/weapons_data_lint.py,f
+resources/ui,d
+resources/ui/airbase.png,f
+resources/ui/conditions,d
+resources/ui/conditions/light,d
+resources/ui/conditions/light/timeofday,d
+resources/ui/conditions/light/timeofday/dawn.png,f
+resources/ui/conditions/light/timeofday/day.png,f
+resources/ui/conditions/light/timeofday/dusk.png,f
+resources/ui/conditions/light/timeofday/night.png,f
+resources/ui/conditions/light/weather,d
+resources/ui/conditions/light/weather/day-clear.png,f
+resources/ui/conditions/light/weather/day-cloudy-fog.png,f
+resources/ui/conditions/light/weather/day-fog.png,f
+resources/ui/conditions/light/weather/day-partly-cloudy.png,f
+resources/ui/conditions/light/weather/day-rain.png,f
+resources/ui/conditions/light/weather/day-thunderstorm.png,f
+resources/ui/conditions/light/weather/day-totally-cloud.png,f
+resources/ui/conditions/light/weather/night-clear.png,f
+resources/ui/conditions/light/weather/night-cloudy-fog.png,f
+resources/ui/conditions/light/weather/night-fog.png,f
+resources/ui/conditions/light/weather/night-partly-cloudy.png,f
+resources/ui/conditions/light/weather/night-rain.png,f
+resources/ui/conditions/light/weather/night-thundersotrm.png,f
+resources/ui/conditions/light/weather/night-totally-cloud.png,f
+resources/ui/conditions/light/weather/winds.png,f
+resources/ui/conditions/medium,d
+resources/ui/conditions/medium/timeofday,d
+resources/ui/conditions/medium/timeofday/dawn.png,f
+resources/ui/conditions/medium/timeofday/day.png,f
+resources/ui/conditions/medium/timeofday/dusk.png,f
+resources/ui/conditions/medium/timeofday/night.png,f
+resources/ui/conditions/medium/weather,d
+resources/ui/conditions/medium/weather/day-clear.png,f
+resources/ui/conditions/medium/weather/day-cloudy-fog.png,f
+resources/ui/conditions/medium/weather/day-fog.png,f
+resources/ui/conditions/medium/weather/day-partly-cloudy.png,f
+resources/ui/conditions/medium/weather/day-rain.png,f
+resources/ui/conditions/medium/weather/day-thunderstorm.png,f
+resources/ui/conditions/medium/weather/day-totally-cloud.png,f
+resources/ui/conditions/medium/weather/night-clear.png,f
+resources/ui/conditions/medium/weather/night-cloudy-fog.png,f
+resources/ui/conditions/medium/weather/night-fog.png,f
+resources/ui/conditions/medium/weather/night-partly-cloudy.png,f
+resources/ui/conditions/medium/weather/night-rain.png,f
+resources/ui/conditions/medium/weather/night-thundersotrm.png,f
+resources/ui/conditions/medium/weather/night-totally-cloud.png,f
+resources/ui/conditions/medium/weather/winds.png,f
+resources/ui/conflict.png,f
+resources/ui/debriefing.png,f
+resources/ui/events,d
+resources/ui/events/air_intercept.png,f
+resources/ui/events/attack.PNG,f
+resources/ui/events/capture.PNG,f
+resources/ui/events/convoy.png,f
+resources/ui/events/delivery.PNG,f
+resources/ui/events/icons-med,d
+resources/ui/events/icons-med/air_intercept.png,f
+resources/ui/events/icons-med/attack.PNG,f
+resources/ui/events/icons-med/capture.PNG,f
+resources/ui/events/icons-med/convoy.png,f
+resources/ui/events/icons-med/delivery.PNG,f
+resources/ui/events/icons-med/infantry.PNG,f
+resources/ui/events/icons-med/insurgent_attack.PNG,f
+resources/ui/events/icons-med/naval_intercept.PNG,f
+resources/ui/events/icons-med/strike.PNG,f
+resources/ui/events/infantry.PNG,f
+resources/ui/events/insurgent_attack.PNG,f
+resources/ui/events/naval_intercept.PNG,f
+resources/ui/events/originals,d
+resources/ui/events/originals/air_intercept.png,f
+resources/ui/events/originals/attack.PNG,f
+resources/ui/events/originals/capture.PNG,f
+resources/ui/events/originals/convoy.png,f
+resources/ui/events/originals/delivery.PNG,f
+resources/ui/events/originals/infantry.PNG,f
+resources/ui/events/originals/insurgent_attack.PNG,f
+resources/ui/events/originals/naval_intercept.PNG,f
+resources/ui/events/originals/strike.PNG,f
+resources/ui/events/strike.PNG,f
+resources/ui/fob.png,f
+resources/ui/heliport.png,f
+resources/ui/loader.gif,f
+resources/ui/misc,d
+resources/ui/misc/all-flight-paths.png,f
+resources/ui/misc/blue-sam.png,f
+resources/ui/misc/cheat.png,f
+resources/ui/misc/dark,d
+resources/ui/misc/dark/bug.png,f
+resources/ui/misc/dark/cheat.png,f
+resources/ui/misc/dark/discord.png,f
+resources/ui/misc/dark/generator.png,f
+resources/ui/misc/dark/github.png,f
+resources/ui/misc/dark/hourglass.png,f
+resources/ui/misc/dark/missile.png,f
+resources/ui/misc/dark/money_icon.png,f
+resources/ui/misc/dark/new.png,f
+resources/ui/misc/dark/notes.png,f
+resources/ui/misc/dark/open.png,f
+resources/ui/misc/dark/ordnance_icon.png,f
+resources/ui/misc/dark/proceed.png,f
+resources/ui/misc/dark/reload.png,f
+resources/ui/misc/dark/save.png,f
+resources/ui/misc/dark/settings.png,f
+resources/ui/misc/dark/statistics.png,f
+resources/ui/misc/detection-sam.png,f
+resources/ui/misc/discord.png,f
+resources/ui/misc/flight-path.png,f
+resources/ui/misc/generator.png,f
+resources/ui/misc/github.png,f
+resources/ui/misc/hangar.png,f
+resources/ui/misc/heading.png,f
+resources/ui/misc/hide-flight-path.png,f
+resources/ui/misc/hourglass.png,f
+resources/ui/misc/light,d
+resources/ui/misc/light/arrows-h.png,f
+resources/ui/misc/light/bug.png,f
+resources/ui/misc/light/bullseye.png,f
+resources/ui/misc/light/cheat.png,f
+resources/ui/misc/light/circle-o-notch.png,f
+resources/ui/misc/light/circle-o.png,f
+resources/ui/misc/light/circle-thin.png,f
+resources/ui/misc/light/circle.png,f
+resources/ui/misc/light/discord.png,f
+resources/ui/misc/light/dot-circle-o.png,f
+resources/ui/misc/light/eraser.png,f
+resources/ui/misc/light/fighter-jet.png,f
+resources/ui/misc/light/flag.png,f
+resources/ui/misc/light/generator.png,f
+resources/ui/misc/light/github.png,f
+resources/ui/misc/light/hourglass.png,f
+resources/ui/misc/light/industry.png,f
+resources/ui/misc/light/info.png,f
+resources/ui/misc/light/map-marker.png,f
+resources/ui/misc/light/map-o.png,f
+resources/ui/misc/light/map.png,f
+resources/ui/misc/light/missile.png,f
+resources/ui/misc/light/money_icon.png,f
+resources/ui/misc/light/new.png,f
+resources/ui/misc/light/notes.png,f
+resources/ui/misc/light/object-group.png,f
+resources/ui/misc/light/object-ungroup.png,f
+resources/ui/misc/light/open.png,f
+resources/ui/misc/light/ordnance_icon.png,f
+resources/ui/misc/light/plane.png,f
+resources/ui/misc/light/plugins.png,f
+resources/ui/misc/light/pluginsoptions.png,f
+resources/ui/misc/light/proceed.png,f
+resources/ui/misc/light/reload.png,f
+resources/ui/misc/light/save.png,f
+resources/ui/misc/light/settings.png,f
+resources/ui/misc/light/statistics.png,f
+resources/ui/misc/medium,d
+resources/ui/misc/medium/cheat.png,f
+resources/ui/misc/medium/discord.png,f
+resources/ui/misc/medium/generator.png,f
+resources/ui/misc/medium/github.png,f
+resources/ui/misc/medium/hourglass.png,f
+resources/ui/misc/medium/missile.png,f
+resources/ui/misc/medium/money_icon.png,f
+resources/ui/misc/medium/new.png,f
+resources/ui/misc/medium/open.png,f
+resources/ui/misc/medium/ordnance_icon.png,f
+resources/ui/misc/medium/proceed.png,f
+resources/ui/misc/medium/reload.png,f
+resources/ui/misc/medium/save.png,f
+resources/ui/misc/medium/settings.png,f
+resources/ui/misc/medium/statistics.png,f
+resources/ui/misc/missile.png,f
+resources/ui/misc/money_icon.png,f
+resources/ui/misc/new.png,f
+resources/ui/misc/notes.png,f
+resources/ui/misc/open.png,f
+resources/ui/misc/ordnance_icon.png,f
+resources/ui/misc/original,d
+resources/ui/misc/original/cheat.png,f
+resources/ui/misc/original/generator.png,f
+resources/ui/misc/original/hourglass.png,f
+resources/ui/misc/original/missile.png,f
+resources/ui/misc/original/money_icon.png,f
+resources/ui/misc/original/new.png,f
+resources/ui/misc/original/notes.png,f
+resources/ui/misc/original/open.png,f
+resources/ui/misc/original/ordnance_icon.png,f
+resources/ui/misc/original/proceed.png,f
+resources/ui/misc/original/save.png,f
+resources/ui/misc/original/settings.png,f
+resources/ui/misc/original/statistics.png,f
+resources/ui/misc/proceed.png,f
+resources/ui/misc/red-sam.png,f
+resources/ui/misc/save.png,f
+resources/ui/misc/settings.png,f
+resources/ui/misc/statistics.png,f
+resources/ui/misc/ukraine.png,f
+resources/ui/splash_screen.png,f
+resources/ui/tasks,d
+resources/ui/tasks/cap.png,f
+resources/ui/tasks/cas.png,f
+resources/ui/tasks/empty.png,f
+resources/ui/tasks/sead.png,f
+resources/ui/templates,d
+resources/ui/templates/campaign_performance_template_EN.j2,f
+resources/ui/templates/campaign_performance_template_FR.j2,f
+resources/ui/templates/campaigntemplate_EN.j2,f
+resources/ui/templates/campaigntemplate_FR.j2,f
+resources/ui/templates/factiontemplate_EN.j2,f
+resources/ui/templates/factiontemplate_FR.j2,f
+resources/ui/templates/mission_start_EN.j2,f
+resources/ui/units,d
+resources/ui/units/aircrafts,d
+resources/ui/units/aircrafts/banners,d
+resources/ui/units/aircrafts/banners/A-10A.jpg,f
+resources/ui/units/aircrafts/banners/A-10C.jpg,f
+resources/ui/units/aircrafts/banners/A-10C_2.jpg,f
+resources/ui/units/aircrafts/banners/A-20G.jpg,f
+resources/ui/units/aircrafts/banners/A-4E-C.jpg,f
+resources/ui/units/aircrafts/banners/A-50.jpg,f
+resources/ui/units/aircrafts/banners/AH-1W.jpg,f
+resources/ui/units/aircrafts/banners/AH-64A.jpg,f
+resources/ui/units/aircrafts/banners/AH-64D.jpg,f
+resources/ui/units/aircrafts/banners/AH-64D_BLK_II.jpg,f
+resources/ui/units/aircrafts/banners/AJS37.jpg,f
+resources/ui/units/aircrafts/banners/AV8BNA.jpg,f
+resources/ui/units/aircrafts/banners/An-26B.jpg,f
+resources/ui/units/aircrafts/banners/B-17G.jpg,f
+resources/ui/units/aircrafts/banners/B-1B.jpg,f
+resources/ui/units/aircrafts/banners/B-52H.jpg,f
+resources/ui/units/aircrafts/banners/Bf-109K-4.jpg,f
+resources/ui/units/aircrafts/banners/Bronco-OV-10A.jpg,f
+resources/ui/units/aircrafts/banners/C-101CC.jpg,f
+resources/ui/units/aircrafts/banners/C-130.jpg,f
+resources/ui/units/aircrafts/banners/C-17A.jpg,f
+resources/ui/units/aircrafts/banners/C-47.jpg,f
+resources/ui/units/aircrafts/banners/CH-47D.jpg,f
+resources/ui/units/aircrafts/banners/CH-47Fbl1.jpg,f
+resources/ui/units/aircrafts/banners/CH-53E.jpg,f
+resources/ui/units/aircrafts/banners/E-2C.jpg,f
+resources/ui/units/aircrafts/banners/E-3A.jpg,f
+resources/ui/units/aircrafts/banners/EA_18G.jpg,f
+resources/ui/units/aircrafts/banners/F-117A.jpg,f
+resources/ui/units/aircrafts/banners/F-14A-135-GR-Early.jpg,f
+resources/ui/units/aircrafts/banners/F-14A-135-GR.jpg,f
+resources/ui/units/aircrafts/banners/F-14B.jpg,f
+resources/ui/units/aircrafts/banners/F-15C.jpg,f
+resources/ui/units/aircrafts/banners/F-15E.jpg,f
+resources/ui/units/aircrafts/banners/F-16A.jpg,f
+resources/ui/units/aircrafts/banners/F-16C_50.jpg,f
+resources/ui/units/aircrafts/banners/F-22A.jpg,f
+resources/ui/units/aircrafts/banners/F-4E-45MC.jpg,f
+resources/ui/units/aircrafts/banners/F-4E.jpg,f
+resources/ui/units/aircrafts/banners/F-5E-3.jpg,f
+resources/ui/units/aircrafts/banners/F-86F Sabre.jpg,f
+resources/ui/units/aircrafts/banners/FA-18C_hornet.jpg,f
+resources/ui/units/aircrafts/banners/FA_18E.jpg,f
+resources/ui/units/aircrafts/banners/FA_18F.jpg,f
+resources/ui/units/aircrafts/banners/FW-190A8.jpg,f
+resources/ui/units/aircrafts/banners/FW-190D9.jpg,f
+resources/ui/units/aircrafts/banners/H-6J.jpg,f
+resources/ui/units/aircrafts/banners/I-16.jpg,f
+resources/ui/units/aircrafts/banners/IL-76MD.jpg,f
+resources/ui/units/aircrafts/banners/IL-78M.jpg,f
+resources/ui/units/aircrafts/banners/J-11A.jpg,f
+resources/ui/units/aircrafts/banners/JAS39Gripen.jpg,f
+resources/ui/units/aircrafts/banners/JAS39Gripen_AG.jpg,f
+resources/ui/units/aircrafts/banners/JF-17.jpg,f
+resources/ui/units/aircrafts/banners/Ju-88A4.jpg,f
+resources/ui/units/aircrafts/banners/KC-135.jpg,f
+resources/ui/units/aircrafts/banners/KC130.jpg,f
+resources/ui/units/aircrafts/banners/KC130J.jpg,f
+resources/ui/units/aircrafts/banners/KJ-2000.jpg,f
+resources/ui/units/aircrafts/banners/Ka-50.jpg,f
+resources/ui/units/aircrafts/banners/Ka-50_3.jpg,f
+resources/ui/units/aircrafts/banners/L-39ZA.jpg,f
+resources/ui/units/aircrafts/banners/M-2000C.jpg,f
+resources/ui/units/aircrafts/banners/MB-339A.jpg,f
+resources/ui/units/aircrafts/banners/MI-26.jpg,f
+resources/ui/units/aircrafts/banners/MIG-25RBT.jpg,f
+resources/ui/units/aircrafts/banners/Mi-24P.jpg,f
+resources/ui/units/aircrafts/banners/Mi-24V.jpg,f
+resources/ui/units/aircrafts/banners/Mi-28N.jpg,f
+resources/ui/units/aircrafts/banners/Mi-8MT.jpg,f
+resources/ui/units/aircrafts/banners/MiG-15bis.jpg,f
+resources/ui/units/aircrafts/banners/MiG-19P.jpg,f
+resources/ui/units/aircrafts/banners/MiG-21Bis.jpg,f
+resources/ui/units/aircrafts/banners/MiG-23MLD.jpg,f
+resources/ui/units/aircrafts/banners/MiG-25PD.jpg,f
+resources/ui/units/aircrafts/banners/MiG-27K.jpg,f
+resources/ui/units/aircrafts/banners/MiG-29 Fulcrum.jpg,f
+resources/ui/units/aircrafts/banners/MiG-29A.jpg,f
+resources/ui/units/aircrafts/banners/MiG-29G.jpg,f
+resources/ui/units/aircrafts/banners/MiG-29S.jpg,f
+resources/ui/units/aircrafts/banners/MiG-31.jpg,f
+resources/ui/units/aircrafts/banners/Mirage 2000-5.jpg,f
+resources/ui/units/aircrafts/banners/Mirage-F1B.jpg,f
+resources/ui/units/aircrafts/banners/Mirage-F1BE.jpg,f
+resources/ui/units/aircrafts/banners/Mirage-F1C-200.jpg,f
+resources/ui/units/aircrafts/banners/Mirage-F1C.jpg,f
+resources/ui/units/aircrafts/banners/Missing.jpg,f
+resources/ui/units/aircrafts/banners/MosquitoFBMkVI.jpg,f
+resources/ui/units/aircrafts/banners/OH-58D.jpg,f
+resources/ui/units/aircrafts/banners/OH58D.jpg,f
+resources/ui/units/aircrafts/banners/P-47D-30.jpg,f
+resources/ui/units/aircrafts/banners/P-47D-30bl1.jpg,f
+resources/ui/units/aircrafts/banners/P-47D-40.jpg,f
+resources/ui/units/aircrafts/banners/P-51D-30-NA.jpg,f
+resources/ui/units/aircrafts/banners/P-51D.jpg,f
+resources/ui/units/aircrafts/banners/S-3B Tanker.jpg,f
+resources/ui/units/aircrafts/banners/S-3B.jpg,f
+resources/ui/units/aircrafts/banners/SA342L.jpg,f
+resources/ui/units/aircrafts/banners/SA342M.jpg,f
+resources/ui/units/aircrafts/banners/SA342Mistral.jpg,f
+resources/ui/units/aircrafts/banners/SH-60B.jpg,f
+resources/ui/units/aircrafts/banners/SU-24MR.jpg,f
+resources/ui/units/aircrafts/banners/SpitfireLFMkIX.jpg,f
+resources/ui/units/aircrafts/banners/SpitfireLFMkIXCW.jpg,f
+resources/ui/units/aircrafts/banners/Su-17M4.jpg,f
+resources/ui/units/aircrafts/banners/Su-24M.jpg,f
+resources/ui/units/aircrafts/banners/Su-25T_25.jpg,f
+resources/ui/units/aircrafts/banners/Su-25_25.jpg,f
+resources/ui/units/aircrafts/banners/Su-27.jpg,f
+resources/ui/units/aircrafts/banners/Su-30.jpg,f
+resources/ui/units/aircrafts/banners/Su-33.jpg,f
+resources/ui/units/aircrafts/banners/Su-34.jpg,f
+resources/ui/units/aircrafts/banners/Tornado GR4.jpg,f
+resources/ui/units/aircrafts/banners/Tornado IDS.jpg,f
+resources/ui/units/aircrafts/banners/Tu-142.jpg,f
+resources/ui/units/aircrafts/banners/Tu-160.jpg,f
+resources/ui/units/aircrafts/banners/Tu-22M3.jpg,f
+resources/ui/units/aircrafts/banners/Tu-95MS.jpg,f
+resources/ui/units/aircrafts/banners/UH-1H.jpg,f
+resources/ui/units/aircrafts/banners/UH-60L.jpg,f
+resources/ui/units/aircrafts/banners/VSN_F104G.jpg,f
+resources/ui/units/aircrafts/banners/VSN_F104S.jpg,f
+resources/ui/units/aircrafts/banners/VSN_F104S_AG.jpg,f
+resources/ui/units/aircrafts/banners/VSN_F4B.jpg,f
+resources/ui/units/aircrafts/banners/VSN_F4C.jpg,f
+resources/ui/units/aircrafts/icons,d
+resources/ui/units/aircrafts/icons/A-10A_24.jpg,f
+resources/ui/units/aircrafts/icons/A-10C_24.jpg,f
+resources/ui/units/aircrafts/icons/A-20G_24.jpg,f
+resources/ui/units/aircrafts/icons/A-4E-C_24.jpg,f
+resources/ui/units/aircrafts/icons/A-50_24.jpg,f
+resources/ui/units/aircrafts/icons/AH-1W_24.jpg,f
+resources/ui/units/aircrafts/icons/AH-64A_24.jpg,f
+resources/ui/units/aircrafts/icons/AH-64D_24.jpg,f
+resources/ui/units/aircrafts/icons/AH-64D_BLK_II_24.jpg,f
+resources/ui/units/aircrafts/icons/AJS37_24.jpg,f
+resources/ui/units/aircrafts/icons/AV8BNA_24.jpg,f
+resources/ui/units/aircrafts/icons/An-26B_24.jpg,f
+resources/ui/units/aircrafts/icons/An-30M_24.jpg,f
+resources/ui/units/aircrafts/icons/B-17G_24.jpg,f
+resources/ui/units/aircrafts/icons/B-1B_24.jpg,f
+resources/ui/units/aircrafts/icons/B-52H_24.jpg,f
+resources/ui/units/aircrafts/icons/Bf-109K-4_24.jpg,f
+resources/ui/units/aircrafts/icons/Bronco-OV-10A_24.jpg,f
+resources/ui/units/aircrafts/icons/C-101CC_24.jpg,f
+resources/ui/units/aircrafts/icons/C-130_24.jpg,f
+resources/ui/units/aircrafts/icons/C-17A_24.jpg,f
+resources/ui/units/aircrafts/icons/C-47_24.jpg,f
+resources/ui/units/aircrafts/icons/CH-47D_24.jpg,f
+resources/ui/units/aircrafts/icons/CH-47Fbl1_24.jpg,f
+resources/ui/units/aircrafts/icons/CH-53E_24.jpg,f
+resources/ui/units/aircrafts/icons/Christen Eagle II_24.jpg,f
+resources/ui/units/aircrafts/icons/E-2C_24.jpg,f
+resources/ui/units/aircrafts/icons/E-2D_24.jpg,f
+resources/ui/units/aircrafts/icons/E-3A_24.jpg,f
+resources/ui/units/aircrafts/icons/E-3C_24.jpg,f
+resources/ui/units/aircrafts/icons/EA-18G_24.jpg,f
+resources/ui/units/aircrafts/icons/F-117A_24.jpg,f
+resources/ui/units/aircrafts/icons/F-14A-135-GR-Early_24.jpg,f
+resources/ui/units/aircrafts/icons/F-14A-135-GR_24.jpg,f
+resources/ui/units/aircrafts/icons/F-14A_24.jpg,f
+resources/ui/units/aircrafts/icons/F-14B_24.jpg,f
+resources/ui/units/aircrafts/icons/F-15C_24.jpg,f
+resources/ui/units/aircrafts/icons/F-15E_24.jpg,f
+resources/ui/units/aircrafts/icons/F-16A_24.jpg,f
+resources/ui/units/aircrafts/icons/F-16C_24.jpg,f
+resources/ui/units/aircrafts/icons/F-22A_24.jpg,f
+resources/ui/units/aircrafts/icons/F-4E-45MC_24.jpg,f
+resources/ui/units/aircrafts/icons/F-4E_24.jpg,f
+resources/ui/units/aircrafts/icons/F-5E-3_24.jpg,f
+resources/ui/units/aircrafts/icons/F-86F Sabre_24.jpg,f
+resources/ui/units/aircrafts/icons/FA-18C_24.jpg,f
+resources/ui/units/aircrafts/icons/FA-18E_24.jpg,f
+resources/ui/units/aircrafts/icons/FA-18F_24.jpg,f
+resources/ui/units/aircrafts/icons/FW-190A8_24.jpg,f
+resources/ui/units/aircrafts/icons/FW-190D9_24.jpg,f
+resources/ui/units/aircrafts/icons/H-6J_24.jpg,f
+resources/ui/units/aircrafts/icons/Hawk T.1A_24.jpg,f
+resources/ui/units/aircrafts/icons/I-16_24.jpg,f
+resources/ui/units/aircrafts/icons/IL-76MD_24.jpg,f
+resources/ui/units/aircrafts/icons/IL-78M_24.jpg,f
+resources/ui/units/aircrafts/icons/J-11A_24.jpg,f
+resources/ui/units/aircrafts/icons/JAS39Gripen_24.jpg,f
+resources/ui/units/aircrafts/icons/JAS39Gripen_AG_24.jpg,f
+resources/ui/units/aircrafts/icons/JF-17_24.jpg,f
+resources/ui/units/aircrafts/icons/Ju-88A4_24.jpg,f
+resources/ui/units/aircrafts/icons/KC-135_24.jpg,f
+resources/ui/units/aircrafts/icons/KC130J_24.jpg,f
+resources/ui/units/aircrafts/icons/KC130_24.jpg,f
+resources/ui/units/aircrafts/icons/KC135MPRS_24.jpg,f
+resources/ui/units/aircrafts/icons/KJ-2000_24.jpg,f
+resources/ui/units/aircrafts/icons/Ka-27_24.jpg,f
+resources/ui/units/aircrafts/icons/Ka-50_24.jpg,f
+resources/ui/units/aircrafts/icons/Ka-50_3_24.jpg,f
+resources/ui/units/aircrafts/icons/L-39C_24.jpg,f
+resources/ui/units/aircrafts/icons/L-39ZA_24.jpg,f
+resources/ui/units/aircrafts/icons/M-2000C_24.jpg,f
+resources/ui/units/aircrafts/icons/MB-339A PAN_24.jpg,f
+resources/ui/units/aircrafts/icons/MB-339PAN_24.jpg,f
+resources/ui/units/aircrafts/icons/MQ RQ-1_24.jpg,f
+resources/ui/units/aircrafts/icons/MQ-1A Predator_24.jpg,f
+resources/ui/units/aircrafts/icons/MQ-9 Reaper_24.jpg,f
+resources/ui/units/aircrafts/icons/Mi-24P_24.jpg,f
+resources/ui/units/aircrafts/icons/Mi-24V_24.jpg,f
+resources/ui/units/aircrafts/icons/Mi-26_24.jpg,f
+resources/ui/units/aircrafts/icons/Mi-28N_24.jpg,f
+resources/ui/units/aircrafts/icons/Mi-8MT_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-15bis_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-19P_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-21Bis_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-23MLD_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-25PD_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-25RBT_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-27K_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-29 Fulcrum_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-29A_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-29G_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-29S_24.jpg,f
+resources/ui/units/aircrafts/icons/MiG-31_24.jpg,f
+resources/ui/units/aircrafts/icons/Mirage 2000-5_24.jpg,f
+resources/ui/units/aircrafts/icons/Mirage-F1BE_24.jpg,f
+resources/ui/units/aircrafts/icons/Mirage-F1B_24.jpg,f
+resources/ui/units/aircrafts/icons/Mirage-F1C-200_24.jpg,f
+resources/ui/units/aircrafts/icons/Mirage-F1CE_24.jpg,f
+resources/ui/units/aircrafts/icons/MosquitoFBMkVI_24.jpg,f
+resources/ui/units/aircrafts/icons/OH-58D_24.jpg,f
+resources/ui/units/aircrafts/icons/OH58D_24.jpg,f
+resources/ui/units/aircrafts/icons/P-47D-30_24.jpg,f
+resources/ui/units/aircrafts/icons/P-47D-30bl1_24.jpg,f
+resources/ui/units/aircrafts/icons/P-47D-40_24.jpg,f
+resources/ui/units/aircrafts/icons/P-51D-30-NA_24.jpg,f
+resources/ui/units/aircrafts/icons/P-51D_24.jpg,f
+resources/ui/units/aircrafts/icons/Rafale_A_S_24.jpg,f
+resources/ui/units/aircrafts/icons/Rafale_M_24.jpg,f
+resources/ui/units/aircrafts/icons/S-3B Tanker_24.jpg,f
+resources/ui/units/aircrafts/icons/S-3B_24.jpg,f
+resources/ui/units/aircrafts/icons/SA342L_24.jpg,f
+resources/ui/units/aircrafts/icons/SA342M_24.jpg,f
+resources/ui/units/aircrafts/icons/SA342Minigun_24.jpg,f
+resources/ui/units/aircrafts/icons/SA342Mistral_24.jpg,f
+resources/ui/units/aircrafts/icons/SH-60B_24.jpg,f
+resources/ui/units/aircrafts/icons/SpitfireLFMkIXCW_24.jpg,f
+resources/ui/units/aircrafts/icons/SpitfireLFMkIX_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-17M4_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-24MR_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-24M_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-25TM_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-25T_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-25_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-27_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-30_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-33_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-34_24.jpg,f
+resources/ui/units/aircrafts/icons/Su-57_24.jpg,f
+resources/ui/units/aircrafts/icons/Tornado GR4_24.jpg,f
+resources/ui/units/aircrafts/icons/Tornado IDS_24.jpg,f
+resources/ui/units/aircrafts/icons/Tornado_24.jpg,f
+resources/ui/units/aircrafts/icons/Tu-142_24.jpg,f
+resources/ui/units/aircrafts/icons/Tu-160_24.jpg,f
+resources/ui/units/aircrafts/icons/Tu-22M3_24.jpg,f
+resources/ui/units/aircrafts/icons/Tu-95MS_24.jpg,f
+resources/ui/units/aircrafts/icons/UH-1H_24.jpg,f
+resources/ui/units/aircrafts/icons/UH-60A_24.jpg,f
+resources/ui/units/aircrafts/icons/UH-60L_24.jpg,f
+resources/ui/units/aircrafts/icons/VSN_F104G_24.jpg,f
+resources/ui/units/aircrafts/icons/VSN_F104S_24.jpg,f
+resources/ui/units/aircrafts/icons/VSN_F104S_AG_24.jpg,f
+resources/ui/units/aircrafts/icons/VSN_F4B_24.jpg,f
+resources/ui/units/aircrafts/icons/VSN_F4C_24.jpg,f
+resources/ui/units/aircrafts/icons/WingLoong-I_24.jpg,f
+resources/ui/units/aircrafts/icons/Yak-40_24.jpg,f
+resources/ui/units/buildings,d
+resources/ui/units/buildings/.Ammunition depot.png,f
+resources/ui/units/buildings/.Command Center.png,f
+resources/ui/units/buildings/Barracks 2.png,f
+resources/ui/units/buildings/Chemical Tank A.png,f
+resources/ui/units/buildings/Comms tower M.png,f
+resources/ui/units/buildings/Electric power box.png,f
+resources/ui/units/buildings/FARP Ammo Dump Coating.png,f
+resources/ui/units/buildings/FARP CP Blindage.png,f
+resources/ui/units/buildings/FARP Fuel Depot.png,f
+resources/ui/units/buildings/FARP Tent.png,f
+resources/ui/units/buildings/Farm A.png,f
+resources/ui/units/buildings/Farm B.png,f
+resources/ui/units/buildings/Fire Control Bunker.png,f
+resources/ui/units/buildings/Garage B.png,f
+resources/ui/units/buildings/Garage small B.png,f
+resources/ui/units/buildings/Hangar A.png,f
+resources/ui/units/buildings/Hangar B.png,f
+resources/ui/units/buildings/Oil derrick.png,f
+resources/ui/units/buildings/Oil platform.png,f
+resources/ui/units/buildings/Pump station.png,f
+resources/ui/units/buildings/Repair Workshop.png,f
+resources/ui/units/buildings/SK_C_28_naval_gun.png,f
+resources/ui/units/buildings/Subsidiary structure 2.png,f
+resources/ui/units/buildings/TV tower.png,f
+resources/ui/units/buildings/Tank 2.png,f
+resources/ui/units/buildings/Tank 3.png,f
+resources/ui/units/buildings/Tank.png,f
+resources/ui/units/buildings/Tech combine.png,f
+resources/ui/units/buildings/Tech hangar A.png,f
+resources/ui/units/buildings/Warehouse.png,f
+resources/ui/units/buildings/Watch tower armed.png,f
+resources/ui/units/buildings/Workshop A.png,f
+resources/ui/units/buildings/dead.png,f
+resources/ui/units/buildings/house2arm.png,f
+resources/ui/units/buildings/missing.png,f
+resources/ui/units/readme.md,f
+resources/ui/units/ships,d
+resources/ui/units/ships/CVN_71.png,f
+resources/ui/units/ships/CVN_72.png,f
+resources/ui/units/ships/CVN_73.png,f
+resources/ui/units/ships/CVN_75.png,f
+resources/ui/units/ships/CV_1143_5.png,f
+resources/ui/units/ships/Forrestal.png,f
+resources/ui/units/ships/KUZNECOW.png,f
+resources/ui/units/ships/LHA_Tarawa.png,f
+resources/ui/units/ships/Stennis.png,f
+resources/ui/units/ships/Type_071.png,f
+resources/ui/units/ships/VINSON.png,f
+resources/ui/units/vehicles,d
+resources/ui/units/vehicles/banners,d
+resources/ui/units/vehicles/banners/2S6 Tunguska.jpg,f
+resources/ui/units/vehicles/banners/BMP-1.jpg,f
+resources/ui/units/vehicles/banners/BMP-2.jpg,f
+resources/ui/units/vehicles/banners/BMP-3.jpg,f
+resources/ui/units/vehicles/banners/BTR-80.jpg,f
+resources/ui/units/vehicles/banners/BTR-82A.jpg,f
+resources/ui/units/vehicles/banners/Chieftain_mk3.jpg,f
+resources/ui/units/vehicles/banners/HQ-7_LN_SP.jpg,f
+resources/ui/units/vehicles/banners/LAV-25.jpg,f
+resources/ui/units/vehicles/banners/Leopard-2.jpg,f
+resources/ui/units/vehicles/banners/Leopard1A3.jpg,f
+resources/ui/units/vehicles/banners/M-1 Abrams.jpg,f
+resources/ui/units/vehicles/banners/M-109.jpg,f
+resources/ui/units/vehicles/banners/M-113.jpg,f
+resources/ui/units/vehicles/banners/M-2 Bradley.jpg,f
+resources/ui/units/vehicles/banners/M1043 HMMWV Armament.jpg,f
+resources/ui/units/vehicles/banners/M1045 HMMWV TOW.jpg,f
+resources/ui/units/vehicles/banners/M1097 Avenger.jpg,f
+resources/ui/units/vehicles/banners/M1134 Stryker ATGM.jpg,f
+resources/ui/units/vehicles/banners/M6 Linebacker.jpg,f
+resources/ui/units/vehicles/banners/MLRS.jpg,f
+resources/ui/units/vehicles/banners/Marder.jpg,f
+resources/ui/units/vehicles/banners/Merkava_Mk4.jpg,f
+resources/ui/units/vehicles/banners/SAU 2-C9.jpg,f
+resources/ui/units/vehicles/banners/SAU Msta.jpg,f
+resources/ui/units/vehicles/banners/Smerch_HE.jpg,f
+resources/ui/units/vehicles/banners/T-55.jpg,f
+resources/ui/units/vehicles/banners/T-72B3.jpg,f
+resources/ui/units/vehicles/banners/T-80UD.jpg,f
+resources/ui/units/vehicles/banners/T-90.jpg,f
+resources/ui/units/vehicles/banners/UAZ-469.jpg,f
+resources/ui/units/vehicles/banners/Uragan_BM-27.jpg,f
+resources/ui/units/vehicles/banners/Ural-375 ZU-23 Insurgent.jpg,f
+resources/ui/units/vehicles/banners/Ural-375 ZU-23.jpg,f
+resources/ui/units/vehicles/banners/Ural-375.jpg,f
+resources/ui/units/vehicles/banners/VAB_Mephisto.jpg,f
+resources/ui/units/vehicles/banners/Vulcan.jpg,f
+resources/ui/units/vehicles/banners/ZBD04A.jpg,f
+resources/ui/units/vehicles/banners/ZSU-23-4 Shilka.jpg,f
+resources/ui/units/vehicles/banners/ZSU_57_2.jpg,f
+resources/ui/units/vehicles/banners/ZTZ96B.jpg,f
+resources/ui/units/vehicles/banners/leopard-2A4.jpg,f
+resources/ui/units/vehicles/icons,d
+resources/ui/units/vehicles/icons/2S6 Tunguska_24.jpg,f
+resources/ui/units/vehicles/icons/5p73 s-125 ln_24.jpg,f
+resources/ui/units/vehicles/icons/AAV-7_24.jpg,f
+resources/ui/units/vehicles/icons/BMD-1_24.jpg,f
+resources/ui/units/vehicles/icons/BMP-1_24.jpg,f
+resources/ui/units/vehicles/icons/BMP-2_24.jpg,f
+resources/ui/units/vehicles/icons/BMP-3_24.jpg,f
+resources/ui/units/vehicles/icons/BRDM-2_24.jpg,f
+resources/ui/units/vehicles/icons/BTR-80_24.jpg,f
+resources/ui/units/vehicles/icons/BTR-82A_24.jpg,f
+resources/ui/units/vehicles/icons/BTR-RD_24.jpg,f
+resources/ui/units/vehicles/icons/Bedford_MWD_24.jpg,f
+resources/ui/units/vehicles/icons/Blitz_36-6700A_24.jpg,f
+resources/ui/units/vehicles/icons/CCKW 353_24.jpg,f
+resources/ui/units/vehicles/icons/Centaur_IV_24.jpg,f
+resources/ui/units/vehicles/icons/Challenger 2_24.jpg,f
+resources/ui/units/vehicles/icons/Churchill_VII_24.jpg,f
+resources/ui/units/vehicles/icons/Cobra_24.jpg,f
+resources/ui/units/vehicles/icons/Cromwell_IV_24.jpg,f
+resources/ui/units/vehicles/icons/Daimler_AC_24.jpg,f
+resources/ui/units/vehicles/icons/Elefant_SdKfz_184_24.jpg,f
+resources/ui/units/vehicles/icons/Flakscheinwerfer_37_24.jpg,f
+resources/ui/units/vehicles/icons/FuMG-401_24.jpg,f
+resources/ui/units/vehicles/icons/Gepard_24.jpg,f
+resources/ui/units/vehicles/icons/Grad-Ural.jpg,f
+resources/ui/units/vehicles/icons/HQ-7 Mobile Launcher_24.jpg,f
+resources/ui/units/vehicles/icons/HQ-7 Mobile Radar_24.jpg,f
+resources/ui/units/vehicles/icons/Hawk ln_24.jpg,f
+resources/ui/units/vehicles/icons/Hawk sr_24.jpg,f
+resources/ui/units/vehicles/icons/Hawk tr_24.jpg,f
+resources/ui/units/vehicles/icons/JagdPz_IV_24.jpg,f
+resources/ui/units/vehicles/icons/Jagdpanther_G1_24.jpg,f
+resources/ui/units/vehicles/icons/KAMAZ Truck_24.jpg,f
+resources/ui/units/vehicles/icons/KDO_Mod40_24.jpg,f
+resources/ui/units/vehicles/icons/Kub 1S91 str_24.jpg,f
+resources/ui/units/vehicles/icons/Kub 2P25 ln_24.jpg,f
+resources/ui/units/vehicles/icons/Kubelwagen_82_24.jpg,f
+resources/ui/units/vehicles/icons/LAV-25_24.jpg,f
+resources/ui/units/vehicles/icons/Leclerc_24.jpg,f
+resources/ui/units/vehicles/icons/Leopard 1A3_24.jpg,f
+resources/ui/units/vehicles/icons/Leopard-2_24.jpg,f
+resources/ui/units/vehicles/icons/M 818_24.jpg,f
+resources/ui/units/vehicles/icons/M-1 Abrams_24.jpg,f
+resources/ui/units/vehicles/icons/M-113_24.jpg,f
+resources/ui/units/vehicles/icons/M-163 Vulcan_24.jpg,f
+resources/ui/units/vehicles/icons/M-2 Bradley_24.jpg,f
+resources/ui/units/vehicles/icons/M-60_24.jpg,f
+resources/ui/units/vehicles/icons/M1043 HMMWV Armament_24.jpg,f
+resources/ui/units/vehicles/icons/M1045 HMMWV TOW_24.jpg,f
+resources/ui/units/vehicles/icons/M1097 Avenger_24.jpg,f
+resources/ui/units/vehicles/icons/M109_24.jpg,f
+resources/ui/units/vehicles/icons/M10_GMC_24.jpg,f
+resources/ui/units/vehicles/icons/M1126 Stryker ICV_24.jpg,f
+resources/ui/units/vehicles/icons/M1128 Stryker MGS_24.jpg,f
+resources/ui/units/vehicles/icons/M1134 Stryker ATGM_24.jpg,f
+resources/ui/units/vehicles/icons/M12_GMC_24.jpg,f
+resources/ui/units/vehicles/icons/M1A2_24.jpg,f
+resources/ui/units/vehicles/icons/M1_37mm_24.jpg,f
+resources/ui/units/vehicles/icons/M2A1_halftrack_24.jpg,f
+resources/ui/units/vehicles/icons/M2A2_24.jpg,f
+resources/ui/units/vehicles/icons/M30_CC_24.jpg,f
+resources/ui/units/vehicles/icons/M45_Quadmount_24.jpg,f
+resources/ui/units/vehicles/icons/M48 Chaparral_24.jpg,f
+resources/ui/units/vehicles/icons/M4A4_Sherman_FF_24.jpg,f
+resources/ui/units/vehicles/icons/M4_Sherman_24.jpg,f
+resources/ui/units/vehicles/icons/M4_Tractor_24.jpg,f
+resources/ui/units/vehicles/icons/M6 Linebacker_24.jpg,f
+resources/ui/units/vehicles/icons/M818_24.jpg,f
+resources/ui/units/vehicles/icons/M8_Greyhound_24.jpg,f
+resources/ui/units/vehicles/icons/MCV-80 Warrior_24.jpg,f
+resources/ui/units/vehicles/icons/MTLB_24.jpg,f
+resources/ui/units/vehicles/icons/Marder_24.jpg,f
+resources/ui/units/vehicles/icons/Maschinensatz_33_24.jpg,f
+resources/ui/units/vehicles/icons/Merkava Mk4_24.jpg,f
+resources/ui/units/vehicles/icons/Osa 9A33 ln_24.jpg,f
+resources/ui/units/vehicles/icons/PLZ-05_24.jpg,f
+resources/ui/units/vehicles/icons/Patriot AMG_24.jpg,f
+resources/ui/units/vehicles/icons/Patriot ECS_24.jpg,f
+resources/ui/units/vehicles/icons/Patriot EPP_24.jpg,f
+resources/ui/units/vehicles/icons/Patriot ICC_24.jpg,f
+resources/ui/units/vehicles/icons/Patriot ln_24.jpg,f
+resources/ui/units/vehicles/icons/Patriot str_24.jpg,f
+resources/ui/units/vehicles/icons/Pz_IV_H_24.jpg,f
+resources/ui/units/vehicles/icons/Pz_V_Panther_G_24.jpg,f
+resources/ui/units/vehicles/icons/QF_37_AA_24.jpg,f
+resources/ui/units/vehicles/icons/Roland ADS_24.jpg,f
+resources/ui/units/vehicles/icons/Roland Radar_24.jpg,f
+resources/ui/units/vehicles/icons/S-300PS 40B6M tr_24.jpg,f
+resources/ui/units/vehicles/icons/S-300PS 40B6MD sr_24.jpg,f
+resources/ui/units/vehicles/icons/S-300PS 54K6 cp_24.jpg,f
+resources/ui/units/vehicles/icons/S-300PS 5P85C ln_24.jpg,f
+resources/ui/units/vehicles/icons/S-300PS 5P85D ln_24.jpg,f
+resources/ui/units/vehicles/icons/S-300PS 64H6E sr_24.jpg,f
+resources/ui/units/vehicles/icons/S-60_24.jpg,f
+resources/ui/units/vehicles/icons/SAO 2-C9_24.jpg,f
+resources/ui/units/vehicles/icons/SAU 2S3 Akatsia_24.jpg,f
+resources/ui/units/vehicles/icons/SAU Gvozdika_24.jpg,f
+resources/ui/units/vehicles/icons/SAU Msta_24.jpg,f
+resources/ui/units/vehicles/icons/SNR_75V_24.jpg,f
+resources/ui/units/vehicles/icons/S_75M_Volhov_24.jpg,f
+resources/ui/units/vehicles/icons/Sd_Kfz_234_2_Puma_24.jpg,f
+resources/ui/units/vehicles/icons/Sd_Kfz_251_24.jpg,f
+resources/ui/units/vehicles/icons/Sd_Kfz_2_24.jpg,f
+resources/ui/units/vehicles/icons/Sd_Kfz_7_24.jpg,f
+resources/ui/units/vehicles/icons/ShKH vz. 77 DANA_24.jpg,f
+resources/ui/units/vehicles/icons/Shilka ZSU-23-4_24.jpg,f
+resources/ui/units/vehicles/icons/Strela-10M3_24.jpg,f
+resources/ui/units/vehicles/icons/Stug_III_24.jpg,f
+resources/ui/units/vehicles/icons/Stug_IV_24.jpg,f
+resources/ui/units/vehicles/icons/Sturmpanzer IV_24.jpg,f
+resources/ui/units/vehicles/icons/T-55_24.jpg,f
+resources/ui/units/vehicles/icons/T-72B3_24.jpg,f
+resources/ui/units/vehicles/icons/T-72B_24.jpg,f
+resources/ui/units/vehicles/icons/T-80UD_24.jpg,f
+resources/ui/units/vehicles/icons/T-80U_24.jpg,f
+resources/ui/units/vehicles/icons/T-90_24.jpg,f
+resources/ui/units/vehicles/icons/TPZ_24.jpg,f
+resources/ui/units/vehicles/icons/Tetrarch_24.jpg,f
+resources/ui/units/vehicles/icons/Tiger_II_H_24.jpg,f
+resources/ui/units/vehicles/icons/Tiger_I_24.jpg,f
+resources/ui/units/vehicles/icons/Tor 9A331_24.jpg,f
+resources/ui/units/vehicles/icons/Tunguska 2C6M_24.jpg,f
+resources/ui/units/vehicles/icons/UAZ-469_24.jpg,f
+resources/ui/units/vehicles/icons/Ural-375 ZU-23_24.jpg,f
+resources/ui/units/vehicles/icons/Ural-375_24.jpg,f
+resources/ui/units/vehicles/icons/Vulcan_24.jpg,f
+resources/ui/units/vehicles/icons/Willys_MB_24.jpg,f
+resources/ui/units/vehicles/icons/ZBD-04A_24.jpg,f
+resources/ui/units/vehicles/icons/ZSU-23-4 Shilka_24.jpg,f
+resources/ui/units/vehicles/icons/ZSU-57-2_24.jpg,f
+resources/ui/units/vehicles/icons/ZU-23 Emplacement Closed_24.jpg,f
+resources/ui/units/vehicles/icons/ZU-23_24.jpg,f
+resources/ui/units/vehicles/icons/bofors40_24.jpg,f
+resources/ui/units/vehicles/icons/flak18_24.jpg,f
+resources/ui/units/vehicles/icons/flak30_24.jpg,f
+resources/ui/units/vehicles/icons/flak36_24.jpg,f
+resources/ui/units/vehicles/icons/flak37_24.jpg,f
+resources/ui/units/vehicles/icons/flak38_24.jpg,f
+resources/ui/units/vehicles/icons/flak41_24.jpg,f
+resources/ui/units/vehicles/icons/p-19 s-125 sr_24.jpg,f
+resources/ui/units/vehicles/icons/snr s-125 tr_24.jpg,f
+resources/ui/wizard,d
+resources/ui/wizard/logo1.png,f
+resources/ui/wizard/original,d
+resources/ui/wizard/original/logo1.png,f
+resources/ui/wizard/watermark1.png,f
+resources/ui/wizard/watermark2.png,f
+resources/ui/wizard/watermark3.png,f
+resources/units,d
+resources/units/aircraft,d
+resources/units/aircraft/A-10A.yaml,f
+resources/units/aircraft/A-10C.yaml,f
+resources/units/aircraft/A-10C_2.yaml,f
+resources/units/aircraft/A-20G.yaml,f
+resources/units/aircraft/A-4E-C.yaml,f
+resources/units/aircraft/A-50.yaml,f
+resources/units/aircraft/AH-1W.yaml,f
+resources/units/aircraft/AH-64A.yaml,f
+resources/units/aircraft/AH-64D.yaml,f
+resources/units/aircraft/AH-64D_BLK_II.yaml,f
+resources/units/aircraft/AJS37.yaml,f
+resources/units/aircraft/AV8BNA.yaml,f
+resources/units/aircraft/An-26B.yaml,f
+resources/units/aircraft/An-30M.yaml,f
+resources/units/aircraft/B-17G.yaml,f
+resources/units/aircraft/B-1B.yaml,f
+resources/units/aircraft/B-52H.yaml,f
+resources/units/aircraft/Bf-109K-4.yaml,f
+resources/units/aircraft/Bronco-OV-10A.yaml,f
+resources/units/aircraft/C-101CC.yaml,f
+resources/units/aircraft/C-130.yaml,f
+resources/units/aircraft/C-17A.yaml,f
+resources/units/aircraft/C-47.yaml,f
+resources/units/aircraft/CH-47D.yaml,f
+resources/units/aircraft/CH-47Fbl1.yaml,f
+resources/units/aircraft/CH-53E.yaml,f
+resources/units/aircraft/E-2C.yaml,f
+resources/units/aircraft/E-3A.yaml,f
+resources/units/aircraft/EA-18G.yaml,f
+resources/units/aircraft/F-117A.yaml,f
+resources/units/aircraft/F-14A-135-GR-Early.yaml,f
+resources/units/aircraft/F-14A-135-GR.yaml,f
+resources/units/aircraft/F-14B.yaml,f
+resources/units/aircraft/F-15C.yaml,f
+resources/units/aircraft/F-15E.yaml,f
+resources/units/aircraft/F-15ESE.yaml,f
+resources/units/aircraft/F-16A.yaml,f
+resources/units/aircraft/F-16C_50.yaml,f
+resources/units/aircraft/F-22A.yaml,f
+resources/units/aircraft/F-4E-45MC.yaml,f
+resources/units/aircraft/F-5E-3.yaml,f
+resources/units/aircraft/F-86F Sabre.yaml,f
+resources/units/aircraft/FA-18C_hornet.yaml,f
+resources/units/aircraft/FA-18E.yaml,f
+resources/units/aircraft/FA-18F.yaml,f
+resources/units/aircraft/FW-190A8.yaml,f
+resources/units/aircraft/FW-190D9.yaml,f
+resources/units/aircraft/H-6J.yaml,f
+resources/units/aircraft/Hercules.yaml,f
+resources/units/aircraft/I-16.yaml,f
+resources/units/aircraft/IL-76MD.yaml,f
+resources/units/aircraft/IL-78M.yaml,f
+resources/units/aircraft/J-11A.yaml,f
+resources/units/aircraft/JAS39Gripen.yaml,f
+resources/units/aircraft/JAS39Gripen_AG.yaml,f
+resources/units/aircraft/JF-17.yaml,f
+resources/units/aircraft/Ju-88A4.yaml,f
+resources/units/aircraft/KC-135.yaml,f
+resources/units/aircraft/KC130.yaml,f
+resources/units/aircraft/KC130J.yaml,f
+resources/units/aircraft/KC135MPRS.yaml,f
+resources/units/aircraft/KJ-2000.yaml,f
+resources/units/aircraft/Ka-50.yaml,f
+resources/units/aircraft/Ka-50_3.yaml,f
+resources/units/aircraft/L-39C.yaml,f
+resources/units/aircraft/L-39ZA.yaml,f
+resources/units/aircraft/M-2000C.yaml,f
+resources/units/aircraft/MB-339A.yaml,f
+resources/units/aircraft/MQ-9 Reaper.yaml,f
+resources/units/aircraft/Mi-24P.yaml,f
+resources/units/aircraft/Mi-24V.yaml,f
+resources/units/aircraft/Mi-26.yaml,f
+resources/units/aircraft/Mi-28N.yaml,f
+resources/units/aircraft/Mi-8MT.yaml,f
+resources/units/aircraft/MiG-15bis.yaml,f
+resources/units/aircraft/MiG-19P.yaml,f
+resources/units/aircraft/MiG-21Bis.yaml,f
+resources/units/aircraft/MiG-23MLD.yaml,f
+resources/units/aircraft/MiG-25PD.yaml,f
+resources/units/aircraft/MiG-25RBT.yaml,f
+resources/units/aircraft/MiG-27K.yaml,f
+resources/units/aircraft/MiG-29 Fulcrum.yaml,f
+resources/units/aircraft/MiG-29A.yaml,f
+resources/units/aircraft/MiG-29G.yaml,f
+resources/units/aircraft/MiG-29S.yaml,f
+resources/units/aircraft/MiG-31.yaml,f
+resources/units/aircraft/Mirage 2000-5.yaml,f
+resources/units/aircraft/Mirage-F1B.yaml,f
+resources/units/aircraft/Mirage-F1BE.yaml,f
+resources/units/aircraft/Mirage-F1C-200.yaml,f
+resources/units/aircraft/Mirage-F1CE.yaml,f
+resources/units/aircraft/Mirage-F1CT.yaml,f
+resources/units/aircraft/Mirage-F1EE.yaml,f
+resources/units/aircraft/Mirage-F1EQ.yaml,f
+resources/units/aircraft/Mirage-F1M-CE.yaml,f
+resources/units/aircraft/Mirage-F1M-EE.yaml,f
+resources/units/aircraft/MosquitoFBMkVI.yaml,f
+resources/units/aircraft/OH-58D.yaml,f
+resources/units/aircraft/OH58D.yaml,f
+resources/units/aircraft/P-47D-30.yaml,f
+resources/units/aircraft/P-47D-30bl1.yaml,f
+resources/units/aircraft/P-47D-40.yaml,f
+resources/units/aircraft/P-51D-30-NA.yaml,f
+resources/units/aircraft/P-51D.yaml,f
+resources/units/aircraft/RQ-1A Predator.yaml,f
+resources/units/aircraft/S-3B Tanker.yaml,f
+resources/units/aircraft/S-3B.yaml,f
+resources/units/aircraft/SA342L.yaml,f
+resources/units/aircraft/SA342M.yaml,f
+resources/units/aircraft/SA342Minigun.yaml,f
+resources/units/aircraft/SA342Mistral.yaml,f
+resources/units/aircraft/SH-60B.yaml,f
+resources/units/aircraft/SpitfireLFMkIX.yaml,f
+resources/units/aircraft/SpitfireLFMkIXCW.yaml,f
+resources/units/aircraft/Su-17M4.yaml,f
+resources/units/aircraft/Su-24M.yaml,f
+resources/units/aircraft/Su-24MR.yaml,f
+resources/units/aircraft/Su-25.yaml,f
+resources/units/aircraft/Su-25T.yaml,f
+resources/units/aircraft/Su-27.yaml,f
+resources/units/aircraft/Su-30.yaml,f
+resources/units/aircraft/Su-33.yaml,f
+resources/units/aircraft/Su-34.yaml,f
+resources/units/aircraft/Su-57.yaml,f
+resources/units/aircraft/Tornado GR4.yaml,f
+resources/units/aircraft/Tornado IDS.yaml,f
+resources/units/aircraft/Tu-142.yaml,f
+resources/units/aircraft/Tu-160.yaml,f
+resources/units/aircraft/Tu-22M3.yaml,f
+resources/units/aircraft/Tu-95MS.yaml,f
+resources/units/aircraft/UH-1H.yaml,f
+resources/units/aircraft/UH-60A.yaml,f
+resources/units/aircraft/UH-60L.yaml,f
+resources/units/aircraft/VSN_F104G.yaml,f
+resources/units/aircraft/VSN_F104S.yaml,f
+resources/units/aircraft/VSN_F104S_AG.yaml,f
+resources/units/aircraft/VSN_F4B.yaml,f
+resources/units/aircraft/VSN_F4C.yaml,f
+resources/units/aircraft/WingLoong-I.yaml,f
+resources/units/aircraft/Yak-40.yaml,f
+resources/units/ground_units,d
+resources/units/ground_units/1L13 EWR.yaml,f
+resources/units/ground_units/2B11 mortar.yaml,f
+resources/units/ground_units/2S6 Tunguska.yaml,f
+resources/units/ground_units/55G6 EWR.yaml,f
+resources/units/ground_units/5p73 V-601P ln.yaml,f
+resources/units/ground_units/5p73 s-125 ln.yaml,f
+resources/units/ground_units/AA20.yaml,f
+resources/units/ground_units/AAV7.yaml,f
+resources/units/ground_units/AMX-30B2.yaml,f
+resources/units/ground_units/AMX10RCR.yaml,f
+resources/units/ground_units/AMX1375.yaml,f
+resources/units/ground_units/AMX1390.yaml,f
+resources/units/ground_units/BMD-1.yaml,f
+resources/units/ground_units/BMP-1.yaml,f
+resources/units/ground_units/BMP-2.yaml,f
+resources/units/ground_units/BMP-3.yaml,f
+resources/units/ground_units/BRDM-2.yaml,f
+resources/units/ground_units/BRDM-2_malyutka.yaml,f
+resources/units/ground_units/BTR-60.yaml,f
+resources/units/ground_units/BTR-70.yaml,f
+resources/units/ground_units/BTR-80.yaml,f
+resources/units/ground_units/BTR-82A.yaml,f
+resources/units/ground_units/BTR_D.yaml,f
+resources/units/ground_units/Bedford_MWD.yaml,f
+resources/units/ground_units/Blitz_36-6700A.yaml,f
+resources/units/ground_units/CCKW_353.yaml,f
+resources/units/ground_units/CHAP_9K720_Cluster.yaml,f
+resources/units/ground_units/CHAP_9K720_HE.yaml,f
+resources/units/ground_units/CHAP_BMPT.yaml,f
+resources/units/ground_units/CHAP_FV101.yaml,f
+resources/units/ground_units/CHAP_FV107.yaml,f
+resources/units/ground_units/CHAP_IRISTSLM_CP.yaml,f
+resources/units/ground_units/CHAP_IRISTSLM_LN.yaml,f
+resources/units/ground_units/CHAP_IRISTSLM_STR.yaml,f
+resources/units/ground_units/CHAP_M1130.yaml,f
+resources/units/ground_units/CHAP_M142_ATACMS_M39A1.yaml,f
+resources/units/ground_units/CHAP_M142_ATACMS_M48.yaml,f
+resources/units/ground_units/CHAP_M142_GMLRS_M30.yaml,f
+resources/units/ground_units/CHAP_M142_GMLRS_M31.yaml,f
+resources/units/ground_units/CHAP_MATV.yaml,f
+resources/units/ground_units/CHAP_PantsirS1.yaml,f
+resources/units/ground_units/CHAP_T64BV.yaml,f
+resources/units/ground_units/CHAP_T84OplotM.yaml,f
+resources/units/ground_units/CHAP_T90M.yaml,f
+resources/units/ground_units/CHAP_TOS1A.yaml,f
+resources/units/ground_units/CHAP_TorM2.yaml,f
+resources/units/ground_units/Centaur_IV.yaml,f
+resources/units/ground_units/Challenger2.yaml,f
+resources/units/ground_units/Chieftain_mk3.yaml,f
+resources/units/ground_units/Churchill_VII.yaml,f
+resources/units/ground_units/Cobra.yaml,f
+resources/units/ground_units/Cromwell_IV.yaml,f
+resources/units/ground_units/Daimler_AC.yaml,f
+resources/units/ground_units/Dog Ear radar.yaml,f
+resources/units/ground_units/ERC.yaml,f
+resources/units/ground_units/Elefant_SdKfz_184.yaml,f
+resources/units/ground_units/FPS-117 Dome.yaml,f
+resources/units/ground_units/FPS-117.yaml,f
+resources/units/ground_units/Fire Can radar.yaml,f
+resources/units/ground_units/Flakscheinwerfer_37.yaml,f
+resources/units/ground_units/FuMG-401.yaml,f
+resources/units/ground_units/FuSe-65.yaml,f
+resources/units/ground_units/GAZ-3307.yaml,f
+resources/units/ground_units/GAZ-3308.yaml,f
+resources/units/ground_units/GAZ-66.yaml,f
+resources/units/ground_units/Gepard.yaml,f
+resources/units/ground_units/Grad-URAL.yaml,f
+resources/units/ground_units/Grad_FDDM.yaml,f
+resources/units/ground_units/HEMTT_C-RAM_Phalanx.yaml,f
+resources/units/ground_units/HL_B8M1.yaml,f
+resources/units/ground_units/HL_DSHK.yaml,f
+resources/units/ground_units/HL_KORD.yaml,f
+resources/units/ground_units/HL_ZU-23.yaml,f
+resources/units/ground_units/HQ-7_LN_SP.yaml,f
+resources/units/ground_units/HQ-7_STR_SP.yaml,f
+resources/units/ground_units/HQ_2_Guideline_LN.yaml,f
+resources/units/ground_units/Hawk cwar.yaml,f
+resources/units/ground_units/Hawk ln.yaml,f
+resources/units/ground_units/Hawk pcp.yaml,f
+resources/units/ground_units/Hawk sr.yaml,f
+resources/units/ground_units/Hawk tr.yaml,f
+resources/units/ground_units/Horch_901_typ_40_kfz_21.yaml,f
+resources/units/ground_units/Igla manpad INS.yaml,f
+resources/units/ground_units/Infantry AK Ins.yaml,f
+resources/units/ground_units/Infantry AK.yaml,f
+resources/units/ground_units/JTACFP.yaml,f
+resources/units/ground_units/JagdPz_IV.yaml,f
+resources/units/ground_units/Jagdpanther_G1.yaml,f
+resources/units/ground_units/KAMAZ Truck.yaml,f
+resources/units/ground_units/KDO_Mod40.yaml,f
+resources/units/ground_units/KS-19.yaml,f
+resources/units/ground_units/Kamikaze.yaml,f
+resources/units/ground_units/Kub 1S91 str.yaml,f
+resources/units/ground_units/Kub 2P25 ln.yaml,f
+resources/units/ground_units/Kubelwagen_82.yaml,f
+resources/units/ground_units/LARC-V.yaml,f
+resources/units/ground_units/LAV-25.yaml,f
+resources/units/ground_units/Land_Rover_101_FC.yaml,f
+resources/units/ground_units/Land_Rover_109_S3.yaml,f
+resources/units/ground_units/LeFH_18-40-105.yaml,f
+resources/units/ground_units/Leclerc.yaml,f
+resources/units/ground_units/Leclerc_XXI.yaml,f
+resources/units/ground_units/Leopard-2.yaml,f
+resources/units/ground_units/Leopard-2A5.yaml,f
+resources/units/ground_units/Leopard1A3.yaml,f
+resources/units/ground_units/M 818.yaml,f
+resources/units/ground_units/M-1 Abrams.yaml,f
+resources/units/ground_units/M-109.yaml,f
+resources/units/ground_units/M-113.yaml,f
+resources/units/ground_units/M-2 Bradley.yaml,f
+resources/units/ground_units/M-60.yaml,f
+resources/units/ground_units/M1043 HMMWV Armament.yaml,f
+resources/units/ground_units/M1045 HMMWV TOW.yaml,f
+resources/units/ground_units/M1097 Avenger.yaml,f
+resources/units/ground_units/M10_GMC.yaml,f
+resources/units/ground_units/M1126 Stryker ICV.yaml,f
+resources/units/ground_units/M1128 Stryker MGS.yaml,f
+resources/units/ground_units/M1134 Stryker ATGM.yaml,f
+resources/units/ground_units/M120.yaml,f
+resources/units/ground_units/M12_GMC.yaml,f
+resources/units/ground_units/M1A2C_SEP_V3.yaml,f
+resources/units/ground_units/M1_37mm.yaml,f
+resources/units/ground_units/M2A1-105.yaml,f
+resources/units/ground_units/M2A1_halftrack.yaml,f
+resources/units/ground_units/M30_CC.yaml,f
+resources/units/ground_units/M45_Quadmount.yaml,f
+resources/units/ground_units/M48 Chaparral.yaml,f
+resources/units/ground_units/M4A4_Sherman_FF.yaml,f
+resources/units/ground_units/M4_Sherman.yaml,f
+resources/units/ground_units/M4_Tractor.yaml,f
+resources/units/ground_units/M6 Linebacker.yaml,f
+resources/units/ground_units/M8_Greyhound.yaml,f
+resources/units/ground_units/MCV-80.yaml,f
+resources/units/ground_units/MLRS.yaml,f
+resources/units/ground_units/MTLB.yaml,f
+resources/units/ground_units/Marder.yaml,f
+resources/units/ground_units/Maschinensatz_33.yaml,f
+resources/units/ground_units/MaxxPro_MRAP.yaml,f
+resources/units/ground_units/Merkava_Mk4.yaml,f
+resources/units/ground_units/NASAMS_Command_Post.yaml,f
+resources/units/ground_units/NASAMS_LN_B.yaml,f
+resources/units/ground_units/NASAMS_LN_C.yaml,f
+resources/units/ground_units/NASAMS_Radar_MPQ64F1.yaml,f
+resources/units/ground_units/Osa 9A33 ln.yaml,f
+resources/units/ground_units/PLZ05.yaml,f
+resources/units/ground_units/PT_76.yaml,f
+resources/units/ground_units/Pak40.yaml,f
+resources/units/ground_units/Paratrooper AKS-74.yaml,f
+resources/units/ground_units/Paratrooper RPG-16.yaml,f
+resources/units/ground_units/Patriot AMG.yaml,f
+resources/units/ground_units/Patriot ECS.yaml,f
+resources/units/ground_units/Patriot EPP.yaml,f
+resources/units/ground_units/Patriot cp.yaml,f
+resources/units/ground_units/Patriot ln.yaml,f
+resources/units/ground_units/Patriot str.yaml,f
+resources/units/ground_units/Pz_IV_H.yaml,f
+resources/units/ground_units/Pz_V_Panther_G.yaml,f
+resources/units/ground_units/QF_37_AA.yaml,f
+resources/units/ground_units/RLS_19J6.yaml,f
+resources/units/ground_units/RPC_5N62V.yaml,f
+resources/units/ground_units/Roland ADS.yaml,f
+resources/units/ground_units/Roland Radar.yaml,f
+resources/units/ground_units/S-200_Launcher.yaml,f
+resources/units/ground_units/S-300PMU1 30N6E tr.yaml,f
+resources/units/ground_units/S-300PMU1 40B6M tr.yaml,f
+resources/units/ground_units/S-300PMU1 40B6MD sr.yaml,f
+resources/units/ground_units/S-300PMU1 54K6 cp.yaml,f
+resources/units/ground_units/S-300PMU1 5P85CE ln.yaml,f
+resources/units/ground_units/S-300PMU1 5P85DE ln.yaml,f
+resources/units/ground_units/S-300PMU1 64N6E sr.yaml,f
+resources/units/ground_units/S-300PMU2 54K6E2 cp.yaml,f
+resources/units/ground_units/S-300PMU2 5P85SE2 ln.yaml,f
+resources/units/ground_units/S-300PMU2 64H6E2 sr.yaml,f
+resources/units/ground_units/S-300PMU2 92H6E tr.yaml,f
+resources/units/ground_units/S-300PS 30N6 TRAILER tr.yaml,f
+resources/units/ground_units/S-300PS 40B6M tr.yaml,f
+resources/units/ground_units/S-300PS 40B6MD sr.yaml,f
+resources/units/ground_units/S-300PS 54K6 cp.yaml,f
+resources/units/ground_units/S-300PS 5P85C ln.yaml,f
+resources/units/ground_units/S-300PS 5P85CE ln.yaml,f
+resources/units/ground_units/S-300PS 5P85D ln.yaml,f
+resources/units/ground_units/S-300PS 5P85DE ln.yaml,f
+resources/units/ground_units/S-300PS 5P85SE_mod ln.yaml,f
+resources/units/ground_units/S-300PS 5P85SU_mod ln.yaml,f
+resources/units/ground_units/S-300PS 64H6E TRAILER sr.yaml,f
+resources/units/ground_units/S-300PS 64H6E sr.yaml,f
+resources/units/ground_units/S-300PS SA-10B 40B6M MAST tr.yaml,f
+resources/units/ground_units/S-300PS SA-10B 40B6MD MAST sr.yaml,f
+resources/units/ground_units/S-300PS SA-10B 54K6 cp.yaml,f
+resources/units/ground_units/S-300V 9A82 ln.yaml,f
+resources/units/ground_units/S-300V 9A83 ln.yaml,f
+resources/units/ground_units/S-300V 9S15 sr.yaml,f
+resources/units/ground_units/S-300V 9S19 sr.yaml,f
+resources/units/ground_units/S-300V 9S32 tr.yaml,f
+resources/units/ground_units/S-300V 9S457 cp.yaml,f
+resources/units/ground_units/S-300VM 9A82ME ln.yaml,f
+resources/units/ground_units/S-300VM 9A83ME ln.yaml,f
+resources/units/ground_units/S-300VM 9S15M2 sr.yaml,f
+resources/units/ground_units/S-300VM 9S19M2 sr.yaml,f
+resources/units/ground_units/S-300VM 9S32ME tr.yaml,f
+resources/units/ground_units/S-300VM 9S457ME cp.yaml,f
+resources/units/ground_units/S-60_Type59_Artillery.yaml,f
+resources/units/ground_units/SA-11 Buk CC 9S470M1.yaml,f
+resources/units/ground_units/SA-11 Buk LN 9A310M1.yaml,f
+resources/units/ground_units/SA-11 Buk SR 9S18M1.yaml,f
+resources/units/ground_units/SA-14 Strela-3 manpad.yaml,f
+resources/units/ground_units/SA-17 Buk M1-2 LN 9A310M1-2.yaml,f
+resources/units/ground_units/SA-18 Igla comm.yaml,f
+resources/units/ground_units/SA-18 Igla manpad.yaml,f
+resources/units/ground_units/SA-18 Igla-S comm.yaml,f
+resources/units/ground_units/SA-18 Igla-S manpad.yaml,f
+resources/units/ground_units/SA-24 Igla-S manpad.yaml,f
+resources/units/ground_units/SA-8 Osa LD 9T217.yaml,f
+resources/units/ground_units/SAU 2-C9.yaml,f
+resources/units/ground_units/SAU Akatsia.yaml,f
+resources/units/ground_units/SAU Gvozdika.yaml,f
+resources/units/ground_units/SAU Msta.yaml,f
+resources/units/ground_units/SEPAR.yaml,f
+resources/units/ground_units/SK_C_28_naval_gun.yaml,f
+resources/units/ground_units/SNR_75V.yaml,f
+resources/units/ground_units/S_75M_Volhov.yaml,f
+resources/units/ground_units/S_75M_Volhov_V759.yaml,f
+resources/units/ground_units/Scud_B.yaml,f
+resources/units/ground_units/Sd_Kfz_2.yaml,f
+resources/units/ground_units/Sd_Kfz_234_2_Puma.yaml,f
+resources/units/ground_units/Sd_Kfz_251.yaml,f
+resources/units/ground_units/Sd_Kfz_7.yaml,f
+resources/units/ground_units/Silkworm_SR.yaml,f
+resources/units/ground_units/Smerch.yaml,f
+resources/units/ground_units/Smerch_HE.yaml,f
+resources/units/ground_units/Soldier AK.yaml,f
+resources/units/ground_units/Soldier M249.yaml,f
+resources/units/ground_units/Soldier M4 GRG.yaml,f
+resources/units/ground_units/Soldier M4.yaml,f
+resources/units/ground_units/Soldier RPG.yaml,f
+resources/units/ground_units/Soldier stinger.yaml,f
+resources/units/ground_units/SpGH_Dana.yaml,f
+resources/units/ground_units/Stinger comm dsr.yaml,f
+resources/units/ground_units/Stinger comm.yaml,f
+resources/units/ground_units/Strela-1 9P31.yaml,f
+resources/units/ground_units/Strela-10M3.yaml,f
+resources/units/ground_units/Stug_III.yaml,f
+resources/units/ground_units/Stug_IV.yaml,f
+resources/units/ground_units/SturmPzIV.yaml,f
+resources/units/ground_units/T-34-85.yaml,f
+resources/units/ground_units/T-55.yaml,f
+resources/units/ground_units/T-72B.yaml,f
+resources/units/ground_units/T-72B3.yaml,f
+resources/units/ground_units/T-80B.yaml,f
+resources/units/ground_units/T-80UD.yaml,f
+resources/units/ground_units/T-90.yaml,f
+resources/units/ground_units/T155_Firtina.yaml,f
+resources/units/ground_units/T62M.yaml,f
+resources/units/ground_units/TPZ.yaml,f
+resources/units/ground_units/TRM2000.yaml,f
+resources/units/ground_units/TRM2000_AA20.yaml,f
+resources/units/ground_units/TRM2000_Citerne.yaml,f
+resources/units/ground_units/TRMMISTRAL.yaml,f
+resources/units/ground_units/TYPE-59.yaml,f
+resources/units/ground_units/Tetrarch.yaml,f
+resources/units/ground_units/Tiger_I.yaml,f
+resources/units/ground_units/Tiger_II_H.yaml,f
+resources/units/ground_units/Tor 9A331.yaml,f
+resources/units/ground_units/Toyota_bleu.yaml,f
+resources/units/ground_units/Toyota_desert.yaml,f
+resources/units/ground_units/Toyota_vert.yaml,f
+resources/units/ground_units/Tracma.yaml,f
+resources/units/ground_units/UAZ-469.yaml,f
+resources/units/ground_units/Uragan_BM-27.yaml,f
+resources/units/ground_units/Ural-375 ZU-23 Insurgent.yaml,f
+resources/units/ground_units/Ural-375 ZU-23.yaml,f
+resources/units/ground_units/Ural-375.yaml,f
+resources/units/ground_units/Ural-4320-31.yaml,f
+resources/units/ground_units/Ural-4320T.yaml,f
+resources/units/ground_units/VABH.yaml,f
+resources/units/ground_units/VAB_50.yaml,f
+resources/units/ground_units/VAB_HOT.yaml,f
+resources/units/ground_units/VAB_MORTIER.yaml,f
+resources/units/ground_units/VAB_Mephisto.yaml,f
+resources/units/ground_units/VAB_RADIO.yaml,f
+resources/units/ground_units/VBAE.yaml,f
+resources/units/ground_units/VBAE_MMP.yaml,f
+resources/units/ground_units/VBCI.yaml,f
+resources/units/ground_units/VBL-Radio.yaml,f
+resources/units/ground_units/VBL50.yaml,f
+resources/units/ground_units/VBLANF1.yaml,f
+resources/units/ground_units/VIB_VBR.yaml,f
+resources/units/ground_units/Vulcan.yaml,f
+resources/units/ground_units/Wespe124.yaml,f
+resources/units/ground_units/Willys_MB.yaml,f
+resources/units/ground_units/ZBD04A.yaml,f
+resources/units/ground_units/ZSU-23-4 Shilka.yaml,f
+resources/units/ground_units/ZSU_57_2.yaml,f
+resources/units/ground_units/ZTZ96B.yaml,f
+resources/units/ground_units/ZU-23 Closed Insurgent.yaml,f
+resources/units/ground_units/ZU-23 Emplacement Closed.yaml,f
+resources/units/ground_units/ZU-23 Emplacement.yaml,f
+resources/units/ground_units/ZU-23 Insurgent.yaml,f
+resources/units/ground_units/bofors40.yaml,f
+resources/units/ground_units/flak18.yaml,f
+resources/units/ground_units/flak30.yaml,f
+resources/units/ground_units/flak36.yaml,f
+resources/units/ground_units/flak37.yaml,f
+resources/units/ground_units/flak38.yaml,f
+resources/units/ground_units/flak41.yaml,f
+resources/units/ground_units/house2arm.yaml,f
+resources/units/ground_units/hy_launcher.yaml,f
+resources/units/ground_units/leopard-2A4.yaml,f
+resources/units/ground_units/leopard-2A4_trs.yaml,f
+resources/units/ground_units/p-19 s-125 sr.yaml,f
+resources/units/ground_units/polyana-d4m1 cp.yaml,f
+resources/units/ground_units/rapier_fsa_blindfire_radar.yaml,f
+resources/units/ground_units/rapier_fsa_launcher.yaml,f
+resources/units/ground_units/rapier_fsa_optical_tracker_unit.yaml,f
+resources/units/ground_units/snr s-125 tr.yaml,f
+resources/units/ground_units/soldier_mauser98.yaml,f
+resources/units/ground_units/soldier_wwii_br_01.yaml,f
+resources/units/ground_units/soldier_wwii_us.yaml,f
+resources/units/ground_units/tt_B8M1.yaml,f
+resources/units/ground_units/tt_DSHK.yaml,f
+resources/units/ground_units/tt_KORD.yaml,f
+resources/units/ground_units/tt_ZU-23.yaml,f
+resources/units/ground_units/v1_launcher.yaml,f
+resources/units/ships,d
+resources/units/ships/ALBATROS.yaml,f
+resources/units/ships/BDK-775.yaml,f
+resources/units/ships/CastleClass_01.yaml,f
+resources/units/ships/Forrestal.yaml,f
+resources/units/ships/HandyWind.yaml,f
+resources/units/ships/Higgins_boat.yaml,f
+resources/units/ships/IMPROVED_KILO.yaml,f
+resources/units/ships/KILO.yaml,f
+resources/units/ships/KUZNECOW.yaml,f
+resources/units/ships/LHA_Tarawa.yaml,f
+resources/units/ships/LST_Mk2.yaml,f
+resources/units/ships/La_Combattante_II.yaml,f
+resources/units/ships/MOLNIYA.yaml,f
+resources/units/ships/MOSCOW.yaml,f
+resources/units/ships/NEUSTRASH.yaml,f
+resources/units/ships/PERRY.yaml,f
+resources/units/ships/REZKY.yaml,f
+resources/units/ships/Schnellboot_type_S130.yaml,f
+resources/units/ships/Stennis.yaml,f
+resources/units/ships/TICONDEROG.yaml,f
+resources/units/ships/Type_052B.yaml,f
+resources/units/ships/Type_052C.yaml,f
+resources/units/ships/Type_054A.yaml,f
+resources/units/ships/Type_071.yaml,f
+resources/units/ships/Type_093.yaml,f
+resources/units/ships/USS_Arleigh_Burke_IIa.yaml,f
+resources/units/ships/USS_Samuel_Chase.yaml,f
+resources/units/ships/Uboat_VIIC.yaml,f
+resources/units/ships/ara_vdm.yaml,f
+resources/units/ships/hms_invincible.yaml,f
+resources/units/ships/leander-gun-achilles.yaml,f
+resources/units/ships/leander-gun-andromeda.yaml,f
+resources/units/ships/leander-gun-ariadne.yaml,f
+resources/units/ships/leander-gun-condell.yaml,f
+resources/units/ships/leander-gun-lynch.yaml,f
+resources/units/ships/santafe.yaml,f
+resources/units/ships/speedboat.yaml,f
+resources/weapons,d
+resources/weapons/a2a-missiles,d
+resources/weapons/a2a-missiles/9M39 Igla-2X.yaml,f
+resources/weapons/a2a-missiles/9M39 Igla-4X.yaml,f
+resources/weapons/a2a-missiles/AIM-120B-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-120B.yaml,f
+resources/weapons/a2a-missiles/AIM-120C-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-120C.yaml,f
+resources/weapons/a2a-missiles/AIM-54A-MK47.yaml,f
+resources/weapons/a2a-missiles/AIM-54A-MK60.yaml,f
+resources/weapons/a2a-missiles/AIM-54C-MK47.yaml,f
+resources/weapons/a2a-missiles/AIM-54C-MK60.yaml,f
+resources/weapons/a2a-missiles/AIM-7E-2.yaml,f
+resources/weapons/a2a-missiles/AIM-7E.yaml,f
+resources/weapons/a2a-missiles/AIM-7F.yaml,f
+resources/weapons/a2a-missiles/AIM-7M.yaml,f
+resources/weapons/a2a-missiles/AIM-7MH.yaml,f
+resources/weapons/a2a-missiles/AIM-7P.yaml,f
+resources/weapons/a2a-missiles/AIM-9B-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9B.yaml,f
+resources/weapons/a2a-missiles/AIM-9J-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9J.yaml,f
+resources/weapons/a2a-missiles/AIM-9Juli-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9Juli.yaml,f
+resources/weapons/a2a-missiles/AIM-9L-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9L.yaml,f
+resources/weapons/a2a-missiles/AIM-9M-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9M.yaml,f
+resources/weapons/a2a-missiles/AIM-9P-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9P.yaml,f
+resources/weapons/a2a-missiles/AIM-9P3-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9P3.yaml,f
+resources/weapons/a2a-missiles/AIM-9P5-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9P5.yaml,f
+resources/weapons/a2a-missiles/AIM-9X-2X.yaml,f
+resources/weapons/a2a-missiles/AIM-9X.yaml,f
+resources/weapons/a2a-missiles/FIM-92.yaml,f
+resources/weapons/a2a-missiles/K-13A.yaml,f
+resources/weapons/a2a-missiles/MICA-IR.yaml,f
+resources/weapons/a2a-missiles/MICA-RF.yaml,f
+resources/weapons/a2a-missiles/PL-5EII.yaml,f
+resources/weapons/a2a-missiles/R-13M.yaml,f
+resources/weapons/a2a-missiles/R-13M1.yaml,f
+resources/weapons/a2a-missiles/R-24R.yaml,f
+resources/weapons/a2a-missiles/R-24T.yaml,f
+resources/weapons/a2a-missiles/R-27ER.yaml,f
+resources/weapons/a2a-missiles/R-27ET.yaml,f
+resources/weapons/a2a-missiles/R-27R.yaml,f
+resources/weapons/a2a-missiles/R-27T.yaml,f
+resources/weapons/a2a-missiles/R-33.yaml,f
+resources/weapons/a2a-missiles/R-3R.yaml,f
+resources/weapons/a2a-missiles/R-3S.yaml,f
+resources/weapons/a2a-missiles/R-40R.yaml,f
+resources/weapons/a2a-missiles/R-40T.yaml,f
+resources/weapons/a2a-missiles/R-55.yaml,f
+resources/weapons/a2a-missiles/R-60-2X.yaml,f
+resources/weapons/a2a-missiles/R-60.yaml,f
+resources/weapons/a2a-missiles/R-60M-2X.yaml,f
+resources/weapons/a2a-missiles/R-60M.yaml,f
+resources/weapons/a2a-missiles/R-73.yaml,f
+resources/weapons/a2a-missiles/R-77.yaml,f
+resources/weapons/a2a-missiles/R530 EM.yaml,f
+resources/weapons/a2a-missiles/R530 IR.yaml,f
+resources/weapons/a2a-missiles/R550 Magic 1.yaml,f
+resources/weapons/a2a-missiles/R550 Magic 2.yaml,f
+resources/weapons/a2a-missiles/RS2US.yaml,f
+resources/weapons/a2a-missiles/S530D.yaml,f
+resources/weapons/a2a-missiles/S530F.yaml,f
+resources/weapons/a2a-missiles/SD-10-2X.yaml,f
+resources/weapons/bombs,d
+resources/weapons/bombs/250kg-24X.yaml,f
+resources/weapons/bombs/250kg-6X.yaml,f
+resources/weapons/bombs/AB-500.yaml,f
+resources/weapons/bombs/AN-M64-12X.yaml,f
+resources/weapons/bombs/AN-M64-4X.yaml,f
+resources/weapons/bombs/AN-M64.yaml,f
+resources/weapons/bombs/AN-M65.yaml,f
+resources/weapons/bombs/BL-755.yaml,f
+resources/weapons/bombs/BLG-66.yaml,f
+resources/weapons/bombs/BLU-107-3X.yaml,f
+resources/weapons/bombs/BLU-107-4X.yaml,f
+resources/weapons/bombs/BLU-107-6X.yaml,f
+resources/weapons/bombs/BLU-107.yaml,f
+resources/weapons/bombs/BR-500.yaml,f
+resources/weapons/bombs/BetAB-500.yaml,f
+resources/weapons/bombs/CBU-103-2X.yaml,f
+resources/weapons/bombs/CBU-103.yaml,f
+resources/weapons/bombs/CBU-105-2X.yaml,f
+resources/weapons/bombs/CBU-105.yaml,f
+resources/weapons/bombs/CBU-52B-2X.yaml,f
+resources/weapons/bombs/CBU-52B-3X.yaml,f
+resources/weapons/bombs/CBU-52B-6X.yaml,f
+resources/weapons/bombs/CBU-52B.yaml,f
+resources/weapons/bombs/CBU-87-10X.yaml,f
+resources/weapons/bombs/CBU-87-2X.yaml,f
+resources/weapons/bombs/CBU-87-3X.yaml,f
+resources/weapons/bombs/CBU-87-6X.yaml,f
+resources/weapons/bombs/CBU-87.yaml,f
+resources/weapons/bombs/CBU-97-10X.yaml,f
+resources/weapons/bombs/CBU-97-2X.yaml,f
+resources/weapons/bombs/CBU-97-3X.yaml,f
+resources/weapons/bombs/CBU-97.yaml,f
+resources/weapons/bombs/FAB-100-4X.yaml,f
+resources/weapons/bombs/FAB-100.yaml,f
+resources/weapons/bombs/FAB-1500 M54.yaml,f
+resources/weapons/bombs/FAB-250 M62.yaml,f
+resources/weapons/bombs/FAB-250-2X.yaml,f
+resources/weapons/bombs/FAB-250-6X.yaml,f
+resources/weapons/bombs/FAB-50.yaml,f
+resources/weapons/bombs/FAB-500 M62-33X.yaml,f
+resources/weapons/bombs/FAB-500 M62.yaml,f
+resources/weapons/bombs/GBU-10-2X.yaml,f
+resources/weapons/bombs/GBU-10-5X.yaml,f
+resources/weapons/bombs/GBU-10.yaml,f
+resources/weapons/bombs/GBU-12-2X.yaml,f
+resources/weapons/bombs/GBU-12-3X.yaml,f
+resources/weapons/bombs/GBU-12.yaml,f
+resources/weapons/bombs/GBU-16-2X.yaml,f
+resources/weapons/bombs/GBU-16.yaml,f
+resources/weapons/bombs/GBU-24.yaml,f
+resources/weapons/bombs/GBU-27.yaml,f
+resources/weapons/bombs/GBU-31V1B-8X.yaml,f
+resources/weapons/bombs/GBU-31V1B.yaml,f
+resources/weapons/bombs/GBU-31V2B.yaml,f
+resources/weapons/bombs/GBU-31V3B-2X.yaml,f
+resources/weapons/bombs/GBU-31V3B-8X.yaml,f
+resources/weapons/bombs/GBU-31V3B.yaml,f
+resources/weapons/bombs/GBU-31V4B.yaml,f
+resources/weapons/bombs/GBU-32V2B.yaml,f
+resources/weapons/bombs/GBU-38-16X.yaml,f
+resources/weapons/bombs/GBU-38-2X.yaml,f
+resources/weapons/bombs/GBU-38-3X.yaml,f
+resources/weapons/bombs/GBU-38.yaml,f
+resources/weapons/bombs/GBU-54B-2X.yaml,f
+resources/weapons/bombs/GBU-54B-3X.yaml,f
+resources/weapons/bombs/GBU-54B.yaml,f
+resources/weapons/bombs/GP-250.yaml,f
+resources/weapons/bombs/GP-500.yaml,f
+resources/weapons/bombs/KAB-1500KR.yaml,f
+resources/weapons/bombs/KAB-1500L.yaml,f
+resources/weapons/bombs/KAB-1500LG-Pr.yaml,f
+resources/weapons/bombs/KAB-500Kr.yaml,f
+resources/weapons/bombs/KAB-500LG.yaml,f
+resources/weapons/bombs/KAB-500S.yaml,f
+resources/weapons/bombs/LS-6.yaml,f
+resources/weapons/bombs/LTF-5.yaml,f
+resources/weapons/bombs/M117.yaml,f
+resources/weapons/bombs/Mk-20-2X.yaml,f
+resources/weapons/bombs/Mk-20-3X.yaml,f
+resources/weapons/bombs/Mk-20-6X.yaml,f
+resources/weapons/bombs/Mk-20.yaml,f
+resources/weapons/bombs/Mk-82 Snakeye.yaml,f
+resources/weapons/bombs/Mk-82-27X.yaml,f
+resources/weapons/bombs/Mk-82-28X.yaml,f
+resources/weapons/bombs/Mk-82-2X.yaml,f
+resources/weapons/bombs/Mk-82-3X.yaml,f
+resources/weapons/bombs/Mk-82-4X.yaml,f
+resources/weapons/bombs/Mk-82-6X.yaml,f
+resources/weapons/bombs/Mk-82-9X.yaml,f
+resources/weapons/bombs/Mk-82.yaml,f
+resources/weapons/bombs/Mk-83-2X.yaml,f
+resources/weapons/bombs/Mk-83-3X.yaml,f
+resources/weapons/bombs/Mk-83.yaml,f
+resources/weapons/bombs/Mk-84-6X.yaml,f
+resources/weapons/bombs/Mk-84-8X.yaml,f
+resources/weapons/bombs/Mk-84.yaml,f
+resources/weapons/bombs/OFAB-100-6X.yaml,f
+resources/weapons/bombs/OFAB-100.yaml,f
+resources/weapons/bombs/OFAB-250-9X.yaml,f
+resources/weapons/bombs/OFAB-250.yaml,f
+resources/weapons/bombs/RBK-250.yaml,f
+resources/weapons/bombs/RBK-500.yaml,f
+resources/weapons/bombs/SAMP-250.yaml,f
+resources/weapons/bombs/SAMP-400-4X.yaml,f
+resources/weapons/bombs/SAMP-400.yaml,f
+resources/weapons/bombs/SB M71-4X.yaml,f
+resources/weapons/bombs/SC-50-4X.yaml,f
+resources/weapons/bombs/SC-500.yaml,f
+resources/weapons/bombs/Type-200-2X.yaml,f
+resources/weapons/pods,d
+resources/weapons/pods/AKAN.yaml,f
+resources/weapons/pods/ALE-40.yaml,f
+resources/weapons/pods/ALQ-164.yaml,f
+resources/weapons/pods/ALQ-99.yaml,f
+resources/weapons/pods/AN-APG-78.yaml,f
+resources/weapons/pods/ASO-2.yaml,f
+resources/weapons/pods/BOZ-107.yaml,f
+resources/weapons/pods/DEFA553.yaml,f
+resources/weapons/pods/Eclair.yaml,f
+resources/weapons/pods/Fantasmagoria.yaml,f
+resources/weapons/pods/Fuel-100L.yaml,f
+resources/weapons/pods/Fuel-1200L.yaml,f
+resources/weapons/pods/Fuel-120G.yaml,f
+resources/weapons/pods/Fuel-1300L.yaml,f
+resources/weapons/pods/Fuel-1400L.yaml,f
+resources/weapons/pods/Fuel-1500L.yaml,f
+resources/weapons/pods/Fuel-150G.yaml,f
+resources/weapons/pods/Fuel-1800L.yaml,f
+resources/weapons/pods/Fuel-200G.yaml,f
+resources/weapons/pods/Fuel-275G.yaml,f
+resources/weapons/pods/Fuel-3000L.yaml,f
+resources/weapons/pods/Fuel-300G.yaml,f
+resources/weapons/pods/Fuel-300L.yaml,f
+resources/weapons/pods/Fuel-370G.yaml,f
+resources/weapons/pods/Fuel-490L.yaml,f
+resources/weapons/pods/Fuel-500L.yaml,f
+resources/weapons/pods/Fuel-600G.yaml,f
+resources/weapons/pods/Fuel-800L.yaml,f
+resources/weapons/pods/GUV-8700.yaml,f
+resources/weapons/pods/KG-600 SPJ.yaml,f
+resources/weapons/pods/Khibiny.yaml,f
+resources/weapons/pods/Kord HMG.yaml,f
+resources/weapons/pods/M134 Side.yaml,f
+resources/weapons/pods/M134.yaml,f
+resources/weapons/pods/M3P.yaml,f
+resources/weapons/pods/M60.yaml,f
+resources/weapons/pods/MPS-410.yaml,f
+resources/weapons/pods/Mercury.yaml,f
+resources/weapons/pods/OH-58D_Brauning.yaml,f
+resources/weapons/pods/PK-3.yaml,f
+resources/weapons/pods/PKT HMG.yaml,f
+resources/weapons/pods/SA342.yaml,f
+resources/weapons/pods/Sky Shadow.yaml,f
+resources/weapons/pods/Sorbtsiya.yaml,f
+resources/weapons/pods/Travel Pod.yaml,f
+resources/weapons/pods/UPK-23 Gunpod.yaml,f
+resources/weapons/pods/WMD-7.yaml,f
+resources/weapons/pods/alq-131.yaml,f
+resources/weapons/pods/alq-184 Long.yaml,f
+resources/weapons/pods/alq-184.yaml,f
+resources/weapons/pods/atflir.yaml,f
+resources/weapons/pods/datalink.yaml,f
+resources/weapons/pods/hts.yaml,f
+resources/weapons/pods/lantirn.yaml,f
+resources/weapons/pods/litening.yaml,f
+resources/weapons/rockets,d
+resources/weapons/rockets/AGR-20 M282-3X.yaml,f
+resources/weapons/rockets/AGR-20 M282.yaml,f
+resources/weapons/rockets/AGR-20A-3X.yaml,f
+resources/weapons/rockets/AGR-20A.yaml,f
+resources/weapons/rockets/B-8M1.yaml,f
+resources/weapons/rockets/B-8V20.yaml,f
+resources/weapons/rockets/HF-20.yaml,f
+resources/weapons/rockets/HVAR-2X.yaml,f
+resources/weapons/rockets/HVAR-5X.yaml,f
+resources/weapons/rockets/HVAR.yaml,f
+resources/weapons/rockets/LAU-10 M24.yaml,f
+resources/weapons/rockets/LAU-10 M71-2X.yaml,f
+resources/weapons/rockets/LAU-10 M71.yaml,f
+resources/weapons/rockets/LAU-131 Mk5 HEAT-3X.yaml,f
+resources/weapons/rockets/LAU-131 Mk5 HEAT.yaml,f
+resources/weapons/rockets/LAU-3 HE.yaml,f
+resources/weapons/rockets/LAU-61 M151.yaml,f
+resources/weapons/rockets/LAU-68 Mk151 HE.yaml,f
+resources/weapons/rockets/LAU-68 Mk5 HEAT.yaml,f
+resources/weapons/rockets/LR-25.yaml,f
+resources/weapons/rockets/M260 Mk151 APKWS.yaml,f
+resources/weapons/rockets/M260 Mk151 HE.yaml,f
+resources/weapons/rockets/M260 Mk5 HEAT.yaml,f
+resources/weapons/rockets/M261 M299 HE.yaml,f
+resources/weapons/rockets/M261 MK151.yaml,f
+resources/weapons/rockets/Matra 155.yaml,f
+resources/weapons/rockets/ORO-57.yaml,f
+resources/weapons/rockets/R4M.yaml,f
+resources/weapons/rockets/RP-3.yaml,f
+resources/weapons/rockets/RS-82.yaml,f
+resources/weapons/rockets/S-13-2X.yaml,f
+resources/weapons/rockets/S-13.yaml,f
+resources/weapons/rockets/S-24A.yaml,f
+resources/weapons/rockets/S-24B.yaml,f
+resources/weapons/rockets/S-25O.yaml,f
+resources/weapons/rockets/S-25OFM-2X.yaml,f
+resources/weapons/rockets/S-25OFM.yaml,f
+resources/weapons/rockets/SNEB-253.yaml,f
+resources/weapons/rockets/UB-16.yaml,f
+resources/weapons/rockets/UB-32.yaml,f
+resources/weapons/rockets/XM-158.yaml,f
+resources/weapons/standoff,d
+resources/weapons/standoff/9M114 Shturm-2X.yaml,f
+resources/weapons/standoff/9M114 Shturm.yaml,f
+resources/weapons/standoff/9M120 Ataka-8X.yaml,f
+resources/weapons/standoff/9M120F Ataka-8X.yaml,f
+resources/weapons/standoff/ADM-141A.yaml,f
+resources/weapons/standoff/AGM-114K-1X.yaml,f
+resources/weapons/standoff/AGM-114K-2X.yaml,f
+resources/weapons/standoff/AGM-114K-3X.yaml,f
+resources/weapons/standoff/AGM-114K-4X.yaml,f
+resources/weapons/standoff/AGM-114L-1X.yaml,f
+resources/weapons/standoff/AGM-114L-2X.yaml,f
+resources/weapons/standoff/AGM-114L-3X.yaml,f
+resources/weapons/standoff/AGM-114L-4X.yaml,f
+resources/weapons/standoff/AGM-119.yaml,f
+resources/weapons/standoff/AGM-122.yaml,f
+resources/weapons/standoff/AGM-12A.yaml,f
+resources/weapons/standoff/AGM-12B.yaml,f
+resources/weapons/standoff/AGM-12C.yaml,f
+resources/weapons/standoff/AGM-154A-2X.yaml,f
+resources/weapons/standoff/AGM-154A.yaml,f
+resources/weapons/standoff/AGM-154C-2X.yaml,f
+resources/weapons/standoff/AGM-154C-4X.yaml,f
+resources/weapons/standoff/AGM-154C.yaml,f
+resources/weapons/standoff/AGM-45A.yaml,f
+resources/weapons/standoff/AGM-45B.yaml,f
+resources/weapons/standoff/AGM-62 Walleye I.yaml,f
+resources/weapons/standoff/AGM-62 Walleye II.yaml,f
+resources/weapons/standoff/AGM-65A.yaml,f
+resources/weapons/standoff/AGM-65B.yaml,f
+resources/weapons/standoff/AGM-65D-2X.yaml,f
+resources/weapons/standoff/AGM-65D-3X.yaml,f
+resources/weapons/standoff/AGM-65D.yaml,f
+resources/weapons/standoff/AGM-65E-2X.yaml,f
+resources/weapons/standoff/AGM-65E-3X.yaml,f
+resources/weapons/standoff/AGM-65E.yaml,f
+resources/weapons/standoff/AGM-65E2L.yaml,f
+resources/weapons/standoff/AGM-65F.yaml,f
+resources/weapons/standoff/AGM-65G.yaml,f
+resources/weapons/standoff/AGM-65H-2X.yaml,f
+resources/weapons/standoff/AGM-65H-3X.yaml,f
+resources/weapons/standoff/AGM-65H.yaml,f
+resources/weapons/standoff/AGM-65K-2X.yaml,f
+resources/weapons/standoff/AGM-65K-3X.yaml,f
+resources/weapons/standoff/AGM-65K.yaml,f
+resources/weapons/standoff/AGM-84A-6X.yaml,f
+resources/weapons/standoff/AGM-84A-8X.yaml,f
+resources/weapons/standoff/AGM-84A.yaml,f
+resources/weapons/standoff/AGM-84D-4X.yaml,f
+resources/weapons/standoff/AGM-84D.yaml,f
+resources/weapons/standoff/AGM-84E.yaml,f
+resources/weapons/standoff/AGM-84H.yaml,f
+resources/weapons/standoff/AGM-86C-8X.yaml,f
+resources/weapons/standoff/AGM-86C.yaml,f
+resources/weapons/standoff/AGM-86D-20X.yaml,f
+resources/weapons/standoff/AGM-86D-6X.yaml,f
+resources/weapons/standoff/AGM-86D-8X.yaml,f
+resources/weapons/standoff/AGM-86D.yaml,f
+resources/weapons/standoff/AGM-88C.yaml,f
+resources/weapons/standoff/AKD-10.yaml,f
+resources/weapons/standoff/ALARM-2X.yaml,f
+resources/weapons/standoff/ALARM.yaml,f
+resources/weapons/standoff/BGM-71D-4X.yaml,f
+resources/weapons/standoff/BK90.yaml,f
+resources/weapons/standoff/C-802.yaml,f
+resources/weapons/standoff/HOT3-2X.yaml,f
+resources/weapons/standoff/KD-20.yaml,f
+resources/weapons/standoff/KH-22.yaml,f
+resources/weapons/standoff/KH-25ML.yaml,f
+resources/weapons/standoff/KH-25MP.yaml,f
+resources/weapons/standoff/KH-25MR.yaml,f
+resources/weapons/standoff/KH-29L.yaml,f
+resources/weapons/standoff/KH-29T.yaml,f
+resources/weapons/standoff/KH-31A.yaml,f
+resources/weapons/standoff/KH-35-6X.yaml,f
+resources/weapons/standoff/KH-35.yaml,f
+resources/weapons/standoff/KH-55-6X.yaml,f
+resources/weapons/standoff/KH-55.yaml,f
+resources/weapons/standoff/KH-59M.yaml,f
+resources/weapons/standoff/KH-65-6X.yaml,f
+resources/weapons/standoff/KH-65.yaml,f
+resources/weapons/standoff/KH-66 Grohm.yaml,f
+resources/weapons/standoff/Kh-25MPU.yaml,f
+resources/weapons/standoff/Kh-31P.yaml,f
+resources/weapons/standoff/Kh-58U.yaml,f
+resources/weapons/standoff/Kormoran.yaml,f
+resources/weapons/standoff/LD-10-2X.yaml,f
+resources/weapons/standoff/LD-10.yaml,f
+resources/weapons/standoff/MAR-1.yaml,f
+resources/weapons/standoff/RB-04.yaml,f
+resources/weapons/standoff/RB-15.yaml,f
+resources/weapons/standoff/S-25L.yaml,f
+resources/weapons/standoff/Sea Eagle.yaml,f
+resources/weapons/standoff/Vikhr-6X.yaml,f
+resources/weapons/standoff/Vikhr-8X.yaml,f
+resources/weapons/standoff/YJ-83K.yaml,f
+resources/weather,d
+resources/weather/archetypes,d
+resources/weather/archetypes/clear.yaml,f
+resources/weather/archetypes/cloudy.yaml,f
+resources/weather/archetypes/raining.yaml,f
+resources/weather/archetypes/thunderstorm.yaml,f
+tests,d
+tests/__init__.py,f
+tests/ato,d
+tests/ato/__init__.py,f
+tests/ato/flightstate,d
+tests/ato/flightstate/__init__.py,f
+tests/ato/flightstate/test_actionstate.py,f
+tests/ato/test_flightplan.py,f
+tests/callsigns,d
+tests/callsigns/test_callsign_generator.py,f
+tests/campaignloader,d
+tests/campaignloader/test_controlpointconfig.py,f
+tests/conftest.py,f
+tests/data,d
+tests/data/test_doctrine.py,f
+tests/dcs,d
+tests/dcs/__init__.py,f
+tests/dcs/test_lasercodeconfig.py,f
+tests/flightplan,d
+tests/flightplan/__init__.py,f
+tests/flightplan/test_ipsolver.py,f
+tests/flightplan/test_waypointsolver.py,f
+tests/flightplan/test_waypointsolver_regression_tests.py,f
+tests/flightplan/test_waypointsolverloader.py,f
+tests/flightplan/test_waypointstrategy.py,f
+tests/flightplan/testcases,d
+tests/flightplan/testcases/ip-backtracking-required,d
+tests/flightplan/testcases/ip-backtracking-required/0.json,f
+tests/flightplan/testcases/ip-backtracking-required/1.json,f
+tests/flightplan/testcases/ip-backtracking-required/2.json,f
+tests/flightplan/testcases/ip-backtracking-required/3.json,f
+tests/flightplan/testcases/ip-backtracking-required/4.json,f
+tests/flightplan/testcases/ip-backtracking-required/solver.json,f
+tests/flightplan/testcases/ip-unsafe-backtracking-required,d
+tests/flightplan/testcases/ip-unsafe-backtracking-required/0.json,f
+tests/flightplan/testcases/ip-unsafe-backtracking-required/1.json,f
+tests/flightplan/testcases/ip-unsafe-backtracking-required/2.json,f
+tests/flightplan/testcases/ip-unsafe-backtracking-required/3.json,f
+tests/flightplan/testcases/ip-unsafe-backtracking-required/4.json,f
+tests/flightplan/testcases/ip-unsafe-backtracking-required/solver.json,f
+tests/flightplan/waypointactions,d
+tests/flightplan/waypointactions/test_engagetargets.py,f
+tests/flightplan/waypointactions/test_hold.py,f
+tests/flightplan/waypointoptions,d
+tests/flightplan/waypointoptions/__init__.py,f
+tests/flightplan/waypointoptions/test_formation.py,f
+tests/flightplan/waypointsolvertestcasereducer.py,f
+tests/lasercodes,d
+tests/lasercodes/__init__.py,f
+tests/lasercodes/test_lasercode.py,f
+tests/lasercodes/test_lasercoderegistry.py,f
+tests/missiongenerator,d
+tests/missiongenerator/aircraft,d
+tests/missiongenerator/aircraft/test_bingoestimator.py,f
+tests/persistence,d
+tests/persistence/__init__.py,f
+tests/persistence/conftest.py,f
+tests/persistence/test_savegamebundle.py,f
+tests/persistence/test_savemanager.py,f
+tests/resources,d
+tests/resources/invalid_faction_country.json,f
+tests/resources/valid_faction.json,f
+tests/test_daytimemap.py,f
+tests/test_factions.py,f
+tests/test_pilot.py,f
+tests/test_radios.py,f
+tests/test_sidc.py,f
+tests/test_tacan.py,f
+tests/test_zipfileext.py,f
+tests/theater,d
+tests/theater/test_controlpoint.py,f
+tests/theater/test_landmap.py,f
+tests/theater/test_theatergroundobject.py,f
+unshipped_data,d
+unshipped_data/arcgis_maps,d
+unshipped_data/arcgis_maps/falklands,d
+unshipped_data/arcgis_maps/falklands/exclusion,d
+unshipped_data/arcgis_maps/falklands/exclusion/SouthAtlantic_ExclusionV2_simplified_dissolved_UTM21S.cpg,f
+unshipped_data/arcgis_maps/falklands/exclusion/SouthAtlantic_ExclusionV2_simplified_dissolved_UTM21S.dbf,f
+unshipped_data/arcgis_maps/falklands/exclusion/SouthAtlantic_ExclusionV2_simplified_dissolved_UTM21S.prj,f
+unshipped_data/arcgis_maps/falklands/exclusion/SouthAtlantic_ExclusionV2_simplified_dissolved_UTM21S.shp,f
+unshipped_data/arcgis_maps/falklands/exclusion/SouthAtlantic_ExclusionV2_simplified_dissolved_UTM21S.shx,f
+unshipped_data/arcgis_maps/falklands/land,d
+unshipped_data/arcgis_maps/falklands/land/Landarea_750mBuffer_v2fixed_UTM21S.cpg,f
+unshipped_data/arcgis_maps/falklands/land/Landarea_750mBuffer_v2fixed_UTM21S.dbf,f
+unshipped_data/arcgis_maps/falklands/land/Landarea_750mBuffer_v2fixed_UTM21S.prj,f
+unshipped_data/arcgis_maps/falklands/land/Landarea_750mBuffer_v2fixed_UTM21S.shp,f
+unshipped_data/arcgis_maps/falklands/land/Landarea_750mBuffer_v2fixed_UTM21S.shx,f
+unshipped_data/arcgis_maps/falklands/sea,d
+unshipped_data/arcgis_maps/falklands/sea/OSM_Sea_UTM21S_v3clipped_simplified1500buffered1500_mainseav2_ocean.cpg,f
+unshipped_data/arcgis_maps/falklands/sea/OSM_Sea_UTM21S_v3clipped_simplified1500buffered1500_mainseav2_ocean.dbf,f
+unshipped_data/arcgis_maps/falklands/sea/OSM_Sea_UTM21S_v3clipped_simplified1500buffered1500_mainseav2_ocean.prj,f
+unshipped_data/arcgis_maps/falklands/sea/OSM_Sea_UTM21S_v3clipped_simplified1500buffered1500_mainseav2_ocean.shp,f
+unshipped_data/arcgis_maps/falklands/sea/OSM_Sea_UTM21S_v3clipped_simplified1500buffered1500_mainseav2_ocean.shx,f
+unshipped_data/arcgis_maps/normandy,d
+unshipped_data/arcgis_maps/normandy/exclusion,d
+unshipped_data/arcgis_maps/normandy/exclusion/NormandyExclusionAreav5.cpg,f
+unshipped_data/arcgis_maps/normandy/exclusion/NormandyExclusionAreav5.dbf,f
+unshipped_data/arcgis_maps/normandy/exclusion/NormandyExclusionAreav5.prj,f
+unshipped_data/arcgis_maps/normandy/exclusion/NormandyExclusionAreav5.qmd,f
+unshipped_data/arcgis_maps/normandy/exclusion/NormandyExclusionAreav5.shp,f
+unshipped_data/arcgis_maps/normandy/exclusion/NormandyExclusionAreav5.shx,f
+unshipped_data/arcgis_maps/normandy/land,d
+unshipped_data/arcgis_maps/normandy/land/NormandyUsableLandv5.cpg,f
+unshipped_data/arcgis_maps/normandy/land/NormandyUsableLandv5.dbf,f
+unshipped_data/arcgis_maps/normandy/land/NormandyUsableLandv5.prj,f
+unshipped_data/arcgis_maps/normandy/land/NormandyUsableLandv5.qmd,f
+unshipped_data/arcgis_maps/normandy/land/NormandyUsableLandv5.shp,f
+unshipped_data/arcgis_maps/normandy/land/NormandyUsableLandv5.shx,f
+unshipped_data/arcgis_maps/normandy/sea,d
+unshipped_data/arcgis_maps/normandy/sea/NormandyOceanv2.cpg,f
+unshipped_data/arcgis_maps/normandy/sea/NormandyOceanv2.dbf,f
+unshipped_data/arcgis_maps/normandy/sea/NormandyOceanv2.prj,f
+unshipped_data/arcgis_maps/normandy/sea/NormandyOceanv2.shp,f
+unshipped_data/arcgis_maps/normandy/sea/NormandyOceanv2.shx,f
+unshipped_data/arcgis_maps/sinai,d
+unshipped_data/arcgis_maps/sinai/exclusion,d
+unshipped_data/arcgis_maps/sinai/exclusion/FinalExclusionArea.cpg,f
+unshipped_data/arcgis_maps/sinai/exclusion/FinalExclusionArea.dbf,f
+unshipped_data/arcgis_maps/sinai/exclusion/FinalExclusionArea.prj,f
+unshipped_data/arcgis_maps/sinai/exclusion/FinalExclusionArea.shp,f
+unshipped_data/arcgis_maps/sinai/exclusion/FinalExclusionArea.shx,f
+unshipped_data/arcgis_maps/sinai/land,d
+unshipped_data/arcgis_maps/sinai/land/FinalUsableLand.cpg,f
+unshipped_data/arcgis_maps/sinai/land/FinalUsableLand.dbf,f
+unshipped_data/arcgis_maps/sinai/land/FinalUsableLand.prj,f
+unshipped_data/arcgis_maps/sinai/land/FinalUsableLand.shp,f
+unshipped_data/arcgis_maps/sinai/land/FinalUsableLand.shx,f
+unshipped_data/arcgis_maps/sinai/sea,d
+unshipped_data/arcgis_maps/sinai/sea/FinalOcean.cpg,f
+unshipped_data/arcgis_maps/sinai/sea/FinalOcean.dbf,f
+unshipped_data/arcgis_maps/sinai/sea/FinalOcean.prj,f
+unshipped_data/arcgis_maps/sinai/sea/FinalOcean.shp,f
+unshipped_data/arcgis_maps/sinai/sea/FinalOcean.shx,f
+unshipped_data/hit_points,d
+unshipped_data/hit_points/.gitignore,f
+unshipped_data/hit_points/README.md,f
+unshipped_data/hit_points/mission.py,f
+unshipped_data/hit_points/update.py,f

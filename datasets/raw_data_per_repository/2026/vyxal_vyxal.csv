@@ -1,0 +1,164 @@
+.git-blame-ignore-revs,f
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/suggestion.md,f
+.github/pull_request_template.md,f
+.github/workflows,d
+.github/workflows/codeql.yml,f
+.github/workflows/deploy-pages.yaml,f
+.github/workflows/release.yaml,f
+.github/workflows/resources.yaml,f
+.github/workflows/send-message-to-versions.yaml,f
+.github/workflows/sort-tests.yaml,f
+.github/workflows/test.yaml,f
+.gitignore,f
+.gitpod.yml,f
+.mill-version,f
+.scala-steward.conf,f
+.scalafix.conf,f
+.scalafmt.conf,f
+CONTRIBUTING.md,f
+LICENSE,f
+README.md,f
+build.sc,f
+contributing,d
+contributing/Building.md,f
+contributing/Debugger.md,f
+contributing/DictionaryCompression.md,f
+contributing/Element Wishlist.md,f
+contributing/ElementDocumentation.md,f
+contributing/Experimental Ideas,d
+contributing/Experimental Ideas/Redefine Experiment.md,f
+contributing/Fuzzing.md,f
+contributing/GettingStarted.md,f
+contributing/Interpreter.md,f
+contributing/Lexer.md,f
+contributing/ModifierImpl.md,f
+contributing/Parser.md,f
+contributing/README.md,f
+contributing/Tests.md,f
+contributing/availableOverloads.md,f
+contributing/vyxal.grammar,f
+contributing/vyxalLit.grammar,f
+dict_scripts,d
+dict_scripts/caddy.py,f
+dict_scripts/corpus.py,f
+dict_scripts/sort_script.py,f
+dict_scripts/sss_compress.py,f
+dict_scripts/words.txt,f
+documentation,d
+documentation/Advanced Features,d
+documentation/Advanced Features/Custom Elements.md,f
+documentation/Advanced Features/Records and Extensions.md,f
+documentation/Literate Mode.md,f
+documentation/README.md,f
+documentation/Tour.md,f
+documentation/Version Change Summaries,d
+documentation/Version Change Summaries/Version Template,f
+documentation/Version Change Summaries/v3.2.0.md,f
+documentation/Version Change Summaries/v3.3.0.md,f
+documentation/Version Change Summaries/v3.4.0.md,f
+documentation/Version Change Summaries/v3.5.0.md,f
+documentation/Version Change Summaries/v3.5.1.md,f
+documentation/Version Change Summaries/v3.6.0.md,f
+documentation/codepage.md,f
+documentation/constants.md,f
+documentation/logo-full.png,f
+documentation/table.md,f
+documentation/tipsandtricks.md,f
+documentation/vyxalism.md,f
+js,d
+js/src,d
+js/src/vyxal,d
+js/src/vyxal/Dictionary.scala,f
+js/src/vyxal/JSVyxal.scala,f
+jvm,d
+jvm/resources,d
+jvm/resources/vyxal-lit.nanorc,f
+jvm/resources/vyxal.nanorc,f
+jvm/src,d
+jvm/src/vyxal,d
+jvm/src/vyxal/Dictionary.scala,f
+jvm/src/vyxal/JvmRepl.scala,f
+jvm/src/vyxal/Main.scala,f
+jvm/src/vyxal/MainLit.scala,f
+jvm/src/vyxal/fuzz.scala,f
+jvm/src/vyxal/gen,d
+jvm/src/vyxal/gen/GenerateDocs.scala,f
+jvm/src/vyxal/gen/GenerateNanorc.scala,f
+jvm/src/vyxal/gen/GenerateTheseus.scala,f
+jvm/src/vyxal/gen/README.md,f
+jvm/src/vyxal/gen/SortYamlTests.scala.scala,f
+local_server.py,f
+mill,f
+mill.bat,f
+native,d
+native/src,d
+native/src/vyxal,d
+native/src/vyxal/Dictionary.scala,f
+native/src/vyxal/Main.scala,f
+native/src/vyxal/NativeRepl.scala,f
+pages,d
+pages/.gitignore,f
+shared,d
+shared/resources,d
+shared/resources/LongDictionary.txt,f
+shared/resources/ShortDictionary.txt,f
+shared/src,d
+shared/src/vyxal,d
+shared/src/vyxal/AST.scala,f
+shared/src/vyxal/CLI.scala,f
+shared/src/vyxal/Context.scala,f
+shared/src/vyxal/Exceptions.scala,f
+shared/src/vyxal/Flags.scala,f
+shared/src/vyxal/FuncHelpers.scala,f
+shared/src/vyxal/Functions.scala,f
+shared/src/vyxal/Globals.scala,f
+shared/src/vyxal/Interpreter.scala,f
+shared/src/vyxal/ListHelpers.scala,f
+shared/src/vyxal/MiscHelpers.scala,f
+shared/src/vyxal/NumberHelpers.scala,f
+shared/src/vyxal/RegisterHelpers.scala,f
+shared/src/vyxal/StringHelpers.scala,f
+shared/src/vyxal/SyntaxInfo.scala,f
+shared/src/vyxal/VAny.scala,f
+shared/src/vyxal/VListExt.scala,f
+shared/src/vyxal/VNull.scala,f
+shared/src/vyxal/debugger,d
+shared/src/vyxal/debugger/DebugHelpers.scala,f
+shared/src/vyxal/debugger/DebugImpls.scala,f
+shared/src/vyxal/debugger/DebugRepl.scala,f
+shared/src/vyxal/debugger/Debugger.scala,f
+shared/src/vyxal/debugger/Step.scala,f
+shared/src/vyxal/elements,d
+shared/src/vyxal/elements/ElementInformation.scala,f
+shared/src/vyxal/elements/Elements.scala,f
+shared/src/vyxal/elements/Modifiers.scala,f
+shared/src/vyxal/gen,d
+shared/src/vyxal/gen/DocsUtils.scala,f
+shared/src/vyxal/parsing,d
+shared/src/vyxal/parsing/Lexer.scala,f
+shared/src/vyxal/parsing/LiterateLexer.scala,f
+shared/src/vyxal/parsing/Parser.scala,f
+shared/src/vyxal/parsing/SBCSLexer.scala,f
+shared/test,d
+shared/test/resources,d
+shared/test/resources/tests.yaml,f
+shared/test/src,d
+shared/test/src/vyxal,d
+shared/test/src/vyxal/DateTimeTests.scala,f
+shared/test/src/vyxal/ElementInfoTests.scala,f
+shared/test/src/vyxal/ElementTests.scala,f
+shared/test/src/vyxal/HelperTests.scala,f
+shared/test/src/vyxal/InterpreterTests.scala,f
+shared/test/src/vyxal/LexerTests.scala,f
+shared/test/src/vyxal/LitKeywordsTest.scala,f
+shared/test/src/vyxal/LiterateTests.scala,f
+shared/test/src/vyxal/ModifierTests.scala,f
+shared/test/src/vyxal/ParserTests.scala,f
+shared/test/src/vyxal/RegisterTests.scala,f
+shared/test/src/vyxal/VyxalTests.scala,f
+shared/test/src/vyxal/YamlTests.scala,f
+shared/test/src/vyxal/debugger,d
+shared/test/src/vyxal/debugger/DebuggerTests.scala,f

@@ -1,0 +1,910 @@
+.cache,d
+.cache/entity-data,d
+.cache/entity-data/.bithypha-state.json,f
+.cache/entity-data/curated,d
+.cache/entity-data/curated/bankruptcy-exchange-addresses.csv,f
+.cache/entity-data/curated/bithypha-bitcointalk.csv,f
+.cache/entity-data/curated/bithypha-bithypha.csv,f
+.cache/entity-data/curated/bithypha-collectibles.csv,f
+.cache/entity-data/curated/bithypha-ransomwhere.csv,f
+.cache/entity-data/curated/bithypha-reddit.csv,f
+.cache/entity-data/curated/darknet-market-addresses.csv,f
+.cache/entity-data/curated/doj-seizure-addresses.csv,f
+.cache/entity-data/curated/exchange-academic-addresses.csv,f
+.cache/entity-data/curated/exchange-modern-curated.csv,f
+.cache/entity-data/curated/exchange-por-forensics-addresses.csv,f
+.cache/entity-data/curated/exchange-targeted-research.csv,f
+.cache/entity-data/curated/exchange-tier1-addresses.csv,f
+.cache/entity-data/curated/exchange-tier2-addresses.csv,f
+.cache/entity-data/curated/exchange-tier3-addresses.csv,f
+.cache/entity-data/curated/github-tagged-addresses.csv,f
+.cache/entity-data/curated/mining-pool-addresses.csv,f
+.cache/entity-data/curated/mixer-addresses.csv,f
+.cache/entity-data/curated/ofac-entity-labeled.csv,f
+.cache/entity-data/curated/p2p-platform-addresses.csv,f
+.cache/entity-data/curated/proof-of-reserves.csv,f
+.cache/entity-data/curated/ransomware-addresses.csv,f
+.cache/entity-data/curated/scam-ponzi-addresses.csv,f
+.cache/entity-data/custom,d
+.cache/entity-data/custom/gambling-satoshidice-vanity.csv,f
+.dockerignore,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/config.yml,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/workflows,d
+.github/workflows/ci.yml,f
+.github/workflows/deploy.yml,f
+.github/workflows/docker-tor-proxy.yml,f
+.github/workflows/docker-umbrel.yml,f
+.github/workflows/entity-update.yml,f
+.gitignore,f
+.nvmrc,f
+CLAUDE.md,f
+CONTRIBUTING.md,f
+Dockerfile.umbrel,f
+LICENSE,f
+README.md,f
+boltzmann-rs,d
+boltzmann-rs/Cargo.lock,f
+boltzmann-rs/Cargo.toml,f
+boltzmann-rs/benches,d
+boltzmann-rs/benches/boltzmann_bench.rs,f
+boltzmann-rs/src,d
+boltzmann-rs/src/analyze.rs,f
+boltzmann-rs/src/backtrack.rs,f
+boltzmann-rs/src/joinmarket.rs,f
+boltzmann-rs/src/lib.rs,f
+boltzmann-rs/src/partition.rs,f
+boltzmann-rs/src/subset_sum.rs,f
+boltzmann-rs/src/time.rs,f
+boltzmann-rs/src/types.rs,f
+boltzmann-rs/src/wabisabi.rs,f
+boltzmann-rs/tests,d
+boltzmann-rs/tests/known_txs.rs,f
+boltzmann-rs/tests/wabisabi_audit.rs,f
+boltzmann-rs/tests/wasm_serialization.rs,f
+cli,d
+cli/.pnpm-approvals.json,f
+cli/README.md,f
+cli/__tests__,d
+cli/__tests__/adapters.test.ts,f
+cli/__tests__/commands-boltzmann.test.ts,f
+cli/__tests__/commands-chain-trace.test.ts,f
+cli/__tests__/commands-scan-address.test.ts,f
+cli/__tests__/commands-scan-psbt.test.ts,f
+cli/__tests__/commands-scan-tx.test.ts,f
+cli/__tests__/output-formatter.test.ts,f
+cli/__tests__/output-json.test.ts,f
+cli/build.mjs,f
+cli/data,f
+cli/package.json,f
+cli/pnpm-lock.yaml,f
+cli/skill.md,f
+cli/src,d
+cli/src/adapters,d
+cli/src/adapters/boltzmann-node.ts,f
+cli/src/adapters/cached-client-node.ts,f
+cli/src/adapters/entity-loader.ts,f
+cli/src/adapters/settings.ts,f
+cli/src/adapters/sqlite-cache.ts,f
+cli/src/commands,d
+cli/src/commands/boltzmann.ts,f
+cli/src/commands/chain-trace.ts,f
+cli/src/commands/scan-address.ts,f
+cli/src/commands/scan-psbt.ts,f
+cli/src/commands/scan-tx.ts,f
+cli/src/commands/scan-xpub.ts,f
+cli/src/index.ts,f
+cli/src/mcp,d
+cli/src/mcp/server.ts,f
+cli/src/output,d
+cli/src/output/colors.ts,f
+cli/src/output/formatter.ts,f
+cli/src/output/json.ts,f
+cli/src/util,d
+cli/src/util/api.ts,f
+cli/src/util/data-dir.ts,f
+cli/src/util/progress.ts,f
+cli/tsconfig.json,f
+cli/vitest.config.ts,f
+docker-compose.test.yml,f
+docs,d
+docs/README.md,f
+docs/TODO.md,f
+docs/adr-boltzmann-wasm.md,f
+docs/adr-finding-tiers.md,f
+docs/adr-groundtruth.md,f
+docs/adr-indexeddb-cache.md,f
+docs/adr-oxt-graph.md,f
+docs/adr-recommendations.md,f
+docs/archive,d
+docs/archive/README.md,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1.html,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1.pdf,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files,d
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/099b26fe17243457f240340aed91e2285c840536.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/1059cd4a2cc987cadf7d55e1d5e0eca63e457ce0.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/187df3c89dc77abba639541364d44c606f739f13.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/2b1cf89aa868c2a84b11a368d63c506a9321ec8c.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/344efb98d07fc3808fbc6f70efe4487d1402a594.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/46af5f984611880364c8113b6953110e35f37027.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/4cc815e7ed98eb33510ea154208b07a5f4a7a1eb.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/5acd650a313e0857daad73ff19d55df17d34db16.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/6cea6a78b5653f72fff331af9658e05dc6f5d4a6.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/72d5d25ed76764b01c44c630f32019d3e8cb13bc.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/7af3838e2e3c74a2b46d2247dc55c9cd5e3138c5.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/7f700989428940d59a640c97d27a8e55e2a78878.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/aedda9a1a21d56fc61415ca47b45d3d90580df2e.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/b38e309f70fbbce444b5ad334fc91320bf77fabd.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/bafaa46d21bf37992fc4dd15cf43301ab854ac24.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/bb6d705cb73449701636598b8b144fce1d318f3e.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/code.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/d64cd103daee493f259d5388fe4d54f8c2f90b39.jpg,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/db1167ea6a91d2ef093912da7dec8ff4e157ca04.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/eebff1bb81f1ff668318c1fc0b817068f50e4801.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/infolinks_main.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 1_files/scr.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2.html,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2.pdf,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files,d
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/03a4b386847e60e7c14bf63d09d841605f114ebc.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/099b26fe17243457f240340aed91e2285c840536.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/0e3e0c3da0f54545e1e0e1f413d4aa0c5b507fbd.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/167160299636d8ca19d9ed4ec13b1cf279da3b04.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/1bb71061a6cb15e9952d8565b697e1e96cd70ec2.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/2ed905a24b738fd07a4d3cc4f891a5f67e1032ee.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/3584b257d517af1bb491fde57927227df6871938.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/46af5f984611880364c8113b6953110e35f37027.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/60296ce6a3c87ea7e3757a7a835997947af3cb90.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/6cea6a78b5653f72fff331af9658e05dc6f5d4a6.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/7135425d78d2dfcbd77be4b63f1b4156ac24251f.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/7f700989428940d59a640c97d27a8e55e2a78878.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/8cdfaea205d6394900ebca6ad7799cd869218497.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/8f35587d13cdd80981e38981d0e7f7ac2f69274a.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/9c7865e90047a3018467f0b49c190e52d588d7c2.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/aedda9a1a21d56fc61415ca47b45d3d90580df2e.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/c12bd13c374942564d9f16618a0e0e0e51684da6.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/c6ef466fdce1e0128903e0e91589835789308643.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/code.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/d64cd103daee493f259d5388fe4d54f8c2f90b39.jpg,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/db1167ea6a91d2ef093912da7dec8ff4e157ca04.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/fd9828b58606bced909247a3b60fa20d1abbd522.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/infolinks_main.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 2_files/scr.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3.html,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3.pdf,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files,d
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/099b26fe17243457f240340aed91e2285c840536.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/17ce6e63b2519fbe282d6641c35ee433552e267f.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/2ed538a34b9f7cc0db043f8b6df38113750db575.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/6cea6a78b5653f72fff331af9658e05dc6f5d4a6.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/7f700989428940d59a640c97d27a8e55e2a78878.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/90ecdea2022ffb849a98657d4f311b782ba4978e.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/a01846d5453b8136927044173bd6a6f56be334c3.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/a26f42fd58fc5c4bfed55ba8ac75d07854ff32f4.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/a4af3f1c096c2db2d3267ffe577bc481fd4ea16d.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/aedda9a1a21d56fc61415ca47b45d3d90580df2e.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/badfb939de17574d9063c60ce49237965f870fe2.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/code.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/d26a99408470979fad6c242804d9cb3a541cc9a9.jpg,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/d64cd103daee493f259d5388fe4d54f8c2f90b39.jpg,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/db1167ea6a91d2ef093912da7dec8ff4e157ca04.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/dd6eca7dd0aed213dd113fa7add7ad1a04b1324f.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/eeb11f9ff2da04146311e8125d5e14ecbe93069d.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/fe4835fde8fdcc72dd4063b9bede123afd185802.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/infolinks_main.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 3_files/scr.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4.html,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4.pdf,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files,d
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/06c4ac352ac6553d65fddf840f3b73b8ce14518c.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/099b26fe17243457f240340aed91e2285c840536.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/194459d3be5e2317f2c98427c3b58748749c2d24.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/43f658008869c49fe275f67b181ac5a42cc41955.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/46af5f984611880364c8113b6953110e35f37027.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/50db3a0cb60e29cfcaf35bf116bca302739ee831.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/6cea6a78b5653f72fff331af9658e05dc6f5d4a6.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/7f6ebeb92d7911ea6ff9ec5de02dbe45075b9e19.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/8bc7cfebfde9471e6efad0712f09c1f051bfd7b5.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/abd9fca60ee6a488a3828d1abe53934f12dea3d4.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/aedda9a1a21d56fc61415ca47b45d3d90580df2e.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/c4d5d34ac3191e3dffcaac292f8bfcbf2e4aed27.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/cd12a440962f1463d9c860dcda311ec2eb54e54d.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/code.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/d64cd103daee493f259d5388fe4d54f8c2f90b39.jpg,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/db1167ea6a91d2ef093912da7dec8ff4e157ca04.png,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/db66af764364c6e63ef4bfe2055530ca6202e1b2.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/dbca211c07d312058bbd8c40ff90ca9e2a246c0d.webp,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/infolinks_main.js,f
+docs/archive/Understanding Bitcoin Privacy with OXT — Part 4_files/scr.png,f
+docs/changelog-v0.22-audit.md,f
+docs/deploy-umbrel.md,f
+docs/development-guide.md,f
+docs/graph-ux-audit.md,f
+docs/mempool-self-hosted-differences.md,f
+docs/privacy-engine.md,f
+docs/research-boltzmann-entropy.md,f
+docs/research-oxt-graph.md,f
+docs/research-privacy-pathways.md,f
+docs/research-wabisabi-entropy.md,f
+docs/spec-advanced-features.md,f
+docs/spec-cli-tool.md,f
+docs/spec-custom-api-endpoint.md,f
+docs/testing-reference.md,f
+docs/testing.md,f
+docs/todo_charts.md,f
+docs/tx-graph-roadmap.md,f
+docs/xpub-analysis.md,f
+e2e,d
+e2e/boltzmann-heatmap.spec.ts,f
+e2e/hash-routing.spec.ts,f
+e2e/helpers,d
+e2e/helpers/mock-api.ts,f
+e2e/input-form.spec.ts,f
+e2e/scan-address.spec.ts,f
+e2e/scan-tx.spec.ts,f
+eslint.config.mjs,f
+next.config.ts,f
+package.json,f
+playwright.config.ts,f
+pnpm-lock.yaml,f
+postcss.config.mjs,f
+public,d
+public/.nojekyll,f
+public/.well-known,d
+public/.well-known/nostr.json,f
+public/29dadd2b-9bd0-4e5e-afb9-8e0c12f88ba9.txt,f
+public/CNAME,f
+public/apple-touch-icon.png,f
+public/data,d
+public/data/.gitkeep,f
+public/data/entity-filter-full.bin,f
+public/data/entity-filter.bin,f
+public/data/entity-index-full.bin,f
+public/data/entity-index.bin,f
+public/favicon.ico,f
+public/icon-192.png,f
+public/icon-512.png,f
+public/icon.svg,f
+public/locales,d
+public/locales/de,d
+public/locales/de/common.json,f
+public/locales/en,d
+public/locales/en/common.json,f
+public/locales/es,d
+public/locales/es/common.json,f
+public/locales/fr,d
+public/locales/fr/common.json,f
+public/locales/pl,d
+public/locales/pl/common.json,f
+public/locales/pt,d
+public/locales/pt/common.json,f
+public/logo-256.svg,f
+public/manifest.json,f
+public/offline.html,f
+public/robots.txt,f
+public/sitemap.xml,f
+public/sw.js,f
+public/wallets,d
+public/wallets/ashigaru.webp,f
+public/wallets/bitcoin-core.webp,f
+public/wallets/bitkit.webp,f
+public/wallets/bluewallet.webp,f
+public/wallets/bull-bitcoin.webp,f
+public/wallets/cake-wallet.webp,f
+public/wallets/electrum.webp,f
+public/wallets/exodus.webp,f
+public/wallets/green.webp,f
+public/wallets/ledger.webp,f
+public/wallets/muun.webp,f
+public/wallets/nunchuk.webp,f
+public/wallets/other.webp,f
+public/wallets/sparrow.webp,f
+public/wallets/trezor.webp,f
+public/wallets/wasabi.webp,f
+public/wasm,d
+public/wasm/boltzmann,d
+public/wasm/boltzmann/boltzmann_rs.d.ts,f
+public/wasm/boltzmann/boltzmann_rs.js,f
+public/wasm/boltzmann/boltzmann_rs_bg.wasm,f
+public/wasm/boltzmann/boltzmann_rs_bg.wasm.d.ts,f
+public/workers,d
+public/workers/boltzmann.worker.js,f
+scripts,d
+scripts/assign-entity-priorities.mjs,f
+scripts/audit20-capture.mjs,f
+scripts/audit20-capture2.mjs,f
+scripts/audit21-capture.mjs,f
+scripts/audit21-header-zoom.mjs,f
+scripts/audit21-input.mjs,f
+scripts/audit21-multisig.mjs,f
+scripts/audit21-stonewall.mjs,f
+scripts/audit21-whirlpool.mjs,f
+scripts/bench-wasm.mjs,f
+scripts/build-boltzmann-wasm-node.sh,f
+scripts/build-boltzmann-wasm.sh,f
+scripts/build-entity-filter.mjs,f
+scripts/build-standalone.sh,f
+scripts/capture-fixtures.mjs,f
+scripts/capture-layout-review.mjs,f
+scripts/enrich-entities.mjs,f
+scripts/enrich-entity-samples.mjs,f
+scripts/fetch-osint-sources.mjs,f
+scripts/generate-sitemap.mjs,f
+scripts/indexnow.sh,f
+scripts/screenshot.mjs,f
+scripts/test-engine.mjs,f
+scripts/test-wasm-stonewall.mjs,f
+scripts/update-ofac.mjs,f
+scripts/validate-entity-data.mjs,f
+scripts/wallet-scan-screenshot.mjs,f
+scripts/wallet-screenshot.mjs,f
+src,d
+src/app,d
+src/app/about,d
+src/app/about/layout.tsx,f
+src/app/about/opengraph-image.tsx,f
+src/app/about/page.tsx,f
+src/app/about/twitter-image.tsx,f
+src/app/agents,d
+src/app/agents/opengraph-image.tsx,f
+src/app/agents/page.tsx,f
+src/app/agents/twitter-image.tsx,f
+src/app/error.tsx,f
+src/app/faq,d
+src/app/faq/layout.tsx,f
+src/app/faq/opengraph-image.tsx,f
+src/app/faq/page.tsx,f
+src/app/faq/twitter-image.tsx,f
+src/app/globals.css,f
+src/app/glossary,d
+src/app/glossary/layout.tsx,f
+src/app/glossary/opengraph-image.tsx,f
+src/app/glossary/page.tsx,f
+src/app/glossary/twitter-image.tsx,f
+src/app/graph,d
+src/app/graph/opengraph-image.tsx,f
+src/app/graph/page.tsx,f
+src/app/graph/twitter-image.tsx,f
+src/app/guide,d
+src/app/guide/opengraph-image.tsx,f
+src/app/guide/page.tsx,f
+src/app/guide/twitter-image.tsx,f
+src/app/layout.tsx,f
+src/app/not-found.tsx,f
+src/app/og-template.tsx,f
+src/app/opengraph-image.tsx,f
+src/app/page.tsx,f
+src/app/setup-guide,d
+src/app/setup-guide/PlatformSections.tsx,f
+src/app/setup-guide/TroubleshootingSection.tsx,f
+src/app/setup-guide/layout.tsx,f
+src/app/setup-guide/opengraph-image.tsx,f
+src/app/setup-guide/page.tsx,f
+src/app/setup-guide/setup-guide-data.ts,f
+src/app/setup-guide/twitter-image.tsx,f
+src/app/twitter-image.tsx,f
+src/app/welcome,d
+src/app/welcome/layout.tsx,f
+src/app/welcome/opengraph-image.tsx,f
+src/app/welcome/page.tsx,f
+src/app/welcome/twitter-image.tsx,f
+src/components,d
+src/components/AddressInput.tsx,f
+src/components/AddressSummary.tsx,f
+src/components/AmbientBackground.tsx,f
+src/components/AnalystView.tsx,f
+src/components/ApiSettings.tsx,f
+src/components/BookmarkButton.tsx,f
+src/components/CexRiskPanel.tsx,f
+src/components/ChainAnalysisPanel.tsx,f
+src/components/ClusterPanel.tsx,f
+src/components/CommonMistakes.tsx,f
+src/components/ConnectionBadge.tsx,f
+src/components/DestinationAlert.tsx,f
+src/components/DestinationOnlyResult.tsx,f
+src/components/DevChainalysisPanel.tsx,f
+src/components/DiagnosticLoader.tsx,f
+src/components/ErrorView.tsx,f
+src/components/ExchangeWarningPanel.tsx,f
+src/components/ExperienceModeToggle.tsx,f
+src/components/ExportButton.tsx,f
+src/components/FindingCard.tsx,f
+src/components/FindingCardTables.tsx,f
+src/components/FindingsTier.tsx,f
+src/components/Footer.tsx,f
+src/components/GraphExplorerPanel.tsx,f
+src/components/GraphSearchBar.tsx,f
+src/components/Header.tsx,f
+src/components/HeroSection.tsx,f
+src/components/InstallPrompt.tsx,f
+src/components/KnowledgeTabBar.tsx,f
+src/components/MempoolDownDialog.tsx,f
+src/components/PageShell.tsx,f
+src/components/PrimaryRecommendation.tsx,f
+src/components/PrivacyNotice.tsx,f
+src/components/PsbtBanner.tsx,f
+src/components/RecentScans.tsx,f
+src/components/RecoveryFlow.tsx,f
+src/components/Remediation.tsx,f
+src/components/ResultsPanel.tsx,f
+src/components/ScanHistory.tsx,f
+src/components/ScoreDisplay.tsx,f
+src/components/ShareButtons.tsx,f
+src/components/ShareCardButton.tsx,f
+src/components/TipJar.tsx,f
+src/components/TipToast.tsx,f
+src/components/TxBreakdownPanel.tsx,f
+src/components/TxSummary.tsx,f
+src/components/cex,d
+src/components/cex/ChainalysisSection.tsx,f
+src/components/cex/OfacSection.tsx,f
+src/components/findingCardConstants.ts,f
+src/components/guide,d
+src/components/guide/CombinedStrategies.tsx,f
+src/components/guide/GuideMistakes.tsx,f
+src/components/guide/MaintenanceSection.tsx,f
+src/components/guide/PrivacyTechniques.tsx,f
+src/components/guide/RecoveryPlaybook.tsx,f
+src/components/guide/WalletComparison.tsx,f
+src/components/history,d
+src/components/history/BookmarkList.tsx,f
+src/components/history/HistoryTab.tsx,f
+src/components/results,d
+src/components/results/DeepAnalysisAddress.tsx,f
+src/components/results/DeepAnalysisTxid.tsx,f
+src/components/results/FindingFilterBar.tsx,f
+src/components/results/FindingsSection.tsx,f
+src/components/results/HeroInfoCard.tsx,f
+src/components/results/InlineSearchBar.tsx,f
+src/components/results/ResultsFooter.tsx,f
+src/components/results/ResultsSidebar.tsx,f
+src/components/results/ScoreAlertBlock.tsx,f
+src/components/results/ScoreWaterfallCollapsible.tsx,f
+src/components/results/ScoringExplainer.tsx,f
+src/components/results/SidebarRecommendations.tsx,f
+src/components/results/SidebarWarnings.tsx,f
+src/components/results/animations.ts,f
+src/components/results/constants.tsx,f
+src/components/settings,d
+src/components/settings/AnalysisSettingsPanel.tsx,f
+src/components/settings/CacheSettingsPanel.tsx,f
+src/components/settings/EntityFilterStatus.tsx,f
+src/components/settings/LocaleSelector.tsx,f
+src/components/settings/NetworkSettings.tsx,f
+src/components/settings/WorkspaceSettingsPanel.tsx,f
+src/components/ui,d
+src/components/ui/ChartErrorBoundary.tsx,f
+src/components/ui/CopyButton.tsx,f
+src/components/ui/GlowCard.tsx,f
+src/components/ui/Spinner.tsx,f
+src/components/ui/Tooltip.tsx,f
+src/components/ui/WalletIcon.tsx,f
+src/components/viz,d
+src/components/viz/CoinJoinChart.tsx,f
+src/components/viz/CoinJoinNode.tsx,f
+src/components/viz/CoinJoinStructure.tsx,f
+src/components/viz/EntityGraph.tsx,f
+src/components/viz/FingerprintTimeline.tsx,f
+src/components/viz/FlowChart.tsx,f
+src/components/viz/FlowLinkTooltip.tsx,f
+src/components/viz/FlowNode.tsx,f
+src/components/viz/GraphExplorer.tsx,f
+src/components/viz/LinkabilityHeatmap.tsx,f
+src/components/viz/PrivacyTimeline.tsx,f
+src/components/viz/ScoreWaterfall.tsx,f
+src/components/viz/SeverityRing.tsx,f
+src/components/viz/TaintPathDiagram.tsx,f
+src/components/viz/TxFlowDiagram.tsx,f
+src/components/viz/UtxoBubbleChart.tsx,f
+src/components/viz/__tests__,d
+src/components/viz/__tests__/viz-smoke.test.tsx,f
+src/components/viz/buildCoinJoinGraph.ts,f
+src/components/viz/buildFlowGraph.ts,f
+src/components/viz/graph,d
+src/components/viz/graph/ExpandedNode.tsx,f
+src/components/viz/graph/GraphAnnotations.tsx,f
+src/components/viz/graph/GraphCanvas.tsx,f
+src/components/viz/graph/GraphEdgeLabels.tsx,f
+src/components/viz/graph/GraphEdges.tsx,f
+src/components/viz/graph/GraphLegend.tsx,f
+src/components/viz/graph/GraphMinimap.tsx,f
+src/components/viz/graph/GraphNodeRenderer.tsx,f
+src/components/viz/graph/GraphSidebar.tsx,f
+src/components/viz/graph/GraphSvgDefs.tsx,f
+src/components/viz/graph/GraphToolbar.tsx,f
+src/components/viz/graph/GraphTooltipContent.tsx,f
+src/components/viz/graph/GraphViewport.tsx,f
+src/components/viz/graph/HoveredEdgeOverlay.tsx,f
+src/components/viz/graph/IOTab.tsx,f
+src/components/viz/graph/NodeBadges.tsx,f
+src/components/viz/graph/NodeExpandButtons.tsx,f
+src/components/viz/graph/NodeLabelAnnotation.tsx,f
+src/components/viz/graph/OutputRow.tsx,f
+src/components/viz/graph/PortRow.tsx,f
+src/components/viz/graph/PrivacySparkline.tsx,f
+src/components/viz/graph/SaveGraphPanel.tsx,f
+src/components/viz/graph/__tests__,d
+src/components/viz/graph/__tests__/auto-trace.test.ts,f
+src/components/viz/graph/__tests__/graph-boltzmann.test.ts,f
+src/components/viz/graph/constants.ts,f
+src/components/viz/graph/deterministicChains.ts,f
+src/components/viz/graph/edge-utils.ts,f
+src/components/viz/graph/focusSpotlight.ts,f
+src/components/viz/graph/icons.tsx,f
+src/components/viz/graph/layout.ts,f
+src/components/viz/graph/portLayout.ts,f
+src/components/viz/graph/privacyGradient.ts,f
+src/components/viz/graph/ricochetDetection.ts,f
+src/components/viz/graph/scriptStyles.ts,f
+src/components/viz/graph/toxicChange.ts,f
+src/components/viz/graph/types.ts,f
+src/components/viz/graph/useAnnotationInteraction.ts,f
+src/components/viz/graph/useChangeOutputDetection.ts,f
+src/components/viz/graph/useEdgeTooltip.ts,f
+src/components/viz/graph/useGraphExplorerState.ts,f
+src/components/viz/graph/useGraphHeatMap.ts,f
+src/components/viz/graph/useGraphLayout.ts,f
+src/components/viz/graph/useKeyboardNavigation.ts,f
+src/components/viz/graph/useLabelEditor.ts,f
+src/components/viz/graph/useNodeDragging.ts,f
+src/components/viz/graph/usePanZoom.ts,f
+src/components/viz/graph/useSaveLoadShare.ts,f
+src/components/viz/shared,d
+src/components/viz/shared/ChartDefs.tsx,f
+src/components/viz/shared/ChartTooltip.tsx,f
+src/components/viz/shared/HeatmapCell.tsx,f
+src/components/viz/shared/HeatmapStatusBlocks.tsx,f
+src/components/viz/shared/addressFormat.ts,f
+src/components/viz/shared/heatmapHelpers.ts,f
+src/components/viz/shared/linkabilityColors.ts,f
+src/components/viz/shared/sankeyTypes.ts,f
+src/components/viz/shared/svgConstants.ts,f
+src/components/viz/taint,d
+src/components/viz/taint/TaintLegend.tsx,f
+src/components/viz/taint/TaintNodeShape.tsx,f
+src/components/viz/taint/TaintTooltipContent.tsx,f
+src/components/viz/taint/taint-graph-builder.ts,f
+src/components/viz/waterfall,d
+src/components/viz/waterfall/WaterfallBar.tsx,f
+src/components/viz/waterfall/buildWaterfallSegments.ts,f
+src/components/wallet,d
+src/components/wallet/CoinSelector.tsx,f
+src/components/wallet/WalletAddressTable.tsx,f
+src/components/wallet/WalletAuditResults.tsx,f
+src/components/wallet/WalletGraphExplorerPanel.tsx,f
+src/components/wallet/WalletLoadingView.tsx,f
+src/components/wallet/WalletTxList.tsx,f
+src/components/wallet/XpubPrivacyWarning.tsx,f
+src/context,d
+src/context/NetworkContext.tsx,f
+src/data,d
+src/data/agents.ts,f
+src/data/entities.json,f
+src/data/exchange-policies.ts,f
+src/data/glossary.ts,f
+src/data/guide,d
+src/data/guide/maintenance.ts,f
+src/data/guide/mistakes.ts,f
+src/data/guide/pathways.ts,f
+src/data/guide/recovery.ts,f
+src/data/guide/wallets.ts,f
+src/data/ofac-addresses.json,f
+src/hooks,d
+src/hooks/__tests__,d
+src/hooks/__tests__/useBookmarks.test.ts,f
+src/hooks/__tests__/useGraphExpansion.test.ts,f
+src/hooks/__tests__/useRecentScans.test.ts,f
+src/hooks/createLocalStorageStore.ts,f
+src/hooks/useAddressAutocomplete.ts,f
+src/hooks/useAnalysis.ts,f
+src/hooks/useAnalysisSettings.ts,f
+src/hooks/useAnalysisState.ts,f
+src/hooks/useBoltzmann.ts,f
+src/hooks/useBookmarks.ts,f
+src/hooks/useChainalysisCheck.ts,f
+src/hooks/useCjLinkabilityView.ts,f
+src/hooks/useClusterAnalysis.ts,f
+src/hooks/useCustomApi.ts,f
+src/hooks/useDevMode.ts,f
+src/hooks/useExperienceMode.ts,f
+src/hooks/useFindingFilters.ts,f
+src/hooks/useFullscreen.ts,f
+src/hooks/useGraphBoltzmann.ts,f
+src/hooks/useGraphExpansion.ts,f
+src/hooks/useHashRouting.ts,f
+src/hooks/useKeyboardNav.ts,f
+src/hooks/useLocalApi.ts,f
+src/hooks/useRecentScans.ts,f
+src/hooks/useSavedGraphs.ts,f
+src/hooks/useTheme.ts,f
+src/hooks/useTorDetection.ts,f
+src/hooks/useUrlState.ts,f
+src/hooks/useWalletAnalysis.ts,f
+src/lib,d
+src/lib/__tests__,d
+src/lib/__tests__/abort-signal.test.ts,f
+src/lib/__tests__/constants.test.ts,f
+src/lib/__tests__/format.test.ts,f
+src/lib/abort-signal.ts,f
+src/lib/analysis,d
+src/lib/analysis/__tests__,d
+src/lib/analysis/__tests__/analysis-settings.test.ts,f
+src/lib/analysis/__tests__/behavioral-rollup.test.ts,f
+src/lib/analysis/__tests__/coin-selection.test.ts,f
+src/lib/analysis/__tests__/cross-heuristic.test.ts,f
+src/lib/analysis/__tests__/detect-input.test.ts,f
+src/lib/analysis/__tests__/entities.test.ts,f
+src/lib/analysis/__tests__/finding-metadata.test.ts,f
+src/lib/analysis/__tests__/golden-cases.test.ts,f
+src/lib/analysis/__tests__/orchestrator.test.ts,f
+src/lib/analysis/__tests__/wallet-audit.test.ts,f
+src/lib/analysis/address-orchestrator.ts,f
+src/lib/analysis/analyze-sync.ts,f
+src/lib/analysis/boltzmann-compute.ts,f
+src/lib/analysis/boltzmann-detection.ts,f
+src/lib/analysis/boltzmann-eligibility.ts,f
+src/lib/analysis/boltzmann-enhance.ts,f
+src/lib/analysis/boltzmann-pool.ts,f
+src/lib/analysis/cex-risk,d
+src/lib/analysis/cex-risk/__tests__,d
+src/lib/analysis/cex-risk/__tests__/extract-addresses.test.ts,f
+src/lib/analysis/cex-risk/__tests__/ofac-check.test.ts,f
+src/lib/analysis/cex-risk/chainalysis-check.ts,f
+src/lib/analysis/cex-risk/extract-addresses.ts,f
+src/lib/analysis/cex-risk/ofac-check.ts,f
+src/lib/analysis/cex-risk/types.ts,f
+src/lib/analysis/chain-trace.ts,f
+src/lib/analysis/chain,d
+src/lib/analysis/chain/__tests__,d
+src/lib/analysis/chain/__tests__/backward.test.ts,f
+src/lib/analysis/chain/__tests__/clustering.test.ts,f
+src/lib/analysis/chain/__tests__/coinjoin-quality.test.ts,f
+src/lib/analysis/chain/__tests__/forward.test.ts,f
+src/lib/analysis/chain/__tests__/joinmarket.test.ts,f
+src/lib/analysis/chain/__tests__/linkability.test.ts,f
+src/lib/analysis/chain/__tests__/peel-chain-trace.test.ts,f
+src/lib/analysis/chain/__tests__/prospective.test.ts,f
+src/lib/analysis/chain/__tests__/spending-patterns.test.ts,f
+src/lib/analysis/chain/__tests__/temporal.test.ts,f
+src/lib/analysis/chain/backward.ts,f
+src/lib/analysis/chain/clustering.ts,f
+src/lib/analysis/chain/coinjoin-quality.ts,f
+src/lib/analysis/chain/entity-proximity.ts,f
+src/lib/analysis/chain/forward.ts,f
+src/lib/analysis/chain/joinmarket.ts,f
+src/lib/analysis/chain/linkability.ts,f
+src/lib/analysis/chain/peel-chain-trace.ts,f
+src/lib/analysis/chain/post-mix-consolidation.ts,f
+src/lib/analysis/chain/prospective.ts,f
+src/lib/analysis/chain/recursive-trace.ts,f
+src/lib/analysis/chain/ricochet-detection.ts,f
+src/lib/analysis/chain/spending-patterns.ts,f
+src/lib/analysis/chain/taint.ts,f
+src/lib/analysis/chain/temporal.ts,f
+src/lib/analysis/chain/trace-maps.ts,f
+src/lib/analysis/cluster,d
+src/lib/analysis/cluster/__tests__,d
+src/lib/analysis/cluster/__tests__/build-cluster.test.ts,f
+src/lib/analysis/cluster/build-cluster.ts,f
+src/lib/analysis/coin-selection.ts,f
+src/lib/analysis/cross-heuristic.ts,f
+src/lib/analysis/cross-heuristic,d
+src/lib/analysis/cross-heuristic/behavioral-rollup.ts,f
+src/lib/analysis/cross-heuristic/coinjoin-suppressions.ts,f
+src/lib/analysis/cross-heuristic/compound-scoring.ts,f
+src/lib/analysis/cross-heuristic/deterministic-cap.ts,f
+src/lib/analysis/cross-heuristic/index.ts,f
+src/lib/analysis/cross-heuristic/utils.ts,f
+src/lib/analysis/cross-heuristic/wallet-rules.ts,f
+src/lib/analysis/detect-input.ts,f
+src/lib/analysis/enrichment.ts,f
+src/lib/analysis/entities.ts,f
+src/lib/analysis/entity-filter,d
+src/lib/analysis/entity-filter/__tests__,d
+src/lib/analysis/entity-filter/__tests__/entity-match.test.ts,f
+src/lib/analysis/entity-filter/__tests__/entity-search.test.ts,f
+src/lib/analysis/entity-filter/__tests__/filter-types.test.ts,f
+src/lib/analysis/entity-filter/data-updater.ts,f
+src/lib/analysis/entity-filter/entity-index.ts,f
+src/lib/analysis/entity-filter/entity-match.ts,f
+src/lib/analysis/entity-filter/entity-search.ts,f
+src/lib/analysis/entity-filter/filter-loader.ts,f
+src/lib/analysis/entity-filter/index.ts,f
+src/lib/analysis/entity-filter/types.ts,f
+src/lib/analysis/finding-metadata.ts,f
+src/lib/analysis/heuristic-registry.ts,f
+src/lib/analysis/heuristics,d
+src/lib/analysis/heuristics/__tests__,d
+src/lib/analysis/heuristics/__tests__/address-reuse.test.ts,f
+src/lib/analysis/heuristics/__tests__/address-type-heuristic.test.ts,f
+src/lib/analysis/heuristics/__tests__/anonymity-set.test.ts,f
+src/lib/analysis/heuristics/__tests__/bip47-notification.test.ts,f
+src/lib/analysis/heuristics/__tests__/bip69.test.ts,f
+src/lib/analysis/heuristics/__tests__/change-detection.test.ts,f
+src/lib/analysis/heuristics/__tests__/cioh.test.ts,f
+src/lib/analysis/heuristics/__tests__/coin-selection.test.ts,f
+src/lib/analysis/heuristics/__tests__/coinbase-detection.test.ts,f
+src/lib/analysis/heuristics/__tests__/coinjoin-premix.test.ts,f
+src/lib/analysis/heuristics/__tests__/coinjoin.test.ts,f
+src/lib/analysis/heuristics/__tests__/consolidation.test.ts,f
+src/lib/analysis/heuristics/__tests__/cpfp.test.ts,f
+src/lib/analysis/heuristics/__tests__/dust-output.test.ts,f
+src/lib/analysis/heuristics/__tests__/entity-detection.test.ts,f
+src/lib/analysis/heuristics/__tests__/entropy.test.ts,f
+src/lib/analysis/heuristics/__tests__/exchange-pattern.test.ts,f
+src/lib/analysis/heuristics/__tests__/fee-analysis.test.ts,f
+src/lib/analysis/heuristics/__tests__/fixtures,d
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses,d
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/bare-multisig.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/batch-withdrawal-143.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/dust-attack-555.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/joinmarket-coinjoin.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/op-return-charley.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/satoshi-genesis-address.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/satoshi-genesis-txs.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/satoshi-genesis-utxos.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/simple-legacy-p2pkh.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/taproot-op-return.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/taproot-script-path.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/wabisabi-coinjoin.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/api-responses/whirlpool-coinjoin.json,f
+src/lib/analysis/heuristics/__tests__/fixtures/tx-factory.ts,f
+src/lib/analysis/heuristics/__tests__/high-activity-address.test.ts,f
+src/lib/analysis/heuristics/__tests__/multisig-detection.test.ts,f
+src/lib/analysis/heuristics/__tests__/op-return.test.ts,f
+src/lib/analysis/heuristics/__tests__/peel-chain.test.ts,f
+src/lib/analysis/heuristics/__tests__/post-mix.test.ts,f
+src/lib/analysis/heuristics/__tests__/recurring-payment.test.ts,f
+src/lib/analysis/heuristics/__tests__/ricochet.test.ts,f
+src/lib/analysis/heuristics/__tests__/round-amount.test.ts,f
+src/lib/analysis/heuristics/__tests__/script-type-mix.test.ts,f
+src/lib/analysis/heuristics/__tests__/spending-analysis.test.ts,f
+src/lib/analysis/heuristics/__tests__/timing.test.ts,f
+src/lib/analysis/heuristics/__tests__/unnecessary-input.test.ts,f
+src/lib/analysis/heuristics/__tests__/utxo-age-spread.test.ts,f
+src/lib/analysis/heuristics/__tests__/utxo-analysis.test.ts,f
+src/lib/analysis/heuristics/__tests__/wallet-fingerprint.test.ts,f
+src/lib/analysis/heuristics/__tests__/witness-analysis.test.ts,f
+src/lib/analysis/heuristics/address-reuse.ts,f
+src/lib/analysis/heuristics/address-type.ts,f
+src/lib/analysis/heuristics/anonymity-set.ts,f
+src/lib/analysis/heuristics/bip47-notification.ts,f
+src/lib/analysis/heuristics/bip69.ts,f
+src/lib/analysis/heuristics/change-detection-signals.ts,f
+src/lib/analysis/heuristics/change-detection.ts,f
+src/lib/analysis/heuristics/cioh.ts,f
+src/lib/analysis/heuristics/coin-selection.ts,f
+src/lib/analysis/heuristics/coinbase-detection.ts,f
+src/lib/analysis/heuristics/coinjoin-detectors.ts,f
+src/lib/analysis/heuristics/coinjoin-findings.ts,f
+src/lib/analysis/heuristics/coinjoin-premix.ts,f
+src/lib/analysis/heuristics/coinjoin.ts,f
+src/lib/analysis/heuristics/combinatorics.ts,f
+src/lib/analysis/heuristics/consolidation.ts,f
+src/lib/analysis/heuristics/dust-output.ts,f
+src/lib/analysis/heuristics/dust-spending.ts,f
+src/lib/analysis/heuristics/entity-detection.ts,f
+src/lib/analysis/heuristics/entropy-math.ts,f
+src/lib/analysis/heuristics/entropy.ts,f
+src/lib/analysis/heuristics/exchange-pattern.ts,f
+src/lib/analysis/heuristics/fee-analysis.ts,f
+src/lib/analysis/heuristics/high-activity-address.ts,f
+src/lib/analysis/heuristics/index.ts,f
+src/lib/analysis/heuristics/multisig-detection.ts,f
+src/lib/analysis/heuristics/multisig-findings.ts,f
+src/lib/analysis/heuristics/op-return.ts,f
+src/lib/analysis/heuristics/peel-chain.ts,f
+src/lib/analysis/heuristics/post-mix.ts,f
+src/lib/analysis/heuristics/recurring-payment.ts,f
+src/lib/analysis/heuristics/ricochet.ts,f
+src/lib/analysis/heuristics/round-amount.ts,f
+src/lib/analysis/heuristics/script-type-mix.ts,f
+src/lib/analysis/heuristics/spending-analysis.ts,f
+src/lib/analysis/heuristics/timing.ts,f
+src/lib/analysis/heuristics/tx-utils.ts,f
+src/lib/analysis/heuristics/types.ts,f
+src/lib/analysis/heuristics/unnecessary-input.ts,f
+src/lib/analysis/heuristics/utxo-age-spread.ts,f
+src/lib/analysis/heuristics/utxo-analysis.ts,f
+src/lib/analysis/heuristics/wallet-fingerprint-helpers.ts,f
+src/lib/analysis/heuristics/wallet-fingerprint.ts,f
+src/lib/analysis/heuristics/witness-analysis.ts,f
+src/lib/analysis/orchestrator.ts,f
+src/lib/analysis/run-address-analysis.ts,f
+src/lib/analysis/run-txid-analysis.ts,f
+src/lib/analysis/wallet-audit.ts,f
+src/lib/api,d
+src/lib/api/__tests__,d
+src/lib/api/__tests__/analysis-cache.test.ts,f
+src/lib/api/__tests__/cached-client.test.ts,f
+src/lib/api/__tests__/client.test.ts,f
+src/lib/api/__tests__/enrich-prevouts.test.ts,f
+src/lib/api/__tests__/fetch-with-retry.test.ts,f
+src/lib/api/__tests__/idb-cache.test.ts,f
+src/lib/api/__tests__/mempool.test.ts,f
+src/lib/api/__tests__/rate-limiter.test.ts,f
+src/lib/api/__tests__/url-diagnostics.test.ts,f
+src/lib/api/analysis-cache.ts,f
+src/lib/api/cached-client.ts,f
+src/lib/api/client.ts,f
+src/lib/api/enrich-prevouts.ts,f
+src/lib/api/fetch-with-retry.ts,f
+src/lib/api/idb-cache.ts,f
+src/lib/api/mempool.ts,f
+src/lib/api/rate-limiter.ts,f
+src/lib/api/types.ts,f
+src/lib/api/url-diagnostics.ts,f
+src/lib/bitcoin,d
+src/lib/bitcoin/__tests__,d
+src/lib/bitcoin/__tests__/address-type.test.ts,f
+src/lib/bitcoin/__tests__/descriptor.test.ts,f
+src/lib/bitcoin/__tests__/multisig.test.ts,f
+src/lib/bitcoin/__tests__/networks.test.ts,f
+src/lib/bitcoin/__tests__/psbt.test.ts,f
+src/lib/bitcoin/address-type.ts,f
+src/lib/bitcoin/descriptor.ts,f
+src/lib/bitcoin/hex.ts,f
+src/lib/bitcoin/multisig.ts,f
+src/lib/bitcoin/networks.ts,f
+src/lib/bitcoin/psbt.ts,f
+src/lib/clipboard.ts,f
+src/lib/constants.ts,f
+src/lib/finding-utils.ts,f
+src/lib/format.ts,f
+src/lib/graph,d
+src/lib/graph/auto-trace-logic.ts,f
+src/lib/graph/autoTrace.ts,f
+src/lib/graph/graph-expansion-ops.ts,f
+src/lib/graph/graph-helpers.ts,f
+src/lib/graph/graph-loader.ts,f
+src/lib/graph/graph-reducer.ts,f
+src/lib/graph/graph-url-codec.ts,f
+src/lib/graph/nodeRelevance.ts,f
+src/lib/graph/saved-graph-types.ts,f
+src/lib/i18n,d
+src/lib/i18n/I18nProvider.tsx,f
+src/lib/i18n/LangAttributeSync.tsx,f
+src/lib/i18n/config.ts,f
+src/lib/recommendations,d
+src/lib/recommendations/__tests__,d
+src/lib/recommendations/__tests__/primary-recommendation.test.ts,f
+src/lib/recommendations/generate-actions.ts,f
+src/lib/recommendations/primary-recommendation.ts,f
+src/lib/recommendations/recommendation-tiers.ts,f
+src/lib/scoring,d
+src/lib/scoring/__tests__,d
+src/lib/scoring/__tests__/score.test.ts,f
+src/lib/scoring/score.ts,f
+src/lib/severity.ts,f
+src/lib/share-card.ts,f
+src/lib/types.ts,f
+src/lib/wallet-icons.ts,f
+src/lib/wallet,d
+src/lib/wallet/scan.ts,f
+tsconfig.json,f
+umbrel,d
+umbrel/app-store,d
+umbrel/app-store/SUBMISSION.md,f
+umbrel/app-store/docker-compose.yml,f
+umbrel/app-store/umbrel-app.yml,f
+umbrel/nginx.conf.template,f
+umbrel/test-mempool-proxy.conf,f
+umbrel/tor-proxy,d
+umbrel/tor-proxy/Dockerfile,f
+umbrel/tor-proxy/package-lock.json,f
+umbrel/tor-proxy/package.json,f
+umbrel/tor-proxy/server.js,f
+vitest.config.hooks.ts,f
+vitest.config.ts,f
+workers,d
+workers/chainalysis-proxy,d
+workers/chainalysis-proxy/README.md,f
+workers/chainalysis-proxy/worker.js,f
+workers/chainalysis-proxy/wrangler.toml,f
+workers/tor-check,d
+workers/tor-check/README.md,f
+workers/tor-check/worker.js,f
+workers/tor-check/wrangler.toml,f

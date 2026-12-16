@@ -1,0 +1,39 @@
+.gitattributes,f
+.gitignore,f
+Readme.md,f
+docs,d
+docs/sample scripts,d
+docs/sample scripts/0. 上料请求.py,f
+docs/sample scripts/0.1 上料请求-结束.py,f
+docs/sample scripts/1. 贴标请求.py,f
+docs/sample scripts/1.1 贴标请求-结束.py,f
+docs/sample scripts/5.拍弯工位A.py,f
+docs/sample scripts/6.拍弯工位B.py,f
+docs/sample scripts/7. 轮廓测长.py,f
+src,d
+src/S7SvrSim.sln,f
+src/S7SvrSim,d
+src/S7SvrSim/App.xaml,f
+src/S7SvrSim/App.xaml.cs,f
+src/S7SvrSim/AssemblyInfo.cs,f
+src/S7SvrSim/MainWindow.xaml,f
+src/S7SvrSim/MainWindow.xaml.cs,f
+src/S7SvrSim/MessageHandlers,d
+src/S7SvrSim/MessageHandlers/MessageNotificationHandler.cs,f
+src/S7SvrSim/Messages,d
+src/S7SvrSim/Messages/MessageNotification.cs,f
+src/S7SvrSim/S7SvrSim.csproj,f
+src/S7SvrSim/Services,d
+src/S7SvrSim/Services/PyScriptRunner.cs,f
+src/S7SvrSim/Services/S7ServerService.cs,f
+src/S7SvrSim/UserControls,d
+src/S7SvrSim/UserControls/HexoCtrl.xaml,f
+src/S7SvrSim/UserControls/HexoCtrl.xaml.cs,f
+src/S7SvrSim/UserControls/OperationsCtrl.xaml,f
+src/S7SvrSim/UserControls/OperationsCtrl.xaml.cs,f
+src/S7SvrSim/ViewModels,d
+src/S7SvrSim/ViewModels/ConfigPyEngineVM.cs,f
+src/S7SvrSim/ViewModels/DBConfigVM.cs,f
+src/S7SvrSim/ViewModels/MainVM.cs,f
+src/S7SvrSim/ViewModels/OperationsVM.cs,f
+src/S7SvrSim/ViewModels/Snap7ServerVM.cs,f

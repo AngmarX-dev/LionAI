@@ -1,0 +1,221 @@
+.reapack-index.conf,f
+.travis.yml,f
+.travis,d
+.travis/deploy.sh,f
+.travis/deploy_key.gpg,f
+Cursor,d
+Cursor/cfillion_Copy current position to clipboard.lua,f
+Cursor/spk77_Move edit cursor back by 1 frame (or 1 beat).eel,f
+Cursor/spk77_Move edit cursor forward by 1 frame (or 1 beat).eel,f
+Cursor/spk77_Move edit cursor to start of current measure.eel,f
+Envelopes,d
+Envelopes/Takes,d
+Envelopes/Takes/spk77_Copy take mute envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Copy take pan envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Copy take pitch envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Copy take volume envelope from selected take to other takes in same group.lua,f
+Envelopes/Takes/spk77_Create take mute envelope from active take to other takes in item.eel,f
+Envelopes/Takes/spk77_Create take pan envelope from active take to other takes in item.eel,f
+Envelopes/Takes/spk77_Create take pan envelope from take pan.eel,f
+Envelopes/Takes/spk77_Create take pitch envelope from active take in other takes in item.eel,f
+Envelopes/Takes/spk77_Create take volume envelope from active take to other takes in item.eel,f
+Envelopes/Takes/spk77_Paste stored take mute envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take mute envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste stored take pan envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take pan envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste stored take pitch envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take pitch envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste stored take vol envelope source to active takes in same group.eel,f
+Envelopes/Takes/spk77_Paste stored take vol envelope source to active takes in selected items.eel,f
+Envelopes/Takes/spk77_Paste take envelopes from active take to other takes.eel,f
+Envelopes/Takes/spk77_Store take envelope source.eel,f
+Envelopes/js_Envelope LFO generator and shaper.lua,f
+Envelopes/spk77_Adjust volume envelope point at mouse cursor via mousewheel.lua,f
+Envelopes/spk77_Compress or expand selected envelope points.lua,f
+Envelopes/spk77_Create envelope points from FX param values.lua,f
+Envelopes/spk77_Delete track FX envelope points in time selection (last focused FX) .lua,f
+Items Editing,d
+Items Editing/Argitoth_Select items with color of selected items.eel,f
+Items Editing/Breeder_spk77_GlueTools.lua,f
+Items Editing/Lokasenna_Insert empty item for each selected track.lua,f
+Items Editing/Mordi_spk77_Sort items by length.lua,f
+"Items Editing/js_Remove all CCs, pitch, channel pressure and program change events from all tracks.lua",f
+Items Editing/spk77_Copy items and store positions.eel,f
+Items Editing/spk77_Glue selected items preserving names.eel,f
+Items Editing/spk77_Paste items and recall positions.eel,f
+Items Editing/spk77_Remove contents of time sel (from selected items).eel,f
+Items Editing/spk77_Replace selected items with item under mouse cursor.lua,f
+Items Editing/spk77_Select every N-th item within time selection.eel,f
+Items Editing/spk77_Select items within time selection on selected tracks.eel,f
+Items Editing/spk77_Split all items at edit cursor.lua,f
+Items Editing/spk77_Split all non-locked MIDI items at edit cursor.lua,f
+Items Editing/spk77_Split all non-locked audio items at edit cursor.lua,f
+Items Editing/spk77_Split and implode items across tracks into takes.eel,f
+Items Editing/spk77_Split selected items at mouse cursor.eel,f
+Items Properties,d
+Items Properties/IXix_delete selected items active take envelopes.lua,f
+Items Properties/spk77_Breeder_PL9_Copy paste item properties (incl BWF).eel,f
+Items Properties/spk77_Export item names and time stamps to text file.lua,f
+Items Properties/spk77_Normalize selected items to given range.eel,f
+Items Properties/spk77_Rename items to track name.eel,f
+Items Properties/spk77_Trim item volumes.eel,f
+MIDI Editor,d
+MIDI Editor/Lokasenna_Chord Helper.lua,f
+MIDI Editor/Lokasenna_Delete all notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Delete note under mouse cursor.lua,f
+MIDI Editor/Lokasenna_Delete selected notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Duplicate selected notes __ semitones higher or lower.lua,f
+MIDI Editor/Lokasenna_Mute all notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Mute selected notes outside the current scale.lua,f
+MIDI Editor/Lokasenna_Set selected note lengths to at least X.lua,f
+MIDI Editor/Mordi-ahmusic_Search selected notes in scale finder.lua,f
+MIDI Editor/Mordi_Search selected notes in chord finder.lua,f
+MIDI Editor/cfillion_Toggle MIDI Preview on Transport Change.lua,f
+MIDI Editor/gofer_spk77_Smooth CCs.eel,f
+MIDI Editor/js_1-sided warp (accelerate) selected events in lane under mouse.lua,f
+MIDI Editor/js_2-sided warp (and stretch) selected events in lane under mouse.lua,f
+MIDI Editor/js_Arch selected events in lane under mouse with linear or power curve.lua,f
+MIDI Editor/js_Arch selected events in lane under mouse with sine curve.lua,f
+MIDI Editor/js_Compress or expand selected CC or velocity events using mousewheel.lua,f
+MIDI Editor/js_Deselect all MIDI except in active channel of active take.lua,f
+MIDI Editor/js_Deselect all events outside time selection (from all tracks).lua,f
+"MIDI Editor/js_Draw linear or curved ramps in real time, chasing start values.lua",f
+MIDI Editor/js_Draw linear or curved ramps in real time.lua,f
+"MIDI Editor/js_Draw sine curve in real time, chasing start values.lua",f
+MIDI Editor/js_Draw sine curve in real time.lua,f
+MIDI Editor/js_Fit all selected events to time selection.lua,f
+MIDI Editor/js_Fit selected events to time selection in lane under mouse.lua,f
+MIDI Editor/js_Fit selected events to time selection in last clicked lane.lua,f
+"MIDI Editor/js_Insert CC or pitch at mouse position, leaving other selected.lua",f
+MIDI Editor/js_Insert linear or shaped ramps between selected CCs or pitches in lane under mouse.lua,f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs in time selection in lane under mouse).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs in time selection in last clicked lane).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs under selected notes in lane under mouse).lua",f
+"MIDI Editor/js_LFO Tool (MIDI editor version, insert CCs under selected notes in last clicked lane).lua",f
+MIDI Editor/js_MIDI Inspector.lua,f
+MIDI Editor/js_MIDI editor LFO generator and shaper.lua,f
+MIDI Editor/js_Move all selected events in active take together with mouse.lua,f
+MIDI Editor/js_Notation - Select all notes that have customized display lengths or positions.lua,f
+MIDI Editor/js_Notation - Set beaming of selected notes to custom rhythm.lua,f
+MIDI Editor/js_Notation - Set display length of selected notes to double and add staccato articulation.lua,f
+MIDI Editor/js_Notation - Set display length of selected notes to quadruple and add staccatissimo articulation.lua,f
+MIDI Editor/js_Notation - Set displayed length of selected notes to custom value.lua,f
+MIDI Editor/js_Option - Selecting single note or CC in active take sets channel for new events.lua,f
+MIDI Editor/js_Option - Switching active take sets channel for new events to channel of existing events.lua,f
+MIDI Editor/js_Remove redundant CCs (from selected events in lane under mouse).lua,f
+MIDI Editor/js_Remove redundant CCs (from selected events in last clicked lane).lua,f
+MIDI Editor/js_Remove redundant CCs.lua,f
+MIDI Editor/js_Run the js_'lane under mouse' script that is selected in toolbar (link this to shortcut and mousewheel).lua,f
+MIDI Editor/js_Select and deselect MIDI notes by step pattern.lua,f
+MIDI Editor/js_Set time selection to selected events in lane under mouse.lua,f
+MIDI Editor/js_Set time selection to selected events in last clicked lane.lua,f
+MIDI Editor/js_Split notes by drawing a line with the mouse.lua,f
+MIDI Editor/js_Split selected notes by drawing a line with the mouse.lua,f
+MIDI Editor/js_Stretch selected events in lane under mouse.lua,f
+MIDI Editor/js_Tilt selected CCs or velocities to mouse position.lua,f
+MIDI Editor/js_Trim notes by drawing a line with the mouse.lua,f
+MIDI Editor/js_Trim selected notes by drawing a line with the mouse.lua,f
+MIDI Editor/js_Zoom MIDI editor to 5 measures at mouse position.lua,f
+MIDI Editor/spk77_Add to selection next note at same pitch.eel,f
+MIDI Editor/spk77_Add to selection previous note at same pitch.eel,f
+MIDI Editor/spk77_MIDI velocity tool.eel,f
+MIDI Editor/spk77_Move edit cursor to start of next note + preview.eel,f
+MIDI Editor/spk77_Move edit cursor to start of next note.eel,f
+MIDI Editor/spk77_Move edit cursor to start of previous measure.eel,f
+MIDI Editor/spk77_Move edit cursor to start of previous note.eel,f
+MIDI Editor/spk77_Remove redundant CCs.eel,f
+MIDI Editor/spk77_Restrict polyphony.eel,f
+MIDI Editor/spk77_Select all MIDI notes and events right of cursor.eel,f
+MIDI Editor/spk77_Set random velocities for selected notes.eel,f
+MIDI Editor/spk77_Split selected takes to MIDI notes boundaries.eel,f
+Markers,d
+Markers/cfillion_Insert regions at markers and vice versa in time selection.lua,f
+Markers/daxliniere_Live recording take commenter.lua,f
+Markers/spk77_Duplicate previous marker.lua,f
+Markers/spk77_Move nearest marker to edit cursor.eel,f
+README.md,f
+Regions,d
+Regions/HeDa_RegionMatrixAutoTrack.lua,f
+Regions/spk77_Create regions (with tail) from selected items.lua,f
+Stretch Markers,d
+Stretch Markers/Argitoth_Split selected items at stretch markers.eel,f
+Stretch Markers/spk77_Copy stretch markers from selected item to other items in group.eel,f
+Stretch Markers/spk77_Quantize stretch markers.eel,f
+Takes Properties,d
+Takes Properties/Argitoth_Convert all takes pitch to rate.eel,f
+Takes Properties/Argitoth_Convert all takes rate to pitch.eel,f
+Takes Properties/Mordi_Add count of same-named takes to selected takes names (starting from 1).lua,f
+Takes Properties/Mordi_Move first character of active takes name to end (on selected items).lua,f
+Takes Properties/Mordi_Set selected items active takes name to track name.lua,f
+Takes Properties/Nagasaki45_Randomize active takes pan in selected items.lua,f
+Takes Properties/cfillion_Toggle take FX 1 bypass for selected items.lua,f
+Takes Properties/cfillion_Toggle take FX 2 bypass for selected items.lua,f
+Takes Properties/cfillion_Toggle take FX 3 bypass for selected items.lua,f
+Takes Properties/cfillion_Toggle take FX 4 bypass for selected items.lua,f
+Takes Properties/cfillion_Toggle take FX 5 bypass for selected items.lua,f
+Takes Properties/cfillion_Toggle take FX bypass for selected items.lua,f
+Takes Properties/spk77_Pan active takes randomly.eel,f
+Takes Properties/spk77_Randomize active takes pitch in selected items.eel,f
+Takes Properties/spk77_Reset takes pan to center.eel,f
+Time Selection,d
+Time Selection/spk77_Set time selection from edit cursor to end of items.eel,f
+Time Selection/spk77_Set time selection from edit cursor to end of selected tracks.eel,f
+Time Selection/spk77_Set time selection to item fade-in.lua,f
+Time Selection/spk77_Set time selection to item fade-out.lua,f
+Tracks Properties,d
+Tracks Properties/Argitoth_Set number of channels for selected tracks.eel,f
+Tracks Properties/cfillion_Bypass all input FX for selected tracks.lua,f
+Tracks Properties/cfillion_Explode selected tracks to mono tracks.lua,f
+Tracks Properties/cfillion_Select destination tracks of selected tracks sends recursively.lua,f
+Tracks Properties/cfillion_Toggle track FX bypass by name.lua,f
+Tracks Properties/js_Autoincrement MIDI send channels of selected tracks.lua,f
+Tracks Properties/js_Propagate note names of last clicked track to all selected tracks.lua,f
+Tracks Properties/js_Set MIDI send channel of selected tracks to channel of existing MIDI events in track.lua,f
+Tracks Properties/spk77_Adjust all receive volumes on selected track by x dB.eel,f
+Tracks Properties/spk77_Adjust all send volumes on selected track by x dB.eel,f
+Tracks Properties/spk77_Rename tracks after first program change (for General MIDI).eel,f
+Tracks Properties/spk77_Reset all tracks pan.eel,f
+Tracks Properties/spk77_Reset all tracks volume.eel,f
+Tracks Properties/spk77_Set pan for selected tracks.lua,f
+Tracks Properties/spk77_Set solo for send 1.lua,f
+Tracks Properties/spk77_Set solo for send 2.lua,f
+Tracks Properties/spk77_Set solo for send 3.lua,f
+Tracks Properties/spk77_Set solo for send 4.lua,f
+Tracks Properties/spk77_Set solo for send 5.lua,f
+Tracks Properties/spk77_Set solo for send X.lua,f
+Tracks Properties/spk77_Set track names to first item (active take) name.eel,f
+Tracks Properties/spk77_Set track names to source filename (remove extension).eel,f
+Tracks Properties/spk77_Set volume for selected tracks.lua,f
+Tracks Properties/spk77_Sexan_Folder Record and Monitor Arm To Children.lua,f
+Various,d
+Various/Airon_Colour Swatch.lua,f
+Various/HeDa_AutoSend.lua,f
+Various/HeDa_Crop Region to selected item.lua,f
+Various/HeDa_View Scroll Bottom.lua,f
+Various/HeDa_View Scroll Top.lua,f
+Various/JamesHE_Audition Takes of Selected items.eel,f
+Various/JamesHE_Comps Display.eel,f
+Various/JamesHE_gfx and string functions.eel,f
+Various/PL9_Source Time Position Tool.eel,f
+Various/cfillion_Interactive ReaScript.lua,f
+Various/cfillion_Song Switcher (next).lua,f
+Various/cfillion_Song Switcher (previous).lua,f
+Various/cfillion_Song Switcher (reset).lua,f
+Various/cfillion_Song Switcher.lua,f
+Various/sexan_Project time counter.lua,f
+Various/spk77_Clock.eel,f
+Various/spk77_Convert MIDI notes to stretch markers.eel,f
+Various/spk77_Convert stretch markers to MIDI notes.eel,f
+Various/spk77_Info display (mouse cursor context).eel,f
+Various/spk77_Insert empty space at time selection (prevent moving locked items).eel,f
+Various/spk77_Time display tool.eel,f
+Various/spk77_Track FX selector.eel,f
+Various/spk77_Track IO mixer.lua,f
+Various/spk77_Track IO mixer,d
+Various/spk77_Track IO mixer/spk77_class_function.lua,f
+Various/spk77_Track IO mixer/spk77_menu class_function.lua,f
+Various/spk77_Track IO mixer/spk77_mouse_function.lua,f
+Various/spk77_Track IO mixer/spk77_reaper track_function.lua,f
+Various/spk77_Track IO mixer/spk77_slider class_function.lua,f
+Various/spk77_Track IO mixer/spk77_volthumb_47x21.png,f
+index.xml,f

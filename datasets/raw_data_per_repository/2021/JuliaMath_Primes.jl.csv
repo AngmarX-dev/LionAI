@@ -1,0 +1,17 @@
+.gitignore,f
+.travis.yml,f
+LICENSE.md,f
+Project.toml,f
+README.md,f
+appveyor.yml,f
+docs,d
+docs/Project.toml,f
+docs/make.jl,f
+docs/src,d
+docs/src/api.md,f
+docs/src/index.md,f
+src,d
+src/Primes.jl,f
+src/factorization.jl,f
+test,d
+test/runtests.jl,f

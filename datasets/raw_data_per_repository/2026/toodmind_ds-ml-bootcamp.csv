@@ -1,0 +1,1068 @@
+.github,d
+.github/workflows,d
+.github/workflows/track_assignments.yml,f
+.gitignore,f
+ADAM IBRAHIM,d
+ADAM IBRAHIM/Assignment Five,d
+ADAM IBRAHIM/Assignment Five/mail_l7_dataset.csv,f
+ADAM IBRAHIM/Assignment Four,d
+ADAM IBRAHIM/Assignment Four/car_l3_clean_ready.csv,f
+ADAM IBRAHIM/Assignment Six,d
+ADAM IBRAHIM/Assignment Six/spending_clustering.py,f
+ADAM IBRAHIM/Assignment Six/spending_l9_dataset.csv,f
+ADAM IBRAHIM/Assignment Six/spending_labeled_clusters.csv,f
+ADAM IBRAHIM/Assignment Six/spending_reflection.md,f
+README.md,f
+assignment,d
+assignment/final_project.md,f
+assignment/lesson-five.md,f
+assignment/lesson-four.md,f
+assignment/lesson-one.md,f
+assignment/lesson-six.md,f
+assignment/lesson-three.md,f
+assignment/lessone-two.md,f
+assignment_simples,d
+assignment_simples/lesson.md,f
+certifications,d
+certifications/README.md,f
+codes,d
+codes/lesson-five.py,f
+codes/lesson-three.py,f
+dataset,d
+dataset/car_l3_dataset.csv,f
+dataset/clean_house_l5_dataset.csv,f
+dataset/house_l3_dataset.csv,f
+deployment,d
+deployment/app.py,f
+deployment/client,d
+deployment/client/.gitignore,f
+deployment/client/README.md,f
+deployment/client/bun.lock,f
+deployment/client/components.json,f
+deployment/client/eslint.config.mjs,f
+deployment/client/next.config.ts,f
+deployment/client/package-lock.json,f
+deployment/client/package.json,f
+deployment/client/postcss.config.mjs,f
+deployment/client/public,d
+deployment/client/public/file.svg,f
+deployment/client/public/globe.svg,f
+deployment/client/public/next.svg,f
+deployment/client/public/vercel.svg,f
+deployment/client/public/window.svg,f
+deployment/client/src,d
+deployment/client/src/app,d
+deployment/client/src/app/favicon.ico,f
+deployment/client/src/app/globals.css,f
+deployment/client/src/app/layout.tsx,f
+deployment/client/src/app/page.tsx,f
+deployment/client/src/components,d
+deployment/client/src/components/ModelInfo.tsx,f
+deployment/client/src/components/ui,d
+deployment/client/src/components/ui/alert-dialog.tsx,f
+deployment/client/src/components/ui/badge.tsx,f
+deployment/client/src/components/ui/button.tsx,f
+deployment/client/src/components/ui/card.tsx,f
+deployment/client/src/components/ui/chart.tsx,f
+deployment/client/src/components/ui/input.tsx,f
+deployment/client/src/components/ui/label.tsx,f
+deployment/client/src/components/ui/progress.tsx,f
+deployment/client/src/components/ui/select.tsx,f
+deployment/client/src/components/ui/slider.tsx,f
+deployment/client/src/lib,d
+deployment/client/src/lib/utils.ts,f
+deployment/client/tsconfig.json,f
+deployment/model.py,f
+deployment/models,d
+deployment/models/house_scaler.pkl,f
+deployment/models/lr_model.joblib,f
+deployment/models/rf_model.joblib,f
+deployment/models/train_columns.json,f
+deployment/processing.py,f
+deployment/utils.py,f
+images,d
+images/cats-dogs.png,f
+images/image-1.png,f
+images/image-10.png,f
+images/image-2.png,f
+images/image-3.png,f
+images/image-4.png,f
+images/image-5.png,f
+images/image-6.png,f
+images/image-7.png,f
+images/image-8.png,f
+images/image-9.png,f
+images/image11.png,f
+images/ml.png,f
+lessons,d
+lessons/0-stone-age.md,f
+lessons/lesson-eight.md,f
+lessons/lesson-four.md,f
+lessons/lesson-one.md,f
+lessons/lesson-three.md,f
+lessons/lesson-two.md,f
+submissions,d
+submissions/000.example,d
+submissions/000.example/assignment-1,d
+submissions/000.example/assignment-1/REAMDE.md,f
+submissions/000.example/assignment-1/quiz.csv,f
+submissions/000.example/assignment-1/research.md,f
+submissions/ADAM IBRAHIM,d
+submissions/ADAM IBRAHIM/Assignment Five,d
+submissions/ADAM IBRAHIM/Assignment Five/Reflection_paper.docx,f
+submissions/ADAM IBRAHIM/Assignment Five/spam_detection.py,f
+submissions/ADAM IBRAHIM/Assignment Four,d
+submissions/ADAM IBRAHIM/Assignment Four/house_price_prediction.py,f
+submissions/ADAM IBRAHIM/Assignment Four/reflection_paper.md,f
+submissions/ADAM IBRAHIM/Assignment One,d
+submissions/ADAM IBRAHIM/Assignment One/(Assignment One) Research Paper for Lesson one.docx,f
+submissions/ADAM IBRAHIM/Assignment Three,d
+submissions/ADAM IBRAHIM/Assignment Three/Reflection.md,f
+submissions/ADAM IBRAHIM/Assignment Three/car_l3_clean_ready.csv,f
+submissions/ADAM IBRAHIM/Assignment Three/car_l3_dataset.csv,f
+submissions/ADAM IBRAHIM/Assignment Three/l3_preprocess.py,f
+submissions/ADAM IBRAHIM/Assignment Three/requirements.txt,f
+submissions/ADAM IBRAHIM/Assignment Two,d
+submissions/ADAM IBRAHIM/Assignment Two/(Assignment Two) Research Paper (Football Match Scores Dataset 2025).docx,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/README.md,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/api,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/api/__pycache__,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/api/__pycache__/app.cpython-313.pyc,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/api/app.py,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/dataset,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/dataset/used_car_price_dataset.csv,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/final_project.md,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/frontend,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/frontend/index.html,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/models,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/models/best_model.pkl,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/procfile,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/project_paper.md,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/requirements.txt,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/src,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/src/__pycache__,d
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/src/__pycache__/utils.cpython-313.pyc,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/src/predict.py,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/src/train.py,f
+submissions/ADAM IBRAHIM/FINAL PRJECT DEPLOYMENT/src/utils.py,f
+submissions/ADAM IBRAHIM/README.md,f
+submissions/Abdalla-hiil,d
+submissions/Abdalla-hiil/Assignment_1,d
+submissions/Abdalla-hiil/Assignment_1/README.md,f
+submissions/Abdalla-hiil/Assignment_1/Research_Assignment_introduction_of_DS_and_ML.md,f
+submissions/Abdalla-hiil/Assignment_2,d
+submissions/Abdalla-hiil/Assignment_2/Digital Habits and Student Well-being.csv,f
+submissions/Abdalla-hiil/Assignment_2/Research_paper.md,f
+submissions/Abdalla-hiil/Assignment_3,d
+submissions/Abdalla-hiil/Assignment_3/car_l3_preprocessing.py,f
+submissions/Abdalla-hiil/Assignment_3/reflection.md,f
+submissions/Abdalla-hiil/Assignment_4,d
+submissions/Abdalla-hiil/Assignment_4/house_price_prediction.ipynb,f
+submissions/Abdalla-hiil/Assignment_4/reflection.md,f
+submissions/Abdalla-hiil/Assignment_5,d
+submissions/Abdalla-hiil/Assignment_5/Reflection.md,f
+submissions/Abdalla-hiil/Assignment_5/mail_l7_dataset.csv,f
+submissions/Abdalla-hiil/Assignment_5/spam_detection.ipynb,f
+submissions/Abdalla-hiil/Assignment_6,d
+submissions/Abdalla-hiil/Assignment_6/spending_clustering.ipynb,f
+submissions/Abdalla-hiil/Assignment_6/spending_labeled_clusters.csv,f
+submissions/Abdalla-hiil/Assignment_6/spending_reflection.md,f
+submissions/Abdalla-hiil/Final project,d
+submissions/Abdalla-hiil/Final project/README.md,f
+submissions/Abdalla-hiil/README.md,f
+submissions/Abdiazizb11,d
+submissions/Abdiazizb11/Assignment 1,d
+submissions/Abdiazizb11/Assignment 1/Research.md,f
+submissions/Abdiazizb11/Assignment 2,d
+submissions/Abdiazizb11/Assignment 2/ResearchPaper.md,f
+submissions/Abdiazizb11/Assignment 2/data.csv,f
+submissions/Abdiazizb11/Assignment 3,d
+submissions/Abdiazizb11/Assignment 3/car_l3_clean_ready.csv,f
+submissions/Abdiazizb11/Assignment 3/l3_preprocess.py,f
+submissions/Abdiazizb11/Assignment 3/refelection.md,f
+submissions/Abdiazizb11/Assignment 3/requirments.txt,f
+submissions/Abdiazizb11/Assignment 4,d
+submissions/Abdiazizb11/Assignment 4/clean_house_l5_dataset.csv,f
+submissions/Abdiazizb11/Assignment 4/house_price_prediction1.ipynb,f
+submissions/Abdiazizb11/Assignment 4/reflection_paper.md,f
+submissions/Abdiazizb11/Assignment 5,d
+submissions/Abdiazizb11/Assignment 5/mail_l7_dataset.csv,f
+submissions/Abdiazizb11/Assignment 5/reflection_paper.md,f
+submissions/Abdiazizb11/Assignment 5/spam_detection.ipynb,f
+submissions/Abdiazizb11/Assignment 6,d
+submissions/Abdiazizb11/Assignment 6/spending_clustering.ipynb,f
+submissions/Abdiazizb11/Assignment 6/spending_l9_dataset.csv,f
+submissions/Abdiazizb11/Assignment 6/spending_labeled_clusters.csv,f
+submissions/Abdiazizb11/Assignment 6/spending_reflection.md,f
+submissions/Abdikani-Farah,d
+submissions/Abdikani-Farah/README.md,f
+submissions/Abdikani-Farah/assigment1,d
+submissions/Abdikani-Farah/assigment1/README.md,f
+submissions/Abdikani-Farah/assigment1/Research-ML.md,f
+submissions/Abdilaahi0190,d
+submissions/Abdilaahi0190/Assignment_One,d
+submissions/Abdilaahi0190/Assignment_One/lesson-one-solution.md,f
+submissions/Abdilaahi0190/Assignment_Two,d
+submissions/Abdilaahi0190/Assignment_Two/lesson-two-solution.md,f
+submissions/Abdilaahi0190/Assignment_Two/library_books.csv,f
+submissions/Abdilaahi0190/Assignment_Two/library_research_paper.md,f
+submissions/Abdilaahi0190/README.md,f
+submissions/Abdiladiif-Abdisamed,d
+submissions/Abdiladiif-Abdisamed/AssignmentFour,d
+submissions/Abdiladiif-Abdisamed/AssignmentFour/Employee.csv,f
+submissions/Abdiladiif-Abdisamed/AssignmentFour/Employees_Clean.csv,f
+submissions/Abdiladiif-Abdisamed/AssignmentFour/app.py,f
+submissions/Abdiladiif-Abdisamed/AssignmentFour/readme.md,f
+submissions/Abdiladiif-Abdisamed/AssignmentOne,d
+submissions/Abdiladiif-Abdisamed/AssignmentOne/readme.md,f
+submissions/Abdiladiif-Abdisamed/AssignmentOne/research.md,f
+submissions/Abdiladiif-Abdisamed/AssignmentThree,d
+submissions/Abdiladiif-Abdisamed/AssignmentThree/Employee.csv,f
+submissions/Abdiladiif-Abdisamed/AssignmentThree/Employees_Clean.csv,f
+submissions/Abdiladiif-Abdisamed/AssignmentThree/app.py,f
+submissions/Abdiladiif-Abdisamed/AssignmentThree/readme.md,f
+submissions/Abdiladiif-Abdisamed/AssignmentTwo,d
+submissions/Abdiladiif-Abdisamed/AssignmentTwo/Employee.csv,f
+submissions/Abdiladiif-Abdisamed/AssignmentTwo/readme.md,f
+submissions/Abdiladiif-Abdisamed/readme.md,f
+submissions/Abdinajib Hussein Mohamed,d
+submissions/Abdinajib Hussein Mohamed/Assignment-1,d
+submissions/Abdinajib Hussein Mohamed/Assignment-1/Assignment-01,f
+submissions/Abdinajib Hussein Mohamed/Assignment-1/README.md,f
+submissions/Abdinajib Hussein Mohamed/Assignment-2,d
+submissions/Abdinajib Hussein Mohamed/Assignment-2/Assigmen-02.md,f
+submissions/Abdinajib Hussein Mohamed/Assignment-2/README.md,f
+submissions/Abdinajib Hussein Mohamed/Assignment-2/dataset.csv,f
+submissions/Abdinajib Hussein Mohamed/Assignment-3,d
+submissions/Abdinajib Hussein Mohamed/Assignment-3/README.md,f
+submissions/Abdinajib Hussein Mohamed/Assignment-3/Reflection.md,f
+submissions/Abdinajib Hussein Mohamed/Assignment-3/app.py,f
+submissions/Abdinajib Hussein Mohamed/Assignment-3/car_l3_clean_ready.csv,f
+submissions/Abdinajib Hussein Mohamed/Assignment-3/car_l3_dataset.csv,f
+submissions/Abdinajib Hussein Mohamed/Assignment-3/requirements.txt,f
+submissions/Abdinajib Hussein Mohamed/README.md,f
+submissions/Abdirahman-Ceimoy,d
+submissions/Abdirahman-Ceimoy/Readme.md,f
+submissions/Abdirahman-Ceimoy/assgment-one,d
+submissions/Abdirahman-Ceimoy/assgment-one/assignment_1_introduction_to_machine_learning.md,f
+submissions/Abdirahman-Ceimoy/assgment-three,d
+submissions/Abdirahman-Ceimoy/assgment-three/car_l3_clean_ready.csv,f
+submissions/Abdirahman-Ceimoy/assgment-three/car_l3_dataset.csv,f
+submissions/Abdirahman-Ceimoy/assgment-three/car_l3_dataset.py,f
+submissions/Abdirahman-Ceimoy/assgment-two,d
+submissions/Abdirahman-Ceimoy/assgment-two/assgment_two_ Data Foundations for Machine Learning,f
+submissions/Abdirahman-Ceimoy/assignment-four,d
+submissions/Abdirahman-Ceimoy/assignment-four/(This reflection and analysis.md,f
+submissions/Abdirahman-Ceimoy/assignment-four/house_price_prediction.ipynb,f
+submissions/Abdirahman-Hassan,d
+submissions/Abdirahman-Hassan/Abdirahman--Yusuf,d
+submissions/Abdirahman-Hassan/Abdirahman--Yusuf/Assignment1,d
+submissions/Abdirahman-Hassan/Abdirahman--Yusuf/Assignment1/README.md,f
+submissions/Abdirahman-Hassan/Abdirahman--Yusuf/Assignment1/assignmentone.md,f
+submissions/Abdisalaam-12,d
+submissions/Abdisalaam-12/Assignment-Five,d
+submissions/Abdisalaam-12/Assignment-Five/reflection_paper.md,f
+submissions/Abdisalaam-12/Assignment-Five/spam_detection.ipynb,f
+submissions/Abdisalaam-12/Assignment-Four,d
+submissions/Abdisalaam-12/Assignment-Four/house_price_prediction.ipynb,f
+submissions/Abdisalaam-12/Assignment-Four/reflection_paper.md,f
+submissions/Abdisalaam-12/Assignment-Six,d
+submissions/Abdisalaam-12/Assignment-Six/spending_clustering.ipynb,f
+submissions/Abdisalaam-12/Assignment-Six/spending_labeled_clusters.csv,f
+submissions/Abdisalaam-12/Assignment-Six/spending_reflection.md,f
+submissions/Abdisalaam-12/Assignment-Three,d
+submissions/Abdisalaam-12/Assignment-Three/car_l3_clean_ready.csv,f
+submissions/Abdisalaam-12/Assignment-Three/car_l3_dataset.csv,f
+submissions/Abdisalaam-12/Assignment-Three/l3_preprocess.py,f
+submissions/Abdisalaam-12/Assignment-Three/reflection.md,f
+submissions/Abdisalaam-12/Assignment-Three/requirements.txt,f
+submissions/Abdisalaam-12/Assignment-Two,d
+submissions/Abdisalaam-12/Assignment-Two/README.md,f
+submissions/Abdisalaam-12/Assignment-Two/Research_Paper_Internet_Usage_and_Grades.md,f
+submissions/Abdisalaam-12/Assignment-Two/Student_Internet_Usage_Dataset.csv,f
+submissions/Abdisalaam-12/Assignment-one,d
+submissions/Abdisalaam-12/Assignment-one/ASSIGNMENT-ONE,f
+submissions/Abdisalaam-12/Assignment-one/README.md,f
+submissions/Abdisalaam-12/README.md,f
+submissions/Abdulaahi_Ahmed_Jimaale,d
+submissions/Abdulaahi_Ahmed_Jimaale/lesson-one.md,f
+submissions/Abdulkadir,d
+submissions/Abdulkadir/Assigment Five,d
+submissions/Abdulkadir/Assigment Five/# Reflection Paper – Spam Detection.txt,f
+submissions/Abdulkadir/Assigment Five/.ipynb_checkpoints,d
+submissions/Abdulkadir/Assigment Five/.ipynb_checkpoints/spam_detection-checkpoint.ipynb,f
+submissions/Abdulkadir/Assigment Five/.vscode,d
+submissions/Abdulkadir/Assigment Five/.vscode/settings.json,f
+submissions/Abdulkadir/Assigment Five/mail_l7_dataset.csv,f
+submissions/Abdulkadir/Assigment Five/spam_detection.ipynb,f
+submissions/Abdulkadir/Assigment Five/spam_detection.py,f
+submissions/Abdulkadir/Assigment Four,d
+submissions/Abdulkadir/Assigment Four/.ipynb_checkpoints,d
+submissions/Abdulkadir/Assigment Four/.ipynb_checkpoints/house_price_prediction-checkpoint.ipynb,f
+submissions/Abdulkadir/Assigment Four/clean_house_dataset.csv,f
+submissions/Abdulkadir/Assigment Four/house_price_prediction.ipynb,f
+submissions/Abdulkadir/Assigment Four/reflection_paper.md,f
+submissions/Abdulkadir/Assigment One,d
+submissions/Abdulkadir/Assigment One/Assigment One.pdf,f
+submissions/Abdulkadir/Assigment Three,d
+submissions/Abdulkadir/Assigment Three/Reflection on Data Cleaning.md,f
+submissions/Abdulkadir/Assigment Three/car_l3_clean_ready.csv,f
+submissions/Abdulkadir/Assigment Three/l3_preprocess.py,f
+submissions/Abdulkadir/Assigment Three/requirements.txt for Car Data.txt,f
+submissions/Abdulkadir/Assigment Two,d
+submissions/Abdulkadir/Assigment Two/Resarch Paper(Assigment Two).pdf,f
+submissions/Abdulkadir/Assigment Two/Work place health prediction.csv,f
+submissions/Alisalad,d
+submissions/Alisalad/Assignment-01,d
+submissions/Alisalad/Assignment-01/READme.md,f
+submissions/Alisalad/Assignment-01/lesson-one.md,f
+submissions/Alisalad/Assignment-03,d
+submissions/Alisalad/Assignment-03/README.md,f
+submissions/Alisalad/Assignment-03/car_l3_clean_ready.csv,f
+submissions/Alisalad/Assignment-03/car_l3_dataset.csv,f
+submissions/Alisalad/Assignment-03/l3_preprocess.py,f
+submissions/Alisalad/Assignment-03/reflection.md,f
+submissions/Alisalad/Assignment-03/requirements.txt,f
+submissions/Alisalad/Assignment-04,d
+submissions/Alisalad/Assignment-04/README.md,f
+submissions/Alisalad/Assignment-04/clean_house_dataset.csv,f
+submissions/Alisalad/Assignment-04/house_price_prediction.ipynb,f
+submissions/Alisalad/Assignment-04/reflection_paper.md,f
+submissions/Alisalad/Assignment-05,d
+submissions/Alisalad/Assignment-05/README.md,f
+submissions/Alisalad/Assignment-05/mail_l7_dataset.csv,f
+submissions/Alisalad/Assignment-05/reflection_paper.md,f
+submissions/Alisalad/Assignment-05/spam_detection.ipynb,f
+submissions/Alisalad/Assignment-o2,d
+submissions/Alisalad/Assignment-o2/Assignment-02,d
+submissions/Alisalad/Assignment-o2/Assignment-02/Mog_Transport_Clean.csv,f
+submissions/Alisalad/Assignment-o2/Assignment-02/lesson-two.py,f
+submissions/Alisalad/Assignment-o2/Assignment-02/research_paper.md,f
+submissions/Alisalad/Assignment-o2/Mog_Transport_Clean.csv,f
+submissions/Alisalad/Assignment-o2/lesson-two.py,f
+submissions/Alisalad/Assignment-o2/research_paper.md,f
+submissions/Anas--Abdulahi--Abdirahman,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-five,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-five/README.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-five/reflection_paper.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-five/spam_detection.ipynb,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-four,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-four/README.MD,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-four/house_price_prediction.py,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-four/reflection_paper.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-six,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-six/README.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-six/spending_clustering.ipynb,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-six/spending_labeled_clusters.csv,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-six/spending_reflection.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three/PRACTICE FOLDER,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three/PRACTICE FOLDER/app.py,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three/PRACTICE FOLDER/car_clean_l3_dataset.csv,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three/PRACTICE FOLDER/car_l3_dataset.csv,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three/PRACTICE FOLDER/reflection.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three/PRACTICE FOLDER/requirements.txt,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/Assignment-three/README.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/assignment-one,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/assignment-one/assignment-one.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/assignment-two,d
+submissions/Anas--Abdulahi--Abdirahman/Assignments/assignment-two/assignment-two.md,f
+submissions/Anas--Abdulahi--Abdirahman/Assignments/assignment-two/dataset.CSV,f
+submissions/Anas--Abdulahi--Abdirahman/README.md,f
+submissions/AsmoDegan,d
+submissions/AsmoDegan/assignment-1,d
+submissions/AsmoDegan/assignment-1/assignment-1.md,f
+submissions/Assignment 1.md,f
+submissions/Assignment-1-Ahmed-Jama,d
+submissions/Assignment-1-Ahmed-Jama/Assignment-1,d
+submissions/Assignment-1-Ahmed-Jama/Assignment-1/Assignment-1.md,f
+submissions/Assignment-1-Ahmed-Jama/Assignment-1/Readme.md,f
+submissions/AtikaIsseAli,d
+submissions/AtikaIsseAli/Assigment-three,d
+submissions/AtikaIsseAli/Assigment-three/car_l3_clean_ready.csv,f
+submissions/AtikaIsseAli/Assigment-three/car_l3_dataset.csv,f
+submissions/AtikaIsseAli/Assigment-three/l3_preprocess.py,f
+submissions/AtikaIsseAli/Assigment-three/reflection.md,f
+submissions/AtikaIsseAli/Assigment-three/requirements.txt,f
+submissions/AtikaIsseAli/AssigmentOne,f
+submissions/AtikaIsseAli/Assignment-Six,d
+submissions/AtikaIsseAli/Assignment-Six/customers_l9_dataset.csv,f
+submissions/AtikaIsseAli/Assignment-Six/spending_clustering.ipynb,f
+submissions/AtikaIsseAli/Assignment-Six/spending_labeled_clusters.csv,f
+submissions/AtikaIsseAli/Assignment-Six/spending_reflection.md,f
+submissions/AtikaIsseAli/Assignment-five,d
+submissions/AtikaIsseAli/Assignment-five/mail_l7_dataset.csv,f
+submissions/AtikaIsseAli/Assignment-five/reflection_paper.md,f
+submissions/AtikaIsseAli/Assignment-five/spam_detection.ipynb,f
+submissions/AtikaIsseAli/AssignmentTwo.md,f
+submissions/AtikaIsseAli/AssignmentTwo,d
+submissions/AtikaIsseAli/AssignmentTwo/student_data.csv,f
+submissions/AtikaIsseAli/Final_Project,d
+submissions/AtikaIsseAli/Final_Project/README.md,f
+submissions/AtikaIsseAli/README.md,f
+submissions/AtikaIsseAli/assigment-four,d
+submissions/AtikaIsseAli/assigment-four/house_price_prediction.ipynb,f
+submissions/AtikaIsseAli/assigment-four/reflection_paper.md,f
+submissions/AweisAliElmi,d
+submissions/AweisAliElmi/Assignment1,d
+submissions/AweisAliElmi/Assignment1/Research_ML_Intro.md,f
+submissions/AweisAliElmi/Assignment2,d
+submissions/AweisAliElmi/Assignment2/Customer Water Consumption Dataset.csv,f
+submissions/AweisAliElmi/Assignment2/README.md,f
+submissions/AweisAliElmi/Assignment2/Research_Paper.md,f
+submissions/AweisAliElmi/Assignment3,d
+submissions/AweisAliElmi/Assignment3/README.md,f
+submissions/AweisAliElmi/Assignment3/car_l3_clean_ready.csv,f
+submissions/AweisAliElmi/Assignment3/car_l3_dataset.csv,f
+submissions/AweisAliElmi/Assignment3/l3_preprocess.py,f
+submissions/AweisAliElmi/Assignment3/reflection.md,f
+submissions/AweisAliElmi/Assignment3/requirements.txt,f
+submissions/AweisAliElmi/Assignment4,d
+submissions/AweisAliElmi/Assignment4/README.md,f
+submissions/AweisAliElmi/Assignment4/house_price_prediction.ipynb,f
+submissions/AweisAliElmi/Assignment4/reflection_paper.md,f
+submissions/AweisAliElmi/Assignment5,d
+submissions/AweisAliElmi/Assignment5/README.md,f
+submissions/AweisAliElmi/Assignment5/mail_l7_dataset.csv,f
+submissions/AweisAliElmi/Assignment5/reflection_paper.md,f
+submissions/AweisAliElmi/Assignment5/spam_detection.ipynb,f
+submissions/AweisAliElmi/Assignment6,d
+submissions/AweisAliElmi/Assignment6/README.md,f
+submissions/AweisAliElmi/Assignment6/spending_clustering.ipynb,f
+submissions/AweisAliElmi/Assignment6/spending_l9_dataset.csv,f
+submissions/AweisAliElmi/Assignment6/spending_labeled_clusters.csv,f
+submissions/AweisAliElmi/Assignment6/spending_reflection.md,f
+submissions/AweisAliElmi/Final_Project,d
+submissions/AweisAliElmi/Final_Project/README.md,f
+submissions/AweisAliElmi/README.md,f
+submissions/Ayan Aden,d
+submissions/Ayan Aden/Assignment-1,d
+submissions/Ayan Aden/Assignment-1/Assignment-1,f
+submissions/Ayan Aden/Assignment-2,d
+submissions/Ayan Aden/Assignment-2/Research Paper.md,f
+submissions/Ayan Aden/Assignment-2/data.xlsx,f
+submissions/Ayan Aden/Assignment-3,d
+submissions/Ayan Aden/Assignment-3/app.py,f
+submissions/Ayan Aden/Assignment-3/car_clean_dataset.csv,f
+submissions/Ayan Aden/Assignment-3/requirement.txt,f
+submissions/Ayan Aden/Assignment-4,d
+submissions/Ayan Aden/Assignment-4/Reflection paper.md,f
+submissions/Ayan Aden/Assignment-4/house_price_prediction.ipynb,f
+submissions/Ayan Aden/Assignment-5,d
+submissions/Ayan Aden/Assignment-5/Reflection paper.md,f
+submissions/Ayan Aden/Assignment-5/mail_l7_dataset.csv,f
+submissions/Ayan Aden/Assignment-5/spam_detection.ipynb,f
+submissions/Ayan Aden/Assignment-6,d
+submissions/Ayan Aden/Assignment-6/Spending Reflection Paper.md,f
+submissions/Ayan Aden/Assignment-6/spending_l9_dataset.csv,f
+submissions/Ayan Aden/Assignment-6/spending_l9_dataset.ipynb,f
+submissions/Ayan Aden/Assignment-6/spending_labeled_clusters.csv,f
+submissions/Ayan Aden/README.md,f
+submissions/Bidaar114,d
+submissions/Bidaar114/assignment-1,d
+submissions/Bidaar114/assignment-1/README.md,f
+submissions/Bidaar114/assignment-2,d
+submissions/Bidaar114/assignment-2/dataset.csv,f
+submissions/Bidaar114/assignment-3,d
+submissions/Bidaar114/assignment-3/app.py,f
+submissions/Bidaar114/assignment-3/processed_car_data.csv,f
+submissions/Bidaar114/assignment-4,d
+submissions/Bidaar114/assignment-4/app.py,f
+submissions/Bidaar114/assignment-4/paper.md,f
+submissions/Bidaar114/assignment-5,d
+submissions/Bidaar114/assignment-5/app.py,f
+submissions/Bidaar114/assignment-5/mail_l7_dataset.csv,f
+submissions/Bishaar_Mohamud,d
+submissions/Bishaar_Mohamud/Assignment 2,d
+submissions/Bishaar_Mohamud/Assignment 2/README.md,f
+submissions/Bishaar_Mohamud/Assignment 2/Reasearch paper.md,f
+submissions/Bishaar_Mohamud/Assignment 2/dataset.csv,f
+submissions/Bishaar_Mohamud/Assignmet-one,d
+submissions/Bishaar_Mohamud/Assignmet-one/README.md,f
+submissions/Bishaar_Mohamud/Assignmet-one/assignment 1.md,f
+submissions/Bishaar_Mohamud/README.md,f
+submissions/Bishaar_Mohamud/assignment -3,d
+submissions/Bishaar_Mohamud/assignment -3/assign 3.py,f
+submissions/Bishaar_Mohamud/assignment -3/car_l3_clean_ready.csv,f
+submissions/Bishaar_Mohamud/assignment -3/car_l3_dataset.csv,f
+submissions/Bishaar_Mohamud/assignment -3/reflection 3.md,f
+submissions/Bishaar_Mohamud/assignment -3/requirement.txt,f
+submissions/Deeqa-goodax,d
+submissions/Deeqa-goodax/assignment_1.md,f
+submissions/Eng-saacid,d
+submissions/Eng-saacid/README.md,f
+submissions/Eng-saacid/assignment1,d
+submissions/Eng-saacid/assignment1/README.md,f
+submissions/Eng-saacid/assignment1/assignment1.md,f
+submissions/Eng-saacid/assignment2,d
+submissions/Eng-saacid/assignment2/Mobile Internet Usage and Daily Spending Behavior.csv,f
+submissions/Eng-saacid/assignment2/Research_Paper.md,f
+submissions/Farolina,d
+submissions/Farolina/Assignment1,d
+submissions/Farolina/Assignment1/Assignment1.md,f
+submissions/Farolina/Assignment2,d
+submissions/Farolina/Assignment2/Research paper.md,f
+submissions/Farolina/Assignment2/electronics_customers.csv,f
+submissions/Farolina/README.md,f
+submissions/Hamse omer,d
+submissions/Hamse omer/AssignmentOne,d
+submissions/Hamse omer/AssignmentOne/AssignmentOne.md,f
+submissions/Hamse omer/AssignmentOne/README.md,f
+submissions/Hamse omer/assignmentTwo,d
+submissions/Hamse omer/assignmentTwo/dataset.csv,f
+submissions/Hamse omer/assignmentTwo/researchPaper.md,f
+submissions/Hanad-Ismail,d
+submissions/Hanad-Ismail/Assignment1,d
+submissions/Hanad-Ismail/Assignment1/README.md,f
+submissions/Hanad-Ismail/Assignment1/introductiontoml.md,f
+submissions/Hanad-Ismail/Assignment2,d
+submissions/Hanad-Ismail/Assignment2/Research_paper.md,f
+submissions/Hanad-Ismail/Assignment2/dataset.csv,f
+submissions/Hanad-Ismail/Assignment2/~$dataset.xlsx,f
+submissions/Hanad-Ismail/Assignment3,d
+submissions/Hanad-Ismail/Assignment3/README.md,f
+submissions/Hanad-Ismail/Assignment3/code,d
+submissions/Hanad-Ismail/Assignment3/code/app.py,f
+submissions/Hanad-Ismail/Assignment3/datasets,d
+submissions/Hanad-Ismail/Assignment3/datasets/car_clean_data.csv,f
+submissions/Hanad-Ismail/Assignment3/datasets/car_l3_dataset.csv,f
+submissions/Hanad-Ismail/Assignment3/reflection.md,f
+submissions/Hassan Abdifatah,d
+submissions/Hassan Abdifatah/REDME.md,f
+submissions/Hassan Abdifatah/assignment 2,d
+submissions/Hassan Abdifatah/assignment 2/REDME.md,f
+submissions/Hassan Abdifatah/assignment 2/student_performance.csv,f
+submissions/Hassan Abdifatah/assignment 3,d
+submissions/Hassan Abdifatah/assignment 3/car_l3_clean_ready.csv,f
+submissions/Hassan Abdifatah/assignment 3/l3_preprocess.py,f
+submissions/Hassan Abdifatah/assignment 3/reflection.md,f
+submissions/Hassan Abdifatah/assignment 4,d
+submissions/Hassan Abdifatah/assignment 4/REDME.md,f
+submissions/Hassan Abdifatah/assignment 4/Reflection_paper.md,f
+submissions/Hassan Abdifatah/assignment 4/house_price_prediction.ipynb,f
+submissions/Hassan Abdifatah/assignment 4/reflection_paper.md,f
+submissions/Hassan Abdifatah/assignment1.md,f
+submissions/Hassan Abdifatah/assignmet 2,d
+submissions/Hassan Abdifatah/assignmet 2/Research Paper.md,f
+submissions/Hassan-Bille-Hassan,d
+submissions/Hassan-Bille-Hassan/Assignment-one,d
+submissions/Hassan-Bille-Hassan/Assignment-one/readme.md,f
+submissions/Hassan-Bille-Hassan/Assignment-one/research.md,f
+submissions/Hassan-Bille-Hassan/Assignment-two,d
+submissions/Hassan-Bille-Hassan/Assignment-two/readme.md,f
+submissions/Hassan-Bille-Hassan/Assignment-two/research.md,f
+submissions/Hassan-Bille-Hassan/Assignment-two/student_study.csv,f
+submissions/Hassan-Bille-Hassan/readme.md,f
+submissions/Iman-Abdi,d
+submissions/Iman-Abdi/Assigment1,d
+submissions/Iman-Abdi/Assigment1/Introduction of DS And ML Assigment.md,f
+submissions/Iman-Abdi/ReadMe.md,f
+submissions/Ismahan,d
+submissions/Ismahan/Assigment1,d
+submissions/Ismahan/Assigment1/README.md,f
+submissions/Ismahan/Assigment1/Research_Assignment.md,f
+submissions/Ismahan/Assigment3,d
+submissions/Ismahan/Assigment3/car_cleaning.csv,f
+submissions/Ismahan/Assigment3/car_l3_dataset.csv,f
+submissions/Ismahan/Assigment3/l3_preprocess.py,f
+submissions/Ismahan/Assigment3/reflection.md,f
+submissions/Ismahan/Assigment3/requirements.txt,f
+submissions/Ismahan/Assigment4,d
+submissions/Ismahan/Assigment4/house_price_prediction.ipynb,f
+submissions/Ismahan/Assigment4/reflection_paper.md,f
+submissions/Ismahan/assigment2,d
+submissions/Ismahan/assigment2/Lifestyle_Sleep_Dataset.csv,f
+submissions/Ismahan/assigment2/README.md,f
+submissions/Ismahan/assigment2/Reasearch_dataset.md,f
+submissions/Ismahan/assigment5,d
+submissions/Ismahan/assigment5/reflection_paper.md,f
+submissions/Ismahan/assigment5/spam_detection.ipynb,f
+submissions/Ismahan/assigment6,d
+submissions/Ismahan/assigment6/clustering_paper.md,f
+submissions/Miski mohamed nur,d
+submissions/Miski mohamed nur/Assigment two,d
+submissions/Miski mohamed nur/Assigment two/Data foundatin.md,f
+submissions/Miski mohamed nur/Assigment two/Data-set.csv,f
+submissions/Miski mohamed nur/Assigment two/README.MD,f
+submissions/Miski mohamed nur/Assigmentone,d
+submissions/Miski mohamed nur/Assigmentone/Introductin.md,f
+submissions/Miski mohamed nur/Readme.md,f
+submissions/NajmaMuxudiinMahdi,d
+submissions/NajmaMuxudiinMahdi/README.md,f
+submissions/NajmaMuxudiinMahdi/assigmen1,d
+submissions/NajmaMuxudiinMahdi/assigmen1/research.md,f
+submissions/NajmaMuxudiinMahdi/assigment2,d
+submissions/NajmaMuxudiinMahdi/assigment2/researchpaper.md,f
+submissions/NajmaMuxudiinMahdi/assigment2/student-daily-expensive.csv,f
+submissions/NajmaMuxudiinMahdi/assigment3,d
+submissions/NajmaMuxudiinMahdi/assigment3/13_preprocess.py,f
+submissions/NajmaMuxudiinMahdi/assigment3/car13.csv,f
+submissions/NajmaMuxudiinMahdi/assigment3/car13_clean_ready.csv,f
+submissions/NajmaMuxudiinMahdi/assigment3/reflection.md,f
+submissions/NajmaMuxudiinMahdi/assigment3/requirments.txt,f
+submissions/NajmaMuxudiinMahdi/assigment4,d
+submissions/NajmaMuxudiinMahdi/assigment4/clen_house_dataset.csv,f
+submissions/NajmaMuxudiinMahdi/assigment4/house_price_prediction.ipynb,f
+submissions/NajmaMuxudiinMahdi/assigment4/reflection_paper.md,f
+submissions/NajmaMuxudiinMahdi/assigment5,d
+submissions/NajmaMuxudiinMahdi/assigment5/mail_17_dataset.csv,f
+submissions/NajmaMuxudiinMahdi/assigment5/reflection.md,f
+submissions/NajmaMuxudiinMahdi/assigment5/spam_detection.ipynb,f
+submissions/NajmaMuxudiinMahdi/assigment6,d
+submissions/NajmaMuxudiinMahdi/assigment6/dataset_spending_19.csv,f
+submissions/NajmaMuxudiinMahdi/assigment6/reflection.md,f
+submissions/NajmaMuxudiinMahdi/assigment6/spending_clustering_19.ipynb,f
+submissions/NajmaMuxudiinMahdi/assigment6/spending_labelded_cluster.csv,f
+submissions/NajmaMuxudiinMahdi/final_project,d
+submissions/NajmaMuxudiinMahdi/final_project/REaDME.md,f
+submissions/NajmaMuxudiinMahdi/final_project/final_project_paper.md,f
+submissions/Nashaad faarah Mohamud,d
+submissions/Nashaad faarah Mohamud/Assignment 2,d
+submissions/Nashaad faarah Mohamud/Assignment 2/Behavior-Based Classification of Smartphone Addiction .md,f
+submissions/Nashaad faarah Mohamud/Assignment 2/Data.csv,f
+submissions/Nashaad faarah Mohamud/Assignment 2/README.md,f
+submissions/Nashaad faarah Mohamud/Assignment 3,d
+submissions/Nashaad faarah Mohamud/Assignment 3/13_preprocess.py,f
+submissions/Nashaad faarah Mohamud/Assignment 3/car_13_clean-ready.csv,f
+submissions/Nashaad faarah Mohamud/Assignment 3/car_13_dataset.csv,f
+submissions/Nashaad faarah Mohamud/Assignment 3/reflection.md,f
+submissions/Nashaad faarah Mohamud/Assignment 3/requirments.txt,f
+submissions/Nashaad faarah Mohamud/assignment 1,d
+submissions/Nashaad faarah Mohamud/assignment 1/Assignment 1,f
+submissions/Nashaad faarah Mohamud/assignment 1/README.md,f
+submissions/Nasteha Mohamed,d
+submissions/Nasteha Mohamed/Assignment Four,d
+submissions/Nasteha Mohamed/Assignment Four/Readme.md,f
+submissions/Nasteha Mohamed/Assignment Four/car_price_prediction.py,f
+submissions/Nasteha Mohamed/Assignment Four/reflection_paper.md,f
+submissions/Nasteha Mohamed/Assignment One,d
+submissions/Nasteha Mohamed/Assignment One/Images,d
+submissions/Nasteha Mohamed/Assignment One/Images/picture1.png,f
+submissions/Nasteha Mohamed/Assignment One/Images/picture2.png,f
+submissions/Nasteha Mohamed/Assignment One/Readme.md,f
+submissions/Nasteha Mohamed/Assignment One/solution.md,f
+submissions/Nasteha Mohamed/Assignment Three,d
+submissions/Nasteha Mohamed/Assignment Three/Readme.md,f
+submissions/Nasteha Mohamed/Assignment Three/app.py,f
+submissions/Nasteha Mohamed/Assignment Three/data,d
+submissions/Nasteha Mohamed/Assignment Three/data/car_l3_dataset.csv,f
+submissions/Nasteha Mohamed/Assignment Three/data/cleaned_car_l3_dataset.csv,f
+submissions/Nasteha Mohamed/Assignment Three/reflection.md,f
+submissions/Nasteha Mohamed/Assignment Two,d
+submissions/Nasteha Mohamed/Assignment Two/Data.csv,f
+submissions/Nasteha Mohamed/Assignment Two/Data.md,f
+submissions/Nasteha Mohamed/Assignment Two/Readme.md,f
+submissions/Nasteha Mohamed/Assignment five,d
+submissions/Nasteha Mohamed/Assignment five/Readme.md,f
+submissions/Nasteha Mohamed/Assignment five/Reflection paper.md,f
+submissions/Nasteha Mohamed/Assignment five/mail_l7_dataset.csv,f
+submissions/Nasteha Mohamed/Assignment five/spam_detection.ipynb,f
+submissions/Nasteha Mohamed/Assignment six,d
+submissions/Nasteha Mohamed/Assignment six/Readme.md,f
+submissions/Nasteha Mohamed/Assignment six/spending_clustering.ipynb,f
+submissions/Nasteha Mohamed/Assignment six/spending_l9_dataset.csv,f
+submissions/Nasteha Mohamed/Assignment six/spending_labeled_clusters.csv,f
+submissions/Nasteha Mohamed/Assignment six/spending_reflection.md,f
+submissions/Nasteha Mohamed/Final-project,d
+submissions/Nasteha Mohamed/Final-project/README.md,f
+submissions/Nasteha Mohamed/README.md,f
+submissions/Pharahhasan12,d
+submissions/Pharahhasan12/assiment2,d
+submissions/Pharahhasan12/assiment2/Somalia_Weather_Data_ML_Analysis.pdf,f
+submissions/Pharahhasan12/assiment2/Somalia_Weather_Dataset_100rows.xlsx,f
+submissions/README.md,f
+submissions/REDME.MD,f
+submissions/Rahma Nor Abdirahman,d
+submissions/Rahma Nor Abdirahman/README,f
+submissions/Rahma Nor Abdirahman/assignment one,d
+submissions/Rahma Nor Abdirahman/assignment one/assignment one,f
+submissions/Rahma Nor Abdirahman/assignment two,d
+submissions/Rahma Nor Abdirahman/assignment two/mobile_usage_productivity.csv,f
+submissions/Rahma Nor Abdirahman/assignment two/research paper,f
+submissions/Ruweida362,d
+submissions/Ruweida362/Assigment 1,d
+submissions/Ruweida362/Assigment 1/Research_Assignment_Machine_Learning.md,f
+submissions/Ruweida362/Assigment 2,d
+submissions/Ruweida362/Assigment 2/Research_Paper_social_media_addiction_dataset.md,f
+submissions/Ruweida362/Assigment 2/data.csv,f
+submissions/Ruweida362/Assigment 3,d
+submissions/Ruweida362/Assigment 3/car_l3_clean_ready.csv,f
+submissions/Ruweida362/Assigment 3/car_l3_dataset.csv,f
+submissions/Ruweida362/Assigment 3/l3_preprocess.py,f
+submissions/Ruweida362/Assigment 3/reflection.md,f
+submissions/Ruweida362/Assigment 3/requirements.txt,f
+submissions/Ruweida362/README.md,f
+submissions/Sabrin-Alii,d
+submissions/Sabrin-Alii/Assignment1,d
+submissions/Sabrin-Alii/Assignment1/README.md,f
+submissions/Sabrin-Alii/Assignment1/Reasearch.md,f
+submissions/Sabrin-Alii/Assignment2,d
+submissions/Sabrin-Alii/Assignment2/README.md,f
+submissions/Sabrin-Alii/Assignment2/assignment2.md,f
+submissions/Sabrin-Alii/Assignment2/market.csv,f
+submissions/Sabrin-Alii/Assignment3,d
+submissions/Sabrin-Alii/Assignment3/README.md,f
+submissions/Sabrin-Alii/Assignment3/Reflection.md,f
+submissions/Sabrin-Alii/Assignment3/Requirement.txt,f
+submissions/Sabrin-Alii/Assignment3/car_l3_dataset.csv,f
+submissions/Sabrin-Alii/Assignment3/car_l3_dataset_step10.csv,f
+submissions/Sabrin-Alii/Assignment3/carpractice.py,f
+submissions/Sabrin-Alii/Assignment3/final_cleaned_dataset.py,f
+submissions/Sabrin-Alii/Assignment4,d
+submissions/Sabrin-Alii/Assignment4/README.md,f
+submissions/Sabrin-Alii/Assignment4/car_l3_dataset.ipynb,f
+submissions/Sabrin-Alii/Assignment4/car_l3_dataset_step10.csv,f
+submissions/Sabrin-Alii/Assignment4/reflection_paper.md,f
+submissions/Sabrin-Alii/Assignment5,d
+submissions/Sabrin-Alii/Assignment5/README.md,f
+submissions/Sabrin-Alii/Assignment5/mail_l7_dataset.csv,f
+submissions/Sabrin-Alii/Assignment5/reflection_paper_spam.md,f
+submissions/Sabrin-Alii/Assignment5/spam_detection.ipynb,f
+submissions/Sabrin-Alii/Assignment6,d
+submissions/Sabrin-Alii/Assignment6/README.md,f
+submissions/Sabrin-Alii/Assignment6/Reflection_Paper_Clustering.md,f
+submissions/Sabrin-Alii/Assignment6/spending_clustering.ipynb,f
+submissions/Sabrin-Alii/Assignment6/spending_l9_dataset.csv,f
+submissions/Sabrin-Alii/README.md,f
+submissions/Sabrin-Alii/final-project,d
+submissions/Sabrin-Alii/final-project/README.md,f
+submissions/Sundus-Ali,d
+submissions/Sundus-Ali/AssignmentOne,d
+submissions/Sundus-Ali/AssignmentOne/Machine-Learning-AssignmentOne.md,f
+submissions/Sundus-Ali/AssignmentOne/Readme.md,f
+submissions/Sundus-Ali/AssignmentTwo,d
+submissions/Sundus-Ali/AssignmentTwo/Readme.md,f
+submissions/Sundus-Ali/AssignmentTwo/ResearchDataset.md,f
+submissions/Sundus-Ali/AssignmentTwo/_ A Study on Sleep Habits and Daily Energy Levels   (Responses).xlsx,f
+submissions/Yusuf_Abdullahi_Taqal,d
+submissions/Yusuf_Abdullahi_Taqal/README.md,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-1,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-1/Assignment.md,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-1/Refrences.md,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-2,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-2/README.md,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-2/data,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-2/data/README.md,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-2/data/github_repos_raw.csv,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-2/data/github_repos_raw.xlsx,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-2/pdf,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-2/pdf/GitHub Repository Metadata Dataset.pdf,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-3,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/.gitignore,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/README.md,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/data,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/data/processed,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/data/processed/car_l3_clean_ready.csv,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/data/raw,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/data/raw/car_l3_dataset.csv,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/l3_preprocess.py,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/reflection.md,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-3/requirements.txt,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-4,d
+submissions/Yusuf_Abdullahi_Taqal/assignment-4/house_price_prediction.ipynb,f
+submissions/Yusuf_Abdullahi_Taqal/assignment-4/reflection_paper.md,f
+submissions/Zackmohamd,d
+submissions/Zackmohamd/AssignmentFive,d
+submissions/Zackmohamd/AssignmentFive/README.md,f
+submissions/Zackmohamd/AssignmentFive/mail_l7_dataset.csv,f
+submissions/Zackmohamd/AssignmentFive/reflecction.md,f
+submissions/Zackmohamd/AssignmentFive/spam_detection.ipynb,f
+submissions/Zackmohamd/AssignmentFour,d
+submissions/Zackmohamd/AssignmentFour/README.md,f
+submissions/Zackmohamd/AssignmentFour/Reflection.md,f
+submissions/Zackmohamd/AssignmentFour/house_price_prediction..ipynb,f
+submissions/Zackmohamd/AssignmentOne,d
+submissions/Zackmohamd/AssignmentOne/AssignmentOne.md,f
+submissions/Zackmohamd/AssignmentSix,d
+submissions/Zackmohamd/AssignmentSix/README.md,f
+submissions/Zackmohamd/AssignmentSix/Reflection.md,f
+submissions/Zackmohamd/AssignmentSix/spending_clustering.ipynb,f
+submissions/Zackmohamd/AssignmentSix/spending_l9_dataset.csv,f
+submissions/Zackmohamd/AssignmentSix/spending_labeled_clusters.csv,f
+submissions/Zackmohamd/AssignmentThree,d
+submissions/Zackmohamd/AssignmentThree/App.py,f
+submissions/Zackmohamd/AssignmentThree/Car_l3_clean_dataset.csv,f
+submissions/Zackmohamd/AssignmentThree/README.MD,f
+submissions/Zackmohamd/AssignmentThree/Reflection.md,f
+submissions/Zackmohamd/AssignmentThree/Requirements.tx,f
+submissions/Zackmohamd/AssignmentThree/car_l3_dataset.csv,f
+submissions/Zackmohamd/README.md,f
+submissions/Zackmohamd/assigmentTwo,d
+submissions/Zackmohamd/assigmentTwo/Assignment.csv,f
+submissions/Zackmohamd/assigmentTwo/README.MD,f
+submissions/Zackmohamd/assigmentTwo/Research.md,f
+submissions/Zakariye-hadiis22,d
+submissions/Zakariye-hadiis22/Assingment 1,d
+submissions/Zakariye-hadiis22/Assingment 1/README.md,f
+submissions/Zakariye-hadiis22/Assingment 1/Research.md,f
+submissions/Zakariye-hadiis22/README.md,f
+submissions/abdishakuur ali daahir,d
+submissions/abdishakuur ali daahir/assignment one,d
+submissions/abdishakuur ali daahir/assignment one/assignment_one_machine_learning.md,f
+submissions/adnan mohamed ibrahim assignment,d
+submissions/adnan mohamed ibrahim assignment/assignment 2,d
+submissions/adnan mohamed ibrahim assignment/assignment 2/food_prices_dataset.csv,f
+submissions/adnan mohamed ibrahim assignment/assignment 2/lesson2.md,f
+submissions/adnan mohamed ibrahim assignment/assignment1.md,f
+submissions/ahmed-mohamed-ibrahim,d
+submissions/ahmed-mohamed-ibrahim/Readmi.md,f
+submissions/ahmed-mohamed-ibrahim/aasignment2,d
+submissions/ahmed-mohamed-ibrahim/aasignment2/lesson2.md,f
+submissions/ahmed-mohamed-ibrahim/aasignment2/lesson2dataset.csv,f
+submissions/ahmed-mohamed-ibrahim/asignment1,d
+submissions/ahmed-mohamed-ibrahim/asignment1/lesson1.md,f
+submissions/ahmed-mohamed-ibrahim/asignment3,d
+submissions/ahmed-mohamed-ibrahim/asignment3/app.py,f
+submissions/ahmed-mohamed-ibrahim/asignment3/car-dataset.csv,f
+submissions/ahmed-mohamed-ibrahim/asignment3/car_clean_l3_dataset.csv,f
+submissions/ahmed-mohamed-ibrahim/asignment3/reflection.md,f
+submissions/ahmed-mohamed-ibrahim/asignment3/requirement.txt,f
+submissions/ahmed-mohamed-ibrahim/asignment4,d
+submissions/ahmed-mohamed-ibrahim/asignment4/clean_house_l5_dataset.csv,f
+submissions/ahmed-mohamed-ibrahim/asignment4/house_price_prediction.ipynb,f
+submissions/ahmed-mohamed-ibrahim/asignment4/reflection_paper.md,f
+submissions/ahmed-mohamed-ibrahim/asignment5,d
+submissions/ahmed-mohamed-ibrahim/asignment5/reflection_paper.md,f
+submissions/ahmed-mohamed-ibrahim/asignment5/spam_detection.ipynb,f
+submissions/apdyqafaar,d
+submissions/apdyqafaar/README.MD,f
+submissions/apdyqafaar/assignmen-3,d
+submissions/apdyqafaar/assignmen-3/car_data_CLean.csv,f
+submissions/apdyqafaar/assignmen-3/data_car_.csv,f
+submissions/apdyqafaar/assignmen-3/main.py,f
+submissions/apdyqafaar/assignment-1,d
+submissions/apdyqafaar/assignment-1/research.md,f
+submissions/apdyqafaar/assignment-2,d
+submissions/apdyqafaar/assignment-2/data-collection.md,f
+submissions/apdyqafaar/assignment-2/short-research.md,f
+submissions/armin365,d
+submissions/armin365/research_ML_intro.md,f
+submissions/assignment-1,d
+submissions/assignment-1/README.md,f
+submissions/ayni-ibrahim,d
+submissions/ayni-ibrahim/Assignment 3,d
+submissions/ayni-ibrahim/Assignment 3/car_clean_l3_dataset.csv,f
+submissions/ayni-ibrahim/Assignment 3/car_data.csv,f
+submissions/ayni-ibrahim/Assignment 3/preprocess.py,f
+submissions/ayni-ibrahim/Assignment 3/requirement.txt,f
+submissions/ayni-ibrahim/Assignment.md,f
+submissions/ayni-ibrahim/README.md,f
+submissions/ayni-ibrahim/assignmant 4,d
+submissions/ayni-ibrahim/assignmant 4/clean_house_prediction.py,f
+submissions/ayni-ibrahim/assignmant 4/reflection_paper.md,f
+submissions/ayni-ibrahim/assignment 2,d
+submissions/ayni-ibrahim/assignment 2/paper.md,f
+submissions/ayni-ibrahim/assignment 2/student_dataset.csv,f
+submissions/cigaal,d
+submissions/cigaal/assignment-1,d
+submissions/cigaal/assignment-1/assignment-1.md,f
+submissions/cigaal/assignment-2,d
+submissions/cigaal/assignment-2/report.md,f
+submissions/cigaal/assignment-2/student_study_habits_dataset_age_18_25.csv,f
+submissions/foosiyodaahir-art,d
+submissions/foosiyodaahir-art/Assigment 3,d
+submissions/foosiyodaahir-art/Assigment 3/app.py,f
+submissions/foosiyodaahir-art/Assigment 3/cleaned_car_l3_dataset.CSV,f
+submissions/foosiyodaahir-art/Assigment 4,d
+submissions/foosiyodaahir-art/Assigment 4/Main.py,f
+submissions/foosiyodaahir-art/Assigment 4/car_clean_dataset_.csv,f
+submissions/foosiyodaahir-art/Assigment 5,d
+submissions/foosiyodaahir-art/Assigment 5/mail_l7_dataset.csv,f
+submissions/foosiyodaahir-art/Assigment 5/spam.py,f
+submissions/foosiyodaahir-art/Assigment Six,d
+submissions/foosiyodaahir-art/Assigment Six/spending.py,f
+submissions/foosiyodaahir-art/Assigment Six/spending_l9_dataset.csv,f
+submissions/foosiyodaahir-art/Assigment Six/spending_labeled_clusters.csv,f
+submissions/foosiyodaahir-art/Assigment Six/spending_reflection.md,f
+submissions/foosiyodaahir-art/Assigment.md,f
+submissions/foosiyodaahir-art/Assignment2,f
+submissions/foosiyodaahir-art/README.md,f
+submissions/foosiyodaahir-art/reflection_paper.md,f
+submissions/foosiyodaahir-art/smartphone_usage_dataset.CSV,f
+submissions/maria-abdalle,d
+submissions/maria-abdalle/assigment1,d
+submissions/maria-abdalle/assigment1/reseach.md,f
+submissions/maria-abdalle/assigment2,d
+submissions/maria-abdalle/assigment2/Hospital_Data.csv,f
+submissions/maria-abdalle/assigment2/ResearchPaper.md,f
+submissions/maxamedabdulle783-cmyk,d
+submissions/maxamedabdulle783-cmyk/assignment1,d
+submissions/maxamedabdulle783-cmyk/assignment1/Readme.md,f
+submissions/maxamedabdulle783-cmyk/assignment1/Search.md,f
+submissions/maxamedabdulle783-cmyk/assignment2,d
+submissions/maxamedabdulle783-cmyk/assignment2/Data.csv,f
+submissions/maxamedabdulle783-cmyk/assignment2/Data.md,f
+submissions/maxamedabdulle783-cmyk/assignment2/Readme.md,f
+submissions/moelkenzi,d
+submissions/moelkenzi/Assignment-01,d
+submissions/moelkenzi/Assignment-01/ML_Assign01.md,f
+submissions/moelkenzi/Assignment-01/Refrence.md,f
+submissions/moelkenzi/README.md,f
+submissions/mohamedbashirnux,d
+submissions/mohamedbashirnux/README.md,f
+submissions/mohamedbashirnux/assignment-1,d
+submissions/mohamedbashirnux/assignment-1/assignment-1.md,f
+submissions/mohamedbashirnux/assignment-1/images,d
+submissions/mohamedbashirnux/assignment-1/images/Supervised learning.avif,f
+submissions/mohamedbashirnux/assignment-2,d
+submissions/mohamedbashirnux/assignment-2/assignment-2.md,f
+submissions/mohamedbashirnux/assignment-2/student_commute_dataset.csv,f
+submissions/mohamedbashirnux/assignment-3,d
+submissions/mohamedbashirnux/assignment-3/car_l3_dataset.csv,f
+submissions/mohamedbashirnux/assignment-3/l3_preprocess.py,f
+submissions/mohamedbashirnux/assignment-3/reflection.md,f
+submissions/mohamedbashirnux/assignment-3/requirements.txt,f
+submissions/mohamedbashirnux/assignment-4,d
+submissions/mohamedbashirnux/assignment-4/clean_house_l5_dataset.csv,f
+submissions/mohamedbashirnux/assignment-4/house_price_prediction.ipynb,f
+submissions/mohamedbashirnux/assignment-4/reflection_paper.md,f
+submissions/mohamedbashirnux/assignment-5,d
+submissions/mohamedbashirnux/assignment-5/mail_l7_dataset.csv,f
+submissions/mohamedbashirnux/assignment-5/reflection_paper.md,f
+submissions/mohamedbashirnux/assignment-5/spam_detection.ipynb,f
+submissions/mohamedbashirnux/assignment-6,d
+submissions/mohamedbashirnux/assignment-6/spending_clustering.ipynb,f
+submissions/mohamedbashirnux/assignment-6/spending_l9_dataset.csv,f
+submissions/mohamedbashirnux/assignment-6/spending_reflection.md,f
+submissions/mohamedbashirnux/final_project,d
+submissions/mohamedbashirnux/final_project/README.md,f
+submissions/najmamuhudin,d
+submissions/najmamuhudin/Assigment1.md,f
+submissions/najmamuhudin/Assigment2,d
+submissions/najmamuhudin/Assigment2/README.md,f
+submissions/najmamuhudin/Assigment2/ResearchPaper.md,f
+submissions/najmamuhudin/Assigment2/data.csv,f
+submissions/najmamuhudin/Assigment3,d
+submissions/najmamuhudin/Assigment3/car_l3_clean_ready.csv,f
+submissions/najmamuhudin/Assigment3/car_l3_dataset.csv,f
+submissions/najmamuhudin/Assigment3/l3_preprocess.py,f
+submissions/najmamuhudin/Assigment3/reflection.md,f
+submissions/najmamuhudin/Assigment3/requirements.txt,f
+submissions/najmamuhudin/Assigment4,d
+submissions/najmamuhudin/Assigment4/house_price_predictionn.ipynb,f
+submissions/najmamuhudin/Assigment4/reflection_paper.md,f
+submissions/najmamuhudin/Assigment5,d
+submissions/najmamuhudin/Assigment5/reflection_paper.md,f
+submissions/najmamuhudin/Assigment5/spam_detection (1).ipynb,f
+submissions/najmamuhudin/Assigment6,d
+submissions/najmamuhudin/Assigment6/spending_clustering.ipynb,f
+submissions/najmamuhudin/Assigment6/spending_l9_dataset.csv,f
+submissions/najmamuhudin/Assigment6/spending_reflection.md,f
+submissions/najmamuhudin/Online Shopping Intention,commit
+submissions/rayan salah,d
+submissions/rayan salah/assigment1,d
+submissions/rayan salah/assigment1/research.md,f
+submissions/rayan salah/assignment 4,d
+submissions/rayan salah/assignment 4/house_price_prediction.py,f
+submissions/rayan salah/assignment 4/reflection_paper.md,f
+submissions/rayan salah/assignment 5,d
+submissions/rayan salah/assignment 5/reflection_paper.md,f
+submissions/rayan salah/assignment 5/spam_detection.py,f
+submissions/rayan salah/assignment2,d
+submissions/rayan salah/assignment2/data colection.md,f
+submissions/rayan salah/assignment2/research.md,f
+submissions/rayan salah/assignment3,d
+submissions/rayan salah/assignment3/13_preprocess.py,f
+submissions/rayan salah/assignment3/car_l3_clean_ready.csv,f
+submissions/rayan salah/assignment3/reflection.md,f
+submissions/rayan salah/assignment3/requirements.txt,f
+submissions/saarasuwiis9,d
+submissions/saarasuwiis9/Assignment 1,d
+submissions/saarasuwiis9/Assignment 1/Machine_Learning_Research_Assignment.doc,f
+submissions/saarasuwiis9/Assignment 1/README.md,f
+submissions/saarasuwiis9/Assignment 2,d
+submissions/saarasuwiis9/Assignment 2/Health and Fitness Dataset Research Report.docx,f
+submissions/saarasuwiis9/Assignment 2/README.MD,f
+submissions/saarasuwiis9/Assignment 2/dataset.csv,f
+submissions/saarasuwiis9/Assignment 3,d
+submissions/saarasuwiis9/Assignment 3/App.py,f
+submissions/saarasuwiis9/Assignment 3/README.md,f
+submissions/saarasuwiis9/Assignment 3/car_l3_clean_ready.csv,f
+submissions/saarasuwiis9/Assignment 3/dataset.csv,f
+submissions/saarasuwiis9/Assignment 4,d
+submissions/saarasuwiis9/Assignment 4/README.md,f
+submissions/saarasuwiis9/Assignment 4/dataset,d
+submissions/saarasuwiis9/Assignment 4/dataset/clean_house_dataset.csv.csv,f
+submissions/saarasuwiis9/Assignment 4/house_price_prediction.ipynb,f
+submissions/saarasuwiis9/Assignment 4/reflection paper.pdf,f
+submissions/saarasuwiis9/Assignment 5,d
+submissions/saarasuwiis9/Assignment 5/mail_l7_dataset.csv,f
+submissions/saarasuwiis9/Assignment 5/reflection_paper.md,f
+submissions/saarasuwiis9/Assignment 5/spam_detection.ipynb,f
+submissions/saarasuwiis9/Assignment 6,d
+submissions/saarasuwiis9/Assignment 6/Reflection Paper.md,f
+submissions/saarasuwiis9/Assignment 6/dataset,d
+submissions/saarasuwiis9/Assignment 6/dataset/spending_l9_dataset.csv,f
+submissions/saarasuwiis9/Assignment 6/spending_clustering.ipynb,f
+submissions/saarasuwiis9/README.md,f
+submissions/saarasuwiis9/final_project,d
+submissions/saarasuwiis9/final_project/README.md,f
+submissions/sirrryasir,d
+submissions/sirrryasir/README.md,f
+submissions/sirrryasir/assignment-1,d
+submissions/sirrryasir/assignment-1/README.md,f
+submissions/sirrryasir/assignment-2,d
+submissions/sirrryasir/assignment-2/dataset.csv,f
+submissions/sirrryasir/assignment-2/research-paper.md,f
+submissions/sirrryasir/assignment-3,d
+submissions/sirrryasir/assignment-3/car_l3_clean_ready.csv,f
+submissions/sirrryasir/assignment-3/car_l3_dataset.csv,f
+submissions/sirrryasir/assignment-3/l3_preprocess.py,f
+submissions/sirrryasir/assignment-3/reflection.md,f
+submissions/sirrryasir/assignment-3/requirements.txt,f
+submissions/sirrryasir/assignment-4,d
+submissions/sirrryasir/assignment-4/house_price_prediction.ipynb,f
+submissions/sirrryasir/assignment-4/reflection_paper.md,f
+submissions/sirrryasir/assignment-5,d
+submissions/sirrryasir/assignment-5/mail_l7_dataset.csv,f
+submissions/sirrryasir/assignment-5/reflection_paper.md,f
+submissions/sirrryasir/assignment-5/spam_detection.ipynb,f
+submissions/sirrryasir/assignment-6,d
+submissions/sirrryasir/assignment-6/spending_clustering.ipynb,f
+submissions/sirrryasir/assignment-6/spending_l9_dataset.csv,f
+submissions/sirrryasir/assignment-6/spending_labeled_clusters.csv,f
+submissions/sirrryasir/assignment-6/spending_reflection.md,f
+submissions/sirrryasir/final_project,d
+submissions/sirrryasir/final_project/README.md,f
+submissions/suad abdullahi ali,d
+submissions/suad abdullahi ali/Readme.md,f
+submissions/suad abdullahi ali/assignment 1,d
+submissions/suad abdullahi ali/assignment 1/research.md,f
+submissions/suad abdullahi ali/assignment 2,f
+submissions/suad abdullahi ali/assignment 3,d
+submissions/suad abdullahi ali/assignment 3/car_l3_clean_ready.csv,f
+submissions/suad abdullahi ali/assignment 3/py l3_preprocess.py,f
+submissions/suad abdullahi ali/assignment 3/reflection.md,f
+submissions/sucad-khalif,d
+submissions/sucad-khalif/ASSIGNMENT1,d
+submissions/sucad-khalif/ASSIGNMENT1/README.md,f
+submissions/sucad-khalif/ASSIGNMENT1/res.md,f
+submissions/sucad-khalif/ASSIGNMENT2,d
+submissions/sucad-khalif/ASSIGNMENT2/paper.md,f
+submissions/sucad-khalif/ASSIGNMENT2/wedding_data_sample.csv,f
+submissions/sucad-khalif/ASSIGNMENT3,d
+submissions/sucad-khalif/ASSIGNMENT3/Wedding_clean_data.csv,f
+submissions/sucad-khalif/ASSIGNMENT3/preprocessing.py,f
+submissions/sucad-khalif/ASSIGNMENT3/wedding_sample.csv,f
+submissions/sucad-khalif/ASSIGNMENT4,d
+submissions/sucad-khalif/ASSIGNMENT4/Wedding_clean_data.csv,f
+submissions/sucad-khalif/ASSIGNMENT4/regression.py,f
+submissions/sucad-khalif/ASSIGNMENT5,d
+submissions/sucad-khalif/ASSIGNMENT5/classification.py,f
+submissions/sucad-khalif/ASSIGNMENT5/mail_l7_dataset.csv,f
+submissions/sucad-khalif/ASSIGNMENT5/paper.md,f
+submissions/sucad-khalif/README.md,f
+submissions/suuelmi057,d
+submissions/suuelmi057/README.md,f
+submissions/suuelmi057/assigment-1,d
+submissions/suuelmi057/assigment-1/README.md,f
+submissions/suuelmi057/assigment-1/introduction_of_ML_and_DS.md,f
+submissions/suuelmi057/assigment-2,d
+submissions/suuelmi057/assigment-2/Student_Habits_and_Academic_Success.csv,f
+submissions/suuelmi057/assigment-2/research-paper.md,f
+submissions/suuelmi057/assigment-3,d
+submissions/suuelmi057/assigment-3/Student_Habits_Processed.csv,f
+submissions/suuelmi057/assigment-3/research-paper-processing.md,f
+tracker.py,f

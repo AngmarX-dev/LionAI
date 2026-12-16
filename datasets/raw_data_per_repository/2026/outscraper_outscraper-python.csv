@@ -1,0 +1,52 @@
+.github,d
+.github/workflows,d
+.github/workflows/python-publish.yml,f
+.gitignore,f
+LICENSE,f
+README.md,f
+README.rst,f
+examples,d
+examples/Amazon Products.md,f
+examples/Amazon Reviews.md,f
+examples/Businesses.md,f
+examples/Company Insights.md,f
+examples/Company Website Finder.md,f
+examples/Contacts And Leads.md,f
+examples/Email Addresses Finder.md,f
+examples/Email Validator.md,f
+examples/Emails And Contacts.md,f
+examples/Enrichments.md,f
+examples/Google Directions.md,f
+examples/Google Maps Photo.md,f
+examples/Google Maps Photos Scraper.md,f
+examples/Google Maps Reviews.md,f
+examples/Google Maps.md,f
+examples/Google SERP.md,f
+examples/Phones Validator.md,f
+examples/Run Async Requests.md,f
+examples/Run Requests in Parallel.md,f
+examples/SimilarWeb Scraper.md,f
+examples/Similarweb.md,f
+examples/Tripadvisor Reviews Scraper.md,f
+examples/Tripadvisor Reviews.md,f
+examples/Trustpilot Reviews Scraper.md,f
+examples/Trustpilot Reviews.md,f
+examples/Trustpilot Scraper.md,f
+examples/Trustpilot Search Scraper.md,f
+examples/Trustpilot Search.md,f
+examples/Trustpilot.md,f
+examples/UI.md,f
+examples/Yellow Pages Search Scraper.md,f
+examples/Yellowpages.md,f
+examples/Youtube Comments Scraper.md,f
+examples/Youtube Comments.md,f
+outscraper,d
+outscraper/__init__.py,f
+outscraper/businesses.py,f
+outscraper/client.py,f
+outscraper/schema,d
+outscraper/schema/businesses.py,f
+outscraper/transport.py,f
+outscraper/utils.py,f
+setup.py,f
+test.ipynb,f

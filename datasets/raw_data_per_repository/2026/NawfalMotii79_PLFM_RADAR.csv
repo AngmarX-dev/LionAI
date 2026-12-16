@@ -1,0 +1,938 @@
+.github,d
+.github/workflows,d
+.github/workflows/ci-tests.yml,f
+.gitignore,f
+1_Project_Description,d
+1_Project_Description/Project_Description.docx,f
+2_Functional Diagram & Interconnection Matrices,d
+2_Functional Diagram & Interconnection Matrices/RADAR_V6.drawio,f
+2_Functional Diagram & Interconnection Matrices/RADAR_V6.jpg,f
+2_Functional Diagram & Interconnection Matrices/RADAR_V6_V2.png,f
+3_Power Management,d
+3_Power Management/Power Management V6.xlsx,f
+4_Schematics and Boards Layout,d
+4_Schematics and Boards Layout/4_4_Board Stack-up,d
+4_Schematics and Boards Layout/4_4_Board Stack-up/Stack_Hybrid.png,f
+4_Schematics and Boards Layout/4_6_Schematics,d
+4_Schematics and Boards Layout/4_6_Schematics/Antennas,d
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch,d
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/4x4,d
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/4x4/Phased_Array_Ant.brd,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/4x4/Phased_Array_Ant.sch,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16,d
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/8x16.cst,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Design 8x16 at 10.5GHz.docx,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna,d
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.bot,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.bsk,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.bsp,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.drd,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.dri,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.drl,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.gpi,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.mnb,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.mnt,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.oln,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.slk,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.smb,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.smt,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.top,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/Antenna_16_8.tsp,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/Gerber_Antenna/BOM_Antenna_16_8,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Patch/8x16/W886396AS1Y5_Gerber_Antenna.zip,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Waveguide,d
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Waveguide/DFSWA.dwg,f
+4_Schematics and Boards Layout/4_6_Schematics/Antennas/Waveguide/Dielectric_Filled_Waveguide_Array_Spec.docx,f
+4_Schematics and Boards Layout/4_6_Schematics/FrequencySynthesizerBoard,d
+4_Schematics and Boards Layout/4_6_Schematics/FrequencySynthesizerBoard/Clocks_Freq_Synth_board.brd,f
+4_Schematics and Boards Layout/4_6_Schematics/FrequencySynthesizerBoard/Clocks_Freq_Synth_board.sch,f
+4_Schematics and Boards Layout/4_6_Schematics/MainBoard,d
+4_Schematics and Boards Layout/4_6_Schematics/MainBoard/RADAR_Main_Board.brd,f
+4_Schematics and Boards Layout/4_6_Schematics/MainBoard/RADAR_Main_Board.sch,f
+4_Schematics and Boards Layout/4_6_Schematics/PowerAmplifierBoard,d
+4_Schematics and Boards Layout/4_6_Schematics/PowerAmplifierBoard/RF_PA.brd,f
+4_Schematics and Boards Layout/4_6_Schematics/PowerAmplifierBoard/RF_PA.sch,f
+4_Schematics and Boards Layout/4_6_Schematics/PowerBoard,d
+4_Schematics and Boards Layout/4_6_Schematics/PowerBoard/PowerBoard.brd,f
+4_Schematics and Boards Layout/4_6_Schematics/PowerBoard/PowerBoard.sch,f
+4_Schematics and Boards Layout/4_6_Schematics/Stack_Hybrid.png,f
+4_Schematics and Boards Layout/4_7_Production Files,d
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board,d
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/BOM_Main_Board.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/CPL.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L1,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L10,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L2,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L3,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L4,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L5,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L6,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L7,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L8,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.L9,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.bps,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.bsk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.csv,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.drd,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.dri,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.drl,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.gpi,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.mnb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.mnt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.oln,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.slk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.smb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.smt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board.tps,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board_BOM_csv,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_Main_Board/RADAR_Main_Board_BOM_csv.rar,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA,d
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/BOM.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/BOM_PA.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/CPL.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L1,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L2,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L3,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.L4,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.adb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.adt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.bgl,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.bps,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.bsk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.drd,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.dri,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.drl,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.fab,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.gpi,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.oln,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.slk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.smb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.smt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.tgl,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA.tps,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA_MNB,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PA/RF_PA_MNT,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard,d
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/BOM.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/BOM_Power_Board.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/CPL.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.bot,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.bsk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.bsp,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.csv,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.drd,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.dri,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.drl,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.gpi,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.mnb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.mnt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.oln,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.slk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.smb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.smt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.top,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard.tsp,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_PowerBoard/PowerBoard_CSV_BOM,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth,d
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/BOM_Freq_Synth.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/CPL.xlsx,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L1,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L2,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L3,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L4,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L5,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.L6,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.bps,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.bsk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.csv,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.drd,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.dri,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.drl,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.gpi,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.mnb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.mnt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.oln,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.slk,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.smb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.smt,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board.tps,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board_BOM_CSV,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board_mnb,f
+4_Schematics and Boards Layout/4_7_Production Files/Gerber_freq_synth/Clocks_Freq_Synth_board_mnt,f
+4_Schematics and Boards Layout/4_7_Production Files/PCBWay_Impedance_Note_RO4350B_h0p102mm.pdf,f
+5_Simulations,d
+5_Simulations/AAF_openEMS,d
+5_Simulations/AAF_openEMS/aaf_simulation.py,f
+5_Simulations/Antenna,d
+5_Simulations/Antenna/Quartz_Waveguide.py,f
+5_Simulations/Antenna/openems_quartz_slotted_wg_10p5GHz.py,f
+5_Simulations/DAC_ReconstructionFilter,d
+5_Simulations/DAC_ReconstructionFilter/DAC_RLPF.dat,f
+5_Simulations/DAC_ReconstructionFilter/DAC_RLPF.dpl,f
+5_Simulations/DAC_ReconstructionFilter/DAC_RLPF.sch,f
+5_Simulations/DAC_ReconstructionFilter/Generate_ChirpcsvFile.py,f
+5_Simulations/DAC_ReconstructionFilter/dac_output.csv,f
+5_Simulations/DAC_ReconstructionFilter/multi_ramp_output.csv,f
+5_Simulations/DAC_ReconstructionFilter/multi_ramp_stairs.csv,f
+5_Simulations/DAC_ReconstructionFilter/ramp_output.csv,f
+5_Simulations/E_plane_Kaiser25dB_like.png,f
+5_Simulations/E_plane_cut.png,f
+5_Simulations/Fencing,d
+5_Simulations/Fencing/Via_fencing.py,f
+5_Simulations/Fencing/Via_fencing2.py,f
+5_Simulations/Fencing/via_fence_setup_pitch.png,f
+5_Simulations/Fencing/via_fence_setup_pitch_offset.png,f
+5_Simulations/H_plane_Kaiser25dB_like.png,f
+5_Simulations/H_plane_cut.png,f
+5_Simulations/Heatmap_Kaiser25dB_like.png,f
+5_Simulations/IF_BPF,d
+5_Simulations/IF_BPF/IF_BPF.dat,f
+5_Simulations/IF_BPF/IF_BPF.dpl,f
+5_Simulations/IF_BPF/IF_BPF.sch,f
+5_Simulations/IF_BPF_Balanced,d
+5_Simulations/IF_BPF_Balanced/IF_BPF_Balanced.dat,f
+5_Simulations/IF_BPF_Balanced/IF_BPF_Balanced.dpl,f
+5_Simulations/IF_BPF_Balanced/IF_BPF_Balanced.sch,f
+5_Simulations/IF_BPF_Balanced/multiband_signal.csv,f
+5_Simulations/IF_BPF_Balanced/six_tone_signal.csv,f
+5_Simulations/Matlab,d
+5_Simulations/Matlab/16_8.m,f
+5_Simulations/Matlab/Antenna16_8.m,f
+5_Simulations/Matlab/Antenna_array.m,f
+5_Simulations/Matlab/DielectricCatalog.csv,f
+5_Simulations/Matlab/antenna16_antenna8.m,f
+5_Simulations/Matlab/pattern_data.mat,f
+5_Simulations/QPA2962.dat,f
+5_Simulations/QPA2962.dpl,f
+5_Simulations/QPA2962.sch,f
+5_Simulations/RF switch,d
+5_Simulations/RF switch/Impedance.dat,f
+5_Simulations/RF switch/Impedance.dpl,f
+5_Simulations/RF switch/Impedance.sch,f
+5_Simulations/RF switch/Sparameters,d
+5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF1 ON_100MHz_Plus25DegC_UNIT1.s3p,f
+5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF1 ON_40GHz_Plus25DegC_UNIT1.s3p,f
+5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF2 ON_100MHz_Plus25DegC_UNIT1.s3p,f
+5_Simulations/RF switch/Sparameters/M3SWA2-34DR+_3.5V_RF2 ON_40GHz_Plus25DegC_UNIT1.s3p,f
+5_Simulations/Sim_BPF_Te_100um,d
+5_Simulations/Sim_BPF_Te_100um/Drawing1.bak,f
+5_Simulations/Sim_BPF_Te_100um/Drawing1.dxf,f
+5_Simulations/Sim_BPF_Te_100um/Gerber,d
+5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber-backups,d
+5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber-backups/Gerber-2025-09-21_024138.zip,f
+5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_pcb,f
+5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_prl,f
+5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_pro,f
+5_Simulations/Sim_BPF_Te_100um/Gerber/Gerber.kicad_sch,f
+5_Simulations/Sim_BPF_Te_100um/Gerber/fp-info-cache,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.dat,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.dpl,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.gds,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.ite,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.net,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.pcb,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.pdf,f
+5_Simulations/Sim_BPF_Te_100um/Sim_BPF_Te_100um.sch,f
+5_Simulations/Sim_BPF_Te_100um/gerber_file.gbr,f
+5_Simulations/Sim_BPF_Te_100um/qucs2grb_log.txt,f
+5_Simulations/Slotted_DielectricFilled_Waveguide.m,f
+5_Simulations/Stub_BPF,d
+5_Simulations/Stub_BPF/Stub_BPF.dat,f
+5_Simulations/Stub_BPF/Stub_BPF.net,f
+5_Simulations/Stub_BPF/Stub_BPF.sch,f
+5_Simulations/Stub_BPF_V5.dat,f
+5_Simulations/Stub_BPF_V5.dpl,f
+5_Simulations/Stub_BPF_V5.sch,f
+5_Simulations/array_pattern_Kaiser25dB_like.py,f
+5_Simulations/array_pattern_heatmap.png,f
+5_Simulations/sim_wg_alumina_32,d
+5_Simulations/sim_wg_alumina_32/et,f
+5_Simulations/sim_wg_alumina_32/ht,f
+5_Simulations/sim_wg_alumina_32/port_it1A,f
+5_Simulations/sim_wg_alumina_32/port_it1B,f
+5_Simulations/sim_wg_alumina_32/port_ut1A,f
+5_Simulations/sim_wg_alumina_32/port_ut1B,f
+5_Simulations/sim_wg_alumina_32/port_ut1C,f
+5_Simulations/sim_wg_alumina_32/wg_alumina_32.xml,f
+5_Simulations/sim_wg_alumina_fast,d
+5_Simulations/sim_wg_alumina_fast/et,f
+5_Simulations/sim_wg_alumina_fast/ht,f
+5_Simulations/sim_wg_alumina_fast/port_it1A,f
+5_Simulations/sim_wg_alumina_fast/port_it1B,f
+5_Simulations/sim_wg_alumina_fast/port_ut1A,f
+5_Simulations/sim_wg_alumina_fast/port_ut1B,f
+5_Simulations/sim_wg_alumina_fast/port_ut1C,f
+5_Simulations/sim_wg_alumina_fast/wg_alumina.xml,f
+5_Simulations/slot_layout_taper32.csv,f
+5_Simulations/wg_alumina_slotted_openems.m,f
+6_Application Notes,d
+6_Application Notes/UG-290.pdf,f
+7_Components Datasheets and Application notes,d
+7_Components Datasheets and Application notes/60124102122403.pdf,f
+7_Components Datasheets and Application notes/AD9484,d
+7_Components Datasheets and Application notes/AD9484/AD9434_AD9484_Schematic.pdf,f
+7_Components Datasheets and Application notes/AD9484/AD9484.pdf,f
+7_Components Datasheets and Application notes/AD9484/RX_Chain_Gain_Noise_Summary_ABAC_Radar.docx,f
+7_Components Datasheets and Application notes/AD9484/UG-290.pdf,f
+7_Components Datasheets and Application notes/AD9484/ad8352.pdf,f
+7_Components Datasheets and Application notes/AD9708.pdf,f
+7_Components Datasheets and Application notes/ADAR1000.pdf,f
+7_Components Datasheets and Application notes/ADF4382A,d
+7_Components Datasheets and Application notes/ADF4382A/ADF4382A.pdf,f
+7_Components Datasheets and Application notes/ADF4382A/eval_adf4382a_ug_2185-3392420.pdf,f
+7_Components Datasheets and Application notes/ADM7151.pdf,f
+7_Components Datasheets and Application notes/AT93C46A.pdf,f
+7_Components Datasheets and Application notes/DS_FT2232H.pdf,f
+7_Components Datasheets and Application notes/DS_FT232RN.pdf,f
+7_Components Datasheets and Application notes/EP4RKU_2b-1858448.pdf,f
+7_Components Datasheets and Application notes/FR2-SMA-KFD0405A_2025-08-11.pdf,f
+7_Components Datasheets and Application notes/LTC5552f.pdf,f
+7_Components Datasheets and Application notes/LTC6419fa.pdf,f
+7_Components Datasheets and Application notes/M3SWA2-34DR+.pdf,f
+7_Components Datasheets and Application notes/MAX1449-3468915.pdf,f
+7_Components Datasheets and Application notes/MMIQA-0218HPSM-Integrated Drive GaAs MMIC IQ Mixer.pdf,f
+7_Components Datasheets and Application notes/MTX2-143+.pdf,f
+7_Components Datasheets and Application notes/PMA2-123LNW+.pdf,f
+7_Components Datasheets and Application notes/PMA5_123_3W_2b-3577903.pdf,f
+7_Components Datasheets and Application notes/QPA1013D Data Sheet.pdf,f
+7_Components Datasheets and Application notes/QPA2962,d
+7_Components Datasheets and Application notes/QPA2962/QPA2962 Data Sheet.pdf,f
+7_Components Datasheets and Application notes/QPA2962/QPA2962_22V1680mA_s2p,d
+7_Components Datasheets and Application notes/QPA2962/QPA2962_22V1680mA_s2p/QPA2962_SN63_22v1680ma_25C.s2p,f
+7_Components Datasheets and Application notes/QPA2962/QPA2962_22V1680mA_s2p/QPA2962_SN63_22v1680ma_85C.s2p,f
+7_Components Datasheets and Application notes/QPA2962/QPA2962_22V1680mA_s2p/QPA2962_SN63_22v1680ma_n40C.s2p,f
+7_Components Datasheets and Application notes/QPM1021 Data Sheet.pdf,f
+7_Components Datasheets and Application notes/RO4000 Laminates RO4003C and RO4350B - Data Sheet (1).pdf,f
+7_Components Datasheets and Application notes/RO4000 Laminates RO4003C and RO4350B - Data Sheet.pdf,f
+7_Components Datasheets and Application notes/SMIQ-5143H+.pdf,f
+7_Components Datasheets and Application notes/STUW81300TR.pdf,f
+7_Components Datasheets and Application notes/TGA2623_Data_Sheet-1518452.pdf,f
+7_Components Datasheets and Application notes/ads7830.pdf,f
+7_Components Datasheets and Application notes/adtr1107.pdf,f
+7_Components Datasheets and Application notes/attenuator_n_catalog_partition37_en.pdf,f
+7_Components Datasheets and Application notes/dac7578.pdf,f
+7_Components Datasheets and Application notes/hr2220p601r-10-datasheet.pdf,f
+7_Components Datasheets and Application notes/ina241a.pdf,f
+7_Components Datasheets and Application notes/lm2663.pdf,f
+7_Components Datasheets and Application notes/max20029-max20029d.pdf,f
+7_Components Datasheets and Application notes/opa703.pdf,f
+7_Components Datasheets and Application notes/tmp35_36_37.pdf,f
+7_Components Datasheets and Application notes/tps562201.pdf,f
+7_Components Datasheets and Application notes/tps7a8300.pdf,f
+8_Utils,d
+8_Utils/0044.jpg,f
+8_Utils/3fb1dabf-2c6d-4b5d-b471-48bc461ce914.jpg,f
+8_Utils/AERIS-10_RADAR.png,f
+8_Utils/Antenna_Array.jpg,f
+8_Utils/GUI.jpg,f
+8_Utils/GUI_V6.gif,f
+8_Utils/Mechanical_Drawings,d
+8_Utils/Mechanical_Drawings/Down_Part_Waveguide.dwg,f
+8_Utils/Mechanical_Drawings/Enclosure.bak,f
+8_Utils/Mechanical_Drawings/Enclosure.dwg,f
+8_Utils/Mechanical_Drawings/Heat_Sink_Main_Board.dwg,f
+8_Utils/Mechanical_Drawings/Heat_Sink_PA.dwg,f
+8_Utils/Mechanical_Drawings/RADAR_V1.bak,f
+8_Utils/Mechanical_Drawings/RADAR_V1.dwg,f
+8_Utils/Mechanical_Drawings/SlipRing.dwg,f
+8_Utils/Mechanical_Drawings/Upper_Part_Waveguide.dwg,f
+8_Utils/Nawfal.png,f
+8_Utils/PCBWAY.jpg,f
+8_Utils/Python,d
+8_Utils/Python/CSV_radar.py,f
+8_Utils/Python/CSV_radar_2.py,f
+8_Utils/Python/FFT_Ramp_Frequency.py,f
+8_Utils/Python/Gen_Triangular.py,f
+8_Utils/Python/Generic_Ramp_Frequency.py,f
+8_Utils/Python/Generic_Triangular_Frequency.py,f
+8_Utils/Python/LUT.py,f
+8_Utils/Python/RADAR_eq.py,f
+8_Utils/Python/Ramp_Frequency.py,f
+8_Utils/Python/patch_antenna.py,f
+8_Utils/Python/small_test_radar_data.csv,f
+8_Utils/Python/test_radar_data.csv,f
+8_Utils/RADAR_V6_V2.jpg,f
+8_Utils/RADAR_V6_V2.png,f
+8_Utils/SplitRing_test.mp4,f
+8_Utils/b79a6fe3-5abf-473d-b3e2-178e6a9cf4da - Copie.jpg,f
+9_Firmware,d
+9_Firmware/9_1_Microcontroller,d
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries,d
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_AGC.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_AGC.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_Manager.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADAR1000_Manager.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADS7830.H,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ADS7830.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/BMP180.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/BMP180.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/DA5578.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/DAC5578.H,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/GY_85_HAL.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/GY_85_HAL.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/RadarSettings.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/RadarSettings.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/TinyGPS++.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/TinyGPS++.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/TinyGPSPlus.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/USBHandler.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/USBHandler.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ad9523.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/ad9523.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382a_manager.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/adf4382a_manager.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/diag_log.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/errno.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/gps_handler.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/gps_handler.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_app.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_app.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_trigger.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_trigger.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iio_types.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iiod.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iiod.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/iiod_private.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/jesd204.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_ain.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_alloc.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_alloc.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_aout.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_axi_io.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_circular_buffer.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_circular_buffer.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_clk.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_clk.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc16.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc16.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc24.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc24.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc8.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_crc8.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_delay.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_dma.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_dma.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_eeprom.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_eeprom.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_error.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_fifo.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_fifo.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_flash.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_font_8x8.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_gpio.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_gpio.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i2c.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i2c.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i3c.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_i3c.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_init.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_irq.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_irq.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_lf256fifo.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_lf256fifo.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_list.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_list.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mdio.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mdio.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mutex.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_mutex.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pid.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pid.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_print_log.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pwm.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_pwm.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_rtc.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_semaphore.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_semaphore.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_sin_lut.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_spi.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_spi.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_tdm.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_tdm.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_timer.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_timer.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_trng.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_trng.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_uart.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_uart.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_units.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_util.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/no_os_util.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/platform_noos_stm32.H,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/platform_noos_stm32.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_delay.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_delay.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_dma.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_dma.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio_irq.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_gpio_irq.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_hal.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_i2c.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_i2c.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_irq.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_irq.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_pwm.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_pwm.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_spi.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_spi.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_timer.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_timer.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_uart.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32_uart.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_hal_conf.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_hal_msp.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_it.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/stm32f7xx_it.h,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/syscalls.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/sysmem.c,f
+9_Firmware/9_1_Microcontroller/9_1_1_C_Cpp_Libraries/system_stm32f7xx.c,f
+9_Firmware/9_1_Microcontroller/9_1_2_C_Cpp_Algorithms,d
+9_Firmware/9_1_Microcontroller/9_1_2_C_Cpp_Algorithms/STM32_ALGO.docx,f
+9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code,d
+9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/main.cpp,f
+9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/main.h,f
+9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/um982_gps.c,f
+9_Firmware/9_1_Microcontroller/9_1_3_C_Cpp_Code/um982_gps.h,f
+9_Firmware/9_1_Microcontroller/tests,d
+9_Firmware/9_1_Microcontroller/tests/.gitignore,f
+9_Firmware/9_1_Microcontroller/tests/Makefile,f
+9_Firmware/9_1_Microcontroller/tests/ad_driver_mock.c,f
+9_Firmware/9_1_Microcontroller/tests/ad_driver_mock.h,f
+9_Firmware/9_1_Microcontroller/tests/shims,d
+9_Firmware/9_1_Microcontroller/tests/shims/adf4382.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/adf4382a_manager.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/diag_log.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/main.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/no_os_delay.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/no_os_spi.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/no_os_units.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/no_os_util.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/platform_noos_stm32.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/stm32_spi.h,f
+9_Firmware/9_1_Microcontroller/tests/shims/stm32f7xx_hal.h,f
+9_Firmware/9_1_Microcontroller/tests/stm32_hal_mock.c,f
+9_Firmware/9_1_Microcontroller/tests/stm32_hal_mock.h,f
+9_Firmware/9_1_Microcontroller/tests/test_agc_outer_loop.cpp,f
+9_Firmware/9_1_Microcontroller/tests/test_bug10_spi_cs_not_toggled.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug11_platform_spi_transmit_only.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug12_pa_cal_loop_inverted.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug13_dac2_adc_buffer_mismatch.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug14_diag_section_args.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug15_htim3_dangling_extern.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug1_timed_sync_init_ordering.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug2_ad9523_double_setup.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug3_timed_sync_noop.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug4_phase_shift_before_check.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug5_fine_phase_gpio_only.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug6_timer_variable_collision.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug7_gpio_pin_conflict.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug8_uart_commented_out.c,f
+9_Firmware/9_1_Microcontroller/tests/test_bug9_platform_ops_null.c,f
+9_Firmware/9_1_Microcontroller/tests/test_gap3_emergency_state_ordering.c,f
+9_Firmware/9_1_Microcontroller/tests/test_gap3_emergency_stop_rails.c,f
+9_Firmware/9_1_Microcontroller/tests/test_gap3_health_watchdog_cold_start.c,f
+9_Firmware/9_1_Microcontroller/tests/test_gap3_idq_periodic_reread.c,f
+9_Firmware/9_1_Microcontroller/tests/test_gap3_iwdg_config.c,f
+9_Firmware/9_1_Microcontroller/tests/test_gap3_overtemp_emergency_stop.c,f
+9_Firmware/9_1_Microcontroller/tests/test_gap3_temperature_max.c,f
+9_Firmware/9_1_Microcontroller/tests/test_um982_gps.c,f
+9_Firmware/9_2_FPGA,d
+9_Firmware/9_2_FPGA/.gitignore,f
+9_Firmware/9_2_FPGA/ad9484_interface_400m.v,f
+9_Firmware/9_2_FPGA/adc_clk_mmcm.v,f
+9_Firmware/9_2_FPGA/adc_clk_mmcm_integration.md,f
+9_Firmware/9_2_FPGA/cdc_modules.v,f
+9_Firmware/9_2_FPGA/cfar_ca.v,f
+9_Firmware/9_2_FPGA/chirp_memory_loader_param.v,f
+9_Firmware/9_2_FPGA/cic_decimator_4x_enhanced.v,f
+9_Firmware/9_2_FPGA/constraints,d
+9_Firmware/9_2_FPGA/constraints/README.md,f
+9_Firmware/9_2_FPGA/constraints/adc_clk_mmcm.xdc,f
+9_Firmware/9_2_FPGA/constraints/debug_ila.xdc,f
+9_Firmware/9_2_FPGA/constraints/te0712_te0701_minimal.xdc,f
+9_Firmware/9_2_FPGA/constraints/te0713_te0701_minimal.xdc,f
+9_Firmware/9_2_FPGA/constraints/te0713_te0701_umft601x.xdc,f
+9_Firmware/9_2_FPGA/constraints/xc7a200t_fbg484.xdc,f
+9_Firmware/9_2_FPGA/constraints/xc7a50t_ftg256.xdc,f
+9_Firmware/9_2_FPGA/dac_interface_single.v,f
+9_Firmware/9_2_FPGA/ddc_400m.v,f
+9_Firmware/9_2_FPGA/ddc_input_interface.v,f
+9_Firmware/9_2_FPGA/doppler_processor.v,f
+9_Firmware/9_2_FPGA/edge_detector.v,f
+9_Firmware/9_2_FPGA/fft_engine.v,f
+9_Firmware/9_2_FPGA/fft_twiddle_1024.mem,f
+9_Firmware/9_2_FPGA/fft_twiddle_16.mem,f
+9_Firmware/9_2_FPGA/fir_lowpass.v,f
+9_Firmware/9_2_FPGA/formal,d
+9_Firmware/9_2_FPGA/formal/fv_cdc_adc.sby,f
+9_Firmware/9_2_FPGA/formal/fv_cdc_adc.v,f
+9_Firmware/9_2_FPGA/formal/fv_cdc_handshake.sby,f
+9_Firmware/9_2_FPGA/formal/fv_cdc_handshake.v,f
+9_Firmware/9_2_FPGA/formal/fv_cdc_handshake_cover.sby,f
+9_Firmware/9_2_FPGA/formal/fv_cdc_single_bit.sby,f
+9_Firmware/9_2_FPGA/formal/fv_cdc_single_bit.v,f
+9_Firmware/9_2_FPGA/formal/fv_doppler_processor.sby,f
+9_Firmware/9_2_FPGA/formal/fv_doppler_processor.v,f
+9_Firmware/9_2_FPGA/formal/fv_radar_mode_controller.sby,f
+9_Firmware/9_2_FPGA/formal/fv_radar_mode_controller.v,f
+9_Firmware/9_2_FPGA/formal/fv_range_bin_decimator.sby,f
+9_Firmware/9_2_FPGA/formal/fv_range_bin_decimator.v,f
+9_Firmware/9_2_FPGA/fpga_self_test.v,f
+9_Firmware/9_2_FPGA/frequency_matched_filter.v,f
+9_Firmware/9_2_FPGA/latency_buffer.v,f
+9_Firmware/9_2_FPGA/long_chirp_lut.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg0_i.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg0_q.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg1_i.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg1_q.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg2_i.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg2_q.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg3_i.mem,f
+9_Firmware/9_2_FPGA/long_chirp_seg3_q.mem,f
+9_Firmware/9_2_FPGA/matched_filter_multi_segment.v,f
+9_Firmware/9_2_FPGA/matched_filter_processing_chain.v,f
+9_Firmware/9_2_FPGA/mti_canceller.v,f
+9_Firmware/9_2_FPGA/nco_400m_enhanced.v,f
+9_Firmware/9_2_FPGA/plfm_chirp_controller.v,f
+9_Firmware/9_2_FPGA/radar_mode_controller.v,f
+9_Firmware/9_2_FPGA/radar_receiver_final.v,f
+9_Firmware/9_2_FPGA/radar_system_top.v,f
+9_Firmware/9_2_FPGA/radar_system_top_50t.v,f
+9_Firmware/9_2_FPGA/radar_system_top_te0712_dev.v,f
+9_Firmware/9_2_FPGA/radar_system_top_te0713_dev.v,f
+9_Firmware/9_2_FPGA/radar_system_top_te0713_umft601x_dev.v,f
+9_Firmware/9_2_FPGA/radar_transmitter.v,f
+9_Firmware/9_2_FPGA/range_bin_decimator.v,f
+9_Firmware/9_2_FPGA/run_regression.sh,f
+9_Firmware/9_2_FPGA/rx_gain_control.v,f
+9_Firmware/9_2_FPGA/scripts,d
+9_Firmware/9_2_FPGA/scripts/200t,d
+9_Firmware/9_2_FPGA/scripts/200t/build_200t.tcl,f
+9_Firmware/9_2_FPGA/scripts/50t,d
+9_Firmware/9_2_FPGA/scripts/50t/build_50t.tcl,f
+9_Firmware/9_2_FPGA/scripts/te0712,d
+9_Firmware/9_2_FPGA/scripts/te0712/build_te0712_dev.tcl,f
+9_Firmware/9_2_FPGA/scripts/te0713,d
+9_Firmware/9_2_FPGA/scripts/te0713/build_te0713_dev.tcl,f
+9_Firmware/9_2_FPGA/scripts/te0713/build_te0713_umft601x_dev.tcl,f
+9_Firmware/9_2_FPGA/scripts/utils,d
+9_Firmware/9_2_FPGA/scripts/utils/ila_capture.tcl,f
+9_Firmware/9_2_FPGA/scripts/utils/insert_ila_probes.tcl,f
+9_Firmware/9_2_FPGA/scripts/utils/program_fpga.tcl,f
+9_Firmware/9_2_FPGA/scripts/utils/run_cdc_and_netlist.tcl,f
+9_Firmware/9_2_FPGA/short_chirp_i.mem,f
+9_Firmware/9_2_FPGA/short_chirp_q.mem,f
+9_Firmware/9_2_FPGA/tb,d
+9_Firmware/9_2_FPGA/tb/ad9484_interface_400m_stub.v,f
+9_Firmware/9_2_FPGA/tb/cic_dc_output.csv,f
+9_Firmware/9_2_FPGA/tb/cic_impulse_output.csv,f
+9_Firmware/9_2_FPGA/tb/cic_sine_passband.csv,f
+9_Firmware/9_2_FPGA/tb/cosim,d
+9_Firmware/9_2_FPGA/tb/cosim/adc_dc.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/adc_multi_target.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/adc_noise_only.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/adc_sine_1mhz.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/adc_single_target.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/bb_mf_test_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/bb_mf_test_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/compare.py,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_dc.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_doppler.py,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_mf.py,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_mf_chirp.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_mf_dc.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_mf_impulse.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_mf_tone5.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_multi_target.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_noise_only.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_sine_1mhz.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/compare_single_target.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_moving.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_moving.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_stationary.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_stationary.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_two_targets.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_golden_py_two_targets.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_input_moving.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_input_stationary.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/doppler_input_two_targets.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/fpga_model.py,f
+9_Firmware/9_2_FPGA/tb/cosim/gen_chirp_mem.py,f
+9_Firmware/9_2_FPGA/tb/cosim/gen_doppler_golden.py,f
+9_Firmware/9_2_FPGA/tb/cosim/gen_mf_cosim_golden.py,f
+9_Firmware/9_2_FPGA/tb/cosim/gen_multiseg_golden.py,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_chirp.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_dc.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_chirp.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_dc.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_impulse.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_i_tone5.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_impulse.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_chirp.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_dc.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_impulse.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_q_tone5.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_golden_py_tone5.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_ref_dc_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_ref_dc_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_ref_impulse_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_ref_impulse_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_ref_tone5_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_ref_tone5_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_sig_dc_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_sig_dc_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_sig_impulse_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_sig_impulse_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_sig_tone5_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/mf_sig_tone5_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg0_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg0_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg1_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg1_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg2_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg2_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg3_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_golden_seg3_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_input_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_input_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg0_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg0_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg1_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg1_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg2_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg2_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg3_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_ref_seg3_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_golden.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_golden_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_golden_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_input_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_input_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_ref_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/multiseg_short_ref_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/radar_scene.py,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data,d
+9_Firmware/9_2_FPGA/tb/cosim/real_data/golden_reference.py,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex,d
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/STALE_NOTICE.md,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/adc_chirp0.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/chirp0_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/chirp0_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_i.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/decimated_range_q.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/detection_mag.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/detections.txt,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_input_realdata.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_i.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_map_q.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_ref_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/doppler_ref_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_det.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_detections.txt,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_flags.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_mag.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_mag.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_thr.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_cfar_thr.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_detection_mag.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_detections.txt,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_i.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_q.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_ref_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_ref_packed.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_doppler_ref_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_i.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_q.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_ref_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_doppler_ref_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_i.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_q.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_ref_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_mti_ref_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_notched_ref_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_notched_ref_packed.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_notched_ref_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/fullchain_range_input.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/post_ddc_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/post_ddc_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_all_i.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_all_q.npy,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_chirp0_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/real_data/hex/range_fft_chirp0_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/ref_chirp_i.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/ref_chirp_q.hex,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_dc.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_multi_target.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_noise_only.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_sine_1mhz.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_bb_single_target.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_chirp.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_dc.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_impulse.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rtl_mf_tone5.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/rx_final_doppler_out.csv,f
+9_Firmware/9_2_FPGA/tb/cosim/scenario_info.txt,f
+9_Firmware/9_2_FPGA/tb/cosim/validate_mem_files.py,f
+9_Firmware/9_2_FPGA/tb/ddc_120mhz_output.csv,f
+9_Firmware/9_2_FPGA/tb/fir_dc_output.csv,f
+9_Firmware/9_2_FPGA/tb/fir_impulse_output.csv,f
+9_Firmware/9_2_FPGA/tb/fir_sine_passband.csv,f
+9_Firmware/9_2_FPGA/tb/gen_mf_golden_ref.py,f
+9_Firmware/9_2_FPGA/tb/golden,d
+9_Firmware/9_2_FPGA/tb/golden/golden_doppler.mem,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case1.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case2.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case3.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_i_case4.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case1.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case2.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case3.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_out_q_case4.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case1.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case2.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case3.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_i_case4.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case1.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case2.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case3.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_ref_q_case4.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case1.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case2.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case3.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_i_case4.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case1.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case2.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case3.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_sig_q_case4.hex,f
+9_Firmware/9_2_FPGA/tb/mf_golden_summary.txt,f
+9_Firmware/9_2_FPGA/tb/mf_pipeline_output.csv,f
+9_Firmware/9_2_FPGA/tb/nco_120mhz_output.csv,f
+9_Firmware/9_2_FPGA/tb/nco_1mhz_output.csv,f
+9_Firmware/9_2_FPGA/tb/nco_freq_switch.csv,f
+9_Firmware/9_2_FPGA/tb/nco_quadrature.csv,f
+9_Firmware/9_2_FPGA/tb/radar_system_tb.v,f
+9_Firmware/9_2_FPGA/tb/tb_ad9484_xsim.v,f
+9_Firmware/9_2_FPGA/tb/tb_cdc_modules.v,f
+9_Firmware/9_2_FPGA/tb/tb_cfar_ca.v,f
+9_Firmware/9_2_FPGA/tb/tb_chirp_contract.v,f
+9_Firmware/9_2_FPGA/tb/tb_chirp_controller.v,f
+9_Firmware/9_2_FPGA/tb/tb_cic_decimator.v,f
+9_Firmware/9_2_FPGA/tb/tb_ddc_400m.v,f
+9_Firmware/9_2_FPGA/tb/tb_ddc_cosim.v,f
+9_Firmware/9_2_FPGA/tb/tb_ddc_input_interface.v,f
+9_Firmware/9_2_FPGA/tb/tb_doppler_cosim.v,f
+9_Firmware/9_2_FPGA/tb/tb_doppler_realdata.v,f
+9_Firmware/9_2_FPGA/tb/tb_edge_detector.v,f
+9_Firmware/9_2_FPGA/tb/tb_fft_engine.v,f
+9_Firmware/9_2_FPGA/tb/tb_fir_lowpass.v,f
+9_Firmware/9_2_FPGA/tb/tb_fpga_self_test.v,f
+9_Firmware/9_2_FPGA/tb/tb_freq_matched_filter.v,f
+9_Firmware/9_2_FPGA/tb/tb_fullchain_mti_cfar_realdata.v,f
+9_Firmware/9_2_FPGA/tb/tb_fullchain_realdata.v,f
+9_Firmware/9_2_FPGA/tb/tb_latency_buffer.v,f
+9_Firmware/9_2_FPGA/tb/tb_matched_filter_processing_chain.v,f
+9_Firmware/9_2_FPGA/tb/tb_mf_chain_synth.v,f
+9_Firmware/9_2_FPGA/tb/tb_mf_cosim.v,f
+9_Firmware/9_2_FPGA/tb/tb_mti_canceller.v,f
+9_Firmware/9_2_FPGA/tb/tb_multiseg_cosim.v,f
+9_Firmware/9_2_FPGA/tb/tb_nco_400m.v,f
+9_Firmware/9_2_FPGA/tb/tb_nco_xsim.v,f
+9_Firmware/9_2_FPGA/tb/tb_radar_mode_controller.v,f
+9_Firmware/9_2_FPGA/tb/tb_radar_receiver_final.v,f
+9_Firmware/9_2_FPGA/tb/tb_range_bin_decimator.v,f
+9_Firmware/9_2_FPGA/tb/tb_range_fft_realdata.v,f
+9_Firmware/9_2_FPGA/tb/tb_rx_gain_control.v,f
+9_Firmware/9_2_FPGA/tb/tb_system_e2e.v,f
+9_Firmware/9_2_FPGA/tb/tb_threshold_detector.v,f
+9_Firmware/9_2_FPGA/tb/tb_usb_data_interface.v,f
+9_Firmware/9_2_FPGA/usb_data_interface.v,f
+9_Firmware/9_2_FPGA/usb_data_interface_ft2232h.v,f
+9_Firmware/9_2_FPGA/xfft_16.v,f
+9_Firmware/9_3_GUI,d
+9_Firmware/9_3_GUI/GUI_PyQt_Map.py,f
+9_Firmware/9_3_GUI/GUI_V5.py,f
+9_Firmware/9_3_GUI/GUI_V5_Demo.py,f
+9_Firmware/9_3_GUI/GUI_V6.gif,f
+9_Firmware/9_3_GUI/GUI_V6.py,f
+9_Firmware/9_3_GUI/GUI_V65_Tk.py,f
+9_Firmware/9_3_GUI/GUI_V6_Demo.py,f
+9_Firmware/9_3_GUI/GUI_V7_PyQt.py,f
+9_Firmware/9_3_GUI/GUI_versions.txt,f
+9_Firmware/9_3_GUI/adi_agc_analysis.py,f
+9_Firmware/9_3_GUI/radar_protocol.py,f
+9_Firmware/9_3_GUI/requirements_dashboard.txt,f
+9_Firmware/9_3_GUI/requirements_pyqt_gui.txt,f
+9_Firmware/9_3_GUI/requirements_v7.txt,f
+9_Firmware/9_3_GUI/smoke_test.py,f
+9_Firmware/9_3_GUI/test_GUI_V65_Tk.py,f
+9_Firmware/9_3_GUI/test_radar_data.csv,f
+9_Firmware/9_3_GUI/test_v7.py,f
+9_Firmware/9_3_GUI/v7,d
+9_Firmware/9_3_GUI/v7/__init__.py,f
+9_Firmware/9_3_GUI/v7/agc_sim.py,f
+9_Firmware/9_3_GUI/v7/dashboard.py,f
+9_Firmware/9_3_GUI/v7/hardware.py,f
+9_Firmware/9_3_GUI/v7/map_widget.py,f
+9_Firmware/9_3_GUI/v7/models.py,f
+9_Firmware/9_3_GUI/v7/processing.py,f
+9_Firmware/9_3_GUI/v7/replay.py,f
+9_Firmware/9_3_GUI/v7/software_fpga.py,f
+9_Firmware/9_3_GUI/v7/workers.py,f
+9_Firmware/tests,d
+9_Firmware/tests/cross_layer,d
+9_Firmware/tests/cross_layer/.gitignore,f
+9_Firmware/tests/cross_layer/adar1000_vm_reference.py,f
+9_Firmware/tests/cross_layer/contract_parser.py,f
+9_Firmware/tests/cross_layer/stm32_settings_stub.cpp,f
+9_Firmware/tests/cross_layer/tb_cross_layer_ft2232h.v,f
+9_Firmware/tests/cross_layer/test_cross_layer_contract.py,f
+9_Firmware/tools,d
+9_Firmware/tools/uart_capture.py,f
+CONTRIBUTING.md,f
+Licence,f
+README.md,f
+docs,d
+docs/.nojekyll,f
+docs/AERIS_Antenna_Report.pdf,f
+docs/AERIS_Simulation_Report.pdf,f
+docs/AERIS_Simulation_Report_v2.pdf,f
+docs/architecture.html,f
+docs/artifacts,d
+docs/artifacts/te0713-te0701-heartbeat-2026-03-21.bit,f
+docs/artifacts/te0713-te0701-heartbeat-2026-03-21.md,f
+docs/artifacts/te0713-te0701-umft601x-dev-2026-03-21.bit,f
+docs/artifacts/te0713-te0701-umft601x-dev-2026-03-21.md,f
+docs/artifacts/te0713-te0701-umft601x-dev-timing-2026-03-21.rpt,f
+docs/assets,d
+docs/assets/img,d
+docs/assets/img/0044.jpg,f
+docs/assets/img/3fb1dabf-2c6d-4b5d-b471-48bc461ce914.jpg,f
+docs/assets/img/Antenna_Array.jpg,f
+docs/assets/img/GUI.jpg,f
+docs/assets/img/GUI_V6.gif,f
+docs/assets/img/PCBWAY.jpg,f
+docs/assets/img/RADAR_V6.jpg,f
+docs/assets/img/RADAR_V6_V2.jpg,f
+docs/assets/img/RADAR_V6_V2.png,f
+docs/assets/img/SplitRing_test.mp4,f
+docs/assets/img/b79a6fe3-5abf-473d-b3e2-178e6a9cf4da - Copie.jpg,f
+docs/assets/style.css,f
+docs/board-day-worksheet.html,f
+docs/bring-up.html,f
+docs/implementation-log.html,f
+docs/index.html,f
+docs/release-notes.html,f
+docs/reports.html,f
+pyproject.toml,f

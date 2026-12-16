@@ -1,0 +1,25 @@
+.gitignore,f
+.streamlit,d
+.streamlit/config.toml,f
+LICENSE,f
+README.md,f
+embeddings,d
+embeddings/.gitkeep,f
+requirements.txt,f
+robby-pic.png,f
+setup.sh,f
+src,d
+src/Home.py,f
+src/modules,d
+src/modules/chatbot.py,f
+src/modules/embedder.py,f
+src/modules/history.py,f
+src/modules/layout.py,f
+src/modules/robby_sheet,d
+src/modules/robby_sheet/table_tool.py,f
+src/modules/sidebar.py,f
+src/modules/utils.py,f
+src/pages,d
+src/pages/1_📄Robby-Chat.py,f
+src/pages/2_📊 Robby-Sheet (beta).py,f
+src/pages/3_🎬 Robby-Youtube.py,f

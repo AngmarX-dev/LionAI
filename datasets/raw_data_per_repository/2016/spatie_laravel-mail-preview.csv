@@ -1,0 +1,15 @@
+.gitignore,f
+LICENSE.md,f
+README.md,f
+composer.json,f
+phpunit.xml,f
+src,d
+src/MailPreviewMiddleware.php,f
+src/MailPreviewServiceProvider.php,f
+src/MailProvider.php,f
+src/PreviewTransport.php,f
+src/config,d
+src/config/mailpreview.php,f
+tests,d
+tests/MailPreviewTest.php,f
+tests/TestCase.php,f

@@ -1,0 +1,13 @@
+.gitignore,f
+Dockerfile,f
+LICENSE,f
+README.md,f
+config,d
+config/fpm-pool.conf,f
+config/nginx.conf,f
+config/php.ini,f
+config/supervisord.conf,f
+docker-compose.yml,f
+entrypoint.sh,f
+wp-config.php,f
+wp-secrets.php,f

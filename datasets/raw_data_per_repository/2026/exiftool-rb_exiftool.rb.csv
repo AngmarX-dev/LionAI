@@ -1,0 +1,39 @@
+.codeclimate.yml,f
+.gitattributes,f
+.github,d
+.github/dependabot.yml,f
+.github/workflows,d
+.github/workflows/build.yml,f
+.gitignore,f
+.rubocop.yml,f
+AGENTS.md,f
+Gemfile,f
+README.md,f
+Rakefile,f
+exiftool.gemspec,f
+lib,d
+lib/exiftool.rb,f
+lib/exiftool,d
+lib/exiftool/field_parser.rb,f
+lib/exiftool/result.rb,f
+lib/exiftool/version.rb,f
+test,d
+test/Canon 20D.jpg,f
+test/Droid X.jpg,f
+test/Epson_V700_Silverfast.tif,f
+test/IMG_2452.jpg,f
+test/binary_file,f
+test/exiftool_test.rb,f
+test/expected,d
+test/expected/Canon 20D.jpg.yaml,f
+test/expected/Droid X.jpg.yaml,f
+test/expected/Epson_V700_Silverfast.tif.yaml,f
+test/expected/IMG_2452.jpg.yaml,f
+test/expected/faces.jpg.yaml,f
+test/expected/iPhone 4S.jpg.yaml,f
+test/expected/utf8.jpg.yaml,f
+test/faces.jpg,f
+test/field_parser_test.rb,f
+test/iPhone 4S.jpg,f
+test/test_helper.rb,f
+test/utf8.jpg,f

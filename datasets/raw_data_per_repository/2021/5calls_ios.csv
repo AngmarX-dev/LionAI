@@ -1,0 +1,795 @@
+.bundle,d
+.bundle/config,f
+.circleci,d
+.circleci/config.yml,f
+.gitignore,f
+FiveCalls,d
+FiveCalls/Bridging-Header.h,f
+FiveCalls/FiveCalls.xcodeproj,d
+FiveCalls/FiveCalls.xcodeproj/project.pbxproj,f
+FiveCalls/FiveCalls.xcodeproj/project.xcworkspace,d
+FiveCalls/FiveCalls.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+FiveCalls/FiveCalls.xcodeproj/project.xcworkspace/xcshareddata,d
+FiveCalls/FiveCalls.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+FiveCalls/FiveCalls.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+FiveCalls/FiveCalls.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+FiveCalls/FiveCalls.xcodeproj/xcshareddata,d
+FiveCalls/FiveCalls.xcodeproj/xcshareddata/xcschemes,d
+FiveCalls/FiveCalls.xcodeproj/xcshareddata/xcschemes/FiveCalls.xcscheme,f
+FiveCalls/FiveCalls.xcodeproj/xcshareddata/xcschemes/FiveCallsUITests.xcscheme,f
+FiveCalls/FiveCalls.xcworkspace,d
+FiveCalls/FiveCalls.xcworkspace/contents.xcworkspacedata,f
+FiveCalls/FiveCalls.xcworkspace/xcshareddata,d
+FiveCalls/FiveCalls.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+FiveCalls/FiveCalls,d
+FiveCalls/FiveCalls/AboutHtmlViewController.swift,f
+FiveCalls/FiveCalls/AboutViewController.swift,f
+FiveCalls/FiveCalls/AnalyticsManager.swift,f
+FiveCalls/FiveCalls/AppDelegate.swift,f
+FiveCalls/FiveCalls/Appearance.swift,f
+FiveCalls/FiveCalls/AppearanceProxies.swift,f
+FiveCalls/FiveCalls/AreaOffice.swift,f
+FiveCalls/FiveCalls/Assets.xcassets,d
+FiveCalls/FiveCalls/Assets.xcassets/5calls-logotype.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/5calls-logotype.imageset/5calls-logotype.png,f
+FiveCalls/FiveCalls/Assets.xcassets/5calls-logotype.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/5calls-stars.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/5calls-stars.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/5calls-stars.imageset/stars-bar.png,f
+FiveCalls/FiveCalls/Assets.xcassets/5calls-stars.imageset/stars-bar@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/5calls-stars.imageset/stars-bar@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset,d
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-60@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-60@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-Small-40@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-Small-40@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-Small@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-Small@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-iPad.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-iPad@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/Icon-iPad_pro@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/back.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/back.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/back.imageset/back.png,f
+FiveCalls/FiveCalls/Assets.xcassets/back.imageset/back@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/back.imageset/back@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/gear.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/gear.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/gear.imageset/gear.png,f
+FiveCalls/FiveCalls/Assets.xcassets/gear.imageset/gear@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/gear.imageset/gear@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/iTunesArtwork.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/iTunesArtwork.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/iTunesArtwork.imageset/iTunesArtwork.png,f
+FiveCalls/FiveCalls/Assets.xcassets/iTunesArtwork.imageset/iTunesArtwork@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/icon-checkmark.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/icon-checkmark.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/icon-checkmark.imageset/icon-checkmark@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/icon-checkmark.imageset/icon-checkmark@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/icon-office.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/icon-office.imageset/5calls-icon-office@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/icon-office.imageset/5calls-icon-office@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/icon-office.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/profile.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/profile.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/profile.imageset/profile@2x-1.png,f
+FiveCalls/FiveCalls/Assets.xcassets/profile.imageset/profile@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/refresh.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/refresh.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/refresh.imageset/refresh@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/refresh.imageset/refresh@3x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/share-topic.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/share-topic.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/share-topic.imageset/share.png,f
+FiveCalls/FiveCalls/Assets.xcassets/share.imageset,d
+FiveCalls/FiveCalls/Assets.xcassets/share.imageset/Contents.json,f
+FiveCalls/FiveCalls/Assets.xcassets/share.imageset/share.png,f
+FiveCalls/FiveCalls/Assets.xcassets/share.imageset/share@2x.png,f
+FiveCalls/FiveCalls/Assets.xcassets/share.imageset/share@3x.png,f
+FiveCalls/FiveCalls/Auth0.plist,f
+FiveCalls/FiveCalls/Base.lproj,d
+FiveCalls/FiveCalls/Base.lproj/About.storyboard,f
+FiveCalls/FiveCalls/Base.lproj/LaunchScreen.storyboard,f
+FiveCalls/FiveCalls/Base.lproj/Main.storyboard,f
+FiveCalls/FiveCalls/Base.lproj/Welcome.storyboard,f
+FiveCalls/FiveCalls/BaseOperation.swift,f
+FiveCalls/FiveCalls/BlueButton.swift,f
+FiveCalls/FiveCalls/BorderedButton.swift,f
+FiveCalls/FiveCalls/CallScriptViewController.swift,f
+FiveCalls/FiveCalls/CategorizedIssuesViewModel.swift,f
+FiveCalls/FiveCalls/Category.swift,f
+FiveCalls/FiveCalls/Colors.xcassets,d
+FiveCalls/FiveCalls/Colors.xcassets/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/darkBlue.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/darkBlue.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/darkBlueText.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/darkBlueText.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/darkGray.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/darkGray.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/darkGreenText.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/darkGreenText.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/green.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/green.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/lightBlue.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/lightBlue.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/lightBlueBackground.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/lightBlueBackground.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/lightGray.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/lightGray.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/lightGrayBackground.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/lightGrayBackground.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/mediumDarkGray.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/mediumDarkGray.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/mediumGray.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/mediumGray.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/red.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/red.colorset/Contents.json,f
+FiveCalls/FiveCalls/Colors.xcassets/superLightGray.colorset,d
+FiveCalls/FiveCalls/Colors.xcassets/superLightGray.colorset/Contents.json,f
+FiveCalls/FiveCalls/Contact.swift,f
+FiveCalls/FiveCalls/ContactCell.swift,f
+FiveCalls/FiveCalls/ContactDetailCell.swift,f
+FiveCalls/FiveCalls/ContactList.swift,f
+FiveCalls/FiveCalls/ContactLog.swift,f
+FiveCalls/FiveCalls/ContactsManager.swift,f
+FiveCalls/FiveCalls/CustomNavigationController.swift,f
+FiveCalls/FiveCalls/DonateCell.swift,f
+FiveCalls/FiveCalls/DoneCallsViewController.swift,f
+FiveCalls/FiveCalls/EditLocationViewController.swift,f
+FiveCalls/FiveCalls/EllipsisButton.swift,f
+FiveCalls/FiveCalls/Extensions,d
+FiveCalls/FiveCalls/Extensions/Error+Offline.swift,f
+FiveCalls/FiveCalls/Extensions/ImageView+FiveCalls.swift,f
+FiveCalls/FiveCalls/Extensions/UIFont+FiveCalls.swift,f
+FiveCalls/FiveCalls/Extensions/UIView+FiveCalls.swift,f
+FiveCalls/FiveCalls/Extensions/UIViewController+FiveCalls.swift,f
+FiveCalls/FiveCalls/FetchContactsOperation.swift,f
+FiveCalls/FiveCalls/FetchIssuesOperation.swift,f
+FiveCalls/FiveCalls/FetchStatsOperation.swift,f
+FiveCalls/FiveCalls/FetchUserStatsOperation.swift,f
+FiveCalls/FiveCalls/FiveCalls.entitlements,f
+FiveCalls/FiveCalls/ImpactViewModel.swift,f
+FiveCalls/FiveCalls/Info.plist,f
+FiveCalls/FiveCalls/Issue.swift,f
+FiveCalls/FiveCalls/IssueActivityItemSource.swift,f
+FiveCalls/FiveCalls/IssueCell.swift,f
+FiveCalls/FiveCalls/IssueDetailCell.swift,f
+FiveCalls/FiveCalls/IssueDetailHeaderCell.swift,f
+FiveCalls/FiveCalls/IssueDetailViewController.swift,f
+FiveCalls/FiveCalls/IssueScriptCell.swift,f
+FiveCalls/FiveCalls/IssuesContainerViewController.swift,f
+FiveCalls/FiveCalls/IssuesManager.swift,f
+FiveCalls/FiveCalls/IssuesViewController.swift,f
+FiveCalls/FiveCalls/IssuesViewModel.swift,f
+FiveCalls/FiveCalls/JSONSerializable.swift,f
+FiveCalls/FiveCalls/Localizable.strings,f
+FiveCalls/FiveCalls/LocationButton.swift,f
+FiveCalls/FiveCalls/MultipleSelectionSegmentedControl.swift,f
+FiveCalls/FiveCalls/MyImpactViewController.swift,f
+FiveCalls/FiveCalls/NotificationNames.swift,f
+FiveCalls/FiveCalls/Outcome.swift,f
+FiveCalls/FiveCalls/OutcomeCollectionCell.swift,f
+FiveCalls/FiveCalls/PaddedLabel.swift,f
+FiveCalls/FiveCalls/ProfileCard.swift,f
+FiveCalls/FiveCalls/ProgressCell.swift,f
+FiveCalls/FiveCalls/ProgressView.swift,f
+FiveCalls/FiveCalls/RatingPromptCounter.swift,f
+FiveCalls/FiveCalls/ReportOutcomeOperation.swift,f
+FiveCalls/FiveCalls/ReportUserStatsOperation.swift,f
+FiveCalls/FiveCalls/ScheduleRemindersController.swift,f
+FiveCalls/FiveCalls/SeededURLSession.swift,f
+FiveCalls/FiveCalls/SessionManager.swift,f
+FiveCalls/FiveCalls/SetLocationCell.swift,f
+FiveCalls/FiveCalls/ShareCell.swift,f
+FiveCalls/FiveCalls/StatsPageViewController.swift,f
+FiveCalls/FiveCalls/StatsViewModel.swift,f
+FiveCalls/FiveCalls/StreakCounter.swift,f
+FiveCalls/FiveCalls/URLSessionProvider.swift,f
+FiveCalls/FiveCalls/UserDefaultsKey.swift,f
+FiveCalls/FiveCalls/UserLocation.swift,f
+FiveCalls/FiveCalls/UserStats.swift,f
+FiveCalls/FiveCalls/WelcomeViewController.swift,f
+FiveCalls/FiveCalls/about-whoweare.html,f
+FiveCalls/FiveCalls/about-whycall.html,f
+FiveCalls/FiveCalls/en.lproj,d
+FiveCalls/FiveCalls/en.lproj/About.strings,f
+FiveCalls/FiveCalls/en.lproj/Main.strings,f
+FiveCalls/FiveCalls/en.lproj/Welcome.strings,f
+FiveCalls/FiveCalls/functions.swift,f
+FiveCalls/FiveCalls/styles.css,f
+FiveCalls/FiveCallsTests,d
+FiveCalls/FiveCallsTests/ContactLogsTests.swift,f
+FiveCalls/FiveCallsTests/Info.plist,f
+FiveCalls/FiveCallsTests/ScriptCustomizationTests.swift,f
+FiveCalls/FiveCallsTests/StreakCounterTests.swift,f
+FiveCalls/FiveCallsUITests,d
+FiveCalls/FiveCallsUITests/FiveCallsUITests.swift,f
+FiveCalls/FiveCallsUITests/GET-issues.json,f
+FiveCalls/FiveCallsUITests/GET-report.json,f
+FiveCalls/FiveCallsUITests/GET-v1-issues.json,f
+FiveCalls/FiveCallsUITests/GET-v1-reps.json,f
+FiveCalls/FiveCallsUITests/Info.plist,f
+FiveCalls/FiveCallsUITests/POST-report.json,f
+FiveCalls/NotificationsService,d
+FiveCalls/NotificationsService/Info.plist,f
+FiveCalls/NotificationsService/NotificationService.swift,f
+FiveCalls/NotificationsService/NotificationsService.entitlements,f
+FiveCalls/Podfile,f
+FiveCalls/Podfile.lock,f
+FiveCalls/Pods,d
+FiveCalls/Pods/AppCenter,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/AppCenter,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/AppCenter.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSAbstractLog.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSAppCenter.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSAppCenterErrors.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSChannelGroupProtocol.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSChannelProtocol.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSConstants.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSCustomProperties.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSDevice.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSEnable.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSLog.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSLogWithProperties.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSLogger.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSService.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSServiceAbstract.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSWrapperLogger.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Headers/MSWrapperSdk.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Info.plist,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Modules,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/Modules/module.modulemap,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/PrivateHeaders,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/PrivateHeaders/MSChannelDelegate.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenter.framework/PrivateHeaders/MSConstants+Flags.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/AppCenterAnalytics,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/AppCenterAnalytics.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSAbstractLog.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSAnalytics.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSAnalyticsAuthenticationProvider.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSAnalyticsAuthenticationProviderDelegate.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSAnalyticsTransmissionTarget.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSConstants+Flags.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSEventLog.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSEventProperties.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSLogWithNameAndProperties.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSLogWithProperties.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSPropertyConfigurator.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSService.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Headers/MSServiceAbstract.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Info.plist,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Modules,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterAnalytics.framework/Modules/module.modulemap,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/AppCenterCrashes,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/AppCenterCrashes.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSAbstractLog.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSCrashHandlerSetupDelegate.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSCrashes.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSCrashesDelegate.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSErrorAttachmentLog+Utility.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSErrorAttachmentLog.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSErrorReport.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSService.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSServiceAbstract.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Headers/MSWrapperCrashesHelper.h,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Info.plist,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Modules,d
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/AppCenterCrashes.framework/Modules/module.modulemap,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/LICENSE,f
+FiveCalls/Pods/AppCenter/AppCenter-SDK-Apple/iOS/README.md,f
+FiveCalls/Pods/Auth0,d
+FiveCalls/Pods/Auth0/Auth0,d
+FiveCalls/Pods/Auth0/Auth0/A0ChallengeGenerator.h,f
+FiveCalls/Pods/Auth0/Auth0/A0ChallengeGenerator.m,f
+FiveCalls/Pods/Auth0/Auth0/Auth0.h,f
+FiveCalls/Pods/Auth0/Auth0/Auth0.swift,f
+FiveCalls/Pods/Auth0/Auth0/Auth0Authentication.swift,f
+FiveCalls/Pods/Auth0/Auth0/Auth0Error.swift,f
+FiveCalls/Pods/Auth0/Auth0/AuthProvider.swift,f
+FiveCalls/Pods/Auth0/Auth0/AuthSession.swift,f
+FiveCalls/Pods/Auth0/Auth0/AuthTransaction.swift,f
+FiveCalls/Pods/Auth0/Auth0/Authentication.swift,f
+FiveCalls/Pods/Auth0/Auth0/AuthenticationError.swift,f
+FiveCalls/Pods/Auth0/Auth0/BioAuthentication.swift,f
+FiveCalls/Pods/Auth0/Auth0/ControllerModalPresenter.swift,f
+FiveCalls/Pods/Auth0/Auth0/Credentials.swift,f
+FiveCalls/Pods/Auth0/Auth0/CredentialsManager.swift,f
+FiveCalls/Pods/Auth0/Auth0/CredentialsManagerError.swift,f
+FiveCalls/Pods/Auth0/Auth0/Date.swift,f
+FiveCalls/Pods/Auth0/Auth0/Handlers.swift,f
+FiveCalls/Pods/Auth0/Auth0/Identity.swift,f
+FiveCalls/Pods/Auth0/Auth0/JSONObjectPayload.swift,f
+FiveCalls/Pods/Auth0/Auth0/Loggable.swift,f
+FiveCalls/Pods/Auth0/Auth0/Logger.swift,f
+FiveCalls/Pods/Auth0/Auth0/Management.swift,f
+FiveCalls/Pods/Auth0/Auth0/ManagementError.swift,f
+FiveCalls/Pods/Auth0/Auth0/NSData+URLSafe.swift,f
+FiveCalls/Pods/Auth0/Auth0/NSError+Helper.swift,f
+FiveCalls/Pods/Auth0/Auth0/NSURL+Auth0.swift,f
+FiveCalls/Pods/Auth0/Auth0/NSURLComponents+OAuth2.swift,f
+FiveCalls/Pods/Auth0/Auth0/NativeAuth.swift,f
+FiveCalls/Pods/Auth0/Auth0/OAuth2Grant.swift,f
+FiveCalls/Pods/Auth0/Auth0/Profile.swift,f
+FiveCalls/Pods/Auth0/Auth0/Request.swift,f
+FiveCalls/Pods/Auth0/Auth0/Requestable.swift,f
+FiveCalls/Pods/Auth0/Auth0/Response.swift,f
+FiveCalls/Pods/Auth0/Auth0/ResponseType.swift,f
+FiveCalls/Pods/Auth0/Auth0/Result.swift,f
+FiveCalls/Pods/Auth0/Auth0/SafariAuthenticationCallback.swift,f
+FiveCalls/Pods/Auth0/Auth0/SafariAuthenticationSession.swift,f
+FiveCalls/Pods/Auth0/Auth0/SafariSession.swift,f
+FiveCalls/Pods/Auth0/Auth0/SafariWebAuth.swift,f
+FiveCalls/Pods/Auth0/Auth0/SilentSafariViewController.swift,f
+FiveCalls/Pods/Auth0/Auth0/Telemetry.swift,f
+FiveCalls/Pods/Auth0/Auth0/TransactionStore.swift,f
+FiveCalls/Pods/Auth0/Auth0/UserInfo.swift,f
+FiveCalls/Pods/Auth0/Auth0/UserPatchAttributes.swift,f
+FiveCalls/Pods/Auth0/Auth0/Users.swift,f
+FiveCalls/Pods/Auth0/Auth0/WebAuth.swift,f
+FiveCalls/Pods/Auth0/Auth0/WebAuthError.swift,f
+FiveCalls/Pods/Auth0/Auth0/_ObjectiveAuthenticationAPI.swift,f
+FiveCalls/Pods/Auth0/Auth0/_ObjectiveManagementAPI.swift,f
+FiveCalls/Pods/Auth0/Auth0/_ObjectiveWebAuth.swift,f
+FiveCalls/Pods/Auth0/LICENSE,f
+FiveCalls/Pods/Auth0/README.md,f
+FiveCalls/Pods/CPDAcknowledgements,d
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements,d
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDAcknowledgementsViewController.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDAcknowledgementsViewController.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDContribution.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDContribution.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDLibrary.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDLibrary.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDStyle.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/CPDStyle.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private,d
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDCocoaPodsLibrariesLoader.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDCocoaPodsLibrariesLoader.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDContributionDetailViewController.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDContributionDetailViewController.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDExternalActionHandler.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDExternalActionHandler.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDLibraryDetailViewController.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDLibraryDetailViewController.m,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDTableViewDataSource.h,f
+FiveCalls/Pods/CPDAcknowledgements/CPDAcknowledgements/private/CPDTableViewDataSource.m,f
+FiveCalls/Pods/CPDAcknowledgements/LICENSE,f
+FiveCalls/Pods/CPDAcknowledgements/README.md,f
+FiveCalls/Pods/DZNEmptyDataSet,d
+FiveCalls/Pods/DZNEmptyDataSet/LICENSE,f
+FiveCalls/Pods/DZNEmptyDataSet/README.md,f
+FiveCalls/Pods/DZNEmptyDataSet/Source,d
+FiveCalls/Pods/DZNEmptyDataSet/Source/UIScrollView+EmptyDataSet.h,f
+FiveCalls/Pods/DZNEmptyDataSet/Source/UIScrollView+EmptyDataSet.m,f
+FiveCalls/Pods/Down,d
+FiveCalls/Pods/Down/LICENSE,f
+FiveCalls/Pods/Down/README.md,f
+FiveCalls/Pods/Down/Resources,d
+FiveCalls/Pods/Down/Resources/DownView.bundle,d
+FiveCalls/Pods/Down/Resources/DownView.bundle/css,d
+FiveCalls/Pods/Down/Resources/DownView.bundle/css/down.min.css,f
+FiveCalls/Pods/Down/Resources/DownView.bundle/index.html,f
+FiveCalls/Pods/Down/Resources/DownView.bundle/js,d
+FiveCalls/Pods/Down/Resources/DownView.bundle/js/down.js,f
+FiveCalls/Pods/Down/Resources/DownView.bundle/js/highlight.min.js,f
+FiveCalls/Pods/Down/Source,d
+FiveCalls/Pods/Down/Source/AST,d
+FiveCalls/Pods/Down/Source/AST/Nodes,d
+FiveCalls/Pods/Down/Source/AST/Nodes/BaseNode.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/BlockQuote.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Code.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/CodeBlock.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/CustomBlock.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/CustomInline.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Document.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Emphasis.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Heading.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/HtmlBlock.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/HtmlInline.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Image.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Item.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/LineBreak.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Link.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/List.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Node.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Paragraph.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/SoftBreak.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Strong.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/Text.swift,f
+FiveCalls/Pods/Down/Source/AST/Nodes/ThematicBreak.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling,d
+FiveCalls/Pods/Down/Source/AST/Styling/Attribute Collections,d
+FiveCalls/Pods/Down/Source/AST/Styling/Attribute Collections/ColorCollection.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Attribute Collections/FontCollection.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Attribute Collections/ParagraphStyleCollection.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Custom Attributes,d
+FiveCalls/Pods/Down/Source/AST/Styling/Custom Attributes/BlockBackgroundColorAttribute.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Custom Attributes/QuoteStripeAttribute.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Custom Attributes/ThematicBreakAttribute.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers,d
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers/Extensions,d
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers/Extensions/CGPoint+Translate.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers/Extensions/CGRect+Helpers.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers/Extensions/NSAttributedString+Helpers.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers/Extensions/NSMutableAttributedString+Attributes.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers/Extensions/UIFont+Traits.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Helpers/ListItemParagraphStyler.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Layout Managers,d
+FiveCalls/Pods/Down/Source/AST/Styling/Layout Managers/DownDebugLayoutManager.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Layout Managers/DownLayoutManager.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Options,d
+FiveCalls/Pods/Down/Source/AST/Styling/Options/CodeBlockOptions.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Options/ListItemOptions.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Options/QuoteStripeOptions.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Options/ThematicBreakOptions.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Stylers,d
+FiveCalls/Pods/Down/Source/AST/Styling/Stylers/DownStyler.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Stylers/DownStylerConfiguration.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Stylers/Styler.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Text Views,d
+FiveCalls/Pods/Down/Source/AST/Styling/Text Views/DownDebugTextView.swift,f
+FiveCalls/Pods/Down/Source/AST/Styling/Text Views/DownTextView.swift,f
+FiveCalls/Pods/Down/Source/AST/Visitors,d
+FiveCalls/Pods/Down/Source/AST/Visitors/AttributedStringVisitor.swift,f
+FiveCalls/Pods/Down/Source/AST/Visitors/DebugVisitor.swift,f
+FiveCalls/Pods/Down/Source/AST/Visitors/ListItemPrefixGenerator.swift,f
+FiveCalls/Pods/Down/Source/AST/Visitors/Vistor.swift,f
+FiveCalls/Pods/Down/Source/Down.h,f
+FiveCalls/Pods/Down/Source/Down.swift,f
+FiveCalls/Pods/Down/Source/Enums & Options,d
+FiveCalls/Pods/Down/Source/Enums & Options/DownErrors.swift,f
+FiveCalls/Pods/Down/Source/Enums & Options/DownOptions.swift,f
+FiveCalls/Pods/Down/Source/Extensions,d
+FiveCalls/Pods/Down/Source/Extensions/NSAttributedString+HTML.swift,f
+FiveCalls/Pods/Down/Source/Extensions/String+ToHTML.swift,f
+FiveCalls/Pods/Down/Source/Renderers,d
+FiveCalls/Pods/Down/Source/Renderers/DownASTRenderable.swift,f
+FiveCalls/Pods/Down/Source/Renderers/DownAttributedStringRenderable.swift,f
+FiveCalls/Pods/Down/Source/Renderers/DownCommonMarkRenderable.swift,f
+FiveCalls/Pods/Down/Source/Renderers/DownGroffRenderable.swift,f
+FiveCalls/Pods/Down/Source/Renderers/DownHTMLRenderable.swift,f
+FiveCalls/Pods/Down/Source/Renderers/DownLaTeXRenderable.swift,f
+FiveCalls/Pods/Down/Source/Renderers/DownRenderable.swift,f
+FiveCalls/Pods/Down/Source/Renderers/DownXMLRenderable.swift,f
+FiveCalls/Pods/Down/Source/Views,d
+FiveCalls/Pods/Down/Source/Views/DownView.swift,f
+FiveCalls/Pods/Down/Source/cmark,d
+FiveCalls/Pods/Down/Source/cmark/COPYING,f
+FiveCalls/Pods/Down/Source/cmark/blocks.c,f
+FiveCalls/Pods/Down/Source/cmark/buffer.c,f
+FiveCalls/Pods/Down/Source/cmark/buffer.h,f
+FiveCalls/Pods/Down/Source/cmark/case_fold_switch.inc,f
+FiveCalls/Pods/Down/Source/cmark/chunk.h,f
+FiveCalls/Pods/Down/Source/cmark/cmark.c,f
+FiveCalls/Pods/Down/Source/cmark/cmark.h,f
+FiveCalls/Pods/Down/Source/cmark/cmark_ctype.c,f
+FiveCalls/Pods/Down/Source/cmark/cmark_ctype.h,f
+FiveCalls/Pods/Down/Source/cmark/cmark_export.h,f
+FiveCalls/Pods/Down/Source/cmark/cmark_version.h,f
+FiveCalls/Pods/Down/Source/cmark/commonmark.c,f
+FiveCalls/Pods/Down/Source/cmark/config.h,f
+FiveCalls/Pods/Down/Source/cmark/entities.inc,f
+FiveCalls/Pods/Down/Source/cmark/houdini.h,f
+FiveCalls/Pods/Down/Source/cmark/houdini_href_e.c,f
+FiveCalls/Pods/Down/Source/cmark/houdini_html_e.c,f
+FiveCalls/Pods/Down/Source/cmark/houdini_html_u.c,f
+FiveCalls/Pods/Down/Source/cmark/html.c,f
+FiveCalls/Pods/Down/Source/cmark/include,d
+FiveCalls/Pods/Down/Source/cmark/include/module.modulemap,f
+FiveCalls/Pods/Down/Source/cmark/inlines.c,f
+FiveCalls/Pods/Down/Source/cmark/inlines.h,f
+FiveCalls/Pods/Down/Source/cmark/iterator.c,f
+FiveCalls/Pods/Down/Source/cmark/iterator.h,f
+FiveCalls/Pods/Down/Source/cmark/latex.c,f
+FiveCalls/Pods/Down/Source/cmark/man.c,f
+FiveCalls/Pods/Down/Source/cmark/node.c,f
+FiveCalls/Pods/Down/Source/cmark/node.h,f
+FiveCalls/Pods/Down/Source/cmark/parser.h,f
+FiveCalls/Pods/Down/Source/cmark/references.c,f
+FiveCalls/Pods/Down/Source/cmark/references.h,f
+FiveCalls/Pods/Down/Source/cmark/render.c,f
+FiveCalls/Pods/Down/Source/cmark/render.h,f
+FiveCalls/Pods/Down/Source/cmark/scanners.c,f
+FiveCalls/Pods/Down/Source/cmark/scanners.h,f
+FiveCalls/Pods/Down/Source/cmark/utf8.c,f
+FiveCalls/Pods/Down/Source/cmark/utf8.h,f
+FiveCalls/Pods/Down/Source/cmark/xml.c,f
+FiveCalls/Pods/Local Podspecs,d
+FiveCalls/Pods/Local Podspecs/CPDAcknowledgements.podspec.json,f
+FiveCalls/Pods/Local Podspecs/DZNEmptyDataSet.podspec.json,f
+FiveCalls/Pods/Manifest.lock,f
+FiveCalls/Pods/OneSignal,d
+FiveCalls/Pods/OneSignal/LICENSE,f
+FiveCalls/Pods/OneSignal/README.md,f
+FiveCalls/Pods/OneSignal/iOS_SDK,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Headers,f
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Modules,f
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/OneSignal,f
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions/A,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions/A/Headers,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions/A/Headers/OneSignal.h,f
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions/A/Modules,d
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions/A/Modules/module.modulemap,f
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions/A/OneSignal,f
+FiveCalls/Pods/OneSignal/iOS_SDK/OneSignalSDK/Framework/OneSignal.framework/Versions/Current,f
+FiveCalls/Pods/Pods-FiveCalls-metadata.plist,f
+FiveCalls/Pods/Pods-FiveCallsTests-metadata.plist,f
+FiveCalls/Pods/Pods-NotificationsService-metadata.plist,f
+FiveCalls/Pods/Pods.xcodeproj,d
+FiveCalls/Pods/Pods.xcodeproj/project.pbxproj,f
+FiveCalls/Pods/PromiseKit,d
+FiveCalls/Pods/PromiseKit/Extensions,d
+FiveCalls/Pods/PromiseKit/Extensions/Foundation,d
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources,d
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSNotificationCenter+AnyPromise.h,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSNotificationCenter+AnyPromise.m,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSNotificationCenter+Promise.swift,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSObject+Promise.swift,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSTask+AnyPromise.h,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSTask+AnyPromise.m,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSURLSession+AnyPromise.h,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSURLSession+AnyPromise.m,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/NSURLSession+Promise.swift,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/PMKFoundation.h,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/Process+Promise.swift,f
+FiveCalls/Pods/PromiseKit/Extensions/Foundation/Sources/afterlife.swift,f
+FiveCalls/Pods/PromiseKit/Extensions/UIKit,d
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources,d
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources/PMKUIKit.h,f
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources/UIView+AnyPromise.h,f
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources/UIView+AnyPromise.m,f
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources/UIView+Promise.swift,f
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources/UIViewController+AnyPromise.h,f
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources/UIViewController+AnyPromise.m,f
+FiveCalls/Pods/PromiseKit/Extensions/UIKit/Sources/UIViewPropertyAnimator+Promise.swift,f
+FiveCalls/Pods/PromiseKit/LICENSE,f
+FiveCalls/Pods/PromiseKit/README.md,f
+FiveCalls/Pods/PromiseKit/Sources,d
+FiveCalls/Pods/PromiseKit/Sources/AnyPromise+Private.h,f
+FiveCalls/Pods/PromiseKit/Sources/AnyPromise.h,f
+FiveCalls/Pods/PromiseKit/Sources/AnyPromise.m,f
+FiveCalls/Pods/PromiseKit/Sources/AnyPromise.swift,f
+FiveCalls/Pods/PromiseKit/Sources/Box.swift,f
+FiveCalls/Pods/PromiseKit/Sources/Catchable.swift,f
+FiveCalls/Pods/PromiseKit/Sources/Configuration.swift,f
+FiveCalls/Pods/PromiseKit/Sources/CustomStringConvertible.swift,f
+FiveCalls/Pods/PromiseKit/Sources/Deprecations.swift,f
+FiveCalls/Pods/PromiseKit/Sources/Error.swift,f
+FiveCalls/Pods/PromiseKit/Sources/Guarantee.swift,f
+FiveCalls/Pods/PromiseKit/Sources/LogEvent.swift,f
+FiveCalls/Pods/PromiseKit/Sources/NSMethodSignatureForBlock.m,f
+FiveCalls/Pods/PromiseKit/Sources/PMKCallVariadicBlock.m,f
+FiveCalls/Pods/PromiseKit/Sources/Promise.swift,f
+FiveCalls/Pods/PromiseKit/Sources/PromiseKit.h,f
+FiveCalls/Pods/PromiseKit/Sources/Resolver.swift,f
+FiveCalls/Pods/PromiseKit/Sources/Thenable.swift,f
+FiveCalls/Pods/PromiseKit/Sources/after.m,f
+FiveCalls/Pods/PromiseKit/Sources/after.swift,f
+FiveCalls/Pods/PromiseKit/Sources/dispatch_promise.m,f
+FiveCalls/Pods/PromiseKit/Sources/firstly.swift,f
+FiveCalls/Pods/PromiseKit/Sources/fwd.h,f
+FiveCalls/Pods/PromiseKit/Sources/hang.m,f
+FiveCalls/Pods/PromiseKit/Sources/hang.swift,f
+FiveCalls/Pods/PromiseKit/Sources/join.m,f
+FiveCalls/Pods/PromiseKit/Sources/race.m,f
+FiveCalls/Pods/PromiseKit/Sources/race.swift,f
+FiveCalls/Pods/PromiseKit/Sources/when.m,f
+FiveCalls/Pods/PromiseKit/Sources/when.swift,f
+FiveCalls/Pods/R.swift.Library,d
+FiveCalls/Pods/R.swift.Library/Library,d
+FiveCalls/Pods/R.swift.Library/Library/Core,d
+FiveCalls/Pods/R.swift.Library/Library/Core/ColorResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/FileResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/FontResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/Identifier.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/ImageResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/NibResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/ReuseIdentifierProtocol.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/StoryboardResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/StoryboardSegueIdentifierProtocol.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/StoryboardViewControllerResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/StringResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Core/Validatable.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Foundation,d
+FiveCalls/Pods/R.swift.Library/Library/Foundation/Bundle+FileResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/Foundation/Data+FileResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit,d
+FiveCalls/Pods/R.swift.Library/Library/UIKit/NibResource+UIKit.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/StoryboardResourceWithInitialController+UIKit.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/TypedStoryboardSegueInfo+UIStoryboardSegue.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UICollectionView+ReuseIdentifierProtocol.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UIColor+ColorResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UIFont+FontResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UIImage+ImageResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UINib+NibResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UIStoryboard+StoryboardResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UIStoryboard+StoryboardViewControllerResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UITableView+ReuseIdentifierProtocol.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UIViewController+NibResource.swift,f
+FiveCalls/Pods/R.swift.Library/Library/UIKit/UIViewController+StoryboardSegueIdentifierProtocol.swift,f
+FiveCalls/Pods/R.swift.Library/License,f
+FiveCalls/Pods/R.swift.Library/Readme.md,f
+FiveCalls/Pods/R.swift,d
+FiveCalls/Pods/R.swift/License,f
+FiveCalls/Pods/R.swift/rswift,f
+FiveCalls/Pods/SimpleKeychain,d
+FiveCalls/Pods/SimpleKeychain/LICENSE,f
+FiveCalls/Pods/SimpleKeychain/README.md,f
+FiveCalls/Pods/SimpleKeychain/SimpleKeychain,d
+FiveCalls/Pods/SimpleKeychain/SimpleKeychain/A0SimpleKeychain+KeyPair.h,f
+FiveCalls/Pods/SimpleKeychain/SimpleKeychain/A0SimpleKeychain+KeyPair.m,f
+FiveCalls/Pods/SimpleKeychain/SimpleKeychain/A0SimpleKeychain.h,f
+FiveCalls/Pods/SimpleKeychain/SimpleKeychain/A0SimpleKeychain.m,f
+FiveCalls/Pods/SimpleKeychain/SimpleKeychain/SimpleKeychain.h,f
+FiveCalls/Pods/Target Support Files,d
+FiveCalls/Pods/Target Support Files/AppCenter,d
+FiveCalls/Pods/Target Support Files/AppCenter/AppCenter.xcconfig,f
+FiveCalls/Pods/Target Support Files/Auth0,d
+FiveCalls/Pods/Target Support Files/Auth0/Auth0-Info.plist,f
+FiveCalls/Pods/Target Support Files/Auth0/Auth0-dummy.m,f
+FiveCalls/Pods/Target Support Files/Auth0/Auth0-prefix.pch,f
+FiveCalls/Pods/Target Support Files/Auth0/Auth0-umbrella.h,f
+FiveCalls/Pods/Target Support Files/Auth0/Auth0.modulemap,f
+FiveCalls/Pods/Target Support Files/Auth0/Auth0.xcconfig,f
+FiveCalls/Pods/Target Support Files/Auth0/Info.plist,f
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements,d
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements/CPDAcknowledgements-Info.plist,f
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements/CPDAcknowledgements-dummy.m,f
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements/CPDAcknowledgements-prefix.pch,f
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements/CPDAcknowledgements-umbrella.h,f
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements/CPDAcknowledgements.modulemap,f
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements/CPDAcknowledgements.xcconfig,f
+FiveCalls/Pods/Target Support Files/CPDAcknowledgements/Info.plist,f
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet,d
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet/DZNEmptyDataSet-Info.plist,f
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet/DZNEmptyDataSet-dummy.m,f
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet/DZNEmptyDataSet-prefix.pch,f
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet/DZNEmptyDataSet-umbrella.h,f
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet/DZNEmptyDataSet.modulemap,f
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet/DZNEmptyDataSet.xcconfig,f
+FiveCalls/Pods/Target Support Files/DZNEmptyDataSet/Info.plist,f
+FiveCalls/Pods/Target Support Files/Down,d
+FiveCalls/Pods/Target Support Files/Down/Down-Info.plist,f
+FiveCalls/Pods/Target Support Files/Down/Down-dummy.m,f
+FiveCalls/Pods/Target Support Files/Down/Down-prefix.pch,f
+FiveCalls/Pods/Target Support Files/Down/Down-umbrella.h,f
+FiveCalls/Pods/Target Support Files/Down/Down.modulemap,f
+FiveCalls/Pods/Target Support Files/Down/Down.xcconfig,f
+FiveCalls/Pods/Target Support Files/OneSignal,d
+FiveCalls/Pods/Target Support Files/OneSignal/OneSignal.xcconfig,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls,d
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Info.plist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-Info.plist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-acknowledgements.markdown,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-acknowledgements.plist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-dummy.m,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-frameworks-Debug-input-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-frameworks-Debug-output-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-frameworks-Release-input-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-frameworks-Release-output-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-frameworks.sh,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-resources.sh,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls-umbrella.h,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls.debug.xcconfig,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls.modulemap,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCalls/Pods-FiveCalls.release.xcconfig,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests,d
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Info.plist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-Info.plist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-acknowledgements.markdown,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-acknowledgements.plist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-dummy.m,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-frameworks-Debug-input-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-frameworks-Debug-output-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-frameworks-Release-input-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-frameworks-Release-output-files.xcfilelist,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-frameworks.sh,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-resources.sh,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests-umbrella.h,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests.debug.xcconfig,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests.modulemap,f
+FiveCalls/Pods/Target Support Files/Pods-FiveCallsTests/Pods-FiveCallsTests.release.xcconfig,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService,d
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Info.plist,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService-Info.plist,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService-acknowledgements.markdown,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService-acknowledgements.plist,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService-dummy.m,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService-resources.sh,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService-umbrella.h,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService.debug.xcconfig,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService.modulemap,f
+FiveCalls/Pods/Target Support Files/Pods-NotificationsService/Pods-NotificationsService.release.xcconfig,f
+FiveCalls/Pods/Target Support Files/PromiseKit,d
+FiveCalls/Pods/Target Support Files/PromiseKit/Info.plist,f
+FiveCalls/Pods/Target Support Files/PromiseKit/PromiseKit-Info.plist,f
+FiveCalls/Pods/Target Support Files/PromiseKit/PromiseKit-dummy.m,f
+FiveCalls/Pods/Target Support Files/PromiseKit/PromiseKit-prefix.pch,f
+FiveCalls/Pods/Target Support Files/PromiseKit/PromiseKit-umbrella.h,f
+FiveCalls/Pods/Target Support Files/PromiseKit/PromiseKit.modulemap,f
+FiveCalls/Pods/Target Support Files/PromiseKit/PromiseKit.xcconfig,f
+FiveCalls/Pods/Target Support Files/R.swift.Library,d
+FiveCalls/Pods/Target Support Files/R.swift.Library/Info.plist,f
+FiveCalls/Pods/Target Support Files/R.swift.Library/R.swift.Library-Info.plist,f
+FiveCalls/Pods/Target Support Files/R.swift.Library/R.swift.Library-dummy.m,f
+FiveCalls/Pods/Target Support Files/R.swift.Library/R.swift.Library-prefix.pch,f
+FiveCalls/Pods/Target Support Files/R.swift.Library/R.swift.Library-umbrella.h,f
+FiveCalls/Pods/Target Support Files/R.swift.Library/R.swift.Library.modulemap,f
+FiveCalls/Pods/Target Support Files/R.swift.Library/R.swift.Library.xcconfig,f
+FiveCalls/Pods/Target Support Files/R.swift,d
+FiveCalls/Pods/Target Support Files/R.swift/R.swift.xcconfig,f
+FiveCalls/Pods/Target Support Files/SimpleKeychain,d
+FiveCalls/Pods/Target Support Files/SimpleKeychain/Info.plist,f
+FiveCalls/Pods/Target Support Files/SimpleKeychain/SimpleKeychain-Info.plist,f
+FiveCalls/Pods/Target Support Files/SimpleKeychain/SimpleKeychain-dummy.m,f
+FiveCalls/Pods/Target Support Files/SimpleKeychain/SimpleKeychain-prefix.pch,f
+FiveCalls/Pods/Target Support Files/SimpleKeychain/SimpleKeychain-umbrella.h,f
+FiveCalls/Pods/Target Support Files/SimpleKeychain/SimpleKeychain.modulemap,f
+FiveCalls/Pods/Target Support Files/SimpleKeychain/SimpleKeychain.xcconfig,f
+Gemfile,f
+Gemfile.lock,f
+Gemfile.save,f
+LICENSE,f
+README.md,f
+fastlane,d
+fastlane/Appfile,f
+fastlane/Fastfile,f
+fastlane/README.md,f
+fastlane/Snapfile,f
+fastlane/SnapshotHelper.swift,f
+fastlane/SnapshotHelper2-3.swift,f
+fastlane/changelog.txt,f
+screenshots.zip,f
+screenshots,d
+screenshots/en-US,d
+screenshots/en-US/iPad Pro (11-inch)-0-welcome.png,f
+screenshots/en-US/iPad Pro (11-inch)-1-welcome2.png,f
+screenshots/en-US/iPad Pro (11-inch)-2-issues.png,f
+screenshots/en-US/iPad Pro (11-inch)-3-issue-detail.png,f
+screenshots/en-US/iPad Pro (11-inch)-4-call-script.png,f
+screenshots/en-US/iPad Pro (12.9-inch) (3rd generation)-0-welcome.png,f
+screenshots/en-US/iPad Pro (12.9-inch) (3rd generation)-1-welcome2.png,f
+screenshots/en-US/iPad Pro (12.9-inch) (3rd generation)-2-issues.png,f
+screenshots/en-US/iPad Pro (12.9-inch) (3rd generation)-3-issue-detail.png,f
+screenshots/en-US/iPad Pro (12.9-inch) (3rd generation)-4-call-script.png,f
+screenshots/en-US/iPhone 11 Pro Max-0-welcome.png,f
+screenshots/en-US/iPhone 11 Pro Max-1-welcome2.png,f
+screenshots/en-US/iPhone 11 Pro Max-2-issues.png,f
+screenshots/en-US/iPhone 11 Pro Max-3-issue-detail.png,f
+screenshots/en-US/iPhone 11 Pro Max-4-call-script.png,f
+screenshots/en-US/iPhone 11 Pro-0-welcome.png,f
+screenshots/en-US/iPhone 11 Pro-1-welcome2.png,f
+screenshots/en-US/iPhone 11 Pro-2-issues.png,f
+screenshots/en-US/iPhone 11 Pro-3-issue-detail.png,f
+screenshots/en-US/iPhone 11 Pro-4-call-script.png,f
+screenshots/en-US/iPhone 11-0-welcome.png,f
+screenshots/en-US/iPhone 11-1-welcome2.png,f
+screenshots/en-US/iPhone 11-2-issues.png,f
+screenshots/en-US/iPhone 11-3-issue-detail.png,f
+screenshots/en-US/iPhone 11-4-call-script.png,f
+screenshots/en-US/iPhone 8 Plus-0-welcome.png,f
+screenshots/en-US/iPhone 8 Plus-1-welcome2.png,f
+screenshots/en-US/iPhone 8 Plus-2-issues.png,f
+screenshots/en-US/iPhone 8 Plus-3-issue-detail.png,f
+screenshots/en-US/iPhone 8 Plus-4-call-script.png,f
+screenshots/en-US/iPhone 8-0-welcome.png,f
+screenshots/en-US/iPhone 8-1-welcome2.png,f
+screenshots/en-US/iPhone 8-2-issues.png,f
+screenshots/en-US/iPhone 8-3-issue-detail.png,f
+screenshots/en-US/iPhone 8-4-call-script.png,f
+screenshots/screenshots.html,f

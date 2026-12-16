@@ -1,0 +1,1259 @@
+.gitignore,f
+Doc,d
+Doc/QQgroupNumber.jpg,f
+Doc/logo.png,f
+Doc/releasenote.md,f
+PlatEMO,d
+PlatEMO/Algorithms,d
+PlatEMO/Algorithms/ALGORITHM.m,f
+PlatEMO/Algorithms/Multi-objective optimization,d
+PlatEMO/Algorithms/Multi-objective optimization/A-NSGA-III,d
+PlatEMO/Algorithms/Multi-objective optimization/A-NSGA-III/ANSGAIII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/A-NSGA-III/Adaptive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/A-NSGA-III/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AB-SAEA,d
+PlatEMO/Algorithms/Multi-objective optimization/AB-SAEA/ABSAEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AB-SAEA/FSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AB-SAEA/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AB-SAEA/dsmerge.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-II,d
+PlatEMO/Algorithms/Multi-objective optimization/AGE-II/AGEII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-II/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-II/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/AGE-MOEA/AGEMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-MOEA/ConvergenceScore.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-MOEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-MOEA/FindCornerSolutions.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-MOEA/Point2LineDistance.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AGE-MOEA/SurvivalScore.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AR-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/AR-MOEA/ARMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AR-MOEA/CalDistance.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AR-MOEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AR-MOEA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/AR-MOEA/UpdateRefPoint.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-IBEA,d
+PlatEMO/Algorithms/Multi-objective optimization/BCE-IBEA/BCEIBEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-IBEA/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-IBEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-IBEA/Exploration.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-IBEA/PCSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-MOEA-D,d
+PlatEMO/Algorithms/Multi-objective optimization/BCE-MOEA-D/BCEMOEAD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-MOEA-D/Exploration.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BCE-MOEA-D/PCSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BiGE,d
+PlatEMO/Algorithms/Multi-objective optimization/BiGE/BiGE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BiGE/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BiGE/Estimation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/BiGE/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/C-MOEA-D,d
+PlatEMO/Algorithms/Multi-objective optimization/C-MOEA-D/CMOEAD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/C-TAEA,d
+PlatEMO/Algorithms/Multi-objective optimization/C-TAEA/CTAEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/C-TAEA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/C-TAEA/UpdateCA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/C-TAEA/UpdateDA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CA-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/CA-MOEA/CAMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CA-MOEA/Reference_Generation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CA-MOEA/Reference_Point_Selection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CCGDE3,d
+PlatEMO/Algorithms/Multi-objective optimization/CCGDE3/CCDE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CCGDE3/CCGDE3.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CCGDE3/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CCGDE3/GDE3_EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CCMO,d
+PlatEMO/Algorithms/Multi-objective optimization/CCMO/CCMO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CCMO/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CCMO/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CMOEA-MS,d
+PlatEMO/Algorithms/Multi-objective optimization/CMOEA-MS/CMOEA_MS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CMOEA-MS/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CMOEA-MS/CalSDE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CMOEA-MS/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CMOPSO,d
+PlatEMO/Algorithms/Multi-objective optimization/CMOPSO/CMOPSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CMOPSO/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CMOPSO/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CPS-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/CPS-MOEA/CPSMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CPS-MOEA/KNN.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CPS-MOEA/NDS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CPS-MOEA/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CSEA,d
+PlatEMO/Algorithms/Multi-objective optimization/CSEA/CSEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CSEA/DataProcess.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CSEA/FNN.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CSEA/GetOutput.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CSEA/RadarGrid.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CSEA/RefSelect.m,f
+PlatEMO/Algorithms/Multi-objective optimization/CSEA/SurrogateAssistedSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DAEA,d
+PlatEMO/Algorithms/Multi-objective optimization/DAEA/DAEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DCNSGA-III,d
+PlatEMO/Algorithms/Multi-objective optimization/DCNSGA-III/DCNSGAIII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DCNSGA-III/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DCNSGA-III/ReduceBoundary.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DEA-GNG,d
+PlatEMO/Algorithms/Multi-objective optimization/DEA-GNG/ArchiveUpdate.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DEA-GNG/DEAGNG.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DEA-GNG/ESelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DEA-GNG/GNGUpdate.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DEA-GNG/ReferenceCombination.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DEA-GNG/TunePBI.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA,d
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/DGEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/DirectionReproduction.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/PreSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/subIBEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/subNSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/subNSGAIII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/subRVEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DGEA/subSPEA2.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DMOEA-eC,d
+PlatEMO/Algorithms/Multi-objective optimization/DMOEA-eC/DMOEAeC.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DMOEA-eC/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DN-NSGA-II,d
+PlatEMO/Algorithms/Multi-objective optimization/DN-NSGA-II/DNNSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DN-NSGA-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DN-NSGA-II/TournamentSelection_Mod.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DWU,d
+PlatEMO/Algorithms/Multi-objective optimization/DWU/DWU.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DWU/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/DWU/ReplacementUniformity.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EAG-MOEA-D,d
+PlatEMO/Algorithms/Multi-objective optimization/EAG-MOEA-D/EAGMOEAD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EAG-MOEA-D/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EAG-MOEA-D/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EAG-MOEA-D/UpdatePopulation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/CalDistance.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout,d
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/Estimate.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/MgaussRandom.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/dropout.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/iniA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/testNet.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/trainNet.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/trainmodel.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/Dropout/updatemodel.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/EDNARMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/IndividualSelect.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/SelectTrainData.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EDN-ARMOEA/UpdateRefPoint.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EFR-RR,d
+PlatEMO/Algorithms/Multi-objective optimization/EFR-RR/EFRRR.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EFR-RR/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EFR-RR/MaximumRanking.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EFR-RR/Normalization.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EIM-EGO,d
+PlatEMO/Algorithms/Multi-objective optimization/EIM-EGO/EIMEGO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EIM-EGO/InfillSamplingEIM.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EIM-EGO/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EIM-EGO/predictor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EMyO-C,d
+PlatEMO/Algorithms/Multi-objective optimization/EMyO-C/Clustering.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EMyO-C/EMyOC.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EMyO-C/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EMyO-C/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/EMyO-C/Truncation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ENS-MOEA-D,d
+PlatEMO/Algorithms/Multi-objective optimization/ENS-MOEA-D/ENSMOEAD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GDE3,d
+PlatEMO/Algorithms/Multi-objective optimization/GDE3/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GDE3/GDE3.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GFM-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/GFM-MOEA/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GFM-MOEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GFM-MOEA/GFM.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GFM-MOEA/GFMMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO,d
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO_GA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO_NSGAIIEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO_NSGAIIIEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO_SMPSOOperator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO_UpdateGbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO_UpdatePbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/GLMO_createGroups.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GLMO/README.txt,f
+PlatEMO/Algorithms/Multi-objective optimization/GrEA,d
+PlatEMO/Algorithms/Multi-objective optimization/GrEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GrEA/GrEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/GrEA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA/HeEMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA/NSGA2ESelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA/PCAMyself.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA/PSOMyself.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA/TrainModel.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA/svmpredict.mexw64,f
+PlatEMO/Algorithms/Multi-objective optimization/HeE-MOEA/svmtrain.mexw64,f
+PlatEMO/Algorithms/Multi-objective optimization/HypE,d
+PlatEMO/Algorithms/Multi-objective optimization/HypE/CalHV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HypE/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/HypE/HypE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/I-DBEA,d
+PlatEMO/Algorithms/Multi-objective optimization/I-DBEA/IDBEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/I-DBEA/Intercepts.m,f
+PlatEMO/Algorithms/Multi-objective optimization/I-SIBEA,d
+PlatEMO/Algorithms/Multi-objective optimization/I-SIBEA/CalWHV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/I-SIBEA/CalWHVLoss.m,f
+PlatEMO/Algorithms/Multi-objective optimization/I-SIBEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/I-SIBEA/ISIBEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/I-SIBEA/Interaction.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IBEA,d
+PlatEMO/Algorithms/Multi-objective optimization/IBEA/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IBEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IBEA/IBEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ICMA,d
+PlatEMO/Algorithms/Multi-objective optimization/ICMA/ICMA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ICMA/ICMA_Update.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ICMA/Indicator_based_CHT.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ICMA/Neighbor_Pairing_Strategy.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ICMA/Selection_Operator_of_PREA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/IMMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11,d
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11/Copyright,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11/covLIN.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11/gp.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11/infExact.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11/likGauss.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11/meanZero.m,f
+PlatEMO/Algorithms/Multi-objective optimization/IM-MOEA/gpml-matlab-v3.4-2013-11-11/solve_chol.m,f
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA,d
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA/KEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA/KRVEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA/KrigingSelect.m,f
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA/NoActive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA/UpdataArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/K-RVEA/predictor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2,d
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/Adaptive_sampling.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/Cal_Convergence.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/KTA2.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/K_UpdateCA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/K_UpdateDA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/MatingSelection_KTA2.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/UpdateCA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/UpdateDA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/predictor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/signrank_new.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KTA2/statsrexact.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KnEA,d
+PlatEMO/Algorithms/Multi-objective optimization/KnEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KnEA/FindKneePoints.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KnEA/KnEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/KnEA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA,d
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_CoefficientSMPSOOperator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_GA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_NSGAIIEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_NSGAIIIEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_SMPSOOperator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_SMPSOUpdateGbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_SMPSOUpdatePbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_getNumberOfGenerationsForCoefficientOptimisation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/LCSA_getNumberOfGenerationsForNormalOptimisation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LCSA/README.txt,f
+PlatEMO/Algorithms/Multi-objective optimization/LMEA,d
+PlatEMO/Algorithms/Multi-objective optimization/LMEA/CorrelationAnalysis.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LMEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LMEA/LMEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LMEA/VariableClustering.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LMOCSO,d
+PlatEMO/Algorithms/Multi-objective optimization/LMOCSO/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LMOCSO/LMOCSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LMOCSO/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LSMOF,d
+PlatEMO/Algorithms/Multi-objective optimization/LSMOF/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LSMOF/LSMOF.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LSMOF/WeightOptimization.m,f
+PlatEMO/Algorithms/Multi-objective optimization/LSMOF/subNSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/M-PAES,d
+PlatEMO/Algorithms/Multi-objective optimization/M-PAES/GridDensity.m,f
+PlatEMO/Algorithms/Multi-objective optimization/M-PAES/MPAES.m,f
+PlatEMO/Algorithms/Multi-objective optimization/M-PAES/PAES.m,f
+PlatEMO/Algorithms/Multi-objective optimization/M-PAES/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MMOPSO,d
+PlatEMO/Algorithms/Multi-objective optimization/MMOPSO/Classification.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MMOPSO/GetBest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MMOPSO/MMOPSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MMOPSO/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MMOPSO/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO-CMA,d
+PlatEMO/Algorithms/Multi-objective optimization/MO-CMA/MOCMA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO-CMA/updateCovariance.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO-CMA/updateStepSize.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOCell,d
+PlatEMO/Algorithms/Multi-objective optimization/MOCell/MOCell.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-AWA,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-AWA/MOEADAWA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-AWA/updateEP.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-AWA/updateWeight.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-CMA,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-CMA/MOEADCMA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-CMA/UpdateCMA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DAE,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DAE/ArchiveUpdate.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DAE/MOEADDAE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DAE/UpdatePop.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DAE/UpdatetA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DE,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DE/MOEADDE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DRA,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DRA/MOEADDRA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DU,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DU/MOEADDU.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-DU/Normalization.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/EGOSelect.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/FCMmodel.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/MOEADEGO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/distfcm.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/fcm.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/initfcm.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/predictor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-EGO/stepfcm.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-FRRMAB,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-FRRMAB/CreditAssignment.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-FRRMAB/FRRMAB.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-FRRMAB/FourDE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-FRRMAB/MOEADFRRMAB.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-M2M,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-M2M/Associate.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-M2M/MOEADM2M.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-M2M/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-MRDL,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-MRDL/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-MRDL/MOEADMRDL.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-MRDL/OperatorAdaption.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-PaS,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-PaS/MOEADPaS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-STM,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-STM/MOEADSTM.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-STM/STM.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-URAW,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-URAW/MOEADURAW.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-URAW/UniformlyRandomlyPoint.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-URAW/updateEP.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D-URAW/updateWeight.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-D/MOEAD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DD,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DD/CalPBI.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DD/LocateWorst.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DD/MOEADD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DD/UpdateFront.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DVA,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DVA/ControlVariableAnalysis.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DVA/DividingDistanceVariables.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DVA/MOEADVA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DVA/SubcomponentOptimizer.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-DVA/UDall.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-IGD-NS,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-IGD-NS/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-IGD-NS/MOEAIGDNS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-IGD-NS/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PC,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PC/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PC/GridStructure.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PC/MOEAPC.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PC/PolarCoordinatesGrid.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PSL,d
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PSL/DAE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PSL/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PSL/MOEAPSL.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PSL/ModelTraining.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PSL/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOEA-PSL/RBM.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOMBI-II,d
+PlatEMO/Algorithms/Multi-objective optimization/MOMBI-II/MOMBIII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOMBI-II/R2Ranking.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOMBI-II/UpdateReferencePoints.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO-CD,d
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO-CD/MOPSOCD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO-CD/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO-CD/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO-CD/UpdatePbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO,d
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO/MOPSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO/REPSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MOPSO/UpdatePbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO_Ring_PSO_SCD,d
+PlatEMO/Algorithms/Multi-objective optimization/MO_Ring_PSO_SCD/MO_Ring_PSO_SCD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO_Ring_PSO_SCD/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO_Ring_PSO_SCD/UpdateNBA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO_Ring_PSO_SCD/UpdatePBA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MO_Ring_PSO_SCD/non_domination_scd_sort.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MP-MMEA,d
+PlatEMO/Algorithms/Multi-objective optimization/MP-MMEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MP-MMEA/MPMMEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MP-MMEA/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MP-MMEA/SubPopRank.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MP-MMEA/SubPopSimility.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MP-MMEA/UpdateGV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MPSO-D,d
+PlatEMO/Algorithms/Multi-objective optimization/MPSO-D/Classification.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MPSO-D/MPSOD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MPSO-D/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MPSO-D/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO,d
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO/Archive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO/Constraint_priority.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO/Convertion.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO/MSCMO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSCMO/Normalization.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSEA,d
+PlatEMO/Algorithms/Multi-objective optimization/MSEA/MSEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSEA/UpdateFront.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSOPS-II,d
+PlatEMO/Algorithms/Multi-objective optimization/MSOPS-II/CalMetric.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSOPS-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSOPS-II/MSOPSII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSOPS-II/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSOPS-II/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MSOPS-II/UpdateWeight.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MTS,d
+PlatEMO/Algorithms/Multi-objective optimization/MTS/AdjustAppSet.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MTS/Grading.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MTS/LocalSearch1.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MTS/LocalSearch2.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MTS/LocalSearch3.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MTS/MTS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-CSS,d
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-CSS/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-CSS/MaOEACSS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-CSS/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-DDFC,d
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-DDFC/CalFC.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-DDFC/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-DDFC/MaOEADDFC.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-DDFC/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-IGD,d
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-IGD/Assignmentoptimal.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-IGD/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-IGD/MaOEAIGD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-IT,d
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-IT/FindSubspace.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-IT/MaOEAIT.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-R&D,d
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-R&D/Classification.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-R&D/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-R&D/MaOEARD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MaOEA-R&D/UpdateTP.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MultiObjectiveEGO,d
+PlatEMO/Algorithms/Multi-objective optimization/MultiObjectiveEGO/Infill_Maximal_Distance.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MultiObjectiveEGO/Infill_Standard_EI.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MultiObjectiveEGO/MultiObjectiveEGO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MultiObjectiveEGO/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MultiObjectiveEGO/predictor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MultiObjectiveEGO/rGA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MyO-DEMR,d
+PlatEMO/Algorithms/Multi-objective optimization/MyO-DEMR/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MyO-DEMR/MyODEMR.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MyO-DEMR/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/MyO-DEMR/Truncation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NMPSO,d
+PlatEMO/Algorithms/Multi-objective optimization/NMPSO/NMPSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NMPSO/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NMPSO/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NMPSO/UpdatePbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NNIA,d
+PlatEMO/Algorithms/Multi-objective optimization/NNIA/Cloning.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NNIA/NNIA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NNIA/UpdateDominantPopulation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II+ARSBX,d
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II+ARSBX/ARSBX.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II+ARSBX/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II+ARSBX/NSGAIIARSBX.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II+ARSBX/UpdateParameter.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-SDR,d
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-SDR/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-SDR/NDSort_SDR.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-SDR/NSGAIISDR.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-conflict,d
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-conflict/ConflictPartition.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-conflict/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II-conflict/NSGAIIconflict.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II,d
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-II/NSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-III,d
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-III/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSGA-III/NSGAIII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSLS,d
+PlatEMO/Algorithms/Multi-objective optimization/NSLS/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSLS/NSLS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/NSLS/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/OSP-NSDE,d
+PlatEMO/Algorithms/Multi-objective optimization/OSP-NSDE/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/OSP-NSDE/OSP.m,f
+PlatEMO/Algorithms/Multi-objective optimization/OSP-NSDE/OSPNSDE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PESA-II,d
+PlatEMO/Algorithms/Multi-objective optimization/PESA-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PESA-II/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PESA-II/PESAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PICEA-g,d
+PlatEMO/Algorithms/Multi-objective optimization/PICEA-g/EnvironmentSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PICEA-g/GeneGoal.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PICEA-g/PICEAg.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PICEA-g/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PM-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/PM-MOEA/BinaryCrossover.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PM-MOEA/BinaryMutation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PM-MOEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PM-MOEA/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PM-MOEA/PMMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PM-MOEA/POSMining.m,f
+PlatEMO/Algorithms/Multi-objective optimization/POCEA,d
+PlatEMO/Algorithms/Multi-objective optimization/POCEA/CHP.m,f
+PlatEMO/Algorithms/Multi-objective optimization/POCEA/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/POCEA/POCEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/POCEA/RVEASelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/POCEA/ReferenceVectorAdaptation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PPS,d
+PlatEMO/Algorithms/Multi-objective optimization/PPS/PPS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PPS/archive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PREA,d
+PlatEMO/Algorithms/Multi-objective optimization/PREA/MatingStrategy.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PREA/PREA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PREA/PREA_Update.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ParEGO,d
+PlatEMO/Algorithms/Multi-objective optimization/ParEGO/EvolALG.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ParEGO/ParEGO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ParEGO/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ParEGO/likehood.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ParEGO/predictor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PeEA,d
+PlatEMO/Algorithms/Multi-objective optimization/PeEA/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PeEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PeEA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/PeEA/PeEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RM-MEDA,d
+PlatEMO/Algorithms/Multi-objective optimization/RM-MEDA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RM-MEDA/LocalPCA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RM-MEDA/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RM-MEDA/RMMEDA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RPD-NSGA-II,d
+PlatEMO/Algorithms/Multi-objective optimization/RPD-NSGA-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RPD-NSGA-II/RPDNSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RPEA,d
+PlatEMO/Algorithms/Multi-objective optimization/RPEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RPEA/GenerateRefPoints.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RPEA/RPEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RPEA/TchebychevDistance.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RSEA,d
+PlatEMO/Algorithms/Multi-objective optimization/RSEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RSEA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RSEA/RSEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RSEA/RadarGrid.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA-iGNG,d
+PlatEMO/Algorithms/Multi-objective optimization/RVEA-iGNG/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA-iGNG/InitilizeGrowingGasNet.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA-iGNG/RVEAiGNG.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA-iGNG/TrainGrowingGasNet.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA-iGNG/Truncation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA-iGNG/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA,d
+PlatEMO/Algorithms/Multi-objective optimization/RVEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA/RVEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEA/ReferenceVectorAdaptation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEAa,d
+PlatEMO/Algorithms/Multi-objective optimization/RVEAa/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEAa/RVEAa.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEAa/ReferenceVectorAdaptation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEAa/ReferenceVectorRegeneration.m,f
+PlatEMO/Algorithms/Multi-objective optimization/RVEAa/Truncation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S-CDAS,d
+PlatEMO/Algorithms/Multi-objective optimization/S-CDAS/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S-CDAS/SCDAS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES,d
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES/ControlVariableAnalysis.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES/GenerateBigPopulation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES/GroupDV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES/LoadCMAESparameters.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES/S3CMAES.m,f
+PlatEMO/Algorithms/Multi-objective optimization/S3-CMA-ES/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA-kEMOSS,d
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA-kEMOSS/CalHV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA-kEMOSS/CalHVLoss.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA-kEMOSS/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA-kEMOSS/SIBEAkEMOSS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA-kEMOSS/getDelataMinfor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA-kEMOSS/kEMOSS.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA,d
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA/CalHV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA/CalHVLoss.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SIBEA/SIBEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMEA,d
+PlatEMO/Algorithms/Multi-objective optimization/SMEA/CalHV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMEA/SMEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMEA/Select.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMEA/UpdateFront.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMPSO,d
+PlatEMO/Algorithms/Multi-objective optimization/SMPSO/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMPSO/SMPSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMPSO/UpdateGbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMPSO/UpdatePbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EGO,d
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EGO/Contribution.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EGO/SMSEGO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EGO/dacefit.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EGO/predictor.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EMOA,d
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EMOA/CalHV.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EMOA/Reduce.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EMOA/SMSEMOA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SMS-EMOA/UpdateFront.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA-R,d
+PlatEMO/Algorithms/Multi-objective optimization/SPEA-R/Associate.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA-R/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA-R/FitnessAssignment.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA-R/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA-R/ObjectiveNormalization.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA-R/SPEAR.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2+SDE,d
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2+SDE/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2+SDE/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2+SDE/SPEA2SDE.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2,d
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2/CalFitness.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SPEA2/SPEA2.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SRA,d
+PlatEMO/Algorithms/Multi-objective optimization/SRA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SRA/SRA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SparseEA,d
+PlatEMO/Algorithms/Multi-objective optimization/SparseEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SparseEA/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/SparseEA/SparseEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TiGE-2,d
+PlatEMO/Algorithms/Multi-objective optimization/TiGE-2/Calculate_fcv.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TiGE-2/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TiGE-2/Estimation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TiGE-2/TiGE2.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ToP,d
+PlatEMO/Algorithms/Multi-objective optimization/ToP/DE_cr.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ToP/DE_rb.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ToP/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/ToP/ToP.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TriMOEA-TA&R,d
+PlatEMO/Algorithms/Multi-objective optimization/TriMOEA-TA&R/DecisionVariableAnalysis.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TriMOEA-TA&R/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TriMOEA-TA&R/Recombination.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TriMOEA-TA&R/TriMOEATAR.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TriMOEA-TA&R/UpdateConvergenceArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/TriMOEA-TA&R/UpdateDiversityArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/Two_Arch2,d
+PlatEMO/Algorithms/Multi-objective optimization/Two_Arch2/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/Two_Arch2/Two_Arch2.m,f
+PlatEMO/Algorithms/Multi-objective optimization/Two_Arch2/UpdateCA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/Two_Arch2/UpdateDA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/VaEA,d
+PlatEMO/Algorithms/Multi-objective optimization/VaEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/VaEA/VaEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF,d
+PlatEMO/Algorithms/Multi-objective optimization/WOF/README.txt,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_GA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_GAhalf.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_NSGAIIEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_NSGAIIIEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_SMPSO_operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_WeightIndividual.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_createGroups.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_optimiseByMOEAD.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_optimiseByNSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_optimiseByNSGAIII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_optimiseBySMPSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_selectxPrimes.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_transformationFunction.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WOF/WOF_transformationFunctionMatrixForm.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WV-MOEA-P,d
+PlatEMO/Algorithms/Multi-objective optimization/WV-MOEA-P/STM.m,f
+PlatEMO/Algorithms/Multi-objective optimization/WV-MOEA-P/WVMOEAP.m,f
+PlatEMO/Algorithms/Multi-objective optimization/c-DPEA,d
+PlatEMO/Algorithms/Multi-objective optimization/c-DPEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/c-DPEA/EnvironmentalSelection_noCon.m,f
+PlatEMO/Algorithms/Multi-objective optimization/c-DPEA/cDPEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/dMOPSO,d
+PlatEMO/Algorithms/Multi-objective optimization/dMOPSO/Operator.m,f
+PlatEMO/Algorithms/Multi-objective optimization/dMOPSO/UpdateGbest.m,f
+PlatEMO/Algorithms/Multi-objective optimization/dMOPSO/dMOPSO.m,f
+PlatEMO/Algorithms/Multi-objective optimization/e-MOEA,d
+PlatEMO/Algorithms/Multi-objective optimization/e-MOEA/UpdateArchive.m,f
+PlatEMO/Algorithms/Multi-objective optimization/e-MOEA/UpdatePopulation.m,f
+PlatEMO/Algorithms/Multi-objective optimization/e-MOEA/eMOEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/g-NSGA-II,d
+PlatEMO/Algorithms/Multi-objective optimization/g-NSGA-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/g-NSGA-II/Evaluate.m,f
+PlatEMO/Algorithms/Multi-objective optimization/g-NSGA-II/gNSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/hpaEA,d
+PlatEMO/Algorithms/Multi-objective optimization/hpaEA/hpaEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/hpaEA/hpaEnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/hpaEA/hpaNDSolutionsSelectionStrategy.m,f
+PlatEMO/Algorithms/Multi-objective optimization/one-by-one EA,d
+PlatEMO/Algorithms/Multi-objective optimization/one-by-one EA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/one-by-one EA/MatingSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/one-by-one EA/onebyoneEA.m,f
+PlatEMO/Algorithms/Multi-objective optimization/r-NSGA-II,d
+PlatEMO/Algorithms/Multi-objective optimization/r-NSGA-II/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/r-NSGA-II/NrDSort.m,f
+PlatEMO/Algorithms/Multi-objective optimization/r-NSGA-II/rNSGAII.m,f
+PlatEMO/Algorithms/Multi-objective optimization/t-DEA,d
+PlatEMO/Algorithms/Multi-objective optimization/t-DEA/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Multi-objective optimization/t-DEA/Normalization.m,f
+PlatEMO/Algorithms/Multi-objective optimization/t-DEA/tDEA.m,f
+PlatEMO/Algorithms/Single-objective optimization,d
+PlatEMO/Algorithms/Single-objective optimization/ABC,d
+PlatEMO/Algorithms/Single-objective optimization/ABC/ABC.m,f
+PlatEMO/Algorithms/Single-objective optimization/ACO,d
+PlatEMO/Algorithms/Single-objective optimization/ACO/ACO.m,f
+PlatEMO/Algorithms/Single-objective optimization/BFGS,d
+PlatEMO/Algorithms/Single-objective optimization/BFGS/BFGS.m,f
+PlatEMO/Algorithms/Single-objective optimization/BFGS/FiniteDifference.m,f
+PlatEMO/Algorithms/Single-objective optimization/BSPGA,d
+PlatEMO/Algorithms/Single-objective optimization/BSPGA/BSPGA.m,f
+PlatEMO/Algorithms/Single-objective optimization/BSPGA/BSPTreeConstruction.m,f
+PlatEMO/Algorithms/Single-objective optimization/BSPGA/BSPTreeLearning.m,f
+PlatEMO/Algorithms/Single-objective optimization/BSPGA/NODE.m,f
+PlatEMO/Algorithms/Single-objective optimization/CMA-ES,d
+PlatEMO/Algorithms/Single-objective optimization/CMA-ES/CMAES.m,f
+PlatEMO/Algorithms/Single-objective optimization/CSO,d
+PlatEMO/Algorithms/Single-objective optimization/CSO/CSO.m,f
+PlatEMO/Algorithms/Single-objective optimization/DE,d
+PlatEMO/Algorithms/Single-objective optimization/DE/DE.m,f
+PlatEMO/Algorithms/Single-objective optimization/EGO,d
+PlatEMO/Algorithms/Single-objective optimization/EGO/EGO.m,f
+PlatEMO/Algorithms/Single-objective optimization/EGO/EvolEI.m,f
+PlatEMO/Algorithms/Single-objective optimization/EGO/checkExist.m,f
+PlatEMO/Algorithms/Single-objective optimization/EGO/dacefit.m,f
+PlatEMO/Algorithms/Single-objective optimization/EGO/predictor.m,f
+PlatEMO/Algorithms/Single-objective optimization/FEP,d
+PlatEMO/Algorithms/Single-objective optimization/FEP/FEP.m,f
+PlatEMO/Algorithms/Single-objective optimization/FRCG,d
+PlatEMO/Algorithms/Single-objective optimization/FRCG/FRCG.m,f
+PlatEMO/Algorithms/Single-objective optimization/FRCG/FiniteDifference.m,f
+PlatEMO/Algorithms/Single-objective optimization/FROFI,d
+PlatEMO/Algorithms/Single-objective optimization/FROFI/EnvironmentalSelection.m,f
+PlatEMO/Algorithms/Single-objective optimization/FROFI/FROFI.m,f
+PlatEMO/Algorithms/Single-objective optimization/FROFI/Mutation.m,f
+PlatEMO/Algorithms/Single-objective optimization/FROFI/Operator.m,f
+PlatEMO/Algorithms/Single-objective optimization/GA,d
+PlatEMO/Algorithms/Single-objective optimization/GA/GA.m,f
+PlatEMO/Algorithms/Single-objective optimization/IMODE,d
+PlatEMO/Algorithms/Single-objective optimization/IMODE/IMODE.m,f
+PlatEMO/Algorithms/Single-objective optimization/OFA,d
+PlatEMO/Algorithms/Single-objective optimization/OFA/OFA.m,f
+PlatEMO/Algorithms/Single-objective optimization/PSO,d
+PlatEMO/Algorithms/Single-objective optimization/PSO/PSO.m,f
+PlatEMO/Algorithms/Single-objective optimization/SA,d
+PlatEMO/Algorithms/Single-objective optimization/SA/SA.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACC-EAM-II,d
+PlatEMO/Algorithms/Single-objective optimization/SACC-EAM-II/GAOperator.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACC-EAM-II/GAOptimize.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACC-EAM-II/SACCEAMII.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACC-EAM-II/rbf_build.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACC-EAM-II/rbf_predict.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACC-EAM-II/spiltVariables.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO,d
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/FESPSO.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/RBFOperator.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/SACOSO.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/UpdateArchive.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/UpdateFES.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/UpdateRBF.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/checkExist.m,f
+PlatEMO/Algorithms/Single-objective optimization/SACOSO/srgtsnewrb.m,f
+PlatEMO/Algorithms/Single-objective optimization/SADESammon,d
+PlatEMO/Algorithms/Single-objective optimization/SADESammon/GenerateNew.m,f
+PlatEMO/Algorithms/Single-objective optimization/SADESammon/SADESammon.m,f
+PlatEMO/Algorithms/Single-objective optimization/SADESammon/Sammon.m,f
+PlatEMO/Algorithms/Single-objective optimization/SADESammon/dacefit.m,f
+PlatEMO/Algorithms/Single-objective optimization/SADESammon/predictor.m,f
+PlatEMO/Algorithms/Single-objective optimization/SAMSO,d
+PlatEMO/Algorithms/Single-objective optimization/SAMSO/FindOpt.m,f
+PlatEMO/Algorithms/Single-objective optimization/SAMSO/SAMSO.m,f
+PlatEMO/Algorithms/Single-objective optimization/SAMSO/UpdatePosition.m,f
+PlatEMO/Algorithms/Single-objective optimization/SAMSO/rbf_build.m,f
+PlatEMO/Algorithms/Single-objective optimization/SAMSO/rbf_predict.m,f
+PlatEMO/Algorithms/Single-objective optimization/SHADE,d
+PlatEMO/Algorithms/Single-objective optimization/SHADE/SHADE.m,f
+PlatEMO/Algorithms/Single-objective optimization/SQP,d
+PlatEMO/Algorithms/Single-objective optimization/SQP/FiniteDifference.m,f
+PlatEMO/Algorithms/Single-objective optimization/SQP/SQP.m,f
+PlatEMO/Algorithms/Single-objective optimization/SQP/qpsubp.m,f
+PlatEMO/Algorithms/Utility functions,d
+PlatEMO/Algorithms/Utility functions/CrowdingDistance.m,f
+PlatEMO/Algorithms/Utility functions/FitnessSingle.m,f
+PlatEMO/Algorithms/Utility functions/NDSort.m,f
+PlatEMO/Algorithms/Utility functions/OperatorDE.m,f
+PlatEMO/Algorithms/Utility functions/OperatorFEP.m,f
+PlatEMO/Algorithms/Utility functions/OperatorGA.m,f
+PlatEMO/Algorithms/Utility functions/OperatorGAhalf.m,f
+PlatEMO/Algorithms/Utility functions/OperatorPSO.m,f
+PlatEMO/Algorithms/Utility functions/RouletteWheelSelection.m,f
+PlatEMO/Algorithms/Utility functions/TournamentSelection.m,f
+PlatEMO/Algorithms/Utility functions/UniformPoint.m,f
+PlatEMO/GUI,d
+PlatEMO/GUI/Draw.m,f
+PlatEMO/GUI/GUI.m,f
+PlatEMO/GUI/feval2.m,f
+PlatEMO/GUI/icons,d
+PlatEMO/GUI/icons/application.png,f
+PlatEMO/GUI/icons/author.png,f
+PlatEMO/GUI/icons/bar.png,f
+PlatEMO/GUI/icons/datasource.png,f
+PlatEMO/GUI/icons/delete.png,f
+PlatEMO/GUI/icons/experiment.png,f
+PlatEMO/GUI/icons/figure.png,f
+PlatEMO/GUI/icons/file.png,f
+PlatEMO/GUI/icons/folder.png,f
+PlatEMO/GUI/icons/gif.png,f
+PlatEMO/GUI/icons/github.png,f
+PlatEMO/GUI/icons/help.png,f
+PlatEMO/GUI/icons/logo1.png,f
+PlatEMO/GUI/icons/logo2.png,f
+PlatEMO/GUI/icons/movedown.png,f
+PlatEMO/GUI/icons/moveup.png,f
+PlatEMO/GUI/icons/newfigure.png,f
+PlatEMO/GUI/icons/qq.png,f
+PlatEMO/GUI/icons/researchgate.png,f
+PlatEMO/GUI/icons/save.png,f
+PlatEMO/GUI/icons/scholar.png,f
+PlatEMO/GUI/icons/test.png,f
+PlatEMO/GUI/icons/tip1.png,f
+PlatEMO/GUI/icons/tip2.png,f
+PlatEMO/GUI/module_app.m,f
+PlatEMO/GUI/module_exp.m,f
+PlatEMO/GUI/module_test.m,f
+PlatEMO/GUI/uicontext.m,f
+PlatEMO/GUI/uicontext2.m,f
+PlatEMO/GUI/uilist.m,f
+PlatEMO/Metrics,d
+PlatEMO/Metrics/CPF.m,f
+PlatEMO/Metrics/DM.m,f
+PlatEMO/Metrics/DeltaP.m,f
+PlatEMO/Metrics/GD.m,f
+PlatEMO/Metrics/HV.m,f
+PlatEMO/Metrics/IGD.m,f
+PlatEMO/Metrics/IGDX.m,f
+PlatEMO/Metrics/PD.m,f
+PlatEMO/Metrics/Spacing.m,f
+PlatEMO/Metrics/Spread.m,f
+PlatEMO/Problems,d
+PlatEMO/Problems/Multi-objective optimization,d
+PlatEMO/Problems/Multi-objective optimization/BT,d
+PlatEMO/Problems/Multi-objective optimization/BT/BT1.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT2.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT3.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT4.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT5.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT6.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT7.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT8.m,f
+PlatEMO/Problems/Multi-objective optimization/BT/BT9.m,f
+PlatEMO/Problems/Multi-objective optimization/CF,d
+PlatEMO/Problems/Multi-objective optimization/CF/CF1.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF10.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF2.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF3.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF4.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF5.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF6.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF7.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF8.m,f
+PlatEMO/Problems/Multi-objective optimization/CF/CF9.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP,d
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP1.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP2.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP3.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP4.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP5.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP6.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP7.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP8.m,f
+PlatEMO/Problems/Multi-objective optimization/DAS-CMOP/DASCMOP9.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC,d
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC1.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC2.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC3.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC4.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC5.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC6.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC7.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC8.m,f
+PlatEMO/Problems/Multi-objective optimization/DOC/DOC9.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ,d
+PlatEMO/Problems/Multi-objective optimization/DTLZ/C1_DTLZ1.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/C1_DTLZ3.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/C2_DTLZ2.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/C3_DTLZ4.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/CDTLZ2.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DC1_DTLZ1.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DC1_DTLZ3.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DC2_DTLZ1.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DC2_DTLZ3.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DC3_DTLZ1.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DC3_DTLZ3.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ1.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ2.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ3.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ4.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ5.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ6.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ7.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ8.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/DTLZ9.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/IDTLZ1.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/IDTLZ2.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/SDTLZ1.m,f
+PlatEMO/Problems/Multi-objective optimization/DTLZ/SDTLZ2.m,f
+PlatEMO/Problems/Multi-objective optimization/FCP,d
+PlatEMO/Problems/Multi-objective optimization/FCP/FCP1.m,f
+PlatEMO/Problems/Multi-objective optimization/FCP/FCP2.m,f
+PlatEMO/Problems/Multi-objective optimization/FCP/FCP3.m,f
+PlatEMO/Problems/Multi-objective optimization/FCP/FCP4.m,f
+PlatEMO/Problems/Multi-objective optimization/FCP/FCP5.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP,d
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP1.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP2.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP3.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP4.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP5.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP6.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP7.m,f
+PlatEMO/Problems/Multi-objective optimization/IMOP/IMOP8.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP,d
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP1.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP10.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP11.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP12.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP13.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP14.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP2.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP3.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP4.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP5.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP6.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP7.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP8.m,f
+PlatEMO/Problems/Multi-objective optimization/LIR-CMOP/LIRCMOP9.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP,d
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP1.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP2.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP3.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP4.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP5.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP6.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP7.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP8.m,f
+PlatEMO/Problems/Multi-objective optimization/LSMOP/LSMOP9.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF,d
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF1.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF2.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF3.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF4.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF5.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF6.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF7.m,f
+PlatEMO/Problems/Multi-objective optimization/MMF/MMF8.m,f
+PlatEMO/Problems/Multi-objective optimization/MMMOP,d
+PlatEMO/Problems/Multi-objective optimization/MMMOP/MMMOP1.m,f
+PlatEMO/Problems/Multi-objective optimization/MMMOP/MMMOP2.m,f
+PlatEMO/Problems/Multi-objective optimization/MMMOP/MMMOP3.m,f
+PlatEMO/Problems/Multi-objective optimization/MMMOP/MMMOP4.m,f
+PlatEMO/Problems/Multi-objective optimization/MMMOP/MMMOP5.m,f
+PlatEMO/Problems/Multi-objective optimization/MMMOP/MMMOP6.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages,d
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F1.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F10.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F2.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F3.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F4.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F5.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F6.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F7.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F8.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/IMMOEA_F9.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F1.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F2.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F3.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F4.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F5.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F6.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F7.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F8.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADDE_F9.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADM2M_F1.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADM2M_F2.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADM2M_F3.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADM2M_F4.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADM2M_F5.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADM2M_F6.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/MOEADM2M_F7.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F1.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F10.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F2.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F3.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F4.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F5.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F6.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F7.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F8.m,f
+PlatEMO/Problems/Multi-objective optimization/MOPs with variable linkages/RMMEDA_F9.m,f
+PlatEMO/Problems/Multi-objective optimization/MW,d
+PlatEMO/Problems/Multi-objective optimization/MW/MW1.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW10.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW11.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW12.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW13.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW14.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW2.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW3.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW4.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW5.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW6.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW7.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW8.m,f
+PlatEMO/Problems/Multi-objective optimization/MW/MW9.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF,d
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF1.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF10.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF11.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF12.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF13.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF14.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF15.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF2.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF3.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF4.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF5.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF6.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF7.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF8.m,f
+PlatEMO/Problems/Multi-objective optimization/MaF/MaF9.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs,d
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Dataset_CD.mat,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Dataset_CN.mat,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Dataset_FS.mat,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Dataset_IS.mat,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Dataset_NN.mat,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Dataset_PO.mat,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/MLDMP.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/MOKP.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/MONRP.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/MOTSP.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/MPDMP.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_CD.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_CN.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_FS.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_IS.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_KP.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_NN.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_PM.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_PO.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/Sparse_SR.m,f
+PlatEMO/Problems/Multi-objective optimization/Real-world MOPs/mQAP.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP,d
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP1.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP2.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP3.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP4.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP5.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP6.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP7.m,f
+PlatEMO/Problems/Multi-objective optimization/SMMOP/SMMOP8.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP,d
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP1.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP2.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP3.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP4.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP5.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP6.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP7.m,f
+PlatEMO/Problems/Multi-objective optimization/SMOP/SMOP8.m,f
+PlatEMO/Problems/Multi-objective optimization/TREE,d
+PlatEMO/Problems/Multi-objective optimization/TREE/Dataset_TREE.mat,f
+PlatEMO/Problems/Multi-objective optimization/TREE/TREE1.m,f
+PlatEMO/Problems/Multi-objective optimization/TREE/TREE2.m,f
+PlatEMO/Problems/Multi-objective optimization/TREE/TREE3.m,f
+PlatEMO/Problems/Multi-objective optimization/TREE/TREE4.m,f
+PlatEMO/Problems/Multi-objective optimization/TREE/TREE5.m,f
+PlatEMO/Problems/Multi-objective optimization/TREE/TREE6.m,f
+PlatEMO/Problems/Multi-objective optimization/TREE/TREE_CalCon.p,f
+PlatEMO/Problems/Multi-objective optimization/UF,d
+PlatEMO/Problems/Multi-objective optimization/UF/UF1.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF10.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF2.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF3.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF4.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF5.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF6.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF7.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF8.m,f
+PlatEMO/Problems/Multi-objective optimization/UF/UF9.m,f
+PlatEMO/Problems/Multi-objective optimization/VNT,d
+PlatEMO/Problems/Multi-objective optimization/VNT/VNT1.m,f
+PlatEMO/Problems/Multi-objective optimization/VNT/VNT2.m,f
+PlatEMO/Problems/Multi-objective optimization/VNT/VNT3.m,f
+PlatEMO/Problems/Multi-objective optimization/VNT/VNT4.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG,d
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG1.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG2.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG3.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG4.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG5.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG6.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG7.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG8.m,f
+PlatEMO/Problems/Multi-objective optimization/WFG/WFG9.m,f
+PlatEMO/Problems/Multi-objective optimization/ZDT,d
+PlatEMO/Problems/Multi-objective optimization/ZDT/ZDT1.m,f
+PlatEMO/Problems/Multi-objective optimization/ZDT/ZDT2.m,f
+PlatEMO/Problems/Multi-objective optimization/ZDT/ZDT3.m,f
+PlatEMO/Problems/Multi-objective optimization/ZDT/ZDT4.m,f
+PlatEMO/Problems/Multi-objective optimization/ZDT/ZDT5.m,f
+PlatEMO/Problems/Multi-objective optimization/ZDT/ZDT6.m,f
+PlatEMO/Problems/PROBLEM.m,f
+PlatEMO/Problems/SOLUTION.m,f
+PlatEMO/Problems/Single-objective optimization,d
+PlatEMO/Problems/Single-objective optimization/CEC 2008,d
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008.mat,f
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008_F1.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008_F2.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008_F3.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008_F4.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008_F5.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008_F6.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2008/CEC2008_F7.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010,d
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010.mat,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F1.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F10.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F11.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F12.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F13.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F14.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F15.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F16.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F17.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F18.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F2.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F3.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F4.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F5.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F6.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F7.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F8.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2010/CEC2010_F9.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013,d
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013.mat,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F1.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F10.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F11.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F12.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F13.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F14.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F15.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F2.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F3.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F4.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F5.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F6.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F7.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F8.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2013/CEC2013_F9.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017,d
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017.mat,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F1.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F10.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F11.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F12.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F13.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F14.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F15.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F16.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F17.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F18.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F19.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F2.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F20.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F21.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F22.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F23.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F24.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F25.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F26.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F27.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F28.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F3.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F4.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F5.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F6.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F7.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F8.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2017/CEC2017_F9.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020,d
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020.mat,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F1.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F10.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F2.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F3.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F4.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F5.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F6.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F7.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F8.m,f
+PlatEMO/Problems/Single-objective optimization/CEC 2020/CEC2020_F9.m,f
+PlatEMO/Problems/Single-objective optimization/Real-world SOPs,d
+PlatEMO/Problems/Single-objective optimization/Real-world SOPs/KP.m,f
+PlatEMO/Problems/Single-objective optimization/Real-world SOPs/TSP.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs,d
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F1.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F10.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F11.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F12.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F13.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F14.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F15.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F16.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F17.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F18.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F19.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F2.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F20.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F21.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F22.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F23.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F3.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F4.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F5.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F6.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F7.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F8.m,f
+PlatEMO/Problems/Single-objective optimization/Simple SOPs/SOP_F9.m,f
+PlatEMO/Problems/UserProblem.m,f
+PlatEMO/manual  (Chinese).pdf,f
+PlatEMO/manual.pdf,f
+PlatEMO/platemo.m,f
+README.md,f

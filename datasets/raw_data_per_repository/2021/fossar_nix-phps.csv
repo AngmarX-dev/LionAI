@@ -1,0 +1,17 @@
+.github,d
+.github/workflows,d
+.github/workflows/build.yaml,f
+.github/workflows/upgrade-flakes.yaml,f
+LICENSE.md,f
+README.md,f
+default.nix,f
+flake.lock,f
+flake.nix,f
+pkgs,d
+pkgs/iconv-header-path.patch,f
+pkgs/intl-icu-patch-5.6-compat.patch,f
+pkgs/intl-icu-patch-7.0-compat.patch,f
+pkgs/package-overrides.nix,f
+pkgs/php-cs-fixer,d
+pkgs/php-cs-fixer/2.x.nix,f
+pkgs/phps.nix,f

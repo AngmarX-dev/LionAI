@@ -1,0 +1,99 @@
+.github,d
+.github/dependabot.yml,f
+.github/workflows,d
+.github/workflows/build.yml,f
+.github/workflows/release.yml,f
+.gitignore,f
+.gitmodules,f
+.idea,d
+.idea/gradle.xml,f
+.run,d
+.run/Run Plugin.run.xml,f
+.run/Run Tests.run.xml,f
+.run/Run Verifications.run.xml,f
+CHANGELOG.md,f
+LICENCE.md,f
+README.md,f
+build.gradle.kts,f
+gradle.properties,f
+gradle,d
+gradle/libs.versions.toml,f
+gradle/wrapper,d
+gradle/wrapper/gradle-wrapper.jar,f
+gradle/wrapper/gradle-wrapper.properties,f
+gradlew,f
+gradlew.bat,f
+qodana.yml,f
+settings.gradle.kts,f
+src,d
+src/main,d
+src/main/kotlin,d
+src/main/kotlin/com,d
+src/main/kotlin/com/github,d
+src/main/kotlin/com/github/saundefined,d
+src/main/kotlin/com/github/saundefined/bitrix_idea,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/BitrixIdeaBundle.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/actions,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/actions/CreateGitignoreAction.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/actions/CreateModuleAction.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/actions/CreateSimpleComponentAction.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/actions/CreateTemplateAction.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/activity,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/activity/NotificationStartupActivity.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/dialogs,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/dialogs/CreateModuleDialogWrapper.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/dialogs/CreateSimpleComponentDialogWrapper.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/dialogs/CreateTemplateDialogWrapper.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/settings,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/settings/AppSettingsState.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/settings/ApplicationSettingsConfigurable.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/gitignore,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/gitignore/BitrixModuleFileTemplateGroupFactory.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/module,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/module/BitrixModuleFileTemplateGroupFactory.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/simple_component,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/simple_component/BitrixSimpleComponentFileTemplateGroupFactory.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/template,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/templates/template/BitrixTemplateFileTemplateGroupFactory.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/validation,d
+src/main/kotlin/com/github/saundefined/bitrix_idea/validation/ComponentSimpleCodeVerifier.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/validation/ModuleCodeVerifier.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/validation/TemplateCodeVerifier.kt,f
+src/main/kotlin/com/github/saundefined/bitrix_idea/validation/UrlVerifier.kt,f
+src/main/kotlin/icons,d
+src/main/kotlin/icons/BitrixIdeaIcons.kt,f
+src/main/resources,d
+src/main/resources/META-INF,d
+src/main/resources/META-INF/plugin.xml,f
+src/main/resources/META-INF/pluginIcon.svg,f
+src/main/resources/META-INF/pluginIcon_dark.svg,f
+src/main/resources/bitrix-idea-library,commit
+src/main/resources/fileTemplates,d
+src/main/resources/fileTemplates/j2ee,d
+src/main/resources/fileTemplates/j2ee/Bitrix Module .gitignore.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module .settings.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module default_option.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module include.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module install index.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module install version.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module language install index.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module options.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Module prolog.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Simple Component .description.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Simple Component .parameters.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Simple Component class.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Simple Component language .description.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Simple Component language .parameters.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Simple Component language templates default template.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Simple Component templates default template.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Template .styles.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Template description.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Template footer.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Template header.php.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Template styles.css.ft,f
+src/main/resources/fileTemplates/j2ee/Bitrix Template template_styles.css.ft,f
+src/main/resources/icons,d
+src/main/resources/icons/bitrix.svg,f
+src/main/resources/messages,d
+src/main/resources/messages/BitrixIdeaBundle.properties,f

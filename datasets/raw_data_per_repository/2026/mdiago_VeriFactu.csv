@@ -1,0 +1,518 @@
+.gitignore,f
+Interop,d
+Interop/EJEMPLO SETTINGS DISTINTAS POR USUARIO SESION.xlsm,f
+Interop/TEST VERIFACTU.accdb,f
+Interop/TEST VERIFACTU.xlsm,f
+Interop/Verifactu.Com.ARM64,d
+Interop/Verifactu.Com.ARM64/Properties,d
+Interop/Verifactu.Com.ARM64/Properties/AssemblyInfo.cs,f
+Interop/Verifactu.Com.ARM64/Verifactu.Com.ARM64.csproj,f
+Interop/Verifactu.Com.ARM64/logo-heart.ico,f
+Interop/Verifactu.Com.x64,d
+Interop/Verifactu.Com.x64/Properties,d
+Interop/Verifactu.Com.x64/Properties/AssemblyInfo.cs,f
+Interop/Verifactu.Com.x64/Src,d
+Interop/Verifactu.Com.x64/Src/Com,d
+Interop/Verifactu.Com.x64/Src/Com/Interop,d
+Interop/Verifactu.Com.x64/Src/Com/Interop/VfInvoice.cs,f
+Interop/Verifactu.Com.x64/Src/Com/Interop/VfInvoiceQuery.cs,f
+Interop/Verifactu.Com.x64/Src/Com/Interop/VfInvoiceResult.cs,f
+Interop/Verifactu.Com.x64/Src/Com/Interop/VfRectificationItem.cs,f
+Interop/Verifactu.Com.x64/Src/Com/Interop/VfSettings.cs,f
+Interop/Verifactu.Com.x64/Src/Com/Interop/VfTaxItem.cs,f
+Interop/Verifactu.Com.x64/Verifactu.Com.x64.csproj,f
+Interop/Verifactu.Com.x64/logo-heart.ico,f
+Interop/Verifactu.Com.x86,d
+Interop/Verifactu.Com.x86/Properties,d
+Interop/Verifactu.Com.x86/Properties/AssemblyInfo.cs,f
+Interop/Verifactu.Com.x86/Verifactu.Com.x86.csproj,f
+Interop/Verifactu.Com.x86/logo-heart.ico,f
+Interop/VerifactuLibs,d
+Interop/VerifactuLibs/VerifactuLib ARM64,d
+Interop/VerifactuLibs/VerifactuLib ARM64/Verifactu.dll,f
+Interop/VerifactuLibs/VerifactuLib ARM64/Verifactu.xml,f
+Interop/VerifactuLibs/VerifactuLib x64,d
+Interop/VerifactuLibs/VerifactuLib x64/Verifactu.dll,f
+Interop/VerifactuLibs/VerifactuLib x64/Verifactu.xml,f
+Interop/VerifactuLibs/VerifactuLib x86,d
+Interop/VerifactuLibs/VerifactuLib x86/Verifactu.dll,f
+Interop/VerifactuLibs/VerifactuLib x86/Verifactu.xml,f
+LICENSE,f
+NetCore,d
+NetCore/Src,d
+NetCore/Src/Blockchain,d
+NetCore/Src/Blockchain/Blockchain.cs,f
+NetCore/Src/Business,d
+NetCore/Src/Business/FlowControl,d
+NetCore/Src/Business/FlowControl/IntervalWorker.cs,f
+NetCore/Src/Business/FlowControl/InvoiceBatch.cs,f
+NetCore/Src/Business/FlowControl/InvoiceQueue.cs,f
+NetCore/Src/Business/FlowControl/SellerQueue.cs,f
+NetCore/Src/Business/Invoice.cs,f
+NetCore/Src/Business/InvoiceCancellation.cs,f
+NetCore/Src/Business/InvoiceData.cs,f
+NetCore/Src/Business/InvoiceEntry.cs,f
+NetCore/Src/Business/InvoiceFix.cs,f
+NetCore/Src/Business/InvoiceRetrySend.cs,f
+NetCore/Src/Business/Operations,d
+NetCore/Src/Business/Operations/InvoiceAction.cs,f
+NetCore/Src/Business/Operations/InvoiceActionData.cs,f
+NetCore/Src/Business/Operations/InvoiceActionMessage.cs,f
+NetCore/Src/Business/Operations/InvoiceActionPost.cs,f
+NetCore/Src/Business/Operations/InvoiceQuery.cs,f
+NetCore/Src/Business/RectificationItem.cs,f
+NetCore/Src/Business/TaxClass.cs,f
+NetCore/Src/Business/TaxItem.cs,f
+NetCore/Src/Business/Validation,d
+NetCore/Src/Business/Validation/IValidator.cs,f
+NetCore/Src/Business/Validation/InvoiceValidation.cs,f
+NetCore/Src/Business/Validation/NIF,d
+NetCore/Src/Business/Validation/NIF/NifValidation.cs,f
+NetCore/Src/Business/Validation/NIF/TaxId,d
+NetCore/Src/Business/Validation/NIF/TaxId/TaxIdEs.cs,f
+NetCore/Src/Business/Validation/NIF/TaxId/TaxIdEsDCDniNie.cs,f
+NetCore/Src/Business/Validation/NIF/TaxId/TaxIdEsDCNif.cs,f
+NetCore/Src/Business/Validation/NIF/TaxId/TaxIdEsError.cs,f
+NetCore/Src/Business/Validation/NIF/TaxId/TaxIdEsException.cs,f
+NetCore/Src/Business/Validation/NIF/TaxId/TaxIdEsPersonTypeCode.cs,f
+NetCore/Src/Business/Validation/NIF/TaxId/TaxIdEsTypes.cs,f
+NetCore/Src/Business/Validation/VIES,d
+NetCore/Src/Business/Validation/VIES/ViesVatNumber.cs,f
+NetCore/Src/Business/Validation/Validators,d
+NetCore/Src/Business/Validation/Validators/Alta,d
+NetCore/Src/Business/Validation/Validators/Alta/Detalle,d
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen,d
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimen.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenArrendamientoLocalNecocio.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenCobroTerceros.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenExportacion.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenGrupoEntidades.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenIpsiIgic.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenObraPteDevengoAdmonPublica.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenOroInversion.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenRebu.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenRecc.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenRegimenGeneral.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenRegimenSimplificado.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/Regimen/ValidatorRegistroAltaDetalleDesgloseClaveRegimenRegimenSimplificadoIpsi.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/ValidatorRegistroAltaDetalleDesglose.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/ValidatorRegistroAltaDetalleDesgloseBaseImponibleACoste.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/ValidatorRegistroAltaDetalleDesgloseCalificacionOperacion.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/ValidatorRegistroAltaDetalleDesgloseCuotaRepercutida.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/ValidatorRegistroAltaDetalleDesgloseOperacionExenta.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/ValidatorRegistroAltaDetalleDesgloseTipoImpositivo.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/Detalle/ValidatorRegistroAltaDetalleDesgloseTipoRecargoEquivalencia.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAlta.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaCampoObligatorio.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaCuotaTotal.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaCupon.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaDestinatarios.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaEmitidaPorTerceroODestinatario.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaFacturaSimplificada.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaFacturaSimplificadaArt7273.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaFacturaSinIdentifDestinatarioArt61d.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaFacturasRectificadas.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaFacturasSustituidas.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaFechaOperacion.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaHuella.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaIDFactura.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaImporteRectificacion.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaImporteTotal.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaInterlocutor.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaMacrodato.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaRechazoPrevio.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaTercero.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaTipoFactura.cs,f
+NetCore/Src/Business/Validation/Validators/Alta/ValidatorRegistroAltaTipoRectificativa.cs,f
+NetCore/Src/Business/Validation/Validators/Anulacion,d
+NetCore/Src/Business/Validation/Validators/Anulacion/ValidatorRegistroAnulacion.cs,f
+NetCore/Src/Business/Validation/Validators/Anulacion/ValidatorRegistroAnulacionGeneradoPor.cs,f
+NetCore/Src/Business/Validation/Validators/Anulacion/ValidatorRegistroAnulacionGenerador.cs,f
+NetCore/Src/Business/Validation/Validators/Anulacion/ValidatorRegistroAnulacionHuella.cs,f
+NetCore/Src/Business/Validation/Validators/Anulacion/ValidatorRegistroAnulacionInterlocutor.cs,f
+NetCore/Src/Business/Validation/Validators/ValidatorCabecera.cs,f
+NetCore/Src/Business/Validation/Validators/ValidatorRegistroFactura.cs,f
+NetCore/Src/Business/Validation/Validators/ValidatorSistemaInformatico.cs,f
+NetCore/Src/Business/Validation/Validators/ValidatorText.cs,f
+NetCore/Src/Common,d
+NetCore/Src/Common/Exceptions,d
+NetCore/Src/Common/Exceptions/ClearPostException.cs,f
+NetCore/Src/Common/Exceptions/FaultException.cs,f
+NetCore/Src/Common/Exceptions/PostException.cs,f
+NetCore/Src/Common/Exceptions/SendException.cs,f
+NetCore/Src/Common/Exceptions/UnexpectedHtmlException.cs,f
+NetCore/Src/Common/Logger.cs,f
+NetCore/Src/Common/SingletonByKey.cs,f
+NetCore/Src/Common/Utils.cs,f
+NetCore/Src/Config,d
+NetCore/Src/Config/Settings.cs,f
+NetCore/Src/DataStore,d
+NetCore/Src/DataStore/Document.cs,f
+NetCore/Src/DataStore/DocumentBox.cs,f
+NetCore/Src/DataStore/DocumentSet.cs,f
+NetCore/Src/DataStore/PeriodBox.cs,f
+NetCore/Src/DataStore/PeriodInbox.cs,f
+NetCore/Src/DataStore/PeriodOutbox.cs,f
+NetCore/Src/DataStore/Seller.cs,f
+NetCore/Src/Net,d
+NetCore/Src/Net/Rest,d
+NetCore/Src/Net/Rest/Api.cs,f
+NetCore/Src/Net/Rest/ApiClient.cs,f
+NetCore/Src/Net/Rest/ApiInvoiceFix.cs,f
+NetCore/Src/Net/Rest/ApiInvoiceFixRejected.cs,f
+NetCore/Src/Net/Rest/Batch,d
+NetCore/Src/Net/Rest/Batch/InvoicesBatch.cs,f
+NetCore/Src/Net/Rest/Ct.cs,f
+NetCore/Src/Net/Rest/Json,d
+NetCore/Src/Net/Rest/Json/JsonAttribute.cs,f
+NetCore/Src/Net/Rest/Json/JsonSerializable.cs,f
+NetCore/Src/Net/Rest/Json/Parser,d
+NetCore/Src/Net/Rest/Json/Parser/JsonParser.cs,f
+NetCore/Src/Net/Rest/Json/Parser/JsonParserReader.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer,d
+NetCore/Src/Net/Rest/Json/Parser/Lexer/JsonLexer.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens,d
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonColon.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonComma.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonExcluded.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonFalse.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonLeftBrace.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonLeftBracket.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonNull.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonNumber.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonRightBrace.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonRightBracket.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonString.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonToken.cs,f
+NetCore/Src/Net/Rest/Json/Parser/Lexer/Tokens/JsonTrue.cs,f
+NetCore/Src/Net/Rest/Json/Serializer,d
+NetCore/Src/Net/Rest/Json/Serializer/IJsonSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonBooleanSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonByteArraySerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonDateTimeSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonDecimalSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonDefaulSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonEnumSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonIntSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonSerializer.cs,f
+NetCore/Src/Net/Rest/Json/Serializer/JsonStringSerializer.cs,f
+NetCore/Src/Net/Rest/List,d
+NetCore/Src/Net/Rest/List/FieldOperation.cs,f
+NetCore/Src/Net/Rest/List/Filter.cs,f
+NetCore/Src/Net/Rest/List/FilterSet.cs,f
+NetCore/Src/Net/Wsd.cs,f
+NetCore/Src/NoVeriFactu,d
+NetCore/Src/NoVeriFactu/Signature,d
+NetCore/Src/NoVeriFactu/Signature/Ms,d
+NetCore/Src/NoVeriFactu/Signature/Ms/CanonicalXmlNodeList.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/CertUsageType.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/CryptoHelpers.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/DSASignatureDescription.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/MyXmlDocument.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/RSAPKCS1SHA1SignatureDescription.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/RSAPKCS1SHA256SignatureDescription.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/RSAPKCS1SHA384SignatureDescription.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/RSAPKCS1SHA512SignatureDescription.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/RSAPKCS1SignatureDescription.cs,f
+NetCore/Src/NoVeriFactu/Signature/Ms/Utils.cs,f
+NetCore/Src/NoVeriFactu/Signature/Signer.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades,d
+NetCore/Src/NoVeriFactu/Signature/Xades/Props,d
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/BigInt,d
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/BigInt/BByte.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/BigInt/BInt.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/Cert.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/CertDigest.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/DataObjectFormat .cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/Description.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/DigestMethod.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/DigestValue.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/Encoding.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/Identifier.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/IssuerSerial.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/MimeType.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/Object.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/ObjectIdentifier.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/PropXmlElement.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/PropXmlElementWithValue.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/PropertyElementWithSigId.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/QualifyingProperties.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/RootTmp.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SPURI.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SigPolicyHash.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SigPolicyId.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SigPolicyQualifier.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SigPolicyQualifiers.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SignaturePolicyId.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SignaturePolicyIdentifier.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SignatureTmp.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SignedDataObjectProperties.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SignedProperties.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SignedSignatureProperties.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SigningCertificate.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/SigningTime.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/X509IssuerName.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/Props/X509SerialNumber.cs,f
+NetCore/Src/NoVeriFactu/Signature/Xades/VerifactuSignedXml.cs,f
+NetCore/Src/Qrcode,d
+NetCore/Src/Qrcode/BitArray.cs,f
+NetCore/Src/Qrcode/BitMatrix.cs,f
+NetCore/Src/Qrcode/BitVector.cs,f
+NetCore/Src/Qrcode/BlockPair.cs,f
+NetCore/Src/Qrcode/ByteArray.cs,f
+NetCore/Src/Qrcode/ByteMatrix.cs,f
+NetCore/Src/Qrcode/CharacterSetECI.cs,f
+NetCore/Src/Qrcode/EncodeHintType.cs,f
+NetCore/Src/Qrcode/Encoder.cs,f
+NetCore/Src/Qrcode/ErrorCorrectionLevel.cs,f
+NetCore/Src/Qrcode/Exceptions,d
+NetCore/Src/Qrcode/Exceptions/BarcodeExceptionMessageConstant.cs,f
+NetCore/Src/Qrcode/Exceptions/WriterException.cs,f
+NetCore/Src/Qrcode/FormatInformation.cs,f
+NetCore/Src/Qrcode/GF256.cs,f
+NetCore/Src/Qrcode/GF256Poly.cs,f
+NetCore/Src/Qrcode/MaskUtil.cs,f
+NetCore/Src/Qrcode/MatrixUtil.cs,f
+NetCore/Src/Qrcode/Mode.cs,f
+NetCore/Src/Qrcode/QRCode.cs,f
+NetCore/Src/Qrcode/QRCodeWriter.cs,f
+NetCore/Src/Qrcode/QrBitmap.cs,f
+NetCore/Src/Qrcode/QrRawBm.cs,f
+NetCore/Src/Qrcode/QrcodeExtensions.cs,f
+NetCore/Src/Qrcode/ReedSolomonEncoder.cs,f
+NetCore/Src/Qrcode/Version.cs,f
+NetCore/Src/VeriFactuEndPointPrefixes.cs,f
+NetCore/Src/Xml,d
+NetCore/Src/Xml/Factu,d
+NetCore/Src/Xml/Factu/Alta,d
+NetCore/Src/Xml/Factu/Alta/CalificacionOperacion.cs,f
+NetCore/Src/Xml/Factu/Alta/CausaExencion.cs,f
+NetCore/Src/Xml/Factu/Alta/ClaveRegimen.cs,f
+NetCore/Src/Xml/Factu/Alta/DetalleDesglose.cs,f
+NetCore/Src/Xml/Factu/Alta/EmitidaPorTerceroODestinatario.cs,f
+NetCore/Src/Xml/Factu/Alta/ImporteRectificacion.cs,f
+NetCore/Src/Xml/Factu/Alta/RegistroAlta.cs,f
+NetCore/Src/Xml/Factu/Alta/TipoFactura.cs,f
+NetCore/Src/Xml/Factu/Alta/TipoRectificativa.cs,f
+NetCore/Src/Xml/Factu/Anulacion,d
+NetCore/Src/Xml/Factu/Anulacion/RegistroAnulacion.cs,f
+NetCore/Src/Xml/Factu/Cabecera.cs,f
+NetCore/Src/Xml/Factu/CodigoPais.cs,f
+NetCore/Src/Xml/Factu/Consulta,d
+NetCore/Src/Xml/Factu/Consulta/Cabecera.cs,f
+NetCore/Src/Xml/Factu/Consulta/ClavePaginacion.cs,f
+NetCore/Src/Xml/Factu/Consulta/ConsultaFactuSistemaFacturacion.cs,f
+NetCore/Src/Xml/Factu/Consulta/Contraparte.cs,f
+NetCore/Src/Xml/Factu/Consulta/DatosAdicionalesRespuesta.cs,f
+NetCore/Src/Xml/Factu/Consulta/FechaExpedicionFactura.cs,f
+NetCore/Src/Xml/Factu/Consulta/FiltroConsulta.cs,f
+NetCore/Src/Xml/Factu/Consulta/PeriodoImputacion.cs,f
+NetCore/Src/Xml/Factu/Consulta/RangoFechaExpedicion.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta,d
+NetCore/Src/Xml/Factu/Consulta/Respuesta/Cabecera.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/DatosPresentacion.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/DatosRegistroFacturacion.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/Destinatario.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/Encadenamiento.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/EstadoRegistro.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/PeriodoImputacion.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/RegistroAnterior.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/RegistroRespuestaConsultaFactuSistemaFacturacion.cs,f
+NetCore/Src/Xml/Factu/Consulta/Respuesta/RespuestaConsultaFactuSistemaFacturacion.cs,f
+NetCore/Src/Xml/Factu/DatosControl.cs,f
+NetCore/Src/Xml/Factu/Encadenamiento.cs,f
+NetCore/Src/Xml/Factu/Fault,d
+NetCore/Src/Xml/Factu/Fault/Fault.cs,f
+NetCore/Src/Xml/Factu/Fault/detail.cs,f
+NetCore/Src/Xml/Factu/IDFactura.cs,f
+NetCore/Src/Xml/Factu/IDOtro.cs,f
+NetCore/Src/Xml/Factu/IDType.cs,f
+NetCore/Src/Xml/Factu/Impuesto.cs,f
+NetCore/Src/Xml/Factu/Interlocutor.cs,f
+NetCore/Src/Xml/Factu/RechazoPrevio.cs,f
+NetCore/Src/Xml/Factu/RegFactuSistemaFacturacion.cs,f
+NetCore/Src/Xml/Factu/Registro.cs,f
+NetCore/Src/Xml/Factu/RegistroAnterior.cs,f
+NetCore/Src/Xml/Factu/RegistroFactura.cs,f
+NetCore/Src/Xml/Factu/RemisionRequerimiento.cs,f
+NetCore/Src/Xml/Factu/RemisionVoluntaria.cs,f
+NetCore/Src/Xml/Factu/Respuesta,d
+NetCore/Src/Xml/Factu/Respuesta/Cabecera.cs,f
+NetCore/Src/Xml/Factu/Respuesta/DatosPresentacion.cs,f
+NetCore/Src/Xml/Factu/Respuesta/IDFactura.cs,f
+NetCore/Src/Xml/Factu/Respuesta/Operacion.cs,f
+NetCore/Src/Xml/Factu/Respuesta/RegistroDuplicado.cs,f
+NetCore/Src/Xml/Factu/Respuesta/RespuestaLinea.cs,f
+NetCore/Src/Xml/Factu/Respuesta/RespuestaRegFactuSistemaFacturacion.cs,f
+NetCore/Src/Xml/Factu/SistemaInformatico.cs,f
+NetCore/Src/Xml/Factu/TipoHuella.cs,f
+NetCore/Src/Xml/Factu/TipoUsoSistema.cs,f
+NetCore/Src/Xml/Namespaces.cs,f
+NetCore/Src/Xml/Nif,d
+NetCore/Src/Xml/Nif/Contribuyente.cs,f
+NetCore/Src/Xml/Nif/ContribuyenteSal.cs,f
+NetCore/Src/Xml/Nif/VNifV2Sal.cs,f
+NetCore/Src/Xml/Nif/VNifVEnt.cs,f
+NetCore/Src/Xml/Soap,d
+NetCore/Src/Xml/Soap/Body.cs,f
+NetCore/Src/Xml/Soap/Envelope.cs,f
+NetCore/Src/Xml/Soap/Header.cs,f
+NetCore/Src/Xml/XmlParser.cs,f
+NetCore/VeriFactu.Net.Core.csproj,f
+NetCore/VeriFactu.ico,f
+NetCore/VeriFactu.png,f
+NetFramework,d
+NetFramework/Doc,d
+NetFramework/Doc/20240211SeminVerifactEEDD-DIT.pdf,f
+NetFramework/Doc/20240211SeminVerifactEEDD-ONIF.pdf,f
+NetFramework/Doc/20240214-Preguntas-respuestas-Verifactu.pdf,f
+NetFramework/Doc/AnexosEjemplosFirmaRegFact.zip,f
+NetFramework/Doc/DetalleEspecificacTecnCodigoQRfactura.pdf,f
+NetFramework/Doc/DsRegistroVeriFactu.xlsx,f
+NetFramework/Doc/EjemplosDeclaracionResponsable.pdf,f
+NetFramework/Doc/EspecTecGenerFirmaElectRfact.pdf,f
+NetFramework/Doc/Legal,d
+NetFramework/Doc/Legal/Declaracion Responsable API REST v1.0.17-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable API REST v1.0.17-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable API REST v1.0.41-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable API REST v1.0.41-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable API REST-last-version.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.10-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.10-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.11-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.11-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.12-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.12-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.14-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.14-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.15-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.15-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.16-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.16-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.17-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.17-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.18-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.18-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.21-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.21-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.22-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.22-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.23-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.23-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.24-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.24-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.25-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.25-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.26-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.26-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.27-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.27-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.28-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.28-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.29-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.29-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.30-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.30-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.31-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.31-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.32-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.32-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.33-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.33-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.34-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.34-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.35-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.35-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.36-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.36-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.38-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.38-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.39-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.39-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.4-alpha.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.4-alpha.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.40-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.40-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.41-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.41-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.42-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.42-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.43-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.43-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.44-release .docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.44-release .pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.45-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.45-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.46-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.46-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.47-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.47-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.48-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.48-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.49-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.49-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.5-alpha.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.5-alpha.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.50-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.50-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.51-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.51-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.52-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.52-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.53-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.53-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.54-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.54-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.55-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.55-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.56-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.56-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.57-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.57-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.58-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.58-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.59-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.59-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.6-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.6-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.60-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.60-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.61-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.61-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.62-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.62-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.63-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.63-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.64-release.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.64-release.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.7-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.7-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.8-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.8-beta.pdf,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.9-beta.docx,f
+NetFramework/Doc/Legal/Declaracion Responsable v1.0.9-beta.pdf,f
+NetFramework/Doc/NamespaceDoc.cs,f
+NetFramework/Doc/Validaciones_Errores_Veri-Factu.pdf,f
+NetFramework/Doc/Veri-Factu_Descripcion_SWeb.pdf,f
+NetFramework/Doc/Veri-Factu_especificaciones_huella_hash_registros.pdf,f
+NetFramework/Properties,d
+NetFramework/Properties/AssemblyInfo.cs,f
+NetFramework/Src,d
+NetFramework/Src/Xml,d
+NetFramework/Src/Xml/Factu,d
+NetFramework/Src/Xml/Factu/Consulta,d
+NetFramework/Src/Xml/Factu/Consulta/SistemaInformatico.cs,f
+NetFramework/VeriFactu.NetFramework.csproj,f
+NetFramework/logo-heart.ico,f
+NetFramework461,d
+NetFramework461/Properties,d
+NetFramework461/Properties/AssemblyInfo.cs,f
+NetFramework461/VeriFactu.NetFramework461.csproj,f
+NetFramework461/logo-heart.ico,f
+NetFramework472,d
+NetFramework472/Properties,d
+NetFramework472/Properties/AssemblyInfo.cs,f
+NetFramework472/VeriFactu.NetFramework472.csproj,f
+NetFramework472/logo-heart.ico,f
+README.md,f
+VeriFactu.sln,f

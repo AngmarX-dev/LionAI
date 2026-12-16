@@ -1,0 +1,85 @@
+.github,d
+.github/FUNDING.yml,f
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/config.yml,f
+.github/ISSUE_TEMPLATE/custom.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/ISSUE_TEMPLATE/question.md,f
+.github/workflows,d
+.github/workflows/docker-publish.yml,f
+.gitignore,f
+CHANGELOG.md,f
+CONTRIBUTING.md,f
+LICENSE,f
+README.md,f
+compose.yaml,f
+custom_components,d
+custom_components/time_machine,d
+custom_components/time_machine/__init__.py,f
+custom_components/time_machine/__pycache__,d
+custom_components/time_machine/__pycache__/sensor.cpython-314.pyc,f
+custom_components/time_machine/brand,d
+custom_components/time_machine/brand/icon.png,f
+custom_components/time_machine/brand/logo.png,f
+custom_components/time_machine/config_flow.py,f
+custom_components/time_machine/const.py,f
+custom_components/time_machine/hacs.json,f
+custom_components/time_machine/manifest.json,f
+custom_components/time_machine/sensor.py,f
+custom_components/time_machine/services.yaml,f
+custom_components/time_machine/translations,d
+custom_components/time_machine/translations/en.json,f
+homeassistant-time-machine,d
+homeassistant-time-machine/.dockerignore,f
+homeassistant-time-machine/.github,d
+homeassistant-time-machine/.github/FUNDING.yml,f
+homeassistant-time-machine/.github/workflows,d
+homeassistant-time-machine/.github/workflows/docker-publish.yml,f
+homeassistant-time-machine/.gitignore,f
+homeassistant-time-machine/.next,d
+homeassistant-time-machine/.next/trace,f
+homeassistant-time-machine/CHANGELOG.md,f
+homeassistant-time-machine/Dockerfile,f
+homeassistant-time-machine/README.md,f
+homeassistant-time-machine/app.js,f
+homeassistant-time-machine/compose.yaml,f
+homeassistant-time-machine/config.yaml,f
+homeassistant-time-machine/data,d
+homeassistant-time-machine/data/docker-app-settings.json,f
+homeassistant-time-machine/data/scheduled-jobs.json,f
+homeassistant-time-machine/icon.png,f
+homeassistant-time-machine/package-lock.json,f
+homeassistant-time-machine/package.json,f
+homeassistant-time-machine/public,d
+homeassistant-time-machine/public/css,d
+homeassistant-time-machine/public/css/style.css,f
+homeassistant-time-machine/public/images,d
+homeassistant-time-machine/public/images/favicon.ico,f
+homeassistant-time-machine/public/images/icon.png,f
+homeassistant-time-machine/public/js,d
+homeassistant-time-machine/public/js/strings-language.js,f
+homeassistant-time-machine/run.sh,f
+homeassistant-time-machine/views,d
+homeassistant-time-machine/views/index.ejs,f
+images,d
+images/1.1.png,f
+images/1.png,f
+images/2.png,f
+images/3.png,f
+images/4.png,f
+images/5.png,f
+images/6.png,f
+images/history.svg,f
+images/icon.png,f
+images/integration.png,f
+images/palettes,d
+images/palettes/Screenshot 2025-12-12 at 1.28.53 PM.png,f
+images/palettes/Screenshot 2025-12-12 at 1.28.56 PM.png,f
+images/palettes/Screenshot 2025-12-12 at 1.28.59 PM.png,f
+images/palettes/Screenshot 2025-12-12 at 1.29.02 PM.png,f
+images/palettes/Screenshot 2025-12-12 at 1.29.07 PM.png,f
+images/palettes/Screenshot 2025-12-12 at 1.29.10 PM.png,f
+images/palettes/Screenshot 2025-12-12 at 1.29.13 PM.png,f
+images/palettes/Screenshot 2025-12-12 at 1.29.45 PM.png,f
+repository.json,f

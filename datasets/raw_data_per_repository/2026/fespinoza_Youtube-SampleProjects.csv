@@ -1,0 +1,787 @@
+.gitignore,f
+HabitsWidget,d
+HabitsWidget/DebugUI.swift,f
+HabitsWidget/README.md,f
+HabitsWidget/TodaysPendingHabitsWidget.swift,f
+ImageGallery,d
+ImageGallery/.gitignore,f
+ImageGallery/ImageGallery.xcodeproj,d
+ImageGallery/ImageGallery.xcodeproj/project.pbxproj,f
+ImageGallery/ImageGallery.xcodeproj/project.xcworkspace,d
+ImageGallery/ImageGallery.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+ImageGallery/ImageGallery,d
+ImageGallery/ImageGallery/App,d
+ImageGallery/ImageGallery/App/ImageGalleryApp.swift,f
+ImageGallery/ImageGallery/Extensions,d
+ImageGallery/ImageGallery/Extensions/Array.swift,f
+ImageGallery/ImageGallery/Models,d
+ImageGallery/ImageGallery/Models/Models.swift,f
+ImageGallery/ImageGallery/Resources,d
+ImageGallery/ImageGallery/Resources/Assets.xcassets,d
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AccentColor.colorset,d
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AccentColor.colorset/Contents.json,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset,d
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/mac1024.png,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/mac128.png,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/mac16.png,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/mac256.png,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/mac32.png,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/mac512.png,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/AppIcon.appiconset/mac64.png,f
+ImageGallery/ImageGallery/Resources/Assets.xcassets/Contents.json,f
+ImageGallery/ImageGallery/Resources/ImageGallery.entitlements,f
+ImageGallery/ImageGallery/Resources/Preview Content,d
+ImageGallery/ImageGallery/Resources/Preview Content/Preview Assets.xcassets,d
+ImageGallery/ImageGallery/Resources/Preview Content/Preview Assets.xcassets/Contents.json,f
+ImageGallery/ImageGallery/Views,d
+ImageGallery/ImageGallery/Views/ImageGrid.swift,f
+ImageGallery/ImageGallery/Views/MainView.swift,f
+ImageGallery/README.md,f
+LICENSE,f
+LiveActivityDemo,d
+LiveActivityDemo/.gitignore,f
+LiveActivityDemo/.swift-version,f
+LiveActivityDemo/DemoWidgets,d
+LiveActivityDemo/DemoWidgets/DemoWidgetsBundle.swift,f
+LiveActivityDemo/DemoWidgets/LiveActivities,d
+LiveActivityDemo/DemoWidgets/LiveActivities/ScoreActivity,d
+LiveActivityDemo/DemoWidgets/LiveActivities/ScoreActivity/MatchScoreLiveActivity.swift,f
+LiveActivityDemo/DemoWidgets/Resources,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/AccentColor.colorset,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/AccentColor.colorset/Contents.json,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/AppIcon.appiconset,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/Contents.json,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/WidgetBackground.colorset,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/WidgetBackground.colorset/Contents.json,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/Contents.json,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/arsenal.imageset,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/arsenal.imageset/Arsenal.png,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/arsenal.imageset/Arsenal@0.5x.png,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/arsenal.imageset/Contents.json,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/manchester.imageset,d
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/manchester.imageset/Contents.json,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/manchester.imageset/Manchester.png,f
+LiveActivityDemo/DemoWidgets/Resources/Assets.xcassets/teamImages/manchester.imageset/Manchester@0.5x.png,f
+LiveActivityDemo/DemoWidgets/Resources/Info.plist,f
+LiveActivityDemo/DemoWidgets/Widgets,d
+LiveActivityDemo/DemoWidgets/Widgets/DemoWidgets.swift,f
+LiveActivityDemo/JSONPayload,d
+LiveActivityDemo/JSONPayload/.gitignore,f
+LiveActivityDemo/JSONPayload/Package.resolved,f
+LiveActivityDemo/JSONPayload/Package.swift,f
+LiveActivityDemo/JSONPayload/Sources,d
+LiveActivityDemo/JSONPayload/Sources/Internal,d
+LiveActivityDemo/JSONPayload/Sources/Internal/Data-Examples.swift,f
+LiveActivityDemo/JSONPayload/Sources/Internal/Data-Extensions.swift,f
+LiveActivityDemo/JSONPayload/Sources/Internal/PushPayload.swift,f
+LiveActivityDemo/JSONPayload/Sources/Internal/Utilities.swift,f
+LiveActivityDemo/JSONPayload/Sources/JSONPayload.swift,f
+LiveActivityDemo/LiveActivityContent,d
+LiveActivityDemo/LiveActivityContent/.gitignore,f
+LiveActivityDemo/LiveActivityContent/Package.swift,f
+LiveActivityDemo/LiveActivityContent/Sources,d
+LiveActivityDemo/LiveActivityContent/Sources/LiveActivityContent,d
+LiveActivityDemo/LiveActivityContent/Sources/LiveActivityContent/Data,d
+LiveActivityDemo/LiveActivityContent/Sources/LiveActivityContent/Data/Extensions.swift,f
+LiveActivityDemo/LiveActivityContent/Sources/LiveActivityContent/Data/ScoreActivityAttributes-PreviewData.swift,f
+LiveActivityDemo/LiveActivityContent/Sources/LiveActivityContent/Data/ScoreActivityAttributes.swift,f
+LiveActivityDemo/LiveActivityContent/Sources/LiveActivityContent/Demo,d
+LiveActivityDemo/LiveActivityContent/Sources/LiveActivityContent/Demo/DemoContent.swift,f
+LiveActivityDemo/LiveActivityContent/Tests,d
+LiveActivityDemo/LiveActivityContent/Tests/LiveActivityContentTests,d
+LiveActivityDemo/LiveActivityContent/Tests/LiveActivityContentTests/LiveActivityContentTests.swift,f
+LiveActivityDemo/LiveActivityDemo.xcodeproj,d
+LiveActivityDemo/LiveActivityDemo.xcodeproj/project.pbxproj,f
+LiveActivityDemo/LiveActivityDemo.xcodeproj/project.xcworkspace,d
+LiveActivityDemo/LiveActivityDemo.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+LiveActivityDemo/LiveActivityDemo.xcodeproj/xcshareddata,d
+LiveActivityDemo/LiveActivityDemo.xcodeproj/xcshareddata/xcschemes,d
+LiveActivityDemo/LiveActivityDemo.xcodeproj/xcshareddata/xcschemes/DemoWidgetsExtension.xcscheme,f
+LiveActivityDemo/LiveActivityDemo.xcodeproj/xcshareddata/xcschemes/LiveActivityDemo.xcscheme,f
+LiveActivityDemo/LiveActivityDemo,d
+LiveActivityDemo/LiveActivityDemo/App,d
+LiveActivityDemo/LiveActivityDemo/App/AppDelegate.swift,f
+LiveActivityDemo/LiveActivityDemo/App/LiveActivityDemoApp.swift,f
+LiveActivityDemo/LiveActivityDemo/Extensions,d
+LiveActivityDemo/LiveActivityDemo/Extensions/Data-Extensions.swift,f
+LiveActivityDemo/LiveActivityDemo/Resources,d
+LiveActivityDemo/LiveActivityDemo/Resources/Assets.xcassets,d
+LiveActivityDemo/LiveActivityDemo/Resources/Assets.xcassets/AccentColor.colorset,d
+LiveActivityDemo/LiveActivityDemo/Resources/Assets.xcassets/AccentColor.colorset/Contents.json,f
+LiveActivityDemo/LiveActivityDemo/Resources/Assets.xcassets/AppIcon.appiconset,d
+LiveActivityDemo/LiveActivityDemo/Resources/Assets.xcassets/AppIcon.appiconset/Artboard.png,f
+LiveActivityDemo/LiveActivityDemo/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+LiveActivityDemo/LiveActivityDemo/Resources/Assets.xcassets/Contents.json,f
+LiveActivityDemo/LiveActivityDemo/Resources/LiveActivityDemo.entitlements,f
+LiveActivityDemo/LiveActivityDemo/Resources/Preview Content,d
+LiveActivityDemo/LiveActivityDemo/Resources/Preview Content/Preview Assets.xcassets,d
+LiveActivityDemo/LiveActivityDemo/Resources/Preview Content/Preview Assets.xcassets/Contents.json,f
+LiveActivityDemo/LiveActivityDemo/Views,d
+LiveActivityDemo/LiveActivityDemo/Views/ContentView.swift,f
+LiveActivityDemo/LiveActivityDemoTests,d
+LiveActivityDemo/LiveActivityDemoTests/LiveActivityDemoTests.swift,f
+LiveActivityDemo/LiveActivityUI,d
+LiveActivityDemo/LiveActivityUI/.gitignore,f
+LiveActivityDemo/LiveActivityUI/Package.swift,f
+LiveActivityDemo/LiveActivityUI/Sources,d
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI,d
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/LiveActivityUI.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI,d
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Internal,d
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Internal/BackgroundGradient.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Internal/Pill.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Public,d
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Public/MatchStateView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Public/MatchView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Public/ScoreView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Public/TeamScoreView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/Public/TeamView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/State,d
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/State/MatchEndedView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/State/MatchInProgressTimerView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/State/MatchPausedView.swift,f
+LiveActivityDemo/LiveActivityUI/Sources/LiveActivityUI/UI/State/MatchStartTimeView.swift,f
+LiveActivityDemo/README.md,f
+MovieCatalog,d
+MovieCatalog/.gitignore,f
+MovieCatalog/.swift-version,f
+MovieCatalog/.swiftformat,f
+MovieCatalog/.swiftlint.yml,f
+MovieCatalog/MovieCatalog.xcodeproj,d
+MovieCatalog/MovieCatalog.xcodeproj/project.pbxproj,f
+MovieCatalog/MovieCatalog.xcodeproj/project.xcworkspace,d
+MovieCatalog/MovieCatalog.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+MovieCatalog/MovieCatalog.xcodeproj/project.xcworkspace/xcshareddata,d
+MovieCatalog/MovieCatalog.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+MovieCatalog/MovieCatalog.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+MovieCatalog/MovieCatalog.xcodeproj/xcshareddata,d
+MovieCatalog/MovieCatalog.xcodeproj/xcshareddata/xcschemes,d
+MovieCatalog/MovieCatalog.xcodeproj/xcshareddata/xcschemes/MovieCatalog.xcscheme,f
+MovieCatalog/MovieCatalog.xcodeproj/xcshareddata/xcschemes/MovieCatalogTests.xcscheme,f
+MovieCatalog/MovieCatalog,d
+MovieCatalog/MovieCatalog/App,d
+MovieCatalog/MovieCatalog/App/AppDelegate.swift,f
+MovieCatalog/MovieCatalog/App/MovieCatalogApp.swift,f
+MovieCatalog/MovieCatalog/Components,d
+MovieCatalog/MovieCatalog/Components/FeaturedMoviesView,d
+MovieCatalog/MovieCatalog/Components/FeaturedMoviesView/FeaturedMoviesView.swift,f
+MovieCatalog/MovieCatalog/Config,d
+MovieCatalog/MovieCatalog/Config/BaseConfig_EXAMPLE.xcconfig,f
+MovieCatalog/MovieCatalog/Data,d
+MovieCatalog/MovieCatalog/Data/GenreStore.swift,f
+MovieCatalog/MovieCatalog/Data/MovieDataClient.swift,f
+MovieCatalog/MovieCatalog/Design,d
+MovieCatalog/MovieCatalog/Design/CGFloat-Spacing.swift,f
+MovieCatalog/MovieCatalog/Development,d
+MovieCatalog/MovieCatalog/Development/Previews.swift,f
+MovieCatalog/MovieCatalog/Extensions,d
+MovieCatalog/MovieCatalog/Extensions/Logger.swift,f
+MovieCatalog/MovieCatalog/Navigation,d
+MovieCatalog/MovieCatalog/Navigation/Destination-ViewMapping.swift,f
+MovieCatalog/MovieCatalog/Navigation/NavigationContainer.swift,f
+MovieCatalog/MovieCatalog/Resources,d
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets,d
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/AccentColor.colorset,d
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/AccentColor.colorset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/AppIcon.appiconset,d
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/AppIcon.appiconset/appstore1024.png,f
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/missingPoster.imageset,d
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/missingPoster.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Assets.xcassets/missingPoster.imageset/missingPoster.pdf,f
+MovieCatalog/MovieCatalog/Resources/Info.plist,f
+MovieCatalog/MovieCatalog/Resources/MovieCatalog.entitlements,f
+MovieCatalog/MovieCatalog/Resources/Preview Content,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/API Responses,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/API Responses/details-ironMan.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/API Responses/discover.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/API Responses/genres.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/API Responses/upcomingMovies.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt/medium.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt/medium.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt/medium.imageset/Image.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt/small.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt/small.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/bradPitt/small.imageset/small.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/pedroPascal,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/pedroPascal/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/pedroPascal/medium.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/pedroPascal/medium.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/actor/pedroPascal/medium.imageset/medium.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image1.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image1.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image1.imageset/image1.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image2.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image2.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image2.imageset/image2.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image3.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image3.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image3.imageset/image3.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image4.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image4.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/gallery/ironMan/image4.imageset/image4.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/large.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/large.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/large.imageset/large.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/medium.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/medium.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/medium.imageset/medium.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/small.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/small.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/eternalSunshine/small.imageset/small.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/large.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/large.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/large.imageset/Image.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/medium.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/medium.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/medium.imageset/Image.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/small.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/small.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/gladiator/small.imageset/Image.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/large.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/large.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/large.imageset/medium.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/medium.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/medium.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/medium.imageset/medium.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/small.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/small.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/ironMan/small.imageset/small.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/large.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/large.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/large.imageset/Image.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/medium.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/medium.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/medium.imageset/medium.png,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/small.imageset,d
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/small.imageset/Contents.json,f
+MovieCatalog/MovieCatalog/Resources/Preview Content/Preview Assets.xcassets/movie/kindaPregnant/small.imageset/small.png,f
+MovieCatalog/MovieCatalog/Screens,d
+MovieCatalog/MovieCatalog/Screens/ActorDetails,d
+MovieCatalog/MovieCatalog/Screens/ActorDetails/ActorDetailsScreen.swift,f
+MovieCatalog/MovieCatalog/Screens/ActorDetails/ActorDetailsView.swift,f
+MovieCatalog/MovieCatalog/Screens/ActorDetails/ActorDetailsViewData.swift,f
+MovieCatalog/MovieCatalog/Screens/Home,d
+MovieCatalog/MovieCatalog/Screens/Home/HomeScreen.swift,f
+MovieCatalog/MovieCatalog/Screens/Home/HomeView.swift,f
+MovieCatalog/MovieCatalog/Screens/Home/HomeViewData.swift,f
+MovieCatalog/MovieCatalog/Screens/MovieDescription,d
+MovieCatalog/MovieCatalog/Screens/MovieDescription/MovieDescriptionScreen.swift,f
+MovieCatalog/MovieCatalog/Screens/MovieDescription/MovieDescriptionView.swift,f
+MovieCatalog/MovieCatalog/Screens/MovieImageGallery,d
+MovieCatalog/MovieCatalog/Screens/MovieImageGallery/MovieImageGalleryScreen.swift,f
+MovieCatalog/MovieCatalog/Screens/MovieImageGallery/MovieImageGalleryView.swift,f
+MovieCatalog/MovieCatalog/Screens/MovieList,d
+MovieCatalog/MovieCatalog/Screens/MovieList/MovieListScreen.swift,f
+MovieCatalog/MovieCatalog/Screens/MovieList/MovieListView.swift,f
+MovieCatalog/MovieCatalog/Screens/ReleaseCalendar,d
+MovieCatalog/MovieCatalog/Screens/ReleaseCalendar/ReleaseCalendarScreen.swift,f
+MovieCatalog/MovieCatalog/Screens/ReleaseCalendar/ReleaseCalendarView.swift,f
+MovieCatalog/MovieCatalog/Screens/ReleaseCalendar/ReleaseMonthViewData.swift,f
+MovieCatalog/MovieCatalog/Screens/ReleaseCalendar/UpcomingMovieView.swift,f
+MovieCatalog/MovieCatalog/Screens/ReleaseCalendar/UpcomingMovieViewData.swift,f
+MovieCatalog/MovieCatalog/Screens/RootContainer,d
+MovieCatalog/MovieCatalog/Screens/RootContainer/RootContainer.swift,f
+MovieCatalog/MovieCatalog/Screens/Todo,d
+MovieCatalog/MovieCatalog/Screens/Todo/TodoScreen.swift,f
+MovieCatalog/MovieCatalog/Utils,d
+MovieCatalog/MovieCatalog/Utils/Backport,d
+MovieCatalog/MovieCatalog/Utils/Backport/Backport.swift,f
+MovieCatalog/MovieCatalog/Utils/Utils.swift,f
+MovieCatalog/MovieCatalogTests,d
+MovieCatalog/MovieCatalogTests/SnapshotSetup,d
+MovieCatalog/MovieCatalogTests/SnapshotSetup/SnapshotEnvironment.swift,f
+MovieCatalog/MovieCatalogTests/Views,d
+MovieCatalog/MovieCatalogTests/Views/ActorDetailsViewTests.swift,f
+MovieCatalog/MovieCatalogTests/__Snapshots__,d
+MovieCatalog/MovieCatalogTests/__Snapshots__/ActorDetailsViewTests,d
+MovieCatalog/MovieCatalogTests/__Snapshots__/ActorDetailsViewTests/actorDetails-_.iPad-Dark.png,f
+MovieCatalog/MovieCatalogTests/__Snapshots__/ActorDetailsViewTests/actorDetails-_.iPad-Light.png,f
+MovieCatalog/MovieCatalogTests/__Snapshots__/ActorDetailsViewTests/actorDetails-_.iPhone-Dark.png,f
+MovieCatalog/MovieCatalogTests/__Snapshots__/ActorDetailsViewTests/actorDetails-_.iPhone-Light.png,f
+MovieCatalog/Packages,d
+MovieCatalog/Packages/1-Base,d
+MovieCatalog/Packages/1-Base/Config,d
+MovieCatalog/Packages/1-Base/Config/.gitignore,f
+MovieCatalog/Packages/1-Base/Config/Package.swift,f
+MovieCatalog/Packages/1-Base/Config/Sources,d
+MovieCatalog/Packages/1-Base/Config/Sources/Config,d
+MovieCatalog/Packages/1-Base/Config/Sources/Config/Config.swift,f
+MovieCatalog/Packages/1-Base/Config/Sources/Config/Extensions,d
+MovieCatalog/Packages/1-Base/Config/Sources/Config/Extensions/Logger.swift,f
+MovieCatalog/Packages/1-Base/MovieModels,d
+MovieCatalog/Packages/1-Base/MovieModels/.gitignore,f
+MovieCatalog/Packages/1-Base/MovieModels/Package.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources,d
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels,d
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/ActorDetails.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/CastMember.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/DiscoverMovieResponse.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/Extensions,d
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/Extensions/Tagged,d
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/Extensions/Tagged/Tagged-Extensions.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/Genre.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/HomeData.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/MovieDetails.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/MovieListType.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/MovieSummary.swift,f
+MovieCatalog/Packages/1-Base/MovieModels/Sources/MovieModels/SearchResult.swift,f
+MovieCatalog/Packages/1-Base/PreviewData,d
+MovieCatalog/Packages/1-Base/PreviewData/.gitignore,f
+MovieCatalog/Packages/1-Base/PreviewData/Package.swift,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt/medium.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt/medium.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt/medium.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt/small.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt/small.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/bradPitt/small.imageset/small.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/pedroPascal,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/pedroPascal/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/pedroPascal/medium.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/pedroPascal/medium.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/actor/pedroPascal/medium.imageset/medium.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image1.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image1.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image1.imageset/image1.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image2.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image2.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image2.imageset/image2.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image3.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image3.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image3.imageset/image3.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image4.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image4.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/gallery/ironMan/image4.imageset/image4.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/large.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/large.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/large.imageset/large.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/medium.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/medium.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/medium.imageset/medium.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/small.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/small.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/eternalSunshine/poster/small.imageset/small.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/large.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/large.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/large.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/medium.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/medium.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/medium.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/small.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/small.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/gladiator/poster/small.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/large.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/large.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/large.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/medium.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/medium.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/medium.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/small.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/small.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/backdrop/small.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/large.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/large.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/large.imageset/medium.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/medium.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/medium.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/medium.imageset/medium.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/small.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/small.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/ironMan/poster/small.imageset/small.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/large.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/large.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/large.imageset/Image.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/medium.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/medium.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/medium.imageset/medium.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/small.imageset,d
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/small.imageset/Contents.json,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/Preview Assets.xcassets/movie/kindaPregnant/poster/small.imageset/small.png,f
+MovieCatalog/Packages/1-Base/PreviewData/Sources/PreviewData/PreviewData.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit,d
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/.gitignore,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Package.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/README.md,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources,d
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit,d
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/Extensions,d
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/Extensions/UITraitCollection-Extensions.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/Extensions/ViewConfig-Extensions.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/SnapshotAppearance.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/SnapshotDeviceType.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/SnapshotRunningEnvironment.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/SnapshotVariant.swift,f
+MovieCatalog/Packages/1-Base/SnapshotTestingKit/Sources/SnapshotTestingKit/TestContainerView.swift,f
+MovieCatalog/Packages/2-Infrastructure,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/.gitignore,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Package.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/Contents.json,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/Contents.json,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/actorProfile.imageset,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/actorProfile.imageset/Contents.json,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/actorProfile.imageset/default actor.png,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/movieBanner.imageset,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/movieBanner.imageset/Contents.json,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/movieBanner.imageset/default movie banner.png,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/moviePoster.imageset,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/moviePoster.imageset/Contents.json,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Assets.xcassets/default/moviePoster.imageset/missingPoster.pdf,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/BasicStateView,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/BasicStateView/BasicLoadingState.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/BasicStateView/BasicStateView.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/ContentSection,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/ContentSection/ContentSection.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/CustomImageView,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/CustomImageView/CustomAsyncImage-Environment.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/CustomImageView/CustomAsyncImage.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/CustomImageView/ImageClients,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/CustomImageView/ImageClients/DefaultImageClient.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/CustomImageView/ImageClients/ImageClient.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/CustomImageView/ImageViewData.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Extensions,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Extensions/CGFloat-Spacing.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Extensions/Image-Extension.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/ImageContainerViewData.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/LoadingStateView,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/LoadingStateView/LoadingStateView.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Modifiers,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Modifiers/DismissButtonModifier.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/MovieCardView,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/MovieCardView/MovieCardSize.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/MovieCardView/MovieCardView.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/MovieCardView/MovieCardViewData.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/ProfilePictureView,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/ProfilePictureView/ProfilePictureView.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Utils,d
+MovieCatalog/Packages/2-Infrastructure/MovieComponents/Sources/MovieComponents/Utils/Utils.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieDBNetworking,d
+MovieCatalog/Packages/2-Infrastructure/MovieDBNetworking/.gitignore,f
+MovieCatalog/Packages/2-Infrastructure/MovieDBNetworking/Package.swift,f
+MovieCatalog/Packages/2-Infrastructure/MovieDBNetworking/Sources,d
+MovieCatalog/Packages/2-Infrastructure/MovieDBNetworking/Sources/MovieDBNetworking,d
+MovieCatalog/Packages/2-Infrastructure/MovieDBNetworking/Sources/MovieDBNetworking/MovieDBClient.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation,d
+MovieCatalog/Packages/2-Infrastructure/Navigation/.gitignore,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Package.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources,d
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources/Navigation,d
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources/Navigation/Deep Linking,d
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources/Navigation/Deep Linking/DeepLink.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources/Navigation/Deep Linking/DeepLinkParser.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources/Navigation/Destination.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources/Navigation/NavigationButton.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Sources/Navigation/Router.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Tests,d
+MovieCatalog/Packages/2-Infrastructure/Navigation/Tests/NavigationTests,d
+MovieCatalog/Packages/2-Infrastructure/Navigation/Tests/NavigationTests/DeepLinkTests.swift,f
+MovieCatalog/Packages/2-Infrastructure/Navigation/Tests/NavigationTests/RouterTests.swift,f
+MovieCatalog/Packages/3-Features,d
+MovieCatalog/Packages/3-Features/MovieDetails,d
+MovieCatalog/Packages/3-Features/MovieDetails/.gitignore,f
+MovieCatalog/Packages/3-Features/MovieDetails/Package.swift,f
+MovieCatalog/Packages/3-Features/MovieDetails/Sources,d
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails,d
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails/Internal,d
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails/Internal/MovieDetailsDataSource.swift,f
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails/Internal/MovieDetailsView.swift,f
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails/Internal/MovieDetailsViewData.swift,f
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails/MovieDetailsScreen.swift,f
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails/Resources,d
+MovieCatalog/Packages/3-Features/MovieDetails/Sources/MovieDetails/Resources/Localizable.xcstrings,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests,d
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests,d
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/MovieDetailsViewTests.swift,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/SnapshotEnvironment.swift,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__,d
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests,d
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetails-_.iPad-Dark.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetails-_.iPad-Light.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetails-_.iPhone-Dark.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetails-_.iPhone-Light.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetailsAccessbility.FixedSize-Dark-accessibility2.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetailsMissingPoster-_.iPad-Light.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetailsMissingPoster-_.iPhone-Dark.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetailsNoActors-_.FixedSize-Dark.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetailsNoActors-_.FixedSize-Light.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetailsNoGallery-_.FixedSize-Dark.png,f
+MovieCatalog/Packages/3-Features/MovieDetails/Tests/MovieDetailsTests/__Snapshots__/MovieDetailsViewTests/movieDetailsNoGallery-_.FixedSize-Light.png,f
+MovieCatalog/Packages/3-Features/MovieSearch,d
+MovieCatalog/Packages/3-Features/MovieSearch/.gitignore,f
+MovieCatalog/Packages/3-Features/MovieSearch/Package.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal/GenreViewData.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal/MovieSearch.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal/MovieSearchDataSource.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal/MovieSearchScreenViewModel.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal/SearchCategoriesView.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal/SearchContentView.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Internal/SearchResultCell.swift,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/action.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/action.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/action.imageset/action.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/adventure.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/adventure.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/adventure.imageset/adventure.png,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/animation.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/animation.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/animation.imageset/animation.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/comedy.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/comedy.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/comedy.imageset/comedy.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/crime.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/crime.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/crime.imageset/crime.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/documentary.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/documentary.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/documentary.imageset/documentary.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/drama.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/drama.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/drama.imageset/drama.png,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/family.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/family.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/family.imageset/family.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/fantasy.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/fantasy.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/fantasy.imageset/fantasy.png,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/history.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/history.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/history.imageset/history.png,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/horror.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/horror.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/horror.imageset/horror.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/music.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/music.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/music.imageset/music.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/mystery.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/mystery.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/mystery.imageset/mystery.png,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/romance.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/romance.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/romance.imageset/romance.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/science fiction.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/science fiction.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/science fiction.imageset/sciece fiction.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/thriller.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/thriller.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/thriller.imageset/thriller.png,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/tv movie.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/tv movie.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/tv movie.imageset/tv movie.jpg,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/war.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/war.imageset/Contents.json,f
+"MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/war.imageset/movie category ""War"" without text.jpg",f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/western.imageset,d
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/western.imageset/Contents.json,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/Media.xcassets/genre/western.imageset/western.png,f
+MovieCatalog/Packages/3-Features/MovieSearch/Sources/MovieSearch/MovieSearchScreen.swift,f
+MovieCatalog/Packages/3-Features/PushNotificationsDebug,d
+MovieCatalog/Packages/3-Features/PushNotificationsDebug/.gitignore,f
+MovieCatalog/Packages/3-Features/PushNotificationsDebug/Package.swift,f
+MovieCatalog/Packages/3-Features/PushNotificationsDebug/Sources,d
+MovieCatalog/Packages/3-Features/PushNotificationsDebug/Sources/PushNotificationsDebug,d
+MovieCatalog/Packages/3-Features/PushNotificationsDebug/Sources/PushNotificationsDebug/APNSTokenStorage.swift,f
+MovieCatalog/Packages/3-Features/PushNotificationsDebug/Sources/PushNotificationsDebug/Data-Extensions.swift,f
+MovieCatalog/Packages/3-Features/PushNotificationsDebug/Sources/PushNotificationsDebug/PushNotificationsDebugView.swift,f
+MovieCatalog/README.md,f
+PassKit,d
+PassKit/.gitignore,f
+PassKit/README.md,f
+PassKit/build_pass.sh,f
+PassKit/envrc-sample,f
+PassKit/sample_pass.json,f
+PassKit/test.pass,d
+PassKit/test.pass/icon.png,f
+PassKit/test.pass/icon@2x.png,f
+PassKit/test.pass/logo.png,f
+PassKit/test.pass/logo@2x.png,f
+PassKit/test.pass/strip.png,f
+PassKit/test.pass/strip@2x.png,f
+PassKit/test.pkpass,f
+QuickPrototypes,d
+QuickPrototypes/.swift-version,f
+QuickPrototypes/.swiftformat,f
+QuickPrototypes/.swiftlint.yml,f
+QuickPrototypes/Packages,d
+QuickPrototypes/Packages/UsefulExtensions,d
+QuickPrototypes/Packages/UsefulExtensions/.gitignore,f
+QuickPrototypes/Packages/UsefulExtensions/Package.swift,f
+QuickPrototypes/Packages/UsefulExtensions/Sources,d
+QuickPrototypes/Packages/UsefulExtensions/Sources/UsefulExtensions,d
+QuickPrototypes/Packages/UsefulExtensions/Sources/UsefulExtensions/SwiftUI,d
+QuickPrototypes/Packages/UsefulExtensions/Sources/UsefulExtensions/SwiftUI/View-Extensions.swift,f
+QuickPrototypes/Packages/UsefulExtensions/Sources/UsefulExtensions/UsefulExtensions.swift,f
+QuickPrototypes/QuickPrototypes.xcodeproj,d
+QuickPrototypes/QuickPrototypes.xcodeproj/project.pbxproj,f
+QuickPrototypes/QuickPrototypes.xcodeproj/project.xcworkspace,d
+QuickPrototypes/QuickPrototypes.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+QuickPrototypes/QuickPrototypes,d
+QuickPrototypes/QuickPrototypes/App,d
+QuickPrototypes/QuickPrototypes/App/QuickPrototypesApp.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes,d
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar,d
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/SlackNavBar-OpacityApproach.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/SlackNavBar-ViewModifier.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/SlackNavBar-ZStackApproach-NoTitle.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/SlackNavBar-ZStackApproach.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/SlackNavBar.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/Subviews,d
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/Subviews/SlackNavBar-FakeSlackContent.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/Subviews/SlackNavBar-Logo.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/Subviews/SlackNavBar-TitleContent.swift,f
+QuickPrototypes/QuickPrototypes/Prototypes/SlackNavBar/Subviews/SlackNavBar-TrailingContent.swift,f
+QuickPrototypes/QuickPrototypes/Resources,d
+QuickPrototypes/QuickPrototypes/Resources/Assets.xcassets,d
+QuickPrototypes/QuickPrototypes/Resources/Assets.xcassets/AccentColor.colorset,d
+QuickPrototypes/QuickPrototypes/Resources/Assets.xcassets/AccentColor.colorset/Contents.json,f
+QuickPrototypes/QuickPrototypes/Resources/Assets.xcassets/AppIcon.appiconset,d
+QuickPrototypes/QuickPrototypes/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+QuickPrototypes/QuickPrototypes/Resources/Assets.xcassets/Contents.json,f
+QuickPrototypes/QuickPrototypes/Views,d
+QuickPrototypes/QuickPrototypes/Views/ContentView.swift,f
+QuickPrototypes/README.md,f
+README.md,f
+TrackingEvents,d
+TrackingEvents/EventDefinitions,d
+TrackingEvents/EventDefinitions/bin,d
+TrackingEvents/EventDefinitions/bin/install_for_macos.sh,f
+TrackingEvents/EventDefinitions/bin/validate_yaml.sh,f
+TrackingEvents/EventDefinitions/events.yaml,f
+TrackingEvents/EventDefinitions/events_schema.yaml,f
+TrackingEvents/Makefile,f
+TrackingEvents/README.md,f
+TrackingEvents/TrackingEventsPackage,d
+TrackingEvents/TrackingEventsPackage/.gitignore,f
+TrackingEvents/TrackingEventsPackage/Package.resolved,f
+TrackingEvents/TrackingEventsPackage/Package.swift,f
+TrackingEvents/TrackingEventsPackage/Sources,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingEvents,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingEvents/Generated,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingEvents/Generated/TrackingEvent-Values.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingEvents/Generated/TrackingLocation.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingEvents/TrackingEvent.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/GitHub,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/GitHub/FetchGithubFile.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Stencil,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Stencil/SwiftCodeGenerator.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Stencil/Templates,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Stencil/Templates/TrackingEvent_Template.stencil,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Stencil/Templates/TrackingLocations_Template.stencil,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/TrackingEventScript.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/TrackingGenerator.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Yaml,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Yaml/Data,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Yaml/Data/DefinitionsContainer.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Yaml/Data/EventDefinition.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Yaml/Data/LocationDefinition.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Yaml/Data/Platform.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGenerator/Yaml/YamlLoader.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGeneratorTests,d
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGeneratorTests/LocationDefinitionTests.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGeneratorTests/SwiftCodeGeneratorTests.swift,f
+TrackingEvents/TrackingEventsPackage/Sources/TrackingGeneratorTests/YamlLoaderTests.swift,f
+UIKitNavigation,d
+UIKitNavigation/README.md,f
+UIKitNavigation/UIKitNavigation.xcodeproj,d
+UIKitNavigation/UIKitNavigation.xcodeproj/project.pbxproj,f
+UIKitNavigation/UIKitNavigation.xcodeproj/project.xcworkspace,d
+UIKitNavigation/UIKitNavigation.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+UIKitNavigation/UIKitNavigation,d
+UIKitNavigation/UIKitNavigation/App,d
+UIKitNavigation/UIKitNavigation/App/AppDelegate.swift,f
+UIKitNavigation/UIKitNavigation/App/SceneDelegate.swift,f
+UIKitNavigation/UIKitNavigation/Resources,d
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets,d
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/AccentColor.colorset,d
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/AccentColor.colorset/Contents.json,f
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/AppIcon.appiconset,d
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/Contents.json,f
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/tedLasso.imageset,d
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/tedLasso.imageset/Contents.json,f
+UIKitNavigation/UIKitNavigation/Resources/Assets.xcassets/tedLasso.imageset/d4fd65bfe41f7bfb1e8de12e4529f7a21471f1b28cb6cd49d3c0d493d32255b6.jpg,f
+UIKitNavigation/UIKitNavigation/Resources/Base.lproj,d
+UIKitNavigation/UIKitNavigation/Resources/Base.lproj/LaunchScreen.storyboard,f
+UIKitNavigation/UIKitNavigation/Resources/Info.plist,f
+UIKitNavigation/UIKitNavigation/Screens,d
+UIKitNavigation/UIKitNavigation/Screens/SampleContent,d
+UIKitNavigation/UIKitNavigation/Screens/SampleContent/BadlyConfiguredController.swift,f
+UIKitNavigation/UIKitNavigation/Screens/SampleContent/CustomTitleViewController.swift,f
+UIKitNavigation/UIKitNavigation/Screens/SampleContent/LargeTitleViewController.swift,f
+UIKitNavigation/UIKitNavigation/Screens/SampleContent/PeopleListViewController.swift,f
+UIKitNavigation/UIKitNavigation/Screens/SampleContent/SimpleContentViewController.swift,f
+UIKitNavigation/UIKitNavigation/Screens/SampleContent/StickyHeaderViewController.swift,f
+UIKitNavigation/UIKitNavigation/Screens/SampleContent/TransparentScrollEdgeController.swift,f
+UIKitNavigation/UIKitNavigation/Screens/Subviews,d
+UIKitNavigation/UIKitNavigation/Screens/Subviews/PeopleTableView.swift,f
+UIKitNavigation/UIKitNavigation/Screens/Subviews/TitleIconView.swift,f
+UIKitNavigation/UIKitNavigation/Screens/Tabs,d
+UIKitNavigation/UIKitNavigation/Screens/Tabs/MainTabBarController.swift,f

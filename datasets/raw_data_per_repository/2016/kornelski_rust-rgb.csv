@@ -1,0 +1,13 @@
+.gitignore,f
+Cargo.toml,f
+README.md,f
+examples,d
+examples/example.rs,f
+src,d
+src/internal,d
+src/internal/convert.rs,f
+src/internal/ops.rs,f
+src/internal/pixel.rs,f
+src/internal/rgb.rs,f
+src/internal/rgba.rs,f
+src/lib.rs,f

@@ -1,0 +1,38 @@
+.github,d
+.github/workflows,d
+.github/workflows/build.yaml,f
+.github/workflows/publish.yaml,f
+.gitignore,f
+CHANGELOG.md,f
+Cargo.toml,f
+LICENSE-APACHE,f
+LICENSE-MIT,f
+README.md,f
+examples,d
+examples/cli.rs,f
+keyring-tester,d
+keyring-tester/keyring-tester.xcodeproj,d
+keyring-tester/keyring-tester.xcodeproj/project.pbxproj,f
+keyring-tester/keyring-tester,d
+keyring-tester/keyring-tester/Assets.xcassets,d
+keyring-tester/keyring-tester/Assets.xcassets/AccentColor.colorset,d
+keyring-tester/keyring-tester/Assets.xcassets/AccentColor.colorset/Contents.json,f
+keyring-tester/keyring-tester/Assets.xcassets/AppIcon.appiconset,d
+keyring-tester/keyring-tester/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+keyring-tester/keyring-tester/Assets.xcassets/Contents.json,f
+keyring-tester/keyring-tester/ContentView.swift,f
+keyring-tester/keyring-tester/Preview Content,d
+keyring-tester/keyring-tester/Preview Content/Preview Assets.xcassets,d
+keyring-tester/keyring-tester/Preview Content/Preview Assets.xcassets/Contents.json,f
+keyring-tester/keyring-tester/keyring_testerApp.swift,f
+linux-test.sh,f
+release.toml,f
+src,d
+src/credential.rs,f
+src/error.rs,f
+src/lib.rs,f
+src/linux.rs,f
+src/macos.rs,f
+src/windows.rs,f
+tests,d
+tests/basic.rs,f

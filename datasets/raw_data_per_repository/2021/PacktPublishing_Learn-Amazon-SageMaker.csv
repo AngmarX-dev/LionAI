@@ -1,0 +1,365 @@
+CHANGELOG.md,f
+LICENSE,f
+README.md,f
+sdkv1,d
+sdkv1/ch10,d
+sdkv1/ch10/debugger,d
+sdkv1/ch10/debugger/Keras on Fashion-MNIST - Debugger.ipynb,f
+sdkv1/ch10/debugger/XGBoost on Boston Housing Dataset.ipynb,f
+sdkv1/ch10/debugger/fmnist-5.py,f
+sdkv1/ch10/debugger/housing.csv,f
+sdkv1/ch10/model_tuning,d
+sdkv1/ch10/model_tuning/Keras on Fashion-MNIST - Architecture Search.ipynb,f
+sdkv1/ch10/model_tuning/Keras on Fashion-MNIST - Automatic Model Tuning + Callbacks.ipynb,f
+sdkv1/ch10/model_tuning/Keras on Fashion-MNIST - Automatic Model Tuning.ipynb,f
+sdkv1/ch10/model_tuning/Object Detection with Pascal VOC - Model Tuning.ipynb,f
+sdkv1/ch10/model_tuning/fmnist-2.py,f
+sdkv1/ch10/model_tuning/fmnist-3.py,f
+sdkv1/ch10/model_tuning/fmnist-4.py,f
+sdkv1/ch10/spot,d
+sdkv1/ch10/spot/Image Classification on Imagenet - Managed Spot Training.ipynb,f
+sdkv1/ch10/spot/Keras on Fashion-MNIST - Managed Spot Training with checkpointing.ipynb,f
+sdkv1/ch10/spot/Object Detection with Pascal VOC - Managed Spot Training.ipynb,f
+sdkv1/ch10/spot/fmnist-1.py,f
+sdkv1/ch11,d
+sdkv1/ch11/batch_transform,d
+sdkv1/ch11/batch_transform/Scikit-learn on Boston Housing Dataset - Batch Transform.ipynb,f
+sdkv1/ch11/batch_transform/housing.csv,f
+sdkv1/ch11/batch_transform/sklearn-boston-housing.py,f
+sdkv1/ch11/endpoints,d
+sdkv1/ch11/endpoints/Bring your own TensorFlow model.ipynb,f
+sdkv1/ch11/endpoints/Deploying two Production Variants.ipynb,f
+sdkv1/ch11/endpoints/Setting up Auto Scaling.ipynb,f
+sdkv1/ch11/endpoints/fmnist-5.py,f
+sdkv1/ch11/fargate,d
+sdkv1/ch11/fargate/Keras and Fashion MNIST on SageMaker-Fargate.ipynb,f
+sdkv1/ch11/fargate/inference-fargate-tf115-sagemaker.json,f
+sdkv1/ch11/fargate/mnist_keras_tf.py,f
+sdkv1/ch11/model_monitor,d
+sdkv1/ch11/model_monitor/Linear Learner on Boston Housing Dataset.ipynb,f
+sdkv1/ch11/model_monitor/housing.csv,f
+sdkv1/ch12,d
+sdkv1/ch12/cdk,d
+sdkv1/ch12/cdk/app.py,f
+sdkv1/ch12/cdk/cdk.json,f
+sdkv1/ch12/cdk/requirements.txt,f
+sdkv1/ch12/cloudformation,d
+sdkv1/ch12/cloudformation/Create and update stack with one model.ipynb,f
+sdkv1/ch12/cloudformation/Predict Fashion MNIST images.ipynb,f
+sdkv1/ch12/cloudformation/endpoint-one-model.yml,f
+sdkv1/ch12/cloudformation/endpoint-two-models.yml,f
+sdkv1/ch12/step_functions,d
+sdkv1/ch12/step_functions/Create Lambda function.ipynb,f
+sdkv1/ch12/step_functions/Scikit-Learn on Boston Housing - v1.ipynb,f
+sdkv1/ch12/step_functions/Scikit-Learn on Boston Housing - v2.ipynb,f
+sdkv1/ch12/step_functions/Scikit-Learn on Boston Housing - v3.ipynb,f
+sdkv1/ch12/step_functions/housing.csv,f
+sdkv1/ch12/step_functions/lambda.py,f
+sdkv1/ch12/step_functions/policy.json,f
+sdkv1/ch12/step_functions/sklearn-boston-housing.py,f
+sdkv1/ch12/step_functions/trust-policy.json,f
+sdkv1/ch13,d
+sdkv1/ch13/elastic_inference,d
+sdkv1/ch13/elastic_inference/Image Classification on Dogs vs Cats (RecordIO).ipynb,f
+sdkv1/ch13/multi_model,d
+sdkv1/ch13/multi_model/Scikit-learn on Boston Housing Dataset - Multi-Model Endpoint.ipynb,f
+sdkv1/ch13/multi_model/housing.csv,f
+sdkv1/ch13/multi_model/sklearn-boston-housing.py,f
+sdkv1/ch13/neo,d
+sdkv1/ch13/neo/Image Classification on Dogs vs Cats (RecordIO).ipynb,f
+sdkv1/ch2,d
+sdkv1/ch2/cat,d
+sdkv1/ch2/cat/cat1.jpg,f
+sdkv1/ch2/cat/cat2.jpg,f
+sdkv1/ch2/cat/cat3.jpg,f
+sdkv1/ch2/ner,d
+sdkv1/ch2/ner/1.txt,f
+sdkv1/ch2/ner/2.txt,f
+sdkv1/ch2/ner/3.txt,f
+sdkv1/ch2/ner/4.txt,f
+sdkv1/ch2/smprocessing,d
+sdkv1/ch2/smprocessing/.ipynb_checkpoints,d
+sdkv1/ch2/smprocessing/.ipynb_checkpoints/DM processing-checkpoint.ipynb,f
+sdkv1/ch2/smprocessing/DM processing.ipynb,f
+sdkv1/ch2/smprocessing/preprocessing.py,f
+sdkv1/ch3,d
+sdkv1/ch3/example1.ipynb,f
+sdkv1/ch3/example2.ipynb,f
+sdkv1/ch4,d
+sdkv1/ch4/Factorization Machines on MovieLens.ipynb,f
+sdkv1/ch4/Linear Learner on Boston Housing Dataset.ipynb,f
+sdkv1/ch4/PCA on MovieLens.ipynb,f
+sdkv1/ch4/Random Cut Forest on Electric Power Consumption Dataset.ipynb,f
+sdkv1/ch4/XGBoost on Boston Housing Dataset.ipynb,f
+sdkv1/ch4/housing.csv,f
+sdkv1/ch4/item-demand-time.csv,f
+sdkv1/ch5,d
+sdkv1/ch5/Image Classification on Caltech-256.ipynb,f
+sdkv1/ch5/Image Classification on Dogs vs Cats (RecordIO).ipynb,f
+sdkv1/ch5/Image Classification on Dogs vs Cats (image format).ipynb,f
+sdkv1/ch5/Object Detection with Pascal VOC.ipynb,f
+sdkv1/ch5/Semantic Segmentation with Pascal VOC.ipynb,f
+sdkv1/ch6,d
+sdkv1/ch6/blazingtext,d
+sdkv1/ch6/blazingtext/BlazingText on Amazon Reviews - Classification.ipynb,f
+sdkv1/ch6/blazingtext/BlazingText on Amazon Reviews - Word2Vec.ipynb,f
+sdkv1/ch6/blazingtext/Preprocessing Amazon Reviews for Classification.ipynb,f
+sdkv1/ch6/blazingtext/Preprocessing Amazon Reviews for Word2vec.ipynb,f
+sdkv1/ch6/blazingtext/preprocessing-word2vec.py,f
+sdkv1/ch6/blazingtext/preprocessing.py,f
+sdkv1/ch6/lda-ntm,d
+sdkv1/ch6/lda-ntm/LDA on ABC Headlines.ipynb,f
+sdkv1/ch6/lda-ntm/NTM on ABC Headlines.ipynb,f
+sdkv1/ch6/lda-ntm/Preprocessing headlines for LDA and NTM.ipynb,f
+sdkv1/ch6/lda-ntm/abcnews-date-text.csv.gz,f
+sdkv1/ch6/lda-ntm/preprocessing-lda-ntm.py,f
+sdkv1/ch7,d
+sdkv1/ch7/Dependencies.ipynb,f
+sdkv1/ch7/housing.csv,f
+sdkv1/ch7/sklearn,d
+sdkv1/ch7/sklearn/Scikit-learn on Boston Housing Dataset.ipynb,f
+sdkv1/ch7/sklearn/housing.csv,f
+sdkv1/ch7/sklearn/sklearn-boston-housing.py,f
+sdkv1/ch7/spark,d
+sdkv1/ch7/spark/Spam Detection.ipynb,f
+sdkv1/ch7/tf,d
+sdkv1/ch7/tf/TensorFlow-Keras on Fashion-MNIST.ipynb,f
+sdkv1/ch7/tf/fmnist.py,f
+sdkv1/ch7/tf/model.py,f
+sdkv1/ch7/xgb,d
+sdkv1/ch7/xgb/XGBoost on Direct Marketing.ipynb,f
+sdkv1/ch7/xgb/xgb-dm.py,f
+sdkv1/ch8,d
+sdkv1/ch8/R,d
+sdkv1/ch8/R/Dockerfile,f
+sdkv1/ch8/R/R on Boston Housing Dataset - Train and predict with Generic Estimator.ipynb,f
+sdkv1/ch8/R/housing.csv,f
+sdkv1/ch8/R/main.R,f
+sdkv1/ch8/R/serve_function.R,f
+sdkv1/ch8/R/train_function.R,f
+sdkv1/ch8/mlflow,d
+sdkv1/ch8/mlflow/load_dataset.py,f
+sdkv1/ch8/mlflow/predict-xgboost-local.py,f
+sdkv1/ch8/mlflow/predict-xgboost.py,f
+sdkv1/ch8/mlflow/train-xgboost.py,f
+sdkv1/ch8/sagify,d
+sdkv1/ch8/sagify/Invoke endpoint.ipynb,f
+sdkv1/ch8/sagify/requirements.txt,f
+sdkv1/ch8/sagify/src,d
+sdkv1/ch8/sagify/src/sagify_base,d
+sdkv1/ch8/sagify/src/sagify_base/local_test,d
+sdkv1/ch8/sagify/src/sagify_base/local_test/test_dir,d
+sdkv1/ch8/sagify/src/sagify_base/local_test/test_dir/input,d
+sdkv1/ch8/sagify/src/sagify_base/local_test/test_dir/input/config,d
+sdkv1/ch8/sagify/src/sagify_base/local_test/test_dir/input/config/hyperparameters.json,f
+sdkv1/ch8/sagify/src/sagify_base/local_test/test_dir/x_test.csv,f
+sdkv1/ch8/sagify/src/sagify_base/prediction,d
+sdkv1/ch8/sagify/src/sagify_base/prediction/prediction.py,f
+sdkv1/ch8/sagify/src/sagify_base/training,d
+sdkv1/ch8/sagify/src/sagify_base/training/training.py,f
+sdkv1/ch8/sklearn,d
+sdkv1/ch8/sklearn/Dockerfile,f
+sdkv1/ch8/sklearn/Dockerfile-generic,f
+sdkv1/ch8/sklearn/Scikit-learn on Boston Housing Dataset - Train with Generic Estimator.ipynb,f
+sdkv1/ch8/sklearn/Scikit-learn on Boston Housing Dataset - Train with SKLearn Estimator.ipynb,f
+sdkv1/ch8/sklearn/housing.csv,f
+sdkv1/ch8/sklearn/sklearn-boston-housing-generic.py,f
+sdkv1/ch8/sklearn/sklearn-boston-housing-serve.py,f
+sdkv1/ch8/sklearn/sklearn-boston-housing.py,f
+sdkv1/ch9,d
+sdkv1/ch9/dist_training,d
+sdkv1/ch9/dist_training/Image Classification on Imagenet - Distributed training.ipynb,f
+sdkv1/ch9/dist_training/Object Detection with Pascal VOC - Distributed training.ipynb,f
+sdkv1/ch9/pipe_mode,d
+sdkv1/ch9/pipe_mode/Factorization Machines on MovieLens - Pipe Mode.ipynb,f
+sdkv1/ch9/pipe_mode/Object Detection with Pascal VOC - EFS.ipynb,f
+sdkv1/ch9/pipe_mode/Object Detection with Pascal VOC - FSx.ipynb,f
+sdkv1/ch9/pipe_mode/Object Detection with Pascal VOC - Pipe Mode.ipynb,f
+sdkv2,d
+sdkv2/ch10,d
+sdkv2/ch10/debugger,d
+sdkv2/ch10/debugger/Keras on Fashion-MNIST - Debugger.ipynb,f
+sdkv2/ch10/debugger/XGBoost on Boston Housing Dataset.ipynb,f
+sdkv2/ch10/debugger/fmnist-5.py,f
+sdkv2/ch10/debugger/housing.csv,f
+sdkv2/ch10/model_tuning,d
+sdkv2/ch10/model_tuning/Keras on Fashion-MNIST - Architecture Search.ipynb,f
+sdkv2/ch10/model_tuning/Keras on Fashion-MNIST - Automatic Model Tuning + Callbacks.ipynb,f
+sdkv2/ch10/model_tuning/Keras on Fashion-MNIST - Automatic Model Tuning.ipynb,f
+sdkv2/ch10/model_tuning/Object Detection with Pascal VOC - Model Tuning.ipynb,f
+sdkv2/ch10/model_tuning/fmnist-2.py,f
+sdkv2/ch10/model_tuning/fmnist-3.py,f
+sdkv2/ch10/model_tuning/fmnist-4.py,f
+sdkv2/ch10/sdk_version,f
+sdkv2/ch10/spot,d
+sdkv2/ch10/spot/Image Classification on Imagenet - Managed Spot Training.ipynb,f
+sdkv2/ch10/spot/Keras on Fashion-MNIST - Managed Spot Training with checkpointing.ipynb,f
+sdkv2/ch10/spot/Object Detection with Pascal VOC - Managed Spot Training.ipynb,f
+sdkv2/ch10/spot/classes.txt,f
+sdkv2/ch10/spot/fmnist-1.py,f
+sdkv2/ch11,d
+sdkv2/ch11/batch_transform,d
+sdkv2/ch11/batch_transform/Scikit-learn on Boston Housing Dataset - Batch Transform.ipynb,f
+sdkv2/ch11/batch_transform/housing.csv,f
+sdkv2/ch11/batch_transform/sklearn-boston-housing.py,f
+sdkv2/ch11/built_in,d
+sdkv2/ch11/built_in/Load MXNet model.ipynb,f
+sdkv2/ch11/endpoints,d
+sdkv2/ch11/endpoints/Bring your own TensorFlow model.ipynb,f
+sdkv2/ch11/endpoints/Deploying two Production Variants.ipynb,f
+sdkv2/ch11/fargate,d
+sdkv2/ch11/fargate/Keras and Fashion MNIST on SageMaker-Fargate.ipynb,f
+sdkv2/ch11/fargate/inference-fargate-tf115-sagemaker.json,f
+sdkv2/ch11/fargate/mnist_keras_tf.py,f
+sdkv2/ch11/model_monitor,d
+sdkv2/ch11/model_monitor/Linear Learner on Boston Housing Dataset.ipynb,f
+sdkv2/ch11/model_monitor/housing.csv,f
+sdkv2/ch11/sdk_version,f
+sdkv2/ch12,d
+sdkv2/ch12/cdk,d
+sdkv2/ch12/cdk/app.py,f
+sdkv2/ch12/cdk/cdk.json,f
+sdkv2/ch12/cdk/requirements.txt,f
+sdkv2/ch12/step_functions,d
+sdkv2/ch12/step_functions/Create Lambda function.ipynb,f
+sdkv2/ch12/step_functions/Scikit-Learn on Boston Housing - v1.ipynb,f
+sdkv2/ch12/step_functions/Scikit-Learn on Boston Housing - v2.ipynb,f
+sdkv2/ch12/step_functions/Scikit-Learn on Boston Housing - v3.ipynb,f
+sdkv2/ch13,d
+sdkv2/ch13/autoscaling,d
+sdkv2/ch13/autoscaling/Setting up Auto Scaling.ipynb,f
+sdkv2/ch13/elastic_inference,d
+sdkv2/ch13/elastic_inference/Image Classification on Dogs vs Cats (RecordIO).ipynb,f
+sdkv2/ch13/multi_model,d
+sdkv2/ch13/multi_model/Scikit-learn 0.23 on Boston Housing Dataset - Multi-Model Endpoint.ipynb,f
+sdkv2/ch13/multi_model/Scikit-learn on Boston Housing Dataset - Multi-Model Endpoint.ipynb,f
+sdkv2/ch13/multi_model/housing.csv,f
+sdkv2/ch13/multi_model/sklearn-boston-housing-v2.py,f
+sdkv2/ch13/multi_model/sklearn-boston-housing.py,f
+sdkv2/ch13/neo,d
+sdkv2/ch13/neo/Image Classification on Dogs vs Cats (RecordIO).ipynb,f
+sdkv2/ch2,d
+sdkv2/ch2/cat,d
+sdkv2/ch2/cat/cat1.jpg,f
+sdkv2/ch2/cat/cat2.jpg,f
+sdkv2/ch2/cat/cat3.jpg,f
+sdkv2/ch2/ner,d
+sdkv2/ch2/ner/1.txt,f
+sdkv2/ch2/ner/2.txt,f
+sdkv2/ch2/ner/3.txt,f
+sdkv2/ch2/ner/4.txt,f
+sdkv2/ch2/sdk_version,f
+sdkv2/ch2/smprocessing,d
+sdkv2/ch2/smprocessing/DM processing.ipynb,f
+sdkv2/ch2/smprocessing/preprocessing.py,f
+sdkv2/ch3,d
+sdkv2/ch3/example1.ipynb,f
+sdkv2/ch3/example2.ipynb,f
+sdkv2/ch3/sdk_version,f
+sdkv2/ch4,d
+sdkv2/ch4/Factorization Machines on MovieLens.ipynb,f
+sdkv2/ch4/Linear Learner on Boston Housing Dataset.ipynb,f
+sdkv2/ch4/PCA on MovieLens.ipynb,f
+sdkv2/ch4/Random Cut Forest on Electric Power Consumption Dataset.ipynb,f
+sdkv2/ch4/XGBoost on Boston Housing Dataset.ipynb,f
+sdkv2/ch4/housing.csv,f
+sdkv2/ch4/item-demand-time.csv,f
+sdkv2/ch4/sdk_version,f
+sdkv2/ch5,d
+sdkv2/ch5/Image Classification on Caltech-256.ipynb,f
+sdkv2/ch5/Image Classification on Dogs vs Cats (RecordIO).ipynb,f
+sdkv2/ch5/Image Classification on Dogs vs Cats (image format).ipynb,f
+sdkv2/ch5/Object Detection with Pascal VOC.ipynb,f
+sdkv2/ch5/Semantic Segmentation with Pascal VOC.ipynb,f
+sdkv2/ch5/sdk_version,f
+sdkv2/ch6,d
+sdkv2/ch6/blazingtext,d
+sdkv2/ch6/blazingtext/BlazingText on Amazon Reviews - Classification.ipynb,f
+sdkv2/ch6/blazingtext/BlazingText on Amazon Reviews - Word2Vec.ipynb,f
+sdkv2/ch6/blazingtext/Preprocessing Amazon Reviews for Classification.ipynb,f
+sdkv2/ch6/blazingtext/Preprocessing Amazon Reviews for Word2vec.ipynb,f
+sdkv2/ch6/blazingtext/preprocessing-word2vec.py,f
+sdkv2/ch6/blazingtext/preprocessing.py,f
+sdkv2/ch6/lda-ntm,d
+sdkv2/ch6/lda-ntm/LDA on ABC Headlines.ipynb,f
+sdkv2/ch6/lda-ntm/NTM on ABC Headlines.ipynb,f
+sdkv2/ch6/lda-ntm/Preprocessing headlines for LDA and NTM.ipynb,f
+sdkv2/ch6/lda-ntm/abcnews-date-text.csv.gz,f
+sdkv2/ch6/lda-ntm/preprocessing-lda-ntm.py,f
+sdkv2/ch6/sdk_version,f
+sdkv2/ch7,d
+sdkv2/ch7/Dependencies.ipynb,f
+sdkv2/ch7/housing.csv,f
+sdkv2/ch7/pytorch,d
+sdkv2/ch7/pytorch/DGL on Karate Club with SageMaker.ipynb,f
+sdkv2/ch7/pytorch/DGL on Karate Club.ipynb,f
+sdkv2/ch7/pytorch/edge_list.pickle,f
+sdkv2/ch7/pytorch/karate_club_sagemaker.py,f
+sdkv2/ch7/sdk_version,f
+sdkv2/ch7/sklearn,d
+sdkv2/ch7/sklearn/Scikit-learn on Boston Housing Dataset.ipynb,f
+sdkv2/ch7/sklearn/housing.csv,f
+sdkv2/ch7/sklearn/sklearn-boston-housing.py,f
+sdkv2/ch7/spark,d
+sdkv2/ch7/spark/Spam Detection.ipynb,f
+sdkv2/ch7/spark/ham,f
+sdkv2/ch7/spark/spam,f
+sdkv2/ch7/src,d
+sdkv2/ch7/src/printmetrics.py,f
+sdkv2/ch7/src/sklearn-boston-housing.py,f
+sdkv2/ch7/tf,d
+sdkv2/ch7/tf/TensorFlow-Keras on Fashion-MNIST.ipynb,f
+sdkv2/ch7/tf/fmnist.py,f
+sdkv2/ch7/tf/model.py,f
+sdkv2/ch7/xgb,d
+sdkv2/ch7/xgb/XGBoost on Direct Marketing.ipynb,f
+sdkv2/ch7/xgb/xgb-dm.py,f
+sdkv2/ch8,d
+sdkv2/ch8/R,d
+sdkv2/ch8/R/Dockerfile,f
+sdkv2/ch8/R/R on Boston Housing Dataset - Train and predict with Generic Estimator.ipynb,f
+sdkv2/ch8/R/housing.csv,f
+sdkv2/ch8/R/main.R,f
+sdkv2/ch8/R/serve_function.R,f
+sdkv2/ch8/R/train_function.R,f
+sdkv2/ch8/mlflow,d
+sdkv2/ch8/mlflow/Download dataset.ipynb,f
+sdkv2/ch8/mlflow/load_dataset.py,f
+sdkv2/ch8/mlflow/predict-xgboost-local.py,f
+sdkv2/ch8/mlflow/predict-xgboost.py,f
+sdkv2/ch8/mlflow/train-xgboost.py,f
+sdkv2/ch8/sagify,d
+sdkv2/ch8/sagify/Invoke endpoint.ipynb,f
+sdkv2/ch8/sagify/requirements.txt,f
+sdkv2/ch8/sagify/src,d
+sdkv2/ch8/sagify/src/sagify_base,d
+sdkv2/ch8/sagify/src/sagify_base/local_test,d
+sdkv2/ch8/sagify/src/sagify_base/local_test/test_dir,d
+sdkv2/ch8/sagify/src/sagify_base/local_test/test_dir/input,d
+sdkv2/ch8/sagify/src/sagify_base/local_test/test_dir/input/config,d
+sdkv2/ch8/sagify/src/sagify_base/local_test/test_dir/input/config/hyperparameters.json,f
+sdkv2/ch8/sagify/src/sagify_base/local_test/test_dir/x_test.csv,f
+sdkv2/ch8/sagify/src/sagify_base/prediction,d
+sdkv2/ch8/sagify/src/sagify_base/prediction/prediction.py,f
+sdkv2/ch8/sagify/src/sagify_base/training,d
+sdkv2/ch8/sagify/src/sagify_base/training/training.py,f
+sdkv2/ch8/sklearn,d
+sdkv2/ch8/sklearn/Dockerfile,f
+sdkv2/ch8/sklearn/Dockerfile-generic,f
+sdkv2/ch8/sklearn/Scikit-learn on Boston Housing Dataset - Train with Generic Estimator.ipynb,f
+sdkv2/ch8/sklearn/Scikit-learn on Boston Housing Dataset - Train with SKLearn Estimator.ipynb,f
+sdkv2/ch8/sklearn/housing.csv,f
+sdkv2/ch8/sklearn/sdk_version,f
+sdkv2/ch8/sklearn/sklearn-boston-housing-generic.py,f
+sdkv2/ch8/sklearn/sklearn-boston-housing-serve.py,f
+sdkv2/ch8/sklearn/sklearn-boston-housing.py,f
+sdkv2/ch9,d
+sdkv2/ch9/dist_training,d
+sdkv2/ch9/dist_training/Image Classification on Imagenet - Distributed training.ipynb,f
+sdkv2/ch9/dist_training/Object Detection with Pascal VOC - Distributed training.ipynb,f
+sdkv2/ch9/pipe_mode,d
+sdkv2/ch9/pipe_mode/Factorization Machines on MovieLens - Pipe Mode.ipynb,f
+sdkv2/ch9/pipe_mode/Object Detection with Pascal VOC - EFS.ipynb,f
+sdkv2/ch9/pipe_mode/Object Detection with Pascal VOC - FSx.ipynb,f
+sdkv2/ch9/pipe_mode/Object Detection with Pascal VOC - Pipe Mode.ipynb,f
+sdkv2/ch9/sdk_version,f

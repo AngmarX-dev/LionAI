@@ -1,0 +1,103 @@
+.gitignore,f
+.travis.yml,f
+Example,d
+Example/SwiftPath-Sample-CocoaPods,d
+Example/SwiftPath-Sample-CocoaPods/Podfile,f
+Example/SwiftPath-Sample-CocoaPods/Podfile.lock,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcodeproj,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcodeproj/project.pbxproj,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcodeproj/project.xcworkspace,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcodeproj/project.xcworkspace/xcshareddata,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcworkspace,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcworkspace/contents.xcworkspacedata,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcworkspace/xcshareddata,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/AppDelegate.swift,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Assets.xcassets,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Assets.xcassets/AccentColor.colorset,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Assets.xcassets/AccentColor.colorset/Contents.json,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Assets.xcassets/AppIcon.appiconset,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Assets.xcassets/Contents.json,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Base.lproj,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Base.lproj/LaunchScreen.storyboard,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/DataSource.swift,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/Info.plist,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPods/ViewController.swift,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPodsTests,d
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPodsTests/Info.plist,f
+Example/SwiftPath-Sample-CocoaPods/SwiftPath-Sample-CocoaPodsTests/SwiftPath_Sample_CocoaPodsTests.swift,f
+Example/SwiftPath-Sample-SPM,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM.xcodeproj,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM.xcodeproj/project.pbxproj,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM.xcodeproj/project.xcworkspace,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM.xcodeproj/project.xcworkspace/xcshareddata,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/AppDelegate.swift,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Assets.xcassets,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Assets.xcassets/AccentColor.colorset,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Assets.xcassets/AccentColor.colorset/Contents.json,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Assets.xcassets/AppIcon.appiconset,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Assets.xcassets/Contents.json,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Base.lproj,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Base.lproj/LaunchScreen.storyboard,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/DataSource.swift,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/Info.plist,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPM/ViewController.swift,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPMTests,d
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPMTests/Info.plist,f
+Example/SwiftPath-Sample-SPM/SwiftPath-Sample-SPMTests/SwiftPath_Sample_SPMTests.swift,f
+Gemfile,f
+Gemfile.lock,f
+LICENSE,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/SwiftPath,d
+Sources/SwiftPath/ArrayFunctions.swift,f
+Sources/SwiftPath/Errors.swift,f
+Sources/SwiftPath/Parser.swift,f
+Sources/SwiftPath/PathNode.swift,f
+Sources/SwiftPath/PathParser.swift,f
+Sources/SwiftPath/PathScanner.swift,f
+Sources/SwiftPath/Supporting Files,d
+Sources/SwiftPath/Supporting Files/Info.plist,f
+Sources/SwiftPath/Supporting Files/SwiftPath.h,f
+Sources/SwiftPath/SwiftPath.swift,f
+Sources/SwiftPath/Types.swift,f
+SwiftPath.podspec,f
+SwiftPath.xcodeproj,d
+SwiftPath.xcodeproj/project.pbxproj,f
+SwiftPath.xcodeproj/project.xcworkspace,d
+SwiftPath.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+SwiftPath.xcodeproj/project.xcworkspace/xcshareddata,d
+SwiftPath.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+SwiftPath.xcodeproj/xcshareddata,d
+SwiftPath.xcodeproj/xcshareddata/xcschemes,d
+SwiftPath.xcodeproj/xcshareddata/xcschemes/SwiftPath iOS.xcscheme,f
+SwiftPath.xcodeproj/xcshareddata/xcschemes/SwiftPath macOS.xcscheme,f
+SwiftPath.xcodeproj/xcshareddata/xcschemes/SwiftPath tvOS.xcscheme,f
+SwiftPath.xcodeproj/xcshareddata/xcschemes/SwiftPath watchOS.xcscheme,f
+SwiftPathTests iOS,d
+SwiftPathTests iOS/Info.plist,f
+SwiftPathTests iOS/SwiftPathTests_iOS.swift,f
+SwiftPathTests macOS,d
+SwiftPathTests macOS/Info.plist,f
+SwiftPathTests macOS/SwiftPathTests_macOS.swift,f
+SwiftPathTests tvOS,d
+SwiftPathTests tvOS/Info.plist,f
+SwiftPathTests tvOS/SwiftPathTests_tvOS.swift,f
+Tests,d
+Tests/SwiftPathTests,d
+Tests/SwiftPathTests/CompiledPathTessts.swift,f
+Tests/SwiftPathTests/ParserTests.swift,f
+Tests/SwiftPathTests/PathArrayFunctionTests.swift,f
+Tests/SwiftPathTests/PathNodeTests.swift,f
+Tests/SwiftPathTests/PathParserTests.swift,f
+Tests/SwiftPathTests/TestHelpers.swift,f

@@ -1,0 +1,192 @@
+.container,d
+.container/.dockerignore,f
+.container/DOCKER_README.md,f
+.container/DOCKER_README_en.md,f
+.container/Dockerfile,f
+.container/build_docker.bat,f
+.container/build_docker.sh,f
+.container/check_docker.bat,f
+.container/check_docker.sh,f
+.container/docker-compose.yml,f
+.container/run_in_docker.bat,f
+.container/run_in_docker.sh,f
+.github,d
+.github/workflows,d
+.github/workflows/codespell.yml,f
+.github/workflows/docker-build.yml,f
+.gitignore,f
+.pre-commit-config.yaml,f
+CITATION.cff,f
+README.md,f
+README_ja.md,f
+README_zh.md,f
+assets,d
+assets/OWL_Technical_Report.pdf,f
+assets/community_code.jpeg,f
+assets/owl-favicon.ico,f
+assets/owl-favicon.png,f
+assets/owl_architecture.png,f
+community_challenges.md,f
+community_usecase,d
+community_usecase/Airbnb-MCP,d
+community_usecase/Airbnb-MCP/Airbnb_MCP.py,f
+community_usecase/Airbnb-MCP/README.md,f
+community_usecase/Airbnb-MCP/mcp_servers_config.json,f
+community_usecase/COMMUNITY_CALL_FOR_USE_CASES.md,f
+community_usecase/Mcp_use_case,d
+community_usecase/Mcp_use_case/Content_curator.py,f
+community_usecase/Mcp_use_case/Readme.md,f
+community_usecase/Mcp_use_case/mcp_servers_config.json,f
+community_usecase/Notion-MCP,d
+community_usecase/Notion-MCP/README.md,f
+community_usecase/Notion-MCP/mcp_servers_config.json,f
+community_usecase/Notion-MCP/notion_manager.py,f
+community_usecase/OWL Interview Preparation Assistant,d
+community_usecase/OWL Interview Preparation Assistant/.env.template,f
+community_usecase/OWL Interview Preparation Assistant/.gitignore,f
+community_usecase/OWL Interview Preparation Assistant/Example Output Interview Prep Assistant(With OWL 🦉) Demo.pdf,f
+community_usecase/OWL Interview Preparation Assistant/PROJECT_DESCRIPTION.md,f
+community_usecase/OWL Interview Preparation Assistant/README.md,f
+community_usecase/OWL Interview Preparation Assistant/Screenshot_20250321_201930.png,f
+community_usecase/OWL Interview Preparation Assistant/app.py,f
+community_usecase/OWL Interview Preparation Assistant/config,d
+community_usecase/OWL Interview Preparation Assistant/config/prompts.py,f
+community_usecase/OWL Interview Preparation Assistant/logging_utils.py,f
+community_usecase/OWL Interview Preparation Assistant/main.py,f
+community_usecase/OWL Interview Preparation Assistant/requirements.txt,f
+community_usecase/PHI_Sanitization_Summarization_and_Article_Writing,d
+community_usecase/PHI_Sanitization_Summarization_and_Article_Writing/project.py,f
+community_usecase/PHI_Sanitization_Summarization_and_Article_Writing/readme.md,f
+community_usecase/Puppeteer MCP,d
+community_usecase/Puppeteer MCP/README.md,f
+community_usecase/Puppeteer MCP/demo.py,f
+community_usecase/Puppeteer MCP/mcp_servers_config.json,f
+community_usecase/Puppeteer MCP/requirements.txt,f
+community_usecase/Whatsapp-MCP,d
+community_usecase/Whatsapp-MCP/README.md,f
+community_usecase/Whatsapp-MCP/app.py,f
+community_usecase/Whatsapp-MCP/mcp_servers_config.json,f
+community_usecase/a_share_investment_agent_camel,d
+community_usecase/a_share_investment_agent_camel/.env.example,f
+community_usecase/a_share_investment_agent_camel/Dockerfile,f
+community_usecase/a_share_investment_agent_camel/LICENSE,f
+community_usecase/a_share_investment_agent_camel/README.md,f
+community_usecase/a_share_investment_agent_camel/README_EN.md,f
+community_usecase/a_share_investment_agent_camel/requirements.txt,f
+community_usecase/a_share_investment_agent_camel/screenshots,d
+community_usecase/a_share_investment_agent_camel/screenshots/system_architecture.png,f
+community_usecase/a_share_investment_agent_camel/src,d
+community_usecase/a_share_investment_agent_camel/src/__init__.py,f
+community_usecase/a_share_investment_agent_camel/src/agents,d
+community_usecase/a_share_investment_agent_camel/src/agents/__init__.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/base_agent.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/debate_room.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/fundamentals_analyst.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/investment_agent.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/market_data_agent.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/portfolio_manager.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/researcher_bear.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/researcher_bull.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/risk_manager.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/sentiment_analyst.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/technical_analyst.py,f
+community_usecase/a_share_investment_agent_camel/src/agents/valuation_analyst.py,f
+community_usecase/a_share_investment_agent_camel/src/main.py,f
+community_usecase/a_share_investment_agent_camel/src/models.py,f
+community_usecase/a_share_investment_agent_camel/src/roles.py,f
+community_usecase/a_share_investment_agent_camel/src/tools,d
+community_usecase/a_share_investment_agent_camel/src/tools/__init__.py,f
+community_usecase/a_share_investment_agent_camel/src/tools/api.py,f
+community_usecase/a_share_investment_agent_camel/src/tools/data_helper.py,f
+community_usecase/a_share_investment_agent_camel/src/utils,d
+community_usecase/a_share_investment_agent_camel/src/utils/__init__.py,f
+community_usecase/a_share_investment_agent_camel/src/utils/logging_utils.py,f
+community_usecase/cooking-assistant,d
+community_usecase/cooking-assistant/README.md,f
+community_usecase/cooking-assistant/run_gpt4o.py,f
+community_usecase/excel_analyzer,d
+community_usecase/excel_analyzer/README.md,f
+community_usecase/excel_analyzer/README_zh.md,f
+community_usecase/excel_analyzer/data,d
+community_usecase/excel_analyzer/data/admission_en.xlsx,f
+community_usecase/excel_analyzer/data/admission_zh.xlsx,f
+community_usecase/excel_analyzer/data_analyzer_en.py,f
+community_usecase/excel_analyzer/data_analyzer_zh.py,f
+community_usecase/learning-assistant,d
+community_usecase/learning-assistant/README.md,f
+community_usecase/learning-assistant/run_gpt4o.py,f
+community_usecase/qwen3_mcp,d
+community_usecase/qwen3_mcp/README.md,f
+community_usecase/qwen3_mcp/mcp_sse_config.json,f
+community_usecase/qwen3_mcp/run_mcp_qwen3.py,f
+community_usecase/resume-analysis-assistant,d
+community_usecase/resume-analysis-assistant/README.md,f
+community_usecase/resume-analysis-assistant/mcp_servers_config.json,f
+community_usecase/resume-analysis-assistant/resume_analysis.md,f
+community_usecase/resume-analysis-assistant/resumes,d
+community_usecase/resume-analysis-assistant/resumes/Aisha Olamide.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Carlos Mendoza.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Elena Kowalski.pdf,f
+community_usecase/resume-analysis-assistant/resumes/James Wilson.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Lin Wei.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Michael Rodriguez.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Priya Sharma.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Robert Johnson.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Sarah Chen.pdf,f
+community_usecase/resume-analysis-assistant/resumes/Wei Zhang.pdf,f
+community_usecase/resume-analysis-assistant/run_mcp.py,f
+community_usecase/stock-analysis,d
+community_usecase/stock-analysis/.env.template,f
+community_usecase/stock-analysis/.gitignore,f
+community_usecase/stock-analysis/README-zh.md,f
+community_usecase/stock-analysis/README.md,f
+community_usecase/stock-analysis/agent,d
+community_usecase/stock-analysis/agent/sec_agent.py,f
+community_usecase/stock-analysis/example,d
+community_usecase/stock-analysis/example/Alibaba,d
+community_usecase/stock-analysis/example/Alibaba/Alibaba_chat_history.json,f
+community_usecase/stock-analysis/example/Alibaba/Alibaba_investment_analysis.md,f
+community_usecase/stock-analysis/example/Apple,d
+community_usecase/stock-analysis/example/Apple/Apple_chat_history.json,f
+community_usecase/stock-analysis/example/Apple/Apple_investment_analysis.md,f
+community_usecase/stock-analysis/example/Google,d
+community_usecase/stock-analysis/example/Google/Google_chat_history.json,f
+community_usecase/stock-analysis/example/Google/Google_investment_analysis.md,f
+community_usecase/stock-analysis/prompts.py,f
+community_usecase/stock-analysis/requirements.txt,f
+community_usecase/stock-analysis/run.py,f
+community_usecase/stock-analysis/tools,d
+community_usecase/stock-analysis/tools/sec_tools.py,f
+community_usecase/virtual_fitting_room,d
+community_usecase/virtual_fitting_room/readme.md,f
+community_usecase/virtual_fitting_room/run_gpt4o.py,f
+examples,d
+examples/__init__.py,f
+examples/run.py,f
+examples/run_claude.py,f
+examples/run_deepseek.py,f
+examples/run_gemini.py,f
+examples/run_groq.py,f
+examples/run_qwen.py,f
+examples/run_vllm.py,f
+licenses,d
+licenses/LICENSE,f
+licenses/license_template.txt,f
+licenses/update_license.py,f
+owl,d
+owl/.env_template,f
+owl/assets,d
+owl/assets/owl-favicon.ico,f
+owl/utils,d
+owl/utils/__init__.py,f
+owl/utils/common.py,f
+owl/utils/document_toolkit.py,f
+owl/utils/enhanced_role_playing.py,f
+owl/utils/gaia.py,f
+owl/webapp.py,f
+owl/webapp_backup.py,f
+owl/webapp_jp.py,f
+owl/webapp_zh.py,f
+pyproject.toml,f
+requirements.txt,f
+uv.lock,f

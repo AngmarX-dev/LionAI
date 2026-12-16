@@ -1,0 +1,396 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/ISSUE_TEMPLATE/something-else.md,f
+.gitignore,f
+.swiftpm,d
+.swiftpm/xcode,d
+.swiftpm/xcode/package.xcworkspace,d
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata,f
+.swiftpm/xcode/package.xcworkspace/xcshareddata,d
+.swiftpm/xcode/package.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings,f
+.swiftpm/xcode/xcshareddata,d
+.swiftpm/xcode/xcshareddata/xcschemes,d
+.swiftpm/xcode/xcshareddata/xcschemes/Scyther.xcscheme,f
+LICENSE,f
+Makefile,f
+Package.resolved,f
+Package.swift,f
+README.md,f
+Scyther Playground,d
+Scyther Playground/Scyther Playground.xcodeproj,d
+Scyther Playground/Scyther Playground.xcodeproj/project.pbxproj,f
+Scyther Playground/Scyther Playground.xcodeproj/project.xcworkspace,d
+Scyther Playground/Scyther Playground.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Scyther Playground/Scyther Playground.xcodeproj/project.xcworkspace/xcshareddata,d
+Scyther Playground/Scyther Playground.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Scyther Playground/Scyther Playground.xcodeproj/xcshareddata,d
+Scyther Playground/Scyther Playground.xcodeproj/xcshareddata/xcschemes,d
+Scyther Playground/Scyther Playground.xcodeproj/xcshareddata/xcschemes/Scyther Playground.xcscheme,f
+Scyther Playground/Scyther Playground,d
+Scyther Playground/Scyther Playground/AppDelegate.swift,f
+Scyther Playground/Scyther Playground/Assets.xcassets,d
+Scyther Playground/Scyther Playground/Assets.xcassets/AccentColor.colorset,d
+Scyther Playground/Scyther Playground/Assets.xcassets/AccentColor.colorset/Contents.json,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset,d
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-1024.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-120.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-121.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-152.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-167.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-180.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-20.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-29.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-40.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-41.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-42.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-58.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-59.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-60.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-76.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-80.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-81.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/AppIcon.appiconset/Icon-87.png,f
+Scyther Playground/Scyther Playground/Assets.xcassets/Contents.json,f
+Scyther Playground/Scyther Playground/Base.lproj,d
+Scyther Playground/Scyther Playground/Base.lproj/LaunchScreen.storyboard,f
+Scyther Playground/Scyther Playground/Base.lproj/Main.storyboard,f
+Scyther Playground/Scyther Playground/BlueViewController.swift,f
+Scyther Playground/Scyther Playground/Button.swift,f
+Scyther Playground/Scyther Playground/ButtonPreviews.swift,f
+Scyther Playground/Scyther Playground/Environments.swift,f
+Scyther Playground/Scyther Playground/Info.plist,f
+Scyther Playground/Scyther Playground/Keychain.swift,f
+Scyther Playground/Scyther Playground/RedViewController.swift,f
+Scyther Playground/Scyther Playground/SceneDelegate.swift,f
+Scyther Playground/Scyther Playground/Scyther Playground-Bridging-Header.h,f
+Scyther Playground/Scyther Playground/Scyther Playground.entitlements,f
+Scyther Playground/Scyther Playground/ViewController.swift,f
+Scyther Playground/Scyther PlaygroundTests,d
+Scyther Playground/Scyther PlaygroundTests/Info.plist,f
+Scyther Playground/Scyther PlaygroundTests/Scyther_PlaygroundTests.swift,f
+Scyther Playground/Scyther PlaygroundUITests,d
+Scyther Playground/Scyther PlaygroundUITests/Info.plist,f
+Scyther Playground/Scyther PlaygroundUITests/Scyther_PlaygroundUITests.swift,f
+Scyther.png,f
+Scyther.podspec,f
+Sources,d
+Sources/Scyther,d
+Sources/Scyther/Components,d
+Sources/Scyther/Components/Cells,d
+Sources/Scyther/Components/Cells/ActionButtonCell.swift,f
+Sources/Scyther/Components/Cells/ButtonCell.swift,f
+Sources/Scyther/Components/Cells/CheckmarkCell.swift,f
+Sources/Scyther/Components/Cells/DefaultCell.swift,f
+Sources/Scyther/Components/Cells/DeviceCell.swift,f
+Sources/Scyther/Components/Cells/EmptyCell.swift,f
+Sources/Scyther/Components/Cells/FontCell.swift,f
+Sources/Scyther/Components/Cells/Models,d
+Sources/Scyther/Components/Cells/Models/ButtonRow.swift,f
+Sources/Scyther/Components/Cells/Models/CheckmarkRow.swift,f
+Sources/Scyther/Components/Cells/Models/DefaultRow.swift,f
+Sources/Scyther/Components/Cells/Models/DeviceRow.swift,f
+Sources/Scyther/Components/Cells/Models/EmptyRow.swift,f
+Sources/Scyther/Components/Cells/Models/FontRow.swift,f
+Sources/Scyther/Components/Cells/Models/NetworkLogRow.swift,f
+Sources/Scyther/Components/Cells/Models/PreviewableRow.swift,f
+Sources/Scyther/Components/Cells/Models/SliderRow.swift,f
+Sources/Scyther/Components/Cells/Models/SubtitleRow.swift,f
+Sources/Scyther/Components/Cells/Models/SwitchAccessoryRow.swift,f
+Sources/Scyther/Components/Cells/NetworkLogCell.swift,f
+Sources/Scyther/Components/Cells/PreviewableCell.swift,f
+Sources/Scyther/Components/Cells/SliderCell.swift,f
+Sources/Scyther/Components/Cells/SubtitleCell.swift,f
+Sources/Scyther/Components/Cells/SwitchCell.swift,f
+Sources/Scyther/Components/GridOverlayView.swift,f
+Sources/Scyther/Components/UIActionSwitch.swift,f
+Sources/Scyther/Extensions,d
+Sources/Scyther/Extensions/Bool+Extensions.swift,f
+Sources/Scyther/Extensions/Bundle+Extensions.swift,f
+Sources/Scyther/Extensions/Date+Extensions.swift,f
+Sources/Scyther/Extensions/Dictionary+Extensions.swift,f
+Sources/Scyther/Extensions/NSDictionary+Extensions.swift,f
+Sources/Scyther/Extensions/NSObject+Extensions.swift,f
+Sources/Scyther/Extensions/String+Extensions.swift,f
+Sources/Scyther/Extensions/Swizzle.swift,f
+Sources/Scyther/Extensions/UIColor+Extensions.swift,f
+Sources/Scyther/Extensions/UIDevice+Extensions.swift,f
+Sources/Scyther/Extensions/UIFont+Extensions.swift,f
+Sources/Scyther/Extensions/UIImage+Extensions.swift,f
+Sources/Scyther/Extensions/UIImageView+Extensions.swift,f
+Sources/Scyther/Extensions/UITableViewStyle+Extensions.swift,f
+Sources/Scyther/Extensions/UIWindow+Extensions.swift,f
+Sources/Scyther/Extensions/URL+Extensions.swift,f
+Sources/Scyther/Extensions/URLSessionConfiguration+Extensions.swift,f
+Sources/Scyther/Extensions/UserDefaults+Extensions.swift,f
+Sources/Scyther/Models,d
+Sources/Scyther/Models/ActionBlock.swift,f
+Sources/Scyther/Models/DeveloperOption.swift,f
+Sources/Scyther/Models/Row.swift,f
+Sources/Scyther/Models/ScytherGesture.swift,f
+Sources/Scyther/Models/ScytherPreviewable.swift,f
+Sources/Scyther/Models/Section.swift,f
+Sources/Scyther/Models/UITableViewCellStyle.swift,f
+Sources/Scyther/Resources,d
+Sources/Scyther/Resources/Map Routes,d
+Sources/Scyther/Resources/Map Routes/DriveCityToSuburb.gpx,f
+Sources/Scyther/Resources/Map Routes/GenericPlace.gpx,f
+Sources/Scyther/Scyther.swift,f
+Sources/Scyther/User Interface,d
+Sources/Scyther/User Interface/Console Logger,d
+Sources/Scyther/User Interface/Console Logger/ConsoleLoggerViewController.swift,f
+Sources/Scyther/User Interface/Cookie Browser,d
+Sources/Scyther/User Interface/Cookie Browser/Cookie Browser,d
+Sources/Scyther/User Interface/Cookie Browser/Cookie Browser/CookieBrowserViewController.swift,f
+Sources/Scyther/User Interface/Cookie Browser/Cookie Browser/CookieBrowserViewModel.swift,f
+Sources/Scyther/User Interface/Cookie Browser/Cookie Details,d
+Sources/Scyther/User Interface/Cookie Browser/Cookie Details/CookieDetailsViewController.swift,f
+Sources/Scyther/User Interface/Cookie Browser/Cookie Details/CookieDetailsViewModel.swift,f
+Sources/Scyther/User Interface/Data Browser,d
+Sources/Scyther/User Interface/Data Browser/DataBrowserViewController.swift,f
+Sources/Scyther/User Interface/Data Browser/DataBrowserViewModel.swift,f
+Sources/Scyther/User Interface/Data Browser/DataRow.swift,f
+Sources/Scyther/User Interface/Feature Flags,d
+Sources/Scyther/User Interface/Feature Flags/FeatureFlagsViewController.swift,f
+Sources/Scyther/User Interface/Feature Flags/FeatureFlagsViewModel.swift,f
+Sources/Scyther/User Interface/Fonts,d
+Sources/Scyther/User Interface/Fonts/FontsViewController.swift,f
+Sources/Scyther/User Interface/Fonts/FontsViewModel.swift,f
+Sources/Scyther/User Interface/Grid Overlay,d
+Sources/Scyther/User Interface/Grid Overlay/GridOverlayViewController.swift,f
+Sources/Scyther/User Interface/Grid Overlay/GridOverlayViewModel.swift,f
+Sources/Scyther/User Interface/Location Spoofer,d
+Sources/Scyther/User Interface/Location Spoofer/LocationSpooferViewController.swift,f
+Sources/Scyther/User Interface/Location Spoofer/LocationSpooferViewModel.swift,f
+Sources/Scyther/User Interface/Menu,d
+Sources/Scyther/User Interface/Menu/MenuViewController.swift,f
+Sources/Scyther/User Interface/Menu/MenuViewModel.swift,f
+Sources/Scyther/User Interface/Network Logger,d
+Sources/Scyther/User Interface/Network Logger/Log Details View Controller,d
+Sources/Scyther/User Interface/Network Logger/Log Details View Controller/LogDetailsViewController.swift,f
+Sources/Scyther/User Interface/Network Logger/Log Details View Controller/LogDetailsViewModel.swift,f
+Sources/Scyther/User Interface/Network Logger/Log View Controller,d
+Sources/Scyther/User Interface/Network Logger/Log View Controller/NetworkLoggerViewController.swift,f
+Sources/Scyther/User Interface/Network Logger/Log View Controller/NetworkLoggerViewModel.swift,f
+Sources/Scyther/User Interface/Notification Logger,d
+Sources/Scyther/User Interface/Notification Logger/NotificationLoggerViewController.swift,f
+Sources/Scyther/User Interface/Notification Logger/NotificationLoggerViewModel.swift,f
+Sources/Scyther/User Interface/Notification Tester,d
+Sources/Scyther/User Interface/Notification Tester/NotificationTesterViewController.swift,f
+Sources/Scyther/User Interface/Notification Tester/NotificationTesterViewModel.swift,f
+Sources/Scyther/User Interface/Server Configuration,d
+Sources/Scyther/User Interface/Server Configuration/ServerConfigurationViewController.swift,f
+Sources/Scyther/User Interface/Server Configuration/ServerConfigurationViewModel.swift,f
+Sources/Scyther/User Interface/Text Reader,d
+Sources/Scyther/User Interface/Text Reader/TextReaderViewController.swift,f
+Sources/Scyther/User Interface/Touch Visualiser,d
+Sources/Scyther/User Interface/Touch Visualiser/TouchVisualiserViewController.swift,f
+Sources/Scyther/User Interface/Touch Visualiser/TouchVisualiserViewModel.swift,f
+Sources/Scyther/User Interface/UI Previews,d
+Sources/Scyther/User Interface/UI Previews/InterfacePreviewsViewController.swift,f
+Sources/Scyther/User Interface/UI Previews/InterfacePreviewsViewModel.swift,f
+Sources/Scyther/User Interface/User Defaults,d
+Sources/Scyther/User Interface/User Defaults/UserDefaultsViewController.swift,f
+Sources/Scyther/User Interface/User Defaults/UserDefaultsViewModel.swift,f
+Sources/Scyther/Utilities,d
+Sources/Scyther/Utilities/Configuration Switcher,d
+Sources/Scyther/Utilities/Configuration Switcher/ConfigurationSwitcher.swift,f
+Sources/Scyther/Utilities/Configuration Switcher/ServerConfiguration.swift,f
+Sources/Scyther/Utilities/Console Logger,d
+Sources/Scyther/Utilities/Console Logger/ConsoleLogger.swift,f
+Sources/Scyther/Utilities/Cookie Browser,d
+Sources/Scyther/Utilities/Cookie Browser/CookieBrowser.swift,f
+Sources/Scyther/Utilities/Environment Reader,d
+Sources/Scyther/Utilities/Environment Reader/AppEnvironment.swift,f
+Sources/Scyther/Utilities/Interface Tookit,d
+Sources/Scyther/Utilities/Interface Tookit/Grid Overlay,d
+Sources/Scyther/Utilities/Interface Tookit/Grid Overlay/GridOverlay.swift,f
+Sources/Scyther/Utilities/Interface Tookit/InterfaceToolkit.swift,f
+Sources/Scyther/Utilities/Interface Tookit/TopLevelView.swift,f
+Sources/Scyther/Utilities/Interface Tookit/TopLevelViewsWraper.swift,f
+Sources/Scyther/Utilities/Interface Tookit/Touch Visualiser,d
+Sources/Scyther/Utilities/Interface Tookit/Touch Visualiser/TouchView.swift,f
+Sources/Scyther/Utilities/Interface Tookit/Touch Visualiser/TouchVisualiser.swift,f
+Sources/Scyther/Utilities/Interface Tookit/Touch Visualiser/TouchVisualiserConfiguration.swift,f
+Sources/Scyther/Utilities/Interface Tookit/UIView+InterfaceToolkit.swift,f
+Sources/Scyther/Utilities/Interface Tookit/UIWindow+InterfaceToolkit.swift,f
+Sources/Scyther/Utilities/Keychain Browser,d
+Sources/Scyther/Utilities/Keychain Browser/KeychainBrowser.swift,f
+Sources/Scyther/Utilities/Location Spoofer,d
+Sources/Scyther/Utilities/Location Spoofer/CLLocationManager+LocationSpoofer.swift,f
+Sources/Scyther/Utilities/Location Spoofer/GPXParser.swift,f
+Sources/Scyther/Utilities/Location Spoofer/Location.swift,f
+Sources/Scyther/Utilities/Location Spoofer/LocationSpoofer.swift,f
+Sources/Scyther/Utilities/Location Spoofer/Queue.swift,f
+Sources/Scyther/Utilities/Location Spoofer/Route.swift,f
+Sources/Scyther/Utilities/Mocker,d
+Sources/Scyther/Utilities/Mocker/Mocker.swift,f
+Sources/Scyther/Utilities/Network Logger,d
+Sources/Scyther/Utilities/Network Logger/Logger.swift,f
+Sources/Scyther/Utilities/Network Logger/LoggerAuthenticationChallengeSender.swift,f
+Sources/Scyther/Utilities/Network Logger/LoggerFilePath.swift,f
+Sources/Scyther/Utilities/Network Logger/LoggerHTTPModel.swift,f
+Sources/Scyther/Utilities/Network Logger/LoggerHTTPModelManager.swift,f
+Sources/Scyther/Utilities/Network Logger/LoggerNetworkHelper.swift,f
+Sources/Scyther/Utilities/Network Logger/LoggerProtocol.swift,f
+Sources/Scyther/Utilities/Notification Tester,d
+Sources/Scyther/Utilities/Notification Tester/NotificationTester.swift,f
+Sources/Scyther/Utilities/Notification Tester/PushNotification.swift,f
+Sources/Scyther/Utilities/Shunting Yard Resolver,d
+Sources/Scyther/Utilities/Shunting Yard Resolver/LinkedList.swift,f
+Sources/Scyther/Utilities/Shunting Yard Resolver/ShuntingYardResolver.swift,f
+Sources/Scyther/Utilities/Shunting Yard Resolver/Stack.swift,f
+Sources/Scyther/Utilities/Toggler,d
+Sources/Scyther/Utilities/Toggler/Toggle.swift,f
+Sources/Scyther/Utilities/Toggler/Toggler.swift,f
+Tests,d
+Tests/LinuxMain.swift,f
+Tests/ScytherTests,d
+Tests/ScytherTests/ScytherTests.swift,f
+Tests/ScytherTests/Utilities,d
+Tests/ScytherTests/Utilities/Configuration Switcher,d
+Tests/ScytherTests/Utilities/Configuration Switcher/ConfigurationSwitcherTests.swift,f
+Tests/ScytherTests/Utilities/ScytherNetworkHelperTests.swift,f
+Tests/ScytherTests/XCTestManifests.swift,f
+docs,d
+docs/CNAME,f
+docs/Classes.html,f
+docs/Classes,d
+docs/Classes/ConfigurationSwitcher.html,f
+docs/Classes/InterfaceToolkit.html,f
+docs/Classes/Logger.html,f
+docs/Classes/LoggerHTTPModel.html,f
+docs/Classes/LoggerProtocol.html,f
+docs/Classes/NotificationTester.html,f
+docs/Classes/Scyther.html,f
+docs/Classes/ShuntingYardResolver.html,f
+docs/Classes/Toggler.html,f
+docs/Enums.html,f
+docs/Enums,d
+docs/Enums/BuildType.html,f
+docs/Enums/Condition.html,f
+docs/Enums/GridOverlayColorScheme.html,f
+docs/Enums/HTTPModelShortType.html,f
+docs/Enums/Operator.html,f
+docs/Enums/ScytherGesture.html,f
+docs/Extensions.html,f
+docs/Extensions,d
+docs/Extensions/Bool.html,f
+docs/Extensions/Bundle.html,f
+docs/Extensions/Date.html,f
+docs/Extensions/NSNotification.html,f
+docs/Extensions/NSNotification,d
+docs/Extensions/NSNotification/Name.html,f
+docs/Extensions/NSObject.html,f
+docs/Extensions/String.html,f
+docs/Extensions/UIDevice.html,f
+docs/Extensions/UIImage.html,f
+docs/Extensions/UIWindow.html,f
+docs/Protocols.html,f
+docs/Protocols,d
+docs/Protocols/ScytherDelegate.html,f
+docs/Protocols/ScytherPreviewable.html,f
+docs/Structs.html,f
+docs/Structs,d
+docs/Structs/AppEnvironment.html,f
+docs/Structs/DeveloperOption.html,f
+docs/Structs/LinkedList.html,f
+docs/Structs/LinkedList,d
+docs/Structs/LinkedList/Index.html,f
+docs/Structs/LinkedList/Iterator.html,f
+docs/Structs/ServerConfiguration.html,f
+docs/Structs/Stack.html,f
+docs/Structs/Validation.html,f
+docs/Typealiases.html,f
+docs/badge.svg,f
+docs/css,d
+docs/css/highlight.css,f
+docs/css/jazzy.css,f
+docs/docsets,d
+docs/docsets/Scyther.docset,d
+docs/docsets/Scyther.docset/Contents,d
+docs/docsets/Scyther.docset/Contents/Info.plist,f
+docs/docsets/Scyther.docset/Contents/Resources,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/ConfigurationSwitcher.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/InterfaceToolkit.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/Logger.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/LoggerHTTPModel.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/LoggerProtocol.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/NotificationTester.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/Scyther.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/ShuntingYardResolver.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Classes/Toggler.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums/BuildType.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums/Condition.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums/GridOverlayColorScheme.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums/HTTPModelShortType.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums/Operator.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Enums/ScytherGesture.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/Bool.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/Bundle.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/Date.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/NSNotification.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/NSNotification,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/NSNotification/Name.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/NSObject.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/String.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/UIDevice.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/UIImage.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Extensions/UIWindow.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Protocols.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Protocols,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Protocols/ScytherDelegate.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Protocols/ScytherPreviewable.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/AppEnvironment.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/DeveloperOption.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/LinkedList.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/LinkedList,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/LinkedList/Index.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/LinkedList/Iterator.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/ServerConfiguration.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/Stack.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Structs/Validation.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/Typealiases.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/css,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/css/highlight.css,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/css/jazzy.css,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/img,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/img/carat.png,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/img/dash.png,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/img/gh.png,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/img/spinner.gif,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/index.html,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/js,d
+docs/docsets/Scyther.docset/Contents/Resources/Documents/js/jazzy.js,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/js/jazzy.search.js,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/js/jquery.min.js,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/js/lunr.min.js,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/js/typeahead.jquery.js,f
+docs/docsets/Scyther.docset/Contents/Resources/Documents/search.json,f
+docs/docsets/Scyther.docset/Contents/Resources/docSet.dsidx,f
+docs/docsets/Scyther.tgz,f
+docs/img,d
+docs/img/carat.png,f
+docs/img/dash.png,f
+docs/img/gh.png,f
+docs/img/spinner.gif,f
+docs/index.html,f
+docs/js,d
+docs/js/jazzy.js,f
+docs/js/jazzy.search.js,f
+docs/js/jquery.min.js,f
+docs/js/lunr.min.js,f
+docs/js/typeahead.jquery.js,f
+docs/search.json,f
+docs/undocumented.json,f

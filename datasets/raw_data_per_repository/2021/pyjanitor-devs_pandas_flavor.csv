@@ -1,0 +1,14 @@
+.gitignore,f
+LICENSE,f
+MANIFEST.in,f
+README.md,f
+docs,d
+docs/_images,d
+docs/_images/example.png,f
+pandas_flavor,d
+pandas_flavor/__init__.py,f
+pandas_flavor/__version__.py,f
+pandas_flavor/pandas_internals.py,f
+pandas_flavor/register.py,f
+pandas_flavor/xarray.py,f
+setup.py,f

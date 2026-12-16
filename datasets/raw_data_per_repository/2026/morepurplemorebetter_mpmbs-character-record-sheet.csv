@@ -1,0 +1,165 @@
+.gitattributes,f
+.github,d
+.github/FUNDING.yml,f
+.gitignore,f
+LICENSE,f
+README.md,f
+_functions,d
+_functions/AbilityScores.js,f
+_functions/AbilityScores_old.js,f
+_functions/ClassSelection.js,f
+_functions/DomParser.js,f
+_functions/Functions0.js,f
+_functions/Functions1.js,f
+_functions/Functions2.js,f
+_functions/Functions3.js,f
+_functions/FunctionsImport.js,f
+_functions/FunctionsResources.js,f
+_functions/FunctionsSpells.js,f
+_functions/Shutdown.js,f
+_functions/Startup.js,f
+_variables,d
+_variables/Icons.js,f
+_variables/Lists.js,f
+_variables/ListsBackgrounds.js,f
+_variables/ListsClasses.js,f
+_variables/ListsCompanions.js,f
+_variables/ListsCreatures.js,f
+_variables/ListsFeats.js,f
+_variables/ListsGear.js,f
+_variables/ListsMagicItems.js,f
+_variables/ListsPsionics.js,f
+_variables/ListsRaces.js,f
+_variables/ListsSources.js,f
+_variables/ListsSpells.js,f
+additional content syntax,d
+additional content syntax/_common attributes.js,f
+additional content syntax/_common spell list object.js,f
+additional content syntax/adventuring gear - equipment (GearList).js,f
+additional content syntax/adventuring gear - pack (PacksList).js,f
+additional content syntax/adventuring gear - tool (ToolsList).js,f
+additional content syntax/ammunition (AmmoList).js,f
+additional content syntax/armor (ArmourList).js,f
+additional content syntax/class (ClassList)_unfinished.js,f
+additional content syntax/companion template option (CompanionList).js,f
+"additional content syntax/creature, wild shape option (CreatureList).js",f
+additional content syntax/feat (FeatsList).js,f
+additional content syntax/magic item (MagicItemsList).js,f
+additional content syntax/source (SourceList).js,f
+additional content syntax/spell (SpellsList).js,f
+"additional content syntax/v12.999 syntax, if v13 not available",d
+"additional content syntax/v12.999 syntax, if v13 not available/Homebrew Syntax - BackgroundList & BackgroundFeatureList.js",f
+"additional content syntax/v12.999 syntax, if v13 not available/Homebrew Syntax - BackgroundSubList.js",f
+"additional content syntax/v12.999 syntax, if v13 not available/Homebrew Syntax - ClassList.js",f
+"additional content syntax/v12.999 syntax, if v13 not available/Homebrew Syntax - ClassSubList.js",f
+"additional content syntax/v12.999 syntax, if v13 not available/Homebrew Syntax - RaceList.js",f
+"additional content syntax/v12.999 syntax, if v13 not available/Homebrew Syntax - RaceSubList.js",f
+"additional content syntax/v12.999 syntax, if v13 not available/Homebrew Syntax - SpellTable.js",f
+additional content syntax/weapon (WeaponsList).js,f
+additional content,d
+additional content/3rd-party compendium pre-v13,d
+additional content/3rd-party compendium pre-v13/Tal'Dorei Campaign Setting (Critical Role).js,f
+additional content/3rd-party compendium,d
+additional content/3rd-party compendium/Kibbles Compendium of Craft and Creation (v1.1.3).js,f
+additional content/Backgrounds,d
+"additional content/Backgrounds/Apprentice Alchemist [Damion Meany's work, transcribed by PbFarmer].js",f
+"additional content/Backgrounds/Half-Vistani [Sterling Vermin's work, transcribed by Marshall].js",f
+"additional content/Backgrounds/Legendary Lineage [James Introcaso's work, transcribed by James Bowman].js",f
+"additional content/Backgrounds/Primitive Tribal Member [Damion Meany's work, transcribed by PbFarmer].js",f
+"additional content/Backgrounds/Refugee [Goodman Games' work, transcribed by James Bowman].js",f
+additional content/Classes pre-v13,d
+"additional content/Classes pre-v13/Alchemist [DawnforgedCast's work, transcribed by PbFarmer] (incomplete).js",f
+"additional content/Classes pre-v13/Blood Hunter [Matthew Mercer's work, transcribed by Darryl & MPMB].js",f
+"additional content/Classes pre-v13/Cardcaster [EN World En5ider, transcribed by MPMB].js",f
+"additional content/Classes pre-v13/Justiciar [Ross Leiser's work, transcribed by MPMB].js",f
+"additional content/Classes pre-v13/Shadowcaster [lysian09's work, transcribed by MPMB].js",f
+"additional content/Classes pre-v13/Shaman [Michael Wolf's work, transcribed by Derek, Fourleafclov, MPMB].js",f
+additional content/Classes,d
+"additional content/Classes/Battlemage [Luke Arndt's work, transcribed by MPMB].js",f
+"additional content/Classes/Blood Hunter 2020 [Matthew Mercer's work, transcribed by Smashman & MPMB].js",f
+"additional content/Classes/Dragon Knight [Rain-Junkie's work, transcribed by MPMB].js",f
+"additional content/Classes/Elementalist [2CGaming's work, transcribed by MPMB].js",f
+"additional content/Classes/Furycrafter [Cryyl's work, transcribed by MPMB].js",f
+"additional content/Classes/Improved Artificer [XP to Level 3, transcribed by MPMB].js",f
+"additional content/Classes/Warlord [Schwalb's work, transcribed by Ross Ramsay & MPMB].js",f
+"additional content/Classes/Warmage [MFoV, transcribed by MPMB].js",f
+"additional content/Classes/Witch [William Russell's work, transcribed by MPMB].js",f
+"additional content/Classes/Witch [Zarieth's work, transcribed by MPMB].js",f
+additional content/Feats,d
+"additional content/Feats/Greatest Secrets [EN World EN5ider, transcribed by MPMB].js",f
+additional content/Feats/Heartbreaker [by Derek].js,f
+additional content/Gear,d
+"additional content/Gear/Expanded Armory & Gear [Jason Mendell's work, transcribed by MPMB].js",f
+"additional content/Gear/Nature's Ward (magic item) [homebrew, transcribed by MPMB].js",f
+"additional content/Gear/Sun Blade, but for all sword types [homebrew, transcribed by MPMB].js",f
+additional content/Races,d
+"additional content/Races/Abishai [GarzettDragon's work, transcribed by MPMB].js",f
+"additional content/Races/Awakened Ooze [RedCxy's work, transcribed by MPMB].js",f
+"additional content/Races/Awakened Undead, 5 subraces & 2 feats [Walrock Homebrew's work, transcribed by MPMB].js",f
+"additional content/Races/Canim [Cryyl's work, transcribed by MPMB].js",f
+"additional content/Races/Dhampir [DanDwiki, transcribed by MPMB].js",f
+"additional content/Races/Doppelganger [D&D Beyond, transcribed by MPMB].js",f
+"additional content/Races/Faerie Dragon [DanDwiki, transcribed by MPMB].js",f
+"additional content/Races/Genasi - Nature, Storm [Azure876's work, transcribed by MPMB].js",f
+"additional content/Races/Goblin - Cave, Frost, Mountain, River [Azure876's work, transcribed by MPMB].js",f
+"additional content/Races/Greater Dragonborn [CaelReader's work, transcribed by MPMB].js",f
+"additional content/Races/Hedgehog Folk [D&D Beyond, transcribed by MPMB].js",f
+"additional content/Races/Kitsune [Azure876's work, transcribed by MPMB].js",f
+"additional content/Races/Kitsune [Marshall Miller's work, transcribed by Murray].js",f
+additional content/Races/Merfolk Erectus [by Snutze].js,f
+"additional content/Races/Merfolk, with 4 subraces [by Sarixis].js",f
+"additional content/Races/Nature Genasi [LocalArchLich's work, transcribed by MPMB].js",f
+"additional content/Races/Nimblewright [Mirt's Undermountain Survival Guide, transcribed by MPMB].js",f
+"additional content/Races/Pandaran [by Rodolfo, transcribed by MPMB].js",f
+"additional content/Races/Rabbitfolk [DanDwiki, transcribed by MPMB].js",f
+"additional content/Races/Satyr [u_berklain182's work, transcribed by MPMB].js",f
+"additional content/Races/Shade, with 2 subraces [Jeremy Forbing's work, transcribed by MPMB].js",f
+"additional content/Races/Sojourner Dwarf [Goodman Games' work, transcribed by James Bowman].js",f
+"additional content/Races/Soulbound [Greypilgrim333's work, transcribed by MPMB].js",f
+additional content/Races/Variant - Half-Elf (Fey Step) [by Mike].js,f
+additional content/Spells,d
+"additional content/Spells/Erandreg's Tome of Forbidden Arcana [EN World EN5ider, transcribed by MPMB].js",f
+"additional content/Spells/Leoven's Icy Grip [Huruk's work, transcribed by MPMB].js",f
+additional content/Subclasses pre-v13,d
+"additional content/Subclasses pre-v13/Bard - College of Bladesingers [Steven Ross' work, transcribed by MPMB].js",f
+additional content/Subclasses pre-v13/Bard - College of Mourning [by Derek].js,f
+"additional content/Subclasses pre-v13/Bard - College of the Maestro [Matthew Mercer's work, transcribed by MPMB].js",f
+"additional content/Subclasses pre-v13/Cleric - Fate Domain [Cody Faulk's work, transcribed by MPMB].js",f
+"additional content/Subclasses pre-v13/Druid - Circle of the Deathbloom [Stray Chow Chow's work, transcribed by MPMB].js",f
+"additional content/Subclasses pre-v13/Druid - Circle of the Fountain [Stray Chow Chow's work, transcribed by MPMB].js",f
+"additional content/Subclasses pre-v13/Druid - Circle of the Wyrm [YouCanTry's work, transcribed by MPMB].js",f
+additional content/Subclasses pre-v13/Fighter - Alchemical Archer [by Zyndr].js,f
+"additional content/Subclasses pre-v13/Fighter - Amazon [Caio Sandy's work, transcribed by Galim & MPMB].js",f
+"additional content/Subclasses pre-v13/Fighter - Brute [Submortimer's work, transcribed by MPMB].js",f
+"additional content/Subclasses pre-v13/Fighter - Gunslinger v1.2 [Matthew Mercer's work, transcribed by SoilentBrad & MPMB].js",f
+"additional content/Subclasses pre-v13/Fighter - Gunslinger v1.3 [Matthew Mercer's work, transcribed by many].js",f
+additional content/Subclasses pre-v13/Fighter - Pact Knight [by Wizzard].js,f
+additional content/Subclasses pre-v13/Monk - Swordsage [by Wizzard].js,f
+"additional content/Subclasses pre-v13/Monk - Way of the Four Elements, Remastered [SpiketailDrake's work, transcribed by AKA_Sketch & MPMB].js",f
+"additional content/Subclasses pre-v13/Paladin - Oath of Unyielding [BoltNine's work, transcribed by Howard].js",f
+"additional content/Subclasses pre-v13/Paladin - Oath of Weave [DMs Guild, transcribed by MPMB].js",f
+additional content/Subclasses pre-v13/Ranger - Corsair [by Wizzard].js,f
+additional content/Subclasses pre-v13/Rogue - Field Support [by Monty].js,f
+"additional content/Subclasses pre-v13/Rogue - Shadowdancer [incrediblehulf's work, transcribed by Layton & MPMB].js",f
+additional content/Subclasses pre-v13/Rogue - Spellwarp Sniper [by Subpar77].js,f
+"additional content/Subclasses pre-v13/Rogue - Thieving Magpie [Firebringeraxel's work, transcribed by TwoHeadedBoy].js",f
+additional content/Subclasses pre-v13/Sorcerer - Blood of the Primordials [by Cain].js,f
+"additional content/Subclasses pre-v13/Sorcerer - Spellfire Channeler [DMs Guild, transcribed by MPMB].js",f
+additional content/Subclasses pre-v13/Warlock - Black Powder [by Wizzard].js,f
+additional content/Subclasses pre-v13/Warlock - Inner Darkness [by Wizzard].js,f
+"additional content/Subclasses pre-v13/Warlock - the Big, Bad Wolf [A.T. Craven's work, transcribed by MPMB].js",f
+"additional content/Subclasses pre-v13/Warlock - the Dead King [DanDwiki, transcribed by MPMB].js",f
+"additional content/Subclasses pre-v13/Wizard - Blood Magic (v2) [Joshua Raynack's work, transcribed by MPMB].js",f
+additional content/Subclasses,d
+"additional content/Subclasses/Artificer - Warsmith [KibblesTasty, transcribed by MPMB].js",f
+"additional content/Subclasses/Barbarian - Path of the Brawler [Matt Stigler's work, transcribed by MPMB].js",f
+"additional content/Subclasses/Barbarian - Path of the Sacred Kin [XLNtEE, transcribed by MPMB].js",f
+"additional content/Subclasses/Cleric - Plague Domain [BalthasarBarikdral's work, transcribed by MPMB].js",f
+additional content/Subclasses/Fighter - Black Lion Knight [by Tyler].js,f
+"additional content/Subclasses/Fighter - Runeguard [DMs Guild, transcribed by MPMB].js",f
+"additional content/Subclasses/Fighter - Tactician [Joshua Bramlett's work, transcribed by Vypir & MPMB].js",f
+"additional content/Subclasses/Monk - Way of the Jedi [SpiketailDrake's work, transcribed by Lily K. & MPMB].js",f
+"additional content/Subclasses/Paladin - Hammer of Moradin [MFoV, transcribed by MPMB].js",f
+"additional content/Subclasses/Paladin - Oath of Apathy [DMs Guild, transcribed by MPMB].js",f
+"additional content/Subclasses/Warlock - Lolth [Mike Mearls' tweet, transcribed by MPMB].js",f
+"additional content/Subclasses/Wizard - Spell-Stained [Euphonetics work, transcribed by MPMB].js",f

@@ -1,0 +1,140 @@
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.gitignore,f
+.vscode-test.mjs,f
+.vscode,d
+.vscode/extensions.json,f
+.vscode/launch.json,f
+.vscode/tasks.json,f
+.vscodeignore,f
+CHANGELOG.md,f
+CLAUDE.md,f
+INSTALL.md,f
+LICENSE,f
+PRD.md,f
+README.md,f
+README.zh-CN.md,f
+README.zh-TW.md,f
+agent swarm.md,f
+docs,d
+docs/assets,d
+docs/assets/api.png,f
+docs/assets/mcp.png,f
+docs/assets/token.png,f
+docs/assets/ui.png,f
+docs/md,d
+docs/md/Claude Code NewSDK.md,f
+docs/md/Claude Code OldSDK.md,f
+docs/md/NewSDK,d
+docs/md/NewSDK/Claude API Overview.md,f
+docs/md/NewSDK/Compaction.md,f
+docs/md/NewSDK/Custom Tools.md,f
+docs/md/NewSDK/Error Codes.md,f
+docs/md/NewSDK/Handling Permissions.md,f
+docs/md/NewSDK/Headless mode.md,f
+docs/md/NewSDK/Hooks Guide.md,f
+docs/md/NewSDK/MCP in the SDK.md,f
+docs/md/NewSDK/Models Reference.md,f
+docs/md/NewSDK/Modifying system prompts.md,f
+docs/md/NewSDK/Prompt Caching.md,f
+docs/md/NewSDK/Python SDK reference.md,f
+docs/md/NewSDK/Session Management.md,f
+docs/md/NewSDK/Skills.md,f
+docs/md/NewSDK/Slash Commands in the SDK.md,f
+docs/md/NewSDK/Streaming Input.md,f
+docs/md/NewSDK/Structured Outputs.md,f
+docs/md/NewSDK/Subagents in the SDK.md,f
+docs/md/NewSDK/Thinking and Effort.md,f
+docs/md/NewSDK/Todo Lists.md,f
+docs/md/NewSDK/Tracking Costs and Usage.md,f
+docs/md/NewSDK/TypeScript SDK reference.md,f
+eslint.config.mjs,f
+icon.png,f
+package-lock.json,f
+package.json,f
+scripts,d
+scripts/probe-gemini.js,f
+scripts/probe-mcp-initialized.mjs,f
+scripts/test-gemini-adc.mjs,f
+specs,d
+specs/updatePRD-consolidated.md,f
+specs/updatePRDv1-PLAN.md,f
+specs/updatePRDv1.md,f
+specs/updatePRDv2-PLAN.md,f
+specs/updatePRDv2.md,f
+specs/updatePRDv3-PLAN.md,f
+specs/updatePRDv3.md,f
+specs/updatePRDv4-PLAN.md,f
+specs/updatePRDv4.md,f
+specs/updatePRDv5-PLAN.md,f
+specs/updatePRDv5.md,f
+specs/updatePRDv6-PLAN.md,f
+specs/updatePRDv6.md,f
+specs/updatePRDv7-PLAN.md,f
+specs/updatePRDv7.md,f
+src,d
+src/extension.ts,f
+src/managers,d
+src/managers/BackupManager.ts,f
+src/managers/ConversationManager.ts,f
+src/managers/CustomCommandsManager.ts,f
+src/managers/FileOperationsManager.ts,f
+src/managers/OperationTracker.ts,f
+src/managers/UndoRedoManager.ts,f
+src/managers/WindowsCompatibility.ts,f
+src/managers/config,d
+src/managers/config/ApiConfigManager.ts,f
+src/managers/config/ConfigurationManagerFacade.ts,f
+src/managers/config/McpConfigManager.ts,f
+src/managers/config/VsCodeConfigManager.ts,f
+src/managers/config/index.ts,f
+src/managers/operations,d
+src/managers/operations/BaseOperationStrategy.ts,f
+src/managers/operations/IOperationStrategy.ts,f
+src/managers/operations/OperationStrategyRegistry.ts,f
+src/managers/operations/index.ts,f
+src/managers/operations/strategies,d
+src/managers/operations/strategies/BashCommandStrategy.ts,f
+src/managers/operations/strategies/DirectoryCreateStrategy.ts,f
+src/managers/operations/strategies/DirectoryDeleteStrategy.ts,f
+src/managers/operations/strategies/FileCreateStrategy.ts,f
+src/managers/operations/strategies/FileDeleteStrategy.ts,f
+src/managers/operations/strategies/FileEditStrategy.ts,f
+src/managers/operations/strategies/FileRenameStrategy.ts,f
+src/providers,d
+src/providers/ClaudeChatProvider.ts,f
+src/providers/ClaudeChatViewProvider.ts,f
+src/services,d
+src/services/ClaudeProcessService.ts,f
+src/services/DebugLogger.ts,f
+src/services/HooksConfigManager.ts,f
+src/services/MessageProcessor.ts,f
+src/services/OperationPreview.ts,f
+src/services/PluginManager.ts,f
+src/services/SecretService.ts,f
+src/services/SkillManager.ts,f
+src/services/StatisticsCache.ts,f
+src/test,d
+src/test/HooksConfigManager.test.ts,f
+src/types,d
+src/types/Operation.ts,f
+src/ui-loader.ts,f
+src/ui-v2,d
+src/ui-v2/getBodyContent.ts,f
+src/ui-v2/index.ts,f
+src/ui-v2/ui-script.ts,f
+src/utils,d
+src/utils/EnvironmentChecker.ts,f
+src/utils/configUtils.ts,f
+src/utils/constants.ts,f
+src/utils/mcpPrompts.ts,f
+src/utils/npmFinder.ts,f
+src/utils/utils.ts,f
+test-hooks,d
+test-hooks/README-hooks-test.md,f
+test-hooks/stop-hook.sh,f
+test-hooks/test-hook.sh,f
+tsconfig.json,f

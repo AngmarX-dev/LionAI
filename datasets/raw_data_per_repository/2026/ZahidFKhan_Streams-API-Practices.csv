@@ -1,0 +1,179 @@
+.github,d
+.github/copilot-instructions.md,f
+.github/prompts,d
+.github/prompts/smart-renaming.prompt.md,f
+.github/prompts/upgrade-dependencies.prompt.md,f
+.github/workflows,d
+.github/workflows/maven.yml,f
+.gitignore,f
+LICENSE,f
+README.md,f
+SECURITY.md,f
+TOPICS.md,f
+pom.xml,f
+src,d
+src/test,d
+src/test/java,d
+src/test/java/com,d
+src/test/java/com/github,d
+src/test/java/com/github/streams,d
+src/test/java/com/github/streams/learn,d
+src/test/java/com/github/streams/learn/concepts,d
+src/test/java/com/github/streams/learn/concepts/A What Is A Stream?.md,f
+src/test/java/com/github/streams/learn/concepts/B Characteristics Of A Stream.md,f
+src/test/java/com/github/streams/learn/concepts/C Structure Of A Stream Pipeline.md,f
+src/test/java/com/github/streams/learn/concepts/D How To Create A Stream?.md,f
+src/test/java/com/github/streams/learn/concepts/E Primitive Streams.md,f
+src/test/java/com/github/streams/learn/concepts/F Stream Vs Collection.md,f
+src/test/java/com/github/streams/learn/concepts/G Intermediate Vs Terminal Operations.md,f
+src/test/java/com/github/streams/learn/concepts/H Lazy Evaluation.md,f
+src/test/java/com/github/streams/learn/concepts/I Single Use Streams.md,f
+src/test/java/com/github/streams/learn/concepts/J Optional Results.md,f
+src/test/java/com/github/streams/learn/concepts/K When NOT To Use Streams API?.md,f
+src/test/java/com/github/streams/learn/concepts/L What is a downstream?.md,f
+src/test/java/com/github/streams/learn/gatherers,d
+src/test/java/com/github/streams/learn/gatherers/A. Why to use Gatherer?.md,f
+src/test/java/com/github/streams/learn/gatherers/B. What is a Gatherer?.md,f
+src/test/java/com/github/streams/learn/gatherers/C. When to use Custom Gatherer?.md,f
+src/test/java/com/github/streams/learn/gatherers/D. Inbuilt Gatherers.md,f
+src/test/java/com/github/streams/learn/intermediate_operations,d
+src/test/java/com/github/streams/learn/intermediate_operations/A Filter.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/B Map.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/C Flat Map.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/D Distinct.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/E Sorted.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/F Peek.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/G Limit.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/H Skip.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/I Take While.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/J Drop While.md,f
+src/test/java/com/github/streams/learn/intermediate_operations/K Map Multi.md,f
+src/test/java/com/github/streams/learn/terminal_operations,d
+src/test/java/com/github/streams/learn/terminal_operations/A Count.md,f
+src/test/java/com/github/streams/learn/terminal_operations/B For Each.md,f
+src/test/java/com/github/streams/learn/terminal_operations/C For Each Ordered.md,f
+src/test/java/com/github/streams/learn/terminal_operations/D To Array.md,f
+src/test/java/com/github/streams/learn/terminal_operations/E Min.md,f
+src/test/java/com/github/streams/learn/terminal_operations/F Max.md,f
+src/test/java/com/github/streams/learn/terminal_operations/G Any Match?.md,f
+src/test/java/com/github/streams/learn/terminal_operations/H All Match?.md,f
+src/test/java/com/github/streams/learn/terminal_operations/I None Match?.md,f
+src/test/java/com/github/streams/learn/terminal_operations/J Find First?.md,f
+src/test/java/com/github/streams/learn/terminal_operations/K Find Any?.md,f
+src/test/java/com/github/streams/learn/terminal_operations/L Reduce.md,f
+src/test/java/com/github/streams/learn/terminal_operations/M Collect.md,f
+src/test/java/com/github/streams/practice,d
+src/test/java/com/github/streams/practice/a_easy_problems,d
+src/test/java/com/github/streams/practice/a_easy_problems/numbers,d
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/A_CountEvenNumbers.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/B_MapCelsiusToFahrenheit.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/C_UniqueEmailAddresses.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/D_ValidNumbersOnly.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/E_RemoveDuplicates.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/EasyNumbersProblemSolution.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/F_AscendingNumberValue.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/G_DescendingNumberValue.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/H_ReverseANumber.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/J_MeanOfNumbers.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/K_IntArray2DToListConverter.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/N_GroupingOfNumbersTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/data,d
+src/test/java/com/github/streams/practice/a_easy_problems/numbers/data/DummyData.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings,d
+src/test/java/com/github/streams/practice/a_easy_problems/strings/A_MatchesNoOfVowelsTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/B_LargestWordTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/C_LengthOfCityTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/D_NumberOfOccurencesOfEachCharacterTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/E_NumberOfOccurencesOfEachWordTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/F_ConcatenationOfStrings.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/G_RemoveDuplicateCharactersTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/H_ReverseStringWithSpecialCharactersTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/I_SecondHighestWordTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/J_SortListBasedOn2ndCharacterTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/K_FindDuplicateStrings.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/L_ConvertListOfCharactersToString.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/M_UpperCaseOddLengthWords.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/N_FirstNonRepeatingCharacterTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/O_UniqueEmailCount.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/P_WordWithMaxNumberOfVowelsTest.java,f
+src/test/java/com/github/streams/practice/a_easy_problems/strings/StringProblemsSolution.java,f
+src/test/java/com/github/streams/practice/b_medium_problems,d
+src/test/java/com/github/streams/practice/b_medium_problems/ProblemSolutions.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee,d
+src/test/java/com/github/streams/practice/b_medium_problems/employee/A_MinSalaryInEachDept.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/B_MaxSalaryInEachDept.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/C_SumOfSalaryInEachDept.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/D_NumberOfEmployeeInEachDept.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/E_EmployeesBelongToEachDept.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/F_ManagerWithMaxEmployees.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/G_EmployeesWhoWorkedOnMostProject.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore,d
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related,d
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related/Department.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related/Employee.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related/Identity.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related/Project.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related/dummy_data,d
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related/dummy_data/DummyEmployees.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/employee/ignore/domain_related/dummy_data/DummyProjects.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers,d
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/A_SumOfNumbers.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/B_SumOfUniqueNumbers.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/C_SumOfDigits.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/D_ValidNumbersOnly.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/F_AscendingNumberValue.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/G_DescendingNumberValue.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/H_ReverseANumber.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/I_SegregateEvenOddNumbers.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/J_MeanOfNumbers.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/K_IntArray2DToListConverter.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/L_GenerateInfinitePrimeNumberStream.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/MediumNumbersProblemSolution.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/N_GroupingOfNumbersTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/data,d
+src/test/java/com/github/streams/practice/b_medium_problems/numbers/data/DummyData.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings,d
+src/test/java/com/github/streams/practice/b_medium_problems/strings/A_MatchesNoOfVowelsTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/B_LargestWordTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/C_LengthOfCityTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/D_NumberOfOccurencesOfEachCharacterTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/E_NumberOfOccurencesOfEachWordTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/F_ConcatenationOfStrings.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/G_RemoveDuplicateCharactersTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/H_ReverseStringWithSpecialCharactersTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/I_SecondHighestWordTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/J_SortListBasedOn2ndCharacterTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/K_FindDuplicateStrings.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/L_ConvertListOfCharactersToString.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/M_UpperCaseOddLengthWords.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/N_FirstNonRepeatingCharacterTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/O_UniqueEmailCount.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/P_WordWithMaxNumberOfVowelsTest.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/Q_FrequentVowelPlusConstant.java,f
+src/test/java/com/github/streams/practice/b_medium_problems/strings/StringProblemsSolution.java,f
+src/test/java/com/github/streams/practice/c_hard_problems,d
+src/test/java/com/github/streams/practice/c_hard_problems/numbers,d
+src/test/java/com/github/streams/practice/c_hard_problems/numbers/A_GenerateAPrimeNumberStream.java,f
+src/test/java/com/github/streams/practice/c_hard_problems/numbers/B_LengthOfLargestConsecutiveSequence.java,f
+src/test/java/com/github/streams/practice/c_hard_problems/numbers/HardNumbersProblemSolution.java,f
+src/test/java/com/github/streams/practice/functional_interfaces,d
+src/test/java/com/github/streams/practice/functional_interfaces/A_PredicateTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/B_FunctionTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/C_ConsumerTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/D_SupplierTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/E_BiFunctionTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/F_ComparatorTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/G_RunnableTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/solutions,d
+src/test/java/com/github/streams/practice/functional_interfaces/solutions/A_Lambdas.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/solutions/B_Comparators.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/solutions/C_DefaultMethodsTest.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/solutions/D_SimpleStreams.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/solutions/E_IntermediateStreams.java,f
+src/test/java/com/github/streams/practice/functional_interfaces/solutions/F_AdvancedStreams.java,f
+src/test/java/com/github/streams/practice/gatherers,d
+src/test/java/com/github/streams/practice/gatherers/ScanTest.java,f
+src/test/java/com/github/streams/practice/gatherers/WindowFixedTest.java,f
+src/test/java/module-info-ignore.java,f
+src/test/resources,d
+src/test/resources/SonnetI.txt,f

@@ -1,0 +1,86 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/добавление-изменение-доменов--ip-.md,f
+.github/workflows,d
+.github/workflows/build.yml,f
+.github/workflows/main.yml,f
+.github/workflows/manual.yml,f
+LICENSE,f
+README.md,f
+community.lst,f
+community_ips.lst,f
+discord_ips.lst,f
+domains_all.lst,f
+ipsum.lst,f
+ooni_domains.lst,f
+src,d
+src/bird2_converter.py,f
+src/qc_domains.lst,f
+src/reprioritize_domains.py,f
+src/sing-box-files,d
+src/sing-box-files/generate-geoip-geosite,f
+src/sing-box-files/sourceRefilter.json,f
+src/step 5 ooni list,d
+src/step 5 ooni list/.idea,d
+src/step 5 ooni list/.idea/.gitignore,f
+src/step 5 ooni list/.idea/.name,f
+src/step 5 ooni list/.idea/inspectionProfiles,d
+src/step 5 ooni list/.idea/inspectionProfiles/profiles_settings.xml,f
+src/step 5 ooni list/.idea/misc.xml,f
+src/step 5 ooni list/.idea/modules.xml,f
+src/step 5 ooni list/.idea/step 5 ooni list.iml,f
+src/step 5 ooni list/.idea/vcs.xml,f
+src/step 5 ooni list/discord_all_ips.json,f
+src/step 5 ooni list/discord_ips.lst,f
+src/step 5 ooni list/discord_parse.py,f
+src/step 5 ooni list/domain_sum.py,f
+src/step 5 ooni list/ip_4files_sum.py,f
+src/step 5 ooni list/ooni_list.py,f
+src/step 5 ooni list/resolver_community.py,f
+src/step 5 ooni list/resolver_ooni.py,f
+src/step 6 temp - summarization and ASN CIDRs.py,f
+src/step1-download-and-word-filter.py,f
+src/step2-availability-check.py,f
+src/step3-content-check.py,f
+src/step4-domain-resolver.py,f
+src/xray-geoip,d
+src/xray-geoip/config.json,f
+src/xray-geoip/go.mod,f
+src/xray-geoip/go.sum,f
+src/xray-geoip/init.go,f
+src/xray-geoip/lib,d
+src/xray-geoip/lib/common.go,f
+src/xray-geoip/lib/config.go,f
+src/xray-geoip/lib/container.go,f
+src/xray-geoip/lib/converter.go,f
+src/xray-geoip/lib/entry.go,f
+src/xray-geoip/lib/error.go,f
+src/xray-geoip/lib/instance.go,f
+src/xray-geoip/lib/lib.go,f
+src/xray-geoip/main.go,f
+src/xray-geoip/plugin,d
+src/xray-geoip/plugin/dbip,d
+src/xray-geoip/plugin/dbip/country_mmdb_in.go,f
+src/xray-geoip/plugin/maxmind,d
+src/xray-geoip/plugin/maxmind/country_csv_in.go,f
+src/xray-geoip/plugin/maxmind/country_mmdb_in.go,f
+src/xray-geoip/plugin/plaintext,d
+src/xray-geoip/plugin/plaintext/text_in.go,f
+src/xray-geoip/plugin/plaintext/text_out.go,f
+src/xray-geoip/plugin/special,d
+src/xray-geoip/plugin/special/cutter.go,f
+src/xray-geoip/plugin/special/private.go,f
+src/xray-geoip/plugin/special/test.go,f
+src/xray-geoip/plugin/v2ray,d
+src/xray-geoip/plugin/v2ray/dat_in.go,f
+src/xray-geoip/plugin/v2ray/dat_out.go,f
+src/xray-geoip/plugin/v2ray/geoip.pb.go,f
+src/xray-geoip/plugin/v2ray/geoip.proto,f
+src/xray-geosite,d
+src/xray-geosite/go.mod,f
+src/xray-geosite/go.sum,f
+src/xray-geosite/main.go,f
+sum,d
+sum/input,d
+sum/input/domains.lst,f
+sum/input/ip.lst,f

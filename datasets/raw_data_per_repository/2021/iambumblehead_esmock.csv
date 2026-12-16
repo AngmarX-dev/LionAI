@@ -1,0 +1,35 @@
+.eslintrc.json,f
+.github,d
+.github/workflows,d
+.github/workflows/lint.yml,f
+.github/workflows/node.js.yml,f
+.github/workflows/npm-publish.yml,f
+.gitignore,f
+CHANGELOG.md,f
+LICENSE,f
+README.md,f
+package.json,f
+spec,d
+spec/ava,d
+spec/ava/esmock.ava.only.spec.js,f
+spec/ava/esmock.ava.spec.js,f
+spec/local,d
+spec/local/env.js,f
+spec/local/exampleMJS.mjs,f
+spec/local/exportsMain.js,f
+spec/local/main.js,f
+spec/local/mainUtil.js,f
+spec/local/mainUtilNamedExports.js,f
+spec/local/space in path,d
+spec/local/space in path/wild-file.js,f
+spec/local/usesCoreModule.js,f
+spec/local/usesInlineImport.mjs,f
+spec/local/usesObjectModule.js,f
+spec/local/usesmjsModule.js,f
+spec/uvu,d
+spec/uvu/esmock.uvu.spec.js,f
+src,d
+src/esmock.js,f
+src/esmockCache.js,f
+src/esmockLoader.mjs,f
+src/esmockModule.js,f

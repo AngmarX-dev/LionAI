@@ -1,0 +1,402 @@
+.gitignore,f
+CHANGES.txt,f
+Contributions,d
+Contributions/GenericWrapper,d
+Contributions/GenericWrapper/VirtualTreeWrapper.pas,f
+Delphinus.Info.json,f
+Delphinus.Install.json,f
+Demos,d
+Demos/Advanced,d
+Demos/Advanced/Advanced.dpr,f
+Demos/Advanced/Advanced.dproj,f
+Demos/Advanced/AlignDemo.dfm,f
+Demos/Advanced/AlignDemo.pas,f
+Demos/Advanced/DrawTreeDemo.dfm,f
+Demos/Advanced/DrawTreeDemo.pas,f
+Demos/Advanced/Editors.pas,f
+Demos/Advanced/ExtraRes.rc,f
+Demos/Advanced/GeneralAbilitiesDemo.dfm,f
+Demos/Advanced/GeneralAbilitiesDemo.pas,f
+Demos/Advanced/GridDemo.dfm,f
+Demos/Advanced/GridDemo.pas,f
+Demos/Advanced/HeaderCustomDrawDemo.dfm,f
+Demos/Advanced/HeaderCustomDrawDemo.pas,f
+Demos/Advanced/Main.dfm,f
+Demos/Advanced/Main.pas,f
+Demos/Advanced/MultilineDemo.dfm,f
+Demos/Advanced/MultilineDemo.pas,f
+Demos/Advanced/PropertiesDemo.dfm,f
+Demos/Advanced/PropertiesDemo.pas,f
+Demos/Advanced/Res,d
+Demos/Advanced/Res/Arabic.uni,f
+Demos/Advanced/Res/Background.bmp,f
+Demos/Advanced/Res/Background2.bmp,f
+Demos/Advanced/Res/Book.bmp,f
+Demos/Advanced/Res/Chart.bmp,f
+Demos/Advanced/Res/Chinese.bmp,f
+Demos/Advanced/Res/Clipboard.bmp,f
+Demos/Advanced/Res/Cyrillic.bmp,f
+Demos/Advanced/Res/Earth.bmp,f
+Demos/Advanced/Res/Exit.bmp,f
+Demos/Advanced/Res/Eye.bmp,f
+Demos/Advanced/Res/Fist.bmp,f
+Demos/Advanced/Res/ForeignStrings.rc,f
+Demos/Advanced/Res/Greek.uni,f
+Demos/Advanced/Res/Header.bmp,f
+Demos/Advanced/Res/Hebrew.uni,f
+Demos/Advanced/Res/Image list 24x24.bmp,f
+Demos/Advanced/Res/Image list 32x32.bmp,f
+Demos/Advanced/Res/Lorem ipsum.uni,f
+Demos/Advanced/Res/Multiline.bmp,f
+Demos/Advanced/Res/Omega.bmp,f
+Demos/Advanced/Res/Paintbrush.bmp,f
+Demos/Advanced/Res/Sheets.bmp,f
+Demos/Advanced/Res/Transcriptions.bmp,f
+Demos/Advanced/Res/XP.bmp,f
+Demos/Advanced/SpeedDemo.dfm,f
+Demos/Advanced/SpeedDemo.pas,f
+Demos/Advanced/States.dfm,f
+Demos/Advanced/States.pas,f
+Demos/Advanced/VisibilityDemo.dfm,f
+Demos/Advanced/VisibilityDemo.pas,f
+Demos/Advanced/WindowsXPStyleDemo.dfm,f
+Demos/Advanced/WindowsXPStyleDemo.pas,f
+Demos/Advanced/mainicon.ico,f
+Demos/CBuilderMinimal,d
+Demos/CBuilderMinimal/CBMinimal.cbproj,f
+Demos/CBuilderMinimal/CBMinimal.cpp,f
+Demos/CBuilderMinimal/CBMinimalPCH1.h,f
+Demos/CBuilderMinimal/main.cpp,f
+Demos/CBuilderMinimal/main.dfm,f
+Demos/CBuilderMinimal/main.h,f
+Demos/Interfaces,d
+Demos/Interfaces/charityevents.dpr,f
+Demos/Interfaces/charityevents.dproj,f
+Demos/Interfaces/modelviewform.dfm,f
+Demos/Interfaces/modelviewform.pas,f
+Demos/Interfaces/myeventdata.pas,f
+Demos/Interfaces/myevents.pas,f
+Demos/Minimal,d
+Demos/Minimal/Main.dfm,f
+Demos/Minimal/Main.pas,f
+Demos/Minimal/Minimal.dpr,f
+Demos/Minimal/Minimal.dproj,f
+Demos/OLE,d
+Demos/OLE/Main.dfm,f
+Demos/OLE/Main.pas,f
+Demos/OLE/OLE.dpr,f
+Demos/OLE/OLE.dproj,f
+Demos/OLE/Res,d
+Demos/OLE/Res/Extra.res,f
+Demos/OLE/Res/Text.rtf,f
+Demos/Objects,d
+Demos/Objects/MVCDemo.dpr,f
+Demos/Objects/MVCDemo.dproj,f
+Demos/Objects/MVCDemoMain.dfm,f
+Demos/Objects/MVCDemoMain.pas,f
+Demos/Objects/MVCPanel.pas,f
+Demos/Objects/MVCTypes.pas,f
+Design,d
+Design/VirtualTrees.dcr,f
+Design/VirtualTreesReg.pas,f
+Help,d
+Help/Source,d
+Help/Source/Images,d
+Help/Source/Images/Background.bmp,f
+Help/Source/Images/Background.jpg,f
+Help/Source/Images/Big folder.bmp,f
+Help/Source/Images/Big folder.jpg,f
+Help/Source/Images/Blue star.bmp,f
+Help/Source/Images/Blue star.jpg,f
+Help/Source/Images/ButtonFillModes.bmp,f
+Help/Source/Images/ButtonFillModes.jpg,f
+Help/Source/Images/Check images overview.bmp,f
+Help/Source/Images/Check images overview.jpg,f
+Help/Source/Images/CheckDark.bmp,f
+Help/Source/Images/CheckDark.jpg,f
+Help/Source/Images/CheckLight.bmp,f
+Help/Source/Images/CheckLight.jpg,f
+Help/Source/Images/Checker150.bmp,f
+Help/Source/Images/Checker150.jpg,f
+Help/Source/Images/Class 2.bmp,f
+Help/Source/Images/Class 2.jpg,f
+Help/Source/Images/Clock.bmp,f
+Help/Source/Images/Clock.jpg,f
+Help/Source/Images/Constant 2.bmp,f
+Help/Source/Images/Constant 2.jpg,f
+Help/Source/Images/Document.bmp,f
+Help/Source/Images/Document.jpg,f
+Help/Source/Images/Event 2.bmp,f
+Help/Source/Images/Event 2.jpg,f
+Help/Source/Images/Field 2.bmp,f
+Help/Source/Images/Field 2.jpg,f
+Help/Source/Images/Folder.bmp,f
+Help/Source/Images/Folder.jpg,f
+Help/Source/Images/GenericXP.bmp,f
+Help/Source/Images/GenericXP.jpg,f
+Help/Source/Images/Help+Support.bmp,f
+Help/Source/Images/Help+Support.jpg,f
+Help/Source/Images/Hierarchy.bmp,f
+Help/Source/Images/Hierarchy.jpg,f
+Help/Source/Images/Hot.bmp,f
+Help/Source/Images/Hot.jpg,f
+Help/Source/Images/Info.bmp,f
+Help/Source/Images/Info.jpg,f
+Help/Source/Images/Library.bmp,f
+Help/Source/Images/Library.jpg,f
+Help/Source/Images/License.bmp,f
+Help/Source/Images/License.jpg,f
+Help/Source/Images/LineModes.bmp,f
+Help/Source/Images/LineModes.jpg,f
+Help/Source/Images/Link new.bmp,f
+Help/Source/Images/Link new.jpg,f
+Help/Source/Images/Mail.bmp,f
+Help/Source/Images/Mail.jpg,f
+Help/Source/Images/Method 2.bmp,f
+Help/Source/Images/Method 2.jpg,f
+Help/Source/Images/Overview.bmp,f
+Help/Source/Images/Overview.jpg,f
+Help/Source/Images/Property 2.bmp,f
+Help/Source/Images/Property 2.jpg,f
+Help/Source/Images/Read only 3.bmp,f
+Help/Source/Images/Read only 3.jpg,f
+Help/Source/Images/Selection mode.bmp,f
+Help/Source/Images/Selection mode.jpg,f
+Help/Source/Images/Snow earth.bmp,f
+Help/Source/Images/Snow earth.jpg,f
+Help/Source/Images/Source code.bmp,f
+Help/Source/Images/Source code.jpg,f
+Help/Source/Images/Space100.bmp,f
+Help/Source/Images/Space100.jpg,f
+Help/Source/Images/StripeDark.bmp,f
+Help/Source/Images/StripeDark.jpg,f
+Help/Source/Images/StripeLight.bmp,f
+Help/Source/Images/StripeLight.jpg,f
+Help/Source/Images/Struct 2.bmp,f
+Help/Source/Images/Struct 2.jpg,f
+Help/Source/Images/TickDark.bmp,f
+Help/Source/Images/TickDark.jpg,f
+Help/Source/Images/TickLight.bmp,f
+Help/Source/Images/TickLight.jpg,f
+Help/Source/Images/Titel.jpg,f
+Help/Source/Images/Topaz.bmp,f
+Help/Source/Images/Topaz.jpg,f
+Help/Source/Images/TreeWindow.bmp,f
+Help/Source/Images/TreeWindow.jpg,f
+Help/Source/Images/Type 2.bmp,f
+Help/Source/Images/Type 2.jpg,f
+Help/Source/Images/Variable 2.bmp,f
+Help/Source/Images/Variable 2.jpg,f
+Help/Source/Images/abstract 2.bmp,f
+Help/Source/Images/abstract 2.jpg,f
+Help/Source/Images/private 2.bmp,f
+Help/Source/Images/private 2.jpg,f
+Help/Source/Images/private DG.bmp,f
+Help/Source/Images/private DG.jpg,f
+Help/Source/Images/protect DG.bmp,f
+Help/Source/Images/protect DG.jpg,f
+Help/Source/Images/protected 2.bmp,f
+Help/Source/Images/protected 2.jpg,f
+Help/Source/Images/public 2.bmp,f
+Help/Source/Images/public 2.jpg,f
+Help/Source/Images/public DG.bmp,f
+Help/Source/Images/public DG.jpg,f
+Help/Source/Images/published 2.bmp,f
+Help/Source/Images/published 2.jpg,f
+Help/Source/Images/read only 2.bmp,f
+Help/Source/Images/read only 2.jpg,f
+Help/Source/Images/readonly DG.bmp,f
+Help/Source/Images/readonly DG.jpg,f
+Help/Source/Images/virtual 2.bmp,f
+Help/Source/Images/virtual 2.jpg,f
+Help/Source/Include,d
+Help/Source/Include/AdditionalInfo.dtx,f
+Help/Source/Include/DataHandling.dtx,f
+Help/Source/Include/DragDrop.dtx,f
+Help/Source/Include/Editing.dtx,f
+Help/Source/Include/Features.dtx,f
+Help/Source/Include/GettingStartedE.RTF,f
+Help/Source/Include/GettingStartedE.dtx,f
+Help/Source/Include/GettingStartedG.RTF,f
+Help/Source/Include/History.dtx,f
+Help/Source/Include/Installation.dtx,f
+Help/Source/Include/KeyHandling.dtx,f
+Help/Source/Include/Licensing.dtx,f
+Help/Source/Include/Overview.dtx,f
+Help/Source/Include/PaintCycles.dtx,f
+Help/Source/Include/Paradigm.dtx,f
+Help/Source/Include/QA.dtx,f
+Help/Source/Include/Repositiory.dtx,f
+Help/Source/Include/TreeImage.dtx,f
+Help/Source/Include/specialtopics.dtx,f
+Help/Source/VirtualTreeview.dox,f
+Help/Source/VirtualTreeview.doxdb,f
+Help/Source/VirtualTreeview.ldb,f
+Help/VirtualTreeview.chm,f
+INSTALL.txt,f
+MAKEFILE,f
+MakeRelease.Bat,f
+Packages,d
+Packages/CBuilder 10.X,d
+Packages/CBuilder 10.X/VirtualTreeView.groupproj,f
+Packages/CBuilder 10.X/VirtualTreesCD.cbproj,f
+Packages/CBuilder 10.X/VirtualTreesCD.cpp,f
+Packages/CBuilder 10.X/VirtualTreesCR.cbproj,f
+Packages/CBuilder 10.X/VirtualTreesCR.cpp,f
+Packages/CBuilder 10,d
+Packages/CBuilder 10/VirtualTreeView.groupproj,f
+Packages/CBuilder 10/VirtualTreesCD.cbproj,f
+Packages/CBuilder 10/VirtualTreesCD.cpp,f
+Packages/CBuilder 10/VirtualTreesCR.cbproj,f
+Packages/CBuilder 10/VirtualTreesCR.cpp,f
+Packages/CBuilder XE5,d
+Packages/CBuilder XE5/VirtualTreeView.groupproj,f
+Packages/CBuilder XE5/VirtualTreesCD.cbproj,f
+Packages/CBuilder XE5/VirtualTreesCD.cpp,f
+Packages/CBuilder XE5/VirtualTreesCR.cbproj,f
+Packages/CBuilder XE5/VirtualTreesCR.cpp,f
+Packages/CBuilder XE7,d
+Packages/CBuilder XE7/VirtualTreeView.groupproj,f
+Packages/CBuilder XE7/VirtualTreesCD.cbproj,f
+Packages/CBuilder XE7/VirtualTreesCD.cpp,f
+Packages/CBuilder XE7/VirtualTreesCR.cbproj,f
+Packages/CBuilder XE7/VirtualTreesCR.cpp,f
+Packages/CBuilder XE8,d
+Packages/CBuilder XE8/VirtualTreeView.groupproj,f
+Packages/CBuilder XE8/VirtualTreesCD.cbproj,f
+Packages/CBuilder XE8/VirtualTreesCD.cpp,f
+Packages/CBuilder XE8/VirtualTreesCR.cbproj,f
+Packages/CBuilder XE8/VirtualTreesCR.cpp,f
+Packages/RAD Studio 10.1,d
+Packages/RAD Studio 10.1/VirtualTreeView.groupproj,f
+Packages/RAD Studio 10.1/VirtualTreesD.dpk,f
+Packages/RAD Studio 10.1/VirtualTreesD.dproj,f
+Packages/RAD Studio 10.1/VirtualTreesR.dpk,f
+Packages/RAD Studio 10.1/VirtualTreesR.dproj,f
+Packages/RAD Studio 10.2,d
+Packages/RAD Studio 10.2/VirtualTreeView.groupproj,f
+Packages/RAD Studio 10.2/VirtualTreesD.dpk,f
+Packages/RAD Studio 10.2/VirtualTreesD.dproj,f
+Packages/RAD Studio 10.2/VirtualTreesR.dpk,f
+Packages/RAD Studio 10.2/VirtualTreesR.dproj,f
+Packages/RAD Studio 10.3,d
+Packages/RAD Studio 10.3/VirtualTreeView.groupproj,f
+Packages/RAD Studio 10.3/VirtualTreesD.dpk,f
+Packages/RAD Studio 10.3/VirtualTreesD.dproj,f
+Packages/RAD Studio 10.3/VirtualTreesR.dpk,f
+Packages/RAD Studio 10.3/VirtualTreesR.dproj,f
+Packages/RAD Studio 10.4+,d
+Packages/RAD Studio 10.4+/VirtualTreeView.groupproj,f
+Packages/RAD Studio 10.4+/VirtualTreesD.dpk,f
+Packages/RAD Studio 10.4+/VirtualTreesD.dproj,f
+Packages/RAD Studio 10.4+/VirtualTreesR.dpk,f
+Packages/RAD Studio 10.4+/VirtualTreesR.dproj,f
+Packages/RAD Studio 10,d
+Packages/RAD Studio 10/VirtualTreeView.groupproj,f
+Packages/RAD Studio 10/VirtualTreesD.dpk,f
+Packages/RAD Studio 10/VirtualTreesD.dproj,f
+Packages/RAD Studio 10/VirtualTreesR.dpk,f
+Packages/RAD Studio 10/VirtualTreesR.dproj,f
+Packages/RAD Studio XE3,d
+Packages/RAD Studio XE3/VirtualTreeView.groupproj,f
+Packages/RAD Studio XE3/VirtualTreesD.dpk,f
+Packages/RAD Studio XE3/VirtualTreesD.dproj,f
+Packages/RAD Studio XE3/VirtualTreesD.res,f
+Packages/RAD Studio XE3/VirtualTreesR.dpk,f
+Packages/RAD Studio XE3/VirtualTreesR.dproj,f
+Packages/RAD Studio XE3/VirtualTreesR.res,f
+Packages/RAD Studio XE4,d
+Packages/RAD Studio XE4/VirtualTreeView.groupproj,f
+Packages/RAD Studio XE4/VirtualTreesD.dpk,f
+Packages/RAD Studio XE4/VirtualTreesD.dproj,f
+Packages/RAD Studio XE4/VirtualTreesD.res,f
+Packages/RAD Studio XE4/VirtualTreesR.dpk,f
+Packages/RAD Studio XE4/VirtualTreesR.dproj,f
+Packages/RAD Studio XE4/VirtualTreesR.res,f
+Packages/RAD Studio XE5,d
+Packages/RAD Studio XE5/VirtualTreeView.groupproj,f
+Packages/RAD Studio XE5/VirtualTreesD.cpp,f
+Packages/RAD Studio XE5/VirtualTreesD.dpk,f
+Packages/RAD Studio XE5/VirtualTreesD.dproj,f
+Packages/RAD Studio XE5/VirtualTreesD.res,f
+Packages/RAD Studio XE5/VirtualTreesR.cpp,f
+Packages/RAD Studio XE5/VirtualTreesR.dpk,f
+Packages/RAD Studio XE5/VirtualTreesR.dproj,f
+Packages/RAD Studio XE5/VirtualTreesR.res,f
+Packages/RAD Studio XE6,d
+Packages/RAD Studio XE6/VirtualTreeView.groupproj,f
+Packages/RAD Studio XE6/VirtualTreesD.dpk,f
+Packages/RAD Studio XE6/VirtualTreesD.dproj,f
+Packages/RAD Studio XE6/VirtualTreesR.dpk,f
+Packages/RAD Studio XE6/VirtualTreesR.dproj,f
+Packages/RAD Studio XE7,d
+Packages/RAD Studio XE7/VirtualTreeView.groupproj,f
+Packages/RAD Studio XE7/VirtualTreesD.dpk,f
+Packages/RAD Studio XE7/VirtualTreesD.dproj,f
+Packages/RAD Studio XE7/VirtualTreesR.dpk,f
+Packages/RAD Studio XE7/VirtualTreesR.dproj,f
+Packages/RAD Studio XE8,d
+Packages/RAD Studio XE8/VirtualTreeView.groupproj,f
+Packages/RAD Studio XE8/VirtualTreesD.dpk,f
+Packages/RAD Studio XE8/VirtualTreesD.dproj,f
+Packages/RAD Studio XE8/VirtualTreesR.dpk,f
+Packages/RAD Studio XE8/VirtualTreesR.dproj,f
+README.md,f
+Resources,d
+Resources/VT XP button minus.bmp,f
+Resources/VT XP button plus.bmp,f
+Resources/VT XP.bmp,f
+Resources/VT check dark.bmp,f
+Resources/VT check light.bmp,f
+Resources/VT flat.bmp,f
+Resources/VT header split.cur,f
+Resources/VT move all.bmp,f
+Resources/VT move all.cur,f
+Resources/VT move east-west.bmp,f
+Resources/VT move east-west.cur,f
+Resources/VT move east.cur,f
+Resources/VT move north-east.cur,f
+Resources/VT move north-south.bmp,f
+Resources/VT move north-south.cur,f
+Resources/VT move north-west.cur,f
+Resources/VT move north.cur,f
+Resources/VT move south-east.cur,f
+Resources/VT move south-west.cur,f
+Resources/VT move south.cur,f
+Resources/VT move west.cur,f
+Resources/VT tick dark.bmp,f
+Resources/VT tick light.bmp,f
+Resources/VT utilities.bmp,f
+Resources/VT vertical split.cur,f
+Resources/VirtualTreeview-Icon.ico,f
+Resources/VirtualTreeview-Icon.png,f
+Source,d
+Source/VirtualTrees.Accessibility.pas,f
+Source/VirtualTrees.AccessibilityFactory.pas,f
+Source/VirtualTrees.Actions.pas,f
+Source/VirtualTrees.Classes.pas,f
+Source/VirtualTrees.ClipBoard.pas,f
+Source/VirtualTrees.Colors.pas,f
+Source/VirtualTrees.DataObject.pas,f
+Source/VirtualTrees.DragImage.pas,f
+Source/VirtualTrees.DragnDrop.pas,f
+Source/VirtualTrees.DrawTree.pas,f
+Source/VirtualTrees.EditLink.pas,f
+Source/VirtualTrees.Export.pas,f
+Source/VirtualTrees.Header.pas,f
+Source/VirtualTrees.HeaderPopup.dtx,f
+Source/VirtualTrees.HeaderPopup.pas,f
+Source/VirtualTrees.StyleHooks.pas,f
+Source/VirtualTrees.Types.pas,f
+Source/VirtualTrees.Utils.pas,f
+Source/VirtualTrees.WorkerThread.pas,f
+Source/VirtualTrees.dtx,f
+Source/VirtualTrees.pas,f
+Source/VirtualTrees.res,f
+Tests,d
+Tests/Tests.dpr,f
+Tests/Tests.dproj,f
+Tests/VTWorkerThreadIssue1001Tests.pas,f
+Tests/VirtualStringTreeTests.pas,f
+Tests/VirtualTreeTests.pas,f
+Virtual-TreeView.dspec,f

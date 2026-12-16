@@ -1,0 +1,95 @@
+.github,d
+.github/dependabot.yml,f
+.github/labeler.yml,f
+.github/workflows,d
+.github/workflows/build.yaml,f
+.github/workflows/docs.yaml,f
+.github/workflows/e2e.yaml,f
+.github/workflows/labeler.yml,f
+.github/workflows/release.yaml,f
+.gitignore,f
+CONTRIBUTING.md,f
+LICENSE,f
+Makefile,f
+README.md,f
+docs,d
+docs/appendixes,d
+docs/appendixes/appendix-links.md,f
+docs/appendixes/gen-appendix-links.py,f
+docs/demos,d
+docs/demos/Containerfile.bootc,f
+docs/demos/Containerfile.modelcar,f
+docs/demos/demo-mrintegration.ipynb,f
+docs/demos/demo-pipeline.ipynb,f
+docs/demos/demo.ipynb,f
+docs/demos/demo.md,f
+docs/demos/demo2.md,f
+docs/demos/demo3.md,f
+docs/demos/imgs,d
+docs/demos/imgs/Screenshot 2024-06-07 at 18.12.04.png,f
+docs/demos/imgs/Screenshot 2024-06-07 at 18.12.29.png,f
+docs/demos/imgs/Screenshot 2024-06-07 at 22.13.19.png,f
+docs/demos/imgs/Screenshot 2024-06-07 at 22.13.48.png,f
+docs/demos/imgs/Screenshot 2024-06-12 at 10.02.44.png,f
+docs/demos/imgs/Screenshot 2024-06-12 at 10.07.10.png,f
+docs/demos/imgs/Screenshot 2024-06-17 at 14.05.02.png,f
+docs/demos/imgs/Screenshot 2024-06-18 at 10.35.31_2.png,f
+docs/demos/imgs/Screenshot 2024-06-19 at 11.48.25.png,f
+docs/demos/imgs/Screenshot 2024-06-24 at 13.12.25.png,f
+docs/demos/imgs/Screenshot 2024-06-24 at 13.22.15.png,f
+docs/demos/imgs/Screenshot 2024-06-24 at 13.26.50.png,f
+docs/demos/imgs/Screenshot 2024-06-26 at 16.48.46.png,f
+docs/demos/imgs/Screenshot 2024-06-26 at 17.25.10.png,f
+docs/demos/imgs/Screenshot 2024-06-26 at 17.29.18.png,f
+docs/demos/imgs/diagram-OCI-then-MR-2024-06-26.png,f
+docs/glossary.md,f
+docs/imgs,d
+docs/imgs/MROCI-Page-2.drawio.png,f
+docs/imgs/MROCI-Page-3.drawio.png,f
+docs/imgs/Screenshot 2024-07-28 at 15.07.34.png,f
+docs/imgs/banner.png,f
+docs/index.md,f
+docs/overview.md,f
+docs/stylesheets,d
+docs/stylesheets/extra.css,f
+docs/use-cases.md,f
+e2e,d
+e2e/deploy_distribution_registry.sh,f
+e2e/deploy_model_registry.sh,f
+e2e/deploy_quay_lite.sh,f
+e2e/deploy_zot.sh,f
+e2e/distribution-registry,d
+e2e/distribution-registry/distribution-registry.yaml,f
+e2e/model-registry,d
+e2e/model-registry/README.md,f
+e2e/model-registry/config,d
+e2e/model-registry/config/ml-metadata,d
+e2e/model-registry/config/ml-metadata/conn_config.pb,f
+e2e/model-registry/docker-compose.yaml,f
+e2e/quay-lite,d
+e2e/quay-lite/README.md,f
+e2e/quay-lite/config.yaml,f
+e2e/quay-lite/quay-all-in-one.yaml,f
+e2e/quay-lite/quay-app-config.yaml,f
+e2e/test_cli.sh,f
+e2e/zot,d
+e2e/zot/custom-values.yaml,f
+mkdocs.yml,f
+omlmd,d
+omlmd/__init__.py,f
+omlmd/cli.py,f
+omlmd/constants.py,f
+omlmd/helpers.py,f
+omlmd/listener.py,f
+omlmd/model_metadata.py,f
+omlmd/provider.py,f
+poetry.lock,f
+pyproject.toml,f
+tests,d
+tests/__init__.py,f
+tests/conftest.py,f
+tests/data,d
+tests/data/md.json,f
+tests/test_e2e_model_registry.py,f
+tests/test_helpers.py,f
+tests/test_omlmd.py,f

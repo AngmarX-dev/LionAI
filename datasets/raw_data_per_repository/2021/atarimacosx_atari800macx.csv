@@ -1,0 +1,1012 @@
+.gitignore,f
+LICENSE,f
+README.md,f
+atari800-MacOSX,d
+atari800-MacOSX/.gitignore,f
+atari800-MacOSX/DOC,d
+atari800-MacOSX/DOC/BUGS,f
+atari800-MacOSX/DOC/BUILD.PS2,f
+atari800-MacOSX/DOC/BUILD.RPI,f
+atari800-MacOSX/DOC/BUILD.windows,f
+atari800-MacOSX/DOC/CHANGES,f
+atari800-MacOSX/DOC/CHANGES.OLD,f
+atari800-MacOSX/DOC/CHANGES.dc,f
+atari800-MacOSX/DOC/CREDITS,f
+atari800-MacOSX/DOC/ChangeLog,f
+atari800-MacOSX/DOC/FAQ,f
+atari800-MacOSX/DOC/HOWTO-DIRTYRECT,f
+atari800-MacOSX/DOC/HOWTO-DIRTYSPAN,f
+atari800-MacOSX/DOC/INSTALL,f
+atari800-MacOSX/DOC/INSTALL.amiga,f
+atari800-MacOSX/DOC/INSTALL.dos,f
+atari800-MacOSX/DOC/INSTALL.falcon,f
+atari800-MacOSX/DOC/INSTALL.ps2,f
+atari800-MacOSX/DOC/INSTALL.wince,f
+atari800-MacOSX/DOC/LPTjoy.txt,f
+atari800-MacOSX/DOC/Makefile.am,f
+atari800-MacOSX/DOC/NEWS,f
+atari800-MacOSX/DOC/PORTING,f
+atari800-MacOSX/DOC/PortMaintainers,f
+atari800-MacOSX/DOC/README,f
+atari800-MacOSX/DOC/README.RPI,f
+atari800-MacOSX/DOC/README.android,f
+atari800-MacOSX/DOC/README.dc,f
+atari800-MacOSX/DOC/README.libatari800,f
+atari800-MacOSX/DOC/README.ps2,f
+atari800-MacOSX/DOC/TESTS.dc,f
+atari800-MacOSX/DOC/TODO,f
+atari800-MacOSX/DOC/USAGE,f
+atari800-MacOSX/DOC/cart.txt,f
+atari800-MacOSX/DOC/coverage.txt,f
+atari800-MacOSX/DOC/directx.txt,f
+atari800-MacOSX/DOC/emuos.txt,f
+atari800-MacOSX/DOC/pokeysnd.txt,f
+atari800-MacOSX/DOC/r_device.txt,f
+atari800-MacOSX/DOC/rdevice_faq.txt,f
+atari800-MacOSX/DOC/readme.html.in,f
+atari800-MacOSX/DOC/trainer.txt,f
+atari800-MacOSX/act,d
+atari800-MacOSX/act/Real.act,f
+atari800-MacOSX/act/XFormer.act,f
+atari800-MacOSX/act/default.act,f
+atari800-MacOSX/act/fox.act,f
+atari800-MacOSX/act/gray.act,f
+atari800-MacOSX/act/jakub.act,f
+atari800-MacOSX/src,d
+atari800-MacOSX/src/Atari800MacX,d
+atari800-MacOSX/src/Atari800MacX/AboutBox.h,f
+atari800-MacOSX/src/Atari800MacX/AboutBox.m,f
+atari800-MacOSX/src/Atari800MacX/AboutBox.nib,d
+atari800-MacOSX/src/Atari800MacX/AboutBox.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/AboutBox.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/AboutBoxTextView.h,f
+atari800-MacOSX/src/Atari800MacX/AboutBoxTextView.m,f
+atari800-MacOSX/src/Atari800MacX/AnticDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/AnticDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/Atari1020Simulator.h,f
+atari800-MacOSX/src/Atari800MacX/Atari1020Simulator.m,f
+atari800-MacOSX/src/Atari800MacX/Atari1025Simulator.m,f
+atari800-MacOSX/src/Atari800MacX/Atari400KeyRepro60Rounded.png,f
+atari800-MacOSX/src/Atari800MacX/Atari410off.tiff,f
+atari800-MacOSX/src/Atari800MacX/Atari410on.tiff,f
+atari800-MacOSX/src/Atari800MacX/Atari800DriveTextField.h,f
+atari800-MacOSX/src/Atari800MacX/Atari800DriveTextField.m,f
+atari800-MacOSX/src/Atari800MacX/Atari800FunctionKeysWindow.h,f
+atari800-MacOSX/src/Atari800MacX/Atari800FunctionKeysWindow.m,f
+atari800-MacOSX/src/Atari800MacX/Atari800GampepadWindow.m,f
+atari800-MacOSX/src/Atari800MacX/Atari800ImageView.h,f
+atari800-MacOSX/src/Atari800MacX/Atari800ImageView.m,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/AssemblyCode.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/AssemblyCodeMenu.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Atari800MacX Help idx,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/AtariFontReadMe.pdf,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/BootMediaTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/BootMediaTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/BreakpointEditor.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/BreakpointEditorCondition.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/BreakpointEditorType.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Breakpoints.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/BreakpointsMenu.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/CPURegisters.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/CartStatus.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/CartStatus2.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/CartStatus3.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/CassDriveStatus.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Compatibility.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ConfigurationFiles.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ControlMenu.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ControlMenu.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ControllersTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ControllersTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/CopyPaste.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Credits.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DebugMonitor.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DebugMonitor.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DirectoriesTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DirectoriesTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskDriveStatus.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor1.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor2.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor3.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor4.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor5.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor6.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskEditor7.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DiskImageButtons.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DisplayMenu.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DisplayMenu.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DisplayTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DisplayTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DisplayedDrives.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/DriveManagement.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/EmulatorControl.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ExpansionTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ExpansionTab2.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ExpansionsTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Features.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/FileTypes.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/FunctionKeyWindow.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/GamepadsTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/GamepadsTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/GnuLicense.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/GraphicalDebug.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/GraphicalDebug.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/HandleHardDiskImages.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/HardDriveTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/HardDriveTab2.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/HardDrivesTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Hardware.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/KnownBugs.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Labels.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MediaMenu.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MediaMenu.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MediaMenuSpecial.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MediaMenuUltimate.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MediaPulldowns.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MediaStatus.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MediaWindow.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MemoryDisplay.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/MemoryDisplayMenu.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/PrintPreview.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Printer1020Tab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/Printer825Tab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/PrinterAtasciiTab.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/PrinterEmulation.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/PrinterEpsonTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/PrinterSelection.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/PrinterTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/PrinterTextTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/ReleaseHistory.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/RomsTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/RomsTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/RomsTab2.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/SectorEditor.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/SectorEditor.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/SoundMenu.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/SoundMenu.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/StartupString.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/SteppingButtons.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/SystemTab.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/SystemTab.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/TouchBar.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/TouchBar1.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/TouchBar2.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/UnrecoverableError.jpg,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/WatchMenu.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/WatchStack.png,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/fuji.gif,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/helpindex.help,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/index.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/introduction.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/keyboard.gif,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/keyboard.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/menus.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX Help/preferences.html,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcconfig,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/.LSOverride,f
+"atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/Icon",f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/markg.mode1,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/markg.mode1v3,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/markg.pbxuser,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/project.pbxproj,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/project.xcworkspace,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/project.xcworkspace/xcshareddata,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata/markg.xcuserdatad,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata/markg.xcuserdatad/xcdebugger,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata/markg.xcuserdatad/xcdebugger/Breakpoints.xcbkptlist,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata/markg.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata/markg.xcuserdatad/xcschemes,d
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata/markg.xcuserdatad/xcschemes/Atari800MacX.xcscheme,f
+atari800-MacOSX/src/Atari800MacX/Atari800MacX.xcodeproj/xcuserdata/markg.xcuserdatad/xcschemes/xcschememanagement.plist,f
+atari800-MacOSX/src/Atari800MacX/Atari800MediaWindow.h,f
+atari800-MacOSX/src/Atari800MacX/Atari800MediaWindow.m,f
+atari800-MacOSX/src/Atari800MacX/Atari800TableView.h,f
+atari800-MacOSX/src/Atari800MacX/Atari800TableView.m,f
+atari800-MacOSX/src/Atari800MacX/Atari800Window.h,f
+atari800-MacOSX/src/Atari800MacX/Atari800Window.m,f
+atari800-MacOSX/src/Atari800MacX/Atari800WindowController.h,f
+atari800-MacOSX/src/Atari800MacX/Atari800WindowController.m,f
+atari800-MacOSX/src/Atari800MacX/Atari825Simulator.h,f
+atari800-MacOSX/src/Atari800MacX/Atari825Simulator.m,f
+atari800-MacOSX/src/Atari800MacX/AtariClear60Rounded.png,f
+atari800-MacOSX/src/Atari800MacX/AtasciiDark.png,f
+atari800-MacOSX/src/Atari800MacX/AtasciiLight.png,f
+atari800-MacOSX/src/Atari800MacX/AtasciiPrinter.h,f
+atari800-MacOSX/src/Atari800MacX/AtasciiPrinter.m,f
+atari800-MacOSX/src/Atari800MacX/Atr.h,f
+atari800-MacOSX/src/Atari800MacX/Breakpoint.h,f
+atari800-MacOSX/src/Atari800MacX/Breakpoint.m,f
+atari800-MacOSX/src/Atari800MacX/Breakpoint.png,f
+atari800-MacOSX/src/Atari800MacX/BreakpointCondition.h,f
+atari800-MacOSX/src/Atari800MacX/BreakpointCondition.m,f
+atari800-MacOSX/src/Atari800MacX/BreakpointCurrentLine.png,f
+atari800-MacOSX/src/Atari800MacX/BreakpointDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/BreakpointDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/BreakpointEditorDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/BreakpointEditorDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/BreakpointTableView.h,f
+atari800-MacOSX/src/Atari800MacX/BreakpointTableView.m,f
+atari800-MacOSX/src/Atari800MacX/BreakpointsController.h,f
+atari800-MacOSX/src/Atari800MacX/BreakpointsController.m,f
+atari800-MacOSX/src/Atari800MacX/ByteTextField.h,f
+atari800-MacOSX/src/Atari800MacX/ByteTextField.m,f
+atari800-MacOSX/src/Atari800MacX/ControlManager.h,f
+atari800-MacOSX/src/Atari800MacX/ControlManager.m,f
+atari800-MacOSX/src/Atari800MacX/ControlManager.nib,d
+atari800-MacOSX/src/Atari800MacX/ControlManager.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/ControlManager.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/Credits.html,f
+atari800-MacOSX/src/Atari800MacX/CurrentLine.png,f
+atari800-MacOSX/src/Atari800MacX/DisabledBreakpoint.png,f
+atari800-MacOSX/src/Atari800MacX/DisabledBreakpointCurrentLine.png,f
+atari800-MacOSX/src/Atari800MacX/DisasmDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/DisasmDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/DisasmTableView copy.h,f
+atari800-MacOSX/src/Atari800MacX/DisasmTableView copy.m,f
+atari800-MacOSX/src/Atari800MacX/DisasmTableView.h,f
+atari800-MacOSX/src/Atari800MacX/DisasmTableView.m,f
+atari800-MacOSX/src/Atari800MacX/DiskEditorDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/DiskEditorDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/DiskEditorWindow.h,f
+atari800-MacOSX/src/Atari800MacX/DiskEditorWindow.m,f
+atari800-MacOSX/src/Atari800MacX/DiskEditorWindow.nib,d
+atari800-MacOSX/src/Atari800MacX/DiskEditorWindow.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/DiskEditorWindow.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/DisplayManager.h,f
+atari800-MacOSX/src/Atari800MacX/DisplayManager.m,f
+atari800-MacOSX/src/Atari800MacX/English.lproj,d
+atari800-MacOSX/src/Atari800MacX/English.lproj/Preferences.nib,d
+atari800-MacOSX/src/Atari800MacX/English.lproj/Preferences.nib/classes.nib,f
+atari800-MacOSX/src/Atari800MacX/English.lproj/Preferences.nib/info.nib,f
+atari800-MacOSX/src/Atari800MacX/English.lproj/Preferences.nib/objects.nib,f
+atari800-MacOSX/src/Atari800MacX/EpsonFX80Simulator.h,f
+atari800-MacOSX/src/Atari800MacX/EpsonFX80Simulator.m,f
+atari800-MacOSX/src/Atari800MacX/Fonts,d
+atari800-MacOSX/src/Atari800MacX/Fonts/AtariClassic-Regular.ttf,f
+atari800-MacOSX/src/Atari800MacX/Fuji.icns,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1,d
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/CHANGES,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/COPYING,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/GUI_C.cpp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/GUI_C.h,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/GUI_output.cpp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/GUI_output.h,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/MPWmake.sea.hqx,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/Makefile.am,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/Makefile.in,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/README,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/acinclude.m4,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/aclocal.m4,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/autogen.sh,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/cancel_img.h,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/confdefs.h,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/config.cache,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/config.guess,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/config.log,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/config.sub,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/configure,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/configure.in,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/genimage.c,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/hello.bmp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/hello.cpp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/hello2.bmp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/hello_C.c,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/install-sh,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/keyboard.cpp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/ltconfig,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/ltmain.sh,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/missing,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/mkinstalldirs,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/okay.c,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/okay_img.h,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/scroll_dn.bmp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/scroll_up.bmp,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/the_checker.h,f
+atari800-MacOSX/src/Atari800MacX/GUIlib-1.1.1/the_font.h,f
+atari800-MacOSX/src/Atari800MacX/GtiaDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/GtiaDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/HoleRight.pfct,f
+atari800-MacOSX/src/Atari800MacX/Info-Atari800MacX.plist,f
+atari800-MacOSX/src/Atari800MacX/KeyMapper.h,f
+atari800-MacOSX/src/Atari800MacX/KeyMapper.m,f
+atari800-MacOSX/src/Atari800MacX/Label.h,f
+atari800-MacOSX/src/Atari800MacX/Label.m,f
+atari800-MacOSX/src/Atari800MacX/LabelDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/LabelDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/Mac52-3x-Clear-60-Rounded.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari1020.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari1020.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari1020.imageset/atari1020.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810closed.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810closed.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810closed.imageset/atari810closed.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810emtpy.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810emtpy.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810emtpy.imageset/atari810emtpy.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810off.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810off.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810off.imageset/atari810off.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810read.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810read.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810read.imageset/atari810read.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810write.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810write.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari810write.imageset/atari810write.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari825.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari825.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atari825.imageset/atari825.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atascii.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atascii.imageset/ATASCII.Dark.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atascii.imageset/ATASCII.Light.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/atascii.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cartridgeoff.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cartridgeoff.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cartridgeoff.imageset/cartridgeoff.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cartridgeon.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cartridgeon.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cartridgeon.imageset/cartridgeon.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cassetteoff.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cassetteoff.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cassetteoff.imageset/cassetteoff.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cassetteon.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cassetteon.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/cassetteon.imageset/cassetteon.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/diskette.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/diskette.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/diskette.imageset/diskette.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/epson.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/epson.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/epson.imageset/epson.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/lock.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/lock.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/lock.imageset/lock.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/lock.imageset/lock_dark.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text-1.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text-1.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text-1.imageset/text.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text-1.imageset/text_dark.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text.imageset,d
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text.imageset/Contents.json,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text.imageset/text.png,f
+atari800-MacOSX/src/Atari800MacX/Media.xcassets/text.imageset/text_dark.png,f
+atari800-MacOSX/src/Atari800MacX/MediaManager.h,f
+atari800-MacOSX/src/Atari800MacX/MediaManager.m,f
+atari800-MacOSX/src/Atari800MacX/MediaManager.nib,d
+atari800-MacOSX/src/Atari800MacX/MediaManager.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/MediaManager.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorAsciiFieldCell.h,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorAsciiFieldCell.m,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorByteFieldCell.h,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorByteFieldCell.m,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorTableView.h,f
+atari800-MacOSX/src/Atari800MacX/MemoryEditorTableView.m,f
+atari800-MacOSX/src/Atari800MacX/MessagesWindow.h,f
+atari800-MacOSX/src/Atari800MacX/MessagesWindow.m,f
+atari800-MacOSX/src/Atari800MacX/MonitorWindow.h,f
+atari800-MacOSX/src/Atari800MacX/MonitorWindow.m,f
+atari800-MacOSX/src/Atari800MacX/PasteManager.h,f
+atari800-MacOSX/src/Atari800MacX/PasteManager.m,f
+atari800-MacOSX/src/Atari800MacX/PastePanel.h,f
+atari800-MacOSX/src/Atari800MacX/PastePanel.m,f
+atari800-MacOSX/src/Atari800MacX/PasteWindow.h,f
+atari800-MacOSX/src/Atari800MacX/PasteWindow.m,f
+atari800-MacOSX/src/Atari800MacX/PasteWindowPanel.h,f
+atari800-MacOSX/src/Atari800MacX/PiaDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/PiaDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/PokeyDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/PokeyDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/Preferences.h,f
+atari800-MacOSX/src/Atari800MacX/Preferences.m,f
+atari800-MacOSX/src/Atari800MacX/Preferences.nib,d
+atari800-MacOSX/src/Atari800MacX/Preferences.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/Preferences.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/PrintOutput.nib,d
+atari800-MacOSX/src/Atari800MacX/PrintOutput.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/PrintOutput.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/PrintOutputConfirm.nib,d
+atari800-MacOSX/src/Atari800MacX/PrintOutputConfirm.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/PrintOutputConfirm.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/PrintOutputController.h,f
+atari800-MacOSX/src/Atari800MacX/PrintOutputController.m,f
+atari800-MacOSX/src/Atari800MacX/PrintProtocol.h,f
+atari800-MacOSX/src/Atari800MacX/PrintableGraphics.h,f
+atari800-MacOSX/src/Atari800MacX/PrintableGraphics.m,f
+atari800-MacOSX/src/Atari800MacX/PrintablePath.h,f
+atari800-MacOSX/src/Atari800MacX/PrintablePath.m,f
+atari800-MacOSX/src/Atari800MacX/PrintableString.h,f
+atari800-MacOSX/src/Atari800MacX/PrintableString.m,f
+atari800-MacOSX/src/Atari800MacX/PrinterProtocol.h,f
+atari800-MacOSX/src/Atari800MacX/PrinterSimulator.h,f
+atari800-MacOSX/src/Atari800MacX/PrinterSimulator.m,f
+atari800-MacOSX/src/Atari800MacX/PrinterView copy.h,f
+atari800-MacOSX/src/Atari800MacX/PrinterView copy.m,f
+atari800-MacOSX/src/Atari800MacX/PrinterView.h,f
+atari800-MacOSX/src/Atari800MacX/PrinterView.m,f
+atari800-MacOSX/src/Atari800MacX/RegDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/RegDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework,d
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Headers,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Resources,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/SDL,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions,d
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A,d
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers,d
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_active.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_audio.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_byteorder.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_cdrom.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_config.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_config_dreamcast.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_config_macos.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_config_macosx.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_config_os2.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_config_win32.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_copying.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_cpuinfo.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_endian.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_error.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_events.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_getenv.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_joystick.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_keyboard.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_keysym.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_loadso.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_main.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_mouse.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_mutex.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_name.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_opengl.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_platform.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_quit.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_rwops.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_stdinc.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_syswm.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_thread.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_timer.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_types.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_version.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/SDL_video.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/begin_code.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Headers/close_code.h,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Resources,d
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Resources/Info.plist,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Resources/SDLMain.nib,d
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Resources/SDLMain.nib/classes.nib,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Resources/SDLMain.nib/info.nib,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/Resources/SDLMain.nib/objects.nib,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/A/SDL,f
+atari800-MacOSX/src/Atari800MacX/SDL.framework.working.framework/Versions/Current,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Headers,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Resources,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/SDL2,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Resources,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/Resources,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/Resources/AUTHORS.txt,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/Resources/Info.plist,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/Resources/LICENSE-bsd.txt,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/Resources/LICENSE-gpl3.txt,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/Resources/LICENSE-orig.txt,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/Resources/LICENSE.txt,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/_CodeSignature,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/_CodeSignature/CodeResources,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/A/hidapi,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/Versions/Current,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Frameworks/hidapi.framework/hidapi,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_assert.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_atomic.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_audio.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_bits.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_blendmode.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_clipboard.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_config.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_config_macosx.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_copying.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_cpuinfo.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_endian.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_error.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_events.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_filesystem.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_gamecontroller.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_gesture.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_haptic.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_hints.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_joystick.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_keyboard.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_keycode.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_loadso.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_locale.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_log.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_main.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_messagebox.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_metal.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_misc.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_mouse.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_mutex.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_name.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengl.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengl_glext.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengles.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengles2.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengles2_gl2.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengles2_gl2ext.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengles2_gl2platform.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_opengles2_khrplatform.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_pixels.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_platform.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_power.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_quit.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_rect.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_render.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_revision.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_rwops.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_scancode.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_sensor.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_shape.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_stdinc.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_surface.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_system.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_syswm.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_thread.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_timer.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_touch.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_types.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_version.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_video.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/SDL_vulkan.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/begin_code.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Headers/close_code.h,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Resources,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Resources/Info.plist,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Resources/License.txt,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Resources/ReadMe.txt,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/Resources/default.metallib,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/SDL2,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/_CodeSignature,d
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/A/_CodeSignature/CodeResources,f
+atari800-MacOSX/src/Atari800MacX/SDL2.framework/Versions/Current,f
+atari800-MacOSX/src/Atari800MacX/SDLMain.h,f
+atari800-MacOSX/src/Atari800MacX/SDLMain.m,f
+atari800-MacOSX/src/Atari800MacX/SDLMain.nib,d
+atari800-MacOSX/src/Atari800MacX/SDLMain.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/SDLMain.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/SDLWindow.m,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorAsciiFieldCell.h,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorAsciiFieldCell.m,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorByteFieldCell.h,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorByteFieldCell.m,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorWindow.h,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorWindow.m,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorWindow.nib,d
+atari800-MacOSX/src/Atari800MacX/SectorEditorWindow.nib/designable.nib,f
+atari800-MacOSX/src/Atari800MacX/SectorEditorWindow.nib/keyedobjects.nib,f
+atari800-MacOSX/src/Atari800MacX/SoundManager.h,f
+atari800-MacOSX/src/Atari800MacX/SoundManager.m,f
+atari800-MacOSX/src/Atari800MacX/StackDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/StackDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/Updater.esud,f
+atari800-MacOSX/src/Atari800MacX/WatchDataSource.h,f
+atari800-MacOSX/src/Atari800MacX/WatchDataSource.m,f
+atari800-MacOSX/src/Atari800MacX/WatchTableView.h,f
+atari800-MacOSX/src/Atari800MacX/WatchTableView.m,f
+atari800-MacOSX/src/Atari800MacX/WordTextField.h,f
+atari800-MacOSX/src/Atari800MacX/WordTextField.m,f
+atari800-MacOSX/src/Atari800MacX/atari1020.png,f
+atari800-MacOSX/src/Atari800MacX/atari810closed.png,f
+atari800-MacOSX/src/Atari800MacX/atari810emtpy.png,f
+atari800-MacOSX/src/Atari800MacX/atari810off.png,f
+atari800-MacOSX/src/Atari800MacX/atari810read.png,f
+atari800-MacOSX/src/Atari800MacX/atari810write.png,f
+atari800-MacOSX/src/Atari800MacX/atari825.png,f
+atari800-MacOSX/src/Atari800MacX/atari_mac_sdl copy.c,f
+atari800-MacOSX/src/Atari800MacX/atari_mac_sdl.c,f
+atari800-MacOSX/src/Atari800MacX/ataritiff.h,f
+atari800-MacOSX/src/Atari800MacX/ataritiff.m,f
+atari800-MacOSX/src/Atari800MacX/atr.cpp,f
+atari800-MacOSX/src/Atari800MacX/atrDos2.c,f
+atari800-MacOSX/src/Atari800MacX/atrDos2.h,f
+atari800-MacOSX/src/Atari800MacX/atrDos3.c,f
+atari800-MacOSX/src/Atari800MacX/atrDos3.h,f
+atari800-MacOSX/src/Atari800MacX/atrDos4.c,f
+atari800-MacOSX/src/Atari800MacX/atrDos4.h,f
+atari800-MacOSX/src/Atari800MacX/atrErr.h,f
+atari800-MacOSX/src/Atari800MacX/atrMount.c,f
+atari800-MacOSX/src/Atari800MacX/atrMount.h,f
+atari800-MacOSX/src/Atari800MacX/atrMyDos.c,f
+atari800-MacOSX/src/Atari800MacX/atrMyDos.h,f
+atari800-MacOSX/src/Atari800MacX/atrSparta.c,f
+atari800-MacOSX/src/Atari800MacX/atrSparta.h,f
+atari800-MacOSX/src/Atari800MacX/atrUtil.c,f
+atari800-MacOSX/src/Atari800MacX/atrUtil.h,f
+atari800-MacOSX/src/Atari800MacX/atrXE.c,f
+atari800-MacOSX/src/Atari800MacX/atrXE.h,f
+atari800-MacOSX/src/Atari800MacX/cartridgeoff.png,f
+atari800-MacOSX/src/Atari800MacX/cartridgeon.png,f
+atari800-MacOSX/src/Atari800MacX/cassetteoff.png,f
+atari800-MacOSX/src/Atari800MacX/cassetteon.png,f
+atari800-MacOSX/src/Atari800MacX/close810snd.wav,f
+atari800-MacOSX/src/Atari800MacX/config.h,f
+atari800-MacOSX/src/Atari800MacX/copydata.c,f
+atari800-MacOSX/src/Atari800MacX/disk.icns,f
+atari800-MacOSX/src/Atari800MacX/diskette.bmp,f
+atari800-MacOSX/src/Atari800MacX/diskette.png,f
+atari800-MacOSX/src/Atari800MacX/doc.icns,f
+atari800-MacOSX/src/Atari800MacX/en.lproj,d
+atari800-MacOSX/src/Atari800MacX/en.lproj/InfoPlist.strings,f
+atari800-MacOSX/src/Atari800MacX/epson.png,f
+atari800-MacOSX/src/Atari800MacX/go.png,f
+atari800-MacOSX/src/Atari800MacX/lock.png,f
+atari800-MacOSX/src/Atari800MacX/lock_dark.png,f
+atari800-MacOSX/src/Atari800MacX/mac_colours.c,f
+atari800-MacOSX/src/Atari800MacX/mac_colours.h,f
+atari800-MacOSX/src/Atari800MacX/mac_devices.c,f
+atari800-MacOSX/src/Atari800MacX/mac_diskled.c,f
+atari800-MacOSX/src/Atari800MacX/mac_diskled.h,f
+atari800-MacOSX/src/Atari800MacX/mac_monitor.c,f
+atari800-MacOSX/src/Atari800MacX/mac_rdevice.c,f
+atari800-MacOSX/src/Atari800MacX/mac_rdevice.h,f
+atari800-MacOSX/src/Atari800MacX/mac_screen.c,f
+atari800-MacOSX/src/Atari800MacX/main.c,f
+atari800-MacOSX/src/Atari800MacX/open810snd.wav,f
+atari800-MacOSX/src/Atari800MacX/preferences_c.c,f
+atari800-MacOSX/src/Atari800MacX/preferences_c.h,f
+atari800-MacOSX/src/Atari800MacX/scale2x.h,f
+atari800-MacOSX/src/Atari800MacX/scale3x.h,f
+atari800-MacOSX/src/Atari800MacX/scalebit.c,f
+atari800-MacOSX/src/Atari800MacX/scalebit.h,f
+atari800-MacOSX/src/Atari800MacX/scroll_up.bmp,f
+atari800-MacOSX/src/Atari800MacX/text.png,f
+atari800-MacOSX/src/Atari800MacX/text_dark.png,f
+atari800-MacOSX/src/Atari800MacX/vapiclient.c,f
+atari800-MacOSX/src/Atari800MacX/vapiclient.h,f
+atari800-MacOSX/src/Makefile.in,f
+atari800-MacOSX/src/af80.c,f
+atari800-MacOSX/src/af80.h,f
+atari800-MacOSX/src/afile.c,f
+atari800-MacOSX/src/afile.h,f
+atari800-MacOSX/src/akey.h,f
+atari800-MacOSX/src/amiga,d
+atari800-MacOSX/src/amiga/.cvsignore,f
+atari800-MacOSX/src/amiga/Atari800.guide,f
+atari800-MacOSX/src/amiga/Atari800_rev.h,f
+atari800-MacOSX/src/amiga/Atari800_rev.i,f
+atari800-MacOSX/src/amiga/Atari800_rev.rev,f
+atari800-MacOSX/src/amiga/Atari800_rev.s,f
+atari800-MacOSX/src/amiga/CVS,d
+atari800-MacOSX/src/amiga/CVS/Entries,f
+atari800-MacOSX/src/amiga/CVS/Repository,f
+atari800-MacOSX/src/amiga/CVS/Root,f
+atari800-MacOSX/src/amiga/ReadMe,f
+atari800-MacOSX/src/amiga/amiga.c,f
+atari800-MacOSX/src/amiga/amiga.h,f
+atari800-MacOSX/src/amiga/amiga_asm.asm,f
+atari800-MacOSX/src/amiga/amiga_asm.h,f
+atari800-MacOSX/src/amiga/async.c,f
+atari800-MacOSX/src/amiga/async.h,f
+atari800-MacOSX/src/amiga/config.h,f
+atari800-MacOSX/src/amiga/gui.c,f
+atari800-MacOSX/src/amiga/gui.h,f
+atari800-MacOSX/src/amiga/makefile,f
+atari800-MacOSX/src/amiga/support.c,f
+atari800-MacOSX/src/amiga/support.h,f
+atari800-MacOSX/src/amiga/unixfunc.c,f
+atari800-MacOSX/src/antic.c,f
+atari800-MacOSX/src/antic.c.mods,f
+atari800-MacOSX/src/antic.h,f
+atari800-MacOSX/src/atari copy.c,f
+atari800-MacOSX/src/atari.c,f
+atari800-MacOSX/src/atari.h,f
+atari800-MacOSX/src/atari800.man,f
+atari800-MacOSX/src/atari_basic.c,f
+atari800-MacOSX/src/atari_curses.c,f
+atari800-MacOSX/src/atari_falcon.c,f
+atari800-MacOSX/src/atari_ntsc.c,f
+atari800-MacOSX/src/atari_ntsc.h,f
+atari800-MacOSX/src/atari_ps2.c,f
+atari800-MacOSX/src/atari_sdl.c,f
+atari800-MacOSX/src/atari_svgalib.c,f
+atari800-MacOSX/src/atari_x11.c,f
+atari800-MacOSX/src/autogen.sh,f
+atari800-MacOSX/src/binload.c,f
+atari800-MacOSX/src/binload.h,f
+atari800-MacOSX/src/bit3.c,f
+atari800-MacOSX/src/bit3.h,f
+atari800-MacOSX/src/boot.h,f
+atari800-MacOSX/src/capslock.c,f
+atari800-MacOSX/src/capslock.h,f
+atari800-MacOSX/src/cartridge.c,f
+atari800-MacOSX/src/cartridge.h,f
+atari800-MacOSX/src/cassette.c,f
+atari800-MacOSX/src/cassette.h,f
+atari800-MacOSX/src/cfg.c,f
+atari800-MacOSX/src/cfg.h,f
+atari800-MacOSX/src/colours.c,f
+atari800-MacOSX/src/colours.h,f
+atari800-MacOSX/src/compfile.c,f
+atari800-MacOSX/src/compfile.h,f
+atari800-MacOSX/src/config.guess,f
+atari800-MacOSX/src/config.h.amiga,f
+atari800-MacOSX/src/config.h.in,f
+atari800-MacOSX/src/config.sub,f
+atari800-MacOSX/src/configure,f
+atari800-MacOSX/src/configure_dos.bat,f
+atari800-MacOSX/src/cpu.c,f
+atari800-MacOSX/src/cpu.h,f
+atari800-MacOSX/src/cpu_m68k.asm,f
+atari800-MacOSX/src/crc32.c,f
+atari800-MacOSX/src/crc32.h,f
+atari800-MacOSX/src/cvector.h,f
+atari800-MacOSX/src/cycle_map.c,f
+atari800-MacOSX/src/cycle_map.h,f
+atari800-MacOSX/src/dc,d
+atari800-MacOSX/src/dc/CVS,d
+atari800-MacOSX/src/dc/CVS/Entries,f
+atari800-MacOSX/src/dc/CVS/Repository,f
+atari800-MacOSX/src/dc/CVS/Root,f
+atari800-MacOSX/src/dc/Makefile.dc,f
+atari800-MacOSX/src/dc/atari800.cfg,f
+atari800-MacOSX/src/dc/atari_dc.c,f
+atari800-MacOSX/src/dc/config.h,f
+atari800-MacOSX/src/dc/dc_chdir.c,f
+atari800-MacOSX/src/dc/displayscreen.S,f
+atari800-MacOSX/src/dc/icon.h,f
+atari800-MacOSX/src/dc/version.h,f
+atari800-MacOSX/src/dc/vmu.c,f
+atari800-MacOSX/src/dc/vmu.h,f
+atari800-MacOSX/src/devices.c,f
+atari800-MacOSX/src/devices.h,f
+atari800-MacOSX/src/dos,d
+atari800-MacOSX/src/dos/CVS,d
+atari800-MacOSX/src/dos/CVS/Entries,f
+atari800-MacOSX/src/dos/CVS/Repository,f
+atari800-MacOSX/src/dos/CVS/Root,f
+atari800-MacOSX/src/dos/atari_vga.c,f
+atari800-MacOSX/src/dos/dos_ints.h,f
+atari800-MacOSX/src/dos/dos_sb.c,f
+atari800-MacOSX/src/dos/dos_sb.h,f
+atari800-MacOSX/src/dos/sound_dos.c,f
+atari800-MacOSX/src/dos/vga_asm.s,f
+atari800-MacOSX/src/dos/vga_gfx.c,f
+atari800-MacOSX/src/dos/vga_gfx.h,f
+atari800-MacOSX/src/eeprom.c,f
+atari800-MacOSX/src/eeprom.h,f
+atari800-MacOSX/src/emuio.c,f
+atari800-MacOSX/src/emuio.h,f
+atari800-MacOSX/src/emuos.h,f
+atari800-MacOSX/src/emuos.lis,f
+atari800-MacOSX/src/esc.c,f
+atari800-MacOSX/src/esc.h,f
+atari800-MacOSX/src/falcon,d
+atari800-MacOSX/src/falcon/CVS,d
+atari800-MacOSX/src/falcon/CVS/Entries,f
+atari800-MacOSX/src/falcon/CVS/Repository,f
+atari800-MacOSX/src/falcon/CVS/Root,f
+atari800-MacOSX/src/falcon/c2p_uni.S,f
+atari800-MacOSX/src/falcon/c2p_unid.S,f
+atari800-MacOSX/src/falcon/c2pmac.S,f
+atari800-MacOSX/src/falcon/ikbd.S,f
+atari800-MacOSX/src/falcon/jclkcook.h,f
+atari800-MacOSX/src/falcon/res.h,f
+atari800-MacOSX/src/falcon/sound_dma.S,f
+atari800-MacOSX/src/falcon/videl.S,f
+atari800-MacOSX/src/falcon/xcb.h,f
+atari800-MacOSX/src/flash.c,f
+atari800-MacOSX/src/flash.h,f
+atari800-MacOSX/src/gtia.c,f
+atari800-MacOSX/src/gtia.h,f
+atari800-MacOSX/src/ide.c,f
+atari800-MacOSX/src/ide.h,f
+atari800-MacOSX/src/ide_internal.h,f
+atari800-MacOSX/src/img_disk.c,f
+atari800-MacOSX/src/img_disk.h,f
+atari800-MacOSX/src/img_raw.c,f
+atari800-MacOSX/src/img_raw.h,f
+atari800-MacOSX/src/img_tape.c,f
+atari800-MacOSX/src/img_tape.h,f
+atari800-MacOSX/src/img_vhd.c,f
+atari800-MacOSX/src/img_vhd.h,f
+atari800-MacOSX/src/input.c,f
+atari800-MacOSX/src/input.h,f
+atari800-MacOSX/src/install-sh,f
+atari800-MacOSX/src/javanvm,d
+atari800-MacOSX/src/javanvm/CVS,d
+atari800-MacOSX/src/javanvm/CVS/Entries,f
+atari800-MacOSX/src/javanvm/CVS/Repository,f
+atari800-MacOSX/src/javanvm/CVS/Root,f
+atari800-MacOSX/src/javanvm/UnixRuntime.patch,f
+atari800-MacOSX/src/javanvm/atari800.java,f
+atari800-MacOSX/src/javanvm/atari_javanvm.c,f
+atari800-MacOSX/src/javanvm/atari_javanvm.h,f
+atari800-MacOSX/src/joycfg.c,f
+atari800-MacOSX/src/list.c,f
+atari800-MacOSX/src/list.h,f
+atari800-MacOSX/src/log.c,f
+atari800-MacOSX/src/log.h,f
+atari800-MacOSX/src/memory.c,f
+atari800-MacOSX/src/memory.h,f
+atari800-MacOSX/src/mkimg.c,f
+atari800-MacOSX/src/monitor.c,f
+atari800-MacOSX/src/monitor.h,f
+atari800-MacOSX/src/monitor.h.old.h,f
+atari800-MacOSX/src/mzpokeysnd-maconly.c,f
+atari800-MacOSX/src/mzpokeysnd.c,f
+atari800-MacOSX/src/mzpokeysnd.h,f
+atari800-MacOSX/src/pbi.c,f
+atari800-MacOSX/src/pbi.h,f
+atari800-MacOSX/src/pbi_bb.c,f
+atari800-MacOSX/src/pbi_bb.h,f
+atari800-MacOSX/src/pbi_mio.c,f
+atari800-MacOSX/src/pbi_mio.h,f
+atari800-MacOSX/src/pbi_proto80.c,f
+atari800-MacOSX/src/pbi_proto80.h,f
+atari800-MacOSX/src/pbi_scsi.c,f
+atari800-MacOSX/src/pbi_scsi.h,f
+atari800-MacOSX/src/pbi_xld.c,f
+atari800-MacOSX/src/pbi_xld.h,f
+atari800-MacOSX/src/pcjoy.h,f
+atari800-MacOSX/src/pclink.c,f
+atari800-MacOSX/src/pclink.h,f
+atari800-MacOSX/src/pia.c,f
+atari800-MacOSX/src/pia.h,f
+atari800-MacOSX/src/platform.h,f
+atari800-MacOSX/src/pokey.c,f
+atari800-MacOSX/src/pokey.h,f
+atari800-MacOSX/src/pokey_resample.c,f
+atari800-MacOSX/src/pokey_resample.h,f
+atari800-MacOSX/src/pokeysnd.c,f
+atari800-MacOSX/src/pokeysnd.h,f
+atari800-MacOSX/src/prompts.c,f
+atari800-MacOSX/src/prompts.h,f
+atari800-MacOSX/src/rdevice.c,f
+atari800-MacOSX/src/rdevice.h,f
+atari800-MacOSX/src/remez.c,f
+atari800-MacOSX/src/remez.h,f
+atari800-MacOSX/src/roms,d
+atari800-MacOSX/src/roms/altirra_5200_os.c,f
+atari800-MacOSX/src/roms/altirra_5200_os.h,f
+atari800-MacOSX/src/roms/altirra_basic.c,f
+atari800-MacOSX/src/roms/altirra_basic.h,f
+atari800-MacOSX/src/roms/altirraos_800.c,f
+atari800-MacOSX/src/roms/altirraos_800.h,f
+atari800-MacOSX/src/roms/altirraos_xl.c,f
+atari800-MacOSX/src/roms/altirraos_xl.h,f
+atari800-MacOSX/src/rt-config.c,f
+atari800-MacOSX/src/rtcds1305.c,f
+atari800-MacOSX/src/rtcds1305.h,f
+atari800-MacOSX/src/rtime.c,f
+atari800-MacOSX/src/rtime.h,f
+atari800-MacOSX/src/screen.c,f
+atari800-MacOSX/src/screen.h,f
+atari800-MacOSX/src/side2.c,f
+atari800-MacOSX/src/side2.h,f
+atari800-MacOSX/src/sio.c,f
+atari800-MacOSX/src/sio.h,f
+atari800-MacOSX/src/smakefile,f
+atari800-MacOSX/src/sndsave.c,f
+atari800-MacOSX/src/sndsave.h,f
+atari800-MacOSX/src/sound.c,f
+atari800-MacOSX/src/sound.h,f
+atari800-MacOSX/src/sound_falcon.c,f
+atari800-MacOSX/src/statesav.c,f
+atari800-MacOSX/src/statesav.h,f
+atari800-MacOSX/src/sysrom.c,f
+atari800-MacOSX/src/sysrom.h,f
+atari800-MacOSX/src/thecart.c,f
+atari800-MacOSX/src/thecart.h,f
+atari800-MacOSX/src/ui.c,f
+atari800-MacOSX/src/ui.h,f
+atari800-MacOSX/src/ui_basic.c,f
+atari800-MacOSX/src/ui_basic.h,f
+atari800-MacOSX/src/ultimate1mb.c,f
+atari800-MacOSX/src/ultimate1mb.h,f
+atari800-MacOSX/src/util.c,f
+atari800-MacOSX/src/util.h,f
+atari800-MacOSX/src/vec.c,f
+atari800-MacOSX/src/vec.h,f
+atari800-MacOSX/src/votrax.c,f
+atari800-MacOSX/src/votrax.h,f
+atari800-MacOSX/src/vtxsmpls.inc,f
+atari800-MacOSX/src/win32,d
+atari800-MacOSX/src/win32/CVS,d
+atari800-MacOSX/src/win32/CVS/Entries,f
+atari800-MacOSX/src/win32/CVS/Repository,f
+atari800-MacOSX/src/win32/CVS/Root,f
+atari800-MacOSX/src/win32/atari.rc,f
+atari800-MacOSX/src/win32/atari1.ico,f
+atari800-MacOSX/src/win32/atari_win32.c,f
+atari800-MacOSX/src/win32/joystick.c,f
+atari800-MacOSX/src/win32/joystick.h,f
+atari800-MacOSX/src/win32/keyboard.c,f
+atari800-MacOSX/src/win32/keyboard.h,f
+atari800-MacOSX/src/win32/main.c,f
+atari800-MacOSX/src/win32/main.h,f
+atari800-MacOSX/src/win32/msc,d
+atari800-MacOSX/src/win32/msc/CVS,d
+atari800-MacOSX/src/win32/msc/CVS/Entries,f
+atari800-MacOSX/src/win32/msc/CVS/Repository,f
+atari800-MacOSX/src/win32/msc/CVS/Root,f
+atari800-MacOSX/src/win32/msc/Makefile,f
+atari800-MacOSX/src/win32/msc/config.h,f
+atari800-MacOSX/src/win32/screen_win32.c,f
+atari800-MacOSX/src/win32/screen_win32.h,f
+atari800-MacOSX/src/win32/sound.c,f
+atari800-MacOSX/src/wince,d
+atari800-MacOSX/src/wince/CVS,d
+atari800-MacOSX/src/wince/CVS/Entries,f
+atari800-MacOSX/src/wince/CVS/Repository,f
+atari800-MacOSX/src/wince/CVS/Root,f
+atari800-MacOSX/src/wince/PocketAtari.vcp,f
+atari800-MacOSX/src/wince/port,d
+atari800-MacOSX/src/wince/port/CVS,d
+atari800-MacOSX/src/wince/port/CVS/Entries,f
+atari800-MacOSX/src/wince/port/CVS/Repository,f
+atari800-MacOSX/src/wince/port/CVS/Root,f
+atari800-MacOSX/src/wince/port/atari_wince.c,f
+atari800-MacOSX/src/wince/port/config.h,f
+atari800-MacOSX/src/wince/port/icon1.ico,f
+atari800-MacOSX/src/wince/port/keyboard.cpp,f
+atari800-MacOSX/src/wince/port/keyboard.h,f
+atari800-MacOSX/src/wince/port/main.c,f
+atari800-MacOSX/src/wince/port/main.h,f
+atari800-MacOSX/src/wince/port/missing.c,f
+atari800-MacOSX/src/wince/port/missing.h,f
+atari800-MacOSX/src/wince/port/resource.rc,f
+atari800-MacOSX/src/wince/port/screen_wince.cpp,f
+atari800-MacOSX/src/wince/port/screen_wince.h,f
+atari800-MacOSX/src/wince/port/sound.c,f
+atari800-MacOSX/src/xep80 copy.c.working.c,f
+atari800-MacOSX/src/xep80.c,f
+atari800-MacOSX/src/xep80.h,f
+atari800-MacOSX/src/xep80_fonts.c,f
+atari800-MacOSX/src/xep80_fonts.h,f
+atari800-MacOSX/util,d
+atari800-MacOSX/util/Atari800.ico,f
+atari800-MacOSX/util/act2html.c,f
+atari800-MacOSX/util/act2html.pl,f
+atari800-MacOSX/util/act2html.txt,f
+atari800-MacOSX/util/atari,d
+atari800-MacOSX/util/atari/t7.asm,f
+atari800-MacOSX/util/atari/t7.bas,f
+atari800-MacOSX/util/atari/t7.doc,f
+atari800-MacOSX/util/atarixe.ICO,f
+atari800-MacOSX/util/bdata.c,f
+atari800-MacOSX/util/benchmark.pl,f
+atari800-MacOSX/util/build_m68k.sh,f
+atari800-MacOSX/util/colormix.asx,f
+atari800-MacOSX/util/colormix.xex,f
+atari800-MacOSX/util/colors.asx,f
+atari800-MacOSX/util/colors.xex,f
+atari800-MacOSX/util/crlf.c,f
+atari800-MacOSX/util/crlf.doc,f
+atari800-MacOSX/util/export,f
+atari800-MacOSX/util/hdevtest.lst,f
+atari800-MacOSX/util/keyboard.png,f
+atari800-MacOSX/util/keyboard.txt,f
+atari800-MacOSX/util/makebb.bat,f
+atari800-MacOSX/util/pokeybench.c,f
+atari800-MacOSX/util/readme.txt,f
+atari800-MacOSX/util/sethdr.pl,f
+atari800-MacOSX/util/sethdr.txt,f

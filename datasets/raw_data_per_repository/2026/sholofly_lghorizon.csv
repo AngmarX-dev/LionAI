@@ -1,0 +1,35 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.md,f
+.github/ISSUE_TEMPLATE/feature_request.md,f
+.github/dependabot.yaml,f
+.github/workflows,d
+.github/workflows/hassfest.yaml,f
+.github/workflows/release.yaml,f
+.github/workflows/validate.yaml,f
+.gitignore,f
+.pre-commit-config.yaml,f
+LICENSE,f
+README.md,f
+custom_components,d
+custom_components/lghorizon,d
+custom_components/lghorizon/__init__.py,f
+custom_components/lghorizon/config_flow.py,f
+custom_components/lghorizon/const.py,f
+custom_components/lghorizon/manifest.json,f
+custom_components/lghorizon/media_player.py,f
+custom_components/lghorizon/notify.py,f
+custom_components/lghorizon/options_flow.py,f
+custom_components/lghorizon/sensor.py,f
+custom_components/lghorizon/services.yaml,f
+custom_components/lghorizon/translations,d
+custom_components/lghorizon/translations/en.json,f
+custom_components/lghorizon/translations/nl.json,f
+hacs.json,f
+images,d
+images/GB Firefox JWT.png,f
+images/Telenet DTV.png,f
+images/Telenet code.png,f
+images/remote.png,f
+pylintrc,f
+renovate.json,f

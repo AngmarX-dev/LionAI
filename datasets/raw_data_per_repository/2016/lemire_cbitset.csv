@@ -1,0 +1,14 @@
+.gitignore,f
+.travis.yml,f
+LICENSE,f
+Makefile,f
+README.md,f
+benchmarks,d
+benchmarks/benchmark.c,f
+benchmarks/lemirebenchmark.c,f
+include,d
+include/bitset.h,f
+src,d
+src/bitset.c,f
+tests,d
+tests/unit.c,f

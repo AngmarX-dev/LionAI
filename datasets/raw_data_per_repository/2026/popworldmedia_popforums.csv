@@ -1,0 +1,747 @@
+.github,d
+.github/workflows,d
+.github/workflows/codeql.yml,f
+.gitignore,f
+CLAUDE.md,f
+CODE_OF_CONDUCT.md,f
+LICENSE.txt,f
+NuGet.config,f
+PopForums.sln,f
+PopForums.sln.DotSettings,f
+README.md,f
+SECURITY.md,f
+docs,d
+docs/_config.yml,f
+docs/architecture.md,f
+docs/azurekitlibrary.md,f
+docs/customization.md,f
+docs/elastickitlibrary.md,f
+docs/externalloginconfig.md,f
+docs/faq.md,f
+docs/features.md,f
+docs/index.md,f
+docs/multitenant.md,f
+docs/oauthonly.md,f
+docs/scoringgame.md,f
+docs/starthere.md,f
+docs/versionhistory.md,f
+resources,d
+resources/bootstrap icons,d
+resources/bootstrap icons/arrow-counterclockwise.svg,f
+resources/bootstrap icons/arrow-down-circle.svg,f
+resources/bootstrap icons/arrow-left-circle.svg,f
+resources/bootstrap icons/arrow-right-circle.svg,f
+resources/bootstrap icons/arrow-up-circle.svg,f
+resources/bootstrap icons/bell-fill.svg,f
+resources/bootstrap icons/bell-slash.svg,f
+resources/bootstrap icons/bell.svg,f
+resources/bootstrap icons/box-arrow-up-right.svg,f
+resources/bootstrap icons/card-list.svg,f
+resources/bootstrap icons/chat-dots.svg,f
+resources/bootstrap icons/chat.svg,f
+resources/bootstrap icons/check-circle-fill.svg,f
+resources/bootstrap icons/check-circle.svg,f
+resources/bootstrap icons/clock-history.svg,f
+resources/bootstrap icons/cloud-arrow-up-fill.svg,f
+resources/bootstrap icons/cloud-arrow-up.svg,f
+resources/bootstrap icons/dash-circle.svg,f
+resources/bootstrap icons/envelope.svg,f
+resources/bootstrap icons/exclamation-circle-fill.svg,f
+resources/bootstrap icons/exclamation-octagon-fill.svg,f
+resources/bootstrap icons/eye-fill.svg,f
+resources/bootstrap icons/eye.svg,f
+resources/bootstrap icons/facebook.svg,f
+resources/bootstrap icons/file-earmark-text-fill.svg,f
+resources/bootstrap icons/file-earmark-text.svg,f
+resources/bootstrap icons/file-text-fill.svg,f
+resources/bootstrap icons/file-text.svg,f
+resources/bootstrap icons/gear-fill.svg,f
+resources/bootstrap icons/google.svg,f
+resources/bootstrap icons/hand-thumbs-down-fill.svg,f
+resources/bootstrap icons/hand-thumbs-down.svg,f
+resources/bootstrap icons/hand-thumbs-up-fill.svg,f
+resources/bootstrap icons/hand-thumbs-up.svg,f
+resources/bootstrap icons/heart-fill.svg,f
+resources/bootstrap icons/heart.svg,f
+resources/bootstrap icons/house-door.svg,f
+resources/bootstrap icons/image.svg,f
+resources/bootstrap icons/images.svg,f
+resources/bootstrap icons/info-circle-fill.svg,f
+resources/bootstrap icons/info-circle.svg,f
+resources/bootstrap icons/instagram.svg,f
+resources/bootstrap icons/link.svg,f
+resources/bootstrap icons/lock-fill.svg,f
+resources/bootstrap icons/lock.svg,f
+resources/bootstrap icons/microsoft.svg,f
+resources/bootstrap icons/paperclip.svg,f
+resources/bootstrap icons/pencil-square.svg,f
+resources/bootstrap icons/people-fill.svg,f
+resources/bootstrap icons/people.svg,f
+resources/bootstrap icons/person-fill.svg,f
+resources/bootstrap icons/person.svg,f
+resources/bootstrap icons/pin-angle-fill.svg,f
+resources/bootstrap icons/pin-angle.svg,f
+resources/bootstrap icons/plus-square-fill.svg,f
+resources/bootstrap icons/plus-square.svg,f
+resources/bootstrap icons/question-circle-fill.svg,f
+resources/bootstrap icons/question-circle.svg,f
+resources/bootstrap icons/quote.svg,f
+resources/bootstrap icons/recycle.svg,f
+resources/bootstrap icons/reply-fill.svg,f
+resources/bootstrap icons/reply.svg,f
+resources/bootstrap icons/rss-fill.svg,f
+resources/bootstrap icons/search.svg,f
+resources/bootstrap icons/share-fill.svg,f
+resources/bootstrap icons/skip-backward-fill.svg,f
+resources/bootstrap icons/skip-end-fill.svg,f
+resources/bootstrap icons/skip-forward-fill.svg,f
+resources/bootstrap icons/skip-start-fill.svg,f
+resources/bootstrap icons/star-fill.svg,f
+resources/bootstrap icons/star.svg,f
+resources/bootstrap icons/trash3-fill.svg,f
+resources/bootstrap icons/trophy-fill.svg,f
+resources/bootstrap icons/trophy.svg,f
+resources/bootstrap icons/twitter.svg,f
+resources/bootstrap icons/unlock-fill.svg,f
+resources/bootstrap icons/youtube.svg,f
+resources/icomoon-v2.0.zip,f
+src,d
+src/.editorconfig,f
+src/PopForums.AzureKit.Functions,d
+src/PopForums.AzureKit.Functions/.gitignore,f
+src/PopForums.AzureKit.Functions/AwardCalculationProcessor.cs,f
+src/PopForums.AzureKit.Functions/BrokerSink.cs,f
+src/PopForums.AzureKit.Functions/CacheHelper.cs,f
+src/PopForums.AzureKit.Functions/CloseAgedTopicsProcessor.cs,f
+src/PopForums.AzureKit.Functions/EmailProcessor.cs,f
+src/PopForums.AzureKit.Functions/NotificationTunnel.cs,f
+src/PopForums.AzureKit.Functions/PopForums.AzureKit.Functions.csproj,f
+src/PopForums.AzureKit.Functions/PostImageCleanupProcessor.cs,f
+src/PopForums.AzureKit.Functions/Program.cs,f
+src/PopForums.AzureKit.Functions/SearchIndexProcessor.cs,f
+src/PopForums.AzureKit.Functions/SubscribeNotificationProcessor.cs,f
+src/PopForums.AzureKit.Functions/UserSessionProcessor.cs,f
+src/PopForums.AzureKit.Functions/host.json,f
+src/PopForums.AzureKit.Functions/local.settings.json,f
+src/PopForums.AzureKit,d
+src/PopForums.AzureKit/Logging,d
+src/PopForums.AzureKit/Logging/ErrorLogRepository.cs,f
+src/PopForums.AzureKit/PopForums.AzureKit.csproj,f
+src/PopForums.AzureKit/PostImage,d
+src/PopForums.AzureKit/PostImage/PostImageRepository.cs,f
+src/PopForums.AzureKit/Queue,d
+src/PopForums.AzureKit/Queue/AwardCalculationQueueRepository.cs,f
+src/PopForums.AzureKit/Queue/EmailQueueRepository.cs,f
+src/PopForums.AzureKit/Queue/SearchIndexQueueRepository.cs,f
+src/PopForums.AzureKit/Queue/SubscribeNotificationRepository.cs,f
+src/PopForums.AzureKit/Redis,d
+src/PopForums.AzureKit/Redis/CacheHelper.cs,f
+src/PopForums.AzureKit/Redis/CacheTelemetrySink.cs,f
+src/PopForums.AzureKit/Redis/ICacheTelemetry.cs,f
+src/PopForums.AzureKit/Search,d
+src/PopForums.AzureKit/Search/SearchIndexSubsystem.cs,f
+src/PopForums.AzureKit/Search/SearchRepository.cs,f
+src/PopForums.AzureKit/Search/SearchTopic.cs,f
+src/PopForums.AzureKit/ServiceCollectionExtensions.cs,f
+src/PopForums.ElasticKit,d
+src/PopForums.ElasticKit/PopForums.ElasticKit.csproj,f
+src/PopForums.ElasticKit/Search,d
+src/PopForums.ElasticKit/Search/ElasticSearchClientWrapper.cs,f
+src/PopForums.ElasticKit/Search/SearchIndexSubsystem.cs,f
+src/PopForums.ElasticKit/Search/SearchRepository.cs,f
+src/PopForums.ElasticKit/Search/SearchTopic.cs,f
+src/PopForums.ElasticKit/ServiceCollectionExtensions.cs,f
+src/PopForums.Mvc,d
+src/PopForums.Mvc/Areas,d
+src/PopForums.Mvc/Areas/Forums,d
+src/PopForums.Mvc/Areas/Forums/Authentication,d
+src/PopForums.Mvc/Areas/Forums/Authentication/PopForumsAuthenticationDefaults.cs,f
+src/PopForums.Mvc/Areas/Forums/Authentication/PopForumsAuthenticationIgnoreAttribute.cs,f
+src/PopForums.Mvc/Areas/Forums/Authentication/PopForumsAuthenticationMiddleware.cs,f
+src/PopForums.Mvc/Areas/Forums/Authorization,d
+src/PopForums.Mvc/Areas/Forums/Authorization/OAuthOnlyForbidAttribute.cs,f
+src/PopForums.Mvc/Areas/Forums/Authorization/PopForumsPrivateForumsFilter.cs,f
+src/PopForums.Mvc/Areas/Forums/Authorization/PopForumsUserAttribute.cs,f
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs,d
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs/AwardCalculatorJob.cs,f
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs/CloseAgedTopicsJob.cs,f
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs/EmailJob.cs,f
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs/PostImageCleanupJob.cs,f
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs/SearchIndexJob.cs,f
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs/SubscribeNotificationJob.cs,f
+src/PopForums.Mvc/Areas/Forums/BackgroundJobs/UserSessionJob.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers,d
+src/PopForums.Mvc/Areas/Forums/Controllers/AccountController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/AdminApiController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/AdminController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/ApiController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/FavoritesController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/ForumController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/HomeController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/IdentityController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/IgnoreController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/ImageController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/ModeratorController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/PrivateMessagesController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/ResourcesController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/SearchController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/SetupController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/SitemapController.cs,f
+src/PopForums.Mvc/Areas/Forums/Controllers/SubscriptionController.cs,f
+src/PopForums.Mvc/Areas/Forums/Extensions,d
+src/PopForums.Mvc/Areas/Forums/Extensions/ApplicationBuilders.cs,f
+src/PopForums.Mvc/Areas/Forums/Extensions/AuthorizationOptionsExtensions.cs,f
+src/PopForums.Mvc/Areas/Forums/Extensions/Logger.cs,f
+src/PopForums.Mvc/Areas/Forums/Extensions/LoggerFactories.cs,f
+src/PopForums.Mvc/Areas/Forums/Extensions/LoggerProvider.cs,f
+src/PopForums.Mvc/Areas/Forums/Extensions/ServiceCollections.cs,f
+src/PopForums.Mvc/Areas/Forums/Extensions/WebApplications.cs,f
+src/PopForums.Mvc/Areas/Forums/ForumRouteConstraint.cs,f
+src/PopForums.Mvc/Areas/Forums/Messaging,d
+src/PopForums.Mvc/Areas/Forums/Messaging/Broker.cs,f
+src/PopForums.Mvc/Areas/Forums/Messaging/PopForumsHub.cs,f
+src/PopForums.Mvc/Areas/Forums/Messaging/PopForumsUserIdProvider.cs,f
+src/PopForums.Mvc/Areas/Forums/Models,d
+src/PopForums.Mvc/Areas/Forums/Models/AwardConditionDeleteContainer.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/EmailUsersContainer.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/ExternalLoginState.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/ExternalLoginTypeMetadata.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/IPHistoryQuery.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/ManualEvent.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/SecurityLogQuery.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/UserEditPhoto.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/UserEditWithFiles.cs,f
+src/PopForums.Mvc/Areas/Forums/Models/UserState.cs,f
+src/PopForums.Mvc/Areas/Forums/Services,d
+src/PopForums.Mvc/Areas/Forums/Services/ExternalLoginRoutingService.cs,f
+src/PopForums.Mvc/Areas/Forums/Services/ExternalLoginTempService.cs,f
+src/PopForums.Mvc/Areas/Forums/Services/ForumAdapterFactory.cs,f
+src/PopForums.Mvc/Areas/Forums/Services/IForumAdapter.cs,f
+src/PopForums.Mvc/Areas/Forums/Services/OAuthOnlyService.cs,f
+src/PopForums.Mvc/Areas/Forums/Services/TopicViewCountService.cs,f
+src/PopForums.Mvc/Areas/Forums/Services/UserRetrievalShim.cs,f
+src/PopForums.Mvc/Areas/Forums/Services/UserStateComposer.cs,f
+src/PopForums.Mvc/Areas/Forums/TagHelpers,d
+src/PopForums.Mvc/Areas/Forums/TagHelpers/ForumReadIndicatorTagHelper.cs,f
+src/PopForums.Mvc/Areas/Forums/TagHelpers/PMReadIndicatorTagHelper.cs,f
+src/PopForums.Mvc/Areas/Forums/TagHelpers/PagerLinksTagHelper.cs,f
+src/PopForums.Mvc/Areas/Forums/TagHelpers/TopicReadIndicatorTagHelper.cs,f
+src/PopForums.Mvc/Areas/Forums/TagHelpers/ValidationClassTagHelper.cs,f
+src/PopForums.Mvc/Areas/Forums/ViewComponents,d
+src/PopForums.Mvc/Areas/Forums/ViewComponents/UserNavigationViewComponent.cs,f
+src/PopForums.Mvc/Areas/Forums/ViewComponents/UserStateViewComponent.cs,f
+src/PopForums.Mvc/Areas/Forums/Views,d
+src/PopForums.Mvc/Areas/Forums/Views/Account,d
+src/PopForums.Mvc/Areas/Forums/Views/Account/AccountCreated.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/Create.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/EditAccountNoUser.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/EditProfile.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/ExternalLogins.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/Forgot.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/Login.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/ManagePhotos.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/MiniProfile.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/MiniUserNotFound.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/OAuthLogin.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/Posts.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/ResetPassword.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/ResetPasswordSuccess.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/Security.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/Unsubscribe.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/UnsubscribeFailure.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/Verify.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/VerifyFail.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Account/ViewProfile.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Admin,d
+src/PopForums.Mvc/Areas/Forums/Views/Admin/App.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Favorites,d
+src/PopForums.Mvc/Areas/Forums/Views/Favorites/Topics.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum,d
+src/PopForums.Mvc/Areas/Forums/Views/Forum/Edit.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/Index.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/IndexQA.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/ModeratorPanel.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/NewComment.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/NewReply.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/NewTopic.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/PostItem.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/QAPost.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/Recent.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/Topic.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/TopicPage.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/TopicQA.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Forum/Voters.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Home,d
+src/PopForums.Mvc/Areas/Forums/Views/Home/Index.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Identity,d
+src/PopForums.Mvc/Areas/Forums/Views/Identity/ExternalError.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Identity/ExternalLoginCallback.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Ignore,d
+src/PopForums.Mvc/Areas/Forums/Views/Ignore/List.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Moderator,d
+src/PopForums.Mvc/Areas/Forums/Views/Moderator/PostModerationLog.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Moderator/TopicModerationLog.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/PrivateMessages,d
+src/PopForums.Mvc/Areas/Forums/Views/PrivateMessages/Archive.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/PrivateMessages/Create.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/PrivateMessages/Index.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/PrivateMessages/View.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Search,d
+src/PopForums.Mvc/Areas/Forums/Views/Search/Index.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Setup,d
+src/PopForums.Mvc/Areas/Forums/Views/Setup/Exception.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Setup/Index.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Setup/NoConnection.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Setup/Success.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Shared,d
+src/PopForums.Mvc/Areas/Forums/Views/Shared/Components,d
+src/PopForums.Mvc/Areas/Forums/Views/Shared/Components/UserNavigation,d
+src/PopForums.Mvc/Areas/Forums/Views/Shared/Components/UserNavigation/Default.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Shared/Components/UserState,d
+src/PopForums.Mvc/Areas/Forums/Views/Shared/Components/UserState/Default.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Shared/Forbidden.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Shared/NotFound.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Shared/PopForumsMaster.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/Subscription,d
+src/PopForums.Mvc/Areas/Forums/Views/Subscription/Topics.cshtml,f
+src/PopForums.Mvc/Areas/Forums/Views/_ViewImports.cshtml,f
+src/PopForums.Mvc/Client,d
+src/PopForums.Mvc/Client/Components,d
+src/PopForums.Mvc/Client/Components/AnswerButton.ts,f
+src/PopForums.Mvc/Client/Components/CommentButton.ts,f
+src/PopForums.Mvc/Client/Components/FavoriteButton.ts,f
+src/PopForums.Mvc/Client/Components/FormattedTime.ts,f
+src/PopForums.Mvc/Client/Components/FullText.ts,f
+src/PopForums.Mvc/Client/Components/HomeUpdater.ts,f
+src/PopForums.Mvc/Client/Components/LoginForm.ts,f
+src/PopForums.Mvc/Client/Components/MorePostsBeforeReplyButton.ts,f
+src/PopForums.Mvc/Client/Components/MorePostsButton.ts,f
+src/PopForums.Mvc/Client/Components/NotificationItem.ts,f
+src/PopForums.Mvc/Client/Components/NotificationList.ts,f
+src/PopForums.Mvc/Client/Components/NotificationMarkAllButton.ts,f
+src/PopForums.Mvc/Client/Components/NotificationToggle.ts,f
+src/PopForums.Mvc/Client/Components/PMCount.ts,f
+src/PopForums.Mvc/Client/Components/PMForm.ts,f
+src/PopForums.Mvc/Client/Components/PostMiniProfile.ts,f
+src/PopForums.Mvc/Client/Components/PostModerationLogButton.ts,f
+src/PopForums.Mvc/Client/Components/PreviewButton.ts,f
+src/PopForums.Mvc/Client/Components/PreviousPostsButton.ts,f
+src/PopForums.Mvc/Client/Components/QuoteButton.ts,f
+src/PopForums.Mvc/Client/Components/ReplyButton.ts,f
+src/PopForums.Mvc/Client/Components/ReplyForm.ts,f
+src/PopForums.Mvc/Client/Components/SearchNavForm.ts,f
+src/PopForums.Mvc/Client/Components/SubscribeButton.ts,f
+src/PopForums.Mvc/Client/Components/TopicButton.ts,f
+src/PopForums.Mvc/Client/Components/TopicForm.ts,f
+src/PopForums.Mvc/Client/Components/TopicModerationLogButton.ts,f
+src/PopForums.Mvc/Client/Components/VoteCount.ts,f
+src/PopForums.Mvc/Client/Declarations.ts,f
+src/PopForums.Mvc/Client/ElementBase.ts,f
+src/PopForums.Mvc/Client/Models,d
+src/PopForums.Mvc/Client/Models/Notification.ts,f
+src/PopForums.Mvc/Client/Models/PrivateMessage.ts,f
+src/PopForums.Mvc/Client/Models/PrivateMessageUser.ts,f
+src/PopForums.Mvc/Client/Services,d
+src/PopForums.Mvc/Client/Services/LocalizationService.ts,f
+src/PopForums.Mvc/Client/Services/MessagingService.ts,f
+src/PopForums.Mvc/Client/Services/NotificationService.ts,f
+src/PopForums.Mvc/Client/State,d
+src/PopForums.Mvc/Client/State/ForumState.ts,f
+src/PopForums.Mvc/Client/State/Localizations.ts,f
+src/PopForums.Mvc/Client/State/PrivateMessageState.ts,f
+src/PopForums.Mvc/Client/State/TopicState.ts,f
+src/PopForums.Mvc/Client/State/UserState.ts,f
+src/PopForums.Mvc/Client/StateBase.ts,f
+src/PopForums.Mvc/Client/WatchPropertyAttribute.ts,f
+src/PopForums.Mvc/Client/tsconfig.json,f
+src/PopForums.Mvc/Global.cs,f
+src/PopForums.Mvc/PopForums.Mvc.csproj,f
+src/PopForums.Mvc/gulpfile.js,f
+src/PopForums.Mvc/package.json,f
+src/PopForums.Mvc/wwwroot,d
+src/PopForums.Mvc/wwwroot/Admin.js,f
+src/PopForums.Mvc/wwwroot/Editor.css,f
+src/PopForums.Mvc/wwwroot/Fonts,d
+src/PopForums.Mvc/wwwroot/Fonts/icomoon.svg,f
+src/PopForums.Mvc/wwwroot/Fonts/icomoon.ttf,f
+src/PopForums.Mvc/wwwroot/Fonts/icomoon.woff,f
+src/PopForums.Mvc/wwwroot/PopForums.css,f
+src/PopForums.Sql,d
+src/PopForums.Sql/CacheHelper.cs,f
+src/PopForums.Sql/Extensions.cs,f
+src/PopForums.Sql/Global.cs,f
+src/PopForums.Sql/ISqlObjectFactory.cs,f
+src/PopForums.Sql/JsonElementTypeHandler.cs,f
+src/PopForums.Sql/PopForums.Sql.csproj,f
+src/PopForums.Sql/PopForums.sql,f
+src/PopForums.Sql/PopForums13to14.sql,f
+src/PopForums.Sql/PopForums14to15.sql,f
+src/PopForums.Sql/PopForums15to16.sql,f
+src/PopForums.Sql/PopForums16to21.sql,f
+src/PopForums.Sql/PopForums19to20.sql,f
+src/PopForums.Sql/PopForums20to21.sql,f
+src/PopForums.Sql/PopForums21to22.sql,f
+src/PopForums.Sql/Repositories,d
+src/PopForums.Sql/Repositories/AwardCalculationQueueRepository.cs,f
+src/PopForums.Sql/Repositories/AwardConditionRepository.cs,f
+src/PopForums.Sql/Repositories/AwardDefinitionRepository.cs,f
+src/PopForums.Sql/Repositories/BanRepository.cs,f
+src/PopForums.Sql/Repositories/CategoryRepository.cs,f
+src/PopForums.Sql/Repositories/EmailQueueRepository.cs,f
+src/PopForums.Sql/Repositories/ErrorLogRepository.cs,f
+src/PopForums.Sql/Repositories/EventDefinitionRepository.cs,f
+src/PopForums.Sql/Repositories/ExternalUserAssociationRepository.cs,f
+src/PopForums.Sql/Repositories/FavoriteTopicsRepository.cs,f
+src/PopForums.Sql/Repositories/FeedRepository.cs,f
+src/PopForums.Sql/Repositories/ForumRepository.cs,f
+src/PopForums.Sql/Repositories/IgnoreRepository.cs,f
+src/PopForums.Sql/Repositories/LastReadRepository.cs,f
+src/PopForums.Sql/Repositories/ModerationLogRepository.cs,f
+src/PopForums.Sql/Repositories/NotificationRepository.cs,f
+src/PopForums.Sql/Repositories/PointLedgerRepository.cs,f
+src/PopForums.Sql/Repositories/PostImageRepository.cs,f
+src/PopForums.Sql/Repositories/PostImageTempRepository.cs,f
+src/PopForums.Sql/Repositories/PostRepository.cs,f
+src/PopForums.Sql/Repositories/PrivateMessageRepository.cs,f
+src/PopForums.Sql/Repositories/ProfileRepository.cs,f
+src/PopForums.Sql/Repositories/QueuedEmailMessageRepository.cs,f
+src/PopForums.Sql/Repositories/RoleRepository.cs,f
+src/PopForums.Sql/Repositories/SearchIndexQueueRepository.cs,f
+src/PopForums.Sql/Repositories/SearchRepository.cs,f
+src/PopForums.Sql/Repositories/SecurityLogRepository.cs,f
+src/PopForums.Sql/Repositories/ServiceHeartbeatRepository.cs,f
+src/PopForums.Sql/Repositories/SettingsRepository.cs,f
+src/PopForums.Sql/Repositories/SetupRepository.cs,f
+src/PopForums.Sql/Repositories/SubscribeNotificationRepository.cs,f
+src/PopForums.Sql/Repositories/SubscribedTopicsRepository.cs,f
+src/PopForums.Sql/Repositories/TopicRepository.cs,f
+src/PopForums.Sql/Repositories/TopicViewLogRepository.cs,f
+src/PopForums.Sql/Repositories/UserAvatarRepository.cs,f
+src/PopForums.Sql/Repositories/UserAwardRepository.cs,f
+src/PopForums.Sql/Repositories/UserImageRepository.cs,f
+src/PopForums.Sql/Repositories/UserRepository.cs,f
+src/PopForums.Sql/Repositories/UserSessionRepository.cs,f
+src/PopForums.Sql/SqlObjectFactory.cs,f
+src/PopForums.Sql/StreamResponse.cs,f
+src/PopForums.Test,d
+src/PopForums.Test/Composers,d
+src/PopForums.Test/Composers/ForumStateComposerTests.cs,f
+src/PopForums.Test/Composers/PrivateMessageStateComposerTests.cs,f
+src/PopForums.Test/Composers/TopicStateComposerTests.cs,f
+src/PopForums.Test/Configuration,d
+src/PopForums.Test/Configuration/SettingsTests.cs,f
+src/PopForums.Test/Email,d
+src/PopForums.Test/Email/EmailWorkerTests.cs,f
+src/PopForums.Test/Email/NewAccountMailerTests.cs,f
+src/PopForums.Test/Extensions,d
+src/PopForums.Test/Extensions/StringTests.cs,f
+src/PopForums.Test/ExternalLogin,d
+src/PopForums.Test/ExternalLogin/ExternalUserAssociationManagerTests.cs,f
+src/PopForums.Test/Global.cs,f
+src/PopForums.Test/Messaging,d
+src/PopForums.Test/Messaging/NotificationAdapterTests.cs,f
+src/PopForums.Test/Messaging/NotificationManagerTests.cs,f
+src/PopForums.Test/Models,d
+src/PopForums.Test/Models/ForumHomeContainerTests.cs,f
+src/PopForums.Test/Models/UserEditSecurityTests.cs,f
+src/PopForums.Test/Models/UserTest.cs,f
+src/PopForums.Test/Mvc,d
+src/PopForums.Test/Mvc/Authorization,d
+src/PopForums.Test/Mvc/Authorization/PopForumsPrivateForumsFilterTests.cs,f
+src/PopForums.Test/Mvc/Controllers,d
+src/PopForums.Test/Mvc/Controllers/AccountControllerTests.cs,f
+src/PopForums.Test/Mvc/Controllers/AdminApiControllerTests.cs,f
+src/PopForums.Test/Mvc/Services,d
+src/PopForums.Test/Mvc/Services/OAuthOnlyServiceTests.cs,f
+src/PopForums.Test/PopForums.Test.csproj,f
+src/PopForums.Test/ScoringGame,d
+src/PopForums.Test/ScoringGame/AwardCalculatorTests.cs,f
+src/PopForums.Test/ScoringGame/AwardCalculatorWorkerTests.cs,f
+src/PopForums.Test/ScoringGame/AwardDefinitionServiceTests.cs,f
+src/PopForums.Test/ScoringGame/EventDefintionServiceTests.cs,f
+src/PopForums.Test/ScoringGame/EventPublisherTests.cs,f
+src/PopForums.Test/ScoringGame/FeedServiceTests.cs,f
+src/PopForums.Test/ScoringGame/UserAwardServiceTests.cs,f
+src/PopForums.Test/Services,d
+src/PopForums.Test/Services/BanServiceTests.cs,f
+src/PopForums.Test/Services/CategoryServiceTests.cs,f
+src/PopForums.Test/Services/ClaimsToRoleMapperTests.cs,f
+src/PopForums.Test/Services/CloseAgedTopicsWorkerTests.cs,f
+src/PopForums.Test/Services/FavoriteTopicServiceTests.cs,f
+src/PopForums.Test/Services/ForumPermissionServiceTests.cs,f
+src/PopForums.Test/Services/ForumServiceTests.cs,f
+src/PopForums.Test/Services/ImageServiceTests.cs,f
+src/PopForums.Test/Services/LastReadServiceTests.cs,f
+src/PopForums.Test/Services/PostImageCleanupWorkerTests.cs,f
+src/PopForums.Test/Services/PostImageServiceTests.cs,f
+src/PopForums.Test/Services/PostMasterServiceTests.cs,f
+src/PopForums.Test/Services/PostServiceTests.cs,f
+src/PopForums.Test/Services/PrivateMessageServiceTests.cs,f
+src/PopForums.Test/Services/ProfileServiceTests.cs,f
+src/PopForums.Test/Services/QueuedEmailServiceTests.cs,f
+src/PopForums.Test/Services/SearchIndexWorkerTests.cs,f
+src/PopForums.Test/Services/SearchServiceTests.cs,f
+src/PopForums.Test/Services/SecurityLogServiceTests.cs,f
+src/PopForums.Test/Services/SetupServiceTests.cs,f
+src/PopForums.Test/Services/SitemapServiceTests.cs,f
+src/PopForums.Test/Services/SubscribeNotificationWorkerTests.cs,f
+src/PopForums.Test/Services/SubscribedTopicsServiceTests.cs,f
+src/PopForums.Test/Services/TextParsingServiceCleanForumCodeTests.cs,f
+src/PopForums.Test/Services/TextParsingServiceClientHtmlToForumCodeTests.cs,f
+src/PopForums.Test/Services/TextParsingServiceForumCodeToHtmlTests.cs,f
+src/PopForums.Test/Services/TextParsingServiceOtherTests.cs,f
+src/PopForums.Test/Services/TopicServiceTests.cs,f
+src/PopForums.Test/Services/TopicViewLogServiceTests.cs,f
+src/PopForums.Test/Services/UserEmailReconcilerTests.cs,f
+src/PopForums.Test/Services/UserNameReconcilerTests.cs,f
+src/PopForums.Test/Services/UserServiceTests.cs,f
+src/PopForums.Test/Services/UserSessionServiceTests.cs,f
+src/PopForums.Test/Services/UserSessionWorkerTests.cs,f
+src/PopForums.Web,d
+src/PopForums.Web/Controllers,d
+src/PopForums.Web/Controllers/HomeController.cs,f
+src/PopForums.Web/PopForums.Web.csproj,f
+src/PopForums.Web/Program.cs,f
+src/PopForums.Web/Properties,d
+src/PopForums.Web/Properties/launchSettings.json,f
+src/PopForums.Web/Views,d
+src/PopForums.Web/Views/Home,d
+src/PopForums.Web/Views/Home/Index.cshtml,f
+src/PopForums.Web/Views/Shared,d
+src/PopForums.Web/Views/Shared/_Layout.cshtml,f
+src/PopForums.Web/Views/_ViewImports.cshtml,f
+src/PopForums.Web/Views/_ViewStart.cshtml,f
+src/PopForums.Web/appsettings.json,f
+src/PopForums.Web/wwwroot,d
+src/PopForums.Web/wwwroot/favicon.ico,f
+src/PopForums,d
+src/PopForums/Composers,d
+src/PopForums/Composers/ForumStateComposer.cs,f
+src/PopForums/Composers/PrivateMessageStateComposer.cs,f
+src/PopForums/Composers/ResourceComposer.cs,f
+src/PopForums/Composers/TopicStateComposer.cs,f
+src/PopForums/Configuration,d
+src/PopForums/Configuration/Config.cs,f
+src/PopForums/Configuration/ConfigContainer.cs,f
+src/PopForums/Configuration/ConfigLoader.cs,f
+src/PopForums/Configuration/ErrorLog.cs,f
+src/PopForums/Configuration/ErrorLogException.cs,f
+src/PopForums/Configuration/ErrorSeverity.cs,f
+src/PopForums/Configuration/ICacheHelper.cs,f
+src/PopForums/Configuration/Settings.cs,f
+src/PopForums/Configuration/SettingsManager.cs,f
+src/PopForums/Email,d
+src/PopForums/Email/EmailQueuePayload.cs,f
+src/PopForums/Email/EmailQueuePayloadType.cs,f
+src/PopForums/Email/EmailWorker.cs,f
+src/PopForums/Email/ForgotPasswordMailer.cs,f
+src/PopForums/Email/MailingListComposer.cs,f
+src/PopForums/Email/NewAccountMailer.cs,f
+src/PopForums/Email/SmtpStatusCode.cs,f
+src/PopForums/Email/SmtpWrapper.cs,f
+src/PopForums/Extensions,d
+src/PopForums/Extensions/ServiceCollections.cs,f
+src/PopForums/Extensions/Streams.cs,f
+src/PopForums/Extensions/Strings.cs,f
+src/PopForums/Extensions/Users.cs,f
+src/PopForums/ExternalLogin,d
+src/PopForums/ExternalLogin/ExternalAuthenticationResult.cs,f
+src/PopForums/ExternalLogin/ExternalLoginInfo.cs,f
+src/PopForums/ExternalLogin/ExternalUserAssociation.cs,f
+src/PopForums/ExternalLogin/ExternalUserAssociationManager.cs,f
+src/PopForums/ExternalLogin/ExternalUserAssociationMatchResult.cs,f
+src/PopForums/Feeds,d
+src/PopForums/Feeds/FeedService.cs,f
+src/PopForums/Global.cs,f
+src/PopForums/Messaging,d
+src/PopForums/Messaging/IBroker.cs,f
+src/PopForums/Messaging/Models,d
+src/PopForums/Messaging/Models/AwardData.cs,f
+src/PopForums/Messaging/Models/AwardPayload.cs,f
+src/PopForums/Messaging/Models/QuestionData.cs,f
+src/PopForums/Messaging/Models/ReplyData.cs,f
+src/PopForums/Messaging/Models/ReplyPayload.cs,f
+src/PopForums/Messaging/Models/VoteData.cs,f
+src/PopForums/Messaging/Notification.cs,f
+src/PopForums/Messaging/NotificationAdapter.cs,f
+src/PopForums/Messaging/NotificationManager.cs,f
+src/PopForums/Messaging/NotificationTunnel.cs,f
+src/PopForums/Messaging/NotificationType.cs,f
+src/PopForums/Models,d
+src/PopForums/Models/AwardCalculationPayload.cs,f
+src/PopForums/Models/BasicJsonMessage.cs,f
+src/PopForums/Models/BasicServiceResponse.cs,f
+src/PopForums/Models/CategorizedForumContainer.cs,f
+src/PopForums/Models/Category.cs,f
+src/PopForums/Models/CategoryContainerWithForums.cs,f
+src/PopForums/Models/ClientPrivateMessagePost.cs,f
+src/PopForums/Models/DisplayProfile.cs,f
+src/PopForums/Models/EmailMessage.cs,f
+src/PopForums/Models/ErrorLogEntry.cs,f
+src/PopForums/Models/ExpiredUserSession.cs,f
+src/PopForums/Models/FeedEvent.cs,f
+src/PopForums/Models/Forum.cs,f
+src/PopForums/Models/ForumPermissionContainer.cs,f
+src/PopForums/Models/ForumPermissionContext.cs,f
+src/PopForums/Models/ForumState.cs,f
+src/PopForums/Models/ForumTopicContainer.cs,f
+src/PopForums/Models/IPHistoryEvent.cs,f
+src/PopForums/Models/IStreamResponse.cs,f
+src/PopForums/Models/Ignore.cs,f
+src/PopForums/Models/ModerationLogEntry.cs,f
+src/PopForums/Models/ModerationType.cs,f
+src/PopForums/Models/ModifyForumRolesContainer.cs,f
+src/PopForums/Models/ModifyForumRolesType.cs,f
+src/PopForums/Models/NewPost.cs,f
+src/PopForums/Models/PagedListOfT.cs,f
+src/PopForums/Models/PagedTopicContainer.cs,f
+src/PopForums/Models/PagerContext.cs,f
+src/PopForums/Models/PasswordResetContainer.cs,f
+src/PopForums/Models/PermanentRoles.cs,f
+src/PopForums/Models/Post.cs,f
+src/PopForums/Models/PostEdit.cs,f
+src/PopForums/Models/PostImage.cs,f
+src/PopForums/Models/PostImagePersistPayload.cs,f
+src/PopForums/Models/PostItemContainer.cs,f
+src/PopForums/Models/PostWithChildren.cs,f
+src/PopForums/Models/PrivateMessage.cs,f
+src/PopForums/Models/PrivateMessageBoxType.cs,f
+src/PopForums/Models/PrivateMessagePost.cs,f
+src/PopForums/Models/PrivateMessageState.cs,f
+src/PopForums/Models/PrivateMessageUser.cs,f
+src/PopForums/Models/PrivateMessageView.cs,f
+src/PopForums/Models/Profile.cs,f
+src/PopForums/Models/QAPostItemContainer.cs,f
+src/PopForums/Models/QueuedEmailMessage.cs,f
+src/PopForums/Models/ReadStatus.cs,f
+src/PopForums/Models/ResponseOfT.cs,f
+src/PopForums/Models/SearchIndexPayload.cs,f
+src/PopForums/Models/SearchType.cs,f
+src/PopForums/Models/SearchWord.cs,f
+src/PopForums/Models/SecurityLogEntry.cs,f
+src/PopForums/Models/SecurityLogType.cs,f
+src/PopForums/Models/ServiceHeartbeat.cs,f
+src/PopForums/Models/SetupVariables.cs,f
+src/PopForums/Models/SignupData.cs,f
+src/PopForums/Models/SingleString.cs,f
+src/PopForums/Models/SubscribeNotificationPayload.cs,f
+src/PopForums/Models/TimeFormats.cs,f
+src/PopForums/Models/Topic.cs,f
+src/PopForums/Models/TopicContainer.cs,f
+src/PopForums/Models/TopicContainerForQA.cs,f
+src/PopForums/Models/TopicState.cs,f
+src/PopForums/Models/TopicUnsubscribeContainer.cs,f
+src/PopForums/Models/User.cs,f
+src/PopForums/Models/UserEdit.cs,f
+src/PopForums/Models/UserEditProfile.cs,f
+src/PopForums/Models/UserEditSecurity.cs,f
+src/PopForums/Models/UserImage.cs,f
+src/PopForums/Models/UserImageApprovalContainer.cs,f
+src/PopForums/Models/UserResult.cs,f
+src/PopForums/Models/UserSearch.cs,f
+src/PopForums/Models/VotePostContainer.cs,f
+src/PopForums/PopForums.csproj,f
+src/PopForums/Repositories,d
+src/PopForums/Repositories/IAwardCalculationQueueRepository.cs,f
+src/PopForums/Repositories/IAwardConditionRepository.cs,f
+src/PopForums/Repositories/IAwardDefinitionRepository.cs,f
+src/PopForums/Repositories/IBanRepository.cs,f
+src/PopForums/Repositories/ICategoryRepository.cs,f
+src/PopForums/Repositories/IEmailQueueRepository.cs,f
+src/PopForums/Repositories/IErrorLogRepository.cs,f
+src/PopForums/Repositories/IEventDefinitionRepository.cs,f
+src/PopForums/Repositories/IExternalUserAssociationRepository.cs,f
+src/PopForums/Repositories/IFavoriteTopicsRepository.cs,f
+src/PopForums/Repositories/IFeedRepository.cs,f
+src/PopForums/Repositories/IForumRepository.cs,f
+src/PopForums/Repositories/IIgnoreRepository.cs,f
+src/PopForums/Repositories/ILastReadRepository.cs,f
+src/PopForums/Repositories/IModerationLogRepository.cs,f
+src/PopForums/Repositories/INotificationRepository.cs,f
+src/PopForums/Repositories/IPointLedgerRepository.cs,f
+src/PopForums/Repositories/IPostImageRepository.cs,f
+src/PopForums/Repositories/IPostImageTempRepository.cs,f
+src/PopForums/Repositories/IPostRepository.cs,f
+src/PopForums/Repositories/IPrivateMessageRepository.cs,f
+src/PopForums/Repositories/IProfileRepository.cs,f
+src/PopForums/Repositories/IQueuedEmailMessageRepository.cs,f
+src/PopForums/Repositories/IRoleRepository.cs,f
+src/PopForums/Repositories/ISearchIndexQueueRepository.cs,f
+src/PopForums/Repositories/ISearchRepository.cs,f
+src/PopForums/Repositories/ISecurityLogRepository.cs,f
+src/PopForums/Repositories/IServiceHeartbeatRepository.cs,f
+src/PopForums/Repositories/ISettingsRepository.cs,f
+src/PopForums/Repositories/ISetupRepository.cs,f
+src/PopForums/Repositories/ISubscribeNotificationRepository.cs,f
+src/PopForums/Repositories/ISubscribedTopicsRepository.cs,f
+src/PopForums/Repositories/ITopicRepository.cs,f
+src/PopForums/Repositories/ITopicViewLogRepository.cs,f
+src/PopForums/Repositories/IUserAvatarRepository.cs,f
+src/PopForums/Repositories/IUserAwardRepository.cs,f
+src/PopForums/Repositories/IUserImageRepository.cs,f
+src/PopForums/Repositories/IUserRepository.cs,f
+src/PopForums/Repositories/IUserSessionRepository.cs,f
+src/PopForums/Resources,d
+src/PopForums/Resources/Resources.Designer.cs,f
+src/PopForums/Resources/Resources.de.resx,f
+src/PopForums/Resources/Resources.es.resx,f
+src/PopForums/Resources/Resources.fr.resx,f
+src/PopForums/Resources/Resources.nl.resx,f
+src/PopForums/Resources/Resources.resx,f
+src/PopForums/Resources/Resources.uk.resx,f
+src/PopForums/Resources/Resources.zh-TW.resx,f
+src/PopForums/ScoringGame,d
+src/PopForums/ScoringGame/AwardCalculator.cs,f
+src/PopForums/ScoringGame/AwardCalculatorWorker.cs,f
+src/PopForums/ScoringGame/AwardCondition.cs,f
+src/PopForums/ScoringGame/AwardDefinition.cs,f
+src/PopForums/ScoringGame/AwardDefinitionService.cs,f
+src/PopForums/ScoringGame/EventDefinition.cs,f
+src/PopForums/ScoringGame/EventDefinitionService.cs,f
+src/PopForums/ScoringGame/EventPublisher.cs,f
+src/PopForums/ScoringGame/PointLedgerEntry.cs,f
+src/PopForums/ScoringGame/UserAward.cs,f
+src/PopForums/ScoringGame/UserAwardService.cs,f
+src/PopForums/Services,d
+src/PopForums/Services/BanService.cs,f
+src/PopForums/Services/CategoryService.cs,f
+src/PopForums/Services/ClaimsToRoleMapper.cs,f
+src/PopForums/Services/CloseAgedTopicsWorker.cs,f
+src/PopForums/Services/FavoriteTopicService.cs,f
+src/PopForums/Services/ForumPermissionService.cs,f
+src/PopForums/Services/ForumService.cs,f
+src/PopForums/Services/IPHistoryService.cs,f
+src/PopForums/Services/ITopicViewCountService.cs,f
+src/PopForums/Services/IUserRetrievalShim.cs,f
+src/PopForums/Services/IgnoreService.cs,f
+src/PopForums/Services/ImageService.cs,f
+src/PopForums/Services/LastReadService.cs,f
+src/PopForums/Services/MailingListService.cs,f
+src/PopForums/Services/ModerationLogService.cs,f
+src/PopForums/Services/PostImageCleanupWorker.cs,f
+src/PopForums/Services/PostImageService.cs,f
+src/PopForums/Services/PostMasterService.cs,f
+src/PopForums/Services/PostService.cs,f
+src/PopForums/Services/PrivateMessageService.cs,f
+src/PopForums/Services/ProfileService.cs,f
+src/PopForums/Services/QueuedEmailService.cs,f
+src/PopForums/Services/ReCaptchaService.cs,f
+src/PopForums/Services/SearchIndexSubsystem.cs,f
+src/PopForums/Services/SearchIndexWorker.cs,f
+src/PopForums/Services/SearchService.cs,f
+src/PopForums/Services/SecurityLogService.cs,f
+src/PopForums/Services/ServiceHeartbeatService.cs,f
+src/PopForums/Services/SetupService.cs,f
+src/PopForums/Services/SitemapService.cs,f
+src/PopForums/Services/SubscribeNotificationWorker.cs,f
+src/PopForums/Services/SubscribedTopicsService.cs,f
+src/PopForums/Services/TenantService.cs,f
+src/PopForums/Services/TextParsingService.cs,f
+src/PopForums/Services/TimeFormatStringService.cs,f
+src/PopForums/Services/TopicService.cs,f
+src/PopForums/Services/TopicViewLogService.cs,f
+src/PopForums/Services/UserEmailReconciler.cs,f
+src/PopForums/Services/UserNameReconciler.cs,f
+src/PopForums/Services/UserService.cs,f
+src/PopForums/Services/UserSessionService.cs,f
+src/PopForums/Services/UserSessionWorker.cs,f

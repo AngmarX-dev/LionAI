@@ -1,0 +1,13 @@
+.dockerignore,f
+.gitattributes,f
+.github,d
+.github/ISSUE_TEMPLATE.md,f
+.github/PULL_REQUEST_TEMPLATE.md,f
+.gitignore,f
+Dockerfile,f
+README.md,f
+root,d
+root/etc,d
+root/etc/cont-init.d,d
+root/etc/cont-init.d/10-adduser,f
+sources.list,f

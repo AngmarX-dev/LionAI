@@ -1,0 +1,1057 @@
+BasementRenovatorAfterbirth.py,f
+README.md,f
+mac_setup.py,f
+resources,d
+resources/Backgrounds,d
+resources/Backgrounds/01_basement.png,f
+resources/Backgrounds/01_basementInner.png,f
+resources/Backgrounds/02_cellar.png,f
+resources/Backgrounds/02_cellarInner.png,f
+resources/Backgrounds/03_caves.png,f
+resources/Backgrounds/03_cavesInner.png,f
+resources/Backgrounds/04_catacombs.png,f
+resources/Backgrounds/04_catacombsInner.png,f
+resources/Backgrounds/05_depths.png,f
+resources/Backgrounds/05_depthsInner.png,f
+resources/Backgrounds/06_necropolis.png,f
+resources/Backgrounds/06_necropolisInner.png,f
+resources/Backgrounds/07_the womb.png,f
+resources/Backgrounds/07_the wombInner.png,f
+resources/Backgrounds/08_utero.png,f
+resources/Backgrounds/08_uteroInner.png,f
+resources/Backgrounds/09_sheol.png,f
+resources/Backgrounds/09_sheolInner.png,f
+resources/Backgrounds/0a_library.png,f
+resources/Backgrounds/0a_libraryInner.png,f
+resources/Backgrounds/0b_shop.png,f
+resources/Backgrounds/0b_shopInner.png,f
+resources/Backgrounds/0c_isaacsroom.png,f
+resources/Backgrounds/0c_isaacsroomInner.png,f
+resources/Backgrounds/0d_barrenroom.png,f
+resources/Backgrounds/0d_barrenroomInner.png,f
+resources/Backgrounds/0e_arcade.png,f
+resources/Backgrounds/0e_arcadeInner.png,f
+resources/Backgrounds/0e_diceroom.png,f
+resources/Backgrounds/0f_secretroom.png,f
+resources/Backgrounds/0f_secretroomInner.png,f
+resources/Backgrounds/10_cathedral.png,f
+resources/Backgrounds/10_cathedralInner.png,f
+resources/Backgrounds/11_chest.png,f
+resources/Backgrounds/11_chestInner.png,f
+resources/Backgrounds/12_darkroom.png,f
+resources/Backgrounds/18_bluewomb.png,f
+resources/Backgrounds/18_bluewombInner.png,f
+resources/Backgrounds/DisabledDoor.png,f
+resources/Backgrounds/Door.png,f
+resources/Entities,d
+resources/Entities/0.0.10 - Random Props A.png,f
+resources/Entities/0.0.20 - Random Props B.png,f
+resources/Entities/0.0.30 - Random Props C.png,f
+resources/Entities/1.0.0 - Player.png,f
+resources/Entities/10.0.0 - Frowning Gaper.png,f
+resources/Entities/10.1.0 - Gaper.png,f
+resources/Entities/10.2.0 - Sleepy Gaper.png,f
+resources/Entities/100.0.0 - Widow.png,f
+resources/Entities/100.1.0 - The Wretched.png,f
+resources/Entities/1000.0.0 - Rock.png,f
+resources/Entities/10000.0.0 - Gravity.png,f
+resources/Entities/1001.0.0 - Bomb Rock.png,f
+resources/Entities/1002.0.0 - Pot.png,f
+resources/Entities/101.0.0 - Daddy Long Legs.png,f
+resources/Entities/101.1.0 - Triachnid.png,f
+resources/Entities/102.0.0 - Isaac (final boss).png,f
+resources/Entities/102.1.0 - Blue Baby (final boss).png,f
+resources/Entities/102.2.0 - Blue Baby (Alt).png,f
+resources/Entities/11.0.0 - Gusher.png,f
+resources/Entities/11.1.0 - Pacer.png,f
+resources/Entities/12.0.0 - Horf.png,f
+resources/Entities/13.0.0 - Fly.png,f
+resources/Entities/1300.0.0 - TNT.png,f
+resources/Entities/14.0.0 - Pooter.png,f
+resources/Entities/14.1.0 - Super Pooter.png,f
+resources/Entities/1490.0.0 - Red Poop.png,f
+resources/Entities/1494.0.0 - Rainbow Poop.png,f
+resources/Entities/1495.0.0 - Chunky Poop.png,f
+resources/Entities/1496.0.0 - Golden Poop.png,f
+resources/Entities/1497.0.0 - Black Poop.png,f
+resources/Entities/15.0.0 - Clotty.png,f
+resources/Entities/15.1.0 - Clot.png,f
+resources/Entities/15.2.0 - I.Blob.png,f
+resources/Entities/1500.0.0 - Poop.png,f
+resources/Entities/16.0.0 - Mulligan.png,f
+resources/Entities/16.1.0 - Mulligoon.png,f
+resources/Entities/16.2.0 - Mulliboom.png,f
+resources/Entities/17.0.0 - Shopkeeper.png,f
+resources/Entities/17.1.0 - Secret Room Keeper.png,f
+resources/Entities/17.2.0 - Error Room Keeper.png,f
+resources/Entities/17.3.0 - Special Shopkeeper.png,f
+resources/Entities/17.4.0 - Special Secret Room Keeper.png,f
+resources/Entities/18.0.0 - Attack Fly.png,f
+resources/Entities/19.0.0 - Larry Jr..png,f
+resources/Entities/19.1.0 - The Hollow.png,f
+resources/Entities/1900.0.0 - Block.png,f
+resources/Entities/1930.0.0 - Spikes.png,f
+resources/Entities/1931.0.0 - Retracting Spikes.png,f
+resources/Entities/1940.0.0 - Cobweb.png,f
+resources/Entities/2.0.0 - Tear.png,f
+resources/Entities/2.0.1 - Blood Tear.png,f
+resources/Entities/2.0.10 - Shield Tear.png,f
+resources/Entities/2.0.11 - Cupid Tear.png,f
+resources/Entities/2.0.2 - Tooth Tear.png,f
+resources/Entities/2.0.3 - Metallic Tear.png,f
+resources/Entities/2.0.4 - Bob's Tear.png,f
+resources/Entities/2.0.5 - Fire Tear.png,f
+resources/Entities/2.0.6 - Dark Matter Tear.png,f
+resources/Entities/2.0.7 - Mysterious Tear.png,f
+resources/Entities/2.0.8 - Scythe Tear.png,f
+resources/Entities/2.0.9 - Chaos Tear.png,f
+resources/Entities/20.0.0 - Monstro.png,f
+resources/Entities/201.0.0 - Stone Eye.png,f
+resources/Entities/202.0.0 - Constant Stone Shooter.png,f
+resources/Entities/202.0.1 - Constant Stone Shooter.png,f
+resources/Entities/202.0.2 - Constant Stone Shooter.png,f
+resources/Entities/202.0.3 - Constant Stone Shooter.png,f
+resources/Entities/203.0.0 - Brimstone Head.png,f
+resources/Entities/203.0.1 - Brimstone Head.png,f
+resources/Entities/203.0.2 - Brimstone Head.png,f
+resources/Entities/203.0.3 - Brimstone Head.png,f
+resources/Entities/204.0.0 - Mobile Host.png,f
+resources/Entities/205.0.0 - Nest.png,f
+resources/Entities/206.0.0 - Baby Long Legs.png,f
+resources/Entities/206.1.0 - Small Baby Long Legs.png,f
+resources/Entities/207.0.0 - Crazy Long Legs.png,f
+resources/Entities/207.1.0 - Small Crazy Long Legs.png,f
+resources/Entities/208.0.0 - Fatty.png,f
+resources/Entities/208.1.0 - Pale Fatty.png,f
+resources/Entities/208.2.0 - Flaming Fatty.png,f
+resources/Entities/209.0.0 - Fat Sack.png,f
+resources/Entities/21.0.0 - Maggot.png,f
+resources/Entities/210.0.0 - Blubber.png,f
+resources/Entities/211.0.0 - Half Sack.png,f
+resources/Entities/212.0.0 - Death's Head.png,f
+resources/Entities/212.1.0 - Dank Death's Head.png,f
+resources/Entities/213.0.0 - Mom's Hand.png,f
+resources/Entities/214.0.0 - lvl2 Fly.png,f
+resources/Entities/215.0.0 - lvl2 Spider.png,f
+resources/Entities/216.0.0 - Swinger Body.png,f
+resources/Entities/217.0.0 - Dip.png,f
+resources/Entities/217.1.0 - Corn.png,f
+resources/Entities/217.2.0 - Brownie Corn.png,f
+resources/Entities/218.0.0 - Wall Hugger.png,f
+resources/Entities/219.0.0 - Wizoob.png,f
+resources/Entities/22.0.0 - Hive.png,f
+resources/Entities/22.1.0 - Drowned Hive.png,f
+resources/Entities/220.0.0 - Squirt.png,f
+resources/Entities/220.1.0 - Dank Squirt.png,f
+resources/Entities/221.0.0 - Cod Worm.png,f
+resources/Entities/222.0.0 - Ring Fly.png,f
+resources/Entities/223.0.0 - Dinga.png,f
+resources/Entities/224.0.0 - Oob.png,f
+resources/Entities/225.0.0 - Black Maw.png,f
+resources/Entities/226.0.0 - Skinny.png,f
+resources/Entities/226.1.0 - Rotty.png,f
+resources/Entities/227.0.0 - Boney Head.png,f
+resources/Entities/228.0.0 - Homunculus.png,f
+resources/Entities/229.0.0 - Tumor.png,f
+resources/Entities/23.0.0 - Charger.png,f
+resources/Entities/23.1.0 - Drowned Charger.png,f
+resources/Entities/230.0.0 - Camillo Jr..png,f
+resources/Entities/231.0.0 - Nerve Ending.png,f
+resources/Entities/234.0.0 - One Tooth.png,f
+resources/Entities/235.0.0 - Gaping Maw.png,f
+resources/Entities/236.0.0 - Broken Gaping Maw.png,f
+resources/Entities/237.0.0 - Gurgling.png,f
+resources/Entities/237.1.0 - Gurgling (boss).png,f
+resources/Entities/237.2.0 - Turdling.png,f
+resources/Entities/238.0.0 - Splasher.png,f
+resources/Entities/239.0.0 - Grub.png,f
+resources/Entities/24.0.0 - Globin.png,f
+resources/Entities/24.1.0 - Gazing Globin.png,f
+resources/Entities/24.2.0 - Dank Globin.png,f
+resources/Entities/240.0.0 - Wall Creep.png,f
+resources/Entities/241.0.0 - Rage Creep.png,f
+resources/Entities/242.0.0 - Blind Creep.png,f
+resources/Entities/243.0.0 - Conjoined Spitty.png,f
+resources/Entities/244.0.0 - Round Worm.png,f
+resources/Entities/246.0.0 - Rag Ling.png,f
+resources/Entities/246.1.0 - Rag man's Rag Ling.png,f
+resources/Entities/247.0.0 - Flesh Mobile Host.png,f
+resources/Entities/248.0.0 - Psychic Horf.png,f
+resources/Entities/249.0.0 - Full Fly.png,f
+resources/Entities/25.0.0 - Boom Fly.png,f
+resources/Entities/25.1.0 - Red Boom Fly.png,f
+resources/Entities/25.2.0 - Drowned Boom Fly.png,f
+resources/Entities/250.0.0 - Ticking Spider.png,f
+resources/Entities/251.0.0 - Begotten.png,f
+resources/Entities/252.0.0 - Nulls.png,f
+resources/Entities/253.0.0 - Psy Tumor.png,f
+resources/Entities/254.0.0 - Floating Knight.png,f
+resources/Entities/255.0.0 - Night Crawler.png,f
+resources/Entities/256.0.0 - Dart Fly.png,f
+resources/Entities/257.0.0 - Conjoined Fatty.png,f
+resources/Entities/257.1.0 - Blue Conjoined Fatty.png,f
+resources/Entities/258.0.0 - Fat Bat.png,f
+resources/Entities/259.0.0 - Imp.png,f
+resources/Entities/26.0.0 - Maw.png,f
+resources/Entities/26.1.0 - Red Maw.png,f
+resources/Entities/26.2.0 - Psychic Maw.png,f
+resources/Entities/260.0.0 - Haunt.png,f
+resources/Entities/260.10.0 - Lil' Haunt.png,f
+resources/Entities/261.0.0 - Dingle.png,f
+resources/Entities/261.1.0 - Dangle.png,f
+resources/Entities/262.0.0 - Mega Maw.png,f
+resources/Entities/263.0.0 - The Gate.png,f
+resources/Entities/264.0.0 - Mega Fatty.png,f
+resources/Entities/265.0.0 - The Cage.png,f
+resources/Entities/266.0.0 - Mama Gurdy.png,f
+resources/Entities/267.0.0 - Dark One.png,f
+resources/Entities/268.0.0 - The Adversary.png,f
+resources/Entities/269.0.0 - Polycephalus.png,f
+resources/Entities/27.0.0 - Host.png,f
+resources/Entities/27.1.0 - Red Host.png,f
+resources/Entities/270.0.0 - Mr. Fred.png,f
+resources/Entities/271.0.0 - Blue Angel.png,f
+resources/Entities/271.0.1 - Blue Dark Angel.png,f
+resources/Entities/272.0.0 - Red Angel.png,f
+resources/Entities/272.0.1 - Red Dark Angel.png,f
+resources/Entities/273.0.0 - The Lamb.png,f
+resources/Entities/274.0.0 - Mega Satan's Head.png,f
+resources/Entities/274.1.0 - Mega Satan's Right Hand.png,f
+resources/Entities/274.2.0 - Mega Satan's Left Hand.png,f
+resources/Entities/276.0.0 - Roundy.png,f
+resources/Entities/277.0.0 - Black Bony.png,f
+resources/Entities/278.0.0 - Black Globin.png,f
+resources/Entities/279.0.0 - Black Globin's Head.png,f
+resources/Entities/28.0.0 - Chub.png,f
+resources/Entities/28.1.0 - C.H.A.D..png,f
+resources/Entities/28.2.0 - The Carrion Queen.png,f
+resources/Entities/280.0.0 - Black Globin's Body.png,f
+resources/Entities/281.0.0 - Swarm.png,f
+resources/Entities/282.0.0 - Mega Clotty.png,f
+resources/Entities/283.0.0 - Bone Knight.png,f
+resources/Entities/284.0.0 - Cyclopia.png,f
+resources/Entities/285.0.0 - Red Ghost.png,f
+resources/Entities/286.0.0 - Flesh Death's Head.png,f
+resources/Entities/287.0.0 - Mom's Dead Hand.png,f
+resources/Entities/288.0.0 - Dukie.png,f
+resources/Entities/289.0.0 - Ulcer.png,f
+resources/Entities/29.0.0 - Hopper.png,f
+resources/Entities/29.1.0 - Trite.png,f
+resources/Entities/290.0.0 - Meatball.png,f
+resources/Entities/291.0.0 - Pitfall.png,f
+resources/Entities/291.1.0 - Suction Pitfall.png,f
+resources/Entities/291.2.0 - Teleport Pitfall.png,f
+resources/Entities/291.3.0 - Blue Hush Pitfall.png,f
+resources/Entities/292.0.0 - Pushable TNT.png,f
+resources/Entities/293.0.0 - Ultra Greed Coin (Spinner).png,f
+resources/Entities/293.1.0 - Ultra Greed Coin (Key).png,f
+resources/Entities/293.2.0 - Ultra Greed Coin (Bomb).png,f
+resources/Entities/293.3.0 - Ultra Greed Coin (Heart).png,f
+resources/Entities/294.0.0 - Ultra Greed Door.png,f
+resources/Entities/295.0.0 - Corn.png,f
+resources/Entities/296.0.0 - Hush Fly.png,f
+resources/Entities/297.0.0 - Blue Gaper.png,f
+resources/Entities/298.0.0 - Blue Boil.png,f
+resources/Entities/299.0.0 - Greed Gaper.png,f
+resources/Entities/3.0.0 - Familiar.png,f
+resources/Entities/30.0.0 - Boil.png,f
+resources/Entities/30.1.0 - Gut.png,f
+resources/Entities/30.2.0 - Sack.png,f
+resources/Entities/3000.0.0 - Pit.png,f
+resources/Entities/31.0.0 - Spitty.png,f
+resources/Entities/32.0.0 - Brain.png,f
+resources/Entities/33.0.0 - Fire Place.png,f
+resources/Entities/33.1.0 - Red Fire Place.png,f
+resources/Entities/33.2.0 - Blue Fire Place.png,f
+resources/Entities/33.3.0 - Purple Fire Place.png,f
+resources/Entities/34.0.0 - Leaper.png,f
+resources/Entities/35.0.0 - Mr. Maw Body.png,f
+resources/Entities/36.0.0 - Gurdy.png,f
+resources/Entities/38.0.0 - Baby.png,f
+resources/Entities/38.1.0 - Angelic Baby.png,f
+resources/Entities/38.2.0 - Ultra Pride Baby.png,f
+resources/Entities/39.0.0 - Vis.png,f
+resources/Entities/39.1.0 - Double Vis.png,f
+resources/Entities/39.2.0 - Chubber.png,f
+resources/Entities/39.3.0 - Scarred Double Vis.png,f
+resources/Entities/4.0.0 - Bomb.png,f
+resources/Entities/4.0.1 - Big Bomb.png,f
+resources/Entities/4.0.10 - Mr Mega Bomb.png,f
+resources/Entities/4.0.11 - Bobby Bomb.png,f
+resources/Entities/4.0.2 - Decoy Bomb.png,f
+resources/Entities/4.0.3 - Troll Bomb.png,f
+resources/Entities/4.0.4 - Megatroll Bomb.png,f
+resources/Entities/4.0.5 - Poison Bomb.png,f
+resources/Entities/4.0.6 - Big Poison Bomb.png,f
+resources/Entities/4.0.7 - Sad Bomb.png,f
+resources/Entities/4.0.8 - Fire Bomb.png,f
+resources/Entities/4.0.9 - Butt Bomb.png,f
+resources/Entities/40.0.0 - Guts.png,f
+resources/Entities/40.1.0 - Scarred Guts.png,f
+resources/Entities/4000.0.0 - Key Block.png,f
+resources/Entities/401.0.0 - The Stain.png,f
+resources/Entities/402.0.0 - Brownie.png,f
+resources/Entities/403.0.0 - The Forsaken.png,f
+resources/Entities/404.0.0 - Little Horn.png,f
+resources/Entities/404.1.0 - Dark Ball.png,f
+resources/Entities/405.0.0 - Rag Man.png,f
+resources/Entities/406.0.0 - Ultra Greed.png,f
+resources/Entities/407.0.0 - Hush.png,f
+resources/Entities/408.0.0 - Skinless Hush.png,f
+resources/Entities/41.0.0 - Knight.png,f
+resources/Entities/41.1.0 - Selfless Knight.png,f
+resources/Entities/42.0.0 - Stone Grimace.png,f
+resources/Entities/42.1.0 - Vomit Grimace.png,f
+resources/Entities/43.0.0 - Monstro II.png,f
+resources/Entities/43.1.0 - Gish.png,f
+resources/Entities/44.0.0 - Poky.png,f
+resources/Entities/44.1.0 - Slide.png,f
+resources/Entities/45.0.0 - Mom.png,f
+resources/Entities/4500.0.0 - Pressure Plate.png,f
+resources/Entities/4500.0.1 - Gift Plate.png,f
+resources/Entities/4500.0.2 - Greed Plate.png,f
+resources/Entities/46.0.0 - Sloth.png,f
+resources/Entities/46.1.0 - Super Sloth.png,f
+resources/Entities/46.2.0 - Ultra Pride.png,f
+resources/Entities/47.0.0 - Lust.png,f
+resources/Entities/47.1.0 - Super Lust.png,f
+resources/Entities/48.0.0 - Wrath.png,f
+resources/Entities/48.1.0 - Super Wrath.png,f
+resources/Entities/49.0.0 - Gluttony.png,f
+resources/Entities/49.1.0 - Super Gluttony.png,f
+resources/Entities/5.0.0 - Pickup.png,f
+resources/Entities/5.10.0 - RHeart.png,f
+resources/Entities/5.10.1 - Heart.png,f
+resources/Entities/5.10.2 - Heart (half).png,f
+resources/Entities/5.10.3 - Heart (soul).png,f
+resources/Entities/5.10.4 - Heart (eternal).png,f
+resources/Entities/5.10.5 - Heart (double).png,f
+resources/Entities/5.10.6 - Black Heart.png,f
+resources/Entities/5.10.7 - Gold Heart.png,f
+resources/Entities/5.100.0 - Collectible.png,f
+resources/Entities/5.150.0 - Shop Item.png,f
+resources/Entities/5.20.0 - RCoin.png,f
+resources/Entities/5.20.1 - Penny.png,f
+resources/Entities/5.20.2 - Nickel.png,f
+resources/Entities/5.20.3 - Dime.png,f
+resources/Entities/5.20.4 - Double Penny.png,f
+resources/Entities/5.20.5 - Lucky Penny.png,f
+resources/Entities/5.20.6 - Sticky Nickel.png,f
+resources/Entities/5.30.0 - RKey.png,f
+resources/Entities/5.30.1 - Key.png,f
+resources/Entities/5.30.2 - Golden Key.png,f
+resources/Entities/5.30.3 - Key Ring.png,f
+resources/Entities/5.30.37 - Credit Card.png,f
+resources/Entities/5.300.0 - Random Card.png,f
+resources/Entities/5.300.1 - The Fool.png,f
+resources/Entities/5.300.10 - The Hermit.png,f
+resources/Entities/5.300.11 - Wheel of Fortune.png,f
+resources/Entities/5.300.12 - Strength.png,f
+resources/Entities/5.300.13 - The Hanged Man.png,f
+resources/Entities/5.300.14 - Death.png,f
+resources/Entities/5.300.15 - Temperance.png,f
+resources/Entities/5.300.16 - The Devil.png,f
+resources/Entities/5.300.17 - The Tower.png,f
+resources/Entities/5.300.18 - The Stars.png,f
+resources/Entities/5.300.19 - The Moon.png,f
+resources/Entities/5.300.2 - The Magician.png,f
+resources/Entities/5.300.20 - The Sun.png,f
+resources/Entities/5.300.21 - Judgement.png,f
+resources/Entities/5.300.22 - The World.png,f
+resources/Entities/5.300.23 - 2 of Clubs.png,f
+resources/Entities/5.300.24 - 2 of Diamonds.png,f
+resources/Entities/5.300.25 - 2 of Spades.png,f
+resources/Entities/5.300.26 - 2 of Hearts.png,f
+resources/Entities/5.300.27 - Joker.png,f
+resources/Entities/5.300.28 - Hagalaz.png,f
+resources/Entities/5.300.29 - Jera.png,f
+resources/Entities/5.300.3 - The High Priestess.png,f
+resources/Entities/5.300.30 - Ehwaz.png,f
+resources/Entities/5.300.31 - Dagaz.png,f
+resources/Entities/5.300.32 - Ansuz.png,f
+resources/Entities/5.300.33 - Perthro.png,f
+resources/Entities/5.300.34 - Berkano.png,f
+resources/Entities/5.300.35 - Algiz.png,f
+resources/Entities/5.300.36 - Chaos Card.png,f
+resources/Entities/5.300.37 - Credit Card.png,f
+resources/Entities/5.300.38 - Rules Card.png,f
+resources/Entities/5.300.39 - A Card Against Humanity.png,f
+resources/Entities/5.300.4 - The Empress.png,f
+resources/Entities/5.300.40 - Suicide King.png,f
+resources/Entities/5.300.41 - Null Card.png,f
+resources/Entities/5.300.42 - Get Out of Jail Free Card.png,f
+resources/Entities/5.300.43 - Question Card.png,f
+resources/Entities/5.300.44 - Dice Shard.png,f
+resources/Entities/5.300.45 - Emergency Contact.png,f
+resources/Entities/5.300.5 - The Emperor.png,f
+resources/Entities/5.300.6 - The Hierophant.png,f
+resources/Entities/5.300.7 - The Lovers.png,f
+resources/Entities/5.300.8 - The Chariot.png,f
+resources/Entities/5.300.9 - Justice.png,f
+resources/Entities/5.301.0 - Random Rune.png,f
+resources/Entities/5.340.0 - Big Chest.png,f
+resources/Entities/5.350.0 - Trinket.png,f
+resources/Entities/5.360.0 - Red Chest.png,f
+resources/Entities/5.370.0 - Trophy.png,f
+resources/Entities/5.380.0 - Isaac's Bed.png,f
+resources/Entities/5.40.0 - RBomb.png,f
+resources/Entities/5.40.1 - Bomb.png,f
+resources/Entities/5.40.2 - Double Bomb.png,f
+resources/Entities/5.40.3 - Troll Bomb.png,f
+resources/Entities/5.40.4 - Golden Bomb.png,f
+resources/Entities/5.40.5 - Megatroll Bomb.png,f
+resources/Entities/5.50.0 - Chest.png,f
+resources/Entities/5.51.0 - Bomb Chest.png,f
+resources/Entities/5.52.0 - Spiked Chest.png,f
+resources/Entities/5.53.0 - Eternal Chest.png,f
+resources/Entities/5.60.0 - Locked Chest.png,f
+resources/Entities/5.69.0 - Grab Bag.png,f
+resources/Entities/5.70.0 - Random Pill.png,f
+resources/Entities/5.90.0 - Lil' Battery.png,f
+resources/Entities/50.0.0 - Greed.png,f
+resources/Entities/50.1.0 - Super Greed.png,f
+resources/Entities/5000.0.0 - Devil Statue.png,f
+resources/Entities/5001.0.0 - Angel Statue.png,f
+resources/Entities/51.0.0 - Envy.png,f
+resources/Entities/51.1.0 - Super Envy.png,f
+resources/Entities/52.0.0 - Pride.png,f
+resources/Entities/52.1.0 - Super Pride.png,f
+resources/Entities/53.0.0 - Dople.png,f
+resources/Entities/53.1.0 - Evil Twin.png,f
+resources/Entities/54.0.0 - Flaming Hopper.png,f
+resources/Entities/55.0.0 - Leech.png,f
+resources/Entities/55.1.0 - Kamikaze Leech.png,f
+resources/Entities/55.2.0 - Holy Leech.png,f
+resources/Entities/56.0.0 - Lump.png,f
+resources/Entities/57.0.0 - MemBrain.png,f
+resources/Entities/57.1.0 - Mama Guts.png,f
+resources/Entities/58.0.0 - Para-Bite.png,f
+resources/Entities/58.1.0 - Scarred Para-Bite.png,f
+resources/Entities/59.0.0 - Fred.png,f
+resources/Entities/6.1.0 - Slot Machine.png,f
+resources/Entities/6.10.0 - Shop Restock Machine.png,f
+resources/Entities/6.11.0 - Greed Machine.png,f
+resources/Entities/6.2.0 - Blood Donation Machine.png,f
+resources/Entities/6.3.0 - Fortune Telling Machine.png,f
+resources/Entities/6.4.0 - Beggar.png,f
+resources/Entities/6.5.0 - Devil Beggar.png,f
+resources/Entities/6.6.0 - Shell Game.png,f
+resources/Entities/6.7.0 - Key Master.png,f
+resources/Entities/6.8.0 - Donation Machine.png,f
+resources/Entities/6.9.0 - Bomb Bum.png,f
+resources/Entities/60.0.0 - Eye.png,f
+resources/Entities/60.1.0 - Bloodshot Eye.png,f
+resources/Entities/61.0.0 - Sucker.png,f
+resources/Entities/61.1.0 - Spit.png,f
+resources/Entities/62.0.0 - Pin.png,f
+resources/Entities/62.1.0 - Scolex.png,f
+resources/Entities/62.2.0 - The Frail.png,f
+resources/Entities/63.0.0 - Famine.png,f
+resources/Entities/64.0.0 - Pestilence.png,f
+resources/Entities/65.0.0 - War.png,f
+resources/Entities/65.1.0 - Conquest.png,f
+resources/Entities/66.0.0 - Death.png,f
+resources/Entities/67.0.0 - The Duke of Flies.png,f
+resources/Entities/67.1.0 - The Husk.png,f
+resources/Entities/68.0.0 - Peep.png,f
+resources/Entities/68.1.0 - The Bloat.png,f
+resources/Entities/69.0.0 - Loki.png,f
+resources/Entities/69.1.0 - Lokii.png,f
+resources/Entities/7.0.0 - Laser.png,f
+resources/Entities/71.0.0 - Fistula Big.png,f
+resources/Entities/71.1.0 - Teratoma Big.png,f
+resources/Entities/72.0.0 - Fistula Medium.png,f
+resources/Entities/72.1.0 - Teratoma Medium.png,f
+resources/Entities/73.0.0 - Fistula Small.png,f
+resources/Entities/73.1.0 - Teratoma Small.png,f
+resources/Entities/74.0.0 - Blastocyst Big.png,f
+resources/Entities/75.0.0 - Blastocyst Medium.png,f
+resources/Entities/76.0.0 - Blastocyst Small.png,f
+resources/Entities/77.0.0 - Embryo.png,f
+resources/Entities/78.0.0 - Mom's Heart.png,f
+resources/Entities/78.1.0 - It Lives.png,f
+resources/Entities/79.0.0 - Gemini.png,f
+resources/Entities/79.1.0 - Steven.png,f
+resources/Entities/79.2.0 - The Blighted Ovum.png,f
+resources/Entities/8.0.0 - Knife.png,f
+resources/Entities/80.0.0 - Moter.png,f
+resources/Entities/81.0.0 - The Fallen.png,f
+resources/Entities/81.1.0 - Krampus.png,f
+resources/Entities/82.0.0 - Headless Horseman.png,f
+resources/Entities/83.0.0 - Headless Horsemans Head.png,f
+resources/Entities/84.0.0 - Satan.png,f
+resources/Entities/85.0.0 - Spider.png,f
+resources/Entities/86.0.0 - Keeper.png,f
+resources/Entities/87.0.0 - Gurgle.png,f
+resources/Entities/88.0.0 - Walking Boil.png,f
+resources/Entities/88.1.0 - Walking Gut.png,f
+resources/Entities/88.2.0 - Walking Sack.png,f
+resources/Entities/89.0.0 - Buttlicker.png,f
+resources/Entities/9.0.0 - Enemy Tear.png,f
+resources/Entities/9.0.1 - Bone.png,f
+resources/Entities/9.0.2 - Fire.png,f
+resources/Entities/9.0.3 - Puke.png,f
+resources/Entities/90.0.0 - Hanger.png,f
+resources/Entities/9000.0.0 - Trap Door.png,f
+resources/Entities/91.0.0 - Swarmer.png,f
+resources/Entities/9100.0.0 - Ladder Door.png,f
+resources/Entities/92.0.0 - Heart.png,f
+resources/Entities/93.0.0 - Mask.png,f
+resources/Entities/94.0.0 - Big Spider.png,f
+resources/Entities/97.0.0 - Mask of Infamy.png,f
+resources/Entities/98.0.0 - Heart of Infamy.png,f
+resources/Entities/99.0.0 - Gurdy Jr..png,f
+resources/Entities/Items,d
+resources/Entities/Items/5.100.0 - Random.png,f
+resources/Entities/Items/5.100.1 - The Sad Onion.png,f
+resources/Entities/Items/5.100.10 - Halo of Flies.png,f
+resources/Entities/Items/5.100.100 - Little Steven.png,f
+resources/Entities/Items/5.100.101 - The Halo.png,f
+resources/Entities/Items/5.100.102 - Mom's Bottle of Pills.png,f
+resources/Entities/Items/5.100.103 - The Common Cold.png,f
+resources/Entities/Items/5.100.104 - The Parasite.png,f
+resources/Entities/Items/5.100.105 - The D6.png,f
+resources/Entities/Items/5.100.106 - Mr. Mega.png,f
+resources/Entities/Items/5.100.107 - The Pinking Shears.png,f
+resources/Entities/Items/5.100.108 - The Wafer.png,f
+resources/Entities/Items/5.100.109 - Money = Power.png,f
+resources/Entities/Items/5.100.11 - 1up!.png,f
+resources/Entities/Items/5.100.110 - Mom's Contacts.png,f
+resources/Entities/Items/5.100.111 - The Bean.png,f
+resources/Entities/Items/5.100.112 - Guardian Angel.png,f
+resources/Entities/Items/5.100.113 - Demon Baby.png,f
+resources/Entities/Items/5.100.114 - Mom's Knife.png,f
+resources/Entities/Items/5.100.115 - Ouija Board.png,f
+resources/Entities/Items/5.100.116 - 9 Volt.png,f
+resources/Entities/Items/5.100.117 - Dead Bird.png,f
+resources/Entities/Items/5.100.118 - Brimstone.png,f
+resources/Entities/Items/5.100.119 - Blood Bag.png,f
+resources/Entities/Items/5.100.12 - Magic Mushroom.png,f
+resources/Entities/Items/5.100.120 - Odd Mushroom.png,f
+resources/Entities/Items/5.100.121 - Odd Mushroom.png,f
+resources/Entities/Items/5.100.122 - Whore of Babylon.png,f
+resources/Entities/Items/5.100.123 - Monster Manual.png,f
+resources/Entities/Items/5.100.124 - Dead Sea Scrolls.png,f
+resources/Entities/Items/5.100.125 - Bobby-Bomb.png,f
+resources/Entities/Items/5.100.126 - Razor Blade.png,f
+resources/Entities/Items/5.100.127 - Forget Me Now.png,f
+resources/Entities/Items/5.100.128 - Forever alone.png,f
+resources/Entities/Items/5.100.129 - Bucket of Lard.png,f
+resources/Entities/Items/5.100.13 - The Virus.png,f
+resources/Entities/Items/5.100.130 - A Pony.png,f
+resources/Entities/Items/5.100.131 - Bomb Bag.png,f
+resources/Entities/Items/5.100.132 - A Lump of Coal.png,f
+resources/Entities/Items/5.100.133 - Guppy's Paw.png,f
+resources/Entities/Items/5.100.134 - Guppy's Tail.png,f
+resources/Entities/Items/5.100.135 - IV Bag.png,f
+resources/Entities/Items/5.100.136 - Best Friend.png,f
+resources/Entities/Items/5.100.137 - Remote Detonator.png,f
+resources/Entities/Items/5.100.138 - Stigmata.png,f
+resources/Entities/Items/5.100.139 - Mom's Purse.png,f
+resources/Entities/Items/5.100.14 - Roid Rage.png,f
+resources/Entities/Items/5.100.140 - Bobs Curse.png,f
+resources/Entities/Items/5.100.141 - Pageant Boy.png,f
+resources/Entities/Items/5.100.142 - Scapular.png,f
+resources/Entities/Items/5.100.143 - Speed Ball.png,f
+resources/Entities/Items/5.100.144 - Bum Friend.png,f
+resources/Entities/Items/5.100.145 - Guppy's Head.png,f
+resources/Entities/Items/5.100.146 - Prayer Card.png,f
+resources/Entities/Items/5.100.147 - Notched Axe.png,f
+resources/Entities/Items/5.100.148 - Infestation.png,f
+resources/Entities/Items/5.100.149 - Ipecac.png,f
+resources/Entities/Items/5.100.150 - Tough Love.png,f
+resources/Entities/Items/5.100.151 - The Mulligan.png,f
+resources/Entities/Items/5.100.152 - Technology 2.png,f
+resources/Entities/Items/5.100.153 - Mutant Spider.png,f
+resources/Entities/Items/5.100.154 - Chemical Peel.png,f
+resources/Entities/Items/5.100.155 - The Peeper.png,f
+resources/Entities/Items/5.100.156 - Habit.png,f
+resources/Entities/Items/5.100.157 - Bloody Lust.png,f
+resources/Entities/Items/5.100.158 - Crystal Ball.png,f
+resources/Entities/Items/5.100.159 - Spirit of the Night.png,f
+resources/Entities/Items/5.100.16 - Raw Liver.png,f
+resources/Entities/Items/5.100.160 - Crack the Sky.png,f
+resources/Entities/Items/5.100.161 - Ankh.png,f
+resources/Entities/Items/5.100.162 - Celtic Cross.png,f
+resources/Entities/Items/5.100.163 - Ghost Baby.png,f
+resources/Entities/Items/5.100.164 - The Candle.png,f
+resources/Entities/Items/5.100.165 - Cat-o-nine-tails.png,f
+resources/Entities/Items/5.100.166 - D20.png,f
+resources/Entities/Items/5.100.167 - Harlequin Baby.png,f
+resources/Entities/Items/5.100.168 - Epic Fetus.png,f
+resources/Entities/Items/5.100.169 - Polyphemus.png,f
+resources/Entities/Items/5.100.17 - Skeleton Key.png,f
+resources/Entities/Items/5.100.170 - Daddy Longlegs.png,f
+resources/Entities/Items/5.100.171 - Spider Butt.png,f
+resources/Entities/Items/5.100.172 - Sacrificial Dagger.png,f
+resources/Entities/Items/5.100.173 - Mitre.png,f
+resources/Entities/Items/5.100.174 - Rainbow Baby.png,f
+resources/Entities/Items/5.100.175 - Dad's Key.png,f
+resources/Entities/Items/5.100.176 - Stem Cells.png,f
+resources/Entities/Items/5.100.177 - Portable Slot.png,f
+resources/Entities/Items/5.100.178 - Holy Water.png,f
+resources/Entities/Items/5.100.179 - Fate.png,f
+resources/Entities/Items/5.100.18 - A Dollar.png,f
+resources/Entities/Items/5.100.180 - The Black Bean.png,f
+resources/Entities/Items/5.100.181 - White Pony.png,f
+resources/Entities/Items/5.100.182 - Sacred Heart.png,f
+resources/Entities/Items/5.100.183 - Tooth Picks.png,f
+resources/Entities/Items/5.100.184 - Holy Grail.png,f
+resources/Entities/Items/5.100.185 - Dead Dove.png,f
+resources/Entities/Items/5.100.186 - Blood Rights.png,f
+resources/Entities/Items/5.100.187 - Guppy's Hairball.png,f
+resources/Entities/Items/5.100.188 - Abel.png,f
+resources/Entities/Items/5.100.189 - SMB Super Fan.png,f
+resources/Entities/Items/5.100.19 - Boom!.png,f
+resources/Entities/Items/5.100.190 - Pyro.png,f
+resources/Entities/Items/5.100.191 - 3 Dollar Bill.png,f
+resources/Entities/Items/5.100.192 - Telepathy For Dummies.png,f
+resources/Entities/Items/5.100.193 - MEAT!.png,f
+resources/Entities/Items/5.100.194 - Magic 8 Ball.png,f
+resources/Entities/Items/5.100.195 - Mom's Coin Purse.png,f
+resources/Entities/Items/5.100.196 - Squeezy.png,f
+resources/Entities/Items/5.100.197 - Jesus Juice.png,f
+resources/Entities/Items/5.100.198 - Box.png,f
+resources/Entities/Items/5.100.199 - Mom's Key.png,f
+resources/Entities/Items/5.100.2 - The Inner Eye.png,f
+resources/Entities/Items/5.100.20 - Transcendence.png,f
+resources/Entities/Items/5.100.200 - Mom's Eyeshadow.png,f
+resources/Entities/Items/5.100.201 - Iron Bar.png,f
+resources/Entities/Items/5.100.202 - Midas' Touch.png,f
+resources/Entities/Items/5.100.203 - Humbleing Bundle.png,f
+resources/Entities/Items/5.100.204 - Fanny Pack.png,f
+resources/Entities/Items/5.100.205 - Sharp Plug.png,f
+resources/Entities/Items/5.100.206 - Guillotine.png,f
+resources/Entities/Items/5.100.207 - Ball of Bandages.png,f
+resources/Entities/Items/5.100.208 - Champion Belt.png,f
+resources/Entities/Items/5.100.209 - Butt Bombs.png,f
+resources/Entities/Items/5.100.21 - The Compass.png,f
+resources/Entities/Items/5.100.210 - Gnawed Leaf.png,f
+resources/Entities/Items/5.100.211 - Spiderbaby.png,f
+resources/Entities/Items/5.100.212 - Guppy's Collar.png,f
+resources/Entities/Items/5.100.213 - Lost Contact.png,f
+resources/Entities/Items/5.100.214 - Anemic.png,f
+resources/Entities/Items/5.100.215 - Goat Head.png,f
+resources/Entities/Items/5.100.216 - Ceremonial Robes.png,f
+resources/Entities/Items/5.100.217 - Mom's Wig.png,f
+resources/Entities/Items/5.100.218 - Placenta.png,f
+resources/Entities/Items/5.100.219 - Old Bandage.png,f
+resources/Entities/Items/5.100.22 - Lunch.png,f
+resources/Entities/Items/5.100.220 - Sad Bombs.png,f
+resources/Entities/Items/5.100.221 - Rubber Cement.png,f
+resources/Entities/Items/5.100.222 - Anti-Gravity.png,f
+resources/Entities/Items/5.100.223 - Pyromaniac.png,f
+resources/Entities/Items/5.100.224 - Cricket's Body.png,f
+resources/Entities/Items/5.100.225 - Gimpy.png,f
+resources/Entities/Items/5.100.226 - Black Lotus.png,f
+resources/Entities/Items/5.100.227 - Piggy Bank.png,f
+resources/Entities/Items/5.100.228 - Mom's Perfume.png,f
+resources/Entities/Items/5.100.229 - Monstro's Lung.png,f
+resources/Entities/Items/5.100.23 - Dinner.png,f
+resources/Entities/Items/5.100.230 - Abaddon.png,f
+resources/Entities/Items/5.100.231 - Ball of Tar.png,f
+resources/Entities/Items/5.100.232 - Stop Watch.png,f
+resources/Entities/Items/5.100.233 - Tiny Planet.png,f
+resources/Entities/Items/5.100.234 - Infestation 2.png,f
+resources/Entities/Items/5.100.236 - E. Coli.png,f
+resources/Entities/Items/5.100.237 - Death's Touch.png,f
+resources/Entities/Items/5.100.238 - Key Piece 1.png,f
+resources/Entities/Items/5.100.239 - Key Piece 2.png,f
+resources/Entities/Items/5.100.24 - Dessert.png,f
+resources/Entities/Items/5.100.240 - Experimental Treatment.png,f
+resources/Entities/Items/5.100.241 - Contract from Below.png,f
+resources/Entities/Items/5.100.242 - Infamy.png,f
+resources/Entities/Items/5.100.243 - Trinity Shield.png,f
+resources/Entities/Items/5.100.244 - Tech.5.png,f
+resources/Entities/Items/5.100.245 - 20-20.png,f
+resources/Entities/Items/5.100.246 - Blue Map.png,f
+resources/Entities/Items/5.100.247 - BFFS!.png,f
+resources/Entities/Items/5.100.248 - Hive Mind.png,f
+resources/Entities/Items/5.100.249 - There's Options.png,f
+resources/Entities/Items/5.100.25 - Breakfast.png,f
+resources/Entities/Items/5.100.250 - BOGO Bombs.png,f
+resources/Entities/Items/5.100.251 - Starter Deck.png,f
+resources/Entities/Items/5.100.252 - Little Baggy.png,f
+resources/Entities/Items/5.100.253 - Magic Scab.png,f
+resources/Entities/Items/5.100.254 - Blood Clot.png,f
+resources/Entities/Items/5.100.255 - Screw.png,f
+resources/Entities/Items/5.100.256 - Hot Bombs.png,f
+resources/Entities/Items/5.100.257 - Fire Mind.png,f
+resources/Entities/Items/5.100.258 - Missing No..png,f
+resources/Entities/Items/5.100.259 - Dark Matter.png,f
+resources/Entities/Items/5.100.26 - Rotten Meat.png,f
+resources/Entities/Items/5.100.260 - Black Candle.png,f
+resources/Entities/Items/5.100.261 - Proptosis.png,f
+resources/Entities/Items/5.100.262 - Missing Page 2.png,f
+resources/Entities/Items/5.100.264 - Smart Fly.png,f
+resources/Entities/Items/5.100.265 - Dry Baby.png,f
+resources/Entities/Items/5.100.266 - Juicy Sack.png,f
+resources/Entities/Items/5.100.267 - Robo-Baby 2.0.png,f
+resources/Entities/Items/5.100.268 - Rotten Baby.png,f
+resources/Entities/Items/5.100.269 - Headless Baby.png,f
+resources/Entities/Items/5.100.27 - Wooden Spoon.png,f
+resources/Entities/Items/5.100.270 - Leech.png,f
+resources/Entities/Items/5.100.271 - Mystery Sack.png,f
+resources/Entities/Items/5.100.272 - BBF.png,f
+resources/Entities/Items/5.100.273 - Bob's Brain.png,f
+resources/Entities/Items/5.100.274 - Best Bud.png,f
+resources/Entities/Items/5.100.275 - Lil' Brimstone.png,f
+resources/Entities/Items/5.100.276 - Isaac's Heart.png,f
+resources/Entities/Items/5.100.277 - Lil' Haunt.png,f
+resources/Entities/Items/5.100.278 - Dark Bum.png,f
+resources/Entities/Items/5.100.279 - Big Fan.png,f
+resources/Entities/Items/5.100.28 - The Belt.png,f
+resources/Entities/Items/5.100.280 - Sissy Longlegs.png,f
+resources/Entities/Items/5.100.281 - Punching Bag.png,f
+resources/Entities/Items/5.100.282 - How to Jump.png,f
+resources/Entities/Items/5.100.283 - D100.png,f
+resources/Entities/Items/5.100.284 - D4.png,f
+resources/Entities/Items/5.100.285 - D10.png,f
+resources/Entities/Items/5.100.286 - Blank Card.png,f
+resources/Entities/Items/5.100.287 - Book of Secrets.png,f
+resources/Entities/Items/5.100.288 - Box of Spiders.png,f
+resources/Entities/Items/5.100.289 - Red Candle.png,f
+resources/Entities/Items/5.100.29 - Mom's Underwear.png,f
+resources/Entities/Items/5.100.290 - The Jar.png,f
+resources/Entities/Items/5.100.291 - Flush!.png,f
+resources/Entities/Items/5.100.292 - Satanic Bible.png,f
+resources/Entities/Items/5.100.293 - Head of Krampus.png,f
+resources/Entities/Items/5.100.294 - Butter Bean.png,f
+resources/Entities/Items/5.100.295 - Magic Fingers.png,f
+resources/Entities/Items/5.100.296 - Converter.png,f
+resources/Entities/Items/5.100.297 - Pandora's Box.png,f
+resources/Entities/Items/5.100.298 - Unicorn Stump.png,f
+resources/Entities/Items/5.100.299 - Taurus.png,f
+resources/Entities/Items/5.100.3 - Spoon Bender.png,f
+resources/Entities/Items/5.100.30 - Mom's Heels.png,f
+resources/Entities/Items/5.100.300 - Aries.png,f
+resources/Entities/Items/5.100.301 - Cancer.png,f
+resources/Entities/Items/5.100.302 - Leo.png,f
+resources/Entities/Items/5.100.303 - Virgo.png,f
+resources/Entities/Items/5.100.304 - Libra.png,f
+resources/Entities/Items/5.100.305 - Scorpio.png,f
+resources/Entities/Items/5.100.306 - Sagittarius.png,f
+resources/Entities/Items/5.100.307 - Capricorn.png,f
+resources/Entities/Items/5.100.308 - Aquarius.png,f
+resources/Entities/Items/5.100.309 - Pisces.png,f
+resources/Entities/Items/5.100.31 - Mom's Lipstick.png,f
+resources/Entities/Items/5.100.310 - Eve's Mascara.png,f
+resources/Entities/Items/5.100.311 - Judas' Shadow.png,f
+resources/Entities/Items/5.100.312 - Maggy's Bow.png,f
+resources/Entities/Items/5.100.313 - Holy Mantle.png,f
+resources/Entities/Items/5.100.314 - Thunder Thighs.png,f
+resources/Entities/Items/5.100.315 - Strange Attractor.png,f
+resources/Entities/Items/5.100.316 - Cursed Eye.png,f
+resources/Entities/Items/5.100.317 - Mysterious Liquid.png,f
+resources/Entities/Items/5.100.318 - Gemini.png,f
+resources/Entities/Items/5.100.319 - Cain's Other Eye.png,f
+resources/Entities/Items/5.100.32 - Wire Coat Hanger.png,f
+resources/Entities/Items/5.100.320 - ___'s Only Friend.png,f
+resources/Entities/Items/5.100.321 - Samson's Chains.png,f
+resources/Entities/Items/5.100.322 - Mongo Baby.png,f
+resources/Entities/Items/5.100.323 - Isaac's Tears.png,f
+resources/Entities/Items/5.100.324 - Undefined.png,f
+resources/Entities/Items/5.100.325 - Scissors.png,f
+resources/Entities/Items/5.100.326 - Breath of Life.png,f
+resources/Entities/Items/5.100.327 - The Polaroid.png,f
+resources/Entities/Items/5.100.328 - The Negative.png,f
+resources/Entities/Items/5.100.329 - The Ludovico Technique.png,f
+resources/Entities/Items/5.100.33 - The Bible.png,f
+resources/Entities/Items/5.100.330 - Soy Milk.png,f
+resources/Entities/Items/5.100.331 - Godhead.png,f
+resources/Entities/Items/5.100.332 - Lazarus' Rags.png,f
+resources/Entities/Items/5.100.333 - The Mind.png,f
+resources/Entities/Items/5.100.334 - The Body.png,f
+resources/Entities/Items/5.100.335 - The Soul.png,f
+resources/Entities/Items/5.100.336 - Dead Onion.png,f
+resources/Entities/Items/5.100.337 - Broken Watch.png,f
+resources/Entities/Items/5.100.338 - The Boomerang.png,f
+resources/Entities/Items/5.100.339 - Safety Pin.png,f
+resources/Entities/Items/5.100.34 - The Book of Belial.png,f
+resources/Entities/Items/5.100.340 - Caffeine Pill.png,f
+resources/Entities/Items/5.100.341 - Torn Photo.png,f
+resources/Entities/Items/5.100.342 - Blue Cap.png,f
+resources/Entities/Items/5.100.343 - Latch Key.png,f
+resources/Entities/Items/5.100.344 - Match Book.png,f
+resources/Entities/Items/5.100.345 - Synthoil.png,f
+resources/Entities/Items/5.100.346 - A Snack.png,f
+resources/Entities/Items/5.100.347 - Diplopia.png,f
+resources/Entities/Items/5.100.348 - Placebo.png,f
+resources/Entities/Items/5.100.349 - Wooden Nickel.png,f
+resources/Entities/Items/5.100.35 - The Necronomicon.png,f
+resources/Entities/Items/5.100.350 - Toxic Shock.png,f
+resources/Entities/Items/5.100.351 - Mega Bean.png,f
+resources/Entities/Items/5.100.352 - Glass Cannon.png,f
+resources/Entities/Items/5.100.353 - Bomber Boy.png,f
+resources/Entities/Items/5.100.354 - Crack Jacks.png,f
+resources/Entities/Items/5.100.355 - Mom's Pearls.png,f
+resources/Entities/Items/5.100.356 - Car Battery.png,f
+resources/Entities/Items/5.100.357 - Box of Friends.png,f
+resources/Entities/Items/5.100.358 - The Wiz.png,f
+resources/Entities/Items/5.100.359 - 8 Inch Nails.png,f
+resources/Entities/Items/5.100.36 - The Poop.png,f
+resources/Entities/Items/5.100.360 - Incubus.png,f
+resources/Entities/Items/5.100.361 - Fate's reward.png,f
+resources/Entities/Items/5.100.362 - Lil Chest.png,f
+resources/Entities/Items/5.100.363 - Sworn Protector.png,f
+resources/Entities/Items/5.100.364 - Friend Zone.png,f
+resources/Entities/Items/5.100.365 - Lost Fly.png,f
+resources/Entities/Items/5.100.366 - Scatter Bombs.png,f
+resources/Entities/Items/5.100.367 - Sticky Bombs.png,f
+resources/Entities/Items/5.100.368 - Epiphora.png,f
+resources/Entities/Items/5.100.369 - Continuum.png,f
+resources/Entities/Items/5.100.37 - Mr. Boom.png,f
+resources/Entities/Items/5.100.370 - Mr. Dolly.png,f
+resources/Entities/Items/5.100.371 - Curse of the tower.png,f
+resources/Entities/Items/5.100.372 - Charged Baby.png,f
+resources/Entities/Items/5.100.373 - Dead Eye.png,f
+resources/Entities/Items/5.100.374 - Holy Light.png,f
+resources/Entities/Items/5.100.375 - Host Hat.png,f
+resources/Entities/Items/5.100.376 - Restock.png,f
+resources/Entities/Items/5.100.377 - Bursting Sack.png,f
+resources/Entities/Items/5.100.378 - No. 2.png,f
+resources/Entities/Items/5.100.379 - Pupula Duplex.png,f
+resources/Entities/Items/5.100.38 - Tammy's Head.png,f
+resources/Entities/Items/5.100.380 - Pay To Play.png,f
+resources/Entities/Items/5.100.381 - Eden's Blessing.png,f
+resources/Entities/Items/5.100.382 - Friendly Ball.png,f
+resources/Entities/Items/5.100.383 - Tear Detonator.png,f
+resources/Entities/Items/5.100.384 - Lil Gurdy.png,f
+resources/Entities/Items/5.100.385 - Bumbo.png,f
+resources/Entities/Items/5.100.386 - D12.png,f
+resources/Entities/Items/5.100.387 - Censer.png,f
+resources/Entities/Items/5.100.388 - Key Bum.png,f
+resources/Entities/Items/5.100.389 - Rune Bag.png,f
+resources/Entities/Items/5.100.39 - Mom's Bra.png,f
+resources/Entities/Items/5.100.390 - Seraphim.png,f
+resources/Entities/Items/5.100.391 - Betrayal.png,f
+resources/Entities/Items/5.100.392 - Zodiac.png,f
+resources/Entities/Items/5.100.393 - Serpent's Kiss.png,f
+resources/Entities/Items/5.100.394 - Marked.png,f
+resources/Entities/Items/5.100.395 - Tech X.png,f
+resources/Entities/Items/5.100.396 - Ventricle Razor.png,f
+resources/Entities/Items/5.100.397 - Tractor Beam.png,f
+resources/Entities/Items/5.100.398 - God's Flesh.png,f
+resources/Entities/Items/5.100.399 - Maw Of The Void.png,f
+resources/Entities/Items/5.100.4 - Cricket's Head.png,f
+resources/Entities/Items/5.100.40 - Kamikaze!.png,f
+resources/Entities/Items/5.100.400 - Spear Of Destiny.png,f
+resources/Entities/Items/5.100.401 - Explosivo.png,f
+resources/Entities/Items/5.100.402 - Chaos.png,f
+resources/Entities/Items/5.100.403 - Spider Mod.png,f
+resources/Entities/Items/5.100.404 - Farting Baby.png,f
+resources/Entities/Items/5.100.405 - GB Bug.png,f
+resources/Entities/Items/5.100.406 - D8.png,f
+resources/Entities/Items/5.100.407 - Purity.png,f
+resources/Entities/Items/5.100.408 - Athame.png,f
+resources/Entities/Items/5.100.409 - Empty Vessel.png,f
+resources/Entities/Items/5.100.41 - Mom's Pad.png,f
+resources/Entities/Items/5.100.410 - Evil Eye.png,f
+resources/Entities/Items/5.100.411 - Lusty Blood.png,f
+resources/Entities/Items/5.100.412 - Cambion Conception.png,f
+resources/Entities/Items/5.100.413 - Immaculate Conception.png,f
+resources/Entities/Items/5.100.414 - More Options.png,f
+resources/Entities/Items/5.100.415 - Crown Of Light.png,f
+resources/Entities/Items/5.100.416 - Deep Pockets.png,f
+resources/Entities/Items/5.100.417 - Succubus.png,f
+resources/Entities/Items/5.100.418 - Fruit Cake.png,f
+resources/Entities/Items/5.100.419 - Teleport 2.0.png,f
+resources/Entities/Items/5.100.42 - Bob's Rotten Head.png,f
+resources/Entities/Items/5.100.420 - Black Powder.png,f
+resources/Entities/Items/5.100.421 - Kidney Bean.png,f
+resources/Entities/Items/5.100.422 - Glowing Hour Glass.png,f
+resources/Entities/Items/5.100.423 - Circle of Protection.png,f
+resources/Entities/Items/5.100.424 - Sack Head.png,f
+resources/Entities/Items/5.100.425 - Night Light.png,f
+resources/Entities/Items/5.100.426 - Obsessed Fan.png,f
+resources/Entities/Items/5.100.427 - Mine Crafter.png,f
+resources/Entities/Items/5.100.428 - PJs.png,f
+resources/Entities/Items/5.100.429 - Head of the Keeper.png,f
+resources/Entities/Items/5.100.430 - Papa Fly.png,f
+resources/Entities/Items/5.100.431 - Multidimensional Baby.png,f
+resources/Entities/Items/5.100.432 - Glitter Bombs.png,f
+resources/Entities/Items/5.100.433 - My Shadow.png,f
+resources/Entities/Items/5.100.434 - Jar of Flies.png,f
+resources/Entities/Items/5.100.435 - Lil Loki.png,f
+resources/Entities/Items/5.100.436 - Milk!.png,f
+resources/Entities/Items/5.100.437 - D7.png,f
+resources/Entities/Items/5.100.438 - Binky.png,f
+resources/Entities/Items/5.100.439 - Mom's Box.png,f
+resources/Entities/Items/5.100.44 - Teleport!.png,f
+resources/Entities/Items/5.100.440 - Kidney Stone.png,f
+resources/Entities/Items/5.100.441 - Mega Blast.png,f
+resources/Entities/Items/5.100.45 - Yum Heart.png,f
+resources/Entities/Items/5.100.46 - Lucky Foot.png,f
+resources/Entities/Items/5.100.47 - Doctor's Remote.png,f
+resources/Entities/Items/5.100.48 - Cupid's Arrow.png,f
+resources/Entities/Items/5.100.49 - Shoop da Whoop!.png,f
+resources/Entities/Items/5.100.5 - My Reflection.png,f
+resources/Entities/Items/5.100.50 - Steven.png,f
+resources/Entities/Items/5.100.51 - Pentagram.png,f
+resources/Entities/Items/5.100.52 - Dr. Fetus.png,f
+resources/Entities/Items/5.100.53 - Magneto.png,f
+resources/Entities/Items/5.100.54 - Treasure Map.png,f
+resources/Entities/Items/5.100.55 - Mom's Eye.png,f
+resources/Entities/Items/5.100.56 - Lemon Mishap.png,f
+resources/Entities/Items/5.100.57 - Distant Admiration.png,f
+resources/Entities/Items/5.100.58 - Book of Shadows.png,f
+resources/Entities/Items/5.100.6 - Number One.png,f
+resources/Entities/Items/5.100.60 - The Ladder.png,f
+resources/Entities/Items/5.100.62 - Charm of the Vampire.png,f
+resources/Entities/Items/5.100.63 - The Battery.png,f
+resources/Entities/Items/5.100.64 - Steam Sale.png,f
+resources/Entities/Items/5.100.65 - Anarchist Cookbook.png,f
+resources/Entities/Items/5.100.66 - The Hourglass.png,f
+resources/Entities/Items/5.100.67 - Sister Maggy.png,f
+resources/Entities/Items/5.100.68 - Technology.png,f
+resources/Entities/Items/5.100.69 - Chocolate Milk.png,f
+resources/Entities/Items/5.100.7 - Blood of the Martyr.png,f
+resources/Entities/Items/5.100.70 - Growth Hormones.png,f
+resources/Entities/Items/5.100.71 - Mini Mush.png,f
+resources/Entities/Items/5.100.72 - Rosary.png,f
+resources/Entities/Items/5.100.73 - Cube of Meat.png,f
+resources/Entities/Items/5.100.74 - A Quarter.png,f
+resources/Entities/Items/5.100.75 - PHD.png,f
+resources/Entities/Items/5.100.76 - X-Ray Vision.png,f
+resources/Entities/Items/5.100.77 - My Little Unicorn.png,f
+resources/Entities/Items/5.100.78 - Book of Revelations.png,f
+resources/Entities/Items/5.100.79 - The Mark.png,f
+resources/Entities/Items/5.100.8 - Brother Bobby.png,f
+resources/Entities/Items/5.100.80 - The Pact.png,f
+resources/Entities/Items/5.100.81 - Dead Cat.png,f
+resources/Entities/Items/5.100.82 - Lord of the Pit.png,f
+resources/Entities/Items/5.100.83 - The Nail.png,f
+resources/Entities/Items/5.100.84 - We Need To Go Deeper!.png,f
+resources/Entities/Items/5.100.85 - Deck of Cards.png,f
+resources/Entities/Items/5.100.86 - Monstro's Tooth.png,f
+resources/Entities/Items/5.100.87 - Loki's Horns.png,f
+resources/Entities/Items/5.100.88 - Little Chubby.png,f
+resources/Entities/Items/5.100.89 - Spider Bite.png,f
+resources/Entities/Items/5.100.9 - Skatole.png,f
+resources/Entities/Items/5.100.90 - The Small Rock.png,f
+resources/Entities/Items/5.100.91 - Spelunker Hat.png,f
+resources/Entities/Items/5.100.92 - Super Bandage.png,f
+resources/Entities/Items/5.100.93 - The Gamekid.png,f
+resources/Entities/Items/5.100.94 - Sack of Pennies.png,f
+resources/Entities/Items/5.100.95 - Robo-Baby.png,f
+resources/Entities/Items/5.100.96 - Little C.H.A.D..png,f
+resources/Entities/Items/5.100.97 - The Book of Sin.png,f
+resources/Entities/Items/5.100.98 - The Relic.png,f
+resources/Entities/Items/5.100.99 - Little Gish.png,f
+resources/Entities/Items/5.150.0 - Random.png,f
+resources/Entities/Trinkets,d
+resources/Entities/Trinkets/5.350.001 - Swallowed Penny.png,f
+resources/Entities/Trinkets/5.350.002 - Petrified Poop.png,f
+resources/Entities/Trinkets/5.350.003 - AAA Battery.png,f
+resources/Entities/Trinkets/5.350.004 - Broken Remote.png,f
+resources/Entities/Trinkets/5.350.005 - Purple Heart.png,f
+resources/Entities/Trinkets/5.350.006 - Broken Magnet.png,f
+resources/Entities/Trinkets/5.350.007 - Rosary Bead.png,f
+resources/Entities/Trinkets/5.350.008 - cartridge.png,f
+resources/Entities/Trinkets/5.350.009 - Pulse Worm.png,f
+resources/Entities/Trinkets/5.350.010 - Wiggle Worm.png,f
+resources/Entities/Trinkets/5.350.011 - Ring Worm.png,f
+resources/Entities/Trinkets/5.350.012 - Flat Worm.png,f
+resources/Entities/Trinkets/5.350.013 - Store Credit.png,f
+resources/Entities/Trinkets/5.350.014 - callus.png,f
+resources/Entities/Trinkets/5.350.015 - Lucky Rock.png,f
+resources/Entities/Trinkets/5.350.016 - Mom's Toenail.png,f
+resources/Entities/Trinkets/5.350.017 - Black Lipstick.png,f
+resources/Entities/Trinkets/5.350.018 - Bible Tract.png,f
+resources/Entities/Trinkets/5.350.019 - Paper Clip.png,f
+resources/Entities/Trinkets/5.350.020 - Monkey Paw.png,f
+resources/Entities/Trinkets/5.350.021 - Mysterious Paper.png,f
+resources/Entities/Trinkets/5.350.022 - Daemon's Tail.png,f
+resources/Entities/Trinkets/5.350.023 - Missing Poster.png,f
+resources/Entities/Trinkets/5.350.024 - Butt Penny.png,f
+resources/Entities/Trinkets/5.350.025 - Mysterious Candy.png,f
+resources/Entities/Trinkets/5.350.026 - Hook Worm.png,f
+resources/Entities/Trinkets/5.350.027 - Whip Worm.png,f
+resources/Entities/Trinkets/5.350.028 - Broken Ankh.png,f
+resources/Entities/Trinkets/5.350.029 - Fish Head.png,f
+resources/Entities/Trinkets/5.350.030 - Pinky Eye.png,f
+resources/Entities/Trinkets/5.350.031 - Push Pin.png,f
+resources/Entities/Trinkets/5.350.032 - Liberty Cap.png,f
+resources/Entities/Trinkets/5.350.033 - Umbilical Cord.png,f
+resources/Entities/Trinkets/5.350.034 - Child's Heart.png,f
+resources/Entities/Trinkets/5.350.035 - Curved Horn.png,f
+resources/Entities/Trinkets/5.350.036 - Rusted Key.png,f
+resources/Entities/Trinkets/5.350.037 - Goat Hoof.png,f
+resources/Entities/Trinkets/5.350.038 - Mom's Pearl.png,f
+resources/Entities/Trinkets/5.350.039 - cancer.png,f
+resources/Entities/Trinkets/5.350.040 - Red Patch.png,f
+resources/Entities/Trinkets/5.350.041 - Match Stick.png,f
+resources/Entities/Trinkets/5.350.042 - Lucky Toe.png,f
+resources/Entities/Trinkets/5.350.043 - Cursed Skull.png,f
+resources/Entities/Trinkets/5.350.044 - Safety Cap.png,f
+resources/Entities/Trinkets/5.350.045 - Ace of Spades.png,f
+resources/Entities/Trinkets/5.350.046 - Isaac's Fork.png,f
+resources/Entities/Trinkets/5.350.047 - The Polaroid.png,f
+resources/Entities/Trinkets/5.350.048 - A Missing Page.png,f
+resources/Entities/Trinkets/5.350.049 - Bloody Penny.png,f
+resources/Entities/Trinkets/5.350.050 - Burnt Penny.png,f
+resources/Entities/Trinkets/5.350.051 - Flat Penny.png,f
+resources/Entities/Trinkets/5.350.052 - Counterfeit Penny.png,f
+resources/Entities/Trinkets/5.350.053 - tick.png,f
+resources/Entities/Trinkets/5.350.054 - Isaac's Head.png,f
+resources/Entities/Trinkets/5.350.055 - Maggy's Faith.png,f
+resources/Entities/Trinkets/5.350.056 - Judas' Tongue.png,f
+resources/Entities/Trinkets/5.350.057 - Blue Baby's Soul.png,f
+resources/Entities/Trinkets/5.350.058 - Samson's Lock.png,f
+resources/Entities/Trinkets/5.350.059 - Cain's Eye.png,f
+resources/Entities/Trinkets/5.350.060 - Eve's Bird Foot.png,f
+resources/Entities/Trinkets/5.350.061 - The Left Hand.png,f
+resources/Entities/Trinkets/5.350.062 - Shiny Rock.png,f
+resources/Entities/Trinkets/5.350.063 - Safety Scissors.png,f
+resources/Entities/Trinkets/5.350.064 - Rainbow Worm.png,f
+resources/Entities/Trinkets/5.350.065 - Tape Worm.png,f
+resources/Entities/Trinkets/5.350.066 - Lazy Worm.png,f
+resources/Entities/Trinkets/5.350.067 - Cracked Dice.png,f
+resources/Entities/Trinkets/5.350.068 - Super Magnet.png,f
+resources/Entities/Trinkets/5.350.069 - Faded Polaroid.png,f
+resources/Entities/Trinkets/5.350.070 - Louse.png,f
+resources/Entities/Trinkets/5.350.071 - Bob's Bladder.png,f
+resources/Entities/Trinkets/5.350.072 - Watch Battery.png,f
+resources/Entities/Trinkets/5.350.073 - Blasting Cap.png,f
+resources/Entities/Trinkets/5.350.074 - Stud Finder.png,f
+resources/Entities/Trinkets/5.350.075 - Error.png,f
+resources/Entities/Trinkets/5.350.076 - Poker Chip.png,f
+resources/Entities/Trinkets/5.350.077 - Blister.png,f
+resources/Entities/Trinkets/5.350.078 - Second Hand.png,f
+resources/Entities/Trinkets/5.350.079 - Endless Nameless.png,f
+resources/Entities/Trinkets/5.350.080 - Black Feather.png,f
+resources/Entities/Trinkets/5.350.081 - Blind Rage.png,f
+resources/Entities/Trinkets/5.350.082 - Golden Horse Shoe.png,f
+resources/Entities/Trinkets/5.350.083 - Store Key.png,f
+resources/Entities/Trinkets/5.350.084 - Rib of Greed.png,f
+resources/Entities/Trinkets/5.350.085 - Karma.png,f
+resources/Entities/Trinkets/5.350.086 - Lil Larva.png,f
+resources/Entities/Trinkets/5.350.087 - Mom's Locket.png,f
+resources/Entities/Trinkets/5.350.088 - No.png,f
+resources/Entities/Trinkets/5.350.089 - Child Leash.png,f
+resources/Entities/Trinkets/5.350.090 - Brown Cap.png,f
+resources/Entities/questionmark.png,f
+resources/EntitiesAfterbirth.xml,f
+resources/EntitiesRebirth.xml,f
+resources/Old Scripts,d
+resources/Old Scripts/Room Format.txt,f
+resources/Old Scripts/SomeDocs.txt,f
+resources/Old Scripts/collectibleXML.py,f
+resources/Old Scripts/entityGrouping.py,f
+resources/Old Scripts/statsxmlgen.py,f
+resources/UI,d
+resources/UI/BasementRenovator-Small.png,f
+resources/UI/BasementRenovator-SmallDirty.png,f
+resources/UI/BasementRenovator.icns,f
+resources/UI/BasementRenovator.ico,f
+resources/UI/BasementRenovator.png,f
+resources/UI/Bitfont.png,f
+resources/UI/CurrentRoom.png,f
+resources/UI/FilterIcons.png,f
+resources/UI/MoveIcon.png,f
+resources/UI/RoomIcons.png,f
+resources/UI/ShapeIcons.png,f
+resources/UI/SizeIcons.png,f
+resources/UI/WeightIcons.png,f
+resources/teststart.stb,f
+win_setup.py,f

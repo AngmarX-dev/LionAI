@@ -1,0 +1,182 @@
+.gitignore,f
+LICENSE.txt,f
+README.txt,f
+addon.xml,f
+changelog.txt,f
+default.py,f
+icon.png,f
+remove_auth.py,f
+resources,d
+resources/.gitignore,f
+resources/__init__.py,f
+resources/language,d
+resources/language/Afrikaans,d
+resources/language/Afrikaans/strings.xml,f
+resources/language/Albanian,d
+resources/language/Albanian/strings.xml,f
+resources/language/Amharic,d
+resources/language/Amharic/strings.xml,f
+resources/language/Arabic,d
+resources/language/Arabic/strings.xml,f
+resources/language/Basque,d
+resources/language/Basque/strings.xml,f
+resources/language/Belarusian,d
+resources/language/Belarusian/strings.xml,f
+resources/language/Bosnian,d
+resources/language/Bosnian/strings.xml,f
+resources/language/Bulgarian,d
+resources/language/Bulgarian/strings.xml,f
+resources/language/Burmese,d
+resources/language/Burmese/strings.xml,f
+resources/language/Catalan,d
+resources/language/Catalan/strings.xml,f
+resources/language/Chinese (Simple),d
+resources/language/Chinese (Simple)/strings.xml,f
+resources/language/Chinese (Traditional),d
+resources/language/Chinese (Traditional)/strings.xml,f
+resources/language/Croatian,d
+resources/language/Croatian/strings.xml,f
+resources/language/Czech,d
+resources/language/Czech/strings.xml,f
+resources/language/Danish,d
+resources/language/Danish/strings.xml,f
+resources/language/Dutch,d
+resources/language/Dutch/strings.xml,f
+resources/language/English (Australia),d
+resources/language/English (Australia)/strings.xml,f
+resources/language/English (New Zealand),d
+resources/language/English (New Zealand)/strings.xml,f
+resources/language/English (US),d
+resources/language/English (US)/strings.xml,f
+resources/language/English,d
+resources/language/English/strings.xml,f
+resources/language/Esperanto,d
+resources/language/Esperanto/strings.xml,f
+resources/language/Estonian,d
+resources/language/Estonian/strings.xml,f
+resources/language/Faroese,d
+resources/language/Faroese/strings.xml,f
+resources/language/Finnish,d
+resources/language/Finnish/strings.xml,f
+resources/language/French (Canada),d
+resources/language/French (Canada)/strings.xml,f
+resources/language/French,d
+resources/language/French/strings.xml,f
+resources/language/Galician,d
+resources/language/Galician/strings.xml,f
+resources/language/Georgian,d
+resources/language/Georgian/strings.xml,f
+resources/language/German,d
+resources/language/German/strings.xml,f
+resources/language/Greek,d
+resources/language/Greek/strings.xml,f
+resources/language/Haitian (Haitian Creole),d
+resources/language/Haitian (Haitian Creole)/strings.xml,f
+resources/language/Hebrew,d
+resources/language/Hebrew/strings.xml,f
+resources/language/Hindi (Devanagiri),d
+resources/language/Hindi (Devanagiri)/strings.xml,f
+resources/language/Hungarian,d
+resources/language/Hungarian/strings.xml,f
+resources/language/Icelandic,d
+resources/language/Icelandic/strings.xml,f
+resources/language/Indonesian,d
+resources/language/Indonesian/strings.xml,f
+resources/language/Italian,d
+resources/language/Italian/strings.xml,f
+resources/language/Japanese,d
+resources/language/Japanese/strings.xml,f
+resources/language/Korean,d
+resources/language/Korean/strings.xml,f
+resources/language/Latvian,d
+resources/language/Latvian/strings.xml,f
+resources/language/Lithuanian,d
+resources/language/Lithuanian/strings.xml,f
+resources/language/Macedonian,d
+resources/language/Macedonian/strings.xml,f
+resources/language/Malay,d
+resources/language/Malay/strings.xml,f
+resources/language/Malayalam,d
+resources/language/Malayalam/strings.xml,f
+resources/language/Maltese,d
+resources/language/Maltese/strings.xml,f
+resources/language/Norwegian,d
+resources/language/Norwegian/strings.xml,f
+resources/language/Persian (Iran),d
+resources/language/Persian (Iran)/strings.xml,f
+resources/language/Persian,d
+resources/language/Persian/strings.xml,f
+resources/language/Polish,d
+resources/language/Polish/strings.xml,f
+resources/language/Portuguese (Brazil),d
+resources/language/Portuguese (Brazil)/strings.xml,f
+resources/language/Portuguese,d
+resources/language/Portuguese/strings.xml,f
+resources/language/Romanian,d
+resources/language/Romanian/strings.xml,f
+resources/language/Russian,d
+resources/language/Russian/strings.xml,f
+resources/language/Serbian (Cyrillic),d
+resources/language/Serbian (Cyrillic)/strings.xml,f
+resources/language/Serbian,d
+resources/language/Serbian/strings.xml,f
+resources/language/Slovak,d
+resources/language/Slovak/strings.xml,f
+resources/language/Slovenian,d
+resources/language/Slovenian/strings.xml,f
+resources/language/Spanish (Argentina),d
+resources/language/Spanish (Argentina)/strings.xml,f
+resources/language/Spanish (Mexico),d
+resources/language/Spanish (Mexico)/strings.xml,f
+resources/language/Spanish,d
+resources/language/Spanish/strings.xml,f
+resources/language/Swedish,d
+resources/language/Swedish/strings.xml,f
+resources/language/Tamil (India),d
+resources/language/Tamil (India)/strings.xml,f
+resources/language/Thai,d
+resources/language/Thai/strings.xml,f
+resources/language/Turkish,d
+resources/language/Turkish/strings.xml,f
+resources/language/Ukrainian,d
+resources/language/Ukrainian/strings.xml,f
+resources/language/Uzbek,d
+resources/language/Uzbek/strings.xml,f
+resources/language/Vietnamese (Viet Nam),d
+resources/language/Vietnamese (Viet Nam)/strings.xml,f
+resources/language/Vietnamese,d
+resources/language/Vietnamese/strings.xml,f
+resources/language/Welsh,d
+resources/language/Welsh/strings.xml,f
+resources/lib,d
+resources/lib/.gitignore,f
+resources/lib/__init__.py,f
+resources/lib/backup.py,f
+resources/lib/croniter.py,f
+resources/lib/dropbox,d
+resources/lib/dropbox/.gitignore,f
+resources/lib/dropbox/__init__.py,f
+resources/lib/dropbox/client.py,f
+resources/lib/dropbox/pkg_resources.py,f
+resources/lib/dropbox/rest.py,f
+resources/lib/dropbox/session.py,f
+resources/lib/dropbox/six.py,f
+resources/lib/dropbox/trusted-certs.crt,f
+resources/lib/dropbox/util.py,f
+resources/lib/extractor.py,f
+resources/lib/guisettings.py,f
+resources/lib/progressbar.py,f
+resources/lib/pydrive,d
+resources/lib/pydrive/LICENSE.txt,f
+resources/lib/pydrive/__init__.py,f
+resources/lib/pydrive/apiattr.py,f
+resources/lib/pydrive/auth.py,f
+resources/lib/pydrive/drive.py,f
+resources/lib/pydrive/files.py,f
+resources/lib/pydrive/settings.py,f
+resources/lib/pydrive/settings.yaml,f
+resources/lib/relativedelta.py,f
+resources/lib/utils.py,f
+resources/lib/vfs.py,f
+resources/settings.xml,f
+scheduler.py,f

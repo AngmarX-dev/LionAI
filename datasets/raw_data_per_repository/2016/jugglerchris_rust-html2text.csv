@@ -1,0 +1,14 @@
+.gitignore,f
+.travis.yml,f
+Cargo.toml,f
+LICENSE,f
+README.md,f
+examples,d
+examples/html2term.rs,f
+examples/html2text.rs,f
+src,d
+src/lib.rs,f
+src/macros.rs,f
+src/render,d
+src/render/mod.rs,f
+src/render/text_renderer.rs,f

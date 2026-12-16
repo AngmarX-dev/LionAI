@@ -1,0 +1,152 @@
+.github,d
+.github/FUNDING.yml,f
+.github/workflows,d
+.github/workflows/jazzy.yml,f
+.github/workflows/swift.yml,f
+.gitignore,f
+.jazzy.yaml,f
+Changelog.md,f
+Examples,d
+Examples/counter,d
+Examples/counter/Icons,d
+Examples/counter/Icons/actionDefaultImage.png,f
+Examples/counter/Icons/actionDefaultImage@2x.png,f
+Examples/counter/Icons/actionIcon.png,f
+Examples/counter/Icons/actionIcon@2x.png,f
+Examples/counter/Icons/category-icon.png,f
+Examples/counter/Icons/category-icon@2x.png,f
+Examples/counter/Icons/pluginIcon.png,f
+Examples/counter/Icons/pluginIcon@2x.png,f
+Examples/counter/Icons/stopwatch.png,f
+Examples/counter/Icons/stopwatch@2x.png,f
+Examples/counter/Package.swift,f
+Examples/counter/README.md,f
+Examples/counter/Sources,d
+Examples/counter/Sources/counter,d
+Examples/counter/Sources/counter/Actions,d
+Examples/counter/Sources/counter/Actions/DecrementAction.swift,f
+Examples/counter/Sources/counter/Actions/IncrementAction.swift,f
+Examples/counter/Sources/counter/Actions/RotaryAction.swift,f
+Examples/counter/Sources/counter/Counter Layout.swift,f
+Examples/counter/Sources/counter/CounterPlugin.swift,f
+Examples/counter/Sources/counter/Settings.swift,f
+LICENSE,f
+Package.swift,f
+README.md,f
+Sources,d
+Sources/SDPlusLayout,d
+Sources/SDPlusLayout/BarLayoutItem.swift,f
+Sources/SDPlusLayout/Color,d
+Sources/SDPlusLayout/Color/Color+ExpressibleByStringLiteral.swift,f
+Sources/SDPlusLayout/Color/Color+FormatStyle.swift,f
+Sources/SDPlusLayout/Color/Color.swift,f
+Sources/SDPlusLayout/Color/ColorStyle.swift,f
+Sources/SDPlusLayout/Color/Gradient.swift,f
+Sources/SDPlusLayout/Elements,d
+Sources/SDPlusLayout/Elements/Bar.swift,f
+Sources/SDPlusLayout/Elements/Image.swift,f
+Sources/SDPlusLayout/Elements/Slider.swift,f
+Sources/SDPlusLayout/Elements/Text.swift,f
+Sources/SDPlusLayout/Extensions,d
+Sources/SDPlusLayout/Extensions/Clamped.swift,f
+Sources/SDPlusLayout/Layout.swift,f
+Sources/SDPlusLayout/LayoutItem.swift,f
+Sources/SDPlusLayout/LayoutItemKey.swift,f
+Sources/SDPlusLayout/LayoutName.swift,f
+Sources/SDPlusLayout/LayoutSettings.swift,f
+Sources/SDPlusLayout/ModifiedItem.swift,f
+Sources/SDPlusLayout/Properties.swift,f
+Sources/StreamDeck,d
+Sources/StreamDeck/Builders,d
+Sources/StreamDeck/Builders/ActionBuilder.swift,f
+Sources/StreamDeck/Command Line,d
+Sources/StreamDeck/Command Line/ExportCommand.swift,f
+Sources/StreamDeck/Command Line/PluginCommand.swift,f
+Sources/StreamDeck/Command Line/StreamDeckCommand.swift,f
+Sources/StreamDeck/Command Line/StreamDeckKey.swift,f
+Sources/StreamDeck/Events,d
+Sources/StreamDeck/Events/EventProtocols.swift,f
+Sources/StreamDeck/Events/Events.swift,f
+Sources/StreamDeck/Extensions,d
+Sources/StreamDeck/Extensions/CharSet+DNS.swift,f
+Sources/StreamDeck/Extensions/NSImage+Base64.swift,f
+Sources/StreamDeck/Extensions/URL+Argument.swift,f
+Sources/StreamDeck/Macros,d
+Sources/StreamDeck/Macros/SettingsMacros.swift,f
+Sources/StreamDeck/StreamDeck Plugin,d
+Sources/StreamDeck/StreamDeck Plugin/Action,d
+Sources/StreamDeck/StreamDeck Plugin/Action/Action+Received.swift,f
+Sources/StreamDeck/StreamDeck Plugin/Action/Action+Sent.swift,f
+Sources/StreamDeck/StreamDeck Plugin/Action/Action+Support.swift,f
+Sources/StreamDeck/StreamDeck Plugin/Action/Action.swift,f
+Sources/StreamDeck/StreamDeck Plugin/Action/LongPress.swift,f
+Sources/StreamDeck/StreamDeck Plugin/PluginCommunication.swift,f
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckError.swift,f
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckPlugin,d
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckPlugin/SDPlugin+Received.swift,f
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckPlugin/SDPlugin+Sent.swift,f
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckPlugin/SDPlugin+Support.swift,f
+Sources/StreamDeck/StreamDeck Plugin/StreamDeckPlugin/StreamDeckPlugin.swift,f
+Sources/StreamDeck/Support Models,d
+Sources/StreamDeck/Support Models/ActionControllerRegistry.swift,f
+Sources/StreamDeck/Support Models/Environment,d
+Sources/StreamDeck/Support Models/Environment/EnvironmentKey.swift,f
+Sources/StreamDeck/Support Models/Environment/EnvironmentValues.swift,f
+Sources/StreamDeck/Support Models/Environment/EnvironmentWrapper.swift,f
+Sources/StreamDeck/Support Models/PluginManifest,d
+Sources/StreamDeck/Support Models/PluginManifest/ApplicationsToMonitor.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/Coordinates.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/Fonts.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/Hardware.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/PluginAction.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/PluginActionState.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/PluginInfo.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/PluginManifest.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/PluginOS.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/PluginProfile.swift,f
+Sources/StreamDeck/Support Models/PluginManifest/PluginSoftware.swift,f
+Sources/StreamDeck/Support Models/RotaryEncoder,d
+Sources/StreamDeck/Support Models/RotaryEncoder/RotaryEncoder.swift,f
+Sources/StreamDeck/Support Models/RotaryEncoder/TriggerDescription.swift,f
+Sources/StreamDeck/Support Models/SPDI.swift,f
+Sources/StreamDeck/Support Models/Settings,d
+Sources/StreamDeck/Support Models/Settings/GlobalSettings.swift,f
+Sources/StreamDeck/Support Models/Settings/GlobalSettingsKey.swift,f
+Sources/StreamDeck/Support Models/Settings/SettingsWrapper.swift,f
+Sources/StreamDeck/Support Models/State.swift,f
+Sources/StreamDeckMacros,d
+Sources/StreamDeckMacros/EntryMacro.swift,f
+Sources/StreamDeckMacros/KeyMacros.swift,f
+Sources/StreamDeckMacros/Plugin.swift,f
+Sources/StreamDeckMacros/SharedKeyMacro.swift,f
+Tests,d
+Tests/SDPlusLayoutTests,d
+Tests/SDPlusLayoutTests/LayoutTests.swift,f
+Tests/StreamDeckMacrosTests,d
+Tests/StreamDeckMacrosTests/SettingsMacroTests.swift,f
+Tests/StreamDeckPluginTests,d
+Tests/StreamDeckPluginTests/PluginEventTests.swift,f
+Tests/StreamDeckPluginTests/PluginManifestTests.swift,f
+Tests/StreamDeckPluginTests/PluginRegistrationTests.swift,f
+Tests/StreamDeckPluginTests/StreamDeckPluginTests.swift,f
+Tests/StreamDeckPluginTests/Support,d
+Tests/StreamDeckPluginTests/Support/Test Events,d
+Tests/StreamDeckPluginTests/Support/Test Events/applicationDidLaunch.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/applicationDidTerminate.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/deviceDidConnect.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/deviceDidDisconnect.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/didReceiveDeepLink.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/didReceiveGlobalSettings.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/didReceiveSettings.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/keyDown.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/keyUp.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/propertyInspectorDidAppear.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/propertyInspectorDidDisappear.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/registrationInfo.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/sendToPlugin.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/systemDidWakeUp.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/titleParametersDidChange.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/willAppear.json,f
+Tests/StreamDeckPluginTests/Support/Test Events/willDisappear.json,f
+Tests/StreamDeckPluginTests/Support/TestEvents.swift,f
+Tests/StreamDeckPluginTests/Support/TestPlugin.swift,f

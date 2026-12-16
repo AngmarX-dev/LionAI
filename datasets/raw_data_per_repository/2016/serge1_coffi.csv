@@ -1,0 +1,130 @@
+.gitattributes,f
+.gitignore,f
+PE,d
+PE/COMMON.H,f
+PE/COMMON.cpp,f
+PE/CVInfoNew.H,f
+PE/CVSymbols.CPP,f
+PE/DBGDUMP.H,f
+PE/DBGDUMP.cpp,f
+PE/Debug,d
+PE/Debug/pedump.exe,f
+PE/EULA.doc,f
+PE/EXEDUMP.H,f
+PE/EXEDUMP.cpp,f
+PE/EXTRNVAR.H,f
+PE/LIBDUMP.H,f
+PE/LIBDUMP.cpp,f
+PE/OBJDUMP.H,f
+PE/OBJDUMP.cpp,f
+PE/PEDUMP.cpp,f
+PE/RomImage.h,f
+PE/coffsymboltable.cpp,f
+PE/coffsymboltable.h,f
+PE/cv_dbg.h,f
+PE/cvexefmt.h,f
+PE/cvinfo.h,f
+PE/cvsymbols.h,f
+PE/pedump.dsp,f
+PE/pedump.sln,f
+PE/pedump.vcproj,f
+PE/resdump.cpp,f
+PE/resdump.h,f
+PE/romimage.cpp,f
+PE/symboltablesupport.cpp,f
+PE/symboltablesupport.h,f
+coffi,d
+coffi/coffi.hpp,f
+coffi/coffi_headers.hpp,f
+coffi/coffi_section.hpp,f
+coffi/coffi_types.hpp,f
+coffi/coffi_utils.hpp,f
+doc,d
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format.htm,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files,d
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/0b2795082d97440eb2ca1f6394796098.gif,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/505eb7748f3e4dda8b1730d43ed2472e.jpg,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/927bee1a91354ce4b071d61d191fd115.png,f
+"doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/Cc301805.a(en-us,MSDN.10).gif",f
+"doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/Cc301805.mmlogosm(en-us,MSDN.10).gif",f
+"doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/Cc301805.pefig01(en-us,MSDN.10).gif",f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/Magazine2-bn1651.css,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/Msdn10a-bn1651.css,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/SearchBox.jss,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/Silverlight-bn1651.js,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/WebResource.axd,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/afr(1).htm,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/afr(2).htm,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/afr.htm,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/brand_logo.png,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/broker-config.js,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/broker.js,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/c.gif,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/clear.gif,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/compositejscript3.js,f
+"doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/dd799403.Question_opt(en-us,MSDN.10).png",f
+"doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/dn745857.cover_lrg(en-us,MSDN.10).jpg",f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/jquery-1.2.6-bn1651.js,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/ms2.js,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/mtps-bn1651.css,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/mtps-bn1651.js,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/omni_rsid_msdn-bn1651.js,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/ri,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/ri(1),f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/ri(2),f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/trans_pixel.asp,f
+doc/Inside Windows  An In-Depth Look into the Win32 Portable Executable File Format_files/webtrendsscript-bn1651.js,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format.htm,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files,d
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/Combined(1).js,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/Combined.css,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/Combined.js,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/FeedbackCounter.css,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/IC105138.gif,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/IC112823.gif,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/IC155437.gif,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/IC38527.gif,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/IC60608.gif,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/ImageSprite.png,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/PrintView.css,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/SearchBox.jss,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/ai.js,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/broker-config.js,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/broker.js,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/c.gif,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/jquery-1.8.2.min.js,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/microsoftLogoForHeader.png,f
+doc/Peering Inside the PE  A Tour of the Win32 Portable Executable File Format_files/ms2.js,f
+doc/coff.pdf,f
+doc/pecoff_v8.pdf,f
+doc/pecoff_v83.docx,f
+doc/spraao8.pdf,f
+example,d
+example/COFFDump,d
+example/COFFDump/COFFDump.cpp,f
+example/COFFDump/COFFDump.vcxproj,f
+example/COFFDump/COFFDump.vcxproj.filters,f
+tests,d
+tests/COFFI.sln,f
+tests/COFFI.vcxproj,f
+tests/COFFI.vcxproj.filters,f
+tests/data,d
+tests/data/NikPEViewer.exe,f
+tests/data/anobj.o,f
+tests/data/coffi_test.ob,f
+tests/data/demo.a,f
+tests/data/demo.a.dump,f
+tests/data/demo.o,f
+tests/data/espui.dll,f
+tests/data/label.exe,f
+tests/data/notepad-corrupted1.exe,f
+tests/data/notepad-corrupted2.exe,f
+tests/data/notepad-corrupted3.exe,f
+tests/data/notepad-corrupted4.exe,f
+tests/data/notepad.exe,f
+tests/data/notepad.exe.dump,f
+tests/data/tclsh.dump,f
+tests/data/tclsh.exe,f
+tests/make.bat,f
+tests/src,d
+tests/src/coffi_test.cpp,f

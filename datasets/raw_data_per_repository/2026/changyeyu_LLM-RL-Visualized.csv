@@ -1,0 +1,749 @@
+AI-Roadmap(AI知识架构).md,f
+LICENSE,f
+LLM-VLM-index (汇总).md,f
+README.md,f
+images_chinese,d
+images_chinese/png_big,d
+images_chinese/png_big/AI Roadmap(AI知识架构).png,f
+images_chinese/png_big/【DPO】DPO训练全景图.png,f
+images_chinese/png_big/【DPO】DPO（Direct Preference Optimization）.png,f
+images_chinese/png_big/【DPO】Prompt的收集.png,f
+images_chinese/png_big/【DPO】RLHF与DPO的训练架构对比.png,f
+images_chinese/png_big/【DPO】β参数对DPO的影响.png,f
+images_chinese/png_big/【DPO】隐式奖励差异对参数更新幅度的影响.png,f
+images_chinese/png_big/【LLM基础】LLM生成与解码过程.png,f
+images_chinese/png_big/【LLM基础】LLM结构.png,f
+images_chinese/png_big/【LLM基础】LLM结构全视图.png,f
+images_chinese/png_big/【LLM基础】LLM训练流程.png,f
+images_chinese/png_big/【LLM基础】LLM输入层.png,f
+images_chinese/png_big/【LLM基础】LLM输出层.png,f
+images_chinese/png_big/【LLM基础】多模态模型结构.png,f
+images_chinese/png_big/【LLM基础拓展】ALiBi位置编码.png,f
+images_chinese/png_big/【LLM基础拓展】AUC、PR、F1、Precision、Recall.png,f
+images_chinese/png_big/【LLM基础拓展】BatchNorm和LayerNorm.png,f
+images_chinese/png_big/【LLM基础拓展】Full recomputation(完全重计算).png,f
+images_chinese/png_big/【LLM基础拓展】Gradient Checkpoint（梯度重计算）.png,f
+images_chinese/png_big/【LLM基础拓展】LLM Benchmark.png,f
+images_chinese/png_big/【LLM基础拓展】MHA、GQA、MQA、MLA.png,f
+images_chinese/png_big/【LLM基础拓展】Pre-norm和Post-norm.png,f
+images_chinese/png_big/【LLM基础拓展】Prune（剪枝）.png,f
+images_chinese/png_big/【LLM基础拓展】RMSNorm.png,f
+images_chinese/png_big/【LLM基础拓展】RNN.png,f
+images_chinese/png_big/【LLM基础拓展】RoPE位置编码.png,f
+images_chinese/png_big/【LLM基础拓展】RoPE对各序列位置、各维度的作用.png,f
+images_chinese/png_big/【LLM基础拓展】SwiGLU.png,f
+images_chinese/png_big/【LLM基础拓展】传统的知识蒸馏.png,f
+images_chinese/png_big/【LLM基础拓展】大模型性能优化技术图谱.png,f
+images_chinese/png_big/【LLM基础拓展】常规训练时前向和反向过程.png,f
+images_chinese/png_big/【LLM基础拓展】数值表示、量化.png,f
+images_chinese/png_big/【LLM基础拓展】梯度累积（Gradient Accumulation）训练.png,f
+images_chinese/png_big/【LLM基础拓展】温度系数的作用.png,f
+images_chinese/png_big/【RLHF与RLAIF】Claude模型应用的宪法AI原理.png,f
+images_chinese/png_big/【RLHF与RLAIF】OpenAI RBR（基于规则的奖励）.png,f
+images_chinese/png_big/【RLHF与RLAIF】PPO训练中KL距离的计算过程.png,f
+images_chinese/png_big/【RLHF与RLAIF】PPO训练中各模型的输入与输出.png,f
+images_chinese/png_big/【RLHF与RLAIF】PPO训练中四种模型的合作关系.png,f
+images_chinese/png_big/【RLHF与RLAIF】PPO训练中四种模型的结构与初始化.png,f
+images_chinese/png_big/【RLHF与RLAIF】RLAIF与RLHF的区别.png,f
+images_chinese/png_big/【RLHF与RLAIF】RLHF的两阶段式训练流程.png,f
+images_chinese/png_big/【RLHF与RLAIF】RLHF：四种模型可以共享同一个底座.png,f
+images_chinese/png_big/【RLHF与RLAIF】一个双头结构的价值模型.png,f
+images_chinese/png_big/【RLHF与RLAIF】基于PPO进行RLHF训练的原理图.png,f
+images_chinese/png_big/【RLHF与RLAIF】奖励模型的结构.png,f
+images_chinese/png_big/【RLHF与RLAIF】奖励模型的训练.png,f
+images_chinese/png_big/【RLHF与RLAIF】奖励模型的输入输出.png,f
+images_chinese/png_big/【RLHF与RLAIF】奖励模型预测偏差与Loss的关系.png,f
+images_chinese/png_big/【RLHF与RLAIF】拒绝采样微调.png,f
+images_chinese/png_big/【RLHF与RLAIF】语言模型的强化学习建模.png,f
+images_chinese/png_big/【SFT】LoRA（1 of 2）.png,f
+images_chinese/png_big/【SFT】LoRA（2 of 2）.png,f
+images_chinese/png_big/【SFT】Prefix-Tuning.png,f
+images_chinese/png_big/【SFT】SFT的Loss（交叉熵）.png,f
+images_chinese/png_big/【SFT】TokenID与词元的映射关系.png,f
+images_chinese/png_big/【SFT】多个数据的拼接（Packing）.png,f
+images_chinese/png_big/【SFT】微调技术分类.png,f
+images_chinese/png_big/【SFT】指令数据的来源.png,f
+images_chinese/png_big/【免训练的优化技术】CoT、Self-consistencyCoT、ToT、GoT.png,f
+images_chinese/png_big/【免训练的优化技术】CoT与传统问答的对比.png,f
+images_chinese/png_big/【免训练的优化技术】RAG（检索增强生成）.png,f
+images_chinese/png_big/【免训练的优化技术】Top-K采样（Top-K Sampling）.png,f
+images_chinese/png_big/【免训练的优化技术】Top-P采样（Top-P Sampling）.png,f
+images_chinese/png_big/【免训练的优化技术】功能调用（Function Calling）.png,f
+images_chinese/png_big/【免训练的优化技术】多项式采样（Multinomial Sampling）.png,f
+images_chinese/png_big/【免训练的优化技术】波束搜索（Beam Search）.png,f
+images_chinese/png_big/【免训练的优化技术】穷举搜索（Exhaustive Search）.png,f
+images_chinese/png_big/【免训练的优化技术】贪婪搜索（Greedy Search）.png,f
+images_chinese/png_big/【强化学习基础】DQN的“高估”问题.png,f
+images_chinese/png_big/【强化学习基础】DQN的实际应用示例.png,f
+images_chinese/png_big/【强化学习基础】TD(0)、多步TD与蒙特卡洛（MC）的关系.png,f
+images_chinese/png_big/【强化学习基础】TD目标与TD误差的关系.png,f
+images_chinese/png_big/【强化学习基础】Ɛ-贪婪策略下使用动态的Ɛ值.png,f
+images_chinese/png_big/【强化学习基础】三大机器学习范式.png,f
+images_chinese/png_big/【强化学习基础】两种输入输出结构的DQN模型.png,f
+images_chinese/png_big/【强化学习基础】价值函数Qπ与Vπ的关系.png,f
+images_chinese/png_big/【强化学习基础】分布价值强化学习（Distributional RL）.png,f
+images_chinese/png_big/【强化学习基础】反向迭代并计算回报G.png,f
+images_chinese/png_big/【强化学习基础】回报（累计奖励）.png,f
+images_chinese/png_big/【强化学习基础】基于价值vs基于策略.png,f
+images_chinese/png_big/【强化学习基础】多智能体DDPG.png,f
+images_chinese/png_big/【强化学习基础】多智能体强化学习（MARL）.png,f
+images_chinese/png_big/【强化学习基础】奖励、回报、价值的关系.png,f
+images_chinese/png_big/【强化学习基础】封建等级强化学习（Feudal RL）.png,f
+images_chinese/png_big/【强化学习基础】强化学习的发展历程.png,f
+images_chinese/png_big/【强化学习基础】强化学习的基础架构.png,f
+images_chinese/png_big/【强化学习基础】强化学习的运行轨迹.png,f
+images_chinese/png_big/【强化学习基础】强化学习算法分类.png,f
+images_chinese/png_big/【强化学习基础】强化学习训练范式的对比.png,f
+images_chinese/png_big/【强化学习基础】探索与利用问题.png,f
+images_chinese/png_big/【强化学习基础】有模型（Model-Based）、无模型（Model-Free）.png,f
+images_chinese/png_big/【强化学习基础】模仿学习（IL）.png,f
+images_chinese/png_big/【强化学习基础】策略梯度.png,f
+images_chinese/png_big/【强化学习基础】蒙特卡洛、TD、DP、穷举搜索的关系.png,f
+images_chinese/png_big/【强化学习基础】蒙特卡洛方法与TD方法的特性.png,f
+images_chinese/png_big/【强化学习基础】蒙特卡洛法预估状态St的价值.png,f
+images_chinese/png_big/【强化学习基础】行为克隆（BC）.png,f
+images_chinese/png_big/【强化学习基础】逆向强化学习（IRL）、强化学习（RL）.png,f
+images_chinese/png_big/【强化学习基础】马尔可夫链vs马尔可夫决策过程.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】Actor-Critic架构.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】DDPG.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】GAE（广义优势估计）算法.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】GRPO&PPO.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】PPO-Clip.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】PPO算法的演进.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】PPO训练中策略模型的更新过程.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】TRPO及其置信域.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】引入基线与优势函数A的作用.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】确定性策略vs随机性策略.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】确定性策略梯度（DPG）.png,f
+images_chinese/png_big/【策略优化架构算法及其衍生】重要性采样.png,f
+images_chinese/png_big/【逻辑推理能力优化】AlphaGoZero在训练时的性能增长趋势.png,f
+images_chinese/png_big/【逻辑推理能力优化】BoN（Best-of-N）采样.png,f
+images_chinese/png_big/【逻辑推理能力优化】MCTS每次迭代的四个关键步骤.png,f
+images_chinese/png_big/【逻辑推理能力优化】MCTS的运行过程.png,f
+images_chinese/png_big/【逻辑推理能力优化】ORM和PRM.png,f
+images_chinese/png_big/【逻辑推理能力优化】基于CoT的知识蒸馏.png,f
+images_chinese/png_big/【逻辑推理能力优化】基于DeepSeek进行蒸馏.png,f
+images_chinese/png_big/【逻辑推理能力优化】多数投票（Majority Vote）方法.png,f
+images_chinese/png_big/【逻辑推理能力优化】语言场景下的搜索树示例.png,f
+images_chinese/png_small,d
+images_chinese/png_small/【DPO】DPO训练全景图.png,f
+images_chinese/png_small/【DPO】DPO（Direct Preference Optimization）.png,f
+images_chinese/png_small/【DPO】Prompt的收集.png,f
+images_chinese/png_small/【DPO】RLHF与DPO的训练架构对比.png,f
+images_chinese/png_small/【DPO】β参数对DPO的影响.png,f
+images_chinese/png_small/【DPO】隐式奖励差异对参数更新幅度的影响.png,f
+images_chinese/png_small/【LLM基础】LLM生成与解码过程.png,f
+images_chinese/png_small/【LLM基础】LLM结构.png,f
+images_chinese/png_small/【LLM基础】LLM结构全视图.png,f
+images_chinese/png_small/【LLM基础】LLM训练流程.png,f
+images_chinese/png_small/【LLM基础】LLM输入层.png,f
+images_chinese/png_small/【LLM基础】LLM输出层.png,f
+images_chinese/png_small/【LLM基础】多模态模型结构.png,f
+images_chinese/png_small/【LLM基础拓展】ALiBi位置编码.png,f
+images_chinese/png_small/【LLM基础拓展】AUC、PR、F1、Precision、Recall.png,f
+images_chinese/png_small/【LLM基础拓展】BatchNorm和LayerNorm.png,f
+images_chinese/png_small/【LLM基础拓展】Full recomputation(完全重计算).png,f
+images_chinese/png_small/【LLM基础拓展】Gradient Checkpoint（梯度重计算）.png,f
+images_chinese/png_small/【LLM基础拓展】LLM Benchmark.png,f
+images_chinese/png_small/【LLM基础拓展】MHA、GQA、MQA、MLA.png,f
+images_chinese/png_small/【LLM基础拓展】Pre-norm和Post-norm.png,f
+images_chinese/png_small/【LLM基础拓展】Prune（剪枝）.png,f
+images_chinese/png_small/【LLM基础拓展】RMSNorm.png,f
+images_chinese/png_small/【LLM基础拓展】RNN.png,f
+images_chinese/png_small/【LLM基础拓展】RoPE位置编码.png,f
+images_chinese/png_small/【LLM基础拓展】RoPE对各序列位置、各维度的作用.png,f
+images_chinese/png_small/【LLM基础拓展】SwiGLU.png,f
+images_chinese/png_small/【LLM基础拓展】传统的知识蒸馏.png,f
+images_chinese/png_small/【LLM基础拓展】大模型性能优化技术图谱.png,f
+images_chinese/png_small/【LLM基础拓展】常规训练时前向和反向过程.png,f
+images_chinese/png_small/【LLM基础拓展】数值表示、量化.png,f
+images_chinese/png_small/【LLM基础拓展】梯度累积（Gradient Accumulation）训练.png,f
+images_chinese/png_small/【LLM基础拓展】温度系数的作用.png,f
+images_chinese/png_small/【RLHF与RLAIF】Claude模型应用的宪法AI原理.png,f
+images_chinese/png_small/【RLHF与RLAIF】OpenAI RBR（基于规则的奖励）.png,f
+images_chinese/png_small/【RLHF与RLAIF】PPO训练中KL距离的计算过程.png,f
+images_chinese/png_small/【RLHF与RLAIF】PPO训练中各模型的输入与输出.png,f
+images_chinese/png_small/【RLHF与RLAIF】PPO训练中四种模型的合作关系.png,f
+images_chinese/png_small/【RLHF与RLAIF】PPO训练中四种模型的结构与初始化.png,f
+images_chinese/png_small/【RLHF与RLAIF】RLAIF与RLHF的区别.png,f
+images_chinese/png_small/【RLHF与RLAIF】RLHF的两阶段式训练流程.png,f
+images_chinese/png_small/【RLHF与RLAIF】RLHF：四种模型可以共享同一个底座.png,f
+images_chinese/png_small/【RLHF与RLAIF】一个双头结构的价值模型.png,f
+images_chinese/png_small/【RLHF与RLAIF】基于PPO进行RLHF训练的原理图.png,f
+images_chinese/png_small/【RLHF与RLAIF】奖励模型的结构.png,f
+images_chinese/png_small/【RLHF与RLAIF】奖励模型的训练.png,f
+images_chinese/png_small/【RLHF与RLAIF】奖励模型的输入输出.png,f
+images_chinese/png_small/【RLHF与RLAIF】奖励模型预测偏差与Loss的关系.png,f
+images_chinese/png_small/【RLHF与RLAIF】拒绝采样微调.png,f
+images_chinese/png_small/【RLHF与RLAIF】语言模型的强化学习建模.png,f
+images_chinese/png_small/【SFT】LoRA（1 of 2）.png,f
+images_chinese/png_small/【SFT】LoRA（2 of 2）.png,f
+images_chinese/png_small/【SFT】Prefix-Tuning.png,f
+images_chinese/png_small/【SFT】SFT的Loss（交叉熵）.png,f
+images_chinese/png_small/【SFT】TokenID与词元的映射关系.png,f
+images_chinese/png_small/【SFT】多个数据的拼接（Packing）.png,f
+images_chinese/png_small/【SFT】微调技术分类.png,f
+images_chinese/png_small/【SFT】指令数据的来源.png,f
+images_chinese/png_small/【免训练的优化技术】CoT、Self-consistencyCoT、ToT、GoT.png,f
+images_chinese/png_small/【免训练的优化技术】CoT与传统问答的对比.png,f
+images_chinese/png_small/【免训练的优化技术】RAG（检索增强生成）.png,f
+images_chinese/png_small/【免训练的优化技术】Top-K采样（Top-K Sampling）.png,f
+images_chinese/png_small/【免训练的优化技术】Top-P采样（Top-P Sampling）.png,f
+images_chinese/png_small/【免训练的优化技术】功能调用（Function Calling）.png,f
+images_chinese/png_small/【免训练的优化技术】多项式采样（Multinomial Sampling）.png,f
+images_chinese/png_small/【免训练的优化技术】波束搜索（Beam Search）.png,f
+images_chinese/png_small/【免训练的优化技术】穷举搜索（Exhaustive Search）.png,f
+images_chinese/png_small/【免训练的优化技术】贪婪搜索（Greedy Search）.png,f
+images_chinese/png_small/【强化学习基础】DQN的“高估”问题.png,f
+images_chinese/png_small/【强化学习基础】DQN的实际应用示例.png,f
+images_chinese/png_small/【强化学习基础】TD(0)、多步TD与蒙特卡洛（MC）的关系.png,f
+images_chinese/png_small/【强化学习基础】TD目标与TD误差的关系.png,f
+images_chinese/png_small/【强化学习基础】Ɛ-贪婪策略下使用动态的Ɛ值.png,f
+images_chinese/png_small/【强化学习基础】三大机器学习范式.png,f
+images_chinese/png_small/【强化学习基础】两种输入输出结构的DQN模型.png,f
+images_chinese/png_small/【强化学习基础】价值函数Qπ与Vπ的关系.png,f
+images_chinese/png_small/【强化学习基础】分布价值强化学习（Distributional RL）.png,f
+images_chinese/png_small/【强化学习基础】反向迭代并计算回报G.png,f
+images_chinese/png_small/【强化学习基础】回报（累计奖励）.png,f
+images_chinese/png_small/【强化学习基础】基于价值vs基于策略.png,f
+images_chinese/png_small/【强化学习基础】多智能体DDPG.png,f
+images_chinese/png_small/【强化学习基础】多智能体强化学习（MARL）.png,f
+images_chinese/png_small/【强化学习基础】奖励、回报、价值的关系.png,f
+images_chinese/png_small/【强化学习基础】封建等级强化学习（Feudal RL）.png,f
+images_chinese/png_small/【强化学习基础】强化学习的发展历程.png,f
+images_chinese/png_small/【强化学习基础】强化学习的基础架构.png,f
+images_chinese/png_small/【强化学习基础】强化学习的运行轨迹.png,f
+images_chinese/png_small/【强化学习基础】强化学习算法分类.png,f
+images_chinese/png_small/【强化学习基础】强化学习训练范式的对比.png,f
+images_chinese/png_small/【强化学习基础】探索与利用问题.png,f
+images_chinese/png_small/【强化学习基础】有模型（Model-Based）、无模型（Model-Free）.png,f
+images_chinese/png_small/【强化学习基础】模仿学习（IL）.png,f
+images_chinese/png_small/【强化学习基础】策略梯度.png,f
+images_chinese/png_small/【强化学习基础】蒙特卡洛、TD、DP、穷举搜索的关系.png,f
+images_chinese/png_small/【强化学习基础】蒙特卡洛方法与TD方法的特性.png,f
+images_chinese/png_small/【强化学习基础】蒙特卡洛法预估状态St的价值.png,f
+images_chinese/png_small/【强化学习基础】行为克隆（BC）.png,f
+images_chinese/png_small/【强化学习基础】逆向强化学习（IRL）、强化学习（RL）.png,f
+images_chinese/png_small/【强化学习基础】马尔可夫链vs马尔可夫决策过程.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】Actor-Critic架构.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】DDPG.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】GAE（广义优势估计）算法.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】GRPO&PPO.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】PPO-Clip.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】PPO算法的演进.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】PPO训练中策略模型的更新过程.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】TRPO及其置信域.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】引入基线与优势函数A的作用.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】确定性策略vs随机性策略.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】确定性策略梯度（DPG）.png,f
+images_chinese/png_small/【策略优化架构算法及其衍生】重要性采样.png,f
+images_chinese/png_small/【逻辑推理能力优化】AlphaGoZero在训练时的性能增长趋势.png,f
+images_chinese/png_small/【逻辑推理能力优化】BoN（Best-of-N）采样.png,f
+images_chinese/png_small/【逻辑推理能力优化】MCTS每次迭代的四个关键步骤.png,f
+images_chinese/png_small/【逻辑推理能力优化】MCTS的运行过程.png,f
+images_chinese/png_small/【逻辑推理能力优化】ORM和PRM.png,f
+images_chinese/png_small/【逻辑推理能力优化】基于CoT的知识蒸馏.png,f
+images_chinese/png_small/【逻辑推理能力优化】基于DeepSeek进行蒸馏.png,f
+images_chinese/png_small/【逻辑推理能力优化】多数投票（Majority Vote）方法.png,f
+images_chinese/png_small/【逻辑推理能力优化】语言场景下的搜索树示例.png,f
+images_chinese/rl-algo-map-preview.png,f
+images_chinese/source_svg,d
+images_chinese/source_svg/AI Roadmap(AI知识架构).svg,f
+images_chinese/source_svg/【DPO】DPO训练全景图.svg,f
+images_chinese/source_svg/【DPO】DPO（Direct Preference Optimization）.svg,f
+images_chinese/source_svg/【DPO】Prompt的收集.svg,f
+images_chinese/source_svg/【DPO】RLHF与DPO的训练架构对比.svg,f
+images_chinese/source_svg/【DPO】β参数对DPO的影响.svg,f
+images_chinese/source_svg/【DPO】隐式奖励差异对参数更新幅度的影响.svg,f
+images_chinese/source_svg/【LLM基础】LLM生成与解码过程.svg,f
+images_chinese/source_svg/【LLM基础】LLM结构.svg,f
+images_chinese/source_svg/【LLM基础】LLM结构全视图.svg,f
+images_chinese/source_svg/【LLM基础】LLM训练流程.svg,f
+images_chinese/source_svg/【LLM基础】LLM输入层.svg,f
+images_chinese/source_svg/【LLM基础】LLM输出层.svg,f
+images_chinese/source_svg/【LLM基础】多模态模型结构.svg,f
+images_chinese/source_svg/【LLM基础拓展】ALiBi位置编码.svg,f
+images_chinese/source_svg/【LLM基础拓展】AUC、PR、F1、Precision、Recall.svg,f
+images_chinese/source_svg/【LLM基础拓展】BatchNorm和LayerNorm.svg,f
+images_chinese/source_svg/【LLM基础拓展】Full recomputation(完全重计算).svg,f
+images_chinese/source_svg/【LLM基础拓展】Gradient Checkpoint（梯度重计算）.svg,f
+images_chinese/source_svg/【LLM基础拓展】LLM Benchmark.svg,f
+images_chinese/source_svg/【LLM基础拓展】MHA、GQA、MQA、MLA.svg,f
+images_chinese/source_svg/【LLM基础拓展】Pre-norm和Post-norm.svg,f
+images_chinese/source_svg/【LLM基础拓展】Prune（剪枝）.svg,f
+images_chinese/source_svg/【LLM基础拓展】RMSNorm.svg,f
+images_chinese/source_svg/【LLM基础拓展】RNN.svg,f
+images_chinese/source_svg/【LLM基础拓展】RoPE位置编码.svg,f
+images_chinese/source_svg/【LLM基础拓展】RoPE对各序列位置、各维度的作用.svg,f
+images_chinese/source_svg/【LLM基础拓展】SwiGLU.svg,f
+images_chinese/source_svg/【LLM基础拓展】传统的知识蒸馏.svg,f
+images_chinese/source_svg/【LLM基础拓展】大模型性能优化技术图谱.svg,f
+images_chinese/source_svg/【LLM基础拓展】常规训练时前向和反向过程.svg,f
+images_chinese/source_svg/【LLM基础拓展】数值表示、量化.svg,f
+images_chinese/source_svg/【LLM基础拓展】梯度累积（Gradient Accumulation）训练.svg,f
+images_chinese/source_svg/【LLM基础拓展】温度系数的作用.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】Claude模型应用的宪法AI原理.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】OpenAI RBR（基于规则的奖励）.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】PPO训练中KL距离的计算过程.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】PPO训练中各模型的输入与输出.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】PPO训练中四种模型的合作关系.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】PPO训练中四种模型的结构与初始化.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】RLAIF与RLHF的区别.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】RLHF的两阶段式训练流程.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】RLHF：四种模型可以共享同一个底座.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】一个双头结构的价值模型.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】基于PPO进行RLHF训练的原理图.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】奖励模型的结构.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】奖励模型的训练.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】奖励模型的输入输出.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】奖励模型预测偏差与Loss的关系.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】拒绝采样微调.svg,f
+images_chinese/source_svg/【RLHF与RLAIF】语言模型的强化学习建模.svg,f
+images_chinese/source_svg/【SFT】LoRA（1 of 2）.svg,f
+images_chinese/source_svg/【SFT】LoRA（2 of 2）.svg,f
+images_chinese/source_svg/【SFT】Prefix-Tuning.svg,f
+images_chinese/source_svg/【SFT】SFT的Loss（交叉熵）.svg,f
+images_chinese/source_svg/【SFT】TokenID与词元的映射关系.svg,f
+images_chinese/source_svg/【SFT】多个数据的拼接（Packing）.svg,f
+images_chinese/source_svg/【SFT】微调技术分类.svg,f
+images_chinese/source_svg/【SFT】指令数据的来源.svg,f
+images_chinese/source_svg/【免训练的优化技术】CoT、Self-consistencyCoT、ToT、GoT.svg,f
+images_chinese/source_svg/【免训练的优化技术】CoT与传统问答的对比.svg,f
+images_chinese/source_svg/【免训练的优化技术】RAG（检索增强生成）.svg,f
+images_chinese/source_svg/【免训练的优化技术】Top-K采样（Top-K Sampling）.svg,f
+images_chinese/source_svg/【免训练的优化技术】Top-P采样（Top-P Sampling）.svg,f
+images_chinese/source_svg/【免训练的优化技术】功能调用（Function Calling）.svg,f
+images_chinese/source_svg/【免训练的优化技术】多项式采样（Multinomial Sampling）.svg,f
+images_chinese/source_svg/【免训练的优化技术】波束搜索（Beam Search）.svg,f
+images_chinese/source_svg/【免训练的优化技术】穷举搜索（Exhaustive Search）.svg,f
+images_chinese/source_svg/【免训练的优化技术】贪婪搜索（Greedy Search）.svg,f
+images_chinese/source_svg/【强化学习基础】DQN的“高估”问题.svg,f
+images_chinese/source_svg/【强化学习基础】DQN的实际应用示例.svg,f
+images_chinese/source_svg/【强化学习基础】TD(0)、多步TD与蒙特卡洛（MC）的关系.svg,f
+images_chinese/source_svg/【强化学习基础】TD目标与TD误差的关系.svg,f
+images_chinese/source_svg/【强化学习基础】Ɛ-贪婪策略下使用动态的Ɛ值.svg,f
+images_chinese/source_svg/【强化学习基础】三大机器学习范式.svg,f
+images_chinese/source_svg/【强化学习基础】两种输入输出结构的DQN模型.svg,f
+images_chinese/source_svg/【强化学习基础】价值函数Qπ与Vπ的关系.svg,f
+images_chinese/source_svg/【强化学习基础】分布价值强化学习（Distributional RL）.svg,f
+images_chinese/source_svg/【强化学习基础】反向迭代并计算回报G.svg,f
+images_chinese/source_svg/【强化学习基础】回报（累计奖励）.svg,f
+images_chinese/source_svg/【强化学习基础】基于价值vs基于策略.svg,f
+images_chinese/source_svg/【强化学习基础】多智能体DDPG.svg,f
+images_chinese/source_svg/【强化学习基础】多智能体强化学习（MARL）.svg,f
+images_chinese/source_svg/【强化学习基础】奖励、回报、价值的关系.svg,f
+images_chinese/source_svg/【强化学习基础】封建等级强化学习（Feudal RL）.svg,f
+images_chinese/source_svg/【强化学习基础】强化学习的发展历程.svg,f
+images_chinese/source_svg/【强化学习基础】强化学习的基础架构.svg,f
+images_chinese/source_svg/【强化学习基础】强化学习的运行轨迹.svg,f
+images_chinese/source_svg/【强化学习基础】强化学习算法分类.svg,f
+images_chinese/source_svg/【强化学习基础】强化学习训练范式的对比.svg,f
+images_chinese/source_svg/【强化学习基础】探索与利用问题.svg,f
+images_chinese/source_svg/【强化学习基础】有模型（Model-Based）、无模型（Model-Free）.svg,f
+images_chinese/source_svg/【强化学习基础】模仿学习（IL）.svg,f
+images_chinese/source_svg/【强化学习基础】策略梯度.svg,f
+images_chinese/source_svg/【强化学习基础】蒙特卡洛、TD、DP、穷举搜索的关系.svg,f
+images_chinese/source_svg/【强化学习基础】蒙特卡洛方法与TD方法的特性.svg,f
+images_chinese/source_svg/【强化学习基础】蒙特卡洛法预估状态St的价值.svg,f
+images_chinese/source_svg/【强化学习基础】行为克隆（BC）.svg,f
+images_chinese/source_svg/【强化学习基础】逆向强化学习（IRL）、强化学习（RL）.svg,f
+images_chinese/source_svg/【强化学习基础】马尔可夫链vs马尔可夫决策过程.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】Actor-Critic架构.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】DDPG.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】GAE（广义优势估计）算法.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】GRPO&PPO.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】PPO-Clip.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】PPO算法的演进.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】PPO训练中策略模型的更新过程.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】TRPO及其置信域.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】引入基线与优势函数A的作用.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】确定性策略vs随机性策略.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】确定性策略梯度（DPG）.svg,f
+images_chinese/source_svg/【策略优化架构算法及其衍生】重要性采样.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】AlphaGoZero在训练时的性能增长趋势.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】BoN（Best-of-N）采样.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】MCTS每次迭代的四个关键步骤.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】MCTS的运行过程.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】ORM和PRM.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】基于CoT的知识蒸馏.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】基于DeepSeek进行蒸馏.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】多数投票（Majority Vote）方法.svg,f
+images_chinese/source_svg/【逻辑推理能力优化】语言场景下的搜索树示例.svg,f
+images_english,d
+images_english/png_big,d
+images_english/png_big/【DPO】DPO(DirectPreferenceOptimization).png,f
+images_english/png_big/【DPO】Effect of implicit reward differences on the magnitude of parameter updates.png,f
+images_english/png_big/【DPO】Impact of the β parameter on DPO.png,f
+images_english/png_big/【DPO】Overview of DPO training.png,f
+images_english/png_big/【DPO】RLHF vs DPO.png,f
+images_english/png_big/【LLM basics extended】ALiBi positional encoding.png,f
+images_english/png_big/【LLM basics extended】AUC、PR、F1、Precision、Recall.png,f
+images_english/png_big/【LLM basics extended】BatchNorm & LayerNorm.png,f
+images_english/png_big/【LLM basics extended】Forward and backward.png,f
+images_english/png_big/【LLM basics extended】Full recomputation .png,f
+images_english/png_big/【LLM basics extended】Gradient Accumulation.png,f
+images_english/png_big/【LLM basics extended】Gradient Checkpoint(gradient recomputation).png,f
+images_english/png_big/【LLM basics extended】LLM Benchmark.png,f
+images_english/png_big/【LLM basics extended】MHA、GQA、MQA、MLA.png,f
+"images_english/png_big/【LLM basics extended】Numerical representation, quantization.png",f
+images_english/png_big/【LLM basics extended】Performance Optimization Map for Large Models.png,f
+images_english/png_big/【LLM basics extended】Pre-norm vs Post-norm.png,f
+images_english/png_big/【LLM basics extended】Prune.png,f
+images_english/png_big/【LLM basics extended】RMSNorm.png,f
+images_english/png_big/【LLM basics extended】RNN.png,f
+images_english/png_big/【LLM basics extended】RoPE positional encoding.png,f
+images_english/png_big/【LLM basics extended】Role of the temperature coefficient.png,f
+images_english/png_big/【LLM basics extended】SwiGLU.png,f
+images_english/png_big/【LLM basics extended】The effect of RoPE on each sequence position and each dim.png,f
+images_english/png_big/【LLM basics extended】Traditional knowledge distillation.png,f
+images_english/png_big/【LLM basics】LLM Input.png,f
+images_english/png_big/【LLM basics】LLM generation and decoding.png,f
+images_english/png_big/【LLM basics】LLM output.png,f
+images_english/png_big/【LLM basics】LLM overview.png,f
+images_english/png_big/【LLM basics】LLM structure.png,f
+images_english/png_big/【LLM basics】LLM training process.png,f
+images_english/png_big/【LLM basics】MLLM and VLM.png,f
+images_english/png_big/【Optimization without training】Beam Search.png,f
+images_english/png_big/【Optimization without training】CoT、Self-consistencyCoT、ToT、GoT.png,f
+images_english/png_big/【Optimization without training】Comparison of CoT and traditional Q&A.png,f
+images_english/png_big/【Optimization without training】Exhaustive Search.png,f
+images_english/png_big/【Optimization without training】Function Calling.png,f
+images_english/png_big/【Optimization without training】Greedy Search.png,f
+images_english/png_big/【Optimization without training】Multinomial Sampling.png,f
+images_english/png_big/【Optimization without training】RAG(Retrieval-Augmented Generation).png,f
+images_english/png_big/【Optimization without training】Top-K Sampling.png,f
+images_english/png_big/【Optimization without training】Top-P Sampling.png,f
+images_english/png_big/【Policy Optimization & Variants】Actor-Critic.png,f
+images_english/png_big/【Policy Optimization & Variants】Comparison of baseline and advantage.png,f
+images_english/png_big/【Policy Optimization & Variants】DDPG.png,f
+images_english/png_big/【Policy Optimization & Variants】DPG.png,f
+images_english/png_big/【Policy Optimization & Variants】Deterministic policy vs. Stochastic policy.png,f
+images_english/png_big/【Policy Optimization & Variants】GAE.png,f
+images_english/png_big/【Policy Optimization & Variants】GRPO & PPO.png,f
+images_english/png_big/【Policy Optimization & Variants】Importance sampling.png,f
+images_english/png_big/【Policy Optimization & Variants】PPO-Clip.png,f
+images_english/png_big/【Policy Optimization & Variants】Policy model update process in PPO training.png,f
+images_english/png_big/【Policy Optimization & Variants】TRPO and its trust region.png,f
+images_english/png_big/【RL basics】Backwards iteration and computation of return G.png,f
+images_english/png_big/【RL basics】Basic architecture of RL.png,f
+images_english/png_big/【RL basics】Behavior cloning(BC).png,f
+images_english/png_big/【RL basics】Characteristics of MC and TD methods.png,f
+images_english/png_big/【RL basics】Classification of RL.png,f
+images_english/png_big/【RL basics】Comparison of RL training paradigms.png,f
+images_english/png_big/【RL basics】DQN model with two input-output structures.png,f
+images_english/png_big/【RL basics】DQN's overestimation problem.png,f
+images_english/png_big/【RL basics】Distributional RL.png,f
+images_english/png_big/【RL basics】Estimate the value through Monte Carlo(MC).png,f
+images_english/png_big/【RL basics】Feudal RL.png,f
+images_english/png_big/【RL basics】Fundamental Concepts of RL.png,f
+images_english/png_big/【RL basics】History of RL.png,f
+images_english/png_big/【RL basics】How to use DQN.png,f
+images_english/png_big/【RL basics】Imitation learning(IL).png,f
+images_english/png_big/【RL basics】Inverse RL(IRL) and RL.png,f
+"images_english/png_big/【RL basics】MC, TD, DP, and exhaustive search.png",f
+images_english/png_big/【RL basics】Markov Chain vs MDP.png,f
+images_english/png_big/【RL basics】Model-Based and Model-Free.png,f
+images_english/png_big/【RL basics】Multi-agent DDPG.png,f
+images_english/png_big/【RL basics】Multi-agent reinforcement learning(MARL).png,f
+images_english/png_big/【RL basics】Policy gradient.png,f
+images_english/png_big/【RL basics】Qπ and Vπ.png,f
+images_english/png_big/【RL basics】Return(cumulative reward).png,f
+"images_english/png_big/【RL basics】Reward, Return, and Value.png",f
+images_english/png_big/【RL basics】TD target and TD error.png,f
+"images_english/png_big/【RL basics】TD(0), n-step TD, and MC.png",f
+images_english/png_big/【RL basics】Three major machine learning paradigms.png,f
+images_english/png_big/【RL basics】Using dynamic ε values under the ε-greedy strategy.png,f
+images_english/png_big/【RL basics】Value-Based vs Policy-Based.png,f
+images_english/png_big/【RLHF and RLAIF】A value model with a dual-head structure.png,f
+images_english/png_big/【RLHF and RLAIF】CAI(Constitutional AI).png,f
+images_english/png_big/【RLHF and RLAIF】Four models can share one base in RLHF.png,f
+images_english/png_big/【RLHF and RLAIF】Input and output of the reward model.png,f
+images_english/png_big/【RLHF and RLAIF】Inputs and Outputs of Each Model in PPO.png,f
+images_english/png_big/【RLHF and RLAIF】OpenAI RBR(Rule-Based Reward).png,f
+images_english/png_big/【RLHF and RLAIF】RL modeling of language models.png,f
+images_english/png_big/【RLHF and RLAIF】RLAIF vs RLHF.png,f
+images_english/png_big/【RLHF and RLAIF】RLHF Training Based on PPO.png,f
+images_english/png_big/【RLHF and RLAIF】Rejection Sampling Fine-tuning.png,f
+images_english/png_big/【RLHF and RLAIF】Relationship between the four models in PPO.png,f
+images_english/png_big/【RLHF and RLAIF】Reward deviation and loss.png,f
+images_english/png_big/【RLHF and RLAIF】Structure of the reward model.png,f
+images_english/png_big/【RLHF and RLAIF】The Process of Calculating KL in PPO.png,f
+images_english/png_big/【RLHF and RLAIF】The structure and init of the four models in PPO.png,f
+images_english/png_big/【RLHF and RLAIF】Training of the reward model.png,f
+images_english/png_big/【RLHF and RLAIF】Two-stage training process of RLHF.png,f
+images_english/png_big/【Reasoning capacity optimization】BoN(Best-of-N) Sampling.png,f
+images_english/png_big/【Reasoning capacity optimization】Distillation Based on DeepSeek.png,f
+images_english/png_big/【Reasoning capacity optimization】Four Key Steps of Each MCTS.png,f
+images_english/png_big/【Reasoning capacity optimization】Knowledge Distillation Based on CoT.png,f
+images_english/png_big/【Reasoning capacity optimization】MCTS.png,f
+images_english/png_big/【Reasoning capacity optimization】Majority Vote.png,f
+images_english/png_big/【Reasoning capacity optimization】ORM & PRM.png,f
+images_english/png_big/【Reasoning capacity optimization】Performance Growth of AlphaGo Zero.png,f
+images_english/png_big/【Reasoning capacity optimization】Search Tree Example in a Linguistic Context.png,f
+images_english/png_big/【SFT】Categories of fine-tuning techniques.png,f
+images_english/png_big/【SFT】LoRA(1 of 2).png,f
+images_english/png_big/【SFT】LoRA(2 of 2).png,f
+images_english/png_big/【SFT】Loss of SFT(cross-entropy).png,f
+images_english/png_big/【SFT】Packing of multiple pieces of sample.png,f
+images_english/png_big/【SFT】Prefix-Tuning.png,f
+images_english/png_big/【SFT】Token ID and Token.png,f
+images_english/png_small,d
+images_english/png_small/【DPO】DPO(DirectPreferenceOptimization).png,f
+images_english/png_small/【DPO】Effect of implicit reward differences on the magnitude of parameter updates.png,f
+images_english/png_small/【DPO】Impact of the β parameter on DPO.png,f
+images_english/png_small/【DPO】Overview of DPO training.png,f
+images_english/png_small/【DPO】RLHF vs DPO.png,f
+images_english/png_small/【LLM basics extended】ALiBi positional encoding.png,f
+images_english/png_small/【LLM basics extended】AUC、PR、F1、Precision、Recall.png,f
+images_english/png_small/【LLM basics extended】BatchNorm & LayerNorm.png,f
+images_english/png_small/【LLM basics extended】Forward and backward.png,f
+images_english/png_small/【LLM basics extended】Full recomputation .png,f
+images_english/png_small/【LLM basics extended】Gradient Accumulation.png,f
+images_english/png_small/【LLM basics extended】Gradient Checkpoint(gradient recomputation).png,f
+images_english/png_small/【LLM basics extended】LLM Benchmark.png,f
+images_english/png_small/【LLM basics extended】MHA、GQA、MQA、MLA.png,f
+"images_english/png_small/【LLM basics extended】Numerical representation, quantization.png",f
+images_english/png_small/【LLM basics extended】Performance Optimization Map for Large Models.png,f
+images_english/png_small/【LLM basics extended】Pre-norm vs Post-norm.png,f
+images_english/png_small/【LLM basics extended】Prune.png,f
+images_english/png_small/【LLM basics extended】RMSNorm.png,f
+images_english/png_small/【LLM basics extended】RNN.png,f
+images_english/png_small/【LLM basics extended】RoPE positional encoding.png,f
+images_english/png_small/【LLM basics extended】Role of the temperature coefficient.png,f
+images_english/png_small/【LLM basics extended】SwiGLU.png,f
+images_english/png_small/【LLM basics extended】The effect of RoPE on each sequence position and each dim.png,f
+images_english/png_small/【LLM basics extended】Traditional knowledge distillation.png,f
+images_english/png_small/【LLM basics】LLM Input.png,f
+images_english/png_small/【LLM basics】LLM generation and decoding.png,f
+images_english/png_small/【LLM basics】LLM output.png,f
+images_english/png_small/【LLM basics】LLM overview.png,f
+images_english/png_small/【LLM basics】LLM structure.png,f
+images_english/png_small/【LLM basics】LLM training process.png,f
+images_english/png_small/【LLM basics】MLLM and VLM.png,f
+images_english/png_small/【Optimization without training】Beam Search.png,f
+images_english/png_small/【Optimization without training】CoT、Self-consistencyCoT、ToT、GoT.png,f
+images_english/png_small/【Optimization without training】Comparison of CoT and traditional Q&A.png,f
+images_english/png_small/【Optimization without training】Exhaustive Search.png,f
+images_english/png_small/【Optimization without training】Function Calling.png,f
+images_english/png_small/【Optimization without training】Greedy Search.png,f
+images_english/png_small/【Optimization without training】Multinomial Sampling.png,f
+images_english/png_small/【Optimization without training】RAG(Retrieval-Augmented Generation).png,f
+images_english/png_small/【Optimization without training】Top-K Sampling.png,f
+images_english/png_small/【Optimization without training】Top-P Sampling.png,f
+images_english/png_small/【Policy Optimization & Variants】Actor-Critic.png,f
+images_english/png_small/【Policy Optimization & Variants】Comparison of baseline and advantage.png,f
+images_english/png_small/【Policy Optimization & Variants】DDPG.png,f
+images_english/png_small/【Policy Optimization & Variants】DPG.png,f
+images_english/png_small/【Policy Optimization & Variants】Deterministic policy vs. Stochastic policy.png,f
+images_english/png_small/【Policy Optimization & Variants】GAE.png,f
+images_english/png_small/【Policy Optimization & Variants】GRPO & PPO.png,f
+images_english/png_small/【Policy Optimization & Variants】Importance sampling.png,f
+images_english/png_small/【Policy Optimization & Variants】PPO-Clip.png,f
+images_english/png_small/【Policy Optimization & Variants】Policy model update process in PPO training.png,f
+images_english/png_small/【Policy Optimization & Variants】TRPO and its trust region.png,f
+images_english/png_small/【RL basics】Backwards iteration and computation of return G.png,f
+images_english/png_small/【RL basics】Basic architecture of RL.png,f
+images_english/png_small/【RL basics】Behavior cloning(BC).png,f
+images_english/png_small/【RL basics】Characteristics of MC and TD methods.png,f
+images_english/png_small/【RL basics】Classification of RL.png,f
+images_english/png_small/【RL basics】Comparison of RL training paradigms.png,f
+images_english/png_small/【RL basics】DQN model with two input-output structures.png,f
+images_english/png_small/【RL basics】DQN's overestimation problem.png,f
+images_english/png_small/【RL basics】Distributional RL.png,f
+images_english/png_small/【RL basics】Estimate the value through Monte Carlo(MC).png,f
+images_english/png_small/【RL basics】Feudal RL.png,f
+images_english/png_small/【RL basics】Fundamental Concepts of RL.png,f
+images_english/png_small/【RL basics】History of RL.png,f
+images_english/png_small/【RL basics】How to use DQN.png,f
+images_english/png_small/【RL basics】Imitation learning(IL).png,f
+images_english/png_small/【RL basics】Inverse RL(IRL) and RL.png,f
+"images_english/png_small/【RL basics】MC, TD, DP, and exhaustive search.png",f
+images_english/png_small/【RL basics】Markov Chain vs MDP.png,f
+images_english/png_small/【RL basics】Model-Based and Model-Free.png,f
+images_english/png_small/【RL basics】Multi-agent DDPG.png,f
+images_english/png_small/【RL basics】Multi-agent reinforcement learning(MARL).png,f
+images_english/png_small/【RL basics】Policy gradient.png,f
+images_english/png_small/【RL basics】Qπ and Vπ.png,f
+images_english/png_small/【RL basics】Return(cumulative reward).png,f
+"images_english/png_small/【RL basics】Reward, Return, and Value.png",f
+images_english/png_small/【RL basics】TD target and TD error.png,f
+"images_english/png_small/【RL basics】TD(0), n-step TD, and MC.png",f
+images_english/png_small/【RL basics】Three major machine learning paradigms.png,f
+images_english/png_small/【RL basics】Using dynamic ε values under the ε-greedy strategy.png,f
+images_english/png_small/【RL basics】Value-Based vs Policy-Based.png,f
+images_english/png_small/【RLHF and RLAIF】A value model with a dual-head structure.png,f
+images_english/png_small/【RLHF and RLAIF】CAI(Constitutional AI).png,f
+images_english/png_small/【RLHF and RLAIF】Four models can share one base in RLHF.png,f
+images_english/png_small/【RLHF and RLAIF】Input and output of the reward model.png,f
+images_english/png_small/【RLHF and RLAIF】Inputs and Outputs of Each Model in PPO.png,f
+images_english/png_small/【RLHF and RLAIF】OpenAI RBR(Rule-Based Reward).png,f
+images_english/png_small/【RLHF and RLAIF】RL modeling of language models.png,f
+images_english/png_small/【RLHF and RLAIF】RLAIF vs RLHF.png,f
+images_english/png_small/【RLHF and RLAIF】RLHF Training Based on PPO.png,f
+images_english/png_small/【RLHF and RLAIF】Rejection Sampling Fine-tuning.png,f
+images_english/png_small/【RLHF and RLAIF】Relationship between the four models in PPO.png,f
+images_english/png_small/【RLHF and RLAIF】Reward deviation and loss.png,f
+images_english/png_small/【RLHF and RLAIF】Structure of the reward model.png,f
+images_english/png_small/【RLHF and RLAIF】The Process of Calculating KL in PPO.png,f
+images_english/png_small/【RLHF and RLAIF】The structure and init of the four models in PPO.png,f
+images_english/png_small/【RLHF and RLAIF】Training of the reward model.png,f
+images_english/png_small/【RLHF and RLAIF】Two-stage training process of RLHF.png,f
+images_english/png_small/【Reasoning capacity optimization】BoN(Best-of-N) Sampling.png,f
+images_english/png_small/【Reasoning capacity optimization】Distillation Based on DeepSeek.png,f
+images_english/png_small/【Reasoning capacity optimization】Four Key Steps of Each MCTS.png,f
+images_english/png_small/【Reasoning capacity optimization】Knowledge Distillation Based on CoT.png,f
+images_english/png_small/【Reasoning capacity optimization】MCTS.png,f
+images_english/png_small/【Reasoning capacity optimization】Majority Vote.png,f
+images_english/png_small/【Reasoning capacity optimization】ORM & PRM.png,f
+images_english/png_small/【Reasoning capacity optimization】Performance Growth of AlphaGo Zero.png,f
+images_english/png_small/【Reasoning capacity optimization】Search Tree Example in a Linguistic Context.png,f
+images_english/png_small/【SFT】Categories of fine-tuning techniques.png,f
+images_english/png_small/【SFT】LoRA(1 of 2).png,f
+images_english/png_small/【SFT】LoRA(2 of 2).png,f
+images_english/png_small/【SFT】Loss of SFT(cross-entropy).png,f
+images_english/png_small/【SFT】Packing of multiple pieces of sample.png,f
+images_english/png_small/【SFT】Prefix-Tuning.png,f
+images_english/png_small/【SFT】Token ID and Token.png,f
+images_english/source_svg,d
+images_english/source_svg/【DPO】DPO(DirectPreferenceOptimization).svg,f
+images_english/source_svg/【DPO】Effect of implicit reward differences on the magnitude of parameter updates.svg,f
+images_english/source_svg/【DPO】Impact of the β parameter on DPO.svg,f
+images_english/source_svg/【DPO】Overview of DPO training.svg,f
+images_english/source_svg/【DPO】RLHF vs DPO.svg,f
+images_english/source_svg/【LLM basics extended】ALiBi positional encoding.svg,f
+images_english/source_svg/【LLM basics extended】AUC、PR、F1、Precision、Recall.svg,f
+images_english/source_svg/【LLM basics extended】BatchNorm & LayerNorm.svg,f
+images_english/source_svg/【LLM basics extended】Forward and backward.svg,f
+images_english/source_svg/【LLM basics extended】Full recomputation .svg,f
+images_english/source_svg/【LLM basics extended】Gradient Accumulation.svg,f
+images_english/source_svg/【LLM basics extended】Gradient Checkpoint(gradient recomputation).svg,f
+images_english/source_svg/【LLM basics extended】LLM Benchmark.svg,f
+images_english/source_svg/【LLM basics extended】MHA、GQA、MQA、MLA.svg,f
+"images_english/source_svg/【LLM basics extended】Numerical representation, quantization.svg",f
+images_english/source_svg/【LLM basics extended】Performance Optimization Map for Large Models.svg,f
+images_english/source_svg/【LLM basics extended】Pre-norm vs Post-norm.svg,f
+images_english/source_svg/【LLM basics extended】Prune.svg,f
+images_english/source_svg/【LLM basics extended】RMSNorm.svg,f
+images_english/source_svg/【LLM basics extended】RNN.svg,f
+images_english/source_svg/【LLM basics extended】Role of the temperature coefficient.svg,f
+images_english/source_svg/【LLM basics extended】SwiGLU.svg,f
+images_english/source_svg/【LLM basics extended】Traditional knowledge distillation.svg,f
+images_english/source_svg/【LLM basics】LLM Input.svg,f
+images_english/source_svg/【LLM basics】LLM generation and decoding.svg,f
+images_english/source_svg/【LLM basics】LLM output.svg,f
+images_english/source_svg/【LLM basics】LLM overview.svg,f
+images_english/source_svg/【LLM basics】LLM structure.svg,f
+images_english/source_svg/【LLM basics】LLM training process.svg,f
+images_english/source_svg/【LLM basics】MLLM and VLM.svg,f
+images_english/source_svg/【Optimization without training】Beam Search.svg,f
+images_english/source_svg/【Optimization without training】CoT、Self-consistencyCoT、ToT、GoT.svg,f
+images_english/source_svg/【Optimization without training】Comparison of CoT and traditional Q&A.svg,f
+images_english/source_svg/【Optimization without training】Exhaustive Search.svg,f
+images_english/source_svg/【Optimization without training】Function Calling.svg,f
+images_english/source_svg/【Optimization without training】Greedy Search.svg,f
+images_english/source_svg/【Optimization without training】Multinomial Sampling.svg,f
+images_english/source_svg/【Optimization without training】RAG(Retrieval-Augmented Generation).svg,f
+images_english/source_svg/【Optimization without training】Top-K Sampling.svg,f
+images_english/source_svg/【Optimization without training】Top-P Sampling.svg,f
+images_english/source_svg/【Policy Optimization & Variants】Actor-Critic.svg,f
+images_english/source_svg/【Policy Optimization & Variants】Comparison of baseline and advantage.svg,f
+images_english/source_svg/【Policy Optimization & Variants】DDPG.svg,f
+images_english/source_svg/【Policy Optimization & Variants】DPG.svg,f
+images_english/source_svg/【Policy Optimization & Variants】Deterministic policy vs. Stochastic policy.svg,f
+images_english/source_svg/【Policy Optimization & Variants】GAE.svg,f
+images_english/source_svg/【Policy Optimization & Variants】GRPO & PPO.svg,f
+images_english/source_svg/【Policy Optimization & Variants】Importance sampling.svg,f
+images_english/source_svg/【Policy Optimization & Variants】PPO-Clip.svg,f
+images_english/source_svg/【Policy Optimization & Variants】Policy model update process in PPO training.svg,f
+images_english/source_svg/【Policy Optimization & Variants】TRPO and its trust region.svg,f
+images_english/source_svg/【RL basics】Backwards iteration and computation of return G.svg,f
+images_english/source_svg/【RL basics】Basic architecture of RL.svg,f
+images_english/source_svg/【RL basics】Behavior cloning(BC).svg,f
+images_english/source_svg/【RL basics】Characteristics of MC and TD methods.svg,f
+images_english/source_svg/【RL basics】Classification of RL.svg,f
+images_english/source_svg/【RL basics】Comparison of RL training paradigms.svg,f
+images_english/source_svg/【RL basics】DQN model with two input-output structures.svg,f
+images_english/source_svg/【RL basics】DQN's overestimation problem.svg,f
+images_english/source_svg/【RL basics】Distributional RL.svg,f
+images_english/source_svg/【RL basics】Estimate the value through Monte Carlo(MC).svg,f
+images_english/source_svg/【RL basics】Feudal RL.svg,f
+images_english/source_svg/【RL basics】Fundamental Concepts of RL.svg,f
+images_english/source_svg/【RL basics】History of RL.svg,f
+images_english/source_svg/【RL basics】How to use DQN.svg,f
+images_english/source_svg/【RL basics】Imitation learning(IL).svg,f
+images_english/source_svg/【RL basics】Inverse RL(IRL) and RL.svg,f
+"images_english/source_svg/【RL basics】MC, TD, DP, and exhaustive search.svg",f
+images_english/source_svg/【RL basics】Markov Chain vs MDP.svg,f
+images_english/source_svg/【RL basics】Model-Based and Model-Free.svg,f
+images_english/source_svg/【RL basics】Multi-agent DDPG.svg,f
+images_english/source_svg/【RL basics】Multi-agent reinforcement learning(MARL).svg,f
+images_english/source_svg/【RL basics】Policy gradient.svg,f
+images_english/source_svg/【RL basics】Qπ and Vπ.svg,f
+images_english/source_svg/【RL basics】Return(cumulative reward).svg,f
+"images_english/source_svg/【RL basics】Reward, Return, and Value.svg",f
+images_english/source_svg/【RL basics】TD target and TD error.svg,f
+"images_english/source_svg/【RL basics】TD(0), n-step TD, and MC.svg",f
+images_english/source_svg/【RL basics】Three major machine learning paradigms.svg,f
+images_english/source_svg/【RL basics】Using dynamic ε values under the ε-greedy strategy.svg,f
+images_english/source_svg/【RL basics】Value-Based vs Policy-Based.svg,f
+images_english/source_svg/【RLHF and RLAIF】A value model with a dual-head structure.svg,f
+images_english/source_svg/【RLHF and RLAIF】CAI(Constitutional AI).svg,f
+images_english/source_svg/【RLHF and RLAIF】Four models can share one base in RLHF.svg,f
+images_english/source_svg/【RLHF and RLAIF】Input and output of the reward model.svg,f
+images_english/source_svg/【RLHF and RLAIF】Inputs and Outputs of Each Model in PPO.svg,f
+images_english/source_svg/【RLHF and RLAIF】OpenAI RBR(Rule-Based Reward).svg,f
+images_english/source_svg/【RLHF and RLAIF】RL modeling of language models.svg,f
+images_english/source_svg/【RLHF and RLAIF】RLAIF vs RLHF.svg,f
+images_english/source_svg/【RLHF and RLAIF】RLHF Training Based on PPO.svg,f
+images_english/source_svg/【RLHF and RLAIF】Rejection Sampling Fine-tuning.svg,f
+images_english/source_svg/【RLHF and RLAIF】Relationship between the four models in PPO.svg,f
+images_english/source_svg/【RLHF and RLAIF】Reward deviation and loss.svg,f
+images_english/source_svg/【RLHF and RLAIF】Structure of the reward model.svg,f
+images_english/source_svg/【RLHF and RLAIF】The Process of Calculating KL in PPO.svg,f
+images_english/source_svg/【RLHF and RLAIF】The structure and init of the four models in PPO.svg,f
+images_english/source_svg/【RLHF and RLAIF】Training of the reward model.svg,f
+images_english/source_svg/【RLHF and RLAIF】Two-stage training process of RLHF.svg,f
+images_english/source_svg/【Reasoning capacity optimization】BoN(Best-of-N) Sampling.svg,f
+images_english/source_svg/【Reasoning capacity optimization】Distillation Based on DeepSeek.svg,f
+images_english/source_svg/【Reasoning capacity optimization】Four Key Steps of Each MCTS.svg,f
+images_english/source_svg/【Reasoning capacity optimization】Knowledge Distillation Based on CoT.svg,f
+images_english/source_svg/【Reasoning capacity optimization】MCTS.svg,f
+images_english/source_svg/【Reasoning capacity optimization】Majority Vote.svg,f
+images_english/source_svg/【Reasoning capacity optimization】ORM & PRM.svg,f
+images_english/source_svg/【Reasoning capacity optimization】Performance Growth of AlphaGo Zero.svg,f
+images_english/source_svg/【Reasoning capacity optimization】Search Tree Example in a Linguistic Context.svg,f
+images_english/source_svg/【SFT】Categories of fine-tuning techniques.svg,f
+images_english/source_svg/【SFT】LoRA(1 of 2).svg,f
+images_english/source_svg/【SFT】LoRA(2 of 2).svg,f
+images_english/source_svg/【SFT】Loss of SFT(cross-entropy).svg,f
+images_english/source_svg/【SFT】Packing of multiple pieces of sample.svg,f
+images_english/source_svg/【SFT】Prefix-Tuning.svg,f
+images_english/source_svg/【SFT】Token ID and Token.svg,f
+images_english/source_xlsx,d
+images_english/source_xlsx/rope-2.xlsx,f
+images_english/source_xlsx/rope.xlsx,f
+src,d
+src/README_EN.md,f
+src/RoPE-theta-base.xlsx,f
+src/assets,d
+src/assets/Book_Cover.png,f
+src/assets/LLM-RL-Algorithms-en.png,f
+src/assets/WeChat.jpg,f
+src/assets/account.png,f
+src/assets/banner.pptx,f
+src/assets/banner,d
+src/assets/banner/幻灯片1.SVG,f
+src/assets/banner/幻灯片2.SVG,f
+src/assets/book_url.png,f
+src/assets/images-template.pptx,f
+src/assets/大模型算法-内容架构-zh.png,f
+src/clip_images.py,f
+src/code_from_book.md,f
+src/conf,d
+src/conf/info-ch.xlsx,f
+src/conf/info-en.xlsx,f
+src/references.md,f
+src/rename_images.py,f
+src/大模型与强化学习——算法架构、工程体系与前沿.pdf,f
+强化学习算法图谱 (rl-algo-map).pdf,f
+策略梯度(Policy Gradient)-强化学习(PPO&GRPO等)之根基.pdf,f

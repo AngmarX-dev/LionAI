@@ -1,0 +1,1563 @@
+.gitattributes,f
+.github,d
+.github/CODEOWNERS,f
+.github/CONTRIBUTING.md,f
+.github/PULL_REQUEST_TEMPLATE.md,f
+.github/actions,d
+.github/actions/unity-test,d
+.github/actions/unity-test/action.yml,f
+.github/dependabot.yml,f
+.github/release.yml,f
+.github/scripts,d
+.github/scripts/install_hub_linux.sh,f
+.github/scripts/install_unity_hub.ps1,f
+.github/scripts/release.py,f
+.github/scripts/report.py,f
+.github/scripts/unity.py,f
+.github/scripts/vars.py,f
+.github/workflows,d
+.github/workflows/build.yml,f
+.github/workflows/ci-gha-workflows.yaml,f
+.github/workflows/ci-unity.yml,f
+.github/workflows/release.yml,f
+.github/workflows/tag_release.yml,f
+.github/workflows/test.yml,f
+.github/workflows/update-native-sdks.yaml,f
+.github/zizmor.yml,f
+.gitignore,f
+CODE_OF_CONDUCT.md,f
+CONTRIBUTING.md,f
+DEVELOPING.md,f
+EmbraceUnitySourceGenerator,d
+EmbraceUnitySourceGenerator/.gitignore,f
+EmbraceUnitySourceGenerator/AutoInstrGenerator_EmbraceFrameMeasurer.cs,f
+EmbraceUnitySourceGenerator/AutoInstrGenerator_EmbraceMemoryMonitor.cs,f
+EmbraceUnitySourceGenerator/AutoInstrGenerator_EmbraceProfilerRecorderHelper.cs,f
+EmbraceUnitySourceGenerator/EmbraceUnitySourceGenerator.csproj,f
+LICENSE.txt,f
+Makefile,f
+README.md,f
+UnityProjects,d
+UnityProjects/2021,d
+UnityProjects/2021/.embrace,f
+UnityProjects/2021/Assets,d
+UnityProjects/2021/Assets/Builds.meta,f
+UnityProjects/2021/Assets/Embrace.meta,f
+UnityProjects/2021/Assets/Embrace,d
+UnityProjects/2021/Assets/Embrace/Configurations.meta,f
+UnityProjects/2021/Assets/Embrace/Configurations,d
+UnityProjects/2021/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset,f
+UnityProjects/2021/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset.meta,f
+UnityProjects/2021/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset,f
+UnityProjects/2021/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset.meta,f
+UnityProjects/2021/Assets/Embrace/Environments.asset,f
+UnityProjects/2021/Assets/Embrace/Environments.asset.meta,f
+UnityProjects/2021/Assets/Embrace/WeaverSettings.json,f
+UnityProjects/2021/Assets/Embrace/WeaverSettings.json.meta,f
+UnityProjects/2021/Assets/ExternalDependencyManager.meta,f
+UnityProjects/2021/Assets/ExternalDependencyManager,d
+UnityProjects/2021/Assets/ExternalDependencyManager/Editor.meta,f
+UnityProjects/2021/Assets/ExternalDependencyManager/Editor,d
+UnityProjects/2021/Assets/ExternalDependencyManager/Editor/1.2.172.meta,f
+UnityProjects/2021/Assets/ExternalDependencyManager/Editor/1.2.174.meta,f
+UnityProjects/2021/Assets/Plugins.meta,f
+UnityProjects/2021/Assets/Plugins,d
+UnityProjects/2021/Assets/Plugins/Android.meta,f
+UnityProjects/2021/Assets/Plugins/Android,d
+UnityProjects/2021/Assets/Plugins/Android/AndroidManifest.xml,f
+UnityProjects/2021/Assets/Plugins/Android/AndroidManifest.xml.meta,f
+UnityProjects/2021/Assets/Plugins/Android/baseProjectTemplate.gradle,f
+UnityProjects/2021/Assets/Plugins/Android/baseProjectTemplate.gradle.meta,f
+UnityProjects/2021/Assets/Plugins/Android/gradleTemplate.properties,f
+UnityProjects/2021/Assets/Plugins/Android/gradleTemplate.properties.meta,f
+UnityProjects/2021/Assets/Plugins/Android/launcherTemplate.gradle,f
+UnityProjects/2021/Assets/Plugins/Android/launcherTemplate.gradle.meta,f
+UnityProjects/2021/Assets/Plugins/iOS.meta,f
+UnityProjects/2021/Assets/Plugins/iOS,d
+UnityProjects/2021/Assets/Plugins/iOS/BasicWebViewHandler.m,f
+UnityProjects/2021/Assets/Plugins/iOS/BasicWebViewHandler.m.meta,f
+UnityProjects/2021/Assets/Scenes.meta,f
+UnityProjects/2021/Assets/Scenes,d
+UnityProjects/2021/Assets/Scenes/SampleScene.unity,f
+UnityProjects/2021/Assets/Scenes/SampleScene.unity.meta,f
+UnityProjects/2021/Assets/StreamingAssets.meta,f
+UnityProjects/2021/Packages,d
+UnityProjects/2021/Packages/manifest.json,f
+UnityProjects/2021/Packages/packages-lock.json,f
+UnityProjects/2021/ProjectSettings,d
+UnityProjects/2021/ProjectSettings/AudioManager.asset,f
+UnityProjects/2021/ProjectSettings/ClusterInputManager.asset,f
+UnityProjects/2021/ProjectSettings/DynamicsManager.asset,f
+UnityProjects/2021/ProjectSettings/EditorBuildSettings.asset,f
+UnityProjects/2021/ProjectSettings/EditorSettings.asset,f
+UnityProjects/2021/ProjectSettings/GraphicsSettings.asset,f
+UnityProjects/2021/ProjectSettings/InputManager.asset,f
+UnityProjects/2021/ProjectSettings/MemorySettings.asset,f
+UnityProjects/2021/ProjectSettings/NavMeshAreas.asset,f
+UnityProjects/2021/ProjectSettings/PackageManagerSettings.asset,f
+UnityProjects/2021/ProjectSettings/Packages,d
+UnityProjects/2021/ProjectSettings/Packages/com.unity.testtools.codecoverage,d
+UnityProjects/2021/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json,f
+UnityProjects/2021/ProjectSettings/Physics2DSettings.asset,f
+UnityProjects/2021/ProjectSettings/PresetManager.asset,f
+UnityProjects/2021/ProjectSettings/ProjectSettings.asset,f
+UnityProjects/2021/ProjectSettings/ProjectVersion.txt,f
+UnityProjects/2021/ProjectSettings/QualitySettings.asset,f
+UnityProjects/2021/ProjectSettings/SceneTemplateSettings.json,f
+UnityProjects/2021/ProjectSettings/TagManager.asset,f
+UnityProjects/2021/ProjectSettings/TimeManager.asset,f
+UnityProjects/2021/ProjectSettings/UnityConnectSettings.asset,f
+UnityProjects/2021/ProjectSettings/VFXManager.asset,f
+UnityProjects/2021/ProjectSettings/VersionControlSettings.asset,f
+UnityProjects/2021/ProjectSettings/XRSettings.asset,f
+UnityProjects/2021/ProjectSettings/boot.config,f
+UnityProjects/2022,d
+UnityProjects/2022/.embrace,f
+UnityProjects/2022/Assets,d
+UnityProjects/2022/Assets/Embrace.meta,f
+UnityProjects/2022/Assets/Embrace,d
+UnityProjects/2022/Assets/Embrace/Configurations.meta,f
+UnityProjects/2022/Assets/Embrace/Configurations,d
+UnityProjects/2022/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset,f
+UnityProjects/2022/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset.meta,f
+UnityProjects/2022/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset,f
+UnityProjects/2022/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset.meta,f
+UnityProjects/2022/Assets/Embrace/Environments.asset,f
+UnityProjects/2022/Assets/Embrace/Environments.asset.meta,f
+UnityProjects/2022/Assets/Plugins.meta,f
+UnityProjects/2022/Assets/Plugins,d
+UnityProjects/2022/Assets/Plugins/Android.meta,f
+UnityProjects/2022/Assets/Plugins/Android,d
+UnityProjects/2022/Assets/Plugins/Android/AndroidManifest.xml,f
+UnityProjects/2022/Assets/Plugins/Android/AndroidManifest.xml.meta,f
+UnityProjects/2022/Assets/Plugins/Android/baseProjectTemplate.gradle,f
+UnityProjects/2022/Assets/Plugins/Android/baseProjectTemplate.gradle.meta,f
+UnityProjects/2022/Assets/Plugins/Android/gradleTemplate.properties,f
+UnityProjects/2022/Assets/Plugins/Android/gradleTemplate.properties.meta,f
+UnityProjects/2022/Assets/Plugins/Android/launcherTemplate.gradle,f
+UnityProjects/2022/Assets/Plugins/Android/launcherTemplate.gradle.meta,f
+UnityProjects/2022/Assets/Plugins/Android/settingsTemplate.gradle,f
+UnityProjects/2022/Assets/Plugins/Android/settingsTemplate.gradle.meta,f
+UnityProjects/2022/Assets/Scenes.meta,f
+UnityProjects/2022/Assets/Scenes,d
+UnityProjects/2022/Assets/Scenes/SampleScene.unity,f
+UnityProjects/2022/Assets/Scenes/SampleScene.unity.meta,f
+UnityProjects/2022/Packages,d
+UnityProjects/2022/Packages/manifest.json,f
+UnityProjects/2022/Packages/packages-lock.json,f
+UnityProjects/2022/ProjectSettings,d
+UnityProjects/2022/ProjectSettings/AudioManager.asset,f
+UnityProjects/2022/ProjectSettings/ClusterInputManager.asset,f
+UnityProjects/2022/ProjectSettings/DynamicsManager.asset,f
+UnityProjects/2022/ProjectSettings/EditorBuildSettings.asset,f
+UnityProjects/2022/ProjectSettings/EditorSettings.asset,f
+UnityProjects/2022/ProjectSettings/GraphicsSettings.asset,f
+UnityProjects/2022/ProjectSettings/InputManager.asset,f
+UnityProjects/2022/ProjectSettings/MemorySettings.asset,f
+UnityProjects/2022/ProjectSettings/NavMeshAreas.asset,f
+UnityProjects/2022/ProjectSettings/PackageManagerSettings.asset,f
+UnityProjects/2022/ProjectSettings/Packages,d
+UnityProjects/2022/ProjectSettings/Packages/com.unity.testtools.codecoverage,d
+UnityProjects/2022/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json,f
+UnityProjects/2022/ProjectSettings/Physics2DSettings.asset,f
+UnityProjects/2022/ProjectSettings/PresetManager.asset,f
+UnityProjects/2022/ProjectSettings/ProjectSettings.asset,f
+UnityProjects/2022/ProjectSettings/ProjectVersion.txt,f
+UnityProjects/2022/ProjectSettings/QualitySettings.asset,f
+UnityProjects/2022/ProjectSettings/SceneTemplateSettings.json,f
+UnityProjects/2022/ProjectSettings/TagManager.asset,f
+UnityProjects/2022/ProjectSettings/TimeManager.asset,f
+UnityProjects/2022/ProjectSettings/UnityConnectSettings.asset,f
+UnityProjects/2022/ProjectSettings/VFXManager.asset,f
+UnityProjects/2022/ProjectSettings/VersionControlSettings.asset,f
+UnityProjects/2022/ProjectSettings/XRSettings.asset,f
+UnityProjects/6_LTS,d
+UnityProjects/6_LTS/.embrace,f
+UnityProjects/6_LTS/Assets,d
+UnityProjects/6_LTS/Assets/Embrace.meta,f
+UnityProjects/6_LTS/Assets/Embrace,d
+UnityProjects/6_LTS/Assets/Embrace/Configurations.meta,f
+UnityProjects/6_LTS/Assets/Embrace/Configurations,d
+UnityProjects/6_LTS/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset,f
+UnityProjects/6_LTS/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset.meta,f
+UnityProjects/6_LTS/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset,f
+UnityProjects/6_LTS/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset.meta,f
+UnityProjects/6_LTS/Assets/Embrace/Environments.asset,f
+UnityProjects/6_LTS/Assets/Embrace/Environments.asset.meta,f
+UnityProjects/6_LTS/Assets/InputSystem_Actions.inputactions,f
+UnityProjects/6_LTS/Assets/InputSystem_Actions.inputactions.meta,f
+UnityProjects/6_LTS/Assets/Readme.asset,f
+UnityProjects/6_LTS/Assets/Readme.asset.meta,f
+UnityProjects/6_LTS/Assets/Scenes.meta,f
+UnityProjects/6_LTS/Assets/Scenes,d
+UnityProjects/6_LTS/Assets/Scenes/SampleScene.unity,f
+UnityProjects/6_LTS/Assets/Scenes/SampleScene.unity.meta,f
+UnityProjects/6_LTS/Assets/Settings.meta,f
+UnityProjects/6_LTS/Assets/Settings,d
+UnityProjects/6_LTS/Assets/Settings/DefaultVolumeProfile.asset,f
+UnityProjects/6_LTS/Assets/Settings/DefaultVolumeProfile.asset.meta,f
+UnityProjects/6_LTS/Assets/Settings/Mobile_RPAsset.asset,f
+UnityProjects/6_LTS/Assets/Settings/Mobile_RPAsset.asset.meta,f
+UnityProjects/6_LTS/Assets/Settings/Mobile_Renderer.asset,f
+UnityProjects/6_LTS/Assets/Settings/Mobile_Renderer.asset.meta,f
+UnityProjects/6_LTS/Assets/Settings/PC_RPAsset.asset,f
+UnityProjects/6_LTS/Assets/Settings/PC_RPAsset.asset.meta,f
+UnityProjects/6_LTS/Assets/Settings/PC_Renderer.asset,f
+UnityProjects/6_LTS/Assets/Settings/PC_Renderer.asset.meta,f
+UnityProjects/6_LTS/Assets/Settings/SampleSceneProfile.asset,f
+UnityProjects/6_LTS/Assets/Settings/SampleSceneProfile.asset.meta,f
+UnityProjects/6_LTS/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset,f
+UnityProjects/6_LTS/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo,d
+UnityProjects/6_LTS/Assets/TutorialInfo/Icons.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Icons,d
+UnityProjects/6_LTS/Assets/TutorialInfo/Icons/URP.png,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Icons/URP.png.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Layout.wlt,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Layout.wlt.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts,d
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts/Editor.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts/Editor,d
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs.meta,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts/Readme.cs,f
+UnityProjects/6_LTS/Assets/TutorialInfo/Scripts/Readme.cs.meta,f
+UnityProjects/6_LTS/Packages,d
+UnityProjects/6_LTS/Packages/manifest.json,f
+UnityProjects/6_LTS/Packages/packages-lock.json,f
+UnityProjects/6_LTS/ProjectSettings,d
+UnityProjects/6_LTS/ProjectSettings/AudioManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/ClusterInputManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/DynamicsManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/EditorBuildSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/EditorSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/GraphicsSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/InputManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/MemorySettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/MultiplayerManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/NavMeshAreas.asset,f
+UnityProjects/6_LTS/ProjectSettings/PackageManagerSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/Physics2DSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/PresetManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/ProjectSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/ProjectVersion.txt,f
+UnityProjects/6_LTS/ProjectSettings/QualitySettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/ShaderGraphSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/TagManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/TimeManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/URPProjectSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/UnityConnectSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/VFXManager.asset,f
+UnityProjects/6_LTS/ProjectSettings/VersionControlSettings.asset,f
+UnityProjects/6_LTS/ProjectSettings/XRSettings.asset,f
+UnityProjects/EDM,d
+UnityProjects/EDM/.embrace,f
+UnityProjects/EDM/Assets,d
+UnityProjects/EDM/Assets/Embrace.meta,f
+UnityProjects/EDM/Assets/Embrace,d
+UnityProjects/EDM/Assets/Embrace/Configurations.meta,f
+UnityProjects/EDM/Assets/Embrace/Configurations,d
+UnityProjects/EDM/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset,f
+UnityProjects/EDM/Assets/Embrace/Configurations/DefaultAndroidConfiguration.asset.meta,f
+UnityProjects/EDM/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset,f
+UnityProjects/EDM/Assets/Embrace/Configurations/DefaultIOSConfiguration.asset.meta,f
+UnityProjects/EDM/Assets/Embrace/Environments.asset,f
+UnityProjects/EDM/Assets/Embrace/Environments.asset.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager,d
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor,d
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178,d
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.IOSResolver.dll,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.IOSResolver.dll.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.JarResolver.dll,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.JarResolver.dll.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.PackageManagerResolver.dll,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.PackageManagerResolver.dll.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.VersionHandlerImpl.dll,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/1.2.178/Google.VersionHandlerImpl.dll.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/CHANGELOG.md,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/CHANGELOG.md.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/Google.VersionHandler.dll,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/Google.VersionHandler.dll.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/LICENSE,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/LICENSE.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/README.md,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/README.md.meta,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/external-dependency-manager_version-1.2.178_manifest.txt,f
+UnityProjects/EDM/Assets/ExternalDependencyManager/Editor/external-dependency-manager_version-1.2.178_manifest.txt.meta,f
+UnityProjects/EDM/Assets/Plugins.meta,f
+UnityProjects/EDM/Assets/Plugins,d
+UnityProjects/EDM/Assets/Plugins/Android.meta,f
+UnityProjects/EDM/Assets/Plugins/Android,d
+UnityProjects/EDM/Assets/Plugins/Android/baseProjectTemplate.gradle,f
+UnityProjects/EDM/Assets/Plugins/Android/baseProjectTemplate.gradle.meta,f
+UnityProjects/EDM/Assets/Plugins/Android/gradleTemplate.properties,f
+UnityProjects/EDM/Assets/Plugins/Android/gradleTemplate.properties.meta,f
+UnityProjects/EDM/Assets/Plugins/Android/launcherTemplate.gradle,f
+UnityProjects/EDM/Assets/Plugins/Android/launcherTemplate.gradle.meta,f
+UnityProjects/EDM/Assets/Plugins/Android/mainTemplate.gradle,f
+UnityProjects/EDM/Assets/Plugins/Android/mainTemplate.gradle.meta,f
+UnityProjects/EDM/Assets/Scenes.meta,f
+UnityProjects/EDM/Assets/Scenes,d
+UnityProjects/EDM/Assets/Scenes/SampleScene.unity,f
+UnityProjects/EDM/Assets/Scenes/SampleScene.unity.meta,f
+UnityProjects/EDM/Packages,d
+UnityProjects/EDM/Packages/manifest.json,f
+UnityProjects/EDM/Packages/packages-lock.json,f
+UnityProjects/EDM/ProjectSettings,d
+UnityProjects/EDM/ProjectSettings/AudioManager.asset,f
+UnityProjects/EDM/ProjectSettings/ClusterInputManager.asset,f
+UnityProjects/EDM/ProjectSettings/DynamicsManager.asset,f
+UnityProjects/EDM/ProjectSettings/EditorBuildSettings.asset,f
+UnityProjects/EDM/ProjectSettings/EditorSettings.asset,f
+UnityProjects/EDM/ProjectSettings/GraphicsSettings.asset,f
+UnityProjects/EDM/ProjectSettings/GvhProjectSettings.xml,f
+UnityProjects/EDM/ProjectSettings/InputManager.asset,f
+UnityProjects/EDM/ProjectSettings/MemorySettings.asset,f
+UnityProjects/EDM/ProjectSettings/NavMeshAreas.asset,f
+UnityProjects/EDM/ProjectSettings/PackageManagerSettings.asset,f
+UnityProjects/EDM/ProjectSettings/Packages,d
+UnityProjects/EDM/ProjectSettings/Packages/com.unity.testtools.codecoverage,d
+UnityProjects/EDM/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json,f
+UnityProjects/EDM/ProjectSettings/Physics2DSettings.asset,f
+UnityProjects/EDM/ProjectSettings/PresetManager.asset,f
+UnityProjects/EDM/ProjectSettings/ProjectSettings.asset,f
+UnityProjects/EDM/ProjectSettings/ProjectVersion.txt,f
+UnityProjects/EDM/ProjectSettings/QualitySettings.asset,f
+UnityProjects/EDM/ProjectSettings/TagManager.asset,f
+UnityProjects/EDM/ProjectSettings/TimeManager.asset,f
+UnityProjects/EDM/ProjectSettings/UnityConnectSettings.asset,f
+UnityProjects/EDM/ProjectSettings/VFXManager.asset,f
+UnityProjects/EDM/ProjectSettings/VersionControlSettings.asset,f
+UnityProjects/EDM/ProjectSettings/XRSettings.asset,f
+UnityProjects/EDM/ProjectSettings/boot.config,f
+codecov.yml,f
+docfx_project,d
+docfx_project/.gitignore,f
+docfx_project/_exported_templates,d
+docfx_project/_exported_templates/default,d
+docfx_project/_exported_templates/default/ManagedReference.common.js,f
+docfx_project/_exported_templates/default/ManagedReference.extension.js,f
+docfx_project/_exported_templates/default/ManagedReference.html.primary.js,f
+docfx_project/_exported_templates/default/ManagedReference.html.primary.tmpl,f
+docfx_project/_exported_templates/default/RestApi.common.js,f
+docfx_project/_exported_templates/default/RestApi.extension.js,f
+docfx_project/_exported_templates/default/RestApi.html.primary.js,f
+docfx_project/_exported_templates/default/RestApi.html.primary.tmpl,f
+docfx_project/_exported_templates/default/UniversalReference.common.js,f
+docfx_project/_exported_templates/default/UniversalReference.extension.js,f
+docfx_project/_exported_templates/default/UniversalReference.html.primary.js,f
+docfx_project/_exported_templates/default/UniversalReference.html.primary.tmpl,f
+docfx_project/_exported_templates/default/common.js,f
+docfx_project/_exported_templates/default/conceptual.extension.js,f
+docfx_project/_exported_templates/default/conceptual.html.primary.js,f
+docfx_project/_exported_templates/default/conceptual.html.primary.tmpl,f
+docfx_project/_exported_templates/default/favicon.ico,f
+docfx_project/_exported_templates/default/fonts,d
+docfx_project/_exported_templates/default/fonts/glyphicons-halflings-regular.eot,f
+docfx_project/_exported_templates/default/fonts/glyphicons-halflings-regular.svg,f
+docfx_project/_exported_templates/default/fonts/glyphicons-halflings-regular.ttf,f
+docfx_project/_exported_templates/default/fonts/glyphicons-halflings-regular.woff,f
+docfx_project/_exported_templates/default/fonts/glyphicons-halflings-regular.woff2,f
+docfx_project/_exported_templates/default/layout,d
+docfx_project/_exported_templates/default/layout/_master.tmpl,f
+docfx_project/_exported_templates/default/logo.svg,f
+docfx_project/_exported_templates/default/partials,d
+docfx_project/_exported_templates/default/partials/_affix.liquid,f
+docfx_project/_exported_templates/default/partials/_breadcrumb.liquid,f
+docfx_project/_exported_templates/default/partials/_footer.liquid,f
+docfx_project/_exported_templates/default/partials/_head.liquid,f
+docfx_project/_exported_templates/default/partials/_logo.liquid,f
+docfx_project/_exported_templates/default/partials/_navbar.liquid,f
+docfx_project/_exported_templates/default/partials/_scripts.liquid,f
+docfx_project/_exported_templates/default/partials/_toc.liquid,f
+docfx_project/_exported_templates/default/partials/affix.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/breadcrumb.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/class.header.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/class.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/classSubtitle.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/customMREFContent.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/dd-li.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/enum.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/footer.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/head.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/li.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/logo.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/namespace.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/namespaceSubtitle.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/navbar.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/rest.child.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/rest.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/scripts.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/searchResults.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/title.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/toc.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/uref,d
+docfx_project/_exported_templates/default/partials/uref/class.header.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/uref/class.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/uref/enum.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/uref/inheritance.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/uref/namespace.tmpl.partial,f
+docfx_project/_exported_templates/default/partials/uref/parameters.tmpl.partial,f
+docfx_project/_exported_templates/default/search-stopwords.json,f
+docfx_project/_exported_templates/default/styles,d
+docfx_project/_exported_templates/default/styles/docfx.css,f
+docfx_project/_exported_templates/default/styles/docfx.js,f
+docfx_project/_exported_templates/default/styles/docfx.vendor.css,f
+docfx_project/_exported_templates/default/styles/docfx.vendor.js,f
+docfx_project/_exported_templates/default/styles/main.css,f
+docfx_project/_exported_templates/default/styles/main.js,f
+docfx_project/_exported_templates/default/styles/search-worker.min.js,f
+docfx_project/_exported_templates/default/toc.extension.js,f
+docfx_project/_exported_templates/default/toc.html.js,f
+docfx_project/_exported_templates/default/toc.html.tmpl,f
+docfx_project/_exported_templates/default/token.json,f
+docfx_project/api,d
+docfx_project/api/.gitignore,f
+docfx_project/api/index.md,f
+docfx_project/articles,d
+docfx_project/articles/intro.md,f
+docfx_project/articles/toc.yml,f
+docfx_project/docfx.json,f
+docfx_project/images,d
+docfx_project/images/logo.png,f
+docfx_project/index.md,f
+docfx_project/toc.yml,f
+io.embrace.internal,d
+io.embrace.internal/Builds.meta,f
+io.embrace.internal/Plugins.meta,f
+io.embrace.internal/Plugins,d
+io.embrace.internal/Plugins/YamlDotNet.meta,f
+io.embrace.internal/Plugins/YamlDotNet,d
+io.embrace.internal/Plugins/YamlDotNet/Core.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core,d
+io.embrace.internal/Plugins/YamlDotNet/Core/AnchorNotFoundException.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/AnchorNotFoundException.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/CharacterAnalyzer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/CharacterAnalyzer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Constants.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Constants.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Cursor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Cursor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Emitter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Emitter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/EmitterSettings.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/EmitterSettings.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/EmitterState.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/EmitterState.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events,d
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/AnchorAlias.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/AnchorAlias.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/Comment.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/Comment.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/DocumentEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/DocumentEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/DocumentStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/DocumentStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/EventType.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/EventType.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/IParsingEventVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/IParsingEventVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/MappingEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/MappingEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/MappingStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/MappingStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/MappingStyle.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/MappingStyle.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/NodeEvent.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/NodeEvent.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/ParsingEvent.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/ParsingEvent.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/Scalar.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/Scalar.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/SequenceEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/SequenceEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/SequenceStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/SequenceStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/SequenceStyle.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/SequenceStyle.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/StreamEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/StreamEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/StreamStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Events/StreamStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/FakeList.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/FakeList.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ForwardAnchorNotSupportedException.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ForwardAnchorNotSupportedException.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/HashCode.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/HashCode.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/IEmitter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/IEmitter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ILookAheadBuffer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ILookAheadBuffer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/IParser.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/IParser.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/IScanner.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/IScanner.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/InsertionQueue.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/InsertionQueue.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/LookAheadBuffer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/LookAheadBuffer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Mark.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Mark.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/MaximumRecursionLevelReachedException.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/MaximumRecursionLevelReachedException.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/MergingParser.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/MergingParser.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Parser.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Parser.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ParserExtensions.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ParserExtensions.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ParserState.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ParserState.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/RecursionLevel.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/RecursionLevel.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ScalarStyle.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/ScalarStyle.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Scanner.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Scanner.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/SemanticErrorException.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/SemanticErrorException.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/SimpleKey.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/SimpleKey.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/StringLookAheadBuffer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/StringLookAheadBuffer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/SyntaxErrorException.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/SyntaxErrorException.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/TagDirectiveCollection.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/TagDirectiveCollection.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens,d
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Anchor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Anchor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/AnchorAlias.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/AnchorAlias.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockEntry.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockEntry.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockMappingStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockMappingStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockSequenceStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/BlockSequenceStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Comment.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Comment.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/DocumentEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/DocumentEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/DocumentStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/DocumentStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowEntry.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowEntry.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowMappingEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowMappingEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowMappingStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowMappingStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowSequenceEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowSequenceEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowSequenceStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/FlowSequenceStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Key.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Key.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Scalar.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Scalar.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/StreamEnd.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/StreamEnd.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/StreamStart.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/StreamStart.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Tag.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Tag.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/TagDirective.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/TagDirective.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Token.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Token.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Value.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/Value.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/VersionDirective.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Tokens/VersionDirective.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Version.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/Version.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Core/YamlException.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Core/YamlException.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples.unity,f
+io.embrace.internal/Plugins/YamlDotNet/Examples.unity.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples,d
+io.embrace.internal/Plugins/YamlDotNet/Examples/ConvertYamlToJson.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/ConvertYamlToJson.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/DeserializeObjectGraph.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/DeserializeObjectGraph.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/DeserializingMultipleDocuments.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/DeserializingMultipleDocuments.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers,d
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers/ExampleRunner.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers/ExampleRunner.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers/ITestOutputHelper.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers/ITestOutputHelper.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers/SampleAttribute.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/Helpers/SampleAttribute.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/LoadingAYamlStream.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/LoadingAYamlStream.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/SerializeObjectGraph.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/SerializeObjectGraph.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/YamlDotNet.Examples.asmdef,f
+io.embrace.internal/Plugins/YamlDotNet/Examples/YamlDotNet.Examples.asmdef.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers,d
+io.embrace.internal/Plugins/YamlDotNet/Helpers/ExpressionExtensions.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers/ExpressionExtensions.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers/GenericCollectionToNonGenericAdapter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers/GenericCollectionToNonGenericAdapter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers/GenericDictionaryToNonGenericAdapter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers/GenericDictionaryToNonGenericAdapter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers/Portability.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Helpers/Portability.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Readme.txt,f
+io.embrace.internal/Plugins/YamlDotNet/Readme.txt.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel,d
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/DocumentLoadingState.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/DocumentLoadingState.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/EmitterState.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/EmitterState.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/IYamlVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/IYamlVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlAliasNode.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlAliasNode.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlDocument.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlDocument.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlMappingNode.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlMappingNode.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlNode.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlNode.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlNodeIdentityEqualityComparer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlNodeIdentityEqualityComparer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlNodeType.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlNodeType.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlScalarNode.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlScalarNode.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlSequenceNode.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlSequenceNode.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlStream.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlStream.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlVisitorBase.cs,f
+io.embrace.internal/Plugins/YamlDotNet/RepresentationModel/YamlVisitorBase.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/BuilderSkeleton.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/BuilderSkeleton.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters/DateTimeConverter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters/DateTimeConverter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters/GuidConverter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters/GuidConverter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters/SystemTypeConverter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Converters/SystemTypeConverter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Deserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Deserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/DeserializerBuilder.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/DeserializerBuilder.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EmissionPhaseObjectGraphVisitorArgs.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EmissionPhaseObjectGraphVisitorArgs.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/ChainedEventEmitter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/ChainedEventEmitter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/JsonEventEmitter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/JsonEventEmitter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/TypeAssigningEventEmitter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/TypeAssigningEventEmitter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/WriterEventEmitter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventEmitters/WriterEventEmitter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventInfo.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/EventInfo.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IAliasProvider.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IAliasProvider.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IEventEmitter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IEventEmitter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/INamingConvention.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/INamingConvention.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/INodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/INodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/INodeTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/INodeTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectDescriptor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectDescriptor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectFactory.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectFactory.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectGraphTraversalStrategy.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectGraphTraversalStrategy.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectGraphVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IObjectGraphVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IPropertyDescriptor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IPropertyDescriptor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IRegistrationLocationSelectionSyntax.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IRegistrationLocationSelectionSyntax.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ISerializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ISerializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ITypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ITypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ITypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ITypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IValueDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IValueDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IValuePromise.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IValuePromise.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IValueSerializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IValueSerializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IYamlConvertible.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IYamlConvertible.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IYamlSerializable.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IYamlSerializable.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IYamlTypeConverter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/IYamlTypeConverter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/LazyComponentRegistrationList.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/LazyComponentRegistrationList.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/LazyComponentRegistrationListExtensions.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/LazyComponentRegistrationListExtensions.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/CamelCaseNamingConvention.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/CamelCaseNamingConvention.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/HyphenatedNamingConvention.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/HyphenatedNamingConvention.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/NullNamingConvention.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/NullNamingConvention.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/PascalCaseNamingConvention.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/PascalCaseNamingConvention.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/UnderscoredNamingConvention.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NamingConventions/UnderscoredNamingConvention.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/ArrayNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/ArrayNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/CollectionNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/CollectionNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/DictionaryNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/DictionaryNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/EnumerableNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/EnumerableNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/NullNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/NullNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/ObjectNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/ObjectNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/ScalarNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/ScalarNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/TypeConverterNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/TypeConverterNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/YamlConvertibleNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/YamlConvertibleNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/YamlSerializableNodeDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeDeserializers/YamlSerializableNodeDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/DefaultContainersNodeTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/DefaultContainersNodeTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/RejectUnknownTagsNodeTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/RejectUnknownTagsNodeTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/TagNodeTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/TagNodeTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/TypeNameInTagNodeTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/TypeNameInTagNodeTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/YamlConvertibleTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/YamlConvertibleTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/YamlSerializableTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/NodeTypeResolvers/YamlSerializableTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Nothing.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Nothing.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectDescriptor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectDescriptor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectFactories.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectFactories,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectFactories/DefaultObjectFactory.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectFactories/DefaultObjectFactory.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectFactories/LambdaObjectFactory.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectFactories/LambdaObjectFactory.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategies.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategies,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategies/FullObjectGraphTraversalStrategy.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategies/FullObjectGraphTraversalStrategy.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategies/RoundtripObjectGraphTraversalStrategy.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategies/RoundtripObjectGraphTraversalStrategy.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategyFactory.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphTraversalStrategyFactory.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/AnchorAssigner.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/AnchorAssigner.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/AnchorAssigningObjectGraphVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/AnchorAssigningObjectGraphVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/ChainedObjectGraphVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/ChainedObjectGraphVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/CustomSerializationObjectGraphVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/CustomSerializationObjectGraphVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/DefaultExclusiveObjectGraphVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/DefaultExclusiveObjectGraphVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/EmittingObjectGraphVisitor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/EmittingObjectGraphVisitor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/PreProcessingPhaseObjectGraphVisitorSkeleton.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ObjectGraphVisitors/PreProcessingPhaseObjectGraphVisitorSkeleton.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/PropertyDescriptor.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/PropertyDescriptor.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/SerializationOptions.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/SerializationOptions.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Serializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Serializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/SerializerBuilder.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/SerializerBuilder.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/StreamFragment.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/StreamFragment.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TagMappings.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TagMappings.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/CachedTypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/CachedTypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/CompositeTypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/CompositeTypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/NamingConventionTypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/NamingConventionTypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/ReadableAndWritablePropertiesTypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/ReadableAndWritablePropertiesTypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/ReadableFieldsTypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/ReadableFieldsTypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/ReadablePropertiesTypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/ReadablePropertiesTypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/TypeInspectorSkeleton.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeInspectors/TypeInspectorSkeleton.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeResolvers.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeResolvers,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeResolvers/DynamicTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeResolvers/DynamicTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeResolvers/StaticTypeResolver.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/TypeResolvers/StaticTypeResolver.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/IPostDeserializationCallback.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/IPostDeserializationCallback.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/ObjectAnchorCollection.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/ObjectAnchorCollection.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/ReflectionUtility.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/ReflectionUtility.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/SerializerState.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/SerializerState.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/StringExtensions.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/StringExtensions.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/TypeConverter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/Utilities/TypeConverter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ValueDeserializers.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ValueDeserializers,d
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ValueDeserializers/AliasValueDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ValueDeserializers/AliasValueDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ValueDeserializers/NodeValueDeserializer.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/ValueDeserializers/NodeValueDeserializer.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlAttributeOverrides.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlAttributeOverrides.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlAttributeOverridesInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlAttributeOverridesInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlAttributesTypeInspector.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlAttributesTypeInspector.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlFormatter.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlFormatter.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlIgnoreAttribute.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlIgnoreAttribute.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlMember.cs,f
+io.embrace.internal/Plugins/YamlDotNet/Serialization/YamlMember.cs.meta,f
+io.embrace.internal/Plugins/YamlDotNet/YamlDotNet.asmdef,f
+io.embrace.internal/Plugins/YamlDotNet/YamlDotNet.asmdef.meta,f
+io.embrace.internal/Plugins/YamlDotNet/YamlDotNet.license.txt,f
+io.embrace.internal/Plugins/YamlDotNet/YamlDotNet.license.txt.meta,f
+io.embrace.internal/Scenes.meta,f
+io.embrace.internal/Scenes,d
+io.embrace.internal/Scenes/Empty.unity,f
+io.embrace.internal/Scenes/Empty.unity.meta,f
+io.embrace.internal/Scenes/tvOS_Test.unity,f
+io.embrace.internal/Scenes/tvOS_Test.unity.meta,f
+io.embrace.internal/Scripts.meta,f
+io.embrace.internal/Scripts,d
+io.embrace.internal/Scripts/BinaryBlobBasic.cs,f
+io.embrace.internal/Scripts/BinaryBlobBasic.cs.meta,f
+io.embrace.internal/Scripts/Embrace.Internal.asmdef,f
+io.embrace.internal/Scripts/Embrace.Internal.asmdef.meta,f
+io.embrace.internal/Scripts/SourceGeneratorTemplates.meta,f
+io.embrace.internal/Scripts/SourceGeneratorTemplates,d
+io.embrace.internal/Scripts/SourceGeneratorTemplates/EmbraceFrameMeasurer.cs,f
+io.embrace.internal/Scripts/SourceGeneratorTemplates/EmbraceFrameMeasurer.cs.meta,f
+io.embrace.internal/Scripts/SourceGeneratorTemplates/EmbraceMemoryMonitorMonobehaviour.cs,f
+io.embrace.internal/Scripts/SourceGeneratorTemplates/EmbraceMemoryMonitorMonobehaviour.cs.meta,f
+io.embrace.internal/Scripts/SourceGeneratorTemplates/EmbraceProfilerRecorderHelper.cs,f
+io.embrace.internal/Scripts/SourceGeneratorTemplates/EmbraceProfilerRecorderHelper.cs.meta,f
+io.embrace.internal/Scripts/ValidationBehavior.cs,f
+io.embrace.internal/Scripts/ValidationBehavior.cs.meta,f
+io.embrace.internal/Scripts/WeaverBuildTests.cs,f
+io.embrace.internal/Scripts/WeaverBuildTests.cs.meta,f
+io.embrace.internal/Scripts/WebViewBasic.cs,f
+io.embrace.internal/Scripts/WebViewBasic.cs.meta,f
+io.embrace.internal/Scripts/tvOSTests.cs,f
+io.embrace.internal/Scripts/tvOSTests.cs.meta,f
+io.embrace.internal/SmokeTesting.meta,f
+io.embrace.internal/SmokeTesting,d
+io.embrace.internal/SmokeTesting/Editor.meta,f
+io.embrace.internal/SmokeTesting/Editor,d
+io.embrace.internal/SmokeTesting/Editor/Embrace.Internal.SmokeTests.Editor.asmdef,f
+io.embrace.internal/SmokeTesting/Editor/Embrace.Internal.SmokeTests.Editor.asmdef.meta,f
+io.embrace.internal/SmokeTesting/Editor/SmokeTestBuild.cs,f
+io.embrace.internal/SmokeTesting/Editor/SmokeTestBuild.cs.meta,f
+io.embrace.internal/SmokeTesting/Embrace.Internal.SmokeTests.asmdef,f
+io.embrace.internal/SmokeTesting/Embrace.Internal.SmokeTests.asmdef.meta,f
+io.embrace.internal/SmokeTesting/Plugins.meta,f
+io.embrace.internal/SmokeTesting/Plugins,d
+io.embrace.internal/SmokeTesting/Plugins/iOS.meta,f
+io.embrace.internal/SmokeTesting/Plugins/iOS,d
+io.embrace.internal/SmokeTesting/Plugins/iOS/StartArgService.m,f
+io.embrace.internal/SmokeTesting/Plugins/iOS/StartArgService.m.meta,f
+io.embrace.internal/SmokeTesting/Resources.meta,f
+io.embrace.internal/SmokeTesting/Resources,d
+io.embrace.internal/SmokeTesting/Resources/SmokeTest_InputField.prefab,f
+io.embrace.internal/SmokeTesting/Resources/SmokeTest_InputField.prefab.meta,f
+io.embrace.internal/SmokeTesting/Scenes.meta,f
+io.embrace.internal/SmokeTesting/Scenes,d
+io.embrace.internal/SmokeTesting/Scenes/SmokeTest.unity,f
+io.embrace.internal/SmokeTesting/Scenes/SmokeTest.unity.meta,f
+io.embrace.internal/SmokeTesting/SmokeTestAttribute.cs,f
+io.embrace.internal/SmokeTesting/SmokeTestAttribute.cs.meta,f
+io.embrace.internal/SmokeTesting/SmokeTestDriver.cs,f
+io.embrace.internal/SmokeTesting/SmokeTestDriver.cs.meta,f
+io.embrace.internal/SmokeTesting/SmokeTests.meta,f
+io.embrace.internal/SmokeTesting/SmokeTests,d
+io.embrace.internal/SmokeTesting/SmokeTests/CrashSmokeTests.cs,f
+io.embrace.internal/SmokeTesting/SmokeTests/CrashSmokeTests.cs.meta,f
+io.embrace.internal/SmokeTesting/SmokeTests/MiscSmokeTests.cs,f
+io.embrace.internal/SmokeTesting/SmokeTests/MiscSmokeTests.cs.meta,f
+io.embrace.internal/SmokeTesting/SmokeTests/NeutralStartup.cs,f
+io.embrace.internal/SmokeTesting/SmokeTests/NeutralStartup.cs.meta,f
+io.embrace.internal/Testing.meta,f
+io.embrace.internal/Testing,d
+io.embrace.internal/Testing/Edit Mode Tests.meta,f
+io.embrace.internal/Testing/Edit Mode Tests,d
+io.embrace.internal/Testing/Edit Mode Tests/AndroidBaseProjectTemplateValidatorTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/AndroidBaseProjectTemplateValidatorTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/AndroidGradlePropertiesTemplateValidatorTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/AndroidGradlePropertiesTemplateValidatorTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/AndroidLauncherTemplateValidatorTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/AndroidLauncherTemplateValidatorTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/AndroidSettingsTemplateValidatorTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/AndroidSettingsTemplateValidatorTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/AutomaticNetworkCaptureTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/AutomaticNetworkCaptureTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/ConfigParserTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/ConfigParserTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/ConfigRelocationTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/ConfigRelocationTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/CopyDirectoryTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/CopyDirectoryTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EditorWindowTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EditorWindowTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/Embrace.EditTests.asmdef,f
+io.embrace.internal/Testing/Edit Mode Tests/Embrace.EditTests.asmdef.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceConfigTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceConfigTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceEdmUtilityTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceEdmUtilityTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceExceptionLoggerTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceExceptionLoggerTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceGradleUtilityTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceGradleUtilityTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceLoggerTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceLoggerTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbracePBXProjectExtensionsTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbracePBXProjectExtensionsTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceProjectSettingsTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceProjectSettingsTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/EmbraceTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/GUIContentLibraryTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/GUIContentLibraryTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/JsonSettingsStoreTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/JsonSettingsStoreTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/NetworkCaptureTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/NetworkCaptureTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/PackageInfoTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/PackageInfoTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/PostBuildEnvironmentsTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/PostBuildEnvironmentsTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/PostBuildProcessorTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/PostBuildProcessorTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/ScriptingDefineUtilTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/ScriptingDefineUtilTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/SettingsManagerTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/SettingsManagerTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/SwazzlerBuildTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/SwazzlerBuildTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/TestHelper.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/TestHelper.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/UnhandledExceptionTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/UnhandledExceptionTests.cs.meta,f
+io.embrace.internal/Testing/Edit Mode Tests/UnhandledExceptionUtilityTests.cs,f
+io.embrace.internal/Testing/Edit Mode Tests/UnhandledExceptionUtilityTests.cs.meta,f
+io.embrace.internal/Testing/Embrace.Testing.asmdef,f
+io.embrace.internal/Testing/Embrace.Testing.asmdef.meta,f
+io.embrace.internal/Testing/EmbraceTestMessages.cs,f
+io.embrace.internal/Testing/EmbraceTestMessages.cs.meta,f
+io.embrace.internal/Testing/EmbraceTesting.cs,f
+io.embrace.internal/Testing/EmbraceTesting.cs.meta,f
+io.embrace.internal/Testing/IEmbraceTest.cs,f
+io.embrace.internal/Testing/IEmbraceTest.cs.meta,f
+io.embrace.internal/Testing/Play Tests.meta,f
+io.embrace.internal/Testing/Play Tests,d
+io.embrace.internal/Testing/Play Tests/Play Tests.asmdef,f
+io.embrace.internal/Testing/Play Tests/Play Tests.asmdef.meta,f
+io.embrace.internal/Testing/Play Tests/PlayBreadcrumbTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayBreadcrumbTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayEmbraceTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayEmbraceTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayExceptionRatLimiterTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayExceptionRatLimiterTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayIntegrationTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayIntegrationTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayLogsTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayLogsTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayPropertyTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayPropertyTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayReportScenesAsViewsTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayReportScenesAsViewsTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlaySceneSelectorTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlaySceneSelectorTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlaySetupTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlaySetupTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayStubTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayStubTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayTestBase.cs,f
+io.embrace.internal/Testing/Play Tests/PlayTestBase.cs.meta,f
+io.embrace.internal/Testing/Play Tests/PlayUserTests.cs,f
+io.embrace.internal/Testing/Play Tests/PlayUserTests.cs.meta,f
+io.embrace.internal/Testing/Play Tests/SceneManagerOverrideTests.cs,f
+io.embrace.internal/Testing/Play Tests/SceneManagerOverrideTests.cs.meta,f
+io.embrace.internal/Testing/Resources.meta,f
+io.embrace.internal/Testing/Resources,d
+io.embrace.internal/Testing/Resources/PBXProjects.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects,d
+io.embrace.internal/Testing/Resources/PBXProjects/AddLocalPackage.project.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/AddLocalPackage.project.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/AddLocalPackage_updated.project.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/AddLocalPackage_updated.project.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/RemoveFilesByProjectPath.project.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/RemoveFilesByProjectPath.project.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/SafelyAddRemotePackage_branch.project.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/SafelyAddRemotePackage_branch.project.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/SafelyAddRemotePackage_removed.project.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/SafelyAddRemotePackage_removed.project.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/SafelyAddRemotePackage_version.project.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/SafelyAddRemotePackage_version.project.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/project.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/project.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/project_with_remote_package.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/project_with_remote_package.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/PBXProjects/project_with_xcframeworks.pbxproj,f
+io.embrace.internal/Testing/Resources/PBXProjects/project_with_xcframeworks.pbxproj.meta,f
+io.embrace.internal/Testing/Resources/TestConfigurations.meta,f
+io.embrace.internal/Testing/Resources/TestConfigurations,d
+io.embrace.internal/Testing/Resources/TestConfigurations/Embrace-Info.plist,f
+io.embrace.internal/Testing/Resources/TestConfigurations/Embrace-Info.plist.meta,f
+io.embrace.internal/Testing/Resources/TestConfigurations/TestAndroidConfiguration.asset,f
+io.embrace.internal/Testing/Resources/TestConfigurations/TestAndroidConfiguration.asset.meta,f
+io.embrace.internal/Testing/Resources/TestConfigurations/TestIOSConfiguration.asset,f
+io.embrace.internal/Testing/Resources/TestConfigurations/TestIOSConfiguration.asset.meta,f
+io.embrace.internal/Testing/Resources/TestConfigurations/embrace-config.json,f
+io.embrace.internal/Testing/Resources/TestConfigurations/embrace-config.json.meta,f
+io.embrace.internal/Testing/Resources/TestManifests.meta,f
+io.embrace.internal/Testing/Resources/TestManifests,d
+io.embrace.internal/Testing/Resources/TestManifests/ManifestNoEmbraceDependency.json,f
+io.embrace.internal/Testing/Resources/TestManifests/ManifestNoEmbraceDependency.json.meta,f
+io.embrace.internal/Testing/Resources/TestManifests/ManifestNoScopedRegistries.json,f
+io.embrace.internal/Testing/Resources/TestManifests/ManifestNoScopedRegistries.json.meta,f
+io.embrace.internal/Testing/Resources/TestManifests/ManifestWithEmptyScopedRegistries.json,f
+io.embrace.internal/Testing/Resources/TestManifests/ManifestWithEmptyScopedRegistries.json.meta,f
+io.embrace.internal/Testing/Resources/TestManifests/ManifestWithScopedRegistries.json,f
+io.embrace.internal/Testing/Resources/TestManifests/ManifestWithScopedRegistries.json.meta,f
+io.embrace.internal/Testing/Resources/TestManifests/ResultingManifest.json,f
+io.embrace.internal/Testing/Resources/TestManifests/ResultingManifest.json.meta,f
+io.embrace.internal/Testing/Resources/TestManifests/ResultingManifestWithScopedRegistries.json,f
+io.embrace.internal/Testing/Resources/TestManifests/ResultingManifestWithScopedRegistries.json.meta,f
+io.embrace.internal/Testing/TestProfiler.cs,f
+io.embrace.internal/Testing/TestProfiler.cs.meta,f
+io.embrace.internal/Tools.meta,f
+io.embrace.internal/Tools,d
+io.embrace.internal/Tools/Data.meta,f
+io.embrace.internal/Tools/Data,d
+io.embrace.internal/Tools/Data/Credentials.cs,f
+io.embrace.internal/Tools/Data/Credentials.cs.meta,f
+io.embrace.internal/Tools/Data/DocsConfig.cs,f
+io.embrace.internal/Tools/Data/DocsConfig.cs.meta,f
+io.embrace.internal/Tools/Data/PublisherData.cs,f
+io.embrace.internal/Tools/Data/PublisherData.cs.meta,f
+io.embrace.internal/Tools/Editor.meta,f
+io.embrace.internal/Tools/Editor,d
+io.embrace.internal/Tools/Editor/AndroidEmulatorUtility.cs,f
+io.embrace.internal/Tools/Editor/AndroidEmulatorUtility.cs.meta,f
+io.embrace.internal/Tools/Editor/CIPublishTool.cs,f
+io.embrace.internal/Tools/Editor/CIPublishTool.cs.meta,f
+io.embrace.internal/Tools/Editor/DebuggerTool.cs,f
+io.embrace.internal/Tools/Editor/DebuggerTool.cs.meta,f
+io.embrace.internal/Tools/Editor/InternalPostBuildProcessor.cs,f
+io.embrace.internal/Tools/Editor/InternalPostBuildProcessor.cs.meta,f
+io.embrace.internal/Tools/Editor/PublisherTool.cs,f
+io.embrace.internal/Tools/Editor/PublisherTool.cs.meta,f
+io.embrace.internal/Tools/Editor/ToolEditorWindow.cs,f
+io.embrace.internal/Tools/Editor/ToolEditorWindow.cs.meta,f
+io.embrace.internal/Tools/Resources.meta,f
+io.embrace.internal/Tools/Resources,d
+io.embrace.internal/Tools/Resources/PublisherData.json,f
+io.embrace.internal/Tools/Resources/PublisherData.json.meta,f
+io.embrace.internal/Tools/Tools.asmdef,f
+io.embrace.internal/Tools/Tools.asmdef.meta,f
+io.embrace.internal/Tools/Utilities.meta,f
+io.embrace.internal/Tools/Utilities,d
+io.embrace.internal/Tools/Utilities/AWSs3Uploader.cs,f
+io.embrace.internal/Tools/Utilities/AWSs3Uploader.cs.meta,f
+io.embrace.internal/package.json,f
+io.embrace.internal/package.json.meta,f
+io.embrace.sdk,d
+io.embrace.sdk/CHANGELOG.md,f
+io.embrace.sdk/CHANGELOG.md.meta,f
+io.embrace.sdk/Editor.meta,f
+io.embrace.sdk/Editor,d
+io.embrace.sdk/Editor/AssemblyInfo.cs,f
+io.embrace.sdk/Editor/AssemblyInfo.cs.meta,f
+io.embrace.sdk/Editor/Data.meta,f
+io.embrace.sdk/Editor/Data,d
+io.embrace.sdk/Editor/Data/AndroidConfiguration.cs,f
+io.embrace.sdk/Editor/Data/AndroidConfiguration.cs.meta,f
+io.embrace.sdk/Editor/Data/AndroidNestedConfigurations.cs,f
+io.embrace.sdk/Editor/Data/AndroidNestedConfigurations.cs.meta,f
+io.embrace.sdk/Editor/Data/DeviceSDKInfo.cs,f
+io.embrace.sdk/Editor/Data/DeviceSDKInfo.cs.meta,f
+io.embrace.sdk/Editor/Data/EmbraceConfig.cs,f
+io.embrace.sdk/Editor/Data/EmbraceConfig.cs.meta,f
+io.embrace.sdk/Editor/Data/EmbraceConfiguration.cs,f
+io.embrace.sdk/Editor/Data/EmbraceConfiguration.cs.meta,f
+io.embrace.sdk/Editor/Data/EmbraceDeviceType.cs,f
+io.embrace.sdk/Editor/Data/EmbraceDeviceType.cs.meta,f
+io.embrace.sdk/Editor/Data/EmbracePlistDictionary.cs,f
+io.embrace.sdk/Editor/Data/EmbracePlistDictionary.cs.meta,f
+io.embrace.sdk/Editor/Data/EmbraceSDKConfiguration.cs,f
+io.embrace.sdk/Editor/Data/EmbraceSDKConfiguration.cs.meta,f
+io.embrace.sdk/Editor/Data/EmbraceSDKSettings.cs,f
+io.embrace.sdk/Editor/Data/EmbraceSDKSettings.cs.meta,f
+io.embrace.sdk/Editor/Data/EnvironmentConfig.cs,f
+io.embrace.sdk/Editor/Data/EnvironmentConfig.cs.meta,f
+io.embrace.sdk/Editor/Data/Environments.cs,f
+io.embrace.sdk/Editor/Data/Environments.cs.meta,f
+io.embrace.sdk/Editor/Data/GUIContentLibrary.cs,f
+io.embrace.sdk/Editor/Data/GUIContentLibrary.cs.meta,f
+io.embrace.sdk/Editor/Data/IGUIStyleConfig.cs,f
+io.embrace.sdk/Editor/Data/IGUIStyleConfig.cs.meta,f
+io.embrace.sdk/Editor/Data/IOSConfiguration.cs,f
+io.embrace.sdk/Editor/Data/IOSConfiguration.cs.meta,f
+io.embrace.sdk/Editor/Data/Package.cs,f
+io.embrace.sdk/Editor/Data/Package.cs.meta,f
+io.embrace.sdk/Editor/Data/PlistIntDictionary.cs,f
+io.embrace.sdk/Editor/Data/PlistIntDictionary.cs.meta,f
+io.embrace.sdk/Editor/Data/PlistNetworkElement.cs,f
+io.embrace.sdk/Editor/Data/PlistNetworkElement.cs.meta,f
+io.embrace.sdk/Editor/Data/PlistStringDictionary.cs,f
+io.embrace.sdk/Editor/Data/PlistStringDictionary.cs.meta,f
+io.embrace.sdk/Editor/Data/ScopedRegistries.cs,f
+io.embrace.sdk/Editor/Data/ScopedRegistries.cs.meta,f
+io.embrace.sdk/Editor/Data/SdkConfig.cs,f
+io.embrace.sdk/Editor/Data/SdkConfig.cs.meta,f
+io.embrace.sdk/Editor/Data/StaticStyleConfigs.cs,f
+io.embrace.sdk/Editor/Data/StaticStyleConfigs.cs.meta,f
+io.embrace.sdk/Editor/Data/VersionsRepository.cs,f
+io.embrace.sdk/Editor/Data/VersionsRepository.cs.meta,f
+io.embrace.sdk/Editor/Editor Inspector.meta,f
+io.embrace.sdk/Editor/Editor Inspector,d
+io.embrace.sdk/Editor/Editor Inspector/EmbraceEditorConstants.cs,f
+io.embrace.sdk/Editor/Editor Inspector/EmbraceEditorConstants.cs.meta,f
+io.embrace.sdk/Editor/Editor Inspector/EmbraceSDKConfigurationEditor.cs,f
+io.embrace.sdk/Editor/Editor Inspector/EmbraceSDKConfigurationEditor.cs.meta,f
+io.embrace.sdk/Editor/Editor Inspector/EmbraceTooltips.cs,f
+io.embrace.sdk/Editor/Editor Inspector/EmbraceTooltips.cs.meta,f
+io.embrace.sdk/Editor/Editor Inspector/IJsonSerializable.cs,f
+io.embrace.sdk/Editor/Editor Inspector/IJsonSerializable.cs.meta,f
+io.embrace.sdk/Editor/Editor Inspector/ITooltipPropertiesProvider.cs,f
+io.embrace.sdk/Editor/Editor Inspector/ITooltipPropertiesProvider.cs.meta,f
+io.embrace.sdk/Editor/Editor Inspector/OverrideBooleanAttribute.cs,f
+io.embrace.sdk/Editor/Editor Inspector/OverrideBooleanAttribute.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows.meta,f
+io.embrace.sdk/Editor/Editor Windows,d
+io.embrace.sdk/Editor/Editor Windows/DataDirectoryWarningWindow.cs,f
+io.embrace.sdk/Editor/Editor Windows/DataDirectoryWarningWindow.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/EmbraceEditorWindow.cs,f
+io.embrace.sdk/Editor/Editor Windows/EmbraceEditorWindow.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/GettingsStartedEditorWindow.cs,f
+io.embrace.sdk/Editor/Editor Windows/GettingsStartedEditorWindow.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Installation.cs,f
+io.embrace.sdk/Editor/Editor Windows/Installation.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings,d
+io.embrace.sdk/Editor/Editor Windows/Settings/BaseSettingsManager.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/BaseSettingsManager.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings/ConfigurationManager.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/ConfigurationManager.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings/EmbraceSpansManager.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/EmbraceSpansManager.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings/GeneralManager.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/GeneralManager.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings/ISettingsWindow.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/ISettingsWindow.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings/MainSettingsEditor.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/MainSettingsEditor.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings/OrderedEditorItem.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/OrderedEditorItem.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/Settings/ScriptingDefineSettingsItem.cs,f
+io.embrace.sdk/Editor/Editor Windows/Settings/ScriptingDefineSettingsItem.cs.meta,f
+io.embrace.sdk/Editor/Editor Windows/WelcomeEditorWindow.cs,f
+io.embrace.sdk/Editor/Editor Windows/WelcomeEditorWindow.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities.meta,f
+io.embrace.sdk/Editor/EditorUtilities,d
+io.embrace.sdk/Editor/EditorUtilities/AssetDatabaseUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/AssetDatabaseUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/ConfigsRelocationUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/ConfigsRelocationUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/EmbraceEdmUtility.cs,f
+io.embrace.sdk/Editor/EditorUtilities/EmbraceEdmUtility.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/EmbraceGradleUtility.cs,f
+io.embrace.sdk/Editor/EditorUtilities/EmbraceGradleUtility.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/EmbraceIl2CppSymbolUtility.cs,f
+io.embrace.sdk/Editor/EditorUtilities/EmbraceIl2CppSymbolUtility.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/EnvironmentsUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/EnvironmentsUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/GUILayoutUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/GUILayoutUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/GuiUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/GuiUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/PlistDictionaryConverter.cs,f
+io.embrace.sdk/Editor/EditorUtilities/PlistDictionaryConverter.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/PlistUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/PlistUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/ReflectionUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/ReflectionUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/SDKConfigContractResolver.cs,f
+io.embrace.sdk/Editor/EditorUtilities/SDKConfigContractResolver.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/ScriptingDefineUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/ScriptingDefineUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/StringOptionFieldPropertyDrawer.cs,f
+io.embrace.sdk/Editor/EditorUtilities/StringOptionFieldPropertyDrawer.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/SymbolsUtil.cs,f
+io.embrace.sdk/Editor/EditorUtilities/SymbolsUtil.cs.meta,f
+io.embrace.sdk/Editor/EditorUtilities/Validator.cs,f
+io.embrace.sdk/Editor/EditorUtilities/Validator.cs.meta,f
+io.embrace.sdk/Editor/Embrace.SDK.Editor.asmdef,f
+io.embrace.sdk/Editor/Embrace.SDK.Editor.asmdef.meta,f
+io.embrace.sdk/Editor/EmbracePostBuildProcessor.cs,f
+io.embrace.sdk/Editor/EmbracePostBuildProcessor.cs.meta,f
+io.embrace.sdk/Editor/EmbracePreBuildProcessor.cs,f
+io.embrace.sdk/Editor/EmbracePreBuildProcessor.cs.meta,f
+io.embrace.sdk/Editor/EmbraceSDKDependencies.xml,f
+io.embrace.sdk/Editor/EmbraceSDKDependencies.xml.meta,f
+io.embrace.sdk/Editor/ProjectSettings.meta,f
+io.embrace.sdk/Editor/ProjectSettings,d
+io.embrace.sdk/Editor/ProjectSettings/EmbraceProjectSettings.cs,f
+io.embrace.sdk/Editor/ProjectSettings/EmbraceProjectSettings.cs.meta,f
+io.embrace.sdk/Editor/ProjectSettings/ISettingsStore.cs,f
+io.embrace.sdk/Editor/ProjectSettings/ISettingsStore.cs.meta,f
+io.embrace.sdk/Editor/ProjectSettings/JsonSettingsStore.cs,f
+io.embrace.sdk/Editor/ProjectSettings/JsonSettingsStore.cs.meta,f
+io.embrace.sdk/Editor/Resources.meta,f
+io.embrace.sdk/Editor/Resources,d
+io.embrace.sdk/Editor/Resources/EditorImages.meta,f
+io.embrace.sdk/Editor/Resources/EditorImages,d
+io.embrace.sdk/Editor/Resources/EditorImages/embrace_color_logo.png,f
+io.embrace.sdk/Editor/Resources/EditorImages/embrace_color_logo.png.meta,f
+io.embrace.sdk/Editor/SettingsProviders.meta,f
+io.embrace.sdk/Editor/SettingsProviders,d
+io.embrace.sdk/Editor/SettingsProviders/AutoFPSSettings.cs,f
+io.embrace.sdk/Editor/SettingsProviders/AutoFPSSettings.cs.meta,f
+io.embrace.sdk/Editor/SettingsProviders/AutoMemoryMonitorSettings.cs,f
+io.embrace.sdk/Editor/SettingsProviders/AutoMemoryMonitorSettings.cs.meta,f
+io.embrace.sdk/Editor/VSAttribution.cs,f
+io.embrace.sdk/Editor/VSAttribution.cs.meta,f
+io.embrace.sdk/Editor/Validators.meta,f
+io.embrace.sdk/Editor/Validators,d
+io.embrace.sdk/Editor/Validators/AndroidBaseProjectTemplateValidator.cs,f
+io.embrace.sdk/Editor/Validators/AndroidBaseProjectTemplateValidator.cs.meta,f
+io.embrace.sdk/Editor/Validators/AndroidGradlePropertiesTemplateValidator.cs,f
+io.embrace.sdk/Editor/Validators/AndroidGradlePropertiesTemplateValidator.cs.meta,f
+io.embrace.sdk/Editor/Validators/AndroidLauncherTemplateValidator.cs,f
+io.embrace.sdk/Editor/Validators/AndroidLauncherTemplateValidator.cs.meta,f
+io.embrace.sdk/Editor/Validators/AndroidSettingsTemplateValidator.cs,f
+io.embrace.sdk/Editor/Validators/AndroidSettingsTemplateValidator.cs.meta,f
+io.embrace.sdk/Editor/Weaver.meta,f
+io.embrace.sdk/Editor/Weaver,d
+io.embrace.sdk/Editor/Weaver/AssemblyInfo.cs,f
+io.embrace.sdk/Editor/Weaver/AssemblyInfo.cs.meta,f
+io.embrace.sdk/Editor/Weaver/Embrace.SDK.Editor.Weaver.asmdef,f
+io.embrace.sdk/Editor/Weaver/Embrace.SDK.Editor.Weaver.asmdef.meta,f
+io.embrace.sdk/Editor/Weaver/EmbracePostCompilationProcessor.cs,f
+io.embrace.sdk/Editor/Weaver/EmbracePostCompilationProcessor.cs.meta,f
+io.embrace.sdk/Editor/Weaver/EmbraceWeaverSettingsManager.cs,f
+io.embrace.sdk/Editor/Weaver/EmbraceWeaverSettingsManager.cs.meta,f
+io.embrace.sdk/Editor/Weaver/EmbraceWeaverUtilities.cs,f
+io.embrace.sdk/Editor/Weaver/EmbraceWeaverUtilities.cs.meta,f
+io.embrace.sdk/Editor/Weaver/IEmbraceWeaver.cs,f
+io.embrace.sdk/Editor/Weaver/IEmbraceWeaver.cs.meta,f
+io.embrace.sdk/Editor/Weaver/NetworkCaptureWeaver.cs,f
+io.embrace.sdk/Editor/Weaver/NetworkCaptureWeaver.cs.meta,f
+io.embrace.sdk/Editor/iOS.meta,f
+io.embrace.sdk/Editor/iOS,d
+io.embrace.sdk/Editor/iOS/PBXProjectExtensions.cs,f
+io.embrace.sdk/Editor/iOS/PBXProjectExtensions.cs.meta,f
+io.embrace.sdk/LICENSE.txt,f
+io.embrace.sdk/LICENSE.txt.meta,f
+io.embrace.sdk/Prefabs.meta,f
+io.embrace.sdk/Prefabs,d
+io.embrace.sdk/Prefabs/Embrace.prefab,f
+io.embrace.sdk/Prefabs/Embrace.prefab.meta,f
+io.embrace.sdk/README.md,f
+io.embrace.sdk/README.md.meta,f
+io.embrace.sdk/Resources.meta,f
+io.embrace.sdk/Resources,d
+io.embrace.sdk/Resources/Info.meta,f
+io.embrace.sdk/Resources/Info,d
+io.embrace.sdk/Resources/Info/EmbraceSdkInfo.json,f
+io.embrace.sdk/Resources/Info/EmbraceSdkInfo.json.meta,f
+io.embrace.sdk/Samples.meta,f
+io.embrace.sdk/Samples,d
+io.embrace.sdk/Samples/Demo.meta,f
+io.embrace.sdk/Samples/Demo,d
+io.embrace.sdk/Samples/Demo/Prefabs.meta,f
+io.embrace.sdk/Samples/Demo/Prefabs,d
+io.embrace.sdk/Samples/Demo/Prefabs/Properties View.prefab,f
+io.embrace.sdk/Samples/Demo/Prefabs/Properties View.prefab.meta,f
+io.embrace.sdk/Samples/Demo/Prefabs/Properties.prefab,f
+io.embrace.sdk/Samples/Demo/Prefabs/Properties.prefab.meta,f
+io.embrace.sdk/Samples/Demo/Prefabs/Property Item.prefab,f
+io.embrace.sdk/Samples/Demo/Prefabs/Property Item.prefab.meta,f
+io.embrace.sdk/Samples/Demo/Prefabs/Scene Button.prefab,f
+io.embrace.sdk/Samples/Demo/Prefabs/Scene Button.prefab.meta,f
+io.embrace.sdk/Samples/Demo/Scenes.meta,f
+io.embrace.sdk/Samples/Demo/Scenes,d
+io.embrace.sdk/Samples/Demo/Scenes/Demo Home.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Demo Home.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules,d
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Breadcrumb.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Breadcrumb.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Crashes.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Crashes.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Disable.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Disable.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Integrate.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Integrate.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Logs.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Logs.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Moments.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Moments.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Network.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Network.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Users.unity,f
+io.embrace.sdk/Samples/Demo/Scenes/Modules/Users.unity.meta,f
+io.embrace.sdk/Samples/Demo/Scripts.meta,f
+io.embrace.sdk/Samples/Demo/Scripts,d
+io.embrace.sdk/Samples/Demo/Scripts/BreadcrumbDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/BreadcrumbDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/CrashDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/CrashDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/DemoBase.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/DemoBase.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/DisableDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/DisableDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts,d
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/DemoConstants.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/DemoConstants.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/PropertiesController.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/PropertiesController.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/PropertiesItemView.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/PropertiesItemView.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/SceneButton.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/SceneButton.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/SceneSelector.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/Helper Scripts/SceneSelector.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/IntegrateDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/IntegrateDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/LogsDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/LogsDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/MomentsDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/MomentsDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/NetworkDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/NetworkDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/SetupEmbraceDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/SetupEmbraceDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Scripts/UserDemo.cs,f
+io.embrace.sdk/Samples/Demo/Scripts/UserDemo.cs.meta,f
+io.embrace.sdk/Samples/Demo/Textures.meta,f
+io.embrace.sdk/Samples/Demo/Textures,d
+io.embrace.sdk/Samples/Demo/Textures/EmbraceDemo_yellow_500x140.png,f
+io.embrace.sdk/Samples/Demo/Textures/EmbraceDemo_yellow_500x140.png.meta,f
+io.embrace.sdk/Samples/Demo/Textures/back arrow.png,f
+io.embrace.sdk/Samples/Demo/Textures/back arrow.png.meta,f
+io.embrace.sdk/Samples/Demo/Textures/embot_yelow-on-lead_160x160.png,f
+io.embrace.sdk/Samples/Demo/Textures/embot_yelow-on-lead_160x160.png.meta,f
+io.embrace.sdk/Samples/Demo/Textures/embrace_logo_demo.png,f
+io.embrace.sdk/Samples/Demo/Textures/embrace_logo_demo.png.meta,f
+io.embrace.sdk/Samples/Embrace.SDK.Samples.asmdef,f
+io.embrace.sdk/Samples/Embrace.SDK.Samples.asmdef.meta,f
+io.embrace.sdk/Scripts.meta,f
+io.embrace.sdk/Scripts,d
+io.embrace.sdk/Scripts/AppEndState.cs,f
+io.embrace.sdk/Scripts/AppEndState.cs.meta,f
+io.embrace.sdk/Scripts/AssemblyInfo.cs,f
+io.embrace.sdk/Scripts/AssemblyInfo.cs.meta,f
+io.embrace.sdk/Scripts/Components.meta,f
+io.embrace.sdk/Scripts/Components,d
+io.embrace.sdk/Scripts/Components/AutoViewCapture.cs,f
+io.embrace.sdk/Scripts/Components/AutoViewCapture.cs.meta,f
+io.embrace.sdk/Scripts/Data.meta,f
+io.embrace.sdk/Scripts/Data,d
+io.embrace.sdk/Scripts/Data/RemoteConfig.cs,f
+io.embrace.sdk/Scripts/Data/RemoteConfig.cs.meta,f
+io.embrace.sdk/Scripts/Embrace.SDK.asmdef,f
+io.embrace.sdk/Scripts/Embrace.SDK.asmdef.meta,f
+io.embrace.sdk/Scripts/Embrace.cs,f
+io.embrace.sdk/Scripts/Embrace.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceApi.cs,f
+io.embrace.sdk/Scripts/EmbraceApi.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceConfig.cs,f
+io.embrace.sdk/Scripts/EmbraceConfig.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceMessages.cs,f
+io.embrace.sdk/Scripts/EmbraceMessages.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceSceneManagerOverride.cs,f
+io.embrace.sdk/Scripts/EmbraceSceneManagerOverride.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceScenesToViewReporter.cs,f
+io.embrace.sdk/Scripts/EmbraceScenesToViewReporter.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceSdkInfo.cs,f
+io.embrace.sdk/Scripts/EmbraceSdkInfo.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceSpanErrorCode.cs,f
+io.embrace.sdk/Scripts/EmbraceSpanErrorCode.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceSpanEvent.cs,f
+io.embrace.sdk/Scripts/EmbraceSpanEvent.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceStandaloneInputModule.cs,f
+io.embrace.sdk/Scripts/EmbraceStandaloneInputModule.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceStartupArgs.cs,f
+io.embrace.sdk/Scripts/EmbraceStartupArgs.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceStartupSpans.cs,f
+io.embrace.sdk/Scripts/EmbraceStartupSpans.cs.meta,f
+io.embrace.sdk/Scripts/EmbraceUnitySourceGenerator.dll,f
+io.embrace.sdk/Scripts/EmbraceUnitySourceGenerator.dll.meta,f
+io.embrace.sdk/Scripts/EmbraceWeaverExcludeAttribute.cs,f
+io.embrace.sdk/Scripts/EmbraceWeaverExcludeAttribute.cs.meta,f
+io.embrace.sdk/Scripts/Embrace_Stub.cs,f
+io.embrace.sdk/Scripts/Embrace_Stub.cs.meta,f
+io.embrace.sdk/Scripts/Embrace_Tests.cs,f
+io.embrace.sdk/Scripts/Embrace_Tests.cs.meta,f
+io.embrace.sdk/Scripts/IEmbraceGameObjectNameProvider.cs,f
+io.embrace.sdk/Scripts/IEmbraceGameObjectNameProvider.cs.meta,f
+io.embrace.sdk/Scripts/IEmbraceMonoBehaviourNameProvider.cs,f
+io.embrace.sdk/Scripts/IEmbraceMonoBehaviourNameProvider.cs.meta,f
+io.embrace.sdk/Scripts/IEmbraceProvider.cs,f
+io.embrace.sdk/Scripts/IEmbraceProvider.cs.meta,f
+io.embrace.sdk/Scripts/IEmbraceViewNameProvider.cs,f
+io.embrace.sdk/Scripts/IEmbraceViewNameProvider.cs.meta,f
+io.embrace.sdk/Scripts/InternalEmbrace.cs,f
+io.embrace.sdk/Scripts/InternalEmbrace.cs.meta,f
+io.embrace.sdk/Scripts/Native.meta,f
+io.embrace.sdk/Scripts/Native,d
+io.embrace.sdk/Scripts/Native/Embrace_Android.cs,f
+io.embrace.sdk/Scripts/Native/Embrace_Android.cs.meta,f
+io.embrace.sdk/Scripts/Native/Embrace_iOS.cs,f
+io.embrace.sdk/Scripts/Native/Embrace_iOS.cs.meta,f
+io.embrace.sdk/Scripts/Native/iOSCallback.cs,f
+io.embrace.sdk/Scripts/Native/iOSCallback.cs.meta,f
+io.embrace.sdk/Scripts/Networking.meta,f
+io.embrace.sdk/Scripts/Networking,d
+io.embrace.sdk/Scripts/Networking/AssemblyInfo.cs,f
+io.embrace.sdk/Scripts/Networking/AssemblyInfo.cs.meta,f
+io.embrace.sdk/Scripts/Networking/Embrace.SDK.Networking.asmdef,f
+io.embrace.sdk/Scripts/Networking/Embrace.SDK.Networking.asmdef.meta,f
+io.embrace.sdk/Scripts/Networking/EmbraceLoggingHttpMessageHandler.cs,f
+io.embrace.sdk/Scripts/Networking/EmbraceLoggingHttpMessageHandler.cs.meta,f
+io.embrace.sdk/Scripts/Networking/NetworkCapture.cs,f
+io.embrace.sdk/Scripts/Networking/NetworkCapture.cs.meta,f
+io.embrace.sdk/Scripts/Utilities.meta,f
+io.embrace.sdk/Scripts/Utilities,d
+io.embrace.sdk/Scripts/Utilities/ConfigParser.cs,f
+io.embrace.sdk/Scripts/Utilities/ConfigParser.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/CoroutineRunner.cs,f
+io.embrace.sdk/Scripts/Utilities/CoroutineRunner.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/EMBSeverity.cs,f
+io.embrace.sdk/Scripts/Utilities/EMBSeverity.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/EmbraceLogger.cs,f
+io.embrace.sdk/Scripts/Utilities/EmbraceLogger.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/EmbraceSpanIdTracker.cs,f
+io.embrace.sdk/Scripts/Utilities/EmbraceSpanIdTracker.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/HTTPMethod.cs,f
+io.embrace.sdk/Scripts/Utilities/HTTPMethod.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/PushNotificationArgs.cs,f
+io.embrace.sdk/Scripts/Utilities/PushNotificationArgs.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/SceneLoadMeasurer.cs,f
+io.embrace.sdk/Scripts/Utilities/SceneLoadMeasurer.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/TimeUtil.cs,f
+io.embrace.sdk/Scripts/Utilities/TimeUtil.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/UnhandledException.cs,f
+io.embrace.sdk/Scripts/Utilities/UnhandledException.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/UnhandledExceptionComparer.cs,f
+io.embrace.sdk/Scripts/Utilities/UnhandledExceptionComparer.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/UnhandledExceptionRateLimiting.cs,f
+io.embrace.sdk/Scripts/Utilities/UnhandledExceptionRateLimiting.cs.meta,f
+io.embrace.sdk/Scripts/Utilities/UnhandledExceptionUtility.cs,f
+io.embrace.sdk/Scripts/Utilities/UnhandledExceptionUtility.cs.meta,f
+io.embrace.sdk/Tests.meta,f
+io.embrace.sdk/Tests,d
+io.embrace.sdk/Tests/Editor.meta,f
+io.embrace.sdk/Tests/Editor,d
+io.embrace.sdk/Tests/Editor/AndroidSymbolsTest.cs,f
+io.embrace.sdk/Tests/Editor/AndroidSymbolsTest.cs.meta,f
+io.embrace.sdk/Tests/Editor/Embrace.SDK.Editor.Tests.asmdef,f
+io.embrace.sdk/Tests/Editor/Embrace.SDK.Editor.Tests.asmdef.meta,f
+io.embrace.sdk/Tests/Runtime.meta,f
+io.embrace.sdk/Tests/Runtime,d
+io.embrace.sdk/Tests/Runtime/Embrace.SDK.Tests.asmdef,f
+io.embrace.sdk/Tests/Runtime/Embrace.SDK.Tests.asmdef.meta,f
+io.embrace.sdk/iOS.meta,f
+io.embrace.sdk/iOS,d
+io.embrace.sdk/iOS/EmbraceUnityiOS.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS,d
+io.embrace.sdk/iOS/EmbraceUnityiOS/.swiftpm,d
+io.embrace.sdk/iOS/EmbraceUnityiOS/.swiftpm/xcode,d
+io.embrace.sdk/iOS/EmbraceUnityiOS/.swiftpm/xcode/package.xcworkspace,d
+io.embrace.sdk/iOS/EmbraceUnityiOS/.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Package.resolved,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Package.resolved.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Package.swift,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Package.swift.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/README.md,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/README.md.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources,d
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS,d
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/ConfigOptions.swift,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/ConfigOptions.swift.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/EmbraceManager.swift,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/EmbraceManager.swift.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/ExposedAPI.swift,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/ExposedAPI.swift.meta,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/SpanRepository.swift,f
+io.embrace.sdk/iOS/EmbraceUnityiOS/Sources/EmbraceUnityiOS/SpanRepository.swift.meta,f
+io.embrace.sdk/package.json,f
+io.embrace.sdk/package.json.meta,f
+scripts,d
+scripts/native_sdk_helper.sh,f
+start_unity.sh,f

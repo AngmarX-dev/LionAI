@@ -1,0 +1,776 @@
+.gitignore,f
+COPYING.LGPL.txt,f
+COPYING.modifiedLGPL.txt,f
+Makefile,f
+bglcontrols,d
+bglcontrols/bglcontrols.lpk,f
+bglcontrols/bglcontrols.pas,f
+bglcontrols/bglvirtualscreen.pas,f
+bglcontrols/bglvirtualscreen_icon.lrs,f
+bgrabitmap.jpg,f
+bgrabitmap.svg,f
+bgrabitmap,d
+bgrabitmap/avifbgra.pas,f
+bgrabitmap/basiccolorspace.inc,f
+bgrabitmap/bezier.inc,f
+bgrabitmap/bgraanimatedgif.pas,f
+bgrabitmap/bgraarrow.pas,f
+bgrabitmap/bgrabitmap.inc,f
+bgrabitmap/bgrabitmap.pas,f
+bgrabitmap/bgrabitmappack.lpk,f
+bgrabitmap/bgrabitmappack.pas,f
+bgrabitmap/bgrabitmappack4fpgui.lpk,f
+bgrabitmap/bgrabitmappack4fpgui.pas,f
+bgrabitmap/bgrabitmappack4nogui.lpk,f
+bgrabitmap/bgrabitmappack4nogui.pas,f
+bgrabitmap/bgrabitmaptypes.pas,f
+bgrabitmap/bgrablend.pas,f
+bgrabitmap/bgrablurgl.pas,f
+bgrabitmap/bgracanvas.pas,f
+bgrabitmap/bgracanvas2d.pas,f
+bgrabitmap/bgracanvasgl.pas,f
+bgrabitmap/bgraclasses.pas,f
+bgrabitmap/bgracolorint.pas,f
+bgrabitmap/bgracolorquantization.pas,f
+bgrabitmap/bgracompressablebitmap.pas,f
+bgrabitmap/bgracoordpool3d.pas,f
+bgrabitmap/bgracustombitmap.inc,f
+bgrabitmap/bgracustomtextfx.pas,f
+bgrabitmap/bgradefaultbitmap.pas,f
+bgrabitmap/bgradithering.pas,f
+bgrabitmap/bgradnetdeserial.pas,f
+bgrabitmap/bgrafillinfo.pas,f
+bgrabitmap/bgrafilterblur.pas,f
+bgrabitmap/bgrafilters.pas,f
+bgrabitmap/bgrafilterscanner.pas,f
+bgrabitmap/bgrafiltertype.pas,f
+bgrabitmap/bgrafontgl.pas,f
+bgrabitmap/bgrafpcanvas.inc,f
+bgrabitmap/bgrafpgui.inc,f
+bgrabitmap/bgrafpgui_uses.inc,f
+bgrabitmap/bgrafpguibitmap.pas,f
+bgrabitmap/bgrafreetype.pas,f
+bgrabitmap/bgragifformat.pas,f
+bgrabitmap/bgragradientoriginal.pas,f
+bgrabitmap/bgragradients.pas,f
+bgrabitmap/bgragradientscanner.pas,f
+bgrabitmap/bgragraphics.pas,f
+bgrabitmap/bgragrayscalemask.pas,f
+bgrabitmap/bgragtkbitmap.pas,f
+bgrabitmap/bgraiconcursor.pas,f
+bgrabitmap/bgralayeroriginal.pas,f
+bgrabitmap/bgralayers.pas,f
+bgrabitmap/bgralazpaint.pas,f
+bgrabitmap/bgralazresource.pas,f
+bgrabitmap/bgralclbitmap.pas,f
+bgrabitmap/bgralzpcommon.pas,f
+bgrabitmap/bgramacbitmap.pas,f
+bgrabitmap/bgramatrix3d.pas,f
+bgrabitmap/bgramemdirectory.pas,f
+bgrabitmap/bgramsegui.inc,f
+bgrabitmap/bgramsegui_text.inc,f
+bgrabitmap/bgramsegui_uses.inc,f
+bgrabitmap/bgramseguibitmap.pas,f
+bgrabitmap/bgramultifiletype.pas,f
+bgrabitmap/bgranogui.inc,f
+bgrabitmap/bgranogui_uses.inc,f
+bgrabitmap/bgranoguibitmap.pas,f
+bgrabitmap/bgraopengl.pas,f
+bgrabitmap/bgraopengl3d.pas,f
+bgrabitmap/bgraopengltype.pas,f
+bgrabitmap/bgraopenraster.pas,f
+bgrabitmap/bgrapaintnet.pas,f
+bgrabitmap/bgrapalette.pas,f
+bgrabitmap/bgrapath.pas,f
+bgrabitmap/bgrapen.pas,f
+bgrabitmap/bgraphongtypes.pas,f
+bgrabitmap/bgraphoxo.pas,f
+bgrabitmap/bgrapixel.inc,f
+bgrabitmap/bgrapolygon.pas,f
+bgrabitmap/bgrapolygonaliased.pas,f
+bgrabitmap/bgraqtbitmap.pas,f
+bgrabitmap/bgrareadavif.pas,f
+bgrabitmap/bgrareadbmp.pas,f
+bgrabitmap/bgrareadbmpmiomap.pas,f
+bgrabitmap/bgrareadgif.pas,f
+bgrabitmap/bgrareadico.pas,f
+bgrabitmap/bgrareadjpeg.pas,f
+bgrabitmap/bgrareadlzp.pas,f
+bgrabitmap/bgrareadpcx.pas,f
+bgrabitmap/bgrareadpng.pas,f
+bgrabitmap/bgrareadpsd.pas,f
+bgrabitmap/bgrareadtga.pas,f
+bgrabitmap/bgrareadtiff.pas,f
+bgrabitmap/bgrareadwebp.pas,f
+bgrabitmap/bgrareadxpm.pas,f
+bgrabitmap/bgrarenderer3d.pas,f
+bgrabitmap/bgraresample.pas,f
+bgrabitmap/bgrascanner.inc,f
+bgrabitmap/bgrascene3d.pas,f
+bgrabitmap/bgrascenetypes.pas,f
+bgrabitmap/bgraslicescaling.pas,f
+bgrabitmap/bgraspritegl.pas,f
+bgrabitmap/bgrasse.inc,f
+bgrabitmap/bgrasse.pas,f
+bgrabitmap/bgrastreamlayers.pas,f
+bgrabitmap/bgrasvg.pas,f
+bgrabitmap/bgrasvgoriginal.pas,f
+bgrabitmap/bgrasvgshapes.pas,f
+bgrabitmap/bgrasvgtype.pas,f
+bgrabitmap/bgratext.pas,f
+bgrabitmap/bgratextbidi.pas,f
+bgrabitmap/bgratextfx.pas,f
+bgrabitmap/bgrathumbnail.pas,f
+bgrabitmap/bgratransform.pas,f
+bgrabitmap/bgratypewriter.pas,f
+bgrabitmap/bgraunicode.pas,f
+bgrabitmap/bgraunicodetext.pas,f
+bgrabitmap/bgraunits.pas,f
+bgrabitmap/bgrautf8.pas,f
+bgrabitmap/bgravectorize.pas,f
+bgrabitmap/bgrawinbitmap.pas,f
+bgrabitmap/bgrawinresource.pas,f
+bgrabitmap/bgrawriteavif.pas,f
+bgrabitmap/bgrawritebmpmiomap.pas,f
+bgrabitmap/bgrawritelzp.pas,f
+bgrabitmap/bgrawritepng.pas,f
+bgrabitmap/bgrawritetiff.pas,f
+bgrabitmap/bgrawritewebp.pas,f
+bgrabitmap/blendpixelinline.inc,f
+bgrabitmap/blendpixels.inc,f
+bgrabitmap/blendpixelsover.inc,f
+bgrabitmap/blurbox.inc,f
+bgrabitmap/blurfast.inc,f
+bgrabitmap/blurnormal.inc,f
+bgrabitmap/csscolorconst.inc,f
+bgrabitmap/density256.inc,f
+bgrabitmap/expandedbitmap.pas,f
+bgrabitmap/extendedcolorspace.inc,f
+bgrabitmap/face3d.inc,f
+bgrabitmap/generatedcolorspace.inc,f
+bgrabitmap/generatedunicode.inc,f
+bgrabitmap/generatedutf8.inc,f
+bgrabitmap/geometrytypes.inc,f
+bgrabitmap/libavif.pas,f
+bgrabitmap/libwebp.pas,f
+bgrabitmap/lightingclasses3d.inc,f
+bgrabitmap/linearrgbabitmap.pas,f
+bgrabitmap/lineartexscan.inc,f
+bgrabitmap/lineartexscan2.inc,f
+bgrabitmap/linuxlib.pas,f
+bgrabitmap/multishapeline.inc,f
+bgrabitmap/object3d.inc,f
+bgrabitmap/paletteformats.inc,f
+bgrabitmap/part3d.inc,f
+bgrabitmap/perspectivecolorscan.inc,f
+bgrabitmap/perspectivescan.inc,f
+bgrabitmap/perspectivescan2.inc,f
+bgrabitmap/phongdraw.inc,f
+bgrabitmap/phongdrawsse.inc,f
+bgrabitmap/phonglight.inc,f
+bgrabitmap/phonglightsse.inc,f
+bgrabitmap/polyaliaspersp.inc,f
+bgrabitmap/readme.txt,f
+bgrabitmap/shapes3d.inc,f
+bgrabitmap/spectraldata.inc,f
+bgrabitmap/unibitmap.inc,f
+bgrabitmap/unibitmapgeneric.inc,f
+bgrabitmap/universaldrawer.pas,f
+bgrabitmap/unzipperext.pas,f
+bgrabitmap/uunittest.pas,f
+bgrabitmap/vertex3d.inc,f
+bgrabitmap/wordxyzabitmap.pas,f
+bgrabitmap/xyzabitmap.pas,f
+commit.sh,f
+dev,d
+dev/colorspace,d
+dev/colorspace/generatecolorspaces.lpi,f
+dev/colorspace/generatecolorspaces.lpr,f
+dev/colorspace/unitmakerunit.pas,f
+dev/makedoc,d
+dev/makedoc/pmakedoc.ico,f
+dev/makedoc/pmakedoc.lpi,f
+dev/makedoc/pmakedoc.lpr,f
+dev/makedoc/readme.txt,f
+dev/makedoc/unit1.lfm,f
+dev/makedoc/unit1.pas,f
+dev/parseunicode,d
+dev/parseunicode/ArabicShaping.txt,f
+dev/parseunicode/BidiBrackets.txt,f
+dev/parseunicode/BidiCharacterTest.result,f
+dev/parseunicode/BidiCharacterTest.txt,f
+dev/parseunicode/BidiMirroring.txt,f
+dev/parseunicode/UnicodeData.txt,f
+dev/parseunicode/parseunicodeclasses.lpi,f
+dev/parseunicode/parseunicodeclasses.lpr,f
+dev/parseunicode/testunicodealgo.lpi,f
+dev/parseunicode/testunicodealgo.lpr,f
+dev/readme.txt,f
+dev/releaser,d
+dev/releaser/archiveurl.pas,f
+dev/releaser/bgrabitmap.logic,f
+dev/releaser/constfile.pas,f
+dev/releaser/copyfile.pas,f
+dev/releaser/macbundle.pas,f
+dev/releaser/managerfile.pas,f
+dev/releaser/packagefile.pas,f
+dev/releaser/projectfile.pas,f
+dev/releaser/releaser.lpi,f
+dev/releaser/releaser.lpr,f
+dev/releaser/releasertypes.pas,f
+dev/releaser/textline.pas,f
+libwebp,d
+libwebp/libwebp32.dll,f
+libwebp/libwebp64.dll,f
+readme.md,f
+test,d
+test/bgraaggtest,d
+test/bgraaggtest/aa_demo.lpi,f
+test/bgraaggtest/aa_demo.lpr,f
+test/bgraaggtest/aa_demo_main.lfm,f
+test/bgraaggtest/aa_demo_main.pas,f
+test/bgraaggtest/alpha_gradient.lpi,f
+test/bgraaggtest/alpha_gradient.lpr,f
+test/bgraaggtest/alpha_gradient_main.lfm,f
+test/bgraaggtest/alpha_gradient_main.pas,f
+test/bgraaggtest/blur.lpi,f
+test/bgraaggtest/blur.lpr,f
+test/bgraaggtest/blur_main.lfm,f
+test/bgraaggtest/blur_main.pas,f
+test/bgraaggtest/bspline.lpi,f
+test/bgraaggtest/bspline.lpr,f
+test/bgraaggtest/bspline_main.lfm,f
+test/bgraaggtest/bspline_main.pas,f
+test/bgraaggtest/distortions.lpi,f
+test/bgraaggtest/distortions.lpr,f
+test/bgraaggtest/distortions_main.lfm,f
+test/bgraaggtest/distortions_main.pas,f
+test/bgraaggtest/gouraud.lpi,f
+test/bgraaggtest/gouraud.lpr,f
+test/bgraaggtest/gouraud_main.lfm,f
+test/bgraaggtest/gouraud_main.pas,f
+test/bgraaggtest/image_filters2.lpi,f
+test/bgraaggtest/image_filters2.lpr,f
+test/bgraaggtest/image_filters2_main.lfm,f
+test/bgraaggtest/image_filters2_main.pas,f
+test/bgraaggtest/image_perspective.lpi,f
+test/bgraaggtest/image_perspective.lpr,f
+test/bgraaggtest/image_perspective_main.lfm,f
+test/bgraaggtest/image_perspective_main.pas,f
+test/bgraaggtest/spheres.png,f
+test/bgralape,d
+test/bgralape/basic_functions.inc,f
+test/bgralape/basic_geometry_functions.inc,f
+test/bgralape/bgralapesys.pas,f
+test/bgralape/color_functions.inc,f
+test/bgralape/extended_geometry_functions.inc,f
+test/bgralape/lape.func,f
+test/bgralape/lape.proc,f
+test/bgralape/pbgralape.ico,f
+test/bgralape/pbgralape.lpi,f
+test/bgralape/pbgralape.lpr,f
+test/bgralape/testimage.png,f
+test/bgralape/tests.pas,f
+test/bgralape/text_functions.inc,f
+test/bgralape/ubgralape.pas,f
+test/bgralape/umain.lfm,f
+test/bgralape/umain.pas,f
+test/bgratutorial3d,d
+test/bgratutorial3d/bgratutorial3d.ico,f
+test/bgratutorial3d/bgratutorial3d.lpi,f
+test/bgratutorial3d/bgratutorial3d.lpr,f
+test/bgratutorial3d/bgratutorial3dsoftware.ico,f
+test/bgratutorial3d/bgratutorial3dsoftware.lpi,f
+test/bgratutorial3d/bgratutorial3dsoftware.lpr,f
+test/bgratutorial3d/ex1.pas,f
+test/bgratutorial3d/ex2.pas,f
+test/bgratutorial3d/ex3.pas,f
+test/bgratutorial3d/ex4.pas,f
+test/bgratutorial3d/ex5.pas,f
+test/bgratutorial3d/obj,d
+test/bgratutorial3d/obj/airboat.obj,f
+test/bgratutorial3d/obj/al.obj,f
+test/bgratutorial3d/obj/cessna.obj,f
+test/bgratutorial3d/obj/ciseau.obj,f
+test/bgratutorial3d/obj/cube.obj,f
+test/bgratutorial3d/obj/diamond.obj,f
+test/bgratutorial3d/obj/dodecahedron.obj,f
+test/bgratutorial3d/obj/fourche.obj,f
+test/bgratutorial3d/obj/gourd.obj,f
+test/bgratutorial3d/obj/helice.obj,f
+test/bgratutorial3d/obj/helico.obj,f
+test/bgratutorial3d/obj/lampe.obj,f
+test/bgratutorial3d/obj/magnolia.obj,f
+test/bgratutorial3d/obj/mario.obj,f
+test/bgratutorial3d/obj/pelle.obj,f
+test/bgratutorial3d/obj/roue.obj,f
+test/bgratutorial3d/obj/sandal.obj,f
+test/bgratutorial3d/obj/shuttle.obj,f
+test/bgratutorial3d/obj/teapot.obj,f
+test/bgratutorial3d/obj/trumpet.obj,f
+test/bgratutorial3d/obj/violin_case.obj,f
+test/bgratutorial3d/ubgrasamples.pas,f
+test/bgratutorial3d/umain.lfm,f
+test/bgratutorial3d/umain.pas,f
+test/bgratutorial3d/utexture.pas,f
+test/colorspace,d
+test/colorspace/ColorsDemo.ico,f
+test/colorspace/ColorsDemo.lpi,f
+test/colorspace/ColorsDemo.lpr,f
+test/colorspace/HorseShoe.ico,f
+test/colorspace/HorseShoe.lpi,f
+test/colorspace/HorseShoe.lpr,f
+test/colorspace/bgracolorex.pas,f
+test/colorspace/colorsdemounit.lfm,f
+test/colorspace/colorsdemounit.pas,f
+test/colorspace/uhorseshoe.lfm,f
+test/colorspace/uhorseshoe.pas,f
+test/createbitmap,d
+test/createbitmap/createbitmap.ico,f
+test/createbitmap/createbitmap.lpi,f
+test/createbitmap/createbitmap.lpr,f
+test/createbitmap/test_createbitmap.png,f
+test/createbitmap/umain.lfm,f
+test/createbitmap/umain.pas,f
+test/gammafactor,d
+test/gammafactor/gammafactor.ico,f
+test/gammafactor/gammafactor.lpi,f
+test/gammafactor/gammafactor.lpr,f
+test/gammafactor/umain.lfm,f
+test/gammafactor/umain.pas,f
+test/layeroriginal,d
+test/layeroriginal/bicycling.svg,f
+test/layeroriginal/layeroriginal.app,d
+test/layeroriginal/layeroriginal.app/Contents,d
+test/layeroriginal/layeroriginal.app/Contents/Info.plist,f
+test/layeroriginal/layeroriginal.app/Contents/MacOS,d
+test/layeroriginal/layeroriginal.app/Contents/MacOS/bicycling.svg,f
+test/layeroriginal/layeroriginal.app/Contents/MacOS/grad.data,f
+test/layeroriginal/layeroriginal.app/Contents/MacOS/layeroriginal,f
+test/layeroriginal/layeroriginal.app/Contents/MacOS/lazarus.jpg,f
+test/layeroriginal/layeroriginal.app/Contents/PkgInfo,f
+test/layeroriginal/layeroriginal.ico,f
+test/layeroriginal/layeroriginal.lpi,f
+test/layeroriginal/layeroriginal.lpr,f
+test/layeroriginal/lazarus.jpg,f
+test/layeroriginal/screenshot.png,f
+test/layeroriginal/unit1.lfm,f
+test/layeroriginal/unit1.pas,f
+test/rationalbezier,d
+test/rationalbezier/rationalbezier.ico,f
+test/rationalbezier/rationalbezier.lpi,f
+test/rationalbezier/rationalbezier.lpr,f
+test/rationalbezier/unit1.lfm,f
+test/rationalbezier/unit1.pas,f
+test/test4ideu,d
+test/test4ideu/fractal_tree,d
+test/test4ideu/fractal_tree/fractal_tree.pas,f
+test/test4ideu/fractal_tree/fractal_tree.prj,f
+test/test4ideu/fractal_tree/main.mfm,f
+test/test4ideu/fractal_tree/main.pas,f
+test/test4ideu/fractal_tree/main_mfm.pas,f
+test/test4lcl,d
+test/test4lcl/test4lcl.ico,f
+test/test4lcl/test4lcl.lpi,f
+test/test4lcl/test4lcl.lpr,f
+test/test4lcl/umain.lfm,f
+test/test4lcl/umain.pas,f
+test/test4lcl_opengl,d
+test/test4lcl_opengl/opengltest0,d
+test/test4lcl_opengl/opengltest0/ptestvirtualscreen.ico,f
+test/test4lcl_opengl/opengltest0/ptestvirtualscreen.lpi,f
+test/test4lcl_opengl/opengltest0/ptestvirtualscreen.lpr,f
+test/test4lcl_opengl/opengltest0/unit1.lfm,f
+test/test4lcl_opengl/opengltest0/unit1.pas,f
+test/test4lcl_opengl/opengltest1,d
+test/test4lcl_opengl/opengltest1/opengltest1.ico,f
+test/test4lcl_opengl/opengltest1/opengltest1.lpi,f
+test/test4lcl_opengl/opengltest1/opengltest1.lpr,f
+test/test4lcl_opengl/opengltest1/unit1.lfm,f
+test/test4lcl_opengl/opengltest1/unit1.pas,f
+test/test4lcl_opengl/opengltest2,d
+test/test4lcl_opengl/opengltest2/earth.png,f
+test/test4lcl_opengl/opengltest2/opengltest2.ico,f
+test/test4lcl_opengl/opengltest2/opengltest2.lpi,f
+test/test4lcl_opengl/opengltest2/opengltest2.lpr,f
+test/test4lcl_opengl/opengltest2/unit1.lfm,f
+test/test4lcl_opengl/opengltest2/unit1.pas,f
+test/test4lcl_opengl/opengltest3,d
+test/test4lcl_opengl/opengltest3/Background.jpg,f
+test/test4lcl_opengl/opengltest3/opengltest3.ico,f
+test/test4lcl_opengl/opengltest3/opengltest3.lpi,f
+test/test4lcl_opengl/opengltest3/opengltest3.lpr,f
+test/test4lcl_opengl/opengltest3/unit1.lfm,f
+test/test4lcl_opengl/opengltest3/unit1.pas,f
+test/test4lcl_opengl/tux_game,d
+test/test4lcl_opengl/tux_game/ground.png,f
+test/test4lcl_opengl/tux_game/mainunit.lfm,f
+test/test4lcl_opengl/tux_game/mainunit.pas,f
+test/test4lcl_opengl/tux_game/tux_game.ico,f
+test/test4lcl_opengl/tux_game/tux_game.lpi,f
+test/test4lcl_opengl/tux_game/tux_game.lpr,f
+test/test4lcl_opengl/tux_game/tux_walking.png,f
+test/test4lcl_opengl/tux_game/ugame.pas,f
+test/test4other,d
+test/test4other/arial.ttf,f
+test/test4other/test4fpgui.ico,f
+test/test4other/test4fpgui.lpi,f
+test/test4other/test4fpgui.lpr,f
+test/test4other/test4nogui.ico,f
+test/test4other/test4nogui.lpi,f
+test/test4other/test4nogui.lpr,f
+test/test4other/zengl,d
+test/test4other/zengl/06 - Text (BGRABitmap),d
+test/test4other/zengl/06 - Text (BGRABitmap)/demo06.ico,f
+test/test4other/zengl/06 - Text (BGRABitmap)/demo06.lpi,f
+test/test4other/zengl/06 - Text (BGRABitmap)/demo06.lpr,f
+test/test4other/zengl/06 - Text (BGRABitmap)/demo06_macosx.lpi,f
+test/test4other/zengl/06 - Text (BGRABitmap)/demo06_macosx.plist,f
+test/test4other/zengl/06 - Text (BGRABitmap)/macosx_postbuild.sh,f
+test/test4other/zengl/07 - Sprites (BGRABitmap),d
+test/test4other/zengl/07 - Sprites (BGRABitmap)/demo07.ico,f
+test/test4other/zengl/07 - Sprites (BGRABitmap)/demo07.lpi,f
+test/test4other/zengl/07 - Sprites (BGRABitmap)/demo07.lpr,f
+test/test4other/zengl/07 - Sprites (BGRABitmap)/demo07_macosx.lpi,f
+test/test4other/zengl/07 - Sprites (BGRABitmap)/demo07_macosx.plist,f
+test/test4other/zengl/07 - Sprites (BGRABitmap)/macosx_postbuild.sh,f
+test/test4other/zengl/08 - Sprite Engine (BGRABitmap),d
+test/test4other/zengl/08 - Sprite Engine (BGRABitmap)/demo08.ico,f
+test/test4other/zengl/08 - Sprite Engine (BGRABitmap)/demo08.lpi,f
+test/test4other/zengl/08 - Sprite Engine (BGRABitmap)/demo08.lpr,f
+test/test4other/zengl/08 - Sprite Engine (BGRABitmap)/demo08_macosx.lpi,f
+test/test4other/zengl/08 - Sprite Engine (BGRABitmap)/demo08_macosx.plist,f
+test/test4other/zengl/08 - Sprite Engine (BGRABitmap)/macosx_postbuild.sh,f
+test/test4other/zengl/bgrazengl.pas,f
+test/test4other/zengl/readme.txt,f
+test/testbgrafunc,d
+test/testbgrafunc/COPYING.LGPL.txt,f
+test/testbgrafunc/COPYING.modifiedLGPL.txt,f
+test/testbgrafunc/img,d
+test/testbgrafunc/img/diamondback.png,f
+test/testbgrafunc/img/pac_d1.bmp,f
+test/testbgrafunc/img/pac_d2.bmp,f
+test/testbgrafunc/img/pac_d3.bmp,f
+test/testbgrafunc/img/resampletest.png,f
+test/testbgrafunc/readme.txt,f
+test/testbgrafunc/testbgrafunc.ico,f
+test/testbgrafunc/testbgrafunc.lpi,f
+test/testbgrafunc/testbgrafunc.lpr,f
+test/testbgrafunc/ucube3d.pas,f
+test/testbgrafunc/umain.lfm,f
+test/testbgrafunc/umain.lrs,f
+test/testbgrafunc/umain.pas,f
+test/testbgrafunc/utest.pas,f
+test/testbgrafunc/utest1.pas,f
+test/testbgrafunc/utest10.pas,f
+test/testbgrafunc/utest11.pas,f
+test/testbgrafunc/utest14.pas,f
+test/testbgrafunc/utest15.pas,f
+test/testbgrafunc/utest16.pas,f
+test/testbgrafunc/utest17.pas,f
+test/testbgrafunc/utest18.pas,f
+test/testbgrafunc/utest19.pas,f
+test/testbgrafunc/utest2.pas,f
+test/testbgrafunc/utest22.pas,f
+test/testbgrafunc/utest23.pas,f
+test/testbgrafunc/utest24.pas,f
+test/testbgrafunc/utest25.pas,f
+test/testbgrafunc/utest26.pas,f
+test/testbgrafunc/utest27.pas,f
+test/testbgrafunc/utest3.pas,f
+test/testbgrafunc/utest31.pas,f
+test/testbgrafunc/utest32.pas,f
+test/testbgrafunc/utest33.pas,f
+test/testbgrafunc/utest4.pas,f
+test/testbgrafunc/utest5.pas,f
+test/testbgrafunc/utest6.pas,f
+test/testbgrafunc/utest7.pas,f
+test/testbgrafunc/utest8.pas,f
+test/testbgrafunc/utest9.pas,f
+test/testbgrafunc/utestback.pas,f
+test/testbgrafunc/utestpacrect.pas,f
+test/testbgrafunc/utexture.pas,f
+test/testbgrafunc/utore3d.pas,f
+test/testbiditext,d
+test/testbiditext/project1.ico,f
+test/testbiditext/project1.lpi,f
+test/testbiditext/project1.lpr,f
+test/testbiditext/unit1.lfm,f
+test/testbiditext/unit1.pas,f
+test/testbiditext2,d
+test/testbiditext2/LiberationSerif-Regular.ttf,f
+test/testbiditext2/project1.ico,f
+test/testbiditext2/project1.lpi,f
+test/testbiditext2/project1.lpr,f
+test/testbiditext2/unit1.lfm,f
+test/testbiditext2/unit1.pas,f
+test/testcanvas2d,d
+test/testcanvas2d/Amsterdammertje-icoon.svg,f
+test/testcanvas2d/BespectacledMaleUser.svg,f
+test/testcanvas2d/Blue_gyroelongated_pentagonal_pyramid.svg,f
+test/testcanvas2d/abelias.png,f
+test/testcanvas2d/pteRaz.jpg,f
+test/testcanvas2d/testcanvas2D.ico,f
+test/testcanvas2d/testcanvas2D.lpi,f
+test/testcanvas2d/testcanvas2D.lpr,f
+test/testcanvas2d/unit1.lfm,f
+test/testcanvas2d/unit1.pas,f
+test/testgif,d
+test/testgif/project1.ico,f
+test/testgif/project1.lpi,f
+test/testgif/project1.lpr,f
+test/testgif/project2.ico,f
+test/testgif/project2.lpi,f
+test/testgif/project2.lpr,f
+test/testgif/unit1.lfm,f
+test/testgif/unit1.pas,f
+test/testgif/unit2.lfm,f
+test/testgif/unit2.pas,f
+test/testgif/waterdrops.gif,f
+test/testglyph,d
+test/testglyph/testglyph.ico,f
+test/testglyph/testglyph.lpi,f
+test/testglyph/testglyph.lpr,f
+test/testglyph/umain.lfm,f
+test/testglyph/umain.pas,f
+test/testsvg,d
+test/testsvg/svg,d
+test/testsvg/svg/01 circle.png,f
+test/testsvg/svg/01 circle.svg,f
+test/testsvg/svg/02.1 rectangle.png,f
+test/testsvg/svg/02.1 rectangle.svg,f
+test/testsvg/svg/02.2 rectangle with style.png,f
+test/testsvg/svg/02.2 rectangle with style.svg,f
+test/testsvg/svg/03 rectangle opacity.png,f
+test/testsvg/svg/03 rectangle opacity.svg,f
+test/testsvg/svg/04 rectangle opacity border.png,f
+test/testsvg/svg/04 rectangle opacity border.svg,f
+test/testsvg/svg/05 round rect.png,f
+test/testsvg/svg/05 round rect.svg,f
+test/testsvg/svg/06 ellipse.png,f
+test/testsvg/svg/06 ellipse.svg,f
+test/testsvg/svg/07 ellipse three.png,f
+test/testsvg/svg/07 ellipse three.svg,f
+test/testsvg/svg/08 ellipse two.png,f
+test/testsvg/svg/08 ellipse two.svg,f
+test/testsvg/svg/09 line.png,f
+test/testsvg/svg/09 line.svg,f
+test/testsvg/svg/10 polygon (three sides).png,f
+test/testsvg/svg/10 polygon (three sides).svg,f
+test/testsvg/svg/11 polygon (four sides).png,f
+test/testsvg/svg/11 polygon (four sides).svg,f
+test/testsvg/svg/12 star 1.png,f
+test/testsvg/svg/12 star 1.svg,f
+test/testsvg/svg/13 star 2.png,f
+test/testsvg/svg/13 star 2.svg,f
+test/testsvg/svg/14 polyline 1.png,f
+test/testsvg/svg/14 polyline 1.svg,f
+test/testsvg/svg/15 polyline 2.png,f
+test/testsvg/svg/15 polyline 2.svg,f
+test/testsvg/svg/16 path 1.png,f
+test/testsvg/svg/16 path 1.svg,f
+test/testsvg/svg/17 path 2.png,f
+test/testsvg/svg/17 path 2.svg,f
+test/testsvg/svg/18 path 3.png,f
+test/testsvg/svg/18 path 3.svg,f
+test/testsvg/svg/19 path 4.png,f
+test/testsvg/svg/19 path 4.svg,f
+test/testsvg/svg/20 path 5.png,f
+test/testsvg/svg/20 path 5.svg,f
+test/testsvg/svg/21 quadratic Bezier curve.png,f
+test/testsvg/svg/21 quadratic Bezier curve.svg,f
+test/testsvg/svg/22.1 text.png,f
+test/testsvg/svg/22.1 text.svg,f
+test/testsvg/svg/22.1b text gradient.png,f
+test/testsvg/svg/22.1b text gradient.svg,f
+test/testsvg/svg/22.2 text tref 1.png,f
+test/testsvg/svg/22.2 text tref 1.svg,f
+test/testsvg/svg/22.2v2 text tref 1.png,f
+test/testsvg/svg/22.2v2 text tref 1.svg,f
+test/testsvg/svg/23 text rotate.png,f
+test/testsvg/svg/23 text rotate.svg,f
+test/testsvg/svg/24 text lines.png,f
+test/testsvg/svg/24 text lines.svg,f
+test/testsvg/svg/24.1 text span 1.png,f
+test/testsvg/svg/24.1 text span 1.svg,f
+test/testsvg/svg/24.2 text span 2.png,f
+test/testsvg/svg/24.2 text span 2.svg,f
+test/testsvg/svg/24.2 text span rot.png,f
+test/testsvg/svg/24.2 text span rot.svg,f
+test/testsvg/svg/24.3 text span 3.png,f
+test/testsvg/svg/24.3 text span 3.svg,f
+test/testsvg/svg/24.3 text span rel 2.png,f
+test/testsvg/svg/24.3 text span rel 2.svg,f
+test/testsvg/svg/24.3v2 text span rel 2.png,f
+test/testsvg/svg/24.3v2 text span rel 2.svg,f
+test/testsvg/svg/24.4 text span 4.png,f
+test/testsvg/svg/24.4 text span 4.svg,f
+test/testsvg/svg/24.5 text span 5.png,f
+test/testsvg/svg/24.5 text span 5.svg,f
+test/testsvg/svg/24.6 text span 6.png,f
+test/testsvg/svg/24.6 text span 6.svg,f
+test/testsvg/svg/24.7 text path.png,f
+test/testsvg/svg/24.7 text path.svg,f
+test/testsvg/svg/24.8 text span center.png,f
+test/testsvg/svg/24.8 text span center.svg,f
+test/testsvg/svg/24.9 text rtl.png,f
+test/testsvg/svg/24.9 text rtl.svg,f
+test/testsvg/svg/25.1 circle gradient.png,f
+test/testsvg/svg/25.1 circle gradient.svg,f
+test/testsvg/svg/25.2 circle gradient.png,f
+test/testsvg/svg/25.2 circle gradient.svg,f
+test/testsvg/svg/25.3 circle gradient.png,f
+test/testsvg/svg/25.3 circle gradient.svg,f
+test/testsvg/svg/26.1 rectangle gradient.png,f
+test/testsvg/svg/26.1 rectangle gradient.svg,f
+test/testsvg/svg/26.2 rectangle gradient.png,f
+test/testsvg/svg/26.2 rectangle gradient.svg,f
+test/testsvg/svg/26.3 rectangle gradient.png,f
+test/testsvg/svg/26.3 rectangle gradient.svg,f
+test/testsvg/svg/27.1 ellipse gradient.png,f
+test/testsvg/svg/27.1 ellipse gradient.svg,f
+test/testsvg/svg/27.2 ellipse gradient.png,f
+test/testsvg/svg/27.2 ellipse gradient.svg,f
+test/testsvg/svg/27.3 ellipse gradient.png,f
+test/testsvg/svg/27.3 ellipse gradient.svg,f
+test/testsvg/svg/27.4 ellipse gradient.png,f
+test/testsvg/svg/27.4 ellipse gradient.svg,f
+test/testsvg/svg/27.5 ellipse gradient.png,f
+test/testsvg/svg/27.5 ellipse gradient.svg,f
+test/testsvg/svg/27.6 ellipse gradient.png,f
+test/testsvg/svg/27.6 ellipse gradient.svg,f
+test/testsvg/svg/27.7 radial gradiant.png,f
+test/testsvg/svg/27.7 radial gradiant.svg,f
+test/testsvg/svg/28 path gradient.png,f
+test/testsvg/svg/28 path gradient.svg,f
+test/testsvg/svg/29 polygon gradient.png,f
+test/testsvg/svg/29 polygon gradient.svg,f
+test/testsvg/svg/30 pattern.png,f
+test/testsvg/svg/30 pattern.svg,f
+test/testsvg/svg/31 clippath.png,f
+test/testsvg/svg/31 clippath.svg,f
+test/testsvg/svg/coords-units-01-b.png,f
+test/testsvg/svg/coords-units-01-b.svg,f
+test/testsvg/svg/coords-units-02-b.png,f
+test/testsvg/svg/coords-units-02-b.svg,f
+test/testsvg/svg/coords-units-03-b.png,f
+test/testsvg/svg/coords-units-03-b.svg,f
+test/testsvg/svg/distort.png,f
+test/testsvg/svg/distort.svg,f
+test/testsvg/svg/mod1.png,f
+test/testsvg/svg/mod1.svg,f
+test/testsvg/svg/mod2.png,f
+test/testsvg/svg/mod2.svg,f
+test/testsvg/svg/original (with filter),d
+test/testsvg/svg/original (with filter)/test_pow.svg,f
+test/testsvg/svg/paint-color-01-t.png,f
+test/testsvg/svg/paint-color-01-t.svg,f
+test/testsvg/svg/paint-color-03-t.png,f
+test/testsvg/svg/paint-color-03-t.svg,f
+test/testsvg/svg/paint-color-04-t.png,f
+test/testsvg/svg/paint-color-04-t.svg,f
+test/testsvg/svg/paint-color-05-t.png,f
+test/testsvg/svg/paint-color-05-t.svg,f
+test/testsvg/svg/paint-color-201-t.png,f
+test/testsvg/svg/paint-color-201-t.svg,f
+test/testsvg/svg/q1.png,f
+test/testsvg/svg/q1.svg,f
+test/testsvg/svg/q2.png,f
+test/testsvg/svg/q2.svg,f
+test/testsvg/svg/q3.png,f
+test/testsvg/svg/q3.svg,f
+test/testsvg/svg/q4.png,f
+test/testsvg/svg/q4.svg,f
+test/testsvg/svg/q5.png,f
+test/testsvg/svg/q5.svg,f
+test/testsvg/svg/q6.png,f
+test/testsvg/svg/q6.svg,f
+test/testsvg/svg/q7.png,f
+test/testsvg/svg/q7.svg,f
+test/testsvg/svg/test_.png,f
+test/testsvg/svg/test_.svg,f
+test/testsvg/svg/test_1.png,f
+test/testsvg/svg/test_1.svg,f
+test/testsvg/svg/test_2.png,f
+test/testsvg/svg/test_2.svg,f
+test/testsvg/svg/test_3.png,f
+test/testsvg/svg/test_3.svg,f
+test/testsvg/svg/test_4.png,f
+test/testsvg/svg/test_4.svg,f
+test/testsvg/svg/test_5-1.png,f
+test/testsvg/svg/test_5-1.svg,f
+test/testsvg/svg/test_5-2.png,f
+test/testsvg/svg/test_5-2.svg,f
+test/testsvg/svg/test_5-3.png,f
+test/testsvg/svg/test_5-3.svg,f
+test/testsvg/svg/test_5-4.png,f
+test/testsvg/svg/test_5-4.svg,f
+test/testsvg/svg/test_5-5.png,f
+test/testsvg/svg/test_5-5.svg,f
+test/testsvg/svg/test_bu.png,f
+test/testsvg/svg/test_bu.svg,f
+test/testsvg/svg/test_l_font_baseline.png,f
+test/testsvg/svg/test_l_font_baseline.svg,f
+test/testsvg/svg/test_l_paint_order.png,f
+test/testsvg/svg/test_l_paint_order.svg,f
+test/testsvg/svg/test_l_path_offset_join.png,f
+test/testsvg/svg/test_l_path_offset_join.svg,f
+test/testsvg/svg/test_l_path_offset_loops.png,f
+test/testsvg/svg/test_l_path_offset_loops.svg,f
+test/testsvg/svg/test_l_path_offset_test.png,f
+test/testsvg/svg/test_l_path_offset_test.svg,f
+test/testsvg/svg/test_l_path_offset_test_stroked.png,f
+test/testsvg/svg/test_l_path_offset_test_stroked.svg,f
+test/testsvg/svg/test_l_path_offset_triangle.png,f
+test/testsvg/svg/test_l_path_offset_triangle.svg,f
+test/testsvg/svg/test_ok.png,f
+test/testsvg/svg/test_ok.svg,f
+test/testsvg/svg/test_pow.png,f
+test/testsvg/svg/test_pow.svg,f
+test/testsvg/svg/test_scarecrow.png,f
+test/testsvg/svg/test_scarecrow.svg,f
+test/testsvg/svg/test_shadow.png,f
+test/testsvg/svg/test_shadow.svg,f
+test/testsvg/svg/test_spartan.png,f
+test/testsvg/svg/test_spartan.svg,f
+test/testsvg/svg/test_wand.png,f
+test/testsvg/svg/test_wand.svg,f
+test/testsvg/svg/test_xcf.png,f
+test/testsvg/svg/test_xcf.svg,f
+test/testsvg/svg/v1.png,f
+test/testsvg/svg/v1.svg,f
+test/testsvg/svg/v2.png,f
+test/testsvg/svg/v2.svg,f
+test/testsvg/svg/v3.png,f
+test/testsvg/svg/v3.svg,f
+test/testsvg/svg/v4.png,f
+test/testsvg/svg/v4.svg,f
+test/testsvg/svg/v5.png,f
+test/testsvg/svg/v5.svg,f
+test/testsvg/svg/v6.png,f
+test/testsvg/svg/v6.svg,f
+test/testsvg/svg/v7.png,f
+test/testsvg/svg/v7.svg,f
+test/testsvg/testsvg.ico,f
+test/testsvg/testsvg.lpi,f
+test/testsvg/testsvg.lpr,f
+test/testsvg/unit1.lfm,f
+test/testsvg/unit1.pas,f
+test/testsvg/uprofiler.pas,f
+test/testvirtualscreen,d
+test/testvirtualscreen/project1.ico,f
+test/testvirtualscreen/project1.lpi,f
+test/testvirtualscreen/project1.lpr,f
+test/testvirtualscreen/unit1.lfm,f
+test/testvirtualscreen/unit1.pas,f
+test/vectorize,d
+test/vectorize/umain.lfm,f
+test/vectorize/umain.pas,f
+test/vectorize/vectorize.ico,f
+test/vectorize/vectorize.lpi,f
+test/vectorize/vectorize.lpr,f
+update_BGRABitmap.json,f
+winmake,d
+winmake/copyfile.bat,f
+winmake/remove.bat,f
+winmake/removedir.bat,f

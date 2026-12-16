@@ -1,0 +1,293 @@
+.github,d
+.github/ISSUE_TEMPLATE,d
+.github/ISSUE_TEMPLATE/bug_report.yml,f
+.github/ISSUE_TEMPLATE/config.yml,f
+.github/workflows,d
+.github/workflows/BlenderMalt.yml,f
+.gitignore,f
+BlenderMalt,d
+BlenderMalt/CBlenderMalt,d
+BlenderMalt/CBlenderMalt/CBlenderMalt.cpp,f
+BlenderMalt/CBlenderMalt/CMakeLists.txt,f
+BlenderMalt/CBlenderMalt/__init__.py,f
+BlenderMalt/CBlenderMalt/build.py,f
+BlenderMalt/CBlenderMalt/mikktspace.c,f
+BlenderMalt/CBlenderMalt/mikktspace.h,f
+BlenderMalt/MaltLights.py,f
+BlenderMalt/MaltMaterial.py,f
+BlenderMalt/MaltMeshes.py,f
+BlenderMalt/MaltNodes,d
+BlenderMalt/MaltNodes/MaltCustomPasses.py,f
+BlenderMalt/MaltNodes/MaltNode.py,f
+BlenderMalt/MaltNodes/MaltNodeTree.py,f
+BlenderMalt/MaltNodes/MaltNodeUITools.py,f
+BlenderMalt/MaltNodes/MaltSocket.py,f
+BlenderMalt/MaltNodes/Nodes,d
+BlenderMalt/MaltNodes/Nodes/MaltArrayIndexNode.py,f
+BlenderMalt/MaltNodes/Nodes/MaltFunctionNode.py,f
+BlenderMalt/MaltNodes/Nodes/MaltFunctionSubCategory.py,f
+BlenderMalt/MaltNodes/Nodes/MaltIONode.py,f
+BlenderMalt/MaltNodes/Nodes/MaltInlineNode.py,f
+BlenderMalt/MaltNodes/Nodes/MaltStructNode.py,f
+BlenderMalt/MaltNodes/_init_.py,f
+BlenderMalt/MaltPipeline.py,f
+BlenderMalt/MaltProperties.py,f
+BlenderMalt/MaltRenderEngine.py,f
+BlenderMalt/MaltTextures.py,f
+BlenderMalt/MaltUtils.py,f
+BlenderMalt/__init__.py,f
+BlenderMalt/readme.md,f
+Bridge,d
+Bridge/Client_API.py,f
+Bridge/Docs.py,f
+Bridge/Material.py,f
+Bridge/Mesh.py,f
+Bridge/Proxys.py,f
+Bridge/Server.py,f
+Bridge/Texture.py,f
+Bridge/__init__.py,f
+Bridge/ipc,d
+Bridge/ipc/CMakeLists.txt,f
+Bridge/ipc/__init__.py,f
+Bridge/ipc/build.py,f
+Bridge/ipc/ipc.c,f
+Bridge/ipc/ipc.h,f
+Bridge/renderdoc,d
+Bridge/renderdoc/CMakeLists.txt,f
+Bridge/renderdoc/__init__.py,f
+Bridge/renderdoc/build.py,f
+Bridge/renderdoc/renderdoc_app.h,f
+Bridge/renderdoc/renderdoc_wrapper.c,f
+LICENSE,f
+LICENSE - DEPENDENCIES,f
+LICENSE - DEPENDENCIES (FULL TEXT),f
+Malt,d
+Malt/GL,d
+Malt/GL/GL.py,f
+Malt/GL/GLSLEval.py,f
+Malt/GL/GLSLParser,d
+Malt/GL/GLSLParser/CMakeLists.txt,f
+Malt/GL/GLSLParser/build.py,f
+Malt/GL/GLSLParser/external,d
+Malt/GL/GLSLParser/external/CMakeLists.txt,f
+Malt/GL/GLSLParser/external/PEGTL-LICENSE,f
+Malt/GL/GLSLParser/external/rapidjson-LICENSE,f
+Malt/GL/GLSLParser/src,d
+Malt/GL/GLSLParser/src/main.cpp,f
+Malt/GL/Mesh.py,f
+Malt/GL/RenderTarget.py,f
+Malt/GL/Shader.py,f
+Malt/GL/Texture.py,f
+Malt/GL/readme.md,f
+Malt/Nodes,d
+Malt/Nodes/LineRender.py,f
+Malt/Nodes/SceneFilter.py,f
+Malt/Nodes/SuperSamplingAA.py,f
+Malt/Pipeline.py,f
+Malt/PipelineGraph.py,f
+Malt/PipelineNode.py,f
+Malt/PipelineParameters.py,f
+Malt/PipelinePlugin.py,f
+Malt/Pipelines,d
+Malt/Pipelines/MiniPipeline,d
+Malt/Pipelines/MiniPipeline/MiniPipeline.py,f
+Malt/Pipelines/NPR_Pipeline,d
+Malt/Pipelines/NPR_Pipeline/Defaults,d
+Malt/Pipelines/NPR_Pipeline/Defaults/defaults.blend,f
+Malt/Pipelines/NPR_Pipeline/NPR_LightShaders.py,f
+Malt/Pipelines/NPR_Pipeline/NPR_Lighting.py,f
+Malt/Pipelines/NPR_Pipeline/NPR_Pipeline.py,f
+Malt/Pipelines/NPR_Pipeline/Nodes,d
+Malt/Pipelines/NPR_Pipeline/Nodes/Render,d
+Malt/Pipelines/NPR_Pipeline/Nodes/Render/RenderLayers.py,f
+Malt/Pipelines/NPR_Pipeline/Nodes/Render/SceneLighting.py,f
+Malt/Pipelines/NPR_Pipeline/Nodes/Render/ScreenPass.py,f
+Malt/Pipelines/NPR_Pipeline/Nodes/RenderLayer,d
+Malt/Pipelines/NPR_Pipeline/Nodes/RenderLayer/MainPass.py,f
+Malt/Pipelines/NPR_Pipeline/Nodes/RenderLayer/PrePass.py,f
+Malt/Pipelines/NPR_Pipeline/Nodes/RenderLayer/ScreenPass.py,f
+Malt/Pipelines/NPR_Pipeline/Shaders,d
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_Intellisense.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_LightShader.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_MeshShader.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_Pipeline,d
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_Pipeline/NPR_Filters.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_Pipeline/NPR_Lighting.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_Pipeline/NPR_Mesh.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_Pipeline/NPR_Shading.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_Pipeline/NPR_Shading2.glsl,f
+Malt/Pipelines/NPR_Pipeline/Shaders/NPR_ScreenShader.glsl,f
+Malt/Render,d
+Malt/Render/Common.py,f
+Malt/Render/DepthToCompositeDepth.py,f
+Malt/Render/Lighting.py,f
+Malt/Render/Sampling.py,f
+Malt/Render/readme.md,f
+Malt/Scene.py,f
+Malt/Shaders,d
+Malt/Shaders/Common.glsl,f
+Malt/Shaders/Common,d
+Malt/Shaders/Common/Color.glsl,f
+Malt/Shaders/Common/Hash.glsl,f
+Malt/Shaders/Common/Mapping.glsl,f
+Malt/Shaders/Common/Math.glsl,f
+Malt/Shaders/Common/Matrix.glsl,f
+Malt/Shaders/Common/Normal.glsl,f
+Malt/Shaders/Common/Quaternion.glsl,f
+Malt/Shaders/Common/Transform.glsl,f
+Malt/Shaders/Filters,d
+Malt/Shaders/Filters/AO.glsl,f
+Malt/Shaders/Filters/Bevel.glsl,f
+Malt/Shaders/Filters/Blur.glsl,f
+Malt/Shaders/Filters/Curvature.glsl,f
+Malt/Shaders/Filters/JumpFlood.glsl,f
+Malt/Shaders/Filters/Kuwahara.glsl,f
+Malt/Shaders/Filters/Line.glsl,f
+Malt/Shaders/Filters/Sharpen.glsl,f
+Malt/Shaders/Filters/StructureTensor.glsl,f
+Malt/Shaders/Intellisense,d
+Malt/Shaders/Intellisense/intellisense.glsl,f
+Malt/Shaders/Lighting,d
+Malt/Shaders/Lighting/Lighting.glsl,f
+Malt/Shaders/Node Utils 2,d
+Malt/Shaders/Node Utils 2/Bool.glsl,f
+Malt/Shaders/Node Utils 2/Color.glsl,f
+Malt/Shaders/Node Utils 2/ColorBlend.glsl,f
+Malt/Shaders/Node Utils 2/Filter.glsl,f
+Malt/Shaders/Node Utils 2/Float.glsl,f
+Malt/Shaders/Node Utils 2/Input.glsl,f
+Malt/Shaders/Node Utils 2/Int.glsl,f
+Malt/Shaders/Node Utils 2/Mat4.glsl,f
+Malt/Shaders/Node Utils 2/Parameters.glsl,f
+Malt/Shaders/Node Utils 2/Texturing.glsl,f
+Malt/Shaders/Node Utils 2/Vec2.glsl,f
+Malt/Shaders/Node Utils 2/Vec3.glsl,f
+Malt/Shaders/Node Utils 2/Vec4.glsl,f
+Malt/Shaders/Node Utils 2/Vector.glsl,f
+Malt/Shaders/Node Utils 2/conversion.glsl,f
+Malt/Shaders/Node Utils 2/node_utils_2.glsl,f
+Malt/Shaders/Node Utils,d
+Malt/Shaders/Node Utils/bool.glsl,f
+Malt/Shaders/Node Utils/common.glsl,f
+Malt/Shaders/Node Utils/float.glsl,f
+Malt/Shaders/Node Utils/int.glsl,f
+Malt/Shaders/Node Utils/node_utils.glsl,f
+Malt/Shaders/Node Utils/packing.glsl,f
+Malt/Shaders/Node Utils/properties.glsl,f
+Malt/Shaders/Node Utils/sampler.glsl,f
+Malt/Shaders/Node Utils/vec2.glsl,f
+Malt/Shaders/Node Utils/vec3.glsl,f
+Malt/Shaders/Node Utils/vec4.glsl,f
+Malt/Shaders/Passes,d
+Malt/Shaders/Passes/BlendTexture.glsl,f
+Malt/Shaders/Passes/BlendTransparency.glsl,f
+Malt/Shaders/Passes/CopyTextures.glsl,f
+Malt/Shaders/Passes/DepthToBlenderDepth.glsl,f
+Malt/Shaders/Passes/JumpFlood.glsl,f
+Malt/Shaders/Passes/LineComposite.glsl,f
+Malt/Shaders/Passes/Unpack8bitTextures.glsl,f
+Malt/Shaders/Passes/sRGBConversion.glsl,f
+Malt/Shaders/Procedural,d
+Malt/Shaders/Procedural/Bayer.glsl,f
+Malt/Shaders/Procedural/Cell_Noise.glsl,f
+Malt/Shaders/Procedural/Cell_Noise.inl,f
+Malt/Shaders/Procedural/Fractal_Noise.glsl,f
+Malt/Shaders/Procedural/Fractal_Noise.inl,f
+Malt/Shaders/Procedural/Noise.glsl,f
+Malt/Shaders/Procedural/Noise.inl,f
+Malt/Shaders/SDF,d
+Malt/Shaders/SDF/SDF.glsl,f
+Malt/Shaders/Shading,d
+Malt/Shaders/Shading/BRDF.glsl,f
+Malt/Shaders/Shading/ShadingModels.glsl,f
+Malt/Shaders/readme.md,f
+Malt/SourceTranspiler.py,f
+Malt/Utils.py,f
+Malt/__init__.py,f
+Malt/readme.md,f
+README.md,f
+__init__.py,f
+docs,d
+docs/Documentation,d
+docs/Documentation/2022-02-16-16-45-47.png,f
+docs/Documentation/2022-02-16-17-05-31.png,f
+docs/Documentation/2022-02-16-17-08-23.png,f
+docs/Documentation/2022-02-16-17-20-18.png,f
+docs/Documentation/2022-02-23-16-58-56.png,f
+docs/Documentation/2022-02-23-17-03-18.png,f
+docs/Documentation/2022-02-23-17-11-03.png,f
+docs/Documentation/2022-02-25-19-56-34.png,f
+docs/Documentation/2022-02-25-20-18-44.png,f
+docs/Documentation/2022-03-21-15-36-42.png,f
+docs/Documentation/2022-03-21-15-58-04.png,f
+docs/Documentation/2022-03-21-18-05-53.png,f
+docs/Documentation/2022-03-21-18-11-27.png,f
+docs/Documentation/2022-03-21-18-12-34.png,f
+docs/Documentation/2022-03-21-18-17-30.png,f
+docs/Documentation/2022-03-21-19-27-33.png,f
+docs/Documentation/2022-03-21-19-36-40.png,f
+docs/Documentation/2022-04-02-17-34-35.png,f
+docs/Documentation/2022-04-02-17-35-20.png,f
+docs/Documentation/2022-04-02-17-36-17.png,f
+docs/Documentation/2022-04-02-18-02-24.png,f
+docs/Documentation/Getting Started.md,f
+docs/Documentation/Graphs.md,f
+docs/Documentation/Plugins.md,f
+docs/Documentation/Settings.md,f
+docs/Documentation/Tooling.md,f
+docs/Documentation/mesh-passes.svg,f
+docs/Documentation/parameter-override.gif,f
+docs/FAQ.md,f
+docs/From-Nodes-To-Code,d
+docs/From-Nodes-To-Code/From-Nodes-To-Code.md,f
+docs/From-Nodes-To-Code/all-together.png,f
+docs/From-Nodes-To-Code/flat-color.png,f
+docs/From-Nodes-To-Code/lighting.png,f
+docs/From-Nodes-To-Code/starting-point.png,f
+docs/From-Nodes-To-Code/textures.png,f
+docs/Setup-BlenderMalt-for-Development.md,f
+docs/extra,d
+docs/extra/extra.css,f
+docs/extra/extra.js,f
+docs/images,d
+docs/images/become_a_patron.png,f
+docs/images/creativeshrimp_logo.png,f
+docs/images/cube-solid.svg,f
+docs/index.md,f
+docs/overrides,d
+docs/overrides/partials,d
+docs/overrides/partials/_footer.html,f
+docs/reference,d
+docs/reference/Light-graph.md,f
+docs/reference/Mesh-graph.md,f
+docs/reference/Render Layer-graph.md,f
+docs/reference/Render-graph.md,f
+docs/reference/Screen-graph.md,f
+docs/reference/settings.md,f
+mkdocs,d
+mkdocs/mkdocs.yml,f
+mkdocs/netlify.toml,f
+mkdocs/requirements.txt,f
+plugins,d
+plugins/Experimental,d
+plugins/Experimental/RenderLayer,d
+plugins/Experimental/RenderLayer/OpaqueLayer.py,f
+plugins/Experimental/__init__.py,f
+plugins/PluginExample,d
+plugins/PluginExample/Shaders,d
+plugins/PluginExample/Shaders/PluginExample.glsl,f
+plugins/PluginExample/__init__.py,f
+scripts,d
+scripts/PatchDependencies,d
+scripts/PatchDependencies/mcpp-Darwin,f
+scripts/PatchDependencies/mcpp-Linux,f
+scripts/PatchDependencies/mcpp-Windows.exe,f
+scripts/build_intellisense_glsl.py,f
+scripts/format.py,f
+scripts/generate_conversion_nodes.py,f
+scripts/generate_license_dependencies_full.py,f
+scripts/get_glslang.py,f
+scripts/install_dependencies.py,f
+scripts/print_pixel_formats.py,f
+scripts/settings.json,f
+scripts/setup_blender_addon.py,f

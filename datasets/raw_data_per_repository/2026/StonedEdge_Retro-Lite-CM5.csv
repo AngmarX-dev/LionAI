@@ -1,0 +1,553 @@
+.gitignore,f
+ATTiny84_power,d
+ATTiny84_power/.clang-format,f
+ATTiny84_power/.gitignore,f
+ATTiny84_power/.vscode,d
+ATTiny84_power/.vscode/extensions.json,f
+ATTiny84_power/platformio.ini,f
+ATTiny84_power/src,d
+ATTiny84_power/src/bq24292i.cpp,f
+ATTiny84_power/src/bq24292i.h,f
+ATTiny84_power/src/main.cpp,f
+ET055FH06-GT,d
+ET055FH06-GT/ET055FH06-GT-Timings.xlsx,f
+ET055FH06-GT/ET055FH06-GT.pdf,f
+ET055FH06-GT/Flex v2.brd,f
+ET055FH06-GT/Flex v2.sch,f
+ET055FH06-GT/Flex v2_2024-09-17_Y83.zip,f
+ET055FH06-GT/Flex v2_2024-09-18.zip,f
+HID-Controller,d
+HID-Controller/.gitignore,f
+HID-Controller/.vscode,d
+HID-Controller/.vscode/extensions.json,f
+HID-Controller/.vscode/settings.json,f
+HID-Controller/patched,d
+HID-Controller/patched/USBCore.cpp,f
+HID-Controller/patched/retrolitecm5.json,f
+HID-Controller/platformio.ini,f
+HID-Controller/src,d
+HID-Controller/src/ATMEGA32u4.cpp,f
+HID-Controller/src/Multiaxis.cpp,f
+HID-Controller/src/Multiaxis.h,f
+HID-Controller/src/calibration.cpp,f
+KD055HDFIA001-C001A,d
+KD055HDFIA001-C001A/KD055HDFIA001-C001A Datasheet.pdf,f
+KD055HDFIA001-C001A/KD055HDFIA001-C001A- 5.5 Inch MIPI (Radxa CM5 Driver Board) - Gerbers.zip,f
+KD055HDFIA001-C001A/KD055HDFIA001-C001A- 5.5 Inch MIPI (Radxa CM5 Driver Board).brd,f
+KD055HDFIA001-C001A/KD055HDFIA001-C001A- 5.5 Inch MIPI (Radxa CM5 Driver Board).sch,f
+LICENSE,f
+README.md,f
+armbian,d
+armbian/config,d
+armbian/config/boards,d
+armbian/config/boards/retroled-cm5.csc,f
+armbian/defconfig.patch,f
+armbian/lib,d
+armbian/lib/functions,d
+armbian/lib/functions/artifacts,d
+armbian/lib/functions/artifacts/artifact-retrolite-plymouth-theme.sh,f
+armbian/lib/functions/compilation,d
+armbian/lib/functions/compilation/packages,d
+armbian/lib/functions/compilation/packages/retrolite-plymouth-theme-deb.sh,f
+armbian/packages,d
+armbian/packages/plymouth-theme-retrolite,d
+armbian/packages/plymouth-theme-retrolite/bullet.png,f
+armbian/packages/plymouth-theme-retrolite/capslock.png,f
+armbian/packages/plymouth-theme-retrolite/debian,d
+armbian/packages/plymouth-theme-retrolite/debian/postinst,f
+armbian/packages/plymouth-theme-retrolite/debian/postrm,f
+armbian/packages/plymouth-theme-retrolite/debian/prerm,f
+armbian/packages/plymouth-theme-retrolite/entry.png,f
+armbian/packages/plymouth-theme-retrolite/keyboard.png,f
+armbian/packages/plymouth-theme-retrolite/keymap-render.png,f
+armbian/packages/plymouth-theme-retrolite/lock.png,f
+armbian/packages/plymouth-theme-retrolite/retrolite-logo.png,f
+armbian/packages/plymouth-theme-retrolite/retrolite.plymouth,f
+armbian/packages/plymouth-theme-retrolite/spinner.gif,f
+armbian/packages/plymouth-theme-retrolite/watermark.png,f
+armbian/patch,d
+armbian/patch/u-boot,d
+armbian/patch/u-boot/legacy,d
+armbian/patch/u-boot/legacy/u-boot-radxa-rk35xx,d
+armbian/patch/u-boot/legacy/u-boot-radxa-rk35xx/defconfig,d
+armbian/patch/u-boot/legacy/u-boot-radxa-rk35xx/defconfig/retroled-cm5-rk3588s_defconfig,f
+armbian/patch/u-boot/legacy/u-boot-radxa-rk35xx/dt,d
+armbian/patch/u-boot/legacy/u-boot-radxa-rk35xx/dt/rk3588s-retroled-cm5.dts,f
+armbian/retrolite.patch,f
+armbian/userpatches,d
+armbian/userpatches/customize-image.sh,f
+armbian/userpatches/kernel,d
+armbian/userpatches/kernel/archive,d
+armbian/userpatches/kernel/archive/rockchip64-7.0,d
+armbian/userpatches/kernel/archive/rockchip64-7.0/0001-Add-support-for-Raydium-RM67199-display-panel.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/0002-Add-Goodix-gtx8-driver-support-for-GT9886-touch-pane.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/0003-Panthor-1GHz.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/0004-MAX17055-EZ-Config.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/0005-Multiaxis.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/0006-ASoC-simple-card-add-optional-hp-pin-name-for-hp_jac.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/0007-ASoC-hdmi-codec-skip-startup-when-monitor-unplugged.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/0008-clk-rockchip-rk3588-allow-DCLK_VOP3-to-retune-parent.patch,f
+armbian/userpatches/kernel/archive/rockchip64-7.0/dt,d
+armbian/userpatches/kernel/archive/rockchip64-7.0/dt/rk3588s-retroled-cm5.dts,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1,d
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0001-Fix-headphone-jack.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0002-Multiaxis.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0003-MAX17055-EZ-Config.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0004-Fix-gpio-poweroff.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0005-add-ion-allocator.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0006-increase-cma.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0012-add-retroled-cm5.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0013-add-rm67199.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/0014-add-goodix-gtx8.patch,f
+armbian/userpatches/kernel/rk35xx-vendor-6.1/9991-MALI-rockchip-upgrade-bifrost-DDK-to-g21p0-01eac0-fr.patch,f
+armbian/userpatches/overlay,d
+armbian/userpatches/overlay/boost.sh,f
+armbian/userpatches/overlay/fhdtouch.dts,f
+armbian/userpatches/overlay/gl4es,d
+armbian/userpatches/overlay/gl4es/libGL.so.1,f
+armbian/userpatches/overlay/goodix_cfg_group.bin,f
+armbian/userpatches/overlay/libdri2to3.so,f
+armbian/userpatches/overlay/libmali,d
+armbian/userpatches/overlay/libmali/wayland,d
+armbian/userpatches/overlay/libmali/wayland/libEGL.so,f
+armbian/userpatches/overlay/libmali/wayland/libEGL.so.1,f
+armbian/userpatches/overlay/libmali/wayland/libGLESv1_CM.so,f
+armbian/userpatches/overlay/libmali/wayland/libGLESv1_CM.so.1,f
+armbian/userpatches/overlay/libmali/wayland/libGLESv2.so,f
+armbian/userpatches/overlay/libmali/wayland/libGLESv2.so.2,f
+armbian/userpatches/overlay/libmali/wayland/libMali.so,f
+armbian/userpatches/overlay/libmali/wayland/libMali.so.1,f
+armbian/userpatches/overlay/libmali/wayland/libMaliOpenCL.so,f
+armbian/userpatches/overlay/libmali/wayland/libMaliOpenCL.so.1,f
+armbian/userpatches/overlay/libmali/wayland/libgbm.so,f
+armbian/userpatches/overlay/libmali/wayland/libgbm.so.1,f
+armbian/userpatches/overlay/libmali/wayland/libmali-valhall-g610-g13p0-wayland-gbm.so,f
+armbian/userpatches/overlay/libmali/wayland/libmali-valhall-g610-g6p0-wayland-gbm.so,f
+armbian/userpatches/overlay/libmali/wayland/libmali.so,f
+armbian/userpatches/overlay/libmali/wayland/libmali.so.1,f
+armbian/userpatches/overlay/libmali/wayland/libmali.so.1.9.0,f
+armbian/userpatches/overlay/libmali/wayland/libwayland-egl.so,f
+armbian/userpatches/overlay/libmali/wayland/libwayland-egl.so.1,f
+armbian/userpatches/overlay/libmali/x11,d
+armbian/userpatches/overlay/libmali/x11/libEGL.so,f
+armbian/userpatches/overlay/libmali/x11/libEGL.so.1,f
+armbian/userpatches/overlay/libmali/x11/libGLESv1_CM.so,f
+armbian/userpatches/overlay/libmali/x11/libGLESv1_CM.so.1,f
+armbian/userpatches/overlay/libmali/x11/libGLESv2.so,f
+armbian/userpatches/overlay/libmali/x11/libGLESv2.so.2,f
+armbian/userpatches/overlay/libmali/x11/libMali.so,f
+armbian/userpatches/overlay/libmali/x11/libMali.so.1,f
+armbian/userpatches/overlay/libmali/x11/libMaliOpenCL.so,f
+armbian/userpatches/overlay/libmali/x11/libMaliOpenCL.so.1,f
+armbian/userpatches/overlay/libmali/x11/libOpenCL.so.1,f
+armbian/userpatches/overlay/libmali/x11/libgbm.so,f
+armbian/userpatches/overlay/libmali/x11/libgbm.so.1,f
+armbian/userpatches/overlay/libmali/x11/libmali-valhall-g610-g13p0-x11-gbm.so,f
+armbian/userpatches/overlay/libmali/x11/libmali.so,f
+armbian/userpatches/overlay/libmali/x11/libmali.so.1,f
+armbian/userpatches/overlay/libmali/x11/libmali.so.1.9.0,f
+armbian/userpatches/overlay/malirun.sh,f
+armbian/userpatches/overlay/malirun_wayland.sh,f
+armbian/userpatches/overlay/malirun_x11.sh,f
+armbian/userpatches/overlay/powersave.sh,f
+armbian/userpatches/overlay/vulkan,d
+armbian/userpatches/overlay/vulkan/etc,d
+armbian/userpatches/overlay/vulkan/etc/udev,d
+armbian/userpatches/overlay/vulkan/etc/udev/rules.d,d
+armbian/userpatches/overlay/vulkan/etc/udev/rules.d/98-ion-allocator.rules,f
+armbian/userpatches/overlay/vulkan/etc/vulkan,d
+armbian/userpatches/overlay/vulkan/etc/vulkan/implicit_layer.d,d
+armbian/userpatches/overlay/vulkan/etc/vulkan/implicit_layer.d/VkLayer_window_system_integration.json,f
+armbian/userpatches/overlay/vulkan/etc/vulkan/implicit_layer.d/libVkLayer_window_system_integration.so,f
+armbian/userpatches/overlay/vulkan/libmali-valhall-g610-g13p0-wayland-gbm_1.9-1_arm64.deb,f
+armbian/userpatches/overlay/vulkan/sync.patch,f
+armbian/userpatches/overlay/vulkan/usr,d
+armbian/userpatches/overlay/vulkan/usr/lib,d
+armbian/userpatches/overlay/vulkan/usr/lib/aarch64-linux-gnu,d
+armbian/userpatches/overlay/vulkan/usr/lib/aarch64-linux-gnu/libMaliVulkan.so,f
+armbian/userpatches/overlay/vulkan/usr/lib/aarch64-linux-gnu/libMaliVulkan.so.1,f
+armbian/userpatches/overlay/vulkan/usr/lib/aarch64-linux-gnu/libmali-valhall-g610-g6p0-wayland-gbm-vulkan.so,f
+armbian/userpatches/overlay/vulkan/usr/lib/firmware,d
+armbian/userpatches/overlay/vulkan/usr/lib/firmware/mali_csffw.bin,f
+armbian/userpatches/overlay/vulkan/usr/local,d
+armbian/userpatches/overlay/vulkan/usr/local/share,d
+armbian/userpatches/overlay/vulkan/usr/local/share/vulkan,d
+armbian/userpatches/overlay/vulkan/usr/local/share/vulkan/icd.d,d
+armbian/userpatches/overlay/vulkan/usr/local/share/vulkan/icd.d/mali.json,f
+armbian/userpatches/overlay/vulkan/vkmark.patch,f
+cm5_carrier_pcb,d
+cm5_carrier_pcb/README.md,f
+cm5_carrier_pcb/Retro Lite CM5 Fan FFC.brd,f
+cm5_carrier_pcb/Retro Lite CM5 Fan FFC.sch,f
+cm5_carrier_pcb/Retro Lite CM5 Fan FFC_2024-05-10.zip,f
+cm5_carrier_pcb/RetroLiteCM5IOFinal_v3.brd,f
+cm5_carrier_pcb/RetroLiteCM5IOFinal_v3.sch,f
+cm5_carrier_pcb/RetroLiteCM5IOFinal_v3_2025-09-09.zip,f
+cm5_carrier_pcb/RetroLiteCM5IOFinal_v3_Schematic.pdf,f
+cm5_carrier_pcb/Retro_Lite_CM5_IO_X2.2_BOM.csv,f
+cm5_carrier_pcb/Retro_Lite_CM5_IO_X2.2_CPL.csv,f
+enclosure,d
+enclosure/README.md,f
+enclosure/STEP,d
+enclosure/STEP/.placeholder,f
+enclosure/STL_V2,d
+enclosure/STL_V2/A.stl,f
+enclosure/STL_V2/B.stl,f
+enclosure/STL_V2/Battery Bracket (5000mAh).stl,f
+enclosure/STL_V2/Battery Bracket (8000mAh).stl,f
+enclosure/STL_V2/Button Mould CM5.stl,f
+enclosure/STL_V2/Button Rotation Stopper Bracket.stl,f
+enclosure/STL_V2/Button Spacers.stl,f
+enclosure/STL_V2/Case Front (OLED) - Fix outer surface face.stl,f
+enclosure/STL_V2/Case Front (OLED).stl,f
+enclosure/STL_V2/Case Front.stl,f
+enclosure/STL_V2/Case Rear (Smaller Vent Holes).stl,f
+enclosure/STL_V2/Case Rear - Vent.stl,f
+enclosure/STL_V2/Case Rear Snap-Offs v2.stl,f
+enclosure/STL_V2/Case Rear.stl,f
+enclosure/STL_V2/Case Rear_Snap Off.stl,f
+enclosure/STL_V2/DPAD.stl,f
+enclosure/STL_V2/Fan Bracket.stl,f
+enclosure/STL_V2/Left Speaker Chamber Assembly.stl,f
+enclosure/STL_V2/Left Speaker Chamber Bottom.stl,f
+enclosure/STL_V2/Left Speaker Chamber Top.stl,f
+enclosure/STL_V2/Left Speaker Cover.stl,f
+enclosure/STL_V2/Minus Hotkey.stl,f
+enclosure/STL_V2/Plus Hotkey.stl,f
+enclosure/STL_V2/Power Button.stl,f
+enclosure/STL_V2/Rear Trigger Bracket .stl,f
+enclosure/STL_V2/Rear Trigger Bracket Mirror.stl,f
+enclosure/STL_V2/Rear Trigger Mirror.stl,f
+enclosure/STL_V2/Rear Trigger.stl,f
+enclosure/STL_V2/Rear_Fixed_Hole_Placement.stl,f
+enclosure/STL_V2/Right Speaker Chamber Assembly.stl,f
+enclosure/STL_V2/Right Speaker Chamber Bottom.stl,f
+enclosure/STL_V2/Right Speaker Chamber Top.stl,f
+enclosure/STL_V2/Right Speaker Cover.stl,f
+enclosure/STL_V2/Select.stl,f
+enclosure/STL_V2/Silicone_Membrane_Mold_Lower.stl,f
+enclosure/STL_V2/Silicone_Membrane_Mold_Upper.stl,f
+enclosure/STL_V2/Start.stl,f
+enclosure/STL_V2/Trigger Mirror.stl,f
+enclosure/STL_V2/Trigger.stl,f
+enclosure/STL_V2/Trigger_Spacer.stl,f
+enclosure/STL_V2/Volume Buttons.stl,f
+enclosure/STL_V2/X.stl,f
+enclosure/STL_V2/Y.stl,f
+enclosure/STL_V3,d
+enclosure/STL_V3/placeholder.txt,f
+enclosure/Solidworks,d
+enclosure/Solidworks/1054500101 v1.SLDPRT,f
+enclosure/Solidworks/436333033816 v1.SLDPRT,f
+enclosure/Solidworks/5.5_ Touch Display MIPI-3.SLDPRT,f
+enclosure/Solidworks/5.5_ Touch Display MIPI-4.SLDPRT,f
+enclosure/Solidworks/5.5_ Touch Display MIPI-5.SLDPRT,f
+enclosure/Solidworks/5.5_ Touch Display MIPI.SLDASM,f
+enclosure/Solidworks/5000mah battery.SLDPRT,f
+enclosure/Solidworks/502570-0893 v1.SLDPRT,f
+enclosure/Solidworks/5034801700 v1.SLDPRT,f
+enclosure/Solidworks/5040500491 v1.SLDASM,f
+enclosure/Solidworks/5040500491.SLDPRT,f
+enclosure/Solidworks/505110-0592 v1.SLDPRT,f
+enclosure/Solidworks/505110-3091 v1.SLDPRT,f
+enclosure/Solidworks/5051100892 v1.SLDPRT,f
+enclosure/Solidworks/9774025243R (rev1) v1.SLDPRT,f
+enclosure/Solidworks/ANT2.SLDPRT,f
+enclosure/Solidworks/ASPI-0630HI v1.SLDPRT,f
+enclosure/Solidworks/AX210 PCIe Card-0.SLDPRT,f
+enclosure/Solidworks/AX210 PCIe Card-1.SLDPRT,f
+enclosure/Solidworks/AX210 PCIe Card-2.SLDPRT,f
+enclosure/Solidworks/AX210 PCIe Card.SLDASM,f
+enclosure/Solidworks/Assembly Center Components.SLDASM,f
+enclosure/Solidworks/Assembly Left PCB Controller.SLDASM,f
+enclosure/Solidworks/Assembly Retro Lite CM5_1.SLDASM,f
+enclosure/Solidworks/Assembly Right PCB Controller.SLDASM,f
+enclosure/Solidworks/BODY-QFN.SLDPRT,f
+enclosure/Solidworks/Battery Bracket_1.SLDPRT,f
+enclosure/Solidworks/Board (38).SLDPRT,f
+enclosure/Solidworks/Board (39).SLDPRT,f
+enclosure/Solidworks/Board_Geoms.SLDASM,f
+enclosure/Solidworks/Board_outline(1).SLDPRT,f
+enclosure/Solidworks/Board_outline.SLDPRT,f
+enclosure/Solidworks/C1.SLDPRT,f
+enclosure/Solidworks/C10.SLDPRT,f
+enclosure/Solidworks/C105.SLDPRT,f
+enclosure/Solidworks/CTP.SLDPRT,f
+enclosure/Solidworks/CUI_DEVICES_SJ-43516-SMT-TR.SLDPRT,f
+enclosure/Solidworks/Case Front_2.SLDPRT,f
+enclosure/Solidworks/Case Rear_2.SLDPRT,f
+enclosure/Solidworks/Case Rear_5.SLDPRT,f
+enclosure/Solidworks/Cast Top Trigger Button_1.SLDPRT,f
+enclosure/Solidworks/Component400.SLDPRT,f
+enclosure/Solidworks/Component401.SLDPRT,f
+enclosure/Solidworks/Component403.SLDPRT,f
+enclosure/Solidworks/Component404.SLDPRT,f
+enclosure/Solidworks/Component405.SLDPRT,f
+enclosure/Solidworks/Component406.SLDPRT,f
+enclosure/Solidworks/Component407.SLDPRT,f
+enclosure/Solidworks/Component408.SLDPRT,f
+enclosure/Solidworks/Component409.SLDPRT,f
+enclosure/Solidworks/Component410.SLDPRT,f
+enclosure/Solidworks/Component411.SLDPRT,f
+enclosure/Solidworks/Component412.SLDPRT,f
+enclosure/Solidworks/Component413.SLDPRT,f
+enclosure/Solidworks/Component414.SLDPRT,f
+enclosure/Solidworks/Component415.SLDPRT,f
+enclosure/Solidworks/Component417.SLDPRT,f
+enclosure/Solidworks/Component418.SLDPRT,f
+enclosure/Solidworks/Component419.SLDPRT,f
+enclosure/Solidworks/Component420.SLDPRT,f
+enclosure/Solidworks/Component421.SLDPRT,f
+enclosure/Solidworks/Component422.SLDPRT,f
+enclosure/Solidworks/Component423.SLDPRT,f
+enclosure/Solidworks/Component424.SLDPRT,f
+enclosure/Solidworks/Component425.SLDPRT,f
+enclosure/Solidworks/Component426.SLDPRT,f
+enclosure/Solidworks/Component428.SLDPRT,f
+enclosure/Solidworks/Component429.SLDPRT,f
+enclosure/Solidworks/Component430.SLDPRT,f
+enclosure/Solidworks/Component431.SLDPRT,f
+enclosure/Solidworks/Component433.SLDPRT,f
+enclosure/Solidworks/Component434.SLDPRT,f
+enclosure/Solidworks/Component435.SLDPRT,f
+enclosure/Solidworks/Component436.SLDPRT,f
+enclosure/Solidworks/Component437.SLDPRT,f
+enclosure/Solidworks/Component438.SLDPRT,f
+enclosure/Solidworks/Component439.SLDPRT,f
+enclosure/Solidworks/Component440.SLDPRT,f
+enclosure/Solidworks/Component442.SLDPRT,f
+enclosure/Solidworks/Component443.SLDPRT,f
+enclosure/Solidworks/Component445.SLDPRT,f
+enclosure/Solidworks/Component446.SLDPRT,f
+enclosure/Solidworks/Component447.SLDPRT,f
+enclosure/Solidworks/Component448.SLDPRT,f
+enclosure/Solidworks/Component449.SLDPRT,f
+enclosure/Solidworks/Component450.SLDPRT,f
+enclosure/Solidworks/Component451.SLDPRT,f
+enclosure/Solidworks/Component452.SLDPRT,f
+enclosure/Solidworks/Component453.SLDPRT,f
+enclosure/Solidworks/Component455.SLDPRT,f
+enclosure/Solidworks/Component456.SLDPRT,f
+enclosure/Solidworks/Component457.SLDPRT,f
+enclosure/Solidworks/Component458.SLDPRT,f
+enclosure/Solidworks/Component460.SLDPRT,f
+enclosure/Solidworks/Component461.SLDPRT,f
+enclosure/Solidworks/Component462.SLDPRT,f
+enclosure/Solidworks/Component463.SLDPRT,f
+enclosure/Solidworks/Component464.SLDPRT,f
+enclosure/Solidworks/Component465.SLDPRT,f
+enclosure/Solidworks/Component466.SLDPRT,f
+enclosure/Solidworks/Component467.SLDPRT,f
+enclosure/Solidworks/Component468.SLDPRT,f
+enclosure/Solidworks/Component469.SLDPRT,f
+enclosure/Solidworks/Component470.SLDPRT,f
+enclosure/Solidworks/Component471.SLDPRT,f
+enclosure/Solidworks/Component472.SLDPRT,f
+enclosure/Solidworks/Component473.SLDPRT,f
+enclosure/Solidworks/Cover.SLDPRT,f
+enclosure/Solidworks/D1.SLDPRT,f
+enclosure/Solidworks/DF40C-100DS.SLDPRT,f
+enclosure/Solidworks/ED8144.SLDPRT,f
+enclosure/Solidworks/ED8147.SLDPRT,f
+enclosure/Solidworks/EMP_Models.SLDASM,f
+enclosure/Solidworks/FB1.SLDPRT,f
+enclosure/Solidworks/FB5.SLDPRT,f
+enclosure/Solidworks/FB9.SLDPRT,f
+enclosure/Solidworks/FRAME-RNQ0040A.SLDPRT,f
+enclosure/Solidworks/Frame.SLDPRT,f
+enclosure/Solidworks/Heatsink-V2 v1.SLDPRT,f
+enclosure/Solidworks/Housing.SLDPRT,f
+enclosure/Solidworks/Housing2.SLDPRT,f
+enclosure/Solidworks/J1.SLDPRT,f
+enclosure/Solidworks/J90033.SLDPRT,f
+enclosure/Solidworks/L1.SLDPRT,f
+enclosure/Solidworks/L10.SLDPRT,f
+enclosure/Solidworks/L13.SLDPRT,f
+enclosure/Solidworks/L2.SLDPRT,f
+enclosure/Solidworks/LED1.SLDPRT,f
+enclosure/Solidworks/M1.SLDPRT,f
+enclosure/Solidworks/MPU-6050--3DModel-STEP-1 v1.SLDPRT,f
+enclosure/Solidworks/Micro SD-Card.SLDPRT,f
+enclosure/Solidworks/Mini HDMI 685119136923(1).SLDASM,f
+enclosure/Solidworks/Mini HDMI 685119136923.SLDASM,f
+enclosure/Solidworks/Minus Button_1.SLDPRT,f
+enclosure/Solidworks/MirrorCast Top Trigger Button_1.SLDPRT,f
+enclosure/Solidworks/MirrorSpeaker Assembly (2).SLDASM,f
+enclosure/Solidworks/MirrorSpeaker Duct (2).SLDPRT,f
+enclosure/Solidworks/MirrorSpeaker Duct Lower (2).SLDPRT,f
+enclosure/Solidworks/MirrorTrigger Mount_1.SLDPRT,f
+enclosure/Solidworks/MirrorZR Trigger_1.SLDPRT,f
+enclosure/Solidworks/NuckDeck A_1.SLDPRT,f
+enclosure/Solidworks/NuckDeck B_1.SLDPRT,f
+enclosure/Solidworks/NuckDeck X_1.SLDPRT,f
+enclosure/Solidworks/NuckDeck Y_1.SLDPRT,f
+enclosure/Solidworks/PCIe Slot  v1.SLDPRT,f
+enclosure/Solidworks/Pin1.SLDPRT,f
+enclosure/Solidworks/Pin2.SLDPRT,f
+enclosure/Solidworks/Plus_Button_1.SLDPRT,f
+enclosure/Solidworks/Power-Volume Button-On_Off.SLDPRT,f
+enclosure/Solidworks/Printed-Speaker-Duct-Lid v1.SLDPRT,f
+enclosure/Solidworks/Printed-Speaker-Duct-Lid-Mirrored v1.SLDPRT,f
+enclosure/Solidworks/Q4.SLDPRT,f
+enclosure/Solidworks/Q5.SLDPRT,f
+enclosure/Solidworks/QFN_GEFLRV_CIR v1.SLDPRT,f
+enclosure/Solidworks/R1.SLDPRT,f
+enclosure/Solidworks/R24.SLDPRT,f
+enclosure/Solidworks/R9216.SLDPRT,f
+enclosure/Solidworks/RESET (rev1) v1.SLDASM,f
+enclosure/Solidworks/RNQ0040A v1.SLDASM,f
+enclosure/Solidworks/RP2040_QFN_PACKAGE v1.SLDPRT,f
+enclosure/Solidworks/Radxa CM3.SLDASM,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-10.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-11.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-12.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-13.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-14.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-15.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-16.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-17.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-18.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-6.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-7.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-8.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest)-9.SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 (Latest).SLDPRT,f
+enclosure/Solidworks/Retro Lite CM5 Carrier Board_CM5IO_Mapping_X2.0 v3.SLDASM,f
+enclosure/Solidworks/Retrolite CM5 LCPCB v2 v1 (4).SLDASM,f
+enclosure/Solidworks/Retrolite CM5 RCPCB v1 - RP2040 v2.SLDASM,f
+enclosure/Solidworks/Select_Button_1.SLDPRT,f
+enclosure/Solidworks/Shielding.SLDPRT,f
+enclosure/Solidworks/Silicone Button Cap_ABXY.SLDPRT,f
+enclosure/Solidworks/Silicone Button Cap_Circle.SLDPRT,f
+enclosure/Solidworks/Silicone Button Cap_DPAD.SLDPRT,f
+enclosure/Solidworks/Silicone Button Cap_Square.SLDPRT,f
+enclosure/Solidworks/Single Silicone Cap.SLDPRT,f
+enclosure/Solidworks/Speaker Assembly.SLDASM,f
+enclosure/Solidworks/Speaker Duct Lower.SLDPRT,f
+enclosure/Solidworks/Speaker Duct.SLDPRT,f
+enclosure/Solidworks/Start_Button_1.SLDPRT,f
+enclosure/Solidworks/Stem.SLDPRT,f
+enclosure/Solidworks/Switch Joystick Blank.SLDPRT,f
+enclosure/Solidworks/Switch Lite D-Pad_1.SLDPRT,f
+enclosure/Solidworks/Switch Lite Fan_1.SLDPRT,f
+enclosure/Solidworks/TP1.SLDPRT,f
+enclosure/Solidworks/TPD4E05U06DQAR--3DModel-STEP-56544 v1.SLDPRT,f
+enclosure/Solidworks/TPS65987DDHRSHR--3DModel-STEP-56544 v1.SLDPRT,f
+enclosure/Solidworks/TSIC 306 SOP-8--3DModel-STEP-510211 v1.SLDPRT,f
+enclosure/Solidworks/Terminal.SLDPRT,f
+enclosure/Solidworks/Trigger Mount_1.SLDPRT,f
+enclosure/Solidworks/U1.SLDPRT,f
+enclosure/Solidworks/U2.SLDPRT,f
+enclosure/Solidworks/U3.SLDPRT,f
+enclosure/Solidworks/U4300.SLDPRT,f
+enclosure/Solidworks/U4301.SLDPRT,f
+enclosure/Solidworks/U4302.SLDPRT,f
+enclosure/Solidworks/U5.SLDPRT,f
+enclosure/Solidworks/U7.SLDPRT,f
+enclosure/Solidworks/U8.SLDPRT,f
+enclosure/Solidworks/U9.SLDPRT,f
+enclosure/Solidworks/User Library-CR1225 v1.SLDASM,f
+enclosure/Solidworks/VLCF4020T-220MR56--3DModel-STEP-56544 v1.SLDPRT,f
+enclosure/Solidworks/VLP-350-F.SLDPRT,f
+enclosure/Solidworks/Volume Buttons.SLDPRT,f
+enclosure/Solidworks/Y1.SLDPRT,f
+enclosure/Solidworks/Y4.SLDPRT,f
+enclosure/Solidworks/ZR Trigger_1.SLDPRT,f
+enclosure/Solidworks/battery bracket cover.SLDPRT,f
+enclosure/Solidworks/battery bracket_3.SLDPRT,f
+enclosure/Solidworks/dualtact_BBStore v1.SLDPRT,f
+enclosure/Solidworks/fan bracket_2.SLDPRT,f
+enclosure/Solidworks/keystone-PN1072TR v1.SLDPRT,f
+enclosure/Solidworks/new battery.SLDPRT,f
+enclosure/Solidworks/refine_Cut001.SLDPRT,f
+enclosure/Solidworks/refine_Revolution001.SLDPRT,f
+rp2040_gamepad,d
+rp2040_gamepad/.clang-format,f
+rp2040_gamepad/.gitignore,f
+rp2040_gamepad/.vscode,d
+rp2040_gamepad/.vscode/c_cpp_properties.json,f
+rp2040_gamepad/.vscode/cmake-kits.json,f
+rp2040_gamepad/.vscode/extensions.json,f
+rp2040_gamepad/.vscode/launch.json,f
+rp2040_gamepad/.vscode/settings.json,f
+rp2040_gamepad/.vscode/tasks.json,f
+rp2040_gamepad/CMakeLists.txt,f
+rp2040_gamepad/PCB,d
+rp2040_gamepad/PCB/v1,d
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Left_PCB_v1 - BOM.csv,f
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Left_PCB_v1 - RP2040.brd,f
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Left_PCB_v1 - RP2040.sch,f
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Left_PCB_v1 - RP2040_2024-04-27.zip,f
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Right_PCB_v1 - BOM.csv,f
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Right_PCB_v1 - RP2040.brd,f
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Right_PCB_v1 - RP2040.sch,f
+rp2040_gamepad/PCB/v1/Retro_Lite_CM5_Right_PCB_v1 - RP2040_2024-04-24.zip,f
+rp2040_gamepad/pico_extras_import_optional.cmake,f
+rp2040_gamepad/pico_sdk_import.cmake,f
+rp2040_gamepad/src,d
+rp2040_gamepad/src/consumer.cpp,f
+rp2040_gamepad/src/gamepad.cpp,f
+rp2040_gamepad/src/gamepad.h,f
+rp2040_gamepad/src/imu,d
+rp2040_gamepad/src/imu/I2Cdev.cpp,f
+rp2040_gamepad/src/imu/I2Cdev.h,f
+rp2040_gamepad/src/imu/MPU6050.cpp,f
+rp2040_gamepad/src/imu/MPU6050.h,f
+rp2040_gamepad/src/imu/MPU6050_6Axis_MotionApps612.cpp,f
+rp2040_gamepad/src/imu/MPU6050_6Axis_MotionApps612.h,f
+rp2040_gamepad/src/imu/calibration.cpp,f
+rp2040_gamepad/src/imu/helper_3dmath.h,f
+rp2040_gamepad/src/keyboard.cpp,f
+rp2040_gamepad/src/main.cpp,f
+rp2040_gamepad/src/mouse.cpp,f
+rp2040_gamepad/src/toggle.h,f
+rp2040_gamepad/src/tracking,d
+rp2040_gamepad/src/tracking/calibration_data.cc,f
+rp2040_gamepad/src/tracking/calibration_data.h,f
+rp2040_gamepad/src/tracking/main_loop.cc,f
+rp2040_gamepad/src/tracking/main_loop.h,f
+rp2040_gamepad/src/tracking/orientation_tracker.cc,f
+rp2040_gamepad/src/tracking/orientation_tracker.h,f
+rp2040_gamepad/src/tracking/sensors,d
+rp2040_gamepad/src/tracking/sensors/accelerometer_data.h,f
+rp2040_gamepad/src/tracking/sensors/gyroscope_bias_estimator.cc,f
+rp2040_gamepad/src/tracking/sensors/gyroscope_bias_estimator.h,f
+rp2040_gamepad/src/tracking/sensors/gyroscope_data.h,f
+rp2040_gamepad/src/tracking/sensors/lowpass_filter.cc,f
+rp2040_gamepad/src/tracking/sensors/lowpass_filter.h,f
+rp2040_gamepad/src/tracking/sensors/mean_filter.cc,f
+rp2040_gamepad/src/tracking/sensors/mean_filter.h,f
+rp2040_gamepad/src/tracking/sensors/median_filter.cc,f
+rp2040_gamepad/src/tracking/sensors/median_filter.h,f
+rp2040_gamepad/src/tracking/sensors/pose_prediction.cc,f
+rp2040_gamepad/src/tracking/sensors/pose_prediction.h,f
+rp2040_gamepad/src/tracking/sensors/pose_state.h,f
+rp2040_gamepad/src/tracking/sensors/sensor_fusion_ekf.cc,f
+rp2040_gamepad/src/tracking/sensors/sensor_fusion_ekf.h,f
+rp2040_gamepad/src/tracking/util,d
+rp2040_gamepad/src/tracking/util/logging.h,f
+rp2040_gamepad/src/tracking/util/matrix_3x3.cc,f
+rp2040_gamepad/src/tracking/util/matrix_3x3.h,f
+rp2040_gamepad/src/tracking/util/matrix_4x4.cc,f
+rp2040_gamepad/src/tracking/util/matrix_4x4.h,f
+rp2040_gamepad/src/tracking/util/matrixutils.cc,f
+rp2040_gamepad/src/tracking/util/matrixutils.h,f
+rp2040_gamepad/src/tracking/util/rotation.cc,f
+rp2040_gamepad/src/tracking/util/rotation.h,f
+rp2040_gamepad/src/tracking/util/vector.h,f
+rp2040_gamepad/src/tracking/util/vectorutils.cc,f
+rp2040_gamepad/src/tracking/util/vectorutils.h,f
+rp2040_gamepad/src/tristate.h,f
+rp2040_gamepad/src/usb_descriptors.cpp,f
+rp2040_gamepad/src/usb_descriptors.h,f
+rp2040_gamepad/tusb_config.h,f
+tps65987d,d
+tps65987d/README.md,f
+tps65987d/RLCM5_PD_Firmware.bin,f
+tps65987d/TPS65987D_Standard.pjt,f
+tps65987d/Type-C Test Fixture (TPS65987D)_v3.brd,f
+tps65987d/Type-C Test Fixture (TPS65987D)_v3.pdf,f
+tps65987d/Type-C Test Fixture (TPS65987D)_v3.sch,f
+tps65987d/Type-C Test Fixture (TPS65987D)_v3_BOM.csv,f
+tps65987d/Type-C Test Fixture (TPS65987D)_v3_BOM.xlsx,f
+tps65987d/Type-C Test Fixture (TPS65987D)_v3_Gerbers.zip,f

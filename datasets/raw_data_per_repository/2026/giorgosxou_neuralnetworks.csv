@@ -1,0 +1,147 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/cla.yml,f
+.gitignore,f
+.signatures,d
+.signatures/cla.json,f
+LICENSE,f
+README.md,f
+compile_commands.json,f
+examples,d
+examples/1.Single,d
+examples/1.Single/DENSE (MLP),d
+examples/1.Single/DENSE (MLP)/Basic,d
+examples/1.Single/DENSE (MLP)/Basic/Any_Activation_Function_Per_Layer,d
+examples/1.Single/DENSE (MLP)/Basic/Any_Activation_Function_Per_Layer/Any_Activation_Function_Per_Layer.ino,f
+examples/1.Single/DENSE (MLP)/Basic/Backpropagation_Single_Xor,d
+examples/1.Single/DENSE (MLP)/Basic/Backpropagation_Single_Xor/Backpropagation_Single_Xor.ino,f
+examples/1.Single/DENSE (MLP)/Basic/Backpropagation_double_Xor,d
+examples/1.Single/DENSE (MLP)/Basic/Backpropagation_double_Xor/Backpropagation_double_Xor.ino,f
+examples/1.Single/DENSE (MLP)/Basic/FeedForward_double_Xor,d
+examples/1.Single/DENSE (MLP)/Basic/FeedForward_double_Xor/FeedForward_double_Xor.ino,f
+examples/1.Single/DENSE (MLP)/Basic/Multiple_biases,d
+examples/1.Single/DENSE (MLP)/Basic/Multiple_biases/Multiple_biases.ino,f
+examples/1.Single/DENSE (MLP)/Basic/Run_In_Loop,d
+examples/1.Single/DENSE (MLP)/Basic/Run_In_Loop/Run_In_Loop.ino,f
+examples/1.Single/DENSE (MLP)/Media,d
+examples/1.Single/DENSE (MLP)/Media/EEPROM (Internal),d
+examples/1.Single/DENSE (MLP)/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM,d
+examples/1.Single/DENSE (MLP)/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM/FeedForward_from_internal_EEPROM.ino,f
+examples/1.Single/DENSE (MLP)/Media/EEPROM (Internal)/Save_NN_to_internal_EEPROM,d
+examples/1.Single/DENSE (MLP)/Media/EEPROM (Internal)/Save_NN_to_internal_EEPROM/Save_NN_to_internal_EEPROM.ino,f
+examples/1.Single/DENSE (MLP)/Media/FRAM (External),d
+examples/1.Single/DENSE (MLP)/Media/FRAM (External)/FeedForward_from_external_FRAM,d
+examples/1.Single/DENSE (MLP)/Media/FRAM (External)/FeedForward_from_external_FRAM/FeedForward_from_external_FRAM.ino,f
+examples/1.Single/DENSE (MLP)/Media/FRAM (External)/Save_NN_to_external_FRAM,d
+examples/1.Single/DENSE (MLP)/Media/FRAM (External)/Save_NN_to_external_FRAM/Save_NN_to_external_FRAM.ino,f
+examples/1.Single/DENSE (MLP)/Media/PROGMEM,d
+examples/1.Single/DENSE (MLP)/Media/PROGMEM/FeedForward_double_Xor_PROGMEM,d
+examples/1.Single/DENSE (MLP)/Media/PROGMEM/FeedForward_double_Xor_PROGMEM/FeedForward_double_Xor_PROGMEM.ino,f
+examples/1.Single/DENSE (MLP)/Media/SD,d
+examples/1.Single/DENSE (MLP)/Media/SD/Save_load_NN_from_SD,d
+examples/1.Single/DENSE (MLP)/Media/SD/Save_load_NN_from_SD/Save_load_NN_from_SD.ino,f
+examples/1.Single/DENSE (MLP)/Media/SD/Upgrade_Old_SD_NN_files,d
+examples/1.Single/DENSE (MLP)/Media/SD/Upgrade_Old_SD_NN_files/Upgrade_Old_SD_NN_files.ino,f
+examples/1.Single/DENSE (MLP)/Other,d
+examples/1.Single/DENSE (MLP)/Other/Custom_activation_function,d
+examples/1.Single/DENSE (MLP)/Other/Custom_activation_function/Custom_activation_function.ino,f
+examples/1.Single/DENSE (MLP)/Other/FeedForward_Individual_MNIST_PROGMEM,d
+examples/1.Single/DENSE (MLP)/Other/FeedForward_Individual_MNIST_PROGMEM/FeedForward_Individual_MNIST_PROGMEM.ino,f
+examples/1.Single/DENSE (MLP)/Other/Int_quantized_double_Xor_PROGMEM,d
+examples/1.Single/DENSE (MLP)/Other/Int_quantized_double_Xor_PROGMEM/Int_quantized_double_Xor_PROGMEM.ino,f
+examples/1.Single/DENSE (MLP)/Other/Precision_for_8byte_double,d
+examples/1.Single/DENSE (MLP)/Other/Precision_for_8byte_double/Precision_for_8byte_double.ino,f
+examples/1.Single/DENSE (MLP)/Other/RAM_Efficient_HillClimb_double_xor,d
+examples/1.Single/DENSE (MLP)/Other/RAM_Efficient_HillClimb_double_xor/RAM_Efficient_HillClimb_double_xor.ino,f
+examples/1.Single/GRU,d
+examples/1.Single/GRU/Basic,d
+examples/1.Single/GRU/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting,d
+examples/1.Single/GRU/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/Basic_Pretrained_Pseudo_Time_Series_Forecasting.ino,f
+examples/1.Single/GRU/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/PseudoSensors.h,f
+examples/1.Single/GRU/Media,d
+examples/1.Single/GRU/Media/EEPROM (Internal),d
+examples/1.Single/GRU/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM,d
+examples/1.Single/GRU/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM/FeedForward_from_internal_EEPROM.ino,f
+examples/1.Single/GRU/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM/PseudoSensors.h,f
+examples/1.Single/GRU/Media/EEPROM (Internal)/Save_NN_to_internal_EEPROM,d
+examples/1.Single/GRU/Media/EEPROM (Internal)/Save_NN_to_internal_EEPROM/Save_NN_to_internal_EEPROM.ino,f
+examples/1.Single/GRU/Media/PROGMEM,d
+examples/1.Single/GRU/Media/PROGMEM/Basic_Pretrained_Pseudo_Forecasting_PROGMEM,d
+examples/1.Single/GRU/Media/PROGMEM/Basic_Pretrained_Pseudo_Forecasting_PROGMEM/Basic_Pretrained_Pseudo_Forecasting_PROGMEM.ino,f
+examples/1.Single/GRU/Media/PROGMEM/Basic_Pretrained_Pseudo_Forecasting_PROGMEM/PseudoSensors.h,f
+examples/1.Single/LSTM,d
+examples/1.Single/LSTM/Basic,d
+examples/1.Single/LSTM/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting,d
+examples/1.Single/LSTM/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/Basic_Pretrained_Pseudo_Time_Series_Forecasting.ino,f
+examples/1.Single/LSTM/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/PseudoSensors.h,f
+examples/1.Single/LSTM/Basic/Pretrained_Pseudo_Time_Series_Forecasting,d
+examples/1.Single/LSTM/Basic/Pretrained_Pseudo_Time_Series_Forecasting/Pretrained_Pseudo_Time_Series_Forecasting.ino,f
+examples/1.Single/LSTM/Basic/Pretrained_Pseudo_Time_Series_Forecasting/PseudoSensors.h,f
+examples/1.Single/LSTM/Media,d
+examples/1.Single/LSTM/Media/EEPROM (Internal),d
+examples/1.Single/LSTM/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM,d
+examples/1.Single/LSTM/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM/FeedForward_from_internal_EEPROM.ino,f
+examples/1.Single/LSTM/Media/EEPROM (Internal)/FeedForward_from_internal_EEPROM/PseudoSensors.h,f
+examples/1.Single/LSTM/Media/EEPROM (Internal)/Save_NN_to_internal_EEPROM,d
+examples/1.Single/LSTM/Media/EEPROM (Internal)/Save_NN_to_internal_EEPROM/Save_NN_to_internal_EEPROM.ino,f
+examples/1.Single/LSTM/Media/FRAM (External),d
+examples/1.Single/LSTM/Media/FRAM (External)/FeedForward_from_external_FRAM,d
+examples/1.Single/LSTM/Media/FRAM (External)/FeedForward_from_external_FRAM/FeedForward_from_external_FRAM.ino,f
+examples/1.Single/LSTM/Media/FRAM (External)/FeedForward_from_external_FRAM/PseudoSensors.h,f
+examples/1.Single/LSTM/Media/FRAM (External)/Save_NN_to_external_FRAM,d
+examples/1.Single/LSTM/Media/FRAM (External)/Save_NN_to_external_FRAM/Save_NN_to_external_FRAM.ino,f
+examples/1.Single/LSTM/Media/PROGMEM,d
+examples/1.Single/LSTM/Media/PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM,d
+examples/1.Single/LSTM/Media/PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM.ino,f
+examples/1.Single/LSTM/Media/PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM/PseudoSensors.h,f
+examples/1.Single/LSTM/Media/SD,d
+examples/1.Single/LSTM/Media/SD/Load_NN_From_SD,d
+examples/1.Single/LSTM/Media/SD/Load_NN_From_SD/Load_NN_From_SD.ino,f
+examples/1.Single/LSTM/Media/SD/Load_NN_From_SD/PseudoSensors.h,f
+examples/1.Single/LSTM/Media/SD/Save_NN_to_SD,d
+examples/1.Single/LSTM/Media/SD/Save_NN_to_SD/Save_NN_to_SD.ino,f
+examples/1.Single/LSTM/Other,d
+examples/1.Single/LSTM/Other/Basic_Pretrained_Pseudo_Time_Series_Forecasting_disabled_0B0001,d
+examples/1.Single/LSTM/Other/Basic_Pretrained_Pseudo_Time_Series_Forecasting_disabled_0B0001/Basic_Pretrained_Pseudo_Time_Series_Forecasting_disabled_0B0001.ino,f
+examples/1.Single/LSTM/Other/Basic_Pretrained_Pseudo_Time_Series_Forecasting_disabled_0B0001/PseudoSensors.h,f
+examples/1.Single/LSTM/Other/FeedForward_MNIST_PROGMEM,d
+examples/1.Single/LSTM/Other/FeedForward_MNIST_PROGMEM/FeedForward_MNIST_PROGMEM.ino,f
+examples/1.Single/RNN (Vanilla),d
+examples/1.Single/RNN (Vanilla)/Basic,d
+examples/1.Single/RNN (Vanilla)/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting,d
+examples/1.Single/RNN (Vanilla)/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/Basic_Pretrained_Pseudo_Time_Series_Forecasting.ino,f
+examples/1.Single/RNN (Vanilla)/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/PseudoSensors.h,f
+examples/1.Single/RNN (Vanilla)/Media,d
+examples/1.Single/RNN (Vanilla)/Media/FRAM (External),d
+examples/1.Single/RNN (Vanilla)/Media/FRAM (External)/FeedForward_from_external_FRAM,d
+examples/1.Single/RNN (Vanilla)/Media/FRAM (External)/FeedForward_from_external_FRAM/FeedForward_from_external_FRAM.ino,f
+examples/1.Single/RNN (Vanilla)/Media/FRAM (External)/FeedForward_from_external_FRAM/PseudoSensors.h,f
+examples/1.Single/RNN (Vanilla)/Media/FRAM (External)/Save_NN_to_external_FRAM,d
+examples/1.Single/RNN (Vanilla)/Media/FRAM (External)/Save_NN_to_external_FRAM/Save_NN_to_external_FRAM.ino,f
+examples/1.Single/RNN (Vanilla)/Media/PROGMEM,d
+examples/1.Single/RNN (Vanilla)/Media/PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM,d
+examples/1.Single/RNN (Vanilla)/Media/PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM.ino,f
+examples/1.Single/RNN (Vanilla)/Media/PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM/PseudoSensors.h,f
+examples/1.Single/RNN (Vanilla)/Other,d
+examples/1.Single/RNN (Vanilla)/Other/mnist_progmem_quantized,d
+examples/1.Single/RNN (Vanilla)/Other/mnist_progmem_quantized/mnist_progmem_quantized.ino,f
+examples/2.Paired,d
+examples/2.Paired/DENSE+RNN,d
+examples/2.Paired/DENSE+RNN/Basic,d
+examples/2.Paired/DENSE+RNN/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting,d
+examples/2.Paired/DENSE+RNN/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/Basic_Pretrained_Pseudo_Time_Series_Forecasting.ino,f
+examples/2.Paired/DENSE+RNN/Basic/Basic_Pretrained_Pseudo_Time_Series_Forecasting/PseudoSensors.h,f
+examples/2.Paired/DENSE+RNN/Media,d
+examples/2.Paired/DENSE+RNN/Media/FeedForward_Basic_Psudo_Forecasting_PROGMEM,d
+examples/2.Paired/DENSE+RNN/Media/FeedForward_Basic_Psudo_Forecasting_PROGMEM/FeedForward_Basic_Psudo_Forecasting_PROGMEM.ino,f
+examples/2.Paired/DENSE+RNN/Media/FeedForward_Basic_Psudo_Forecasting_PROGMEM/PseudoSensors.h,f
+examples/2.Paired/DENSE+RNN/Media/FeedForward_from_internal_EEPROM,d
+examples/2.Paired/DENSE+RNN/Media/FeedForward_from_internal_EEPROM/FeedForward_from_internal_EEPROM.ino,f
+examples/2.Paired/DENSE+RNN/Media/FeedForward_from_internal_EEPROM/PseudoSensors.h,f
+examples/2.Paired/DENSE+RNN/Media/Save_NN_to_internal_EEPROM,d
+examples/2.Paired/DENSE+RNN/Media/Save_NN_to_internal_EEPROM/Save_NN_to_internal_EEPROM.ino,f
+keywords.txt,f
+library.properties,f
+src,d
+src/NeuralNetwork.h,f

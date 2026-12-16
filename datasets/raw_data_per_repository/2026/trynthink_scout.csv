@@ -1,0 +1,721 @@
+.github,d
+.github/CI_CD.md,f
+.github/constraints.txt,f
+.github/workflows,d
+.github/workflows/eia-update-check.yml,f
+.github/workflows/integration_tests.yml,f
+.github/workflows/tests.yml,f
+.gitignore,f
+.readthedocs.yaml,f
+LICENSE.md,f
+README.md,f
+docs,d
+docs/Makefile,f
+docs/_static,d
+docs/_static/css,d
+docs/_static/css/custom.css,f
+docs/analysis_approach.rst,f
+docs/conf.py,f
+docs/config_readable.yml,f
+docs/ecm_reference.rst,f
+docs/eia_update.rst,f
+docs/examples,d
+docs/examples/AFDD (Prospective).json,f
+docs/examples/Best Commercial Electric HPWH.json,f
+docs/examples/Commercial AC (Multiple TSV).json,f
+docs/examples/Commercial AC (Shape - 8760 Savings).json,f
+docs/examples/Commercial AC (Shape - Daily Savings).json,f
+docs/examples/Commercial AC (Shed).json,f
+docs/examples/Commercial AC (Shift).json,f
+docs/examples/ENERGY STAR LED Bulbs v. 1.2 c. 2012.json,f
+docs/examples/ENERGY STAR Windows v. 6.0.json,f
+docs/examples/Occupant-Centered Controls (Prospective).json,f
+docs/examples/Plug-and-Play Sensors (Prospective).json,f
+docs/examples/Residential Thermoelectric HPWH (Prospective).json,f
+docs/examples/Thermoelastic HP (Prospective).json,f
+docs/examples/Whole Building Submetering (Prospective).json,f
+docs/examples/blank_ecm.json,f
+docs/examples/blank_package_ecms.json,f
+docs/examples/led_troffers.json,f
+docs/examples/led_troffers_high_retrofit.json,f
+docs/examples/sample_8760.csv,f
+docs/generate_readable_cfg.py,f
+docs/images,d
+docs/images/Cost_Effective_Energy_Savings-MAP.png,f
+docs/images/Scout_Diffusion_Example.jpg,f
+docs/images/Scout_OverviewSteps_r1.jpg,f
+docs/images/Shed_Shift_Shape_Diag.jpg,f
+docs/images/TSV_Approach.png,f
+docs/images/Total_Energy-MAP-byECM.png,f
+docs/images/Total_Energy-TP-byECM.png,f
+docs/images/Total_Energy_Savings-MAP-Aggregate.png,f
+docs/images/climatezone-lg.jpeg,f
+docs/images/climatezone-lg.jpg,f
+docs/images/download_image_sm.png,f
+docs/images/eia_emm.jpg,f
+docs/images/state_map.jpg,f
+docs/images/ui_bar_plot_example.jpeg,f
+docs/images/ui_line_plot_example.jpeg,f
+docs/images/ui_radar_plot_example.jpeg,f
+docs/images/ui_scatter_plot_example.jpeg,f
+docs/index.rst,f
+docs/installation_guide.rst,f
+docs/maintenance.rst,f
+docs/make.bat,f
+docs/overview.rst,f
+docs/quick_start_guide.rst,f
+docs/requirements.txt,f
+docs/thermal_load_components.rst,f
+docs/tutorials.rst,f
+docs/tutorials_web.rst,f
+ecm_definitions,d
+ecm_definitions/(C) 90.1 Lighting.json,f
+ecm_definitions/(C) 90.1 Plug Loads.json,f
+ecm_definitions/(C) 90.1-2022 Walls & Air Sealing.json,f
+ecm_definitions/(C) 90.1-2022 Windows.json,f
+ecm_definitions/(C) BTO RDO Air Sealing (Exist).json,f
+ecm_definitions/(C) BTO RDO Roofs.json,f
+ecm_definitions/(C) BTO RDO Walls.json,f
+ecm_definitions/(C) BTO RDO Windows.json,f
+ecm_definitions/(C) Best HP FS (NG Boiler).json,f
+ecm_definitions/(C) Best HP FS (NG Furnace & AC).json,f
+ecm_definitions/(C) Best HP FS (Other Fossil Boiler).json,f
+ecm_definitions/(C) Best HP FS (Other Fossil Furnace & AC).json,f
+"ecm_definitions/(C) Best HP FS (RTU, NG Heat).json",f
+"ecm_definitions/(C) Best HP FS (RTU, Other Fossil Heat).json",f
+ecm_definitions/(C) Best HP Pt. FS (NG Boiler).json,f
+ecm_definitions/(C) Best HP Pt. FS (NG Furnace & AC).json,f
+ecm_definitions/(C) Best HP Pt. FS (Other Fossil Boiler).json,f
+ecm_definitions/(C) Best HP Pt. FS (Other Fossil Furnace & AC).json,f
+"ecm_definitions/(C) Best HP Pt. FS (RTU, NG Heat).json",f
+"ecm_definitions/(C) Best HP Pt. FS (RTU, Other Fossil Heat).json",f
+ecm_definitions/(C) Best HPWH FS.json,f
+ecm_definitions/(C) Best HPWH TS.json,f
+ecm_definitions/(C) Best NG Boiler & Chiller.json,f
+ecm_definitions/(C) Best Refrigeration.json,f
+ecm_definitions/(C) Brk. HP FS (NG Furnace & AC).json,f
+ecm_definitions/(C) Brk. HP FS (Other Fossil Furnace & AC).json,f
+ecm_definitions/(C) ESTAR HP FS (NG Furnace).json,f
+ecm_definitions/(C) ESTAR HP FS (Other Fossil Furnace).json,f
+"ecm_definitions/(C) ESTAR HP FS (RTU, NG Heat).json",f
+"ecm_definitions/(C) ESTAR HP FS (RTU, Other Fossil Heat).json",f
+ecm_definitions/(C) ESTAR HP Pt. FS (NG Furnace).json,f
+ecm_definitions/(C) ESTAR HP Pt. FS (Other Fossil Furnace).json,f
+"ecm_definitions/(C) ESTAR HP Pt. FS (RTU, NG Heat).json",f
+"ecm_definitions/(C) ESTAR HP Pt. FS (RTU, Other Fossil Heat).json",f
+ecm_definitions/(C) ESTAR HP TS (Resist. Heat).json,f
+ecm_definitions/(C) ESTAR HPWH FS.json,f
+ecm_definitions/(C) ESTAR HPWH TS.json,f
+ecm_definitions/(C) Induction Range FS.json,f
+ecm_definitions/(C) Induction Range TS.json,f
+ecm_definitions/(C) Min. Efficiency HP FS (NG Furnace).json,f
+ecm_definitions/(C) Min. Efficiency HP FS (Other Fossil Furnace).json,f
+"ecm_definitions/(C) Min. Efficiency HP FS (RTU, NG Heat).json",f
+"ecm_definitions/(C) Min. Efficiency HP FS (RTU, Other Fossil Heat).json",f
+ecm_definitions/(C) Ref. Case ASHP (RTU).json,f
+ecm_definitions/(C) Ref. Case Elec. Boiler FS (NG Boiler).json,f
+ecm_definitions/(C) Ref. Case Elec. Boiler FS (Other Fossil Boiler).json,f
+ecm_definitions/(C) Ref. Case Electric Other TS.json,f
+ecm_definitions/(C) Ref. Case Electric Other.json,f
+ecm_definitions/(C) Ref. Case Electric Range FS.json,f
+ecm_definitions/(C) Ref. Case Electric Range TS.json,f
+ecm_definitions/(C) Ref. Case Electric Range.json,f
+ecm_definitions/(C) Ref. Case Fossil Other FS.json,f
+ecm_definitions/(C) Ref. Case Fossil Other.json,f
+ecm_definitions/(C) Ref. Case GSHP.json,f
+ecm_definitions/(C) Ref. Case Gas Range.json,f
+ecm_definitions/(C) Ref. Case Gas WH.json,f
+ecm_definitions/(C) Ref. Case Lighting.json,f
+ecm_definitions/(C) Ref. Case Misc. Electric Appliances.json,f
+ecm_definitions/(C) Ref. Case NG Boiler & Chiller.json,f
+ecm_definitions/(C) Ref. Case NG Furnace & AC.json,f
+ecm_definitions/(C) Ref. Case Other Fossil Boiler & Chiller.json,f
+ecm_definitions/(C) Ref. Case Other Fossil Furnace & AC.json,f
+ecm_definitions/(C) Ref. Case Plug Loads.json,f
+"ecm_definitions/(C) Ref. Case RTU, NG Heat.json",f
+"ecm_definitions/(C) Ref. Case RTU, Other Fossil Heat.json",f
+ecm_definitions/(C) Ref. Case Refrigeration.json,f
+ecm_definitions/(C) Ref. Case Resist. WH FS.json,f
+ecm_definitions/(C) Ref. Case Resist. WH TS.json,f
+ecm_definitions/(C) Ref. Case Resist. WH.json,f
+"ecm_definitions/(C) Ref. Case, Resist. Heat TS.json",f
+"ecm_definitions/(C) Ref. Case, Resist. Heat.json",f
+ecm_definitions/(R) BTO RDO Air Sealing.json,f
+ecm_definitions/(R) BTO RDO Foundations.json,f
+ecm_definitions/(R) BTO RDO Walls.json,f
+ecm_definitions/(R) BTO RDO Windows.json,f
+ecm_definitions/(R) Best 120V HP Dryer FS.json,f
+ecm_definitions/(R) Best 120V HP Dryer TS.json,f
+ecm_definitions/(R) Best Clothes Washer.json,f
+ecm_definitions/(R) Best Dishwasher.json,f
+ecm_definitions/(R) Best Electronics.json,f
+ecm_definitions/(R) Best Gas WH.json,f
+ecm_definitions/(R) Best HP FS (NG Boiler).json,f
+ecm_definitions/(R) Best HP FS (NG Furnace).json,f
+"ecm_definitions/(R) Best HP FS (NG Heat, No Cool).json",f
+ecm_definitions/(R) Best HP FS (Other Fossil Boiler).json,f
+ecm_definitions/(R) Best HP FS (Other Fossil Furnace).json,f
+"ecm_definitions/(R) Best HP FS (Other Fossil Heat, No Cool).json",f
+ecm_definitions/(R) Best HP Pt. FS (NG Boiler).json,f
+ecm_definitions/(R) Best HP Pt. FS (NG Furnace).json,f
+"ecm_definitions/(R) Best HP Pt. FS (NG Heat, No Cool).json",f
+ecm_definitions/(R) Best HP Pt. FS (Other Fossil Boiler).json,f
+ecm_definitions/(R) Best HP Pt. FS (Other Fossil Furnace).json,f
+"ecm_definitions/(R) Best HP Pt. FS (Other Fossil Heat, No Cool).json",f
+"ecm_definitions/(R) Best HP TS (Resist. Heat, No Cool).json",f
+ecm_definitions/(R) Best HP TS (Resist.).json,f
+ecm_definitions/(R) Best HPWH FS.json,f
+ecm_definitions/(R) Best HPWH TS.json,f
+ecm_definitions/(R) Best NG Furnace & AC.json,f
+"ecm_definitions/(R) Best NG Heat, No Cooling.json",f
+ecm_definitions/(R) Best Refrigerator.json,f
+ecm_definitions/(R) Best Residential LED Lighting.json,f
+ecm_definitions/(R) Brk. HP FS (NG Boiler).json,f
+ecm_definitions/(R) Brk. HP FS (NG Furnace).json,f
+"ecm_definitions/(R) Brk. HP FS (NG Heat, No Cool).json",f
+ecm_definitions/(R) Brk. HP FS (Other Fossil Boiler).json,f
+ecm_definitions/(R) Brk. HP FS (Other Fossil Furnace).json,f
+"ecm_definitions/(R) Brk. HP FS (Other Fossil Heat, No Cool).json",f
+ecm_definitions/(R) Brk. HP LFL.json,f
+"ecm_definitions/(R) Brk. HP TS (Resist. Heat, No Cool).json",f
+ecm_definitions/(R) Brk. HP TS (Resist.).json,f
+ecm_definitions/(R) Brk. HPWH FS.json,f
+ecm_definitions/(R) ENERGY STAR Clothes Washer.json,f
+ecm_definitions/(R) ENERGY STAR Dishwasher.json,f
+ecm_definitions/(R) ENERGY STAR Dryer.json,f
+ecm_definitions/(R) ENERGY STAR Electronics.json,f
+ecm_definitions/(R) ENERGY STAR Pool Pumps.json,f
+ecm_definitions/(R) ENERGY STAR Refrigerator.json,f
+ecm_definitions/(R) ENERGY STAR Windows.json,f
+ecm_definitions/(R) ESTAR 120V HPWH FS.json,f
+ecm_definitions/(R) ESTAR 240V HPWH FS.json,f
+ecm_definitions/(R) ESTAR GSHP (NG Furnace).json,f
+ecm_definitions/(R) ESTAR GSHP (Other Fossil Furnace).json,f
+ecm_definitions/(R) ESTAR HP FS (NG Furnace).json,f
+"ecm_definitions/(R) ESTAR HP FS (NG Heat, No Cool).json",f
+ecm_definitions/(R) ESTAR HP FS (Other Fossil Furnace).json,f
+"ecm_definitions/(R) ESTAR HP FS (Other Fossil Heat, No Cool).json",f
+ecm_definitions/(R) ESTAR HP Pt. FS (NG Furnace).json,f
+"ecm_definitions/(R) ESTAR HP Pt. FS (NG Heat, No Cool).json",f
+ecm_definitions/(R) ESTAR HP Pt. FS (Other Fossil Furnace).json,f
+"ecm_definitions/(R) ESTAR HP Pt. FS (Other Fossil Heat, No Cool).json",f
+"ecm_definitions/(R) ESTAR HP TS (Resist. Heat, No Cool).json",f
+ecm_definitions/(R) ESTAR HP TS (Resist.).json,f
+ecm_definitions/(R) ESTAR HPWH TS.json,f
+ecm_definitions/(R) IECC 2021 Roofs.json,f
+ecm_definitions/(R) IECC 2021 Walls & Air Sealing.json,f
+ecm_definitions/(R) Induction Range FS.json,f
+ecm_definitions/(R) Induction Range TS.json,f
+ecm_definitions/(R) Min. Efficiency ASHP FS (NG Furnace).json,f
+ecm_definitions/(R) Min. Efficiency ASHP FS (Other Fossil Furnace).json,f
+"ecm_definitions/(R) Min. Efficiency ASHP FS (Other Fossil Heat, No Cool).json",f
+"ecm_definitions/(R) Min. Efficiency ASHP FS, (NG Heat, No Cool).json",f
+ecm_definitions/(R) Min. Efficiency HPWH FS.json,f
+ecm_definitions/(R) Min. Efficiency HPWH TS.json,f
+ecm_definitions/(R) Ref. Case ASHP.json,f
+ecm_definitions/(R) Ref. Case Bio or No Heat & AC.json,f
+ecm_definitions/(R) Ref. Case Clothes Washer.json,f
+ecm_definitions/(R) Ref. Case Dishwasher.json,f
+ecm_definitions/(R) Ref. Case Elec. Boiler FS (NG Boiler).json,f
+ecm_definitions/(R) Ref. Case Elec. Boiler FS (Other Fossil Boiler).json,f
+ecm_definitions/(R) Ref. Case Electric Dryer FS.json,f
+ecm_definitions/(R) Ref. Case Electric Dryer TS.json,f
+ecm_definitions/(R) Ref. Case Electric Dryer.json,f
+ecm_definitions/(R) Ref. Case Electric Other TS.json,f
+ecm_definitions/(R) Ref. Case Electric Other.json,f
+ecm_definitions/(R) Ref. Case Electric Range FS.json,f
+ecm_definitions/(R) Ref. Case Electric Range TS.json,f
+ecm_definitions/(R) Ref. Case Electric Range.json,f
+ecm_definitions/(R) Ref. Case Electronics.json,f
+ecm_definitions/(R) Ref. Case Fans and Pumps.json,f
+ecm_definitions/(R) Ref. Case Fossil Other FS.json,f
+ecm_definitions/(R) Ref. Case Fossil Other.json,f
+ecm_definitions/(R) Ref. Case GSHP.json,f
+ecm_definitions/(R) Ref. Case Gas Dryer.json,f
+ecm_definitions/(R) Ref. Case Gas Range.json,f
+ecm_definitions/(R) Ref. Case Gas WH.json,f
+ecm_definitions/(R) Ref. Case Lighting.json,f
+ecm_definitions/(R) Ref. Case Misc. Electric Appliances.json,f
+ecm_definitions/(R) Ref. Case NG Boiler & AC.json,f
+ecm_definitions/(R) Ref. Case NG Furnace & AC.json,f
+"ecm_definitions/(R) Ref. Case NG Heat, No Cooling.json",f
+ecm_definitions/(R) Ref. Case NGHP.json,f
+ecm_definitions/(R) Ref. Case Other Fossil Boiler & AC.json,f
+ecm_definitions/(R) Ref. Case Other Fossil Furnace & AC.json,f
+"ecm_definitions/(R) Ref. Case Other Fossil Heat, No Cooling.json",f
+ecm_definitions/(R) Ref. Case Pool Pumps.json,f
+ecm_definitions/(R) Ref. Case Refrigerator.json,f
+ecm_definitions/(R) Ref. Case Resist. Heat & AC (TS).json,f
+ecm_definitions/(R) Ref. Case Resist. Heat & AC.json,f
+"ecm_definitions/(R) Ref. Case Resist. Heat, No Cooling (TS).json",f
+"ecm_definitions/(R) Ref. Case Resist. Heat, No Cooling.json",f
+ecm_definitions/(R) Ref. Case Resist. WH FS.json,f
+ecm_definitions/(R) Ref. Case Resist. WH TS.json,f
+ecm_definitions/(R) Ref. Case Resist. WH.json,f
+ecm_definitions/ecm_schema.json,f
+ecm_definitions/energyplus_data,d
+ecm_definitions/energyplus_data/dual_fuel_ratios,d
+ecm_definitions/energyplus_data/dual_fuel_ratios/RTU_gas.csv,f
+ecm_definitions/energyplus_data/dual_fuel_ratios/RTU_other_fossil.csv,f
+ecm_definitions/energyplus_data/dual_fuel_ratios/boiler_gas.csv,f
+ecm_definitions/energyplus_data/dual_fuel_ratios/furnace_gas.csv,f
+ecm_definitions/energyplus_data/dual_fuel_ratios/furnace_other_fossil.csv,f
+ecm_definitions/package_ecms.json,f
+generated,d
+generated/.gitignore,f
+generated/ecm_competition_data,d
+generated/ecm_competition_data/.gitignore,f
+generated/eff_fs_splt_data,d
+generated/eff_fs_splt_data/.gitignore,f
+gruntfile.js,f
+inputs,d
+inputs/config_default.yml,f
+inputs/metadata.json,f
+inputs/microsegments.json,f
+inputs/panel_shares.csv,f
+package.json,f
+pyproject.toml,f
+results,d
+results/plots,d
+results/plots/max_adopt_potential,d
+results/plots/max_adopt_potential/co2,d
+results/plots/max_adopt_potential/co2/.gitignore,f
+results/plots/max_adopt_potential/cost,d
+results/plots/max_adopt_potential/cost/.gitignore,f
+results/plots/max_adopt_potential/energy,d
+results/plots/max_adopt_potential/energy/.gitignore,f
+results/plots/tech_potential,d
+results/plots/tech_potential/co2,d
+results/plots/tech_potential/co2/.gitignore,f
+results/plots/tech_potential/cost,d
+results/plots/tech_potential/cost/.gitignore,f
+results/plots/tech_potential/energy,d
+results/plots/tech_potential/energy/.gitignore,f
+scout,d
+scout/AEO_update_helpers,d
+scout/AEO_update_helpers/baseline_comparison.py,f
+scout/__init__.py,f
+scout/cambium_updater.py,f
+scout/com_mseg.py,f
+scout/com_mseg_tech.py,f
+scout/config.py,f
+scout/converter.py,f
+scout/ecm_prep.py,f
+scout/ecm_prep_args.py,f
+scout/ecm_prep_vars.py,f
+scout/eia_file.py,f
+scout/final_mseg_converter.py,f
+scout/geo_map_txt_updater.py,f
+scout/htcl_totals.py,f
+scout/mseg.py,f
+scout/mseg_meta.py,f
+scout/mseg_techdata.py,f
+scout/plots.py,f
+scout/run.py,f
+scout/run_batch.py,f
+scout/run_setup.py,f
+scout/state_baseline_data_updater.py,f
+scout/supporting_data,d
+scout/supporting_data/config_schema.yml,f
+scout/supporting_data/convert_data,d
+scout/supporting_data/convert_data/EIA_State_Emissions_Prices_Baselines_2023.csv,f
+scout/supporting_data/convert_data/cap_facts.json,f
+scout/supporting_data/convert_data/cbecs_sf_byvintage.json,f
+scout/supporting_data/convert_data/cpi.csv,f
+scout/supporting_data/convert_data/cpl_envelope_mels.json,f
+scout/supporting_data/convert_data/ecm_cost_convert.json,f
+scout/supporting_data/convert_data/emm_region_emissions_prices-100by2035.json,f
+scout/supporting_data/convert_data/emm_region_emissions_prices-95by2050.json,f
+scout/supporting_data/convert_data/emm_region_emissions_prices-MidCase.json,f
+scout/supporting_data/convert_data/emm_region_emissions_prices-highelec_lowfossil.json,f
+scout/supporting_data/convert_data/emm_region_emissions_prices-lowelec_highfossil.json,f
+scout/supporting_data/convert_data/emm_region_emissions_prices.json,f
+scout/supporting_data/convert_data/epa_costs.csv,f
+scout/supporting_data/convert_data/fugitive_emissions_convert.json,f
+scout/supporting_data/convert_data/geo_map,d
+scout/supporting_data/convert_data/geo_map/AIA_Cdiv_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/AIA_EMM_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/AIA_State_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/AIA_State_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/ASH_EMM_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/BA_AIA_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/BA_EMM_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/BA_State_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_Czone_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_Czone_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Dist_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Elec_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Elec_EU_RowSums.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Elec_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_NG_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_Other_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_distillate.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_distillate_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_electricity.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_electricity_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_electricity_Stock_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_electricity_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_naturalgas.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_naturalgas_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_otherfuel.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_EMM_amy2018_otherfuel_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_AllFuels_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_Dist_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_Elec_EU_RowSums.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_Elec_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_NG_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_Other_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_distillate.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_distillate_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_electricity.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_electricity_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_electricity_Stock_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_electricity_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_naturalgas.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_naturalgas_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_otherfuel.csv,f
+scout/supporting_data/convert_data/geo_map/Com_Cdiv_State_amy2018_otherfuel_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/EMM_State_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/EMM_State_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/IECC_AIA_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/IECC_EMM_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/IECC_State_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/NElec_Cdiv_EMM_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/NElec_Cdiv_EMM_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_Czone_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_Czone_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Dist_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Elec_ColSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Elec_EU_RowSums.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Elec_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_NG_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_Other_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_distillate.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_distillate_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_electricity.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_electricity_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_electricity_Stock_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_electricity_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_naturalgas.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_naturalgas_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_otherfuel.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_EMM_amy2018_otherfuel_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_AllFuels_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_Dist_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_Elec_EU_RowSums.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_Elec_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_NG_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_Other_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_distillate.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_distillate_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_electricity.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_electricity_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_electricity_Stock_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_electricity_Tech.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_naturalgas.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_naturalgas_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_otherfuel.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Cdiv_State_amy2018_otherfuel_Stock.csv,f
+scout/supporting_data/convert_data/geo_map/Res_Homes_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Res_SF_RowSums.txt,f
+scout/supporting_data/convert_data/geo_map/Scout Geography Mapping Data (Latest).xlsx,f
+scout/supporting_data/convert_data/geo_map/scout_reeds_emm_mapping_071325.csv,f
+scout/supporting_data/convert_data/geo_map/scout_reeds_emm_mapping_112520.csv,f
+scout/supporting_data/convert_data/hp_convert_rates.json,f
+scout/supporting_data/convert_data/loc_cost_adj.csv,f
+scout/supporting_data/convert_data/pop_map.csv,f
+scout/supporting_data/convert_data/site_source_co2_conversions-100by2035.json,f
+scout/supporting_data/convert_data/site_source_co2_conversions-95by2050.json,f
+scout/supporting_data/convert_data/site_source_co2_conversions-MidCase.json,f
+scout/supporting_data/convert_data/site_source_co2_conversions-ce.json,f
+scout/supporting_data/convert_data/site_source_co2_conversions-highelec_lowfossil.json,f
+scout/supporting_data/convert_data/site_source_co2_conversions-lowelec_highfossil.json,f
+scout/supporting_data/convert_data/site_source_co2_conversions.json,f
+scout/supporting_data/convert_data/site_source_co2_conversions_web.json,f
+scout/supporting_data/convert_data/state_emissions_prices-100by2035.json,f
+scout/supporting_data/convert_data/state_emissions_prices-95by2050.json,f
+scout/supporting_data/convert_data/state_emissions_prices-MidCase.json,f
+scout/supporting_data/convert_data/state_emissions_prices-highelec_lowfossil.json,f
+scout/supporting_data/convert_data/state_emissions_prices-lowelec_highfossil.json,f
+scout/supporting_data/convert_data/state_emissions_prices.json,f
+scout/supporting_data/convert_data/test,d
+scout/supporting_data/convert_data/test/ASH_EMM_Mapping_USAMainland.txt,f
+scout/supporting_data/stock_energy_tech_data,d
+scout/supporting_data/stock_energy_tech_data/cpl_res_com_cdiv.gz,f
+scout/supporting_data/stock_energy_tech_data/cpl_res_com_cz.gz,f
+scout/supporting_data/stock_energy_tech_data/cpl_res_com_cz_schema.json,f
+scout/supporting_data/stock_energy_tech_data/cpl_res_com_emm.gz,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals-ce.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals-ce_emm.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals-ce_state.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals-site.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals-site_emm.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals-site_state.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals_decarb.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals_emm.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals_emm_decarb.json,f
+scout/supporting_data/stock_energy_tech_data/htcl_totals_state.json,f
+scout/supporting_data/stock_energy_tech_data/mseg_res_com_cdiv.json,f
+scout/supporting_data/stock_energy_tech_data/mseg_res_com_cz.json,f
+scout/supporting_data/stock_energy_tech_data/mseg_res_com_cz_schema.json,f
+scout/supporting_data/stock_energy_tech_data/mseg_res_com_emm.gz,f
+scout/supporting_data/stock_energy_tech_data/mseg_res_com_state.gz,f
+scout/supporting_data/sub_fed,d
+scout/supporting_data/sub_fed/appl_regs.csv,f
+scout/supporting_data/sub_fed/bps.csv,f
+scout/supporting_data/sub_fed/codes.csv,f
+scout/supporting_data/sub_fed/codes_lag.csv,f
+scout/supporting_data/sub_fed/incentives.csv,f
+scout/supporting_data/sub_fed/rates.csv,f
+scout/supporting_data/thermal_loads_data,d
+scout/supporting_data/thermal_loads_data/1999 Commercial heating and cooling loads component analysis.pdf,f
+scout/supporting_data/thermal_loads_data/1999 Residential heating and cooling loads component analysis.pdf,f
+scout/supporting_data/thermal_loads_data/Com_TLoads_Base.csv,f
+scout/supporting_data/thermal_loads_data/Com_TLoads_Final.txt,f
+scout/supporting_data/thermal_loads_data/README.md,f
+scout/supporting_data/thermal_loads_data/Res_TLoads_Base.csv,f
+scout/supporting_data/thermal_loads_data/Res_TLoads_Final.txt,f
+scout/supporting_data/thermal_loads_data/comstock_to_thermalLoads.py,f
+scout/supporting_data/thermal_loads_data/resstock_to_thermalLoads.py,f
+scout/supporting_data/tsv_data,d
+scout/supporting_data/tsv_data/test,d
+scout/supporting_data/tsv_data/test/tsv_hrs.csv,f
+scout/supporting_data/tsv_data/tsv_carbon-emm-100by2035.gz,f
+scout/supporting_data/tsv_data/tsv_carbon-emm-95by2050.gz,f
+scout/supporting_data/tsv_data/tsv_carbon-emm-MidCase.gz,f
+scout/supporting_data/tsv_data/tsv_carbon-state-100by2035.gz,f
+scout/supporting_data/tsv_data/tsv_carbon-state-95by2050.gz,f
+scout/supporting_data/tsv_data/tsv_carbon-state-MidCase.gz,f
+scout/supporting_data/tsv_data/tsv_cost-emm-100by2035.gz,f
+scout/supporting_data/tsv_data/tsv_cost-emm-95by2050.gz,f
+scout/supporting_data/tsv_data/tsv_cost-emm-MidCase.gz,f
+scout/supporting_data/tsv_data/tsv_cost-state-100by2035.gz,f
+scout/supporting_data/tsv_data/tsv_cost-state-95by2050.gz,f
+scout/supporting_data/tsv_data/tsv_cost-state-MidCase.gz,f
+scout/supporting_data/tsv_data/tsv_hrs_net_hr.csv,f
+scout/supporting_data/tsv_data/tsv_hrs_net_ref.csv,f
+scout/supporting_data/tsv_data/tsv_hrs_tot_hr.csv,f
+scout/supporting_data/tsv_data/tsv_hrs_tot_ref.csv,f
+scout/supporting_data/tsv_data/tsv_load_EMM.gz,f
+scout/supporting_data/tsv_data/tsv_load_State.gz,f
+scout/utils.py,f
+tests,d
+tests/arguments_test.py,f
+tests/com_mseg_tech_test.py,f
+tests/com_mseg_test.py,f
+tests/ecm_prep_test.py,f
+tests/ecm_schema_test.py,f
+tests/final_mseg_converter_test.py,f
+tests/htcl_totals_test.py,f
+tests/integration_testing,d
+tests/integration_testing/compare_results.py,f
+tests/integration_testing/integration_test.yml,f
+tests/integration_testing/results,d
+tests/integration_testing/results/agg_results.json,f
+tests/integration_testing/results/base_plot_images,d
+tests/integration_testing/results/base_plot_images/max_adopt_potential,d
+tests/integration_testing/results/base_plot_images/max_adopt_potential/co2,d
+tests/integration_testing/results/base_plot_images/max_adopt_potential/co2/Cost Effective Avoided CO2-MAP.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/co2/Total Avoided CO2-MAP-Aggregate.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/co2/Total CO2-MAP-byECM.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/cost,d
+tests/integration_testing/results/base_plot_images/max_adopt_potential/cost/Cost Effective Operation Cost Savings-MAP.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/cost/Total Cost Savings-MAP-Aggregate.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/cost/Total Cost-MAP-byECM.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/energy,d
+tests/integration_testing/results/base_plot_images/max_adopt_potential/energy/Cost Effective Energy Savings-MAP.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/energy/Total Energy Savings-MAP-Aggregate.png,f
+tests/integration_testing/results/base_plot_images/max_adopt_potential/energy/Total Energy-MAP-byECM.png,f
+tests/integration_testing/results/base_plot_images/tech_potential,d
+tests/integration_testing/results/base_plot_images/tech_potential/co2,d
+tests/integration_testing/results/base_plot_images/tech_potential/co2/Cost Effective Avoided CO2-TP.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/co2/Total Avoided CO2-TP-Aggregate.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/co2/Total CO2-TP-byECM.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/cost,d
+tests/integration_testing/results/base_plot_images/tech_potential/cost/Cost Effective Operation Cost Savings-TP.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/cost/Total Cost Savings-TP-Aggregate.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/cost/Total Cost-TP-byECM.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/energy,d
+tests/integration_testing/results/base_plot_images/tech_potential/energy/Cost Effective Energy Savings-TP.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/energy/Total Energy Savings-TP-Aggregate.png,f
+tests/integration_testing/results/base_plot_images/tech_potential/energy/Total Energy-TP-byECM.png,f
+tests/integration_testing/results/ecm_results.json,f
+tests/integration_testing/results/plot_images,d
+tests/integration_testing/results/plot_images/max_adopt_potential,d
+tests/integration_testing/results/plot_images/max_adopt_potential/co2,d
+tests/integration_testing/results/plot_images/max_adopt_potential/co2/Cost Effective Avoided CO2-MAP.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/co2/Total Avoided CO2-MAP-Aggregate.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/co2/Total CO2-MAP-byECM.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/cost,d
+tests/integration_testing/results/plot_images/max_adopt_potential/cost/Cost Effective Operation Cost Savings-MAP.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/cost/Total Cost Savings-MAP-Aggregate.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/cost/Total Cost-MAP-byECM.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/energy,d
+tests/integration_testing/results/plot_images/max_adopt_potential/energy/Cost Effective Energy Savings-MAP.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/energy/Total Energy Savings-MAP-Aggregate.png,f
+tests/integration_testing/results/plot_images/max_adopt_potential/energy/Total Energy-MAP-byECM.png,f
+tests/integration_testing/results/plot_images/tech_potential,d
+tests/integration_testing/results/plot_images/tech_potential/co2,d
+tests/integration_testing/results/plot_images/tech_potential/co2/Cost Effective Avoided CO2-TP.png,f
+tests/integration_testing/results/plot_images/tech_potential/co2/Total Avoided CO2-TP-Aggregate.png,f
+tests/integration_testing/results/plot_images/tech_potential/co2/Total CO2-TP-byECM.png,f
+tests/integration_testing/results/plot_images/tech_potential/cost,d
+tests/integration_testing/results/plot_images/tech_potential/cost/Cost Effective Operation Cost Savings-TP.png,f
+tests/integration_testing/results/plot_images/tech_potential/cost/Total Cost Savings-TP-Aggregate.png,f
+tests/integration_testing/results/plot_images/tech_potential/cost/Total Cost-TP-byECM.png,f
+tests/integration_testing/results/plot_images/tech_potential/energy,d
+tests/integration_testing/results/plot_images/tech_potential/energy/Cost Effective Energy Savings-TP.png,f
+tests/integration_testing/results/plot_images/tech_potential/energy/Total Energy Savings-TP-Aggregate.png,f
+tests/integration_testing/results/plot_images/tech_potential/energy/Total Energy-TP-byECM.png,f
+tests/integration_testing/results/plots,d
+tests/integration_testing/results/plots/max_adopt_potential,d
+tests/integration_testing/results/plots/max_adopt_potential/Summary_Data-MAP.xlsx,f
+tests/integration_testing/results/plots/max_adopt_potential/co2,d
+tests/integration_testing/results/plots/max_adopt_potential/co2/Cost Effective Avoided CO2-MAP.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/co2/Total Avoided CO2-MAP-Aggregate.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/co2/Total CO2-MAP-byECM.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/cost,d
+tests/integration_testing/results/plots/max_adopt_potential/cost/Cost Effective Operation Cost Savings-MAP.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/cost/Total Cost Savings-MAP-Aggregate.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/cost/Total Cost-MAP-byECM.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/energy,d
+tests/integration_testing/results/plots/max_adopt_potential/energy/Cost Effective Energy Savings-MAP.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/energy/Total Energy Savings-MAP-Aggregate.pdf,f
+tests/integration_testing/results/plots/max_adopt_potential/energy/Total Energy-MAP-byECM.pdf,f
+tests/integration_testing/results/plots/tech_potential,d
+tests/integration_testing/results/plots/tech_potential/Summary_Data-TP.xlsx,f
+tests/integration_testing/results/plots/tech_potential/co2,d
+tests/integration_testing/results/plots/tech_potential/co2/Cost Effective Avoided CO2-TP.pdf,f
+tests/integration_testing/results/plots/tech_potential/co2/Total Avoided CO2-TP-Aggregate.pdf,f
+tests/integration_testing/results/plots/tech_potential/co2/Total CO2-TP-byECM.pdf,f
+tests/integration_testing/results/plots/tech_potential/cost,d
+tests/integration_testing/results/plots/tech_potential/cost/Cost Effective Operation Cost Savings-TP.pdf,f
+tests/integration_testing/results/plots/tech_potential/cost/Total Cost Savings-TP-Aggregate.pdf,f
+tests/integration_testing/results/plots/tech_potential/cost/Total Cost-TP-byECM.pdf,f
+tests/integration_testing/results/plots/tech_potential/energy,d
+tests/integration_testing/results/plots/tech_potential/energy/Cost Effective Energy Savings-TP.pdf,f
+tests/integration_testing/results/plots/tech_potential/energy/Total Energy Savings-TP-Aggregate.pdf,f
+tests/integration_testing/results/plots/tech_potential/energy/Total Energy-TP-byECM.pdf,f
+tests/integration_testing/run_workflow.py,f
+tests/mseg_cpl_res_coms_cz_schema_test.py,f
+tests/mseg_meta_test.py,f
+tests/mseg_techdata_test.py,f
+tests/mseg_test.py,f
+tests/run_batch_test.py,f
+tests/run_setup_test.py,f
+tests/run_test.py,f
+tests/schema_test_helpers.py,f
+tests/test_files,d
+tests/test_files/appl_regs_test.csv,f
+tests/test_files/batch_files,d
+tests/test_files/batch_files/config1.yml,f
+tests/test_files/batch_files/config2.yml,f
+tests/test_files/batch_files/config3.yml,f
+tests/test_files/bps_test.csv,f
+tests/test_files/codes_lag_test.csv,f
+tests/test_files/codes_test.csv,f
+tests/test_files/ecm_definitions,d
+"tests/test_files/ecm_definitions/Best Com. ASHP, Env., PC (EE+DF-FS) CC.json",f
+"tests/test_files/ecm_definitions/Best Com. ASHP, Env., PC (EE+DF-FS).json",f
+tests/test_files/ecm_definitions/Best Com. Air Sealing (Exist).json,f
+tests/test_files/ecm_definitions/Best Com. Air Sealing (New).json,f
+tests/test_files/ecm_definitions/Best Res. Air Sealing (Exist).json,f
+tests/test_files/ecm_definitions/Best Res. Air Sealing (New).json,f
+tests/test_files/ecm_definitions/ENERGY STAR Res. ASHP (FS) CC.json,f
+tests/test_files/ecm_definitions/ENERGY STAR Res. ASHP (FS).json,f
+tests/test_files/ecm_definitions/ENERGY STAR Windows v. 7.0.json,f
+"tests/test_files/ecm_definitions/Res. Air Sealing (Exist), IECC c. 2021.json",f
+"tests/test_files/ecm_definitions/Res. Air Sealing (New), IECC c. 2021.json",f
+"tests/test_files/ecm_definitions/Residential Floors, IECC c. 2021.json",f
+"tests/test_files/ecm_definitions/Residential Roof, IECC c. 2021.json",f
+"tests/test_files/ecm_definitions/Residential Walls, IECC c. 2021.json",f
+tests/test_files/ecm_definitions/empty_ecm.json,f
+tests/test_files/ecm_definitions/energyplus_data,d
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_fail,d
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_fail/fullservicerestaurant_scout_2016-07-23-16-25-59.csv,f
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok,d
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok/fullservicerestaurant_scout_2016-07-23-16-25-59.csv,f
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok/hospital_scout_2016-07-23-16-25-59.csv,f
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok/primaryschool_scout_2016-07-23-16-25-59.csv,f
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok/savings_shapes,d
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok/savings_shapes/sample full 8760.csv,f
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok/secondaryschool_scout_2016-07-23-16-25-59.csv,f
+tests/test_files/ecm_definitions/energyplus_data/energyplus_test_ok/smallhotel_scout_2016-07-23-16-25-59.csv,f
+tests/test_files/ecm_definitions/package_ecms.json,f
+tests/test_files/empty_config.yml,f
+tests/test_files/glob_run_vars_test.json,f
+tests/test_files/incentives_test.csv,f
+tests/test_files/loc_cost_adj_test.csv,f
+tests/test_files/rates_test.csv,f
+tests/test_files/valid_config.yml,f
+web,d
+web/ecm_definitions,d
+web/ecm_definitions/Prospective AFDD + Submetering 2030.json,f
+web/ecm_definitions/Prospective Com. Comfort Ctl. 2030.json,f
+web/ecm_definitions/Prospective Com. Occupancy Ctl. 2030.json,f
+web/ecm_definitions/Prospective Commercial AVCT HVAC (FS).json,f
+web/ecm_definitions/Prospective Commercial AVCT HVAC.json,f
+web/ecm_definitions/Prospective Commercial Adv Refrigerator.json,f
+web/ecm_definitions/Prospective Commercial Air Seal (Exist).json,f
+web/ecm_definitions/Prospective Commercial Air Seal (New).json,f
+web/ecm_definitions/Prospective Commercial CCHP (FS).json,f
+web/ecm_definitions/Prospective Commercial CCHP.json,f
+web/ecm_definitions/Prospective Commercial CI Walls.json,f
+web/ecm_definitions/Prospective Commercial CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Commercial CO2 HPWH.json,f
+web/ecm_definitions/Prospective Commercial Comfort Ctl..json,f
+web/ecm_definitions/Prospective Commercial Daylighting.json,f
+web/ecm_definitions/Prospective Commercial Integrated NGHP.json,f
+web/ecm_definitions/Prospective Commercial NG Sorption HPWH.json,f
+web/ecm_definitions/Prospective Commercial NGHP.json,f
+web/ecm_definitions/Prospective Commercial NVC HPWH (FS).json,f
+web/ecm_definitions/Prospective Commercial NVC HPWH.json,f
+web/ecm_definitions/Prospective Commercial NVC HVAC (FS).json,f
+web/ecm_definitions/Prospective Commercial NVC HVAC.json,f
+web/ecm_definitions/Prospective Commercial NVC Refrigerator.json,f
+web/ecm_definitions/Prospective Commercial Non-CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Commercial Non-CO2 HPWH.json,f
+web/ecm_definitions/Prospective Commercial Occupancy Ctl..json,f
+web/ecm_definitions/Prospective Commercial Roofs.json,f
+web/ecm_definitions/Prospective Commercial SSL.json,f
+web/ecm_definitions/Prospective Commercial Windows (Dynamic).json,f
+web/ecm_definitions/Prospective Commercial Windows (High-R).json,f
+web/ecm_definitions/Prospective Res. Comfort Ctl. 2030.json,f
+web/ecm_definitions/Prospective Res. Non-CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Res. Occupancy Ctl. 2030.json,f
+web/ecm_definitions/Prospective Residential AVCT HVAC (FS).json,f
+web/ecm_definitions/Prospective Residential AVCT HVAC.json,f
+web/ecm_definitions/Prospective Residential Adv Refrigerator.json,f
+web/ecm_definitions/Prospective Residential Air Seal (Exist).json,f
+web/ecm_definitions/Prospective Residential Air Seal (New).json,f
+web/ecm_definitions/Prospective Residential CCHP (FS).json,f
+web/ecm_definitions/Prospective Residential CCHP.json,f
+web/ecm_definitions/Prospective Residential CI Walls.json,f
+web/ecm_definitions/Prospective Residential CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Residential CO2 HPWH.json,f
+web/ecm_definitions/Prospective Residential Comfort Ctl..json,f
+web/ecm_definitions/Prospective Residential Foundations.json,f
+web/ecm_definitions/Prospective Residential HP Dryer (FS).json,f
+web/ecm_definitions/Prospective Residential HP Dryer.json,f
+web/ecm_definitions/Prospective Residential Integrated ASHP (FS).json,f
+web/ecm_definitions/Prospective Residential Integrated ASHP.json,f
+web/ecm_definitions/Prospective Residential Integrated NGHP.json,f
+web/ecm_definitions/Prospective Residential NG Sorption HPWH.json,f
+web/ecm_definitions/Prospective Residential NGHP.json,f
+web/ecm_definitions/Prospective Residential NVC HPWH (FS).json,f
+web/ecm_definitions/Prospective Residential NVC HPWH.json,f
+web/ecm_definitions/Prospective Residential NVC HVAC (FS).json,f
+web/ecm_definitions/Prospective Residential NVC HVAC.json,f
+web/ecm_definitions/Prospective Residential NVC Refrigerator.json,f
+web/ecm_definitions/Prospective Residential Non-CO2 HPWH (FS).json,f
+web/ecm_definitions/Prospective Residential Non-CO2 HPWH.json,f
+web/ecm_definitions/Prospective Residential Occupancy Ctl..json,f
+web/ecm_definitions/Prospective Residential SSL.json,f
+web/ecm_definitions/Prospective Residential Windows (Dynamic).json,f
+web/ecm_definitions/Prospective Residential Windows (High-R).json,f
+web/ecm_definitions/package_ecms.json,f
+web/ecm_prep_web.json,f
+web/ecm_results_web.json,f
+web/mseg_res_com_cz_web.json,f
+web/site_source_co2_conversions_web.json,f

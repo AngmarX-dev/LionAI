@@ -1,0 +1,125 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/build-publish.yml,f
+.gitignore,f
+LICENSE,f
+README.md,f
+assets,d
+assets/libplctag-final.svg,f
+docs,d
+docs/Using-a-non-packaged-version-of-the-native-libplctag-library.md,f
+src,d
+src/Examples,d
+src/Examples/CSharp DotNetCore,d
+src/Examples/CSharp DotNetCore/CSharp DotNetCore.csproj,f
+src/Examples/CSharp DotNetCore/ExampleArray.cs,f
+src/Examples/CSharp DotNetCore/ExampleAsync.cs,f
+src/Examples/CSharp DotNetCore/ExampleCustomUdt.cs,f
+src/Examples/CSharp DotNetCore/ExampleDatatypes.cs,f
+src/Examples/CSharp DotNetCore/ExampleDatatypesSimple.cs,f
+src/Examples/CSharp DotNetCore/ExampleListTags.cs,f
+src/Examples/CSharp DotNetCore/ILoggerExample.cs,f
+src/Examples/CSharp DotNetCore/ListPlc.cs,f
+src/Examples/CSharp DotNetCore/ListUdtDefinitions.cs,f
+src/Examples/CSharp DotNetCore/LoggingExample.cs,f
+src/Examples/CSharp DotNetCore/Program.cs,f
+src/Examples/CSharp DotNetCore/SequencePlcMapper.cs,f
+src/Examples/CSharp DotNetCore/SimpleExample.cs,f
+src/Examples/CSharp DotNetCore/TestDatatypes.cs,f
+src/Examples/CSharp DotNetFramework,d
+src/Examples/CSharp DotNetFramework/App.config,f
+src/Examples/CSharp DotNetFramework/CSharp DotNetFramework.csproj,f
+src/Examples/CSharp DotNetFramework/ExampleArray.cs,f
+src/Examples/CSharp DotNetFramework/ExampleRW.cs,f
+src/Examples/CSharp DotNetFramework/Program.cs,f
+src/Examples/CSharp DotNetFramework/Properties,d
+src/Examples/CSharp DotNetFramework/Properties/AssemblyInfo.cs,f
+src/Examples/CSharp NativeImport,d
+src/Examples/CSharp NativeImport/CSharp NativeImport.csproj,f
+src/Examples/CSharp NativeImport/Multithread.cs,f
+src/Examples/CSharp NativeImport/NativeImportExample.cs,f
+src/Examples/CSharp NativeImport/Program.cs,f
+src/Examples/CSharp NativeImport/README.md,f
+src/Examples/VB.NET DotNetCore,d
+src/Examples/VB.NET DotNetCore/Program.vb,f
+src/Examples/VB.NET DotNetCore/VB.NET DotNetCore.vbproj,f
+src/copyReleasesIntoNativeImport.ps1,f
+src/libplctag.NativeImport.Benchmarks,d
+src/libplctag.NativeImport.Benchmarks/Program.cs,f
+src/libplctag.NativeImport.Benchmarks/libplctag.NativeImport.Benchmarks.csproj,f
+src/libplctag.NativeImport.Tests,d
+src/libplctag.NativeImport.Tests/UnitTest1.cs,f
+src/libplctag.NativeImport.Tests/libplctag.NativeImport.Tests.csproj,f
+src/libplctag.NativeImport,d
+src/libplctag.NativeImport/DEBUG_LEVELS.cs,f
+src/libplctag.NativeImport/EVENT_CODES.cs,f
+src/libplctag.NativeImport/LibraryExtractor.cs,f
+src/libplctag.NativeImport/NativeMethods.cs,f
+src/libplctag.NativeImport/STATUS_CODES.cs,f
+src/libplctag.NativeImport/libplctag.NativeImport.csproj,f
+src/libplctag.NativeImport/packageIcon.png,f
+src/libplctag.NativeImport/plctag.cs,f
+src/libplctag.NativeImport/runtime,d
+src/libplctag.NativeImport/runtime/linux_ARM,d
+src/libplctag.NativeImport/runtime/linux_ARM/libplctag.so,f
+src/libplctag.NativeImport/runtime/linux_ARM64,d
+src/libplctag.NativeImport/runtime/linux_ARM64/libplctag.so,f
+src/libplctag.NativeImport/runtime/linux_x64,d
+src/libplctag.NativeImport/runtime/linux_x64/libplctag.so,f
+src/libplctag.NativeImport/runtime/linux_x86,d
+src/libplctag.NativeImport/runtime/linux_x86/libplctag.so,f
+src/libplctag.NativeImport/runtime/osx_ARM64,d
+src/libplctag.NativeImport/runtime/osx_ARM64/libplctag.dylib,f
+src/libplctag.NativeImport/runtime/osx_x64,d
+src/libplctag.NativeImport/runtime/osx_x64/libplctag.dylib,f
+src/libplctag.NativeImport/runtime/win_ARM,d
+src/libplctag.NativeImport/runtime/win_ARM/plctag.dll,f
+src/libplctag.NativeImport/runtime/win_ARM64,d
+src/libplctag.NativeImport/runtime/win_ARM64/plctag.dll,f
+src/libplctag.NativeImport/runtime/win_x64,d
+src/libplctag.NativeImport/runtime/win_x64/plctag.dll,f
+src/libplctag.NativeImport/runtime/win_x86,d
+src/libplctag.NativeImport/runtime/win_x86/plctag.dll,f
+src/libplctag.Tests,d
+src/libplctag.Tests/AsyncTests.cs,f
+src/libplctag.Tests/DisposeTests.cs,f
+src/libplctag.Tests/OtherTests.cs,f
+src/libplctag.Tests/libplctag.Tests.csproj,f
+src/libplctag.sln,f
+src/libplctag,d
+src/libplctag/DataTypes,d
+src/libplctag/DataTypes/BoolPlcMapper.cs,f
+src/libplctag/DataTypes/DintPlcMapper.cs,f
+src/libplctag/DataTypes/Extensions,d
+src/libplctag/DataTypes/Extensions/ArrayExtensions.cs,f
+src/libplctag/DataTypes/IPlcMapper.cs,f
+src/libplctag/DataTypes/IntPlcMapper.cs,f
+src/libplctag/DataTypes/LintPlcMapper.cs,f
+src/libplctag/DataTypes/LrealPlcMapper.cs,f
+src/libplctag/DataTypes/PlcMapperBase.cs,f
+src/libplctag/DataTypes/RealPlcMapper.cs,f
+src/libplctag/DataTypes/Simple,d
+src/libplctag/DataTypes/Simple/Definitions.cs,f
+src/libplctag/DataTypes/SintPlcMapper.cs,f
+src/libplctag/DataTypes/StringPlcMapper.cs,f
+src/libplctag/DataTypes/TagInfoPlcMapper.cs,f
+src/libplctag/DataTypes/TimerPlcMapper.cs,f
+src/libplctag/DataTypes/UdtInfoPlcMapper.cs,f
+src/libplctag/DebugLevel.cs,f
+src/libplctag/Event.cs,f
+src/libplctag/INativeTag.cs,f
+src/libplctag/ITag.cs,f
+src/libplctag/LibPlcTag.cs,f
+src/libplctag/LibPlcTagException.cs,f
+src/libplctag/LogEventArgs.cs,f
+src/libplctag/NativeTag.cs,f
+src/libplctag/NativeTagWrapper.cs,f
+src/libplctag/PlcType.cs,f
+src/libplctag/Protocol.cs,f
+src/libplctag/Status.cs,f
+src/libplctag/Tag.cs,f
+src/libplctag/TagEventArgs.cs,f
+src/libplctag/TagOfT.cs,f
+src/libplctag/libplctag.csproj,f
+src/libplctag/packageIcon.png,f

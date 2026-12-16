@@ -1,0 +1,16 @@
+.github,d
+.github/REPOSITORY_SETTINGS.md,f
+.github/workflows,d
+.github/workflows/build.yml,f
+.github/workflows/create-version-tag.yml,f
+.github/workflows/test-pr.yml,f
+.github/workflows/update.yml,f
+.gitignore,f
+LICENSE,f
+README.md,f
+flake.lock,f
+flake.nix,f
+package.nix,f
+scripts,d
+scripts/setup-github-permissions.sh,f
+scripts/update.sh,f

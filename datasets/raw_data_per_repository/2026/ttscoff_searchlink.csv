@@ -1,0 +1,123 @@
+.gitignore,f
+.irbrc,f
+.rubocop.yml,f
+.rubocop_todo.yml,f
+.vscode,d
+.vscode/settings.json,f
+CHANGELOG.md,f
+Dockerfile,f
+Gemfile,f
+LICENSE,f
+README.md,f
+Rakefile,f
+bin,d
+bin/searchlink,f
+buildnotes.md,f
+compile.rb,f
+docker.searchlink.config,f
+docker,d
+docker/Dockerfile,f
+docker/bash_profile,f
+docker/inputrc,f
+images,d
+images/searchlink-text-short-400.jpg,f
+images/searchlink-text-short-400@2x.jpg,f
+images/searchlink-text.png,f
+images/searchlink-text@2x.png,f
+lib,d
+lib/helpers,d
+lib/helpers/Preview URL.workflow,d
+lib/helpers/Preview URL.workflow/Contents,d
+lib/helpers/Preview URL.workflow/Contents/Info.plist,f
+lib/helpers/Preview URL.workflow/Contents/QuickLook,d
+lib/helpers/Preview URL.workflow/Contents/QuickLook/Thumbnail.png,f
+lib/helpers/Preview URL.workflow/Contents/Resources,d
+lib/helpers/Preview URL.workflow/Contents/Resources/background.color,f
+lib/helpers/Preview URL.workflow/Contents/Resources/workflowCustomImage.png,f
+lib/helpers/Preview URL.workflow/Contents/_CodeSignature,d
+lib/helpers/Preview URL.workflow/Contents/_CodeSignature/CodeDirectory,f
+lib/helpers/Preview URL.workflow/Contents/_CodeSignature/CodeRequirements,f
+lib/helpers/Preview URL.workflow/Contents/_CodeSignature/CodeRequirements-1,f
+lib/helpers/Preview URL.workflow/Contents/_CodeSignature/CodeResources,f
+lib/helpers/Preview URL.workflow/Contents/_CodeSignature/CodeSignature,f
+lib/helpers/Preview URL.workflow/Contents/document.wflow,f
+lib/searchlink.rb,f
+lib/searchlink,d
+lib/searchlink/array.rb,f
+lib/searchlink/config.rb,f
+lib/searchlink/curl.rb,f
+lib/searchlink/curl,d
+lib/searchlink/curl/html.rb,f
+lib/searchlink/curl/json.rb,f
+lib/searchlink/exceptions.rb,f
+lib/searchlink/help.rb,f
+lib/searchlink/number.rb,f
+lib/searchlink/output.rb,f
+lib/searchlink/parse.rb,f
+lib/searchlink/plist.rb,f
+lib/searchlink/plist,d
+lib/searchlink/plist/generator.rb,f
+lib/searchlink/plist/parser.rb,f
+lib/searchlink/plist/version.rb,f
+lib/searchlink/script_plugin.rb,f
+lib/searchlink/search.rb,f
+lib/searchlink/searches.rb,f
+lib/searchlink/searches,d
+lib/searchlink/searches/amazon.rb,f
+lib/searchlink/searches/applemusic.rb,f
+lib/searchlink/searches/definition.rb,f
+lib/searchlink/searches/duckduckgo.rb,f
+lib/searchlink/searches/github.rb,f
+lib/searchlink/searches/google.rb,f
+lib/searchlink/searches/helpers,d
+lib/searchlink/searches/helpers/chromium.rb,f
+lib/searchlink/searches/helpers/firefox.rb,f
+lib/searchlink/searches/helpers/safari.rb,f
+lib/searchlink/searches/history.rb,f
+lib/searchlink/searches/hook.rb,f
+lib/searchlink/searches/itunes.rb,f
+lib/searchlink/searches/kagi.rb,f
+lib/searchlink/searches/lastfm.rb,f
+lib/searchlink/searches/linkding.rb,f
+lib/searchlink/searches/lyrics.rb,f
+lib/searchlink/searches/pinboard.rb,f
+lib/searchlink/searches/popup.rb,f
+lib/searchlink/searches/setapp.rb,f
+lib/searchlink/searches/shortener.rb,f
+lib/searchlink/searches/shorteners,d
+lib/searchlink/searches/shorteners/bitly.rb,f
+lib/searchlink/searches/shorteners/isgd.rb,f
+lib/searchlink/searches/shorteners/tinyurl.rb,f
+lib/searchlink/searches/social.rb,f
+lib/searchlink/searches/software.rb,f
+lib/searchlink/searches/spelling.rb,f
+lib/searchlink/searches/spotlight.rb,f
+lib/searchlink/searches/stackoverflow.rb,f
+lib/searchlink/searches/tmdb.rb,f
+lib/searchlink/searches/twitter.rb,f
+lib/searchlink/searches/wikipedia.rb,f
+lib/searchlink/searches/youtube.rb,f
+lib/searchlink/semver.rb,f
+lib/searchlink/string.rb,f
+lib/searchlink/url.rb,f
+lib/searchlink/util.rb,f
+lib/searchlink/version.rb,f
+lib/searchlink/which.rb,f
+mise.toml,f
+scripts,d
+scripts/package.sh,f
+scripts/runtests.sh,f
+scripts/update_workflows.rb,f
+searchlink.gemspec,f
+spec,d
+spec/bare_spec.rb,f
+spec/flag_spec.rb,f
+spec/history_spec.rb,f
+spec/search_spec.rb,f
+spec/semver_spec.rb,f
+spec/spec_helper.rb,f
+spec/string_spec.rb,f
+spec/url_spec.rb,f
+spec/version_spec.rb,f
+src,d
+src/_README.md,f

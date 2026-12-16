@@ -1,0 +1,239 @@
+.gitattributes,f
+.github,d
+.github/workflows,d
+.github/workflows/build.yml,f
+.gitignore,f
+ContentModel.xcdatamodeld,d
+ContentModel.xcdatamodeld/ContentModel.xcdatamodel,d
+ContentModel.xcdatamodeld/ContentModel.xcdatamodel/contents,f
+Kanzen,d
+Kanzen/KanzenEngine,d
+Kanzen/KanzenEngine/Controllers,d
+Kanzen/KanzenEngine/Controllers/KanzenRunnerController.swift,f
+Kanzen/KanzenEngine/Model,d
+Kanzen/KanzenEngine/Model/KanzenEngine.swift,f
+Kanzen/KanzenEngine/Model/KanzenModuleRunner.swift,f
+Kanzen/KanzenEngine/Model/KanzenOutputFormatter.swift,f
+Kanzen/KanzenEngine/Utils,d
+Kanzen/KanzenEngine/Utils/Bundle,d
+Kanzen/KanzenEngine/Utils/Bundle/bundle.js,f
+Kanzen/KanzenEngine/Utils/ErrorDefinitions.swift,f
+Kanzen/KanzenEngine/Utils/Extensions,d
+Kanzen/KanzenEngine/Utils/Extensions/JavaScriptCore.swift,f
+Kanzen/KanzenModule,d
+Kanzen/KanzenModule/Controllers,d
+Kanzen/KanzenModule/Controllers/ModuleManager.swift,f
+Kanzen/KanzenModule/Models,d
+Kanzen/KanzenModule/Models/Module.swift,f
+Kanzen/Models,d
+Kanzen/Models/Settings.swift,f
+Kanzen/Models/favouriteManager.swift,f
+Kanzen/Models/mangaData.swift,f
+Kanzen/Models/pageData.swift,f
+Kanzen/Models/readerManager.swift,f
+Kanzen/Models/readingMode.swift,f
+Kanzen/Views,d
+Kanzen/Views/Browse,d
+Kanzen/Views/Browse/browseView.swift,f
+Kanzen/Views/Browse/kanzenModuleView.swift,f
+Kanzen/Views/Library,d
+Kanzen/Views/Library/Library.swift,f
+Kanzen/Views/MainMenu.swift,f
+Kanzen/Views/Reader,d
+Kanzen/Views/Reader/Paged,d
+Kanzen/Views/Reader/Paged/pagedViewController.swift,f
+Kanzen/Views/Reader/WebToon,d
+Kanzen/Views/Reader/WebToon/webToonViewController.swift,f
+Kanzen/Views/Reader/readerManagerView.swift,f
+Kanzen/Views/Reader/utils,d
+Kanzen/Views/Reader/utils/chapterList.swift,f
+Kanzen/Views/Reader/utils/readerSettingsView.swift,f
+Kanzen/Views/Search,d
+Kanzen/Views/Search/search.swift,f
+Kanzen/Views/Settings,d
+Kanzen/Views/Settings/kanzenSettings.swift,f
+Kanzen/Views/Settings/subSettings,d
+Kanzen/Views/Settings/subSettings/kanzenGeneralSettings.swift,f
+Kanzen/Views/Util,d
+Kanzen/Views/Util/circularLoading.swift,f
+Kanzen/Views/Util/contentCell.swift,f
+Kanzen/Views/Util/contentView.swift,f
+Kanzen/Views/Util/customSlider.swift,f
+Kanzen/Views/Util/favouriteViewWrapper.swift,f
+Kanzen/mangaModel.xcdatamodeld,d
+Kanzen/mangaModel.xcdatamodeld/mangaModel.xcdatamodel,d
+Kanzen/mangaModel.xcdatamodeld/mangaModel.xcdatamodel/contents,f
+Luna.xcodeproj,d
+Luna.xcodeproj/project.pbxproj,f
+Luna.xcodeproj/project.xcworkspace,d
+Luna.xcodeproj/project.xcworkspace/contents.xcworkspacedata,f
+Luna.xcodeproj/project.xcworkspace/xcshareddata,d
+Luna.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist,f
+Luna.xcodeproj/project.xcworkspace/xcshareddata/swiftpm,d
+Luna.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved,f
+Luna.xcodeproj/xcshareddata,d
+Luna.xcodeproj/xcshareddata/xcschemes,d
+Luna.xcodeproj/xcshareddata/xcschemes/Luna.xcscheme,f
+Luna,d
+Luna/Algorithm,d
+Luna/Algorithm/AlgorithmManager.swift,f
+Luna/Algorithm/HybridSimilarity.swift,f
+Luna/Algorithm/JaroWinklerSimilarity.swift,f
+Luna/Algorithm/LevenshteinDistance.swift,f
+Luna/Assets.xcassets,d
+Luna/Assets.xcassets/AccentColor.colorset,d
+Luna/Assets.xcassets/AccentColor.colorset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.appiconset,d
+Luna/Assets.xcassets/AppIcon.appiconset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.appiconset/Dark mode.png,f
+Luna/Assets.xcassets/AppIcon.appiconset/Default.png,f
+Luna/Assets.xcassets/AppIcon.appiconset/tinted.png,f
+Luna/Assets.xcassets/AppIcon.brandassets,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Back.imagestacklayer,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Back.imagestacklayer/Content.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Back.imagestacklayer/Content.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Back.imagestacklayer/Content.imageset/tvos_appstoreicon_back.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Back.imagestacklayer/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Front.imagestacklayer,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Front.imagestacklayer/Content.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Front.imagestacklayer/Content.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Front.imagestacklayer/Content.imageset/tvos_appstoreicon_front.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Front.imagestacklayer/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Middle.imagestacklayer,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Middle.imagestacklayer/Content.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Middle.imagestacklayer/Content.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Middle.imagestacklayer/Content.imageset/tvos_appstoreicon_middle.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon - App Store.imagestack/Middle.imagestacklayer/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Back.imagestacklayer,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Back.imagestacklayer/Content.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Back.imagestacklayer/Content.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Back.imagestacklayer/Content.imageset/tvos_homescreeniconback@1x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Back.imagestacklayer/Content.imageset/tvos_homescreeniconback@2x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Back.imagestacklayer/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Front.imagestacklayer,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Front.imagestacklayer/Content.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Front.imagestacklayer/Content.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Front.imagestacklayer/Content.imageset/tvos_homescreeniconfront@1x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Front.imagestacklayer/Content.imageset/tvos_homescreeniconfront@2x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Front.imagestacklayer/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Middle.imagestacklayer,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Middle.imagestacklayer/Content.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Middle.imagestacklayer/Content.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Middle.imagestacklayer/Content.imageset/tvos_homescreeniconmiddle@1x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Middle.imagestacklayer/Content.imageset/tvos_homescreeniconmiddle@2x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/App Icon.imagestack/Middle.imagestacklayer/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image Wide.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image Wide.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image Wide.imageset/tvos_topshelfimagewide@1x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image Wide.imageset/tvos_topshelfimagewide@2x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image.imageset,d
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image.imageset/Contents.json,f
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image.imageset/tvos_launchimage@1x.png,f
+Luna/Assets.xcassets/AppIcon.brandassets/Top Shelf Image.imageset/tvos_launchimage@2x.png,f
+Luna/Assets.xcassets/Contents.json,f
+Luna/Assets.xcassets/Luna.imageset,d
+Luna/Assets.xcassets/Luna.imageset/Contents.json,f
+Luna/Assets.xcassets/Luna.imageset/light.png,f
+Luna/Assets.xcassets/background.colorset,d
+Luna/Assets.xcassets/background.colorset/Contents.json,f
+Luna/ContentView.swift,f
+Luna/Extensions,d
+Luna/Extensions/Color,d
+Luna/Extensions/Color/AccentColorManager.swift,f
+Luna/Extensions/Color/AmbientColor.swift,f
+Luna/Extensions/LiquidGlassBackground.swift,f
+Luna/Extensions/Platform.swift,f
+Luna/Extensions/UIImage,d
+Luna/Extensions/UIImage/resized.swift,f
+Luna/Extensions/URLSession,d
+Luna/Extensions/URLSession/URLSession.swift,f
+Luna/Info.plist,f
+Luna/JSLoader,d
+Luna/JSLoader/JSController-Details.swift,f
+Luna/JSLoader/JSController-NetworkFetch.swift,f
+Luna/JSLoader/JSController-Search.swift,f
+Luna/JSLoader/JSController-Streams.swift,f
+Luna/JSLoader/JSController.swift,f
+Luna/JSLoader/JavaScriptCore+Extensions.swift,f
+Luna/JSLoader/Services,d
+Luna/JSLoader/Services/ServiceManager.swift,f
+Luna/JSLoader/Services/ServiceModels.xcdatamodeld,d
+Luna/JSLoader/Services/ServiceModels.xcdatamodeld/ServiceModels.xcdatamodel,d
+Luna/JSLoader/Services/ServiceModels.xcdatamodeld/ServiceModels.xcdatamodel/contents,f
+Luna/JSLoader/Services/ServiceStore.swift,f
+Luna/JSLoader/Services/ServicesEntity.swift,f
+Luna/Logger,d
+Luna/Logger/Logger.swift,f
+Luna/Luna.entitlements,f
+Luna/Models,d
+Luna/Models/HomeSection.swift,f
+Luna/Models/Library,d
+Luna/Models/Library/LibraryCollection.swift,f
+Luna/Models/Library/LibraryItem.swift,f
+Luna/Player,d
+Luna/Player/Elements,d
+Luna/Player/Elements/MusicProgressSlider.swift,f
+Luna/Player/MPVSoftwareRenderer.swift,f
+Luna/Player/MetalVideoView.swift,f
+Luna/Player/PiPController.swift,f
+Luna/Player/PlayerPreset.swift,f
+Luna/Player/PlayerViewController.swift,f
+Luna/Player/SampleBufferDisplayView.swift,f
+Luna/Player/SubtitleLoader.swift,f
+Luna/SoraApp.swift,f
+Luna/TMDB,d
+Luna/TMDB/Models,d
+Luna/TMDB/Models/TMDBModels.swift,f
+Luna/TMDB/TMDBContentFilter.swift,f
+Luna/TMDB/TMDBService.swift,f
+Luna/Tracking,d
+Luna/Tracking/Progress,d
+Luna/Tracking/Progress/IntroDBService.swift,f
+Luna/Tracking/Progress/ProgressManager.swift,f
+Luna/Tracking/Sync,d
+Luna/Tracking/Sync/ProgressSyncManager.swift,f
+Luna/Tracking/Sync/SyncKeychainStore.swift,f
+Luna/Views,d
+Luna/Views/HomeView.swift,f
+Luna/Views/LibraryView.swift,f
+Luna/Views/MediaDetailView.swift,f
+Luna/Views/SearchView.swift,f
+Luna/Views/SettingsView.swift,f
+Luna/Views/SettingsView,d
+Luna/Views/SettingsView/AlgorithmSelectionView.swift,f
+Luna/Views/SettingsView/AlternativeUIView.swift,f
+Luna/Views/SettingsView/HomeSectionsView.swift,f
+Luna/Views/SettingsView/LoggerView.swift,f
+Luna/Views/SettingsView/PlayerSettingsView.swift,f
+Luna/Views/SettingsView/ServiceSettingsView.swift,f
+Luna/Views/SettingsView/ServicesView.swift,f
+Luna/Views/SettingsView/StorageView.swift,f
+Luna/Views/SettingsView/TMDBFiltersView.swift,f
+Luna/Views/SettingsView/TrackingSettingsView.swift,f
+Luna/Views/View Elements,d
+Luna/Views/View Elements/AdaptiveConfirmationDialog.swift,f
+Luna/Views/View Elements/FallbackImageView.swift,f
+Luna/Views/View Elements/Library,d
+Luna/Views/View Elements/Library/LibraryManager.swift,f
+Luna/Views/View Elements/Library/Views,d
+Luna/Views/View Elements/Library/Views/AddToCollectionView.swift,f
+Luna/Views/View Elements/Library/Views/CollectionDetailView.swift,f
+Luna/Views/View Elements/Library/Views/CreateCollectionView.swift,f
+Luna/Views/View Elements/MediaInfo,d
+Luna/Views/View Elements/MediaInfo/CircularProgressBar.swift,f
+Luna/Views/View Elements/MediaInfo/Details,d
+Luna/Views/View Elements/MediaInfo/Details/DetailRow.swift,f
+Luna/Views/View Elements/MediaInfo/Details/Movie-Details.swift,f
+Luna/Views/View Elements/MediaInfo/Details/Shows-Details.swift,f
+Luna/Views/View Elements/MediaInfo/EpisodeCell.swift,f
+Luna/Views/View Elements/MediaInfo/StretchyHeader.swift,f
+Luna/Views/View Elements/NormalPlayer.swift,f
+Luna/Views/View Elements/SearchResultCard.swift,f
+Luna/Views/View Elements/ServicesResultsSheet.swift,f
+README.md,f
+ipabuild.sh,f

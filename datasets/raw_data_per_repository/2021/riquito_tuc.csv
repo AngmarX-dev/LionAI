@@ -1,0 +1,15 @@
+.github,d
+.github/workflows,d
+.github/workflows/ci.yml,f
+.github/workflows/release.yml,f
+.gitignore,f
+CHANGELOG.md,f
+Cargo.lock,f
+Cargo.toml,f
+LICENSE,f
+README.md,f
+src,d
+src/bin,d
+src/bin/tuc.rs,f
+tests,d
+tests/cli.rs,f

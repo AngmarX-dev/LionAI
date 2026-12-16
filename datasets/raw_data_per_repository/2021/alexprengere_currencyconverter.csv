@@ -1,0 +1,36 @@
+.github,d
+.github/workflows,d
+.github/workflows/python-package.yml,f
+.gitignore,f
+AUTHORS.rst,f
+LICENSE,f
+MANIFEST.in,f
+README.rst,f
+currency_converter,d
+currency_converter/__init__.py,f
+currency_converter/__main__.py,f
+currency_converter/currency_converter.py,f
+currency_converter/eurofxref-hist.zip,f
+currency_converter/test_single_day.csv,f
+doc,d
+doc/Makefile,f
+doc/conf.py,f
+doc/index.rst,f
+doc/make.bat,f
+logo,d
+logo/Logo.png,f
+logo/Logo.svg,f
+logo/Logotype horizontal.png,f
+logo/Logotype horizontal.svg,f
+logo/Logotype vertical.png,f
+logo/Logotype vertical.svg,f
+logo/cc0.png,f
+logo/cc1.png,f
+logo/cc2.png,f
+logo/cc3.png,f
+pyproject.toml,f
+setup.cfg,f
+setup.py,f
+test_main.py,f
+tox.ini,f
+update_data.sh,f

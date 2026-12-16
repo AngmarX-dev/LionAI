@@ -1,0 +1,343 @@
+.gitignore,f
+Figure,d
+Figure/Cell_status.png,f
+Figure/Huggingface_ID.png,f
+Figure/InstallPage1.png,f
+Figure/InstallPage2.png,f
+Figure/InstallPage3.png,f
+Figure/Instruction,d
+Figure/Instruction/cls_regr-1-1.png,f
+Figure/Instruction/cls_regr-2-1.png,f
+Figure/Instruction/cls_regr-2-2.png,f
+Figure/Instruction/cls_regr-3-1.png,f
+Figure/Instruction/cls_regr-3-2.png,f
+Figure/Instruction/mutation-1-1.png,f
+Figure/Instruction/mutation-2-1.png,f
+Figure/Instruction/mutation-2-2.png,f
+Figure/Instruction/mutation-3-1.png,f
+Figure/Instruction/mutation-3-2.png,f
+Figure/Instruction/mutation-3-3.png,f
+Figure/Instruction/mutation-3-4.png,f
+Figure/Instruction/train-1-1.png,f
+Figure/Instruction/train-2-1.png,f
+Figure/Instruction/train-2-2.png,f
+Figure/Instruction/train-2-3.png,f
+Figure/Instruction/train-3-1.png,f
+Figure/Instruction/train-3-2.png,f
+Figure/Instruction/train-4-1.png,f
+Figure/Instruction/train-4-2.png,f
+Figure/Instruction/upload-1-1.png,f
+Figure/Instruction/upload-1-2.png,f
+Figure/Instruction/upload-2-1.png,f
+Figure/Instruction/upload-2-2.png,f
+Figure/Instruction/v1,d
+Figure/Instruction/v1/cls_regr-1.png,f
+Figure/Instruction/v1/cls_regr-2.png,f
+Figure/Instruction/v1/cls_regr-3.png,f
+Figure/Instruction/v1/cls_regr-4.png,f
+Figure/Instruction/v1/if-1.png,f
+Figure/Instruction/v1/if-2.png,f
+Figure/Instruction/v1/if-3.png,f
+Figure/Instruction/v1/if-4.png,f
+Figure/Instruction/v1/mep-1.png,f
+Figure/Instruction/v1/mep-2.png,f
+Figure/Instruction/v1/mep-3.png,f
+Figure/Instruction/v1/train-1.png,f
+Figure/Instruction/v1/train-2.png,f
+Figure/Instruction/v1/train-3.png,f
+Figure/Instruction/v1/train-4.png,f
+Figure/Instruction/v1/train-5.png,f
+Figure/Instruction/v1/train-6.png,f
+Figure/Instruction/v1/upload-1.png,f
+Figure/Instruction/v1/upload-2.png,f
+Figure/Instruction/v1/upload-3.png,f
+Figure/Multiple_AA_Sequences_data_format_mutation.png,f
+Figure/Multiple_AA_Sequences_data_format_training.png,f
+Figure/Multiple_PDB_CIF_Structures_data_format.png,f
+Figure/Multiple_SA_Sequences_data_format_mutation.png,f
+Figure/Multiple_Sequences_data_format.png,f
+Figure/OPMC.jpg,f
+Figure/Runtime.png,f
+Figure/SA_Sequence.png,f
+Figure/SaProtHub.png,f
+Figure/Switch_Runtime.png,f
+Figure/Switch_Runtime_2.png,f
+Figure/bash_shell.jpg,f
+Figure/colab-badge.svg,f
+Figure/connect_to_a_local_runtime.png,f
+Figure/content.png,f
+Figure/contribute,d
+Figure/contribute/create.png,f
+Figure/contribute/join.png,f
+Figure/contribute/transfer.png,f
+Figure/docker_page.png,f
+Figure/input_address.png,f
+Figure/mutational_effect_prediction,d
+Figure/mutational_effect_prediction/dataset,d
+Figure/mutational_effect_prediction/dataset/pdb.png,f
+Figure/mutational_effect_prediction/dataset/sa.png,f
+Figure/mutational_effect_prediction/dataset/uniprot_id.png,f
+Figure/mutational_effect_prediction/tutorial,d
+Figure/mutational_effect_prediction/tutorial/1.png,f
+Figure/mutational_effect_prediction/tutorial/2.png,f
+Figure/prediction,d
+Figure/prediction/dataset,d
+Figure/prediction/dataset/aa.png,f
+Figure/prediction/dataset/pdb.png,f
+Figure/prediction/dataset/ppi.png,f
+Figure/prediction/dataset/sa.png,f
+Figure/prediction/dataset/uniprot_id.png,f
+Figure/prediction/tutorial,d
+Figure/prediction/tutorial/1.png,f
+Figure/run_button.png,f
+Figure/task_list.png,f
+Figure/train,d
+Figure/train/dataset,d
+Figure/train/dataset/SaprotHubDataset.png,f
+Figure/train/dataset/aa.png,f
+Figure/train/dataset/label-aa_cls.png,f
+Figure/train/dataset/label-cls.png,f
+Figure/train/dataset/label-regr.png,f
+Figure/train/dataset/pdb.png,f
+Figure/train/dataset/ppi.png,f
+Figure/train/dataset/sa.png,f
+Figure/train/dataset/uniprot_id.png,f
+Figure/train/model,d
+Figure/train/model/SaprotHubModel.png,f
+Figure/train/tutorial,d
+Figure/train/tutorial/1.png,f
+Figure/train/tutorial/2.png,f
+Figure/train/tutorial/interrupt.png,f
+Figure/training_curve_cls.png,f
+Figure/training_curve_reg.png,f
+Figure/upload,d
+Figure/upload/tutorial,d
+Figure/upload/tutorial/1.png,f
+Figure/upload/tutorial/2.png,f
+Figure/upload/tutorial/3.png,f
+Figure/wechat_group.jpg,f
+LICENSE,f
+README.md,f
+SaprotHub.ipynb,f
+bin,d
+bin/TMalign,f
+bin/foldseek,f
+colab,d
+colab/ColabProTrek.ipynb,f
+colab/ColabProtT5.ipynb,f
+colab/ColabSeprot.ipynb,f
+colab/ESM-Play-V3.ipynb,f
+colab/ESM-Play-VC.ipynb,f
+colab/SaprotHub.ipynb,f
+colab/SaprotHub_v2.ipynb,f
+colab/not_use_only_for_dev.ipynb,f
+local_server,d
+local_server/README.md,f
+local_server/_reprs.py,f
+local_server/data_table.py,f
+local_server/install.sh,f
+local_server/jupyter_notebook_config.py,f
+local_server/requirements.txt,f
+local_server/run.sh,f
+pyproject.toml,f
+requirements.txt,f
+saprot,d
+saprot/__init__.py,f
+saprot/config,d
+saprot/config/BindingSiteDetection,d
+saprot/config/BindingSiteDetection/saprot.yaml,f
+saprot/config/ClinVar,d
+saprot/config/ClinVar/esm2.yaml,f
+saprot/config/ClinVar/saprot.yaml,f
+saprot/config/DeepLoc,d
+saprot/config/DeepLoc/cls10,d
+saprot/config/DeepLoc/cls10/esm2.yaml,f
+saprot/config/DeepLoc/cls10/saprot.yaml,f
+saprot/config/DeepLoc/cls2,d
+saprot/config/DeepLoc/cls2/esm2.yaml,f
+saprot/config/DeepLoc/cls2/saprot.yaml,f
+saprot/config/EC,d
+saprot/config/EC/esm2.yaml,f
+saprot/config/EC/saprot.yaml,f
+saprot/config/GO,d
+saprot/config/GO/BP,d
+saprot/config/GO/BP/esm2.yaml,f
+saprot/config/GO/BP/saprot.yaml,f
+saprot/config/GO/CC,d
+saprot/config/GO/CC/esm2.yaml,f
+saprot/config/GO/CC/saprot.yaml,f
+saprot/config/GO/MF,d
+saprot/config/GO/MF/esm2.yaml,f
+saprot/config/GO/MF/saprot.yaml,f
+saprot/config/HumanPPI,d
+saprot/config/HumanPPI/esm2.yaml,f
+saprot/config/HumanPPI/saprot.yaml,f
+saprot/config/MetalIonBinding,d
+saprot/config/MetalIonBinding/esm2.yaml,f
+saprot/config/MetalIonBinding/saprot.yaml,f
+saprot/config/ProteinGym,d
+saprot/config/ProteinGym/esm2.yaml,f
+saprot/config/ProteinGym/saprot.yaml,f
+saprot/config/Thermostability,d
+saprot/config/Thermostability/esm2.yaml,f
+saprot/config/Thermostability/saprot.yaml,f
+saprot/config/config_dict.py,f
+saprot/config/default.yaml,f
+saprot/config/pretrain,d
+saprot/config/pretrain/saprot.yaml,f
+saprot/data,d
+saprot/data/__init__.py,f
+saprot/data/af2_confidence.py,f
+saprot/data/data_transform.py,f
+saprot/data/optimize_pdb.py,f
+saprot/data/parse.py,f
+saprot/data/parse_uniprot.py,f
+saprot/data/pdb2feature.py,f
+saprot/data/pdb2uniprot.py,f
+saprot/dataset,d
+saprot/dataset/README.md,f
+saprot/dataset/data_interface.py,f
+saprot/dataset/lmdb_dataset.py,f
+saprot/dataset/mutation_zeroshot_dataset.py,f
+saprot/dataset/protT5,d
+saprot/dataset/protT5/protT5_classification_dataset.py,f
+saprot/dataset/protT5/protT5_regression_dataset.py,f
+saprot/dataset/protT5/protT5_token_classification_dataset.py,f
+saprot/dataset/saprot,d
+saprot/dataset/saprot/saprot_annotation_dataset.py,f
+saprot/dataset/saprot/saprot_classification_dataset.py,f
+saprot/dataset/saprot/saprot_contact_dataset.py,f
+saprot/dataset/saprot/saprot_foldseek_dataset.py,f
+saprot/dataset/saprot/saprot_lm_dataset.py,f
+saprot/dataset/saprot/saprot_pair_classification_dataset.py,f
+saprot/dataset/saprot/saprot_pair_regression_dataset.py,f
+saprot/dataset/saprot/saprot_ppi_dataset.py,f
+saprot/dataset/saprot/saprot_regression_dataset.py,f
+saprot/dataset/saprot/saprot_seq_design_dataset.py,f
+saprot/dataset/saprot/saprot_token_classification_dataset.py,f
+saprot/model,d
+saprot/model/README.md,f
+saprot/model/abstract_model.py,f
+saprot/model/model_interface.py,f
+saprot/model/protT5,d
+saprot/model/protT5/base.py,f
+saprot/model/protT5/protT5_classification_model.py,f
+saprot/model/protT5/protT5_regression_model.py,f
+saprot/model/protT5/protT5_token_classification_model.py,f
+saprot/model/protT5/self_peft,d
+saprot/model/protT5/self_peft/__init__.py,f
+saprot/model/protT5/self_peft/mapping.py,f
+saprot/model/protT5/self_peft/peft_model.py,f
+saprot/model/protT5/self_peft/save_and_load.py,f
+saprot/model/saprot,d
+saprot/model/saprot/base.py,f
+saprot/model/saprot/saprot_classification_model.py,f
+saprot/model/saprot/saprot_foldseek_mutation_model.py,f
+saprot/model/saprot/saprot_if_model.py,f
+saprot/model/saprot/saprot_pair_classification_model.py,f
+saprot/model/saprot/saprot_pair_regression_model.py,f
+saprot/model/saprot/saprot_regression_model.py,f
+saprot/model/saprot/saprot_token_classification_model.py,f
+saprot/model/saprot/self_peft,d
+saprot/model/saprot/self_peft/__init__.py,f
+saprot/model/saprot/self_peft/mapping.py,f
+saprot/model/saprot/self_peft/peft_model.py,f
+saprot/model/saprot/self_peft/save_and_load.py,f
+saprot/output,d
+saprot/output/ClinVar,d
+saprot/output/ClinVar/ClinVar_labels.csv,f
+saprot/scripts,d
+saprot/scripts/compute_clinvar_auc.py,f
+saprot/scripts/mutation_zeroshot.py,f
+saprot/scripts/training.py,f
+saprot/utils,d
+saprot/utils/__init__.py,f
+saprot/utils/constants.py,f
+saprot/utils/construct_lmdb.py,f
+saprot/utils/downloader.py,f
+saprot/utils/esm_loader.py,f
+saprot/utils/foldseek_util.py,f
+saprot/utils/generate_lmdb.py,f
+saprot/utils/lr_scheduler.py,f
+saprot/utils/metrics.py,f
+saprot/utils/module_loader.py,f
+saprot/utils/mpr.py,f
+saprot/utils/others.py,f
+search_engine,d
+search_engine/app.py,f
+search_engine/loop_retrieve_cards.py,f
+search_engine/utils.py,f
+task_list.md,f
+tutorial.md,f
+upload_files,d
+upload_files/ColabSaprot_v2_example_csv_dataset,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Classification,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Classification/sequence,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Classification/sequence/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Classification/structure,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Classification/structure/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Classification/structure/pdb_files.zip,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Regression,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Regression/sequence,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Regression/sequence/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Regression/structure,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Regression/structure/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-level Regression/structure/pdb_files.zip,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein Regression,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein Regression/sequence,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein Regression/sequence/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein Regression/structure,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein Regression/structure/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein Regression/structure/pdb_files.zip,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein classification,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein classification/sequence,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein classification/sequence/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein classification/structure,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein classification/structure/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Protein-protein classification/structure/pdb_files.zip,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/README.md,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Residue-level Classification,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Residue-level Classification/sequence,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Residue-level Classification/sequence/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Residue-level Classification/structure,d
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Residue-level Classification/structure/dataset.csv,f
+upload_files/ColabSaprot_v2_example_csv_dataset/train/Residue-level Classification/structure/pdb_files.zip,f
+upload_files/ColabSeprot_example_csv_dataset,d
+upload_files/ColabSeprot_example_csv_dataset/train,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-level Classification,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-level Classification/sequence,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-level Classification/sequence/dataset.csv,f
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-level Regression,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-level Regression/sequence,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-level Regression/sequence/dataset.csv,f
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-protein Regression,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-protein Regression/sequence,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-protein Regression/sequence/dataset.csv,f
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-protein classification,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-protein classification/sequence,d
+upload_files/ColabSeprot_example_csv_dataset/train/Protein-protein classification/sequence/dataset.csv,f
+upload_files/ColabSeprot_example_csv_dataset/train/README.md,f
+upload_files/ColabSeprot_example_csv_dataset/train/Residue-level Classification,d
+upload_files/ColabSeprot_example_csv_dataset/train/Residue-level Classification/sequence,d
+upload_files/ColabSeprot_example_csv_dataset/train/Residue-level Classification/sequence/dataset.csv,f
+upload_files/example_csv_dataset,d
+upload_files/example_csv_dataset/prediction,d
+upload_files/example_csv_dataset/prediction/[EXAMPLE]Multiple_AA_Sequences.csv,f
+upload_files/example_csv_dataset/prediction/[EXAMPLE]Multiple_PDB_Structures.csv,f
+upload_files/example_csv_dataset/prediction/[EXAMPLE]Multiple_SA_Sequences.csv,f
+upload_files/example_csv_dataset/prediction/[EXAMPLE]Multiple_UniProt_IDs.csv,f
+upload_files/example_csv_dataset/prediction/[EXAMPLE]Multiple_pairs_of_AA_Sequences.csv,f
+upload_files/example_csv_dataset/prediction/[EXAMPLE]Multiple_pairs_of_PDB_Structures.csv,f
+upload_files/example_csv_dataset/prediction/[EXAMPLE]PDB_Files.zip,f
+upload_files/example_csv_dataset/train,d
+upload_files/example_csv_dataset/train/[EXAMPLE]Multiple_AA_Sequences.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE]Multiple_PDB_Structures.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE]Multiple_SA_Sequences.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE]Multiple_UniProt_IDs.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE]Multiple_pairs_of_AA_Sequences.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE]Multiple_pairs_of_PDB_Structures.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE]PDB_Files.zip,f
+upload_files/example_csv_dataset/train/[EXAMPLE][AminoAcidClassification-3Categories]Multiple_AA_Sequences.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE][Classification-2Categories]Multiple_AA_Sequences.csv,f
+upload_files/example_csv_dataset/train/[EXAMPLE][Regression]Multiple_AA_Sequences.csv,f

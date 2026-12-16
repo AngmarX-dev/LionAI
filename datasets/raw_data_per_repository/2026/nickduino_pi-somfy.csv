@@ -1,0 +1,81 @@
+.gitignore,f
+Home Assistant,d
+Home Assistant/addon,d
+Home Assistant/addon/pi_somfy,d
+Home Assistant/addon/pi_somfy/CHANGELOG.md,f
+Home Assistant/addon/pi_somfy/DOCS.md,f
+Home Assistant/addon/pi_somfy/Dockerfile,f
+Home Assistant/addon/pi_somfy/build.sh,f
+Home Assistant/addon/pi_somfy/build.yaml,f
+Home Assistant/addon/pi_somfy/config.yaml,f
+Home Assistant/addon/pi_somfy/icon.png,f
+Home Assistant/addon/pi_somfy/logo.png,f
+Home Assistant/addon/pi_somfy/run.sh,f
+Home Assistant/addon/pi_somfy/translations,d
+Home Assistant/addon/pi_somfy/translations/en.yaml,f
+Home Assistant/custom_components,d
+Home Assistant/custom_components/pi_somfy,d
+Home Assistant/custom_components/pi_somfy/__init__.py,f
+Home Assistant/custom_components/pi_somfy/brand,d
+Home Assistant/custom_components/pi_somfy/brand/icon.png,f
+Home Assistant/custom_components/pi_somfy/brand/icon@2x.png,f
+Home Assistant/custom_components/pi_somfy/brand/logo.png,f
+Home Assistant/custom_components/pi_somfy/config_flow.py,f
+Home Assistant/custom_components/pi_somfy/const.py,f
+Home Assistant/custom_components/pi_somfy/coordinator.py,f
+Home Assistant/custom_components/pi_somfy/cover.py,f
+Home Assistant/custom_components/pi_somfy/diagnostics.py,f
+Home Assistant/custom_components/pi_somfy/hacs.json,f
+Home Assistant/custom_components/pi_somfy/icon.png,f
+Home Assistant/custom_components/pi_somfy/logo.png,f
+Home Assistant/custom_components/pi_somfy/manifest.json,f
+Home Assistant/custom_components/pi_somfy/services.yaml,f
+Home Assistant/custom_components/pi_somfy/strings.json,f
+Home Assistant/custom_components/pi_somfy/translations,d
+Home Assistant/custom_components/pi_somfy/translations/en.json,f
+LICENSE,f
+README.md,f
+alexa.py,f
+config.py,f
+defaultConfig.conf,f
+documentation,d
+documentation/Connection.jpg,f
+documentation/Full Assembly.jpg,f
+documentation/RF Transmitter back.jpg,f
+documentation/RF Transmitter front.jpg,f
+documentation/Sender.jpg,f
+documentation/Wiring Diagram.png,f
+documentation/Wiring Diagram.txt,f
+documentation/p1.png,f
+documentation/p2.png,f
+documentation/p3.png,f
+documentation/p4.png,f
+html,d
+html/css,d
+html/css/Control.Geocoder.css,f
+html/css/images,d
+html/css/images/geocoder.png,f
+html/css/images/layers-2x.png,f
+html/css/images/layers.png,f
+html/css/images/marker-icon-2x.png,f
+html/css/images/marker-icon.png,f
+html/css/images/marker-shadow.png,f
+html/css/images/throbber.gif,f
+html/css/leaflet.css,f
+html/favicon.svg,f
+html/index.html,f
+html/js,d
+html/js/Control.Geocoder.js,f
+html/js/jquery-4.0.0.min.js,f
+html/js/leaflet.js,f
+html/operateShutters.css,f
+html/operateShutters.js,f
+html/pgminstr.png,f
+installService.sh,f
+mqtt.py,f
+operateShutters.py,f
+requirements.txt,f
+scheduler.py,f
+shutters.service,f
+start.sh,f
+webserver.py,f
