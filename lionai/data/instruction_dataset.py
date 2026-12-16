@@ -207,6 +207,8 @@ def _make_example(
             "framework_signal": framework,
             "category_signal": category,
             "source_year": str(record.get("year", "")),
+            "source_project_id": str(record.get("project_id", "")),
+            "source_group_id": str(record.get("group_id", "")),
             "source_entry_count": len(entries),
             "supervision": "path-derived-weak-label",
         },
