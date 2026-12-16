@@ -135,28 +135,46 @@ if torch is not None:
                 mode="r",
                 shape=(self.record_count,),
             )
-            self.windows: list[tuple[int, int]] = []
+            # Store one prefix count per record, not one Python tuple per window.
+            # This keeps metadata proportional to record count on very large corpora.
+            self.window_prefix: list[int] = [0]
             self.supervised_tokens = 0
+            previous_end = 0
             for record_index, item in enumerate(self.index):
                 offset, length, loss_start = map(int, item)
                 if length < 2 or not 1 <= loss_start < length:
                     raise ValueError(f"invalid record index at row {record_index}")
+                if offset != previous_end:
+                    raise ValueError(f"record index {record_index} is not contiguous")
                 self.supervised_tokens += length - loss_start
                 if offset + length > self.token_count:
                     raise ValueError(f"record index {record_index} exceeds token file")
+                windows_for_record = 0
                 for start in range(0, length - 1, context_size):
-                    # Targets are absolute token positions [start+1, min(start+C,length)).
                     target_end = min(start + context_size, length - 1) + 1
                     if target_end > loss_start:
-                        self.windows.append((record_index, start))
-            if not self.windows:
+                        windows_for_record += 1
+                self.window_prefix.append(self.window_prefix[-1] + windows_for_record)
+                previous_end = offset + length
+            if previous_end != self.token_count:
+                raise ValueError("record index does not cover the token file")
+            self.window_count = self.window_prefix[-1]
+            if self.window_count == 0:
                 raise ValueError("token store has no supervised windows")
 
         def __len__(self) -> int:
-            return len(self.windows)
+            return self.window_count
 
         def __getitem__(self, item_index: int):
-            record_index, start = self.windows[item_index]
+            import bisect
+
+            if item_index < 0:
+                item_index += self.window_count
+            if not 0 <= item_index < self.window_count:
+                raise IndexError("token window index out of range")
+            record_index = bisect.bisect_right(self.window_prefix, item_index) - 1
+            local_window = item_index - self.window_prefix[record_index]
+            start = local_window * self.context_size
             row = self.index[record_index]
             offset, length, loss_start = map(int, (row["offset"], row["length"], row["loss_start"]))
             available = min(self.context_size + 1, length - start)
