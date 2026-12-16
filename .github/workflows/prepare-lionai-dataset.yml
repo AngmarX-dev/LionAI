@@ -1,6 +1,9 @@
 name: Prepare LionAI training dataset
 
 on:
+  push:
+    branches:
+      - rebuild/lionai-clean-start
   workflow_dispatch:
     inputs:
       min_entries:
