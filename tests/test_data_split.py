@@ -98,6 +98,7 @@ def test_repository_tree_corpus_is_discovered_and_grouped(tmp_path):
          "text": "Project: repo-b\\nFILE\\tapp.py"},
     ]
     source.write_text("".join(json.dumps(row) + "\\n" for row in rows), encoding="utf-8")
+    assert source in discover_files(tmp_path)
     manifest = build_manifest([source])
     records = manifest["records_manifest"]
     group_a = [row for row in records if row["id"].startswith("repo-a")]
