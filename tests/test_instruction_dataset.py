@@ -101,3 +101,26 @@ def test_rejects_invalid_entry_limits(tmp_path, min_entries, max_entries):
             min_entries=min_entries,
             max_entries=max_entries,
         )
+
+
+def test_deduplicates_unchanged_snapshots_within_repository_group(tmp_path):
+    source = tmp_path / "source"
+    output = tmp_path / "output"
+    source.mkdir()
+    first = _django_record("2016:repo")
+    first["group_id"] = "same-repository"
+    second = _django_record("2026:repo")
+    second["group_id"] = "same-repository"
+    second["year"] = "2026"
+    _write_split(source, "train", [first, second])
+    _write_split(source, "validation", [])
+    _write_split(source, "holdout", [])
+
+    report = build_instruction_dataset(source, output)
+
+    assert report["total_accepted_projects"] == 1
+    assert report["total_examples"] == 2
+    assert report["skipped"] == {"identical_tree_snapshot": 1}
+    with gzip.open(output / "train.jsonl.gz", "rt", encoding="utf-8") as handle:
+        rows = [json.loads(line) for line in handle]
+    assert {row["metadata"]["source_group_id"] for row in rows} == {"same-repository"}
