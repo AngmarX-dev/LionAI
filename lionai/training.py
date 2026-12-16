@@ -428,8 +428,6 @@ def train_scratch_model(
         model.train()
         total_loss = 0.0
         supervised_tokens_seen = 0
-        epoch_generator = torch.Generator()
-        epoch_generator.manual_seed(seed + epoch)
         train_loader = DataLoader(
             train_data,
             batch_size=batch_size,
