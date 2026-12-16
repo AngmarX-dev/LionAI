@@ -19,6 +19,7 @@ def discover_files(data_dir: Path = DATA_DIR) -> list[Path]:
     return sorted(
         path for path in data_dir.glob("*.jsonl")
         if path.name.startswith(("instruction_batch_", "pretraining_batch_"))
+        or path.name == "repository_trees.jsonl"
     )
 
 
@@ -50,7 +51,9 @@ def build_manifest(
     errors: list[str] = []
     for path in files if files is not None else discover_files():
         kind = "instruction" if path.name.startswith("instruction_") else "pretraining"
-        for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        # Iterate line-by-line: repository corpora can be several gigabytes.
+        with path.open("r", encoding="utf-8") as source:
+          for line_no, line in enumerate(source, 1):
             if not line.strip():
                 continue
             try:
