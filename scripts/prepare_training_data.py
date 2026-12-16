@@ -11,7 +11,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from lionai.data.raw_repository_corpus import prepare_raw_repository_corpus
 from lionai.data.repository_analysis import analyze_repository_corpus
-from lionai.data.instruction_dataset import build_instruction_dataset\nfrom lionai.data.instruction_validation import validate_instruction_corpus
+from lionai.data.instruction_dataset import build_instruction_dataset
+from lionai.data.instruction_validation import validate_instruction_corpus
 
 
 def _write_json(path: Path, payload: dict) -> None:
