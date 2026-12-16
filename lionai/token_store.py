@@ -47,6 +47,8 @@ def build_token_store(
     rows: Iterable[dict[str, str]],
     processor: Any,
     output_prefix: Path,
+    *,
+    cache_key: str | None = None,
 ) -> dict[str, Any]:
     """Stream encoded records into an int32 token file and fixed-width index.
 
@@ -90,6 +92,7 @@ def build_token_store(
             "record_index_fields": ["token_offset", "sequence_length", "loss_start"],
             "records": record_count,
             "tokens": token_count,
+            "cache_key": cache_key,
         }
         meta_tmp.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
         os.replace(token_tmp, token_path)
@@ -133,10 +136,12 @@ if torch is not None:
                 shape=(self.record_count,),
             )
             self.windows: list[tuple[int, int]] = []
+            self.supervised_tokens = 0
             for record_index, item in enumerate(self.index):
                 offset, length, loss_start = map(int, item)
                 if length < 2 or not 1 <= loss_start < length:
                     raise ValueError(f"invalid record index at row {record_index}")
+                self.supervised_tokens += length - loss_start
                 if offset + length > self.token_count:
                     raise ValueError(f"record index {record_index} exceeds token file")
                 for start in range(0, length - 1, context_size):
