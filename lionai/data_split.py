@@ -159,7 +159,7 @@ def build_manifest(
         "evaluation_file_included": False,
         "records_manifest": rows,
         "notes": [
-            "Only instruction_batch_*.jsonl and pretraining_batch_*.jsonl are read.",
+            "Instruction/pretraining batch files and repository_trees.jsonl are read; JSONL inputs are streamed line-by-line.",
             "evaluation_*.jsonl files are intentionally excluded.",
             "Records sharing a source_group or normalized instruction description are assigned together.",
             "Pretraining records without source_group are grouped by kind/language/domain and exact normalized text.",
