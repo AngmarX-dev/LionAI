@@ -67,3 +67,46 @@ Development target: Windows 11, Intel Core i5-12450HX, 24 GB RAM, NVIDIA RTX 405
 ## Status
 
 Repository corpus preparation and technology-signal analysis are implemented and tested. The bilingual instruction-dataset builder is implemented; run its tests and inspect its report before any model training. No model training should begin until instruction-data quality and evaluation coverage are accepted.
+
+
+## Prepare the extracted raw dataset
+
+The raw archive has already been extracted into `datasets/raw_data_per_repository`. The new converter reads the per-repository CSVs directly; it does not require rebuilding the large consolidated CSV first.
+
+Run the full preparation pipeline from the repository root:
+
+```powershell
+python scripts/prepare_training_data.py --raw-dir "datasets\raw_data_per_repository" --output-dir "artifacts\datasets\lionai-ready" --min-entries 5 --max-entries 128
+```
+
+The pipeline creates:
+
+```text
+artifacts/lionai-ready/
+├── repository-corpus/
+│   ├── train.jsonl.gz
+│   ├── validation.jsonl.gz
+│   ├── holdout.jsonl.gz
+│   └── raw-corpus-report.json
+├── instruction-corpus/
+│   ├── train.jsonl.gz
+│   ├── validation.jsonl.gz
+│   ├── holdout.jsonl.gz
+│   └── instruction-report.json
+└── PREPARATION_SUMMARY.json
+```
+
+The converter:
+- reads one repository snapshot at a time and leaves source CSVs unchanged;
+- maps `f/d` to `file/directory`, normalizes separators, rejects unsafe paths, and removes duplicate paths;
+- groups snapshots by normalized CSV filename stem, so the same repository name across years stays in one split;
+- writes deterministic 90/5/5 train/validation/holdout gzip JSONL files;
+- reports malformed rows, skipped snapshots, rejected paths, duplicate paths, and split counts.
+
+The instruction builder then creates Persian and English prompts with JSON tree targets. This is a useful structural baseline, not a fully general requirements-to-project model: labels are inferred from paths and framework marker files, and no user feature requirements exist in the source data. The pipeline deliberately marks model training as **not approved** until token-length distribution, JSON/schema validity, category coverage, and an independent evaluation set have been checked.
+
+Run the focused tests:
+
+```powershell
+python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpus.py tests/test_repository_analysis.py tests/test_instruction_dataset.py -q
+```
