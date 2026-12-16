@@ -33,8 +33,6 @@ LANGUAGE_EXTENSIONS = {
     ".yaml": "YAML", ".yml": "YAML", ".toml": "TOML",
     ".json": "JSON", ".md": "Markdown",
 }
-
-# These markers are comparatively specific, but still not proof of runtime use.
 FRAMEWORK_MARKERS = {
     "Django": {"manage.py"},
     "Next.js": {"next.config.js", "next.config.mjs", "next.config.ts"},
@@ -81,14 +79,19 @@ def classify_repository(entries: Iterable[dict[str, str]]) -> dict[str, list[str
     for entry in entries:
         path = PurePosixPath(entry["path"])
         name = path.name.casefold()
+        if entry.get("kind") == "directory":
+            if len(path.parts) == 1:
+                root_dirs.add(name)
+            if len(path.parts) > 1:
+                architecture.add(path.parts[0].casefold())
+            continue
+
         basenames.add(name)
         language = LANGUAGE_EXTENSIONS.get(path.suffix.casefold())
         if language:
             languages.add(language)
         if len(path.parts) > 1:
             architecture.add(path.parts[0].casefold())
-        elif entry.get("kind") == "directory":
-            root_dirs.add(name)
 
     for label, markers in FRAMEWORK_MARKERS.items():
         if any(_matches(name, markers) for name in basenames):
@@ -170,6 +173,8 @@ def analyze_repository_corpus(corpus_dir: str | Path) -> dict[str, Any]:
                     for label in signals[key]:
                         counter[label] += 1
                 for entry in entries:
+                    if entry.get("kind") != "file":
+                        continue
                     suffix = PurePosixPath(entry["path"]).suffix.casefold()
                     extension_files[suffix or "[no extension]"] += 1
 
