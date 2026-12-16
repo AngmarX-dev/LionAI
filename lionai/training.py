@@ -114,6 +114,39 @@ else:
             require_torch()
 
 
+class BlockShuffleSampler:
+    """Deterministic bounded-memory shuffle over dataset indices.
+
+    Shuffles block order globally and indices within each block. Peak sampler
+    memory is O(number_of_blocks + block_size), rather than O(dataset_size).
+    This is an approximate shuffle intended for very large memory-mapped corpora.
+    """
+
+    def __init__(self, dataset: Any, *, block_size: int = 8192, seed: int = 42):
+        if block_size < 1:
+            raise ValueError("block_size must be positive")
+        self.dataset = dataset
+        self.block_size = block_size
+        self.seed = seed
+
+    def __len__(self) -> int:
+        return len(self.dataset)
+
+    def __iter__(self):
+        require_torch()
+        generator = torch.Generator()
+        generator.manual_seed(self.seed)
+        total = len(self.dataset)
+        block_count = (total + self.block_size - 1) // self.block_size
+        block_order = torch.randperm(block_count, generator=generator).tolist()
+        for block_index in block_order:
+            start = block_index * self.block_size
+            block_length = min(self.block_size, total - start)
+            local_order = torch.randperm(block_length, generator=generator).tolist()
+            for local_index in local_order:
+                yield start + local_index
+
+
 def masked_cross_entropy(logits: Any, targets: Any, loss_mask: Any) -> Any:
     """Mean next-token loss over supervised positions only."""
     require_torch()
@@ -398,8 +431,12 @@ def train_scratch_model(
         epoch_generator = torch.Generator()
         epoch_generator.manual_seed(seed + epoch)
         train_loader = DataLoader(
-            train_data, batch_size=batch_size, shuffle=True,
-            generator=epoch_generator, num_workers=0,
+            train_data,
+            batch_size=batch_size,
+            sampler=BlockShuffleSampler(
+                train_data, block_size=8192, seed=seed + epoch
+            ),
+            num_workers=0,
         )
         for batch_index, (inputs, targets, loss_mask) in enumerate(train_loader):
             if epoch == start_epoch and batch_index < resume_batch_index:
