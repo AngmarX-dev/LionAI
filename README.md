@@ -82,7 +82,7 @@ python scripts/prepare_training_data.py --raw-dir "datasets\raw_data_per_reposit
 The pipeline creates:
 
 ```text
-artifacts/lionai-ready/
+artifacts/datasets/lionai-ready/
 ├── repository-corpus/
 │   ├── train.jsonl.gz
 │   ├── validation.jsonl.gz
@@ -93,6 +93,7 @@ artifacts/lionai-ready/
 │   ├── validation.jsonl.gz
 │   ├── holdout.jsonl.gz
 │   └── instruction-report.json
+├── instruction-validation.json
 └── PREPARATION_SUMMARY.json
 ```
 
@@ -108,5 +109,5 @@ The instruction builder then creates Persian and English prompts with JSON tree 
 Run the focused tests:
 
 ```powershell
-python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpus.py tests/test_repository_analysis.py tests/test_instruction_dataset.py -q
+python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpus.py tests/test_repository_analysis.py tests/test_instruction_dataset.py tests/test_instruction_validation.py -q
 ```
