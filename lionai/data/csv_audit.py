@@ -10,7 +10,7 @@ import json
 import ntpath
 import time
 from collections import Counter
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 from typing import Any
 
 REQUIRED_COLUMNS = ("project_id", "year", "project_name", "path", "kind")
@@ -30,7 +30,7 @@ def _path_problem(value: str) -> str | None:
     drive, _ = ntpath.splitdrive(value)
     if drive or value.startswith("/"):
         return "absolute_path"
-    parts = PurePosixPath(value).parts
+    parts = value.split("/")
     if any(part == ".." for part in parts):
         return "parent_traversal"
     if any(part == "." for part in parts):
@@ -72,7 +72,7 @@ def audit_repository_csv(
                 "CSV is missing required columns: " + ", ".join(missing_columns)
             )
 
-        for row_number, row in enumerate(reader, start=2):
+        for row in reader:
             rows += 1
             values = {
                 key: (row.get(key) or "").strip()
