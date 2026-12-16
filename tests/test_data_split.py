@@ -80,3 +80,28 @@ def test_manifest_rejects_duplicate_ids(tmp_path):
 def test_manifest_rejects_invalid_ratios():
     with pytest.raises(ValueError):
         build_manifest([], train=0.9, validation=0.1)
+
+
+def test_repository_tree_corpus_is_discovered_and_grouped(tmp_path):
+    from lionai.data_split import discover_files
+
+    source = tmp_path / "repository_trees.jsonl"
+    rows = [
+        {"id": "repo-a-0", "kind": "pretraining", "domain": "repository-structure",
+         "language": "repository-tree", "source_group": "repository:repo-a",
+         "text": "Project: repo-a\\nFILE\\tREADME.md"},
+        {"id": "repo-a-1", "kind": "pretraining", "domain": "repository-structure",
+         "language": "repository-tree", "source_group": "repository:repo-a",
+         "text": "Project: repo-a\\nFILE\\tmain.py"},
+        {"id": "repo-b-0", "kind": "pretraining", "domain": "repository-structure",
+         "language": "repository-tree", "source_group": "repository:repo-b",
+         "text": "Project: repo-b\\nFILE\\tapp.py"},
+    ]
+    source.write_text("".join(json.dumps(row) + "\\n" for row in rows), encoding="utf-8")
+    manifest = build_manifest([source])
+    records = manifest["records_manifest"]
+    group_a = [row for row in records if row["id"].startswith("repo-a")]
+    assert len({row["group"] for row in group_a}) == 1
+    assert len({row["split"] for row in group_a}) == 1
+    assert records[0]["kind"] == "pretraining"
+    assert manifest["evaluation_file_included"] is False
