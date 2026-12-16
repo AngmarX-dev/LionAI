@@ -45,7 +45,7 @@ def test_iter_split_texts_streams_selected_records_and_ignores_other_split(tmp_p
         {"id": "train-2", "text": "third", "domain": "repo"},
     ]
     source.write_text(
-        "".join(json.dumps(row) + "\\n" for row in records), encoding="utf-8"
+        "".join(json.dumps(row) + "\n" for row in records), encoding="utf-8"
     )
     manifest = tmp_path / "manifest.json"
     manifest.write_text(json.dumps({
@@ -67,7 +67,7 @@ def test_iter_split_texts_streams_selected_records_and_ignores_other_split(tmp_p
 
 def test_iter_split_texts_rejects_manifest_ids_missing_from_source(tmp_path):
     source = tmp_path / "pretraining_batch_001.jsonl"
-    source.write_text(json.dumps({"id": "present", "text": "ok"}) + "\\n", encoding="utf-8")
+    source.write_text(json.dumps({"id": "present", "text": "ok"}) + "\n", encoding="utf-8")
     manifest = tmp_path / "manifest.json"
     manifest.write_text(json.dumps({
         "evaluation_file_included": False,
