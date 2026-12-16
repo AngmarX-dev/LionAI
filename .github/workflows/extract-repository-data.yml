@@ -9,7 +9,8 @@ on:
       - ".github/workflows/extract-repository-data.yml"
 
 permissions:
-  contents: read
+  contents: write
+  actions: read
 
 jobs:
   extract:
@@ -72,3 +73,48 @@ jobs:
           if-no-files-found: error
           compression-level: 1
           retention-days: 14
+
+  publish:
+    needs: extract
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout target branch
+        uses: actions/checkout@v4
+        with:
+          ref: rebuild/lionai-clean-start
+          fetch-depth: 0
+
+      - name: Download extraction artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: lionai-raw-data-extracted
+          path: artifact
+
+      - name: Place artifact contents in repository folder
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -d artifact/raw_data_per_repository
+          mkdir -p datasets
+          rm -rf datasets/raw_data_per_repository
+          cp -a artifact/raw_data_per_repository datasets/raw_data_per_repository
+          cp artifact/EXTRACTION_REPORT.txt datasets/EXTRACTION_REPORT.txt
+
+          echo "Files copied:"
+          find datasets/raw_data_per_repository -type f | wc -l
+          du -sh datasets/raw_data_per_repository
+
+      - name: Commit extracted dataset folder
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/raw_data_per_repository datasets/EXTRACTION_REPORT.txt
+          if git diff --cached --quiet; then
+            echo "No dataset changes to commit."
+          else
+            git commit -m "Add extracted raw repository dataset"
+            git push origin HEAD:rebuild/lionai-clean-start
+          fi
