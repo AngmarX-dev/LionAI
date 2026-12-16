@@ -24,7 +24,8 @@ def test_instruction_mask_ignores_prompt_and_padding():
     inputs, targets, mask = dataset[0]
     assert inputs.tolist() == [1, 2, 3, 4]
     assert targets.tolist() == [2, 3, 4, 5]
-    assert mask.tolist() == [False, True, True, True]
+    # loss_start=3 means token_ids[3] is the first supervised target token.
+    assert mask.tolist() == [False, False, True, True]
 
 
 def test_long_records_are_split_without_losing_target_tokens():
