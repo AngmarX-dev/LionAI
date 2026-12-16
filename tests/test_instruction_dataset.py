@@ -73,7 +73,7 @@ def test_skips_oversized_trees_without_truncating(tmp_path):
     assert report["skipped"] == {"too_many_entries": 1}
 
 
-def test_rejects_invalid_tree_and_does_not_publish_partial_files(tmp_path):
+def test_skips_invalid_tree(tmp_path):
     source = tmp_path / "source"
     output = tmp_path / "output"
     source.mkdir()
