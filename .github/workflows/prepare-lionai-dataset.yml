@@ -55,12 +55,15 @@ jobs:
           -q
 
       - name: Build repository and instruction datasets
+        env:
+          MIN_ENTRIES: ${{ inputs.min_entries || '5' }}
+          MAX_ENTRIES: ${{ inputs.max_entries || '128' }}
         run: >-
           python scripts/prepare_training_data.py
           --raw-dir datasets/raw_data_per_repository
           --output-dir artifacts/datasets/lionai-ready
-          --min-entries "${{ inputs.min_entries }}"
-          --max-entries "${{ inputs.max_entries }}"
+          --min-entries "$MIN_ENTRIES"
+          --max-entries "$MAX_ENTRIES"
 
       - name: Upload prepared dataset and reports
         uses: actions/upload-artifact@v4
