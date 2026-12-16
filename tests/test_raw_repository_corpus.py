@@ -21,7 +21,7 @@ def test_reads_headerless_two_column_files_and_maps_kind_codes(tmp_path):
     _write_repo(raw, "2021", "acme_demo.csv", [
         ("README.md", "f"),
         ("src", "d"),
-        (r"src\\main.py", "f"),
+        (r"src\main.py", "f"),
     ])
     out = tmp_path / "out"
 
@@ -60,7 +60,7 @@ def test_deduplicates_paths_and_rejects_unsafe_paths(tmp_path):
     raw = tmp_path / "raw"
     _write_repo(raw, "2026", "owner_project.csv", [
         ("src/main.py", "f"),
-        (r"src\\main.py", "f"),
+        (r"src\main.py", "f"),
         ("../outside.txt", "f"),
     ])
     out = tmp_path / "out"
