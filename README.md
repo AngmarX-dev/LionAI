@@ -36,7 +36,7 @@ The pipeline:
 3. Groups snapshots by normalized CSV filename stem. The same repository filename across different years is assigned to the same split.
 4. Writes deterministic 90/5/5 train, validation, and holdout repository corpora.
 5. Infers conservative language, framework-marker, category, and architecture signals from paths.
-6. Builds Persian and English prompt/JSON-target examples for eligible trees.
+6. Deduplicates unchanged snapshots within each repository history, then builds Persian and English prompt/JSON-target examples for eligible trees.
 7. Validates JSON schema, relative paths, duplicate entries, metadata, and cross-split repository leakage.
 
 Generated outputs:
