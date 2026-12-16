@@ -49,6 +49,6 @@ def test_detects_repository_group_leakage(tmp_path):
 
     report = validate_instruction_corpus(tmp_path)
 
-    assert report["valid"] is True
+    assert report["valid"] is False
     assert report["leakage_free"] is False
     assert report["leakage_groups"]["train__validation"]["group_overlap_count"] == 1
