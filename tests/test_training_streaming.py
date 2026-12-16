@@ -174,3 +174,21 @@ def test_end_to_end_training_uses_disk_backed_cache(tmp_path):
     assert (output_dir / "checkpoint-best.pt").is_file()
     cache_files = list((output_dir / "token_cache").glob("*.tokens"))
     assert len(cache_files) == 2
+
+
+def test_block_shuffle_sampler_is_deterministic_complete_and_bounded():
+    from lionai.training import BlockShuffleSampler
+
+    class IndexDataset:
+        def __len__(self):
+            return 25003
+
+    dataset = IndexDataset()
+    first = list(BlockShuffleSampler(dataset, block_size=257, seed=123))
+    second = list(BlockShuffleSampler(dataset, block_size=257, seed=123))
+    third = list(BlockShuffleSampler(dataset, block_size=257, seed=124))
+
+    assert first == second
+    assert first != third
+    assert len(first) == len(dataset)
+    assert sorted(first) == list(range(len(dataset)))
