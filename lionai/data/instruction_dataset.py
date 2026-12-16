@@ -263,6 +263,7 @@ def build_instruction_dataset(
         "outputs": {},
     }
 
+    seen_tree_fingerprints: dict[str, set[str]] = {split: set() for split in SPLITS}
     published = False
     try:
         for split in SPLITS:
@@ -320,6 +321,15 @@ def build_instruction_dataset(
                         {"path": path, "kind": kind}
                         for path, kind in sorted(normalized.items())
                     ]
+                    group_key = str(record.get("group_id") or record.get("project_name") or "")
+                    tree_payload = json.dumps(clean_entries, ensure_ascii=False, separators=(",", ":"))
+                    fingerprint = hashlib.sha256(tree_payload.encode("utf-8")).hexdigest()
+                    tree_identity = f"{group_key}:{fingerprint}"
+                    if tree_identity in seen_tree_fingerprints[split]:
+                        report["skipped"]["identical_tree_snapshot"] += 1
+                        continue
+                    seen_tree_fingerprints[split].add(tree_identity)
+
                     language, framework, category = _select_labels(clean_entries)
                     if language is None or category is None:
                         report["skipped"]["insufficient_signals"] += 1
