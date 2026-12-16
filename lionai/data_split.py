@@ -53,7 +53,7 @@ def build_manifest(
         kind = "instruction" if path.name.startswith("instruction_") else "pretraining"
         # Iterate line-by-line: repository corpora can be several gigabytes.
         with path.open("r", encoding="utf-8") as source:
-          for line_no, line in enumerate(source, 1):
+            for line_no, line in enumerate(source, 1):
             if not line.strip():
                 continue
             try:
