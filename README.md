@@ -43,8 +43,9 @@ The CSV describes repository trees; it does not contain natural-language user re
 
 Build the instruction dataset after preparing the repository corpus:
 
-powershell
-python scripts/build_instruction_dataset.py --input-dir "artifacts\datasets\repository-corpus" --output-dir "artifacts\datasets\instruction-corpus" --min-entries 5 --max-entries 128
+```powershell
+python scripts/build_instruction_dataset.py --input-dir "artifacts\\datasets\\repository-corpus" --output-dir "artifacts\\datasets\\instruction-corpus" --min-entries 5 --max-entries 128
+```
 
 
 The script writes train.jsonl.gz, validation.jsonl.gz, holdout.jsonl.gz, and instruction-report.json under the output directory. Each source repository remains in its existing split. Both language variants of a source tree remain in that same split.
