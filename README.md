@@ -2,7 +2,7 @@
 
 This branch is the clean starting point for rebuilding LionAI from the repository dataset:
 
-\`C:\Users\ehsan\Downloads\raw_data_per_repository\lionai_training_dataset_clean.csv\`
+C:\Users\ehsan\Downloads\raw_data_per_repository\lionai_training_dataset_clean.csv
 
 ## Objective
 
@@ -20,38 +20,34 @@ Build a compact, CPU-friendly project-structure generation model that:
 3. Establish measurable baselines before model training.
 4. Keep experiments small until data quality, tokenizer behavior, and JSON generation are validated.
 5. Do not claim general capability from training loss or GGUF export alone.
-6. Preserve the repository's \`main\` branch; all rebuild work belongs on this branch.
+6. Preserve the repository's main branch; all rebuild work belongs on this branch.
 
 ## Dataset schema
 
 The source CSV contains:
 
-- \`project_id\`
-- \`year\`
-- \`project_name\`
-- \`path\`
-- \`kind\` (\`file\` or \`directory\`)
+- project_id
+- year
+- project_name
+- path
+- kind (file or directory)
 
 The CSV describes repository trees; it does not contain natural-language user requests. Any instruction/response training examples derived from it must be constructed transparently and evaluated for quality.
 
 ## Current data pipeline
 
-1. \`scripts/audit_repository_dataset.py\` audits the original CSV.
-2. \`scripts/prepare_repository_corpus.py\` builds leakage-aware compressed repository-tree splits.
-3. \`scripts/analyze_repository_corpus.py\` reports path-derived language, framework-candidate, category, and architecture signals.
-4. \`scripts/build_instruction_dataset.py\` creates Persian and English prompt/JSON-target examples from eligible trees.
+1. scripts/audit_repository_dataset.py audits the original CSV.
+2. scripts/prepare_repository_corpus.py builds leakage-aware compressed repository-tree splits.
+3. scripts/analyze_repository_corpus.py reports path-derived language, framework-candidate, category, and architecture signals.
+4. scripts/build_instruction_dataset.py creates Persian and English prompt/JSON-target examples from eligible trees.
 
 Build the instruction dataset after preparing the repository corpus:
 
-\`\`\`powershell
-python scripts/build_instruction_dataset.py \`
-  --input-dir "artifacts\datasets\repository-corpus" \`
-  --output-dir "artifacts\datasets\instruction-corpus" \`
-  --min-entries 5 \`
-  --max-entries 128
-\`\`\`
+powershell
+python scripts/build_instruction_dataset.py --input-dir "artifacts\datasets\repository-corpus" --output-dir "artifacts\datasets\instruction-corpus" --min-entries 5 --max-entries 128
 
-The script writes \`train.jsonl.gz\`, \`validation.jsonl.gz\`, \`holdout.jsonl.gz\`, and \`instruction-report.json\` under the output directory. Each source repository remains in its existing split. Both language variants of a source tree remain in that same split.
+
+The script writes train.jsonl.gz, validation.jsonl.gz, holdout.jsonl.gz, and instruction-report.json under the output directory. Each source repository remains in its existing split. Both language variants of a source tree remain in that same split.
 
 ### Instruction-data limitations
 
