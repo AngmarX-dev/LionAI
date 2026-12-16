@@ -44,7 +44,7 @@ The CSV describes repository trees; it does not contain natural-language user re
 Build the instruction dataset after preparing the repository corpus:
 
 ```powershell
-python scripts/build_instruction_dataset.py --input-dir "artifacts\\datasets\\repository-corpus" --output-dir "artifacts\\datasets\\instruction-corpus" --min-entries 5 --max-entries 128
+python scripts/build_instruction_dataset.py --input-dir "artifacts\datasets\repository-corpus" --output-dir "artifacts\datasets\instruction-corpus" --min-entries 5 --max-entries 128
 ```
 
 
