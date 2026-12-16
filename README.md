@@ -1,61 +1,43 @@
-# LionAI
+# LionAI — Clean Rebuild
 
-LionAI is an offline, task-specific file-organization classifier. The selected model is trained **from random initialization** with a custom UTF-8 byte tokenizer and a compact Transformer. No pretrained Qwen, DeepSeek, or other model weights are used.
+This branch is the clean starting point for rebuilding LionAI from the repository dataset:
 
-## Current model contract
+`C:\Users\ehsan\Downloads\raw_data_per_repository\lionai_training_dataset_clean.csv`
 
-- **Architecture:** compact Transformer encoder classifier.
-- **Initialization:** random weights; deterministic seed.
-- **Tokenizer:** LionAI UTF-8 byte tokenizer.
-- **Inputs:** user topic, plain filename, and extension only. File contents are never opened or sent to the model.
-- **Outputs:** one of 13 classes: Images, Documents, Data, Audio, Video, Archives, Source, Config, Installers, Fonts, Databases, Reports, and Other/Review.
-- **Authority boundary:** the model predicts a class only. Trusted native code validates paths; preview and explicit confirmation are required before any future apply operation.
-- **Training status:** the starter data is small and synthetic. A trained checkpoint is generated locally; no trained checkpoint is currently committed to this repository.
+## Objective
 
-## Install and train
+Build a compact, CPU-friendly project-structure generation model that:
+- accepts natural-language requests in Persian and English;
+- supports projects across programming languages, frameworks, and application types;
+- generates a project name and a valid JSON directory/file tree;
+- exports to GGUF for llama.cpp and LM Studio;
+- targets a final quantized model size of at most 300 MB.
 
-    python -m venv .venv
-    # Windows: .venv\Scripts\activate
-    # Linux: source .venv/bin/activate
-    python -m pip install -r training/requirements-scratch.txt
+## Rebuild principles
 
-    python training/audit_scratch_data.py
-    python training/train_scratch.py --epochs 30 --patience 6 --history-output artifacts/training-history.json
-    python training/predict_scratch.py --topic "مدارک مدرسه" --filename "biology_notes.pdf"
-    python training/evaluate_scratch.py --test training/lionai_scratch_eval.jsonl --output artifacts/evaluation.json
+1. Start with dataset inspection and reproducible preprocessing.
+2. Prevent repository and cross-year snapshot leakage between train, validation, and holdout.
+3. Establish measurable baselines before model training.
+4. Keep experiments small until data quality, tokenizer behavior, and JSON generation are validated.
+5. Do not claim general capability from training loss or GGUF export alone.
+6. Preserve the repository's `main` branch; all rebuild work belongs on this branch.
 
-Training uses CUDA when available and otherwise CPU. A completed training run does not establish production accuracy. Evaluate on a sufficiently large, representative, topic-disjoint test set with per-class precision/recall before enabling model predictions in a real organizer.
+## Dataset schema
 
-## Hugging Face Datasets integration
+The source CSV contains:
 
-The project uses the official Hugging Face Datasets library (https://github.com/huggingface/datasets) to load and normalize external metadata datasets. The library is a data-loading/processing toolkit, **not itself a training dataset**. LionAI installs the released Python package from PyPI; it does not clone or vendor the full library source tree.
+- `project_id`
+- `year`
+- `project_name`
+- `path`
+- `kind` (`file` or `directory`)
 
-A real-world source is also collected from curated public GitHub repositories. The importer checks each repository's SPDX license against an allowlist, records repository revision/license provenance, and reads Git tree metadata only; it does not download file blobs or inspect file contents. Filenames are deduplicated within each repository, and repository identity is the topic boundary for leakage-resistant splits. Labels are inferred from extensions and report-like names, so this is weak supervision rather than human-verified ground truth.\n\nA first supplemental synthetic source is Smart Downloads Organiser Metadata (https://huggingface.co/datasets/AnodemTheGr8t/file_organiser_metadata). Its card describes synthetic English metadata such as filename, extension, folder hint, size, and a seven-class label, and declares CC0-1.0. Its card and viewer have reported different row counts, so the importer reports the actual loaded count.
+The CSV describes repository trees; it does not contain natural-language user requests. Any instruction/response training examples derived from it must be constructed transparently and evaluated for quality.
 
-    python training/import_hf_dataset.py
-    # Optional bounded streaming import:
-    python training/import_hf_dataset.py --max-rows 5000
+## Hardware target
 
-The Hugging Face importer loads metadata with remote code execution disabled, validates plain filenames, maps source labels to LionAI classes, deduplicates rows, and writes to ignored local directory training/external/. The GitHub importer uses only repository metadata/tree APIs and writes filename/extension labels to the same ignored directory. Imported data remains supplemental until audited.
+Development target: Windows 11, Intel Core i5-12450HX, 24 GB RAM, NVIDIA RTX 4050 Laptop GPU with 6 GB VRAM. CPU inference is the deployment priority.
 
-## Build a metadata corpus
+## Status
 
-After importing a source and preparing any additional compatible LionAI JSONL metadata files, merge and audit them:
-
-    python training/build_metadata_corpus.py \
-      --input training/external/lionai_file_organiser_metadata.jsonl \
-      --input training/my_curated_metadata.jsonl
-
-The builder writes training/external/lionai_metadata_corpus.jsonl and a class/source report. It skips identical topic/filename duplicates and rejects conflicting labels. It does **not** split or train on the result automatically.
-
-Keep all records for a normalized topic together when creating train, validation, calibration, and test sets. Never split randomly by row: that can leak near-identical topic context across splits. The report highlights missing and underrepresented classes; resolve those gaps with curated examples before training. The external source is synthetic and English-only, so it is not a production benchmark by itself.
-
-For reproducible Hugging Face imports, pin --revision to a dataset commit hash rather than the moving main branch.
-
-## Safety requirements
-
-- Only metadata supplied by the user or an explicitly configured metadata dataset may reach the model. Never inspect file contents.
-- The model cannot choose arbitrary destination paths or perform filesystem operations.
-- Validate classes, filenames, paths, traversal, absolute paths, and destination collisions in trusted native code.
-- Default to preview-only and require explicit user confirmation before applying changes.
-- Never delete or overwrite existing files. Ambiguous predictions go to Other/Review.
+Clean rebuild initialized. No model code, training data copies, checkpoints, or generated artifacts are committed yet.
