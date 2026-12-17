@@ -35,6 +35,16 @@ def classify_file(path: str) -> set[str]:
     if suffix in LANGUAGE_BY_EXT: result.add(LANGUAGE_BY_EXT[suffix])
     return result
 
+def tokenize_component(component: str) -> list[str]:
+    # Normalize high-cardinality identifiers before creating a bounded vocabulary.
+    value = component.lower()
+    value = re.sub(r"[0-9a-f]{8}-[0-9a-f-]{27,}", " <uuid> ", value)
+    value = re.sub(r"(?<![a-z0-9])[0-9a-f]{12,}(?![a-z0-9])", " <hex> ", value)
+    value = re.sub(r"(?<![a-z])[0-9]{2,}(?![a-z])", " <num> ", value)
+    value = re.sub(r"([a-z])([A-Z])", r"\\1 \\2", component)
+    tokens = re.findall(r"[a-z]+|<uuid>|<hex>|<num>", value.lower())
+    return tokens or ["<other>"]
+
 def repo_family(filename: str) -> str:
     return filename[:-4] if filename.lower().endswith(".csv") else filename
 
@@ -76,6 +86,7 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--min-entries", type=int, default=5)
     parser.add_argument("--max-path-depth", type=int, default=40)
+    parser.add_argument("--max-vocabulary-size", type=int, default=100000)
     args = parser.parse_args()
     if not args.raw_dir.is_dir(): raise SystemExit(f"Raw dataset directory not found: {args.raw_dir}")
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -117,7 +128,9 @@ def main() -> None:
                 kind, parts = entries[path], path.split("/")
                 name, parent = parts[-1], "/".join(parts[:-1]) or "."
                 suffix = Path(name).suffix.lower() if kind == "f" else ""
-                components.update(parts); kinds[kind] += 1
+                for part in parts:
+                    components.update(tokenize_component(part))
+                kinds[kind] += 1
                 top_level.add(parts[0])
                 if kind == "f": file_count += 1
                 else: directory_count += 1
@@ -134,7 +147,9 @@ def main() -> None:
             splits[split] += 1
             years[year] += 1
 
-    vocab={"path_components":[{"token":k,"count":v} for k,v in components.most_common()],
+    vocab={"path_components":[{"token":k,"count":v} for k,v in components.most_common(args.max_vocabulary_size)],
+           "vocabulary_limit":args.max_vocabulary_size,
+           "vocabulary_truncated":max(0, len(components)-args.max_vocabulary_size),
            "extensions":[{"extension":k,"count":v} for k,v in extensions.most_common()],
            "entry_kinds":dict(kinds)}
     (args.output_dir/"path_vocabulary.json").write_text(json.dumps(vocab,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
