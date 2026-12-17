@@ -21,7 +21,7 @@ def test_valid_record_becomes_lionai_tree(tmp_path):
 def test_prose_contaminated_diagram_is_quarantined(tmp_path):
     src=tmp_path/"src.jsonl"; src.write_text(json.dumps(row(2,"DR?","DR? produce mermaid only"))+"\n",encoding="utf-8")
     report=convert_jsonl(src,tmp_path/"out")
-    assert report["counts"]["accepted"]==0 and report["counts"]["quarantined"]==1
+    assert report["counts"].get("accepted",0)==0 and report["counts"].get("quarantined",0)==1
     assert "invalid_or_prose_contaminated_mermaid_header" in (tmp_path/"out"/"quarantine.jsonl").read_text()
 
 def test_mermaid_prefix_is_normalized(tmp_path):
