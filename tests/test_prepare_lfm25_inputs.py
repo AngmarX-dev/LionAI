@@ -33,5 +33,7 @@ def test_make_example_preserves_repository_and_weak_label():
     assert row["id"] == "2026/repo-a"
     assert row["split"] == "train"
     assert row["metadata"]["supervision"] == "weak_path_evidence"
+    assert row["metadata"]["context_policy"] == "fresh_context_per_repository"
+    assert row["metadata"]["context_reset_after"] is True
     assert json.loads(row["messages"][1]["content"])["paths"] == tree["paths"]
     assert json.loads(row["messages"][2]["content"])["architecture_features"] == {"backend": 0.25}
