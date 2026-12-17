@@ -24,7 +24,11 @@ def main() -> int:
     print(json.dumps({
         "seed_projects": report["seed_projects"],
         "examples_per_split": report["examples_per_split"],
-        "categories": report["categories"],
+        "project_counts_by_category": report["project_counts_by_category"],
+        "project_counts_by_primary_language": report["project_counts_by_primary_language"],
+        "project_counts_by_technology": report["project_counts_by_technology"],
+        "unique_tree_fingerprints": report["unique_tree_fingerprints"],
+        "duplicate_tree_groups": report["duplicate_tree_groups"],
         "validation_valid": validation["valid"],
         "leakage_free": validation["leakage_free"],
         "training_gate": report["training_gate"],
