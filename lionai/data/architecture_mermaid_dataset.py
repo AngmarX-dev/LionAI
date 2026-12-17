@@ -9,7 +9,7 @@ SPLITS = ("train", "validation", "holdout")
 REQUIRED_FIELDS = {"id","domain","style","cloud","target_complexity","constraints","nodes","edges","diagram_type","mermaid"}
 HEADER_RE = re.compile(r"^(?:flowchart|graph)\s+(?:TB|TD|BT|RL|LR)\b", re.IGNORECASE)
 EDGE_RE = re.compile(r"-->|---|==>|-\.->|--[xo]")
-NODE_RE = re.compile(r"(?m)^\s*([A-Za-z_][A-Za-z0-9_-]*)\s*(?:\[([^\]]+)\]|\(([^)]+)\)|\{([^}]+)\})")
+NODE_RE = re.compile(r"(?m)^\s*([A-Za-z_][A-Za-z0-9_-]*)\s*(?:\[\s*([^\]]+)\s*\]|\(\s*([^)]+)\s*\)|\{\s*([^}]+)\s*\})")
 SAFE_SLUG_RE = re.compile(r"[^a-z0-9]+")
 MAX_MERMAID_CHARS, MAX_NODES, MAX_EDGES = 100_000, 300, 500
 
@@ -57,7 +57,7 @@ def _validate_record(row: Any) -> tuple[dict[str, Any] | None, str | None]:
 
 def _target_tree(row: dict[str, Any], components: list[str]) -> str:
     name = f"{_slug(row['domain'],'software')}-{_slug(row['style'],'architecture')}-architecture-docs"
-    paths = {("README.md","file"),("docs/architecture-overview.md","file"),("docs/constraints.md","file"),
+    paths = {("README.md","file"),("docs","directory"),("docs/architecture-overview.md","file"),("docs/constraints.md","file"),
              ("architecture/diagram.mmd","file"),("architecture/components","directory"),("architecture/flows","directory")}
     for i,label in enumerate(components,1):
         paths.add((f"architecture/components/{i:03d}-{_slug(label,'component')}.md","file"))
