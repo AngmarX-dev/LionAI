@@ -45,6 +45,8 @@ jobs:
           tests/test_instruction_dataset.py
           tests/test_instruction_validation.py
           tests/test_dataset_quality_audit.py
+          tests/test_dataset_mixer.py
+          tests/test_weighted_sampler.py
           tests/test_tokenizer_evaluation.py
           tests/test_benchmark_evaluation.py
           tests/test_curated_instruction_dataset.py
