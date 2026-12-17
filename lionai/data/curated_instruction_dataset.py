@@ -3,7 +3,8 @@ from __future__ import annotations
 
 import gzip
 import json
-from collections import Counter
+import hashlib
+from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
 from typing import Any
 
@@ -76,6 +77,10 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
     counts: Counter[str] = Counter()
     category_counts: Counter[str] = Counter()
     language_counts: Counter[str] = Counter()
+    project_category_counts: Counter[str] = Counter()
+    project_language_counts: Counter[str] = Counter()
+    technology_counts: Counter[str] = Counter()
+    tree_owners: dict[str, list[str]] = defaultdict(list)
 
     with source.open("r", encoding="utf-8") as handle:
         for line_no, line in enumerate(handle, 1):
@@ -96,6 +101,12 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
             technology = str(seed.get("technology", "unknown"))
             primary_language = str(seed.get("primary_language") or TECHNOLOGY_LANGUAGES.get(technology, "unknown"))
             tree = _build_tree(seed)
+            category = str(seed.get("category", "unknown"))
+            project_category_counts[category] += 1
+            project_language_counts[primary_language] += 1
+            technology_counts[technology] += 1
+            tree_fingerprint = hashlib.sha256(json.dumps(tree, ensure_ascii=False, separators=(",", ":")).encode("utf-8")).hexdigest()
+            tree_owners[tree_fingerprint].append(seed_id)
             target = {
                 "project_name": seed["name"],
                 "summary": seed["summary"],
@@ -123,7 +134,7 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
                         },
                     })
                     counts[split] += 1
-                    category_counts[seed["category"]] += 1
+                    category_counts[category] += 1
                     language_counts[primary_language] += 1
 
     missing = [split for split, rows in records_by_split.items() if not rows]
@@ -145,14 +156,19 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
         "seed_file": str(source),
         "seed_projects": len(seen_ids),
         "examples_per_split": dict(counts),
-        "categories": dict(sorted(category_counts.items())),
-        "primary_languages": dict(sorted(language_counts.items())),
+        "example_counts_by_category": dict(sorted(category_counts.items())),
+        "project_counts_by_category": dict(sorted(project_category_counts.items())),
+        "example_counts_by_primary_language": dict(sorted(language_counts.items())),
+        "project_counts_by_primary_language": dict(sorted(project_language_counts.items())),
+        "project_counts_by_technology": dict(sorted(technology_counts.items())),
+        "unique_tree_fingerprints": len(tree_owners),
+        "duplicate_tree_groups": [sorted(ids) for ids in tree_owners.values() if len(ids) > 1],
         "prompt_languages": {
             "fa": sum(len(s.get("fa", [])) for s in seeds),
             "en": sum(len(s.get("en", [])) for s in seeds),
         },
         "limitations": [
-            "This is a small curated seed set, not a broad natural-language corpus.",
+            "This is a curated seed set and does not yet represent the full diversity of real software requirements.",
             "Multiple prompt paraphrases for one project remain in the same split.",
             "Project trees are curated templates and require expansion and human review.",
         ],
