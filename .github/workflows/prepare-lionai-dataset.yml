@@ -4,6 +4,21 @@ on:
   push:
     branches:
       - rebuild/lionai-clean-start
+    paths:
+      - "datasets/raw_data_per_repository/**"
+      - "lionai/data/raw_repository_corpus.py"
+      - "lionai/data/repository_corpus.py"
+      - "lionai/data/repository_analysis.py"
+      - "lionai/data/instruction_dataset.py"
+      - "lionai/data/instruction_validation.py"
+      - "scripts/prepare_training_data.py"
+      - "scripts/prepare_raw_repository_corpus.py"
+      - "scripts/validate_instruction_dataset.py"
+      - "tests/test_raw_repository_corpus.py"
+      - "tests/test_repository_corpus.py"
+      - "tests/test_repository_analysis.py"
+      - "tests/test_instruction_dataset.py"
+      - "tests/test_instruction_validation.py"
   workflow_dispatch:
     inputs:
       min_entries:
