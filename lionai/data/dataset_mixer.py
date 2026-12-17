@@ -79,7 +79,7 @@ def build_mixed_dataset(
     selected_by_split: dict[str, list[dict[str, Any]]] = {}
     report: dict[str, Any] = {
         "schema_version": 1,
-        "method": "curated_anchor_with_capped_weak_supervision",
+        "method": "complete_corpus_with_weighted_sampling_metadata",
         "target_sampling_ratio": {
             "weak_per_curated": weak_per_curated,
             "meaning": "total weak sampling weight divided by total curated sampling weight",
@@ -126,8 +126,9 @@ def build_mixed_dataset(
                 )
                 tagged.append(item)
 
-        rng = random.Random(_stable_seed(seed, split, "interleave"))
-        rng.shuffle(tagged)
+        tagged.sort(key=lambda row: hashlib.sha256(
+            f"{seed}:{split}:{_group_id(row)}:{row['prompt']}".encode("utf-8")
+        ).hexdigest())
         selected_by_split[split] = tagged
         source_counts = Counter(row["metadata"]["dataset_source"] for row in tagged)
         report["splits"][split] = {
