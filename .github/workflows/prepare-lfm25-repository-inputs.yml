@@ -1,0 +1,63 @@
+name: Prepare LFM2.5 repository analysis inputs
+
+on:
+  push:
+    branches: [feature/lfm25-repository-inputs]
+    paths:
+      - "scripts/prepare_lfm25_inputs.py"
+      - "scripts/prepare_repository_corpus.py"
+      - "scripts/build_architecture_profiles.py"
+      - "tests/test_prepare_lfm25_inputs.py"
+      - ".github/workflows/prepare-lfm25-repository-inputs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lionai-lfm25-inputs-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run tests
+        run: |
+          python -m pip install --upgrade pip pytest
+          python -m pytest -q
+      - name: Prepare repository trees
+        run: |
+          python scripts/prepare_repository_corpus.py \
+            --raw-dir datasets/raw_data_per_repository \
+            --output-dir artifacts/repository-structural \
+            --min-entries 5 --max-vocabulary-size 100000
+      - name: Build weak architecture profiles
+        run: |
+          python scripts/build_architecture_profiles.py \
+            --trees artifacts/repository-structural/repository_trees.jsonl.gz \
+            --output-dir artifacts/architecture-profiles
+      - name: Build per-repository LFM2.5 inputs
+        run: |
+          python scripts/prepare_lfm25_inputs.py \
+            --trees artifacts/repository-structural/repository_trees.jsonl.gz \
+            --profiles artifacts/architecture-profiles/architecture_profiles.jsonl.gz \
+            --output-dir artifacts/lfm25-repository-inputs
+      - name: Upload datasets and reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-lfm25-repository-inputs-${{ github.run_number }}
+          path: |
+            artifacts/lfm25-repository-inputs/*.jsonl.gz
+            artifacts/lfm25-repository-inputs/report.json
+            artifacts/repository-structural/dataset_report.json
+            artifacts/architecture-profiles/architecture_profile_report.json
+          if-no-files-found: error
+          retention-days: 30
