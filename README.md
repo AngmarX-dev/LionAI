@@ -33,7 +33,7 @@ This pipeline normalizes paths, removes unsafe/duplicate entries, splits by repo
 
 ## Curated requirements-to-tree dataset
 
-A separate curated seed set lives in `datasets/requirements_seed/curated_project_seeds.jsonl`. It now contains 48 manually authored project specifications and corresponding project trees, with Persian and English prompts. Coverage includes web backends and apps, mobile, desktop/native, games, CLI/system tools, machine learning, data engineering, GIS, IoT, robotics, browser extensions, documentation, and infrastructure.
+A separate curated seed set lives in `datasets/requirements_seed/curated_project_seeds.jsonl`. It now contains 68 manually authored project specifications and corresponding project trees, with Persian and English prompts. Coverage includes web backends and apps, mobile, desktop/native, games, CLI/system tools, machine learning, data engineering, GIS, IoT, robotics, browser extensions, documentation, infrastructure, developer tooling, database extensions, and workflow systems.
 
 Build and validate it with:
 
@@ -43,8 +43,8 @@ python scripts/build_curated_instruction_dataset.py --seeds datasets/requirement
 
 The generated splits are:
 - train: 28 project seeds / 112 prompt examples
-- validation: 10 project seeds / 40 prompt examples
-- holdout: 10 project seeds / 40 prompt examples
+- validation: 20 project seeds / 80 prompt examples
+- holdout: 20 project seeds / 80 prompt examples
 
 Each seed has two Persian and two English prompt variants. All variants for a project stay in the same split. This is a broader pilot, not a statistically sufficient final dataset or approval to train. Each tree still needs human review, and the benchmark must remain independent.
 
