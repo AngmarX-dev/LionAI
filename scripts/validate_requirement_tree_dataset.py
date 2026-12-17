@@ -30,7 +30,7 @@ def validate_record(row: dict, line_number: int) -> list[str]:
             errors.append(f"line {line_number}: each path must be [path, kind]")
             continue
         path, kind = item
-        if not isinstance(path, str) or not path or "\\\\" in path:
+        if not isinstance(path, str) or not path or "\\" in path:
             errors.append(f"line {line_number}: invalid path {path!r}")
             continue
         parsed = PurePosixPath(path)
