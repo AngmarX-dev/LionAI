@@ -18,3 +18,10 @@ def test_parent_directories_are_inferred(tmp_path):
     assert entries["app/routes/auth.py"] == "f"
     assert "python" in languages
     assert not rejected
+
+
+def test_component_tokenizer_normalizes_high_cardinality_names():
+    from scripts.prepare_repository_corpus import tokenize_component
+    assert "<num>" in tokenize_component("user_123456")
+    assert "<hex>" in tokenize_component("a1b2c3d4e5f67890")
+    assert "auth" in tokenize_component("AuthService")
