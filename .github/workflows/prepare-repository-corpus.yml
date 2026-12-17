@@ -1,0 +1,32 @@
+name: Prepare repository structural dataset
+on:
+  workflow_dispatch:
+  push:
+    branches: [rebuild/lionai-clean-start]
+    paths:
+      - "scripts/prepare_repository_corpus.py"
+      - "tests/test_prepare_repository_corpus.py"
+      - ".github/workflows/prepare-repository-corpus.yml"
+      - "datasets/raw_data_per_repository/**"
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run unit tests
+        run: python -m pytest -q
+      - name: Build structural supervision
+        run: |
+          python scripts/prepare_repository_corpus.py --raw-dir datasets/raw_data_per_repository --output-dir artifacts/repository-structural --min-entries 5
+      - name: Upload processed dataset
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-repository-structural-dataset
+          path: artifacts/repository-structural/
+          if-no-files-found: error
+          retention-days: 30
