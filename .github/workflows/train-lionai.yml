@@ -20,6 +20,7 @@ on:
     paths:
       - "scripts/train_lionai.py"
       - "scripts/prepare_repository_corpus.py"
+      - "scripts/build_architecture_profiles.py"
       - "tests/**"
       - ".github/workflows/train-lionai.yml"
 
@@ -60,6 +61,12 @@ jobs:
             --min-entries 5 \
             --max-vocabulary-size 100000
 
+      - name: Build weak architecture profiles
+        run: |
+          python scripts/build_architecture_profiles.py \\
+            --trees artifacts/repository-structural/repository_trees.jsonl.gz \\
+            --output-dir artifacts/architecture-profiles
+
       - name: Train LionAI from scratch
         env:
           EPOCHS: ${{ inputs.epochs || '3' }}
@@ -83,5 +90,7 @@ jobs:
             artifacts/training/lionai_structural_encoder.pt
             artifacts/training/training_report.json
             artifacts/repository-structural/dataset_report.json
+            artifacts/architecture-profiles/architecture_profiles.jsonl.gz
+            artifacts/architecture-profiles/architecture_profile_report.json
           if-no-files-found: error
           retention-days: 30
