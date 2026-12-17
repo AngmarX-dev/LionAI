@@ -1,0 +1,109 @@
+name: Build LionAI mixed dataset and measure token lengths
+
+on:
+  push:
+    branches:
+      - rebuild/lionai-clean-start
+    paths:
+      - "lionai/data/dataset_mixer.py"
+      - "scripts/build_dataset_mixture.py"
+      - "scripts/evaluate_tokenizers.py"
+      - ".github/workflows/build-lionai-mixed-dataset.yml"
+  workflow_dispatch:
+    inputs:
+      prepared_run_id:
+        description: Successful repository/instruction dataset preparation run ID
+        required: true
+        default: "49903967333"
+        type: string
+      curated_run_id:
+        description: Successful curated requirements dataset run ID
+        required: true
+        default: "49980041584"
+        type: string
+      weak_per_curated:
+        description: Maximum weak examples per curated example in each split
+        required: true
+        default: "3"
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  mix-and-measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout mixer and evaluation code
+        uses: actions/checkout@v4
+        with:
+          ref: rebuild/lionai-clean-start
+          sparse-checkout: |
+            lionai
+            scripts
+            tests
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install evaluation dependencies
+        run: python -m pip install --upgrade pytest sentencepiece
+
+      - name: Test mixer and tokenizer evaluator
+        run: >-
+          python -m pytest
+          tests/test_dataset_mixer.py
+          tests/test_tokenizer_evaluation.py
+          -q
+
+      - name: Download weak repository-derived dataset
+        uses: actions/download-artifact@v4
+        with:
+          name: lionai-prepared-training-dataset
+          path: artifacts/prepared
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.prepared_run_id || '49903967333' }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Download curated requirements dataset
+        uses: actions/download-artifact@v4
+        with:
+          name: lionai-curated-requirements-dataset
+          path: artifacts/curated
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.curated_run_id || '49980041584' }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build deterministic mixed dataset
+        env:
+          WEAK_PER_CURATED: ${{ inputs.weak_per_curated || '3' }}
+        run: >-
+          python scripts/build_dataset_mixture.py
+          --curated-dir artifacts/curated
+          --weak-dir artifacts/prepared/instruction-corpus
+          --output-dir artifacts/mixed
+          --weak-per-curated "$WEAK_PER_CURATED"
+
+      - name: Evaluate tokenizer candidates on mixed data
+        run: >-
+          python scripts/evaluate_tokenizers.py
+          --input-dir artifacts/mixed
+          --output artifacts/reports/mixed-tokenizer-evaluation.json
+          --vocab-sizes 1024 2048 4096
+          --contexts 512 1024 2048 4096 8192
+
+      - name: Upload mixed dataset and reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-mixed-dataset-and-tokenizer-report
+          path: |
+            artifacts/mixed/
+            artifacts/reports/mixed-tokenizer-evaluation.json
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 1
