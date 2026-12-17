@@ -42,7 +42,7 @@ def test_curated_builder_writes_bilingual_examples_without_split_leakage(tmp_pat
 def test_curated_builder_rejects_duplicate_seed_ids(tmp_path):
     seeds = tmp_path / "seeds.jsonl"
     seed = _seed("same")
-    seeds.write_text(json.dumps(seed) + "\n", encoding="utf-8")
+    seeds.write_text("\n".join(json.dumps(item) for item in (seed, _seed("validation", "validation"), _seed("holdout", "holdout"), seed)) + "\n", encoding="utf-8")
     with pytest.raises(ValueError, match="duplicate seed id"):
         build_curated_dataset(seeds, tmp_path / "out")
 
