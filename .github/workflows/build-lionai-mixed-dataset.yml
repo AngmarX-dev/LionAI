@@ -22,7 +22,7 @@ on:
         default: "49980041584"
         type: string
       weak_per_curated:
-        description: Maximum weak examples per curated example in each split
+        description: Target weak-to-curated sampling-weight ratio in each split
         required: true
         default: "3"
         type: string
