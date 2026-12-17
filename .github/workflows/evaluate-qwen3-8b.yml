@@ -1,0 +1,100 @@
+name: Evaluate Qwen3-8B on fixed 100 LionAI samples
+
+on:
+  push:
+    branches: [feature/lfm25-repository-inputs]
+    paths:
+      - "scripts/evaluate_qwen3_8b.py"
+      - ".github/workflows/evaluate-qwen3-8b.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: lionai-qwen3-8b-evaluation
+  cancel-in-progress: false
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout LionAI
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Download the exact previous 100-sample artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: lionai-lfm25-repository-inputs-6
+          repository: ${{ github.repository }}
+          run-id: 50135145290
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: artifacts/source
+
+      - name: Verify the fixed sample set
+        run: |
+          test -s artifacts/source/lfm25-request-review/samples.jsonl
+          test "$(wc -l < artifacts/source/lfm25-request-review/samples.jsonl)" -eq 100
+          sha256sum artifacts/source/lfm25-request-review/samples.jsonl
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake build-essential libcurl4-openssl-dev
+
+      - name: Build llama.cpp for CPU
+        run: |
+          git clone --depth 1 https://github.com/ggml-org/llama.cpp.git /tmp/llama.cpp
+          cmake -S /tmp/llama.cpp -B /tmp/llama.cpp/build \
+            -DGGML_CUDA=OFF \
+            -DLLAMA_BUILD_SERVER=ON \
+            -DCMAKE_BUILD_TYPE=Release
+          cmake --build /tmp/llama.cpp/build --config Release --target llama-server -j 4
+
+      - name: Download official Qwen3-8B Q4_K_M GGUF
+        run: |
+          python -m pip install --upgrade huggingface_hub
+          hf download Qwen/Qwen3-8B-GGUF qwen3-8b-q4_k_m.gguf --local-dir models/qwen3-8b
+
+      - name: Start CPU inference server
+        run: |
+          mkdir -p artifacts/qwen3-8b-evaluation
+          nohup /tmp/llama.cpp/build/bin/llama-server \
+            --model models/qwen3-8b/qwen3-8b-q4_k_m.gguf \
+            --host 127.0.0.1 \
+            --port 8080 \
+            --ctx-size 8192 \
+            --threads 4 \
+            --parallel 1 \
+            --batch-size 512 \
+            --ubatch-size 128 \
+            --n-gpu-layers 0 \
+            --jinja \
+            > artifacts/qwen3-8b-evaluation/llama-server.log 2>&1 &
+          echo $! > artifacts/qwen3-8b-evaluation/llama-server.pid
+
+      - name: Run all 100 independent inference requests
+        run: |
+          python scripts/evaluate_qwen3_8b.py \
+            --input artifacts/source/lfm25-request-review/samples.jsonl \
+            --output-dir artifacts/qwen3-8b-evaluation \
+            --base-url http://127.0.0.1:8080/v1 \
+            --model Qwen3-8B-Q4_K_M \
+            --timeout 900 \
+            --startup-timeout 600 \
+            --max-tokens 220
+
+      - name: Upload Qwen3-8B evaluation results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-qwen3-8b-100-sample-evaluation-${{ github.run_number }}
+          path: |
+            artifacts/qwen3-8b-evaluation/
+            artifacts/source/lfm25-request-review/report.json
+          if-no-files-found: warn
+          retention-days: 30
