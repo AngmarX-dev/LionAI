@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - rebuild/lionai-clean-start
+    paths:
+      - "lionai/data/dataset_quality_audit.py"
+      - "scripts/audit_instruction_dataset.py"
+      - "tests/test_dataset_quality_audit.py"
+      - ".github/workflows/audit-lionai-dataset.yml"
   workflow_dispatch:
     inputs:
       source_run_id:
