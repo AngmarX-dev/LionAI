@@ -83,11 +83,11 @@ def load_examples(edge_file: Path, vocab: dict[str, int], max_edges: int, width:
     parents = [x[0] for x in positives]
     children = [x[1] for x in positives]
     negatives = []
-    for parent, child, _ in positives:
-        other = children[rng.randrange(len(children))]
-        if other == child:
-            other = children[(children.index(child) + 1) % len(children)]
-        negatives.append((parent, other, 0.0))
+    for index, (parent, child, _) in enumerate(positives):
+        other_index = rng.randrange(len(children) - 1)
+        if other_index >= index:
+            other_index += 1
+        negatives.append((parent, children[other_index], 0.0))
 
     examples = positives + negatives
     rng.shuffle(examples)
