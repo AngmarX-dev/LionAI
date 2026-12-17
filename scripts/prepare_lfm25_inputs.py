@@ -9,7 +9,9 @@ from pathlib import Path
 SYSTEM_INSTRUCTION = (
     "Analyze a software repository from its directory and file paths. "
     "Return only JSON matching the requested schema. Treat path-derived features "
-    "as evidence, not certainty. Never invent files, dependencies, or user requirements."
+    "as evidence, not certainty. Never invent files, dependencies, or user requirements. "
+    "Every repository is an independent task: use only the current repository input and "
+    "do not carry facts, paths, or assumptions over from a previous repository."
 )
 
 def read_jsonl_gz(path: Path):
@@ -52,6 +54,8 @@ def make_example(tree: dict, profile: dict) -> dict:
         ],
         "metadata": {
             "task": "repository_structure_analysis",
+            "context_policy": "fresh_context_per_repository",
+            "context_reset_after": True,
             "supervision": "weak_path_evidence",
             "source": "raw_data_per_repository",
         },
@@ -107,12 +111,19 @@ def main():
         "split_counts": dict(counts),
         "architecture_feature_counts": dict(feature_counts.most_common()),
         "supervision": "weak_path_evidence",
+        "context_policy": {
+            "mode": "independent_request_per_repository",
+            "send_history": False,
+            "reset_kv_cache_after_each_repository": True,
+            "note": "The inference runner must submit each repository as a new request and clear/release its conversation/KV state before the next repository. Dataset rows are not a continuing chat."
+        },
         "model": "LFM2.5-350M candidate; no model inference or weight training occurs in this preparation step",
         "limitations": [
             "The raw CSV files contain repository paths, not original natural-language user requests.",
             "Targets are weak labels derived from paths and filenames, not verified ground truth.",
             "These examples teach repository-structure analysis; they do not directly teach request-to-project generation.",
-            "Review label quality and benchmark before using these examples for fine-tuning."
+            "Review label quality and benchmark before using these examples for fine-tuning.",
+            "Each repository example is independent; inference must not reuse prior conversation history or KV-cache state."
         ],
     }
     (args.output_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
