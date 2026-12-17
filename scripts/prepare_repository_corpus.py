@@ -2,7 +2,6 @@ from __future__ import annotations
 import argparse, csv, gzip, hashlib, json, re
 from collections import Counter
 from pathlib import Path, PurePosixPath
-from typing import Iterable
 
 LANGUAGE_BY_EXT = {
 ".py":"python",".pyi":"python",".js":"javascript",".jsx":"javascript",".mjs":"javascript",
@@ -20,8 +19,8 @@ SPECIAL_NAMES = {"Dockerfile":"docker","Containerfile":"docker","Makefile":"make
 SKIP_DIRS = {".git",".hg",".svn","node_modules",".venv","venv","__pycache__"}
 
 def safe_path(raw: str) -> str | None:
-    value = raw.strip().replace("\\\\", "/")
-    if not value or "\\x00" in value or value.startswith("/") or re.match(r"^[A-Za-z]:", value):
+    value = raw.strip().replace("\\", "/")
+    if not value or "\x00" in value or value.startswith("/") or re.match(r"^[A-Za-z]:", value):
         return None
     parts = [p for p in value.split("/") if p not in ("", ".")]
     if not parts or any(p == ".." for p in parts):
@@ -67,10 +66,8 @@ def read_repository(csv_path: Path):
             parent = parent.parent
     return entries, rejected, languages, sorted(entries)
 
-def write_jsonl_gz(path: Path, rows: Iterable[dict]) -> None:
-    with gzip.open(path, "wt", encoding="utf-8", newline="\\n", compresslevel=6) as out:
-        for row in rows:
-            out.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\\n")
+def write_row(stream, row):
+    stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Prepare weak structural supervision from repository path CSVs.")
@@ -83,65 +80,73 @@ def main() -> None:
     if not args.raw_dir.is_dir(): raise SystemExit(f"Raw dataset directory not found: {args.raw_dir}")
     args.output_dir.mkdir(parents=True, exist_ok=True)
     csv_files = sorted(args.raw_dir.glob("*/*.csv"))
-    profiles, edges = [], []
     components, extensions, kinds = Counter(), Counter(), Counter()
     splits, years, rejected = Counter(), Counter(), Counter()
     family_splits = {}
-    for csv_path in csv_files:
-        year, family = csv_path.parent.name, repo_family(csv_path.name)
-        split = split_for(family, args.seed)
-        previous = family_splits.setdefault(family, split)
-        if previous != split: raise RuntimeError(f"Repository family leaked across splits: {family}")
-        entries, bad, languages, paths = read_repository(csv_path)
-        rejected.update(bad)
-        if len(entries) < args.min_entries:
-            rejected["repository_below_min_entries"] += 1
-            continue
-        kept = []
-        for path in paths:
-            parts = path.split("/")
-            if len(parts) > args.max_path_depth:
-                rejected["path_too_deep"] += 1
+    kept_repositories = edge_count = 0
+
+    # Stream output: the source contains millions of path rows, so never hold all edges in RAM.
+    with gzip.open(args.output_dir/"repository_trees.jsonl.gz", "wt", encoding="utf-8", newline="\n", compresslevel=6) as tree_out, \
+         gzip.open(args.output_dir/"path_edges.jsonl.gz", "wt", encoding="utf-8", newline="\n", compresslevel=6) as edge_out:
+        for csv_path in csv_files:
+            year, family = csv_path.parent.name, repo_family(csv_path.name)
+            split = split_for(family, args.seed)
+            previous = family_splits.setdefault(family, split)
+            if previous != split: raise RuntimeError(f"Repository family leaked across splits: {family}")
+            entries, bad, languages, paths = read_repository(csv_path)
+            rejected.update(bad)
+            if len(entries) < args.min_entries:
+                rejected["repository_below_min_entries"] += 1
                 continue
-            if any(part in SKIP_DIRS for part in parts[:-1]):
-                rejected["generated_or_dependency_path"] += 1
+            kept = []
+            for path in paths:
+                parts = path.split("/")
+                if len(parts) > args.max_path_depth:
+                    rejected["path_too_deep"] += 1
+                    continue
+                if any(part in SKIP_DIRS for part in parts):
+                    rejected["generated_or_dependency_path"] += 1
+                    continue
+                kept.append(path)
+            if len(kept) < args.min_entries:
+                rejected["repository_too_small_after_filter"] += 1
                 continue
-            kept.append(path)
-        if len(kept) < args.min_entries:
-            rejected["repository_too_small_after_filter"] += 1
-            continue
-        for path in kept:
-            kind, parts = entries[path], path.split("/")
-            name, parent = parts[-1], "/".join(parts[:-1]) or "."
-            suffix = Path(name).suffix.lower() if kind == "f" else ""
-            components.update(parts); kinds[kind] += 1
-            if suffix: extensions[suffix] += 1
-            edges.append({"family_id":family,"year":year,"split":split,"parent":parent,
-                "child":name,"kind":"directory" if kind=="d" else "file","depth":len(parts),
-                "extension":suffix or None,"language_signals":sorted(classify_file(path)) if kind=="f" else []})
-        profiles.append({"repository_id":f"{year}/{csv_path.stem}","family_id":family,"year":year,
-            "split":split,"entry_count":len(kept),"file_count":sum(entries[p]=="f" for p in kept),
-            "directory_count":sum(entries[p]=="d" for p in kept),
-            "top_level_directories":sorted({p.split("/",1)[0] for p in kept}),
-            "language_signals":dict(languages.most_common()),"paths":kept})
-        splits[split] += 1; years[year] += 1
-    profiles.sort(key=lambda x:x["repository_id"])
-    edges.sort(key=lambda x:(x["family_id"],x["parent"],x["child"]))
-    write_jsonl_gz(args.output_dir/"repository_trees.jsonl.gz", profiles)
-    write_jsonl_gz(args.output_dir/"path_edges.jsonl.gz", edges)
+            file_count = directory_count = 0
+            top_level = set()
+            for path in kept:
+                kind, parts = entries[path], path.split("/")
+                name, parent = parts[-1], "/".join(parts[:-1]) or "."
+                suffix = Path(name).suffix.lower() if kind == "f" else ""
+                components.update(parts); kinds[kind] += 1
+                top_level.add(parts[0])
+                if kind == "f": file_count += 1
+                else: directory_count += 1
+                if suffix: extensions[suffix] += 1
+                write_row(edge_out, {"family_id":family,"year":year,"split":split,"parent":parent,
+                    "child":name,"kind":"directory" if kind=="d" else "file","depth":len(parts),
+                    "extension":suffix or None,"language_signals":sorted(classify_file(path)) if kind=="f" else []})
+                edge_count += 1
+            write_row(tree_out, {"repository_id":f"{year}/{csv_path.stem}","family_id":family,
+                "year":year,"split":split,"entry_count":len(kept),"file_count":file_count,
+                "directory_count":directory_count,"top_level_directories":sorted(top_level),
+                "language_signals":dict(languages.most_common()),"paths":kept})
+            kept_repositories += 1
+            splits[split] += 1
+            years[year] += 1
+
     vocab={"path_components":[{"token":k,"count":v} for k,v in components.most_common()],
            "extensions":[{"extension":k,"count":v} for k,v in extensions.most_common()],
            "entry_kinds":dict(kinds)}
-    (args.output_dir/"path_vocabulary.json").write_text(json.dumps(vocab,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
-    report={"schema_version":1,"source_files_found":len(csv_files),"repositories_kept":len(profiles),
-        "path_edges":len(edges),"splits":dict(splits),"years":dict(years),"rejections":dict(rejected),
+    (args.output_dir/"path_vocabulary.json").write_text(json.dumps(vocab,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    report={"schema_version":1,"source_files_found":len(csv_files),"repositories_kept":kept_repositories,
+        "path_edges":edge_count,"splits":dict(splits),"years":dict(years),"rejections":dict(rejected),
         "unique_path_components":len(components),"unique_extensions":len(extensions),
         "notes":["Weak structural supervision only; not natural-language requirement supervision.",
         "Yearly snapshots sharing a filename stem stay in the same split.",
         "Language signals are inferred conservatively from paths and extensions.",
         "Common dependency/generated directories are excluded from structural examples.",
         "Curated requirement-to-tree pairs are still required for supervised requirement understanding."]}
-    (args.output_dir/"dataset_report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    (args.output_dir/"dataset_report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__ == "__main__": main()
