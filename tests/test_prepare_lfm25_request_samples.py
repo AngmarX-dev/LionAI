@@ -56,3 +56,11 @@ def test_path_limit_is_recorded():
 def test_build_request_does_not_claim_implementation():
     request = build_request(sample_tree(), sample_profile()).lower()
     assert "is implemented" not in request
+
+
+def test_reconstructed_target_is_plain_text():
+    row = make_example(sample_tree(), sample_profile())
+    target = row["messages"][2]["content"]
+    assert isinstance(target, str)
+    assert target.startswith("Create a software project")
+    assert not target.lstrip().startswith("{")
