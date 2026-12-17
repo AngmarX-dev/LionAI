@@ -21,6 +21,8 @@ on:
       - "scripts/train_lionai.py"
       - "scripts/prepare_repository_corpus.py"
       - "scripts/build_architecture_profiles.py"
+      - "scripts/validate_requirement_tree_dataset.py"
+      - "datasets/curated_requirement_tree_seed.jsonl"
       - "tests/**"
       - ".github/workflows/train-lionai.yml"
 
@@ -52,6 +54,9 @@ jobs:
 
       - name: Run repository corpus tests
         run: python -m pytest -q
+
+      - name: Validate curated requirement-to-tree seed data
+        run: python scripts/validate_requirement_tree_dataset.py --input datasets/curated_requirement_tree_seed.jsonl --report artifacts/requirement-tree/seed_report.json
 
       - name: Prepare structural training corpus
         run: |
@@ -89,5 +94,6 @@ jobs:
             artifacts/repository-structural/dataset_report.json
             artifacts/architecture-profiles/architecture_profiles.jsonl.gz
             artifacts/architecture-profiles/architecture_profile_report.json
+            artifacts/requirement-tree/seed_report.json
           if-no-files-found: error
           retention-days: 30
