@@ -19,7 +19,16 @@ def main() -> None:
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Recommended vocabulary candidate:", report["recommended_vocab_candidate"])
+    print("Recommended configuration:", report["recommended_configuration"])
+    for vocab, candidate in report["candidates"].items():
+        holdout = candidate["splits"]["holdout"]["combined_sequence_tokens"]
+        print(
+            f"vocab={vocab} actual={candidate['actual_vocab_size']} "
+            f"model_bytes={candidate['tokenizer_model_bytes']} "
+            f"holdout_p95={holdout['p95']} holdout_p99={holdout['p99']} "
+            f"max={holdout['max']} overflow_2048={holdout['context_overflow']['2048']['rate']} "
+            f"overflow_4096={holdout['context_overflow']['4096']['rate']}"
+        )
     print("Training gate:", report["training_gate"])
 
 
