@@ -92,6 +92,7 @@ def build_mixed_dataset(
         weak = _read_rows(weak_root, split)
         curated, curated_dupes = _deduplicate(curated)
         weak, weak_dupes = _deduplicate(weak)
+        weak_available = len(weak)
 
         for source_name, rows in (("curated", curated), ("weak", weak)):
             for row in rows:
@@ -135,7 +136,7 @@ def build_mixed_dataset(
             "total_examples": len(tagged),
             "curated_duplicate_rows_removed": curated_dupes,
             "weak_duplicate_rows_removed": weak_dupes,
-            "weak_rows_available_after_deduplication": len(_read_rows(weak_root, split)) - weak_dupes,
+            "weak_rows_available_after_deduplication": weak_available,
             "weak_rows_selected": len(weak),
         }
 
