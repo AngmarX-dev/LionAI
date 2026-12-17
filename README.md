@@ -52,6 +52,29 @@ GitHub Actions workflow: `.github/workflows/build-curated-requirements-dataset.y
 
 Keep `evaluation/requirements_benchmark.jsonl` separate from all training data. It is an independent requirements-based evaluation set.
 
+## Weighted training sampler
+
+The mixed dataset stores a `metadata.sampling_weight` on every row. The
+`lionai.data.weighted_sampler.sample_training_indices` helper consumes those
+weights with deterministic sampling **with replacement** and is restricted to
+the training split. Its default epoch length equals the number of source rows.
+With the current 3:1 weak-to-curated total sampling-weight policy, curated
+examples contribute approximately 25% of draws per epoch and are intentionally
+oversampled relative to their raw count.
+
+Example integration for a future PyTorch trainer:
+
+```python
+from lionai.data.weighted_sampler import sample_training_indices
+
+indices = sample_training_indices(train_rows, seed=epoch)
+# Build the epoch's training view from train_rows[index] for index in indices.
+```
+
+Validation and holdout must be loaded sequentially without this sampler.
+This helper is framework-independent; it does not claim that a model trainer,
+optimizer, checkpointing, or GGUF exporter exists yet.
+
 ## Tokenizer evaluation
 
 `scripts/evaluate_tokenizers.py` compares SentencePiece BPE vocabulary candidates using train-only tokenizer fitting and validation/holdout length measurements. The initial evaluation favored vocabulary 2,048 with context 4,096 for the current corpus. This is a provisional data-fit recommendation, not a final model architecture decision. Measure CPU latency and quality before locking context length.
@@ -61,7 +84,7 @@ Keep `evaluation/requirements_benchmark.jsonl` separate from all training data. 
 Run the focused data-pipeline tests:
 
 ```powershell
-python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpus.py tests/test_repository_analysis.py tests/test_instruction_dataset.py tests/test_instruction_validation.py tests/test_dataset_quality_audit.py tests/test_tokenizer_evaluation.py tests/test_benchmark_evaluation.py tests/test_curated_instruction_dataset.py -q
+python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpus.py tests/test_repository_analysis.py tests/test_instruction_dataset.py tests/test_instruction_validation.py tests/test_dataset_quality_audit.py tests/test_tokenizer_evaluation.py tests/test_benchmark_evaluation.py tests/test_curated_instruction_dataset.py tests/test_dataset_mixer.py tests/test_weighted_sampler.py -q
 ```
 
 ## Training gate — not yet approved
