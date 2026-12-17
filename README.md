@@ -33,7 +33,7 @@ This pipeline normalizes paths, removes unsafe/duplicate entries, splits by repo
 
 ## Curated requirements-to-tree dataset
 
-A separate curated seed set now lives in `datasets/requirements_seed/curated_project_seeds.jsonl`. It contains 17 manually authored project specifications and corresponding project trees, in Persian and English. It covers web backends and apps, mobile, desktop/native, games, CLI/system tools, and machine learning.
+A separate curated seed set now lives in `datasets/requirements_seed/curated_project_seeds.jsonl`. It contains 28 manually authored project specifications and corresponding project trees, in Persian and English. It covers web backends and apps, mobile, desktop/native, games, CLI/system tools, machine learning, data engineering, and infrastructure.
 
 Build and validate it with:
 
@@ -42,11 +42,11 @@ python scripts/build_curated_instruction_dataset.py --seeds datasets/requirement
 ```
 
 The generated splits are:
-- train: 14 project seeds / 56 prompt examples
-- validation: 1 project seed / 4 prompt examples
-- holdout: 2 project seeds / 8 prompt examples
+- train: 18 project seeds / 72 prompt examples
+- validation: 5 project seeds / 20 prompt examples
+- holdout: 5 project seeds / 20 prompt examples
 
-All paraphrases for a project stay in the same split. This first curated set is deliberately small; its validation and holdout sets are not statistically sufficient for final model selection. It is a quality-controlled starting point, not a training-ready general-purpose corpus.
+All paraphrases for a project stay in the same split. This expanded pilot remains small; its validation and holdout sets are not statistically sufficient for final model selection. It is a quality-controlled starting point, not a training-ready general-purpose corpus.
 
 GitHub Actions workflow: `.github/workflows/build-curated-requirements-dataset.yml`. It tests the builder, generates the data, validates schema and split leakage, and uploads the `lionai-curated-requirements-dataset` artifact.
 
