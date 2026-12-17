@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - rebuild/lionai-clean-start
+    paths:
+      - "lionai/data/tokenizer_evaluation.py"
+      - "scripts/evaluate_tokenizers.py"
+      - "tests/test_tokenizer_evaluation.py"
+      - ".github/workflows/evaluate-lionai-tokenizers.yml"
   workflow_dispatch:
     inputs:
       source_run_id:
