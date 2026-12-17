@@ -30,9 +30,9 @@ def _row(source, index, group=None):
 
 def test_mixer_keeps_curated_and_caps_weak_rows(tmp_path):
     curated, weak, output = tmp_path / "curated", tmp_path / "weak", tmp_path / "out"
-    for split in ("train", "validation", "holdout"):
-        _write(curated, split, [_row("curated", i) for i in range(2)])
-        _write(weak, split, [_row("weak", i) for i in range(10)])
+    for split, offset in (("train", 0), ("validation", 100), ("holdout", 200)):
+        _write(curated, split, [_row("curated", i + offset) for i in range(2)])
+        _write(weak, split, [_row("weak", i + offset) for i in range(10)])
     report = build_mixed_dataset(curated, weak, output, weak_per_curated=3)
     assert report["splits"]["train"]["curated_examples"] == 2
     assert report["splits"]["train"]["weak_examples"] == 6
@@ -60,9 +60,9 @@ def test_mixer_rejects_negative_ratio(tmp_path):
 
 def test_mixer_is_deterministic_and_supports_curated_only(tmp_path):
     curated, weak = tmp_path / "curated", tmp_path / "weak"
-    for split in ("train", "validation", "holdout"):
-        _write(curated, split, [_row("curated", 1)])
-        _write(weak, split, [_row("weak", 1), _row("weak", 2)])
+    for split, offset in (("train", 0), ("validation", 100), ("holdout", 200)):
+        _write(curated, split, [_row("curated", 1 + offset)])
+        _write(weak, split, [_row("weak", 1 + offset), _row("weak", 2 + offset)])
     first, second = tmp_path / "first", tmp_path / "second"
     build_mixed_dataset(curated, weak, first, weak_per_curated=0, seed=7)
     build_mixed_dataset(curated, weak, second, weak_per_curated=0, seed=7)
