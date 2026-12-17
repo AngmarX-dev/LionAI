@@ -56,3 +56,21 @@ def test_mixer_rejects_cross_split_group_leakage(tmp_path):
 def test_mixer_rejects_negative_ratio(tmp_path):
     with pytest.raises(ValueError, match="weak_per_curated"):
         build_mixed_dataset(tmp_path, tmp_path, tmp_path / "out", weak_per_curated=-1)
+
+
+def test_mixer_is_deterministic_and_supports_curated_only(tmp_path):
+    curated, weak = tmp_path / "curated", tmp_path / "weak"
+    for split in ("train", "validation", "holdout"):
+        _write(curated, split, [_row("curated", 1)])
+        _write(weak, split, [_row("weak", 1), _row("weak", 2)])
+    first, second = tmp_path / "first", tmp_path / "second"
+    build_mixed_dataset(curated, weak, first, weak_per_curated=0, seed=7)
+    build_mixed_dataset(curated, weak, second, weak_per_curated=0, seed=7)
+    with gzip.open(first / "train.jsonl.gz", "rt", encoding="utf-8") as handle:
+        a = handle.read()
+    with gzip.open(second / "train.jsonl.gz", "rt", encoding="utf-8") as handle:
+        b = handle.read()
+    assert a == b
+    rows = [json.loads(line) for line in a.splitlines()]
+    assert len(rows) == 1
+    assert rows[0]["metadata"]["dataset_source"] == "curated"
