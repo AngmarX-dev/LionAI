@@ -2,7 +2,8 @@
 
 This seed set is separate from the GitHub repository-path corpus. Each record
 contains realistic feature-level requirements in Persian and English, a
-manually curated project name/summary, and a complete directory/file tree.
+manually curated project name/summary, an explicit primary-language label,
+and a curated directory/file tree.
 
 ## Build
 
@@ -15,22 +16,29 @@ python scripts/build_curated_instruction_dataset.py --seeds datasets/requirement
 The builder:
 - emits only the required JSON target schema: `project_name`, `summary`, `files`;
 - derives directory/file kinds from curated paths and adds missing parent directories;
-- emits all Persian and English prompt variants;
-- keeps every paraphrase of one seed project in the same split;
-- validates JSON shape, safe paths, and split leakage.
+- emits Persian and English prompt variants;
+- keeps all variants of one project seed in the same split;
+- validates JSON shape, safe paths, file/parent consistency, and split leakage.
 
 ## Current seed coverage
 
-48 manually curated projects across web backends and applications, mobile,
+68 manually curated projects cover web backends and applications, mobile,
 desktop/native, games, CLI/system tools, machine learning, data engineering,
-GIS, IoT, robotics, browser extensions, documentation, and infrastructure.
-There are 28 training seed projects, ten validation seeds, and ten holdout
-seeds. With two Persian and two English prompts per project, the generated
-prompt counts are 112 train, 40 validation, and 40 holdout examples. The split
-is intentionally by project seed, not by paraphrase.
+GIS, IoT, robotics, browser extensions, documentation, infrastructure,
+developer tooling, database extensions, and workflow systems.
 
-This is a larger pilot seed set, not a sufficient final training corpus.
-Every new tree still requires review, and the validation and holdout sets need
-further expansion before reliable model-quality conclusions. Keep the
-independent `evaluation/requirements_benchmark.jsonl` separate from all
-training data.
+Split counts:
+- train: 28 project seeds / 112 prompt examples
+- validation: 20 project seeds / 80 prompt examples
+- holdout: 20 project seeds / 80 prompt examples
+
+Each project has two Persian and two English prompts. Splits are assigned by
+project seed, never by paraphrase, so prompts describing the same target tree
+cannot leak across splits.
+
+This is still a curated pilot rather than a sufficient final training corpus.
+The larger held-out set improves evaluation coverage but does not prove broad
+generalization. Review each tree, expand archetype diversity, and keep the
+independent `evaluation/requirements_benchmark.jsonl` outside all training
+data. Do not start model training until the merge policy, token lengths,
+validation metrics, and independent benchmark are reviewed.
