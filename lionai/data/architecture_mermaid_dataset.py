@@ -114,7 +114,7 @@ def convert_jsonl(input_path: str | Path, output_dir: str | Path, *, weak_sampli
     report={"schema_version":1,"source":"autoshift/Technical-Architectures-Large/dataset_1.jsonl",
             "target_format":"LionAI prompt/target JSONL; target.files contains path/kind only",
             "warning":"Derived documentation scaffolds are auxiliary weak supervision, not authoritative implementation trees.",
-            "sampling_weight":float(weak_sampling_weight),"counts":dict(stats),
+            "sampling_weight":float(weak_sampling_weight),"counts":{"records_seen":stats["records_seen"],"accepted":stats["accepted"],"quarantined":stats["quarantined"]},
             "split_counts":{k:len(v) for k,v in split_rows.items()},"domains":dict(sorted(domains.items())),
             "architecture_styles":dict(sorted(styles.items())),
             "quarantine_reasons":dict(Counter(x["reason"] for x in quarantine)),
