@@ -131,12 +131,12 @@ def main() -> None:
     profile_count = 0
     output = args.output_dir / "architecture_profiles.jsonl.gz"
     with gzip.open(args.trees, "rt", encoding="utf-8") as source, gzip.open(
-        output, "wt", encoding="utf-8", newline="\\n", compresslevel=6
+        output, "wt", encoding="utf-8", newline="\n", compresslevel=6
     ) as target:
         for line in source:
             row = json.loads(line)
             profile = profile_tree(row)
-            target.write(json.dumps(profile, ensure_ascii=False, separators=(",", ":")) + "\\n")
+            target.write(json.dumps(profile, ensure_ascii=False, separators=(",", ":")) + "\n")
             feature_counts.update(profile["features"].keys())
             language_counts.update(profile["language_signals"])
             split_counts[profile["split"]] += 1
@@ -156,7 +156,7 @@ def main() -> None:
         ]
     }
     (args.output_dir / "architecture_profile_report.json").write_text(
-        json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+        json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
