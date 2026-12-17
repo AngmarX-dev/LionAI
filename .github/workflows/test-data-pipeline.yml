@@ -9,6 +9,8 @@ on:
       - "lionai/**"
       - "scripts/**"
       - "tests/**"
+      - "evaluation/**"
+      - "datasets/requirements_seed/curated_project_seeds.jsonl"
       - ".github/workflows/test-data-pipeline.yml"
 
 permissions:
@@ -18,11 +20,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout only source and tests
+      - name: Checkout data, benchmark, source, and tests
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
           sparse-checkout: |
+            datasets/requirements_seed
+            evaluation
             lionai
             tests
             scripts
@@ -49,5 +53,9 @@ jobs:
           tests/test_weighted_sampler.py
           tests/test_tokenizer_evaluation.py
           tests/test_benchmark_evaluation.py
+          tests/test_benchmark_validation.py
           tests/test_curated_instruction_dataset.py
           -q
+
+      - name: Validate independent requirements benchmark
+        run: python scripts/validate_requirements_benchmark.py
