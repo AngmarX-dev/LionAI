@@ -6,7 +6,7 @@ import json
 import statistics
 import tempfile
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
 
 def _read_split(path: Path) -> list[dict[str, Any]]:
@@ -46,7 +46,7 @@ def _length_report(values: list[int], contexts: tuple[int, ...]) -> dict[str, An
 
 
 def evaluate_tokenizers(dataset_dir: str | Path, vocab_sizes=(2048, 4096, 8192),
-                        contexts=(512, 1024, 2048)) -> dict[str, Any]:
+                        contexts=(512, 1024, 2048, 4096, 8192)) -> dict[str, Any]:
     try:
         import sentencepiece as spm
     except ImportError as exc:
@@ -93,26 +93,35 @@ def evaluate_tokenizers(dataset_dir: str | Path, vocab_sizes=(2048, 4096, 8192),
                     target_ids = processor.encode(row["target"], out_type=int)
                     prompt_lengths.append(len(prompt_ids))
                     target_lengths.append(len(target_ids))
-                    # Reserve BOS/EOS plus a small fixed instruction wrapper budget.
                     combined_lengths.append(len(prompt_ids) + len(target_ids) + 8)
                 per_split[split_name] = {
                     "prompt_tokens": _length_report(prompt_lengths, tuple(contexts)),
                     "target_tokens": _length_report(target_lengths, tuple(contexts)),
                     "combined_sequence_tokens": _length_report(combined_lengths, tuple(contexts)),
                 }
-            model_bytes = (Path(str(prefix) + ".model").stat().st_size)
             candidates[str(vocab_size)] = {
                 "actual_vocab_size": processor.get_piece_size(),
-                "tokenizer_model_bytes": model_bytes,
+                "tokenizer_model_bytes": Path(str(prefix) + ".model").stat().st_size,
                 "splits": per_split,
             }
 
-    selected = None
+    eligible = []
     for vocab_size in map(str, vocab_sizes):
         holdout = candidates[vocab_size]["splits"]["holdout"]["combined_sequence_tokens"]
-        if holdout["context_overflow"]["2048"]["rate"] <= 0.01:
-            selected = int(vocab_size)
-            break
+        for context in contexts:
+            if holdout["context_overflow"][str(context)]["rate"] <= 0.01:
+                eligible.append({
+                    "vocab_size": int(vocab_size),
+                    "context_length": int(context),
+                    "overflow_rate": holdout["context_overflow"][str(context)]["rate"],
+                })
+                break
+
+    # Prefer the smallest context that meets the holdout coverage threshold,
+    # then the smallest vocabulary at that context.
+    recommended = None
+    if eligible:
+        recommended = min(eligible, key=lambda x: (x["context_length"], x["vocab_size"]))
 
     return {
         "schema_version": 1,
@@ -120,11 +129,12 @@ def evaluate_tokenizers(dataset_dir: str | Path, vocab_sizes=(2048, 4096, 8192),
         "vocab_candidates": list(vocab_sizes),
         "context_candidates": list(contexts),
         "candidates": candidates,
-        "recommended_vocab_candidate": selected,
+        "eligible_configurations": eligible,
+        "recommended_configuration": recommended,
         "recommendation_note": (
-            "Smallest candidate with <=1% holdout sequence overflow at context 2048."
-            if selected else
-            "No candidate meets <=1% holdout overflow at context 2048; increase context or revise/filter long examples."
+            "Smallest context, then smallest vocabulary, with <=1% holdout sequence overflow."
+            if recommended else
+            "No tested configuration meets <=1% holdout sequence overflow; revise data limits or expand context candidates."
         ),
         "training_gate": "REQUIRES_REVIEW_AND_INDEPENDENT_REQUIREMENT_EVALUATION",
     }
