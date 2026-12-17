@@ -51,6 +51,13 @@ jobs:
             --trees artifacts/repository-structural/repository_trees.jsonl.gz \
             --profiles artifacts/architecture-profiles/architecture_profiles.jsonl.gz \
             --output-dir artifacts/lfm25-repository-inputs
+      - name: Build 100 structure-to-request review samples
+        run: |
+          python scripts/prepare_lfm25_request_samples.py \
+            --trees artifacts/repository-structural/repository_trees.jsonl.gz \
+            --profiles artifacts/architecture-profiles/architecture_profiles.jsonl.gz \
+            --output-dir artifacts/lfm25-request-review \
+            --total 100 --train 80 --validation 10 --test 10 --seed 42 --max-paths 300
       - name: Upload datasets and reports
         uses: actions/upload-artifact@v4
         with:
@@ -58,6 +65,8 @@ jobs:
           path: |
             artifacts/lfm25-repository-inputs/*.jsonl.gz
             artifacts/lfm25-repository-inputs/report.json
+            artifacts/lfm25-request-review/samples.jsonl
+            artifacts/lfm25-request-review/report.json
             artifacts/repository-structural/dataset_report.json
             artifacts/architecture-profiles/architecture_profile_report.json
           if-no-files-found: error
