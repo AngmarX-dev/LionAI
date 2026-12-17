@@ -16,7 +16,7 @@ TOKEN_RE = re.compile(r"<uuid>|<hex>|<num>|[a-z]+")
 
 
 def tokens(value: str) -> list[str]:
-    value = re.sub(r"([a-z0-9])([A-Z])", r"\\1 \\2", value).lower()
+    value = re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", value).lower()
     value = re.sub(r"[0-9a-f]{8}-[0-9a-f-]{27,}", " <uuid> ", value)
     value = re.sub(r"(?<![a-z0-9])[0-9a-f]{12,}(?![a-z0-9])", " <hex> ", value)
     value = re.sub(r"(?<![a-z])[0-9]{2,}(?![a-z])", " <num> ", value)
