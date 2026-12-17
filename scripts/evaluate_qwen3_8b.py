@@ -52,7 +52,7 @@ def main() -> None:
     parser.add_argument("--model", default="Qwen3-8B-Q4_K_M")
     parser.add_argument("--timeout", type=int, default=900)
     parser.add_argument("--startup-timeout", type=int, default=600)
-    parser.add_argument("--max-tokens", type=int, default=220)
+    parser.add_argument("--max-tokens", type=int, default=180)
     args = parser.parse_args()
 
     if not args.input.is_file():
