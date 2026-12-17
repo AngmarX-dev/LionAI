@@ -35,10 +35,15 @@ def test_mixer_keeps_curated_and_caps_weak_rows(tmp_path):
         _write(weak, split, [_row("weak", i + offset) for i in range(10)])
     report = build_mixed_dataset(curated, weak, output, weak_per_curated=3)
     assert report["splits"]["train"]["curated_examples"] == 2
-    assert report["splits"]["train"]["weak_examples"] == 6
+    assert report["splits"]["train"]["weak_examples"] == 10
+    assert report["splits"]["train"]["effective_curated_sampling_share"] == 0.25
+    assert report["splits"]["train"]["weak_sampling_weight_per_example"] == 0.6
     with gzip.open(output / "train.jsonl.gz", "rt", encoding="utf-8") as handle:
         rows = [json.loads(line) for line in handle]
-    assert len(rows) == 8
+    assert len(rows) == 12
+    weak_weights = [row["metadata"]["sampling_weight"] for row in rows
+                    if row["metadata"]["dataset_source"] == "weak"]
+    assert all(weight == 0.6 for weight in weak_weights)
     assert {row["metadata"]["dataset_source"] for row in rows} == {"curated", "weak"}
 
 
@@ -72,5 +77,8 @@ def test_mixer_is_deterministic_and_supports_curated_only(tmp_path):
         b = handle.read()
     assert a == b
     rows = [json.loads(line) for line in a.splitlines()]
-    assert len(rows) == 1
-    assert rows[0]["metadata"]["dataset_source"] == "curated"
+    assert len(rows) == 3
+    assert sum(row["metadata"]["sampling_weight"] for row in rows
+               if row["metadata"]["dataset_source"] == "weak") == 0
+    assert all(row["metadata"]["sampling_weight"] == 1.0
+               for row in rows if row["metadata"]["dataset_source"] == "curated")
