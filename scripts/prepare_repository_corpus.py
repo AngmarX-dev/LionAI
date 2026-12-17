@@ -37,12 +37,11 @@ def classify_file(path: str) -> set[str]:
 
 def tokenize_component(component: str) -> list[str]:
     # Normalize high-cardinality identifiers before creating a bounded vocabulary.
-    value = component.lower()
+    value = re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", component).lower()
     value = re.sub(r"[0-9a-f]{8}-[0-9a-f-]{27,}", " <uuid> ", value)
     value = re.sub(r"(?<![a-z0-9])[0-9a-f]{12,}(?![a-z0-9])", " <hex> ", value)
     value = re.sub(r"(?<![a-z])[0-9]{2,}(?![a-z])", " <num> ", value)
-    value = re.sub(r"([a-z])([A-Z])", r"\\1 \\2", component)
-    tokens = re.findall(r"[a-z]+|<uuid>|<hex>|<num>", value.lower())
+    tokens = re.findall(r"<uuid>|<hex>|<num>|[a-z]+", value)
     return tokens or ["<other>"]
 
 def repo_family(filename: str) -> str:
