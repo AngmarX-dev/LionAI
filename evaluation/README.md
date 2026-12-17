@@ -17,9 +17,11 @@ Each JSONL record contains:
 
 ## Current coverage
 
-16 cases across web backends, web applications, mobile applications, games,
-CLI/system tools, desktop software, and ML projects. Persian and English are
-both represented.
+32 cases across web backends, web applications, mobile applications, games,
+CLI/system tools, desktop software, data pipelines, robotics, browser/editor
+extensions, documentation tooling, and DevOps. Persian and English are evenly
+represented (16 cases each). The cases are separate from the curated training
+seeds and are reserved for evaluation only.
 
 ## Evaluation policy
 
