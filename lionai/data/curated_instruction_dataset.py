@@ -27,6 +27,13 @@ TECHNOLOGY_LANGUAGES = {
     "Android Kotlin Compose": "Kotlin",
     "Vue 3 TypeScript": "TypeScript",
     "SvelteKit TypeScript": "TypeScript",
+    "Electron TypeScript": "TypeScript",
+    "ASP.NET Core C#": "C#",
+    "Ruby on Rails": "Ruby",
+    "Swift SwiftUI": "Swift",
+    "Terraform HCL": "HCL",
+    "Symfony PHP": "PHP",
+    "Python Apache Airflow": "Python",
 }
 
 
