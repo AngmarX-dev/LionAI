@@ -35,6 +35,7 @@ def test_curated_builder_writes_bilingual_examples_without_split_leakage(tmp_pat
             rows = [json.loads(line) for line in f]
         assert len(rows) == report["examples_per_split"][split]
         assert {row["metadata"]["prompt_language"] for row in rows} == {"fa", "en"}
+        assert {row["metadata"]["primary_language"] for row in rows} == {"Python"}
         assert all(json.loads(row["target"])["files"] for row in rows)
 
 
