@@ -53,7 +53,7 @@ def test_profile_does_not_invent_features():
 def test_cli_streams_profiles_and_report(tmp_path, monkeypatch):
     trees = tmp_path / "trees.jsonl.gz"
     with gzip.open(trees, "wt", encoding="utf-8") as stream:
-        stream.write(json.dumps(sample_tree()) + "\n")
+        stream.write(json.dumps(sample_tree()) + chr(10))
     output = tmp_path / "out"
     monkeypatch.setattr("sys.argv", [
         "build_architecture_profiles.py",
