@@ -11,7 +11,7 @@ Build a compact, CPU-friendly project-structure generation model that:
 - exports to GGUF for llama.cpp and LM Studio;
 - targets a quantized model size of at most 300 MB.
 
-Development hardware target: Windows 11, Intel Core i5-12450HX, 24 GB RAM, NVIDIA RTX 4050 Laptop GPU with 6 GB VRAM. CPU inference is the deployment priority.
+Development hardware target: Windows 11, Intel Core i5-12450HX, 24 GB RAM, NVIDIA RTX 4050 Laptop GPU with 6 GB VRAM.
 
 ## Dataset source and limitations
 
@@ -19,64 +19,61 @@ The extracted corpus is stored in `datasets/raw_data_per_repository/<year>/<owne
 
 The older consolidated CSV format has five columns: `project_id`, `year`, `project_name`, `path`, and `kind`.
 
-**Important:** this corpus contains repository paths and entry kinds, not source-code contents, natural-language user requests, or application feature specifications. Technology and category labels inferred from paths are weak signals. The dataset is useful for learning realistic tree shapes, naming conventions, and file/folder relationships, but alone it cannot teach the model to infer arbitrary requirements.
+**Important:** this corpus contains repository paths and entry kinds, not source-code contents, natural-language user requests, or application feature specifications. Technology and category labels inferred from paths are weak signals. It is useful for realistic tree shapes, but cannot alone teach arbitrary requirements-to-architecture reasoning.
 
-## One-command data preparation
+## Weakly supervised repository corpus
 
 Run from the repository root in PowerShell:
 
 ```powershell
-python scripts/prepare_training_data.py --raw-dir "datasets\raw_data_per_repository" --output-dir "artifacts\datasets\lionai-ready" --min-entries 5 --max-entries 128
+python scripts/prepare_training_data.py --raw-dir "datasets\\raw_data_per_repository" --output-dir "artifacts\\datasets\\lionai-ready" --min-entries 5 --max-entries 128
 ```
 
-The pipeline:
+This pipeline normalizes paths, removes unsafe/duplicate entries, splits by repository identity, infers conservative language/framework/category signals, and creates bilingual weak-label examples. Oversized trees are skipped rather than silently truncated.
 
-1. Reads one repository snapshot at a time; original CSV files are never modified.
-2. Maps `f/d` to `file/directory`, normalizes separators, rejects unsafe paths, and removes duplicate paths.
-3. Groups snapshots by normalized CSV filename stem. The same repository filename across different years is assigned to the same split.
-4. Writes deterministic 90/5/5 train, validation, and holdout repository corpora.
-5. Infers conservative language, framework-marker, category, and architecture signals from paths.
-6. Deduplicates unchanged snapshots within each repository history, then builds Persian and English prompt/JSON-target examples for eligible trees.
-7. Validates JSON schema, relative paths, duplicate entries, metadata, and cross-split repository leakage.
+## Curated requirements-to-tree dataset
 
-Generated outputs:
+A separate curated seed set now lives in `datasets/requirements_seed/curated_project_seeds.jsonl`. It contains 17 manually authored project specifications and corresponding project trees, in Persian and English. It covers web backends and apps, mobile, desktop/native, games, CLI/system tools, and machine learning.
 
-```text
-artifacts/datasets/lionai-ready/
-├── repository-corpus/
-│   ├── train.jsonl.gz
-│   ├── validation.jsonl.gz
-│   ├── holdout.jsonl.gz
-│   └── raw-corpus-report.json
-├── instruction-corpus/
-│   ├── train.jsonl.gz
-│   ├── validation.jsonl.gz
-│   ├── holdout.jsonl.gz
-│   └── instruction-report.json
-├── instruction-validation.json
-└── PREPARATION_SUMMARY.json
+Build and validate it with:
+
+```powershell
+python scripts/build_curated_instruction_dataset.py --seeds datasets/requirements_seed/curated_project_seeds.jsonl --output-dir artifacts/datasets/curated-requirements
 ```
 
-The `max-entries` limit skips oversized snapshots rather than silently truncating them. The generated examples are a weakly supervised baseline: they describe broad technology/category signals and do not invent unsupported application features.
+The generated splits are:
+- train: 14 project seeds / 56 prompt examples
+- validation: 1 project seed / 4 prompt examples
+- holdout: 2 project seeds / 8 prompt examples
+
+All paraphrases for a project stay in the same split. This first curated set is deliberately small; its validation and holdout sets are not statistically sufficient for final model selection. It is a quality-controlled starting point, not a training-ready general-purpose corpus.
+
+GitHub Actions workflow: `.github/workflows/build-curated-requirements-dataset.yml`. It tests the builder, generates the data, validates schema and split leakage, and uploads the `lionai-curated-requirements-dataset` artifact.
+
+Keep `evaluation/requirements_benchmark.jsonl` separate from all training data. It is an independent requirements-based evaluation set.
+
+## Tokenizer evaluation
+
+`scripts/evaluate_tokenizers.py` compares SentencePiece BPE vocabulary candidates using train-only tokenizer fitting and validation/holdout length measurements. The initial evaluation favored vocabulary 2,048 with context 4,096 for the current corpus. This is a provisional data-fit recommendation, not a final model architecture decision. Measure CPU latency and quality before locking context length.
 
 ## Tests
 
 Run the focused data-pipeline tests:
 
 ```powershell
-python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpus.py tests/test_repository_analysis.py tests/test_instruction_dataset.py tests/test_instruction_validation.py -q
+python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpus.py tests/test_repository_analysis.py tests/test_instruction_dataset.py tests/test_instruction_validation.py tests/test_dataset_quality_audit.py tests/test_tokenizer_evaluation.py tests/test_benchmark_evaluation.py tests/test_curated_instruction_dataset.py -q
 ```
 
 ## Training gate — not yet approved
 
-Do not start model training merely because preprocessing completed. Before training, inspect:
+Do not start model training merely because preprocessing completed. Before training:
 
-- raw and instruction split counts and category/language coverage;
-- validation report and zero group leakage;
-- prompt and target token-length distributions using the final tokenizer;
-- target truncation rate under the selected context length;
-- JSON/schema validity after actual model decoding;
-- an independent evaluation set with diverse, realistic Persian and English requests;
-- baseline performance for project-name quality, path validity, tree coherence, and category coverage.
+- expand curated requirement examples substantially, especially validation and holdout projects;
+- review every curated tree and add technology-specific edge cases;
+- decide and document a controlled mixture/weighting policy for curated and weakly supervised examples;
+- measure token lengths on the exact merged training corpus;
+- verify JSON/schema validity and zero group leakage;
+- evaluate generated outputs on independent Persian and English requirements;
+- measure project-name quality, path validity, tree coherence, required-feature coverage, and CPU generation latency.
 
-The current data pipeline intentionally reports preparation results without claiming that the model is ready to train. A small model trained only on these path-derived examples should be described as a project-tree structure generator, not a general-purpose coding assistant.
+The current data pipeline intentionally does not claim that LionAI is ready to train. A small model trained only on path-derived examples should be described as a project-tree structure generator, not a general-purpose coding assistant.
