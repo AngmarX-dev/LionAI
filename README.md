@@ -33,7 +33,7 @@ This pipeline normalizes paths, removes unsafe/duplicate entries, splits by repo
 
 ## Curated requirements-to-tree dataset
 
-A separate curated seed set now lives in `datasets/requirements_seed/curated_project_seeds.jsonl`. It contains 28 manually authored project specifications and corresponding project trees, in Persian and English. It covers web backends and apps, mobile, desktop/native, games, CLI/system tools, machine learning, data engineering, and infrastructure.
+A separate curated seed set lives in `datasets/requirements_seed/curated_project_seeds.jsonl`. It now contains 48 manually authored project specifications and corresponding project trees, with Persian and English prompts. Coverage includes web backends and apps, mobile, desktop/native, games, CLI/system tools, machine learning, data engineering, GIS, IoT, robotics, browser extensions, documentation, and infrastructure.
 
 Build and validate it with:
 
@@ -42,11 +42,11 @@ python scripts/build_curated_instruction_dataset.py --seeds datasets/requirement
 ```
 
 The generated splits are:
-- train: 18 project seeds / 72 prompt examples
-- validation: 5 project seeds / 20 prompt examples
-- holdout: 5 project seeds / 20 prompt examples
+- train: 28 project seeds / 112 prompt examples
+- validation: 10 project seeds / 40 prompt examples
+- holdout: 10 project seeds / 40 prompt examples
 
-All paraphrases for a project stay in the same split. This expanded pilot remains small; its validation and holdout sets are not statistically sufficient for final model selection. It is a quality-controlled starting point, not a training-ready general-purpose corpus.
+Each seed has two Persian and two English prompt variants. All variants for a project stay in the same split. This is a broader pilot, not a statistically sufficient final dataset or approval to train. Each tree still needs human review, and the benchmark must remain independent.
 
 GitHub Actions workflow: `.github/workflows/build-curated-requirements-dataset.yml`. It tests the builder, generates the data, validates schema and split leakage, and uploads the `lionai-curated-requirements-dataset` artifact.
 
@@ -68,7 +68,7 @@ python -m pytest tests/test_raw_repository_corpus.py tests/test_repository_corpu
 
 Do not start model training merely because preprocessing completed. Before training:
 
-- expand curated requirement examples substantially, especially validation and holdout projects;
+- expand curated requirement examples further, especially with genuinely new project archetypes;
 - review every curated tree and add technology-specific edge cases;
 - decide and document a controlled mixture/weighting policy for curated and weakly supervised examples;
 - measure token lengths on the exact merged training corpus;
