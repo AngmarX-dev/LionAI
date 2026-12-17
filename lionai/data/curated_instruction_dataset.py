@@ -9,6 +9,26 @@ from typing import Any
 
 from lionai.data.repository_corpus import SPLITS, normalise_repository_path
 
+TECHNOLOGY_LANGUAGES = {
+    "Flask": "Python",
+    "FastAPI": "Python",
+    "Django": "Python",
+    "Next.js": "TypeScript",
+    "React Vite TypeScript": "TypeScript",
+    "Express TypeScript": "TypeScript",
+    "Flutter Dart": "Dart",
+    "Go": "Go",
+    "Rust": "Rust",
+    "Unity C#": "C#",
+    "Spring Boot Java": "Java",
+    "Laravel PHP": "PHP",
+    "C++ Qt": "C++",
+    "Python": "Python",
+    "Android Kotlin Compose": "Kotlin",
+    "Vue 3 TypeScript": "TypeScript",
+    "SvelteKit TypeScript": "TypeScript",
+}
+
 
 def _build_tree(seed: dict[str, Any]) -> list[dict[str, str]]:
     raw_paths = seed.get("paths")
@@ -48,6 +68,7 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
     seen_ids: set[str] = set()
     counts: Counter[str] = Counter()
     category_counts: Counter[str] = Counter()
+    language_counts: Counter[str] = Counter()
 
     with source.open("r", encoding="utf-8") as handle:
         for line_no, line in enumerate(handle, 1):
@@ -65,6 +86,8 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
             prompt_sets = {"fa": seed.get("fa"), "en": seed.get("en")}
             if any(not isinstance(values, list) or not values for values in prompt_sets.values()):
                 raise ValueError(f"{seed_id}: both fa and en prompt lists are required")
+            technology = str(seed.get("technology", "unknown"))
+            primary_language = str(seed.get("primary_language") or TECHNOLOGY_LANGUAGES.get(technology, "unknown"))
             tree = _build_tree(seed)
             target = {
                 "project_name": seed["name"],
@@ -81,8 +104,8 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
                         "target": target_raw,
                         "metadata": {
                             "prompt_language": language,
-                            "primary_language": str(seed.get("technology", "unknown")),
-                            "framework_signal": seed.get("technology"),
+                            "primary_language": primary_language,
+                            "framework_signal": technology,
                             "category_signal": seed["category"],
                             "source_year": "curated",
                             "source_project_id": f"curated:{seed_id}",
@@ -94,6 +117,7 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
                     })
                     counts[split] += 1
                     category_counts[seed["category"]] += 1
+                    language_counts[primary_language] += 1
 
     missing = [split for split, rows in records_by_split.items() if not rows]
     if missing:
@@ -107,6 +131,7 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
                 out.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
         temporary.replace(path)
 
+    seeds = _read_seeds(source)
     report = {
         "schema_version": 1,
         "method": "curated_requirements_to_project_tree",
@@ -114,8 +139,11 @@ def build_curated_dataset(seed_file: str | Path, output_dir: str | Path) -> dict
         "seed_projects": len(seen_ids),
         "examples_per_split": dict(counts),
         "categories": dict(sorted(category_counts.items())),
-        "prompt_languages": {"fa": sum(len(s.get("fa", [])) for s in _read_seeds(source)),
-                             "en": sum(len(s.get("en", [])) for s in _read_seeds(source))},
+        "primary_languages": dict(sorted(language_counts.items())),
+        "prompt_languages": {
+            "fa": sum(len(s.get("fa", [])) for s in seeds),
+            "en": sum(len(s.get("en", [])) for s in seeds),
+        },
         "limitations": [
             "This is a small curated seed set, not a broad natural-language corpus.",
             "Multiple prompt paraphrases for one project remain in the same split.",
