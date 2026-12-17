@@ -21,12 +21,14 @@ The builder:
 
 ## Current seed coverage
 
-17 manually curated projects across web backends, web applications, mobile,
-desktop/native, games, CLI/system tools, and machine learning. There are 14
-training seed projects, one validation seed, and two holdout seeds. The split
+28 manually curated projects across web backends, web applications, mobile,
+desktop/native, games, CLI/system tools, machine learning, data engineering,
+and infrastructure. There are 18 training seed projects, five validation
+seeds, and five holdout seeds. The generated prompt counts are 72 train, 20
+validation, and 20 holdout examples. The split
 is intentionally by project seed, not by paraphrase.
 
-This is a small initial seed set, not a sufficient final training corpus.
+This is an expanded pilot seed set, not a sufficient final training corpus.
 The validation and holdout sets are especially small; expand the seed set
 before drawing reliable model-quality conclusions. Keep the independent
 `evaluation/requirements_benchmark.jsonl` separate from all training data.
