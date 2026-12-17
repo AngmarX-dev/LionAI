@@ -45,3 +45,28 @@ def test_curated_builder_rejects_duplicate_seed_ids(tmp_path):
     seeds.write_text(json.dumps(seed) + "\n" + json.dumps(seed) + "\n", encoding="utf-8")
     with pytest.raises(ValueError, match="duplicate seed id"):
         build_curated_dataset(seeds, tmp_path / "out")
+
+def test_expanded_technology_language_mapping_is_not_unknown():
+    from lionai.data.curated_instruction_dataset import TECHNOLOGY_LANGUAGES
+
+    expected = {
+        "Electron TypeScript": "TypeScript",
+        "ASP.NET Core C#": "C#",
+        "Ruby on Rails": "Ruby",
+        "Swift SwiftUI": "Swift",
+        "Terraform HCL": "HCL",
+        "Symfony PHP": "PHP",
+        "Python Apache Airflow": "Python",
+    }
+    for technology, language in expected.items():
+        assert TECHNOLOGY_LANGUAGES[technology] == language
+
+
+def test_builder_rejects_file_used_as_parent(tmp_path):
+    seeds = tmp_path / "seeds.jsonl"
+    seed = _seed("invalid-parent")
+    seed["paths"] = ["app.py", "app.py/module.py"]
+    seeds.write_text(json.dumps(seed) + "\\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="file used as parent|file has descendants"):
+        build_curated_dataset(seeds, tmp_path / "out")
+
