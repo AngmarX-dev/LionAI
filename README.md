@@ -26,6 +26,24 @@ This is weak structural supervision. It can teach path hierarchy, naming pattern
 
 GitHub Actions workflow: .github/workflows/prepare-repository-corpus.yml. It runs tests, processes the raw corpus, and uploads lionai-repository-structural-dataset as an artifact.
 
+## Weak architecture profiles
+
+Build weak multi-label architecture profiles from the normalized repository trees:
+
+```bash
+python scripts/build_architecture_profiles.py \
+  --trees artifacts/repository-structural/repository_trees.jsonl.gz \
+  --output-dir artifacts/architecture-profiles
+```
+
+This produces:
+- `architecture_profiles.jsonl.gz`: one profile per repository snapshot, preserving the original repository-family split.
+- `architecture_profile_report.json`: feature and language-signal counts.
+
+The profile extractor records evidence for broad structural features such as frontend, backend, API, database, authentication, testing, mobile, data science, infrastructure, documentation, CLI, and monorepo. Labels are deliberately weak: they are inferred from path names, filenames, and extensions, and are accompanied by evidence. They are not ground-truth claims that a capability works. The extractor does not fabricate English requirement descriptions.
+
+The training workflow now builds and uploads these profiles alongside the structural checkpoint. The next supervised stage must pair English requirements with reviewed project trees; profiles alone do not create that mapping.
+
 ## Version 1 language policy
 - Requirement input language: English only.
 - Curated requirement-to-tree examples: English only.
