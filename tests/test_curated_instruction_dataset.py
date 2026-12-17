@@ -66,7 +66,7 @@ def test_builder_rejects_file_used_as_parent(tmp_path):
     seeds = tmp_path / "seeds.jsonl"
     seed = _seed("invalid-parent")
     seed["paths"] = ["app.py", "app.py/module.py"]
-    seeds.write_text(json.dumps(seed) + "\\n", encoding="utf-8")
+    seeds.write_text(json.dumps(seed) + "\n", encoding="utf-8")
     with pytest.raises(ValueError, match="file used as parent|file has descendants"):
         build_curated_dataset(seeds, tmp_path / "out")
 
