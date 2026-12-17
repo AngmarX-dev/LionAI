@@ -62,10 +62,7 @@ jobs:
             --max-vocabulary-size 100000
 
       - name: Build weak architecture profiles
-        run: |
-          python scripts/build_architecture_profiles.py \\
-            --trees artifacts/repository-structural/repository_trees.jsonl.gz \\
-            --output-dir artifacts/architecture-profiles
+        run: python scripts/build_architecture_profiles.py --trees artifacts/repository-structural/repository_trees.jsonl.gz --output-dir artifacts/architecture-profiles
 
       - name: Train LionAI from scratch
         env:
