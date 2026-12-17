@@ -30,6 +30,11 @@ def test_curated_builder_writes_bilingual_examples_without_split_leakage(tmp_pat
     report = build_curated_dataset(seeds, output)
     assert report["seed_projects"] == 4
     assert report["examples_per_split"] == {"train": 4, "validation": 2, "holdout": 2}
+    assert report["project_counts_by_category"] == {"web_backend": 4}
+    assert report["project_counts_by_primary_language"] == {"Python": 4}
+    assert report["project_counts_by_technology"] == {"Flask": 4}
+    assert report["unique_tree_fingerprints"] == 1
+    assert report["duplicate_tree_groups"] == [["seed0", "seed1", "seed2", "seed3"]]
     for split in ("train", "validation", "holdout"):
         with gzip.open(output / f"{split}.jsonl.gz", "rt", encoding="utf-8") as f:
             rows = [json.loads(line) for line in f]
