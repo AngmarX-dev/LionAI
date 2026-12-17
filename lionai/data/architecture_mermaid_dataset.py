@@ -7,9 +7,9 @@ from typing import Any
 
 SPLITS = ("train", "validation", "holdout")
 REQUIRED_FIELDS = {"id","domain","style","cloud","target_complexity","constraints","nodes","edges","diagram_type","mermaid"}
-HEADER_RE = re.compile(r"^(?:flowchart|graph)\\s+(?:TB|TD|BT|RL|LR)\\b", re.IGNORECASE)
-EDGE_RE = re.compile(r"--> |---|==>|-.->|--[xo]".replace(" ", ""))
-NODE_RE = re.compile(r"(?m)^\\s*([A-Za-z_][A-Za-z0-9_-]*)\\s*[\\[(\\{]([^\\])\\}]+)[\\])\\}]")
+HEADER_RE = re.compile(r"^(?:flowchart|graph)\s+(?:TB|TD|BT|RL|LR)\b", re.IGNORECASE)
+EDGE_RE = re.compile(r"-->|---|==>|-\.->|--[xo]")
+NODE_RE = re.compile(r"(?m)^\s*([A-Za-z_][A-Za-z0-9_-]*)\s*(?:\[([^\]]+)\]|\(([^)]+)\)|\{([^}]+)\})")
 SAFE_SLUG_RE = re.compile(r"[^a-z0-9]+")
 MAX_MERMAID_CHARS, MAX_NODES, MAX_EDGES = 100_000, 300, 500
 
@@ -23,9 +23,10 @@ def _split_for_id(record_id: Any) -> str:
 def _extract_components(mermaid: str) -> list[str]:
     labels, seen = [], set()
     for match in NODE_RE.finditer(mermaid):
-        label = re.sub(r"\\s+", " ", match.group(2)).strip()
+        label = next((value for value in match.groups()[1:] if value), "")
+        label = re.sub(r"\s+", " ", label).strip()
         label = re.sub(r"<[^>]*>", " ", label)
-        label = re.sub(r"\\s+", " ", label).strip(" \\t\\r\\n\\\"'")
+        label = re.sub(r"\s+", " ", label).strip(" \t\r\n\"'")
         if not label or len(label) > 100: continue
         if label.casefold() not in seen:
             seen.add(label.casefold()); labels.append(label)
@@ -45,7 +46,7 @@ def _validate_record(row: Any) -> tuple[dict[str, Any] | None, str | None]:
     if not isinstance(row["edges"], int) or not 0 <= row["edges"] <= MAX_EDGES: return None, "invalid_edge_count"
     mermaid = row["mermaid"].strip()
     if len(mermaid) > MAX_MERMAID_CHARS: return None, "mermaid_too_large"
-    if mermaid.lower().startswith("mermaid\\n"): mermaid = mermaid.split("\\n",1)[1].lstrip()
+    if mermaid.lower().startswith("mermaid\n"): mermaid = mermaid.split("\n",1)[1].lstrip()
     first = next((line.strip() for line in mermaid.splitlines() if line.strip()), "")
     if not HEADER_RE.match(first): return None, "invalid_or_prose_contaminated_mermaid_header"
     if not EDGE_RE.search(mermaid): return None, "no_recognized_relationship"
@@ -106,10 +107,10 @@ def convert_jsonl(input_path: str | Path, output_dir: str | Path, *, weak_sampli
                     "target_scope":"documentation_tree_not_implementation_tree"}}
             split_rows[split].append(sample); stats["accepted"]+=1; styles[row["style"]]+=1; domains[row["domain"]]+=1
     for split,rows in split_rows.items():
-        with gzip.open(output/f"{split}.jsonl.gz","wt",encoding="utf-8",newline="\\n") as out:
+        with gzip.open(output/f"{split}.jsonl.gz","wt",encoding="utf-8",newline="\n") as out:
             for row in sorted(rows,key=lambda x:x["metadata"]["source_record_id"]):
-                out.write(json.dumps(row,ensure_ascii=False)+"\\n")
-    (output/"quarantine.jsonl").write_text("".join(json.dumps(x,ensure_ascii=False)+"\\n" for x in quarantine),encoding="utf-8")
+                out.write(json.dumps(row,ensure_ascii=False)+"\n")
+    (output/"quarantine.jsonl").write_text("".join(json.dumps(x,ensure_ascii=False)+"\n" for x in quarantine),encoding="utf-8")
     report={"schema_version":1,"source":"autoshift/Technical-Architectures-Large/dataset_1.jsonl",
             "target_format":"LionAI prompt/target JSONL; target.files contains path/kind only",
             "warning":"Derived documentation scaffolds are auxiliary weak supervision, not authoritative implementation trees.",
@@ -118,5 +119,5 @@ def convert_jsonl(input_path: str | Path, output_dir: str | Path, *, weak_sampli
             "architecture_styles":dict(sorted(styles.items())),
             "quarantine_reasons":dict(Counter(x["reason"] for x in quarantine)),
             "training_integration":"Use as weak-dir input to build_dataset_mixture.py; keep low sampling weight."}
-    (output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    (output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return report
