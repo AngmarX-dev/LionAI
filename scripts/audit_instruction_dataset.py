@@ -2,7 +2,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
+
+# Make the repository root importable when this file is executed directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from lionai.data.dataset_quality_audit import audit_dataset
 
