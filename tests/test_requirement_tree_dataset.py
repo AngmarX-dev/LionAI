@@ -34,7 +34,7 @@ def test_rejects_parent_traversal(tmp_path):
             "project_type": "test",
             "paths": [["../escape.txt", "file"]],
         },
-    }) + "\\n", encoding="utf-8")
+    }) + "\n", encoding="utf-8")
     report = tmp_path / "report.json"
     result = subprocess.run(
         [sys.executable, str(SCRIPT), "--input", str(source), "--report", str(report)],
