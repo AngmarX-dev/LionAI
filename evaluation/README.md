@@ -1,38 +1,42 @@
-# LionAI independent requirements benchmark
+# Independent requirements benchmark
 
-This file is a held-out evaluation set. It must never be merged into the training
-corpus. It tests whether a model can translate concrete Persian and English
-feature requirements into a coherent project tree, rather than merely copying
-repository-shaped paths from weak labels.
+This directory contains evaluation-only prompts for LionAI's project-tree generation task.
 
-## Format
+## Current benchmark
 
-Each JSONL record contains:
-- `id`: stable case identifier
-- `language`: prompt language
-- `category` and `technology`: expected task domain
-- `prompt`: realistic feature-level request
-- `required_path_groups`: each group lists acceptable path anchors; a passing
-  output should contain at least one path from every group
+- 8 independent project archetypes.
+- 16 cases: one Persian and one English prompt per archetype.
+- Each language pair shares required path-anchor groups.
+- Technologies are deliberately outside the curated seed technology labels.
+- Prompts are not copied from the curated training seed prompts.
+- The benchmark is not included in the training dataset mixer or tokenizer fitting inputs.
 
-## Current coverage
+Archetypes cover Haskell/Servant observability, Zig media indexing, Julia numerical simulation, Swift/AppKit utilities, PowerShell administration modules, Solidity/Foundry contracts, Perl/Mojolicious webhooks, and C++/JUCE audio plugins.
 
-32 cases across web backends, web applications, mobile applications, games,
-CLI/system tools, desktop software, data pipelines, robotics, browser/editor
-extensions, documentation tooling, and DevOps. Persian and English are evenly
-represented (16 cases each). The cases are separate from the curated training
-seeds and are reserved for evaluation only.
+## Validation
 
-## Evaluation policy
+Run:
 
-Evaluate the exact raw model output without manually repairing it. Measure:
-1. JSON parse and exact output schema validity
-2. safe relative paths and duplicate-path rate
-3. required path-group coverage
-4. technology-specific anchor coverage
-5. project-name non-emptiness and summary non-emptiness
-6. output token count and CPU generation latency
+```bash
+python scripts/validate_requirements_benchmark.py
+```
 
-This benchmark is intentionally small and should be expanded before making
-strong generalization claims. It is not a training set and does not prove
-support for every framework or programming language.
+The validator checks unique case IDs, unique prompts, Persian/English pairs, matching anchors within each pair, exact prompt non-overlap with curated seeds, and technology-label novelty.
+
+## Scoring
+
+Generate one JSONL prediction record per case:
+
+```json
+{"case_id":"fa_zig_asset_indexer","output":"{\"project_name\":\"AssetForge\",\"summary\":\"...\",\"files\":[{\"path\":\"src/main.zig\",\"kind\":\"file\"}]}"}
+```
+
+Then use the existing evaluator:
+
+```bash
+python -c "from lionai.data.benchmark_evaluation import evaluate_predictions; import json; print(json.dumps(evaluate_predictions('evaluation/requirements_benchmark.jsonl', 'predictions.jsonl'), indent=2))"
+```
+
+The evaluator measures JSON validity, schema validity, safe paths, duplicate paths, and required path-group coverage. These are structural metrics, not a complete judgment of architectural quality; human review is still required.
+
+Do not use these evaluation prompts or expected anchors for model training, tokenizer fitting, or hyperparameter selection.
