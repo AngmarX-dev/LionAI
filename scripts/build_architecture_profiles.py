@@ -29,7 +29,7 @@ PROFILE_RULES = {
     },
     "authentication": {
         "paths": {"auth", "authentication", "security", "permissions"},
-        "files": set(),
+        "files": {"auth.py", "auth.js", "auth.ts", "security.py"},
         "extensions": set(),
     },
     "testing": {
@@ -43,7 +43,7 @@ PROFILE_RULES = {
         "extensions": {".dart"},
     },
     "data_science": {
-        "paths": {"notebooks", "datasets", "data", "models"},
+        "paths": {"notebooks", "datasets", "data"},
         "files": set(),
         "extensions": {".ipynb"},
     },
@@ -55,7 +55,7 @@ PROFILE_RULES = {
     "documentation": {
         "paths": {"docs", "documentation"},
         "files": {"mkdocs.yml", "mkdocs.yaml", "readthedocs.yml", "readthedocs.yaml"},
-        "extensions": {".md", ".rst"},
+        "extensions": set(),
     },
     "cli": {
         "paths": {"cli", "cmd", "commands"},
