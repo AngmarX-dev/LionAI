@@ -1,0 +1,46 @@
+import gzip
+import json
+
+import pytest
+
+from lionai.data.curated_instruction_dataset import build_curated_dataset
+
+
+def _seed(seed_id, split="train"):
+    return {
+        "id": seed_id,
+        "split": split,
+        "category": "web_backend",
+        "technology": "Flask",
+        "fa": ["یک API ساده بساز."],
+        "en": ["Create a simple API."],
+        "name": "ApiHarbor",
+        "summary": "A simple API project.",
+        "paths": ["app", "app/main.py", "tests", "tests/test_main.py", "pyproject.toml"],
+    }
+
+
+def test_curated_builder_writes_bilingual_examples_without_split_leakage(tmp_path):
+    seeds = tmp_path / "seeds.jsonl"
+    splits = ("train", "train", "validation", "holdout")
+    seeds.write_text("\n".join(json.dumps(_seed(f"seed{i}", split))
+                                for i, split in enumerate(splits))
+                     + "\n", encoding="utf-8")
+    output = tmp_path / "out"
+    report = build_curated_dataset(seeds, output)
+    assert report["seed_projects"] == 4
+    assert report["examples_per_split"] == {"train": 4, "validation": 2, "holdout": 2}
+    for split in ("train", "validation", "holdout"):
+        with gzip.open(output / f"{split}.jsonl.gz", "rt", encoding="utf-8") as f:
+            rows = [json.loads(line) for line in f]
+        assert len(rows) == report["examples_per_split"][split]
+        assert {row["metadata"]["prompt_language"] for row in rows} == {"fa", "en"}
+        assert all(json.loads(row["target"])["files"] for row in rows)
+
+
+def test_curated_builder_rejects_duplicate_seed_ids(tmp_path):
+    seeds = tmp_path / "seeds.jsonl"
+    seed = _seed("same")
+    seeds.write_text(json.dumps(seed) + "\n" + json.dumps(seed) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="duplicate seed id"):
+        build_curated_dataset(seeds, tmp_path / "out")
