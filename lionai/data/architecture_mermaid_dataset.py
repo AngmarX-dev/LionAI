@@ -50,7 +50,7 @@ def _validate_record(row: Any) -> tuple[dict[str, Any] | None, str | None]:
     first = next((line.strip() for line in mermaid.splitlines() if line.strip()), "")
     if not HEADER_RE.match(first): return None, "invalid_or_prose_contaminated_mermaid_header"
     if not EDGE_RE.search(mermaid): return None, "no_recognized_relationship"
-    if row["diagram_type"].strip().lower() not in {"flowchart lr","flowchart tb","graph lr","graph tb","graph td"}:
+    if row["diagram_type"].strip().lower() not in {"flowchart lr","flowchart tb","graph lr","graph tb","graph td","mermaid"}:
         return None, "unsupported_or_corrupt_diagram_type"
     cleaned = dict(row); cleaned["mermaid"] = mermaid
     return cleaned, None
