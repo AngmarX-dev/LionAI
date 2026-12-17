@@ -103,7 +103,9 @@ def build_mixed_dataset(
                         raise ValueError(f"Cross-split group leakage: {group!r} in {previous} and {split}")
 
         weak_limit = len(curated) * weak_per_curated
-        if weak_limit and len(weak) > weak_limit:
+        if weak_per_curated == 0:
+            weak = []
+        elif len(weak) > weak_limit:
             rng = random.Random(_stable_seed(seed, split, "weak"))
             weak = sorted(rng.sample(weak, weak_limit), key=lambda row: (
                 row["metadata"].get("category_signal", ""),
