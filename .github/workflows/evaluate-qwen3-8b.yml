@@ -58,13 +58,13 @@ jobs:
       - name: Download official Qwen3-8B Q4_K_M GGUF
         run: |
           python -m pip install --upgrade huggingface_hub
-          hf download Qwen/Qwen3-8B-GGUF qwen3-8b-q4_k_m.gguf --local-dir models/qwen3-8b
+          hf download Qwen/Qwen3-8B-GGUF Qwen3-8B-Q4_K_M.gguf --local-dir models/qwen3-8b
 
       - name: Start CPU inference server
         run: |
           mkdir -p artifacts/qwen3-8b-evaluation
           nohup /tmp/llama.cpp/build/bin/llama-server \
-            --model models/qwen3-8b/qwen3-8b-q4_k_m.gguf \
+            --model models/qwen3-8b/Qwen3-8B-Q4_K_M.gguf \
             --host 127.0.0.1 \
             --port 8080 \
             --ctx-size 8192 \
@@ -86,7 +86,7 @@ jobs:
             --model Qwen3-8B-Q4_K_M \
             --timeout 900 \
             --startup-timeout 600 \
-            --max-tokens 220
+            --max-tokens 180
 
       - name: Upload Qwen3-8B evaluation results
         if: always()
