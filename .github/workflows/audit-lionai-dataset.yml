@@ -1,6 +1,9 @@
 name: Audit LionAI prepared dataset
 
 on:
+  push:
+    branches:
+      - rebuild/lionai-clean-start
   workflow_dispatch:
     inputs:
       source_run_id:
@@ -45,7 +48,7 @@ jobs:
           name: lionai-prepared-training-dataset
           path: artifacts/dataset
           repository: ${{ github.repository }}
-          run-id: ${{ inputs.source_run_id }}
+          run-id: ${{ inputs.source_run_id || '49903967333' }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Run data quality audit
