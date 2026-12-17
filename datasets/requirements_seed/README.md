@@ -18,19 +18,21 @@ The builder:
 - derives directory/file kinds from curated paths and adds missing parent directories;
 - emits Persian and English prompt variants;
 - keeps all variants of one project seed in the same split;
-- validates JSON shape, safe paths, file/parent consistency, and split leakage.
+- validates JSON shape, safe paths, file/parent consistency, and split leakage;
+- reports project-level category, primary-language, and technology coverage;
+- fingerprints target trees and flags duplicate tree groups separately from prompt counts.
 
 ## Current seed coverage
 
-68 manually curated projects cover web backends and applications, mobile,
+112 manually curated projects cover web backends and applications, mobile,
 desktop/native, games, CLI/system tools, machine learning, data engineering,
 GIS, IoT, robotics, browser extensions, documentation, infrastructure,
 developer tooling, database extensions, and workflow systems.
 
 Split counts:
-- train: 28 project seeds / 112 prompt examples
-- validation: 20 project seeds / 80 prompt examples
-- holdout: 20 project seeds / 80 prompt examples
+- train: 50 project seeds / 200 prompt examples
+- validation: 31 project seeds / 124 prompt examples
+- holdout: 31 project seeds / 124 prompt examples
 
 Each project has two Persian and two English prompts. Splits are assigned by
 project seed, never by paraphrase, so prompts describing the same target tree
