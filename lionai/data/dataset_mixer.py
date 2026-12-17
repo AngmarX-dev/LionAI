@@ -4,7 +4,6 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
-import random
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -66,10 +65,11 @@ def build_mixed_dataset(
     weak_per_curated: int = 3,
     seed: int = 20261217,
 ) -> dict[str, Any]:
-    """Keep all curated rows and cap weak rows at N per curated row, per split.
+    """Keep all rows and attach weights for a target weak:curated sampling ratio.
 
-    This avoids allowing a large path-only corpus to drown out the much smaller
-    requirements-grounded supervision. Weak examples remain explicitly tagged.
+    The corpus remains complete for tokenizer fitting and future epoch sampling.
+    A trainer must consume metadata.sampling_weight to enforce the intended
+    ratio; iterating every row once would still be weak-data dominated.
     """
     if weak_per_curated < 0:
         raise ValueError("weak_per_curated must be >= 0")
@@ -80,7 +80,10 @@ def build_mixed_dataset(
     report: dict[str, Any] = {
         "schema_version": 1,
         "method": "curated_anchor_with_capped_weak_supervision",
-        "weak_per_curated": weak_per_curated,
+        "target_sampling_ratio": {
+            "weak_per_curated": weak_per_curated,
+            "meaning": "total weak sampling weight divided by total curated sampling weight",
+        },
         "seed": seed,
         "splits": {},
         "training_gate": "NOT_APPROVED_REQUIRES_TOKEN_AND_INDEPENDENT_BENCHMARK_REVIEW",
@@ -102,30 +105,25 @@ def build_mixed_dataset(
                     if previous != split:
                         raise ValueError(f"Cross-split group leakage: {group!r} in {previous} and {split}")
 
-        weak_limit = len(curated) * weak_per_curated
-        if weak_per_curated == 0:
-            weak = []
-        elif len(weak) > weak_limit:
-            rng = random.Random(_stable_seed(seed, split, "weak"))
-            weak = sorted(rng.sample(weak, weak_limit), key=lambda row: (
-                row["metadata"].get("category_signal", ""),
-                row["metadata"].get("primary_language", ""),
-                row["prompt"],
-            ))
-        else:
-            weak = sorted(weak, key=lambda row: (
-                row["metadata"].get("category_signal", ""),
-                row["metadata"].get("primary_language", ""),
-                row["prompt"],
-            ))
-
+        weak = sorted(weak, key=lambda row: (
+            row["metadata"].get("category_signal", ""),
+            row["metadata"].get("primary_language", ""),
+            row["prompt"],
+        ))
         curated = sorted(curated, key=lambda row: row["prompt"])
+        weak_weight = (
+            (len(curated) * weak_per_curated) / len(weak)
+            if weak else 0.0
+        )
         tagged = []
         for source_name, rows in (("curated", curated), ("weak", weak)):
             for row in rows:
                 item = dict(row)
                 item["metadata"] = dict(row["metadata"])
                 item["metadata"]["dataset_source"] = source_name
+                item["metadata"]["sampling_weight"] = (
+                    1.0 if source_name == "curated" else weak_weight
+                )
                 tagged.append(item)
 
         rng = random.Random(_stable_seed(seed, split, "interleave"))
@@ -136,10 +134,15 @@ def build_mixed_dataset(
             "curated_examples": source_counts.get("curated", 0),
             "weak_examples": source_counts.get("weak", 0),
             "total_examples": len(tagged),
+            "weak_sampling_weight_per_example": round(weak_weight, 10),
+            "effective_curated_sampling_share": (
+                round(len(curated) / (len(curated) + len(weak) * weak_weight), 4)
+                if curated or weak else 0.0
+            ),
             "curated_duplicate_rows_removed": curated_dupes,
             "weak_duplicate_rows_removed": weak_dupes,
             "weak_rows_available_after_deduplication": weak_available,
-            "weak_rows_selected": len(weak),
+            "weak_rows_retained": len(weak),
         }
 
     # Publish only after every split has passed validation and leakage checks.
