@@ -73,7 +73,7 @@ def main():
     seen = set()
     outputs = {}
     for split in ("train", "validation", "test"):
-        outputs[split] = gzip.open(args.output_dir / f"{split}.jsonl.gz", "wt", encoding="utf-8", newline="\\n", compresslevel=6)
+        outputs[split] = gzip.open(args.output_dir / f"{split}.jsonl.gz", "wt", encoding="utf-8", newline="\n", compresslevel=6)
 
     try:
         for tree in read_jsonl_gz(args.trees):
@@ -90,7 +90,7 @@ def main():
             if split not in outputs:
                 raise ValueError(f"Unexpected split {split}")
             example = make_example(tree, profile)
-            outputs[split].write(json.dumps(example, ensure_ascii=False, separators=(",", ":")) + "\\n")
+            outputs[split].write(json.dumps(example, ensure_ascii=False, separators=(",", ":")) + "\n")
             counts[split] += 1
             feature_counts.update(profile.get("features", {}).keys())
     finally:
@@ -115,7 +115,7 @@ def main():
             "Review label quality and benchmark before using these examples for fine-tuning."
         ],
     }
-    (args.output_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (args.output_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
 if __name__ == "__main__":
