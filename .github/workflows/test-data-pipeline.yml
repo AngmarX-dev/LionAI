@@ -36,7 +36,7 @@ jobs:
       - name: Install test dependency
         run: python -m pip install --upgrade pytest
 
-      - name: Run data pipeline tests
+      - name: Run data pipeline and evaluation tests
         run: >-
           python -m pytest
           tests/test_raw_repository_corpus.py
@@ -44,4 +44,7 @@ jobs:
           tests/test_repository_analysis.py
           tests/test_instruction_dataset.py
           tests/test_instruction_validation.py
+          tests/test_dataset_quality_audit.py
+          tests/test_tokenizer_evaluation.py
+          tests/test_benchmark_evaluation.py
           -q
