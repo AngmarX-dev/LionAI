@@ -5,6 +5,7 @@ on:
     branches: [feature/lfm25-repository-inputs]
     paths:
       - "scripts/prepare_lfm25_inputs.py"
+      - "scripts/prepare_lfm25_request_samples.py"
       - "scripts/prepare_repository_corpus.py"
       - "scripts/build_architecture_profiles.py"
       - "tests/test_prepare_lfm25_inputs.py"
