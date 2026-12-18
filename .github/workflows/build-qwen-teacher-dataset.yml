@@ -70,9 +70,9 @@ jobs:
     timeout-minutes: 360
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 16
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -115,7 +115,7 @@ jobs:
           python scripts/generate_qwen_teacher_dataset.py run-shard \
             --input artifacts/source/samples.jsonl \
             --output-dir artifacts/shard-${{ matrix.shard }} \
-            --shard-index ${{ matrix.shard }} --shard-count 8 \
+            --shard-index ${{ matrix.shard }} --shard-count 16 \
             --expected-total 1000 --base-url http://127.0.0.1:8080/v1 \
             --model Qwen3-8B-Q4_K_M --timeout 900 \
             --startup-timeout 600 --max-tokens 220
