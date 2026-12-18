@@ -206,7 +206,7 @@ def aggregate(args: argparse.Namespace) -> None:
                 "year": source.get("year"),
                 "split": source.get("split"),
                 "messages": [
-                    {"role": "system", "content": messages[0]["content"]},
+                    {"role": "system", "content": TEACHER_SYSTEM},
                     {"role": "user", "content": messages[1]["content"]},
                     {"role": "assistant", "content": generated},
                 ],
