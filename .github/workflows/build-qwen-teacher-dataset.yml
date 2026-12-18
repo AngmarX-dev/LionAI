@@ -1,0 +1,169 @@
+name: Build 1000-example Qwen3-8B teacher dataset
+
+on:
+  push:
+    branches: [feature/lfm25-repository-inputs]
+    paths:
+      - "scripts/prepare_lfm25_request_samples.py"
+      - "scripts/generate_qwen_teacher_dataset.py"
+      - ".github/workflows/build-qwen-teacher-dataset.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: lionai-qwen-teacher-1000
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install data pipeline dependencies
+        run: |
+          python -m pip install --upgrade pip pytest
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Validate data pipeline
+        run: python -m pytest -q
+      - name: Prepare repository trees
+        run: |
+          python scripts/prepare_repository_corpus.py \
+            --raw-dir datasets/raw_data_per_repository \
+            --output-dir artifacts/repository-structural \
+            --min-entries 5 --max-vocabulary-size 100000
+      - name: Build weak architecture profiles
+        run: |
+          python scripts/build_architecture_profiles.py \
+            --trees artifacts/repository-structural/repository_trees.jsonl.gz \
+            --output-dir artifacts/architecture-profiles
+      - name: Select 1000 independent repository samples
+        run: |
+          python scripts/prepare_lfm25_request_samples.py \
+            --trees artifacts/repository-structural/repository_trees.jsonl.gz \
+            --profiles artifacts/architecture-profiles/architecture_profiles.jsonl.gz \
+            --output-dir artifacts/qwen-teacher-source \
+            --total 1000 --train 800 --validation 100 --test 100 \
+            --seed 20261218 --max-paths 300
+          test "$(wc -l < artifacts/qwen-teacher-source/samples.jsonl)" -eq 1000
+      - name: Upload fixed 1000-sample source
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-qwen3-8b-source-${{ github.run_number }}
+          path: |
+            artifacts/qwen-teacher-source/samples.jsonl
+            artifacts/qwen-teacher-source/report.json
+          if-no-files-found: error
+          retention-days: 30
+
+  infer:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Download fixed source dataset
+        uses: actions/download-artifact@v4
+        with:
+          name: lionai-qwen3-8b-source-${{ github.run_number }}
+          path: artifacts/source
+      - name: Install llama.cpp build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake build-essential libcurl4-openssl-dev
+      - name: Build llama.cpp for CPU
+        run: |
+          git clone --depth 1 https://github.com/ggml-org/llama.cpp.git /tmp/llama.cpp
+          cmake -S /tmp/llama.cpp -B /tmp/llama.cpp/build \
+            -DGGML_CUDA=OFF -DLLAMA_BUILD_SERVER=ON \
+            -DCMAKE_BUILD_TYPE=Release
+          cmake --build /tmp/llama.cpp/build --config Release --target llama-server -j 4
+      - name: Download official Qwen3-8B Q4_K_M GGUF
+        run: |
+          python -m pip install --upgrade huggingface_hub
+          hf download Qwen/Qwen3-8B-GGUF Qwen3-8B-Q4_K_M.gguf --local-dir models/qwen3-8b
+      - name: Start isolated CPU inference server
+        run: |
+          mkdir -p artifacts/shard-${{ matrix.shard }}
+          nohup /tmp/llama.cpp/build/bin/llama-server \
+            --model models/qwen3-8b/Qwen3-8B-Q4_K_M.gguf \
+            --host 127.0.0.1 --port 8080 --ctx-size 8192 \
+            --threads 4 --parallel 1 --batch-size 512 --ubatch-size 128 \
+            --n-gpu-layers 0 --jinja \
+            > artifacts/shard-${{ matrix.shard }}/llama-server.log 2>&1 &
+          echo $! > artifacts/shard-${{ matrix.shard }}/llama-server.pid
+      - name: Generate teacher targets for this shard
+        run: |
+          python scripts/generate_qwen_teacher_dataset.py run-shard \
+            --input artifacts/source/samples.jsonl \
+            --output-dir artifacts/shard-${{ matrix.shard }} \
+            --shard-index ${{ matrix.shard }} --shard-count 8 \
+            --expected-total 1000 --base-url http://127.0.0.1:8080/v1 \
+            --model Qwen3-8B-Q4_K_M --timeout 900 \
+            --startup-timeout 600 --max-tokens 220
+      - name: Upload inference shard
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-qwen3-8b-shard-${{ matrix.shard }}-${{ github.run_number }}
+          path: artifacts/shard-${{ matrix.shard }}/
+          if-no-files-found: warn
+          retention-days: 30
+
+  aggregate:
+    needs: infer
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Download source dataset
+        uses: actions/download-artifact@v4
+        with:
+          name: lionai-qwen3-8b-source-${{ github.run_number }}
+          path: artifacts/source
+      - name: Download all inference shards
+        uses: actions/download-artifact@v4
+        with:
+          pattern: lionai-qwen3-8b-shard-*-${{ github.run_number }}
+          path: artifacts/shards
+          merge-multiple: true
+      - name: Assemble and validate the 1000-example training candidate
+        run: |
+          python scripts/generate_qwen_teacher_dataset.py aggregate \
+            --input artifacts/source/samples.jsonl \
+            --results-dir artifacts/shards \
+            --output-dir artifacts/qwen-teacher-dataset \
+            --expected-total 1000
+      - name: Upload Qwen teacher dataset
+        uses: actions/upload-artifact@v4
+        with:
+          name: lionai-qwen3-8b-teacher-dataset-${{ github.run_number }}
+          path: |
+            artifacts/qwen-teacher-dataset/qwen_teacher_dataset.jsonl
+            artifacts/qwen-teacher-dataset/report.json
+            artifacts/source/report.json
+          if-no-files-found: error
+          retention-days: 90
